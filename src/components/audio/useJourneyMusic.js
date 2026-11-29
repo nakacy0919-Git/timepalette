@@ -8,13 +8,13 @@ const LATIN_NORTH=new Set('mx bz gt hn sv ni cr pa cu ht do jm bs ag bb dm gd kn
 export function journeyMusicRegion(stop){
  const continent=stop?.continent,country=stop?.country?.toLowerCase();
  if(continent==='Asia')return 'asia';
- if(continent==='Africa')return 'africa';
+ if(continent==='Africa')return 'theme';
  if(continent==='Europe')return 'europe';
  if(continent==='South America'||(continent==='North America'&&LATIN_NORTH.has(country)))return 'latin';
  return 'theme';
 }
 
-const labels={asia:'Asia',africa:'Africa',europe:'Europe',latin:'Latin America',theme:'Main Theme'};
+const labels={asia:'Asia',europe:'Europe',latin:'Latin America',theme:'Main Theme'};
 const source=region=>region==='theme'?themeMusic:DIRECTORY+region+'.mp3';
 
 export default function useJourneyMusic(stop){
