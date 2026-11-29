@@ -1,6 +1,6 @@
 import {TRAVEL_MODES,souvenirsForCountry,buildJourneyRoute,territoryChoices,regionalCollections,journeyAssets} from './worldGameStrategy.js';
 import {buildJourneyStops} from './worldJourneyStops.js';
-import {journeyDiceCount,chooseJourneyGoal,journeyRemaining,journeyMoveSteps,arrivalReward,journeyCard} from './journeyRace.js';
+import {journeyDiceCount,chooseJourneyGoal,journeyGoalOffset,journeyDirection,journeyPositionAt,journeyMoveSteps,arrivalReward,journeyCard} from './journeyRace.js';
 // Pure rules shared by local play and a future authoritative room server.
 export const GAME_MODES = ['shuffle','battle','territory','journey'];
 export const TEAM_COLORS = ['#2563eb','#dc2626','#059669','#d97706','#7c3aed','#0891b2','#db2777','#475569'];
@@ -85,13 +85,24 @@ export function rollJourney(game,die,random=Math.random,travel='standard'){
  const team=game.teams[game.turn],ticket=TRAVEL_MODES[travel];
  if(!ticket||(!game.travelEconomy&&travel!=='standard')||team.money<ticket.cost)return game;
  const stops=game.journeyStops||buildJourneyStops(game.route);
- const steps=journeyMoveSteps(game,die,ticket.extra),remaining=journeyRemaining({...game,journeyStops:stops},team);
- let position=(team.position+steps)%stops.length;
+ const raceGame={...game,journeyStops:stops};
+ const steps=journeyMoveSteps(raceGame,die,ticket.extra),offset=journeyGoalOffset(raceGame,team);
+ let position=journeyPositionAt(raceGame,team,steps);
+ if(offset!==null){
+  const nextOffset=offset+journeyDirection(raceGame,team)*steps;
+  const arrivals=game.arrivals||[],rank=nextOffset===0&&position===game.goalIndex?arrivals.length+1:0,bonus=rank?arrivalReward(rank):0;
+  const target=stops[position].country;
+  // Keep the actual landing country and exact position, even if its unused questions are exhausted.
+  // In that rare case, use a review question from that country rather than move the vehicle.
+  const question=nextQuestion(game,target,random)||nextQuestion({...game,used:[]},target,random);
+  if(!question)return finishGame(game);
+  return {...game,teams:game.teams.map(t=>t.id===team.id?{...t,position,goalOffset:nextOffset,money:t.money-ticket.cost+bonus,extraDice:0,...(rank?{arrivalRank:rank,arrivalBonus:bonus}:{})}:t),arrivals:rank?[...arrivals,team.id]:arrivals,arrivalEvent:rank?{rank,bonus}:null,moveSteps:steps,target,question,dice:die,diceFaces:dice,travel,journeySkipped:0,phase:'question',last:null};
+ }
  // Skip exhausted stops, without repeating questions or charging extra moves.
  for(let i=0;i<stops.length;i++,position=(position+1)%stops.length){
   const target=stops[position].country, question=nextQuestion(game,target,random);
-  if(question){const arrivals=game.arrivals||[],arrived=!team.arrivalRank&&remaining!=null&&remaining>0&&steps+i>=remaining,rank=arrived?arrivals.length+1:0,bonus=rank?arrivalReward(rank):0;
-   return {...game,teams:game.teams.map(t=>t.id===team.id?{...t,position,money:t.money-ticket.cost+bonus,extraDice:0,...(rank?{arrivalRank:rank,arrivalBonus:bonus}:{})}:t),arrivals:rank?[...arrivals,team.id]:arrivals,arrivalEvent:rank?{rank,bonus}:null,moveSteps:steps+i,target,question,dice:die,diceFaces:dice,travel,journeySkipped:i,phase:'question',last:null};}
+  if(question){
+   return {...game,teams:game.teams.map(t=>t.id===team.id?{...t,position,money:t.money-ticket.cost,extraDice:0}:t),arrivals:game.arrivals||[],arrivalEvent:null,moveSteps:steps+i,target,question,dice:die,diceFaces:dice,travel,journeySkipped:i,phase:'question',last:null};}
  }
  return finishGame(game);
 }
