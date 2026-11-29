@@ -4,18 +4,31 @@ export function chooseJourneyGoal(stops,limit,teams,dice,random=Math.random){
  const min=Math.min(max,Math.max(1,Math.ceil(max*.45)));
  return min+Math.floor(random()*(max-min+1));
 }
+// Signed distance along the race route: negative before the goal, positive after it.
+export function journeyGoalOffset(game,team){
+ if(game.goalIndex==null||team.arrivalRank)return null;
+ if(Number.isInteger(team.goalOffset))return team.goalOffset;
+ const n=game.journeyStops.length;
+ return -((game.goalIndex-team.position+n)%n);
+}
 export function journeyRemaining(game,team){
  if(game.goalIndex==null)return null;
- if(team.arrivalRank)return 0;
- const n=game.journeyStops.length;return (game.goalIndex-team.position+n)%n;
+ return team.arrivalRank?0:Math.abs(journeyGoalOffset(game,team));
+}
+export function journeyDirection(game,team){
+ return journeyGoalOffset(game,team)>0?-1:1;
 }
 export function journeyMoveSteps(game,die,extra=0){
- const remaining=journeyRemaining(game,game.teams[game.turn]);
- return remaining!=null&&remaining>0?Math.min(die+extra,remaining):die+extra;
+ return die+extra;
+}
+export function journeyPositionAt(game,team,steps){
+ const n=game.journeyStops.length;
+ return ((team.position+journeyDirection(game,team)*steps)%n+n)%n;
 }
 export function journeyAnimationSteps(game,die,extra=0){
  const steps=journeyMoveSteps(game,die,extra),stops=game.journeyStops,team=game.teams[game.turn];
- if(!game.pool)return steps;
+ // Exact-goal races never change the rolled distance to find a question.
+ if(!game.pool||journeyGoalOffset(game,team)!==null)return steps;
  for(let i=0;i<stops.length;i++)if(game.pool.some(q=>q.country===stops[(team.position+steps+i)%stops.length].country&&!game.used.includes(q.id)))return steps+i;
  return steps;
 }
