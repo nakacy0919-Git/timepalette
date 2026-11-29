@@ -33,3 +33,21 @@ test('room expires and unauthorized or out of turn actions are rejected',()=>{
  assert.equal(apply(r,'action',guest,{id:'invalid-1',action:{type:'roll',round:0,phase:'select',travel:'standard'}}).status,409);
  assert.equal(apply(r,'publish',host,{snapshot:{seq:1,game:{mode:'journey',teams:[{},{}],route:['jp']}}}).record,undefined);
 });
+
+test('display-only host admits two iPads for two teams and can release an occupied slot',()=>{
+ let r=createRoom('089267',host,2,now,false);
+ r=apply(r,'join',guest).record;r=apply(r,'join',stranger).record;
+ assert.equal(apply(r,'poll',host).data.hostPlays,false);
+ r=apply(r,'approve',host,{id:1}).record;r=apply(r,'approve',host,{id:2}).record;
+ assert.equal(apply(r,'poll',guest).data.team,0);assert.equal(apply(r,'poll',stranger).data.team,1);
+ const replacement='d'.repeat(64);assert.equal(apply(r,'join',replacement).status,409);
+ assert.equal(apply(r,'remove',guest,{id:2}).status,403);
+ r=apply(r,'remove',host,{id:2}).record;r=apply(r,'join',replacement).record;
+ r=apply(r,'approve',host,{id:r.people.find(p=>!p.approved).id}).record;
+ assert.equal(apply(r,'poll',replacement).data.team,1);
+ const snap={seq:1,game:{mode:'journey',teams:[{},{}],route:['jp'],turn:0,round:0,phase:'select'},config:{},roll:null};
+ assert.equal(apply(r,'publish',host,{snapshot:snap}).status,200);
+ r=apply(r,'publish',host,{snapshot:snap}).record;
+ assert.equal(apply(r,'join',stranger).data.error,'room_started');
+ assert.equal(apply(r,'action',guest,{id:'first-team',action:{type:'roll',round:0,phase:'select',travel:'standard'}}).status,200);
+});

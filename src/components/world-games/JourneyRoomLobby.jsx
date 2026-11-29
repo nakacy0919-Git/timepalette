@@ -16,7 +16,8 @@ export function JourneyPlayMode({stage,onSingle,onMulti,onHost,onJoin,onBack,onC
 
 export default function JourneyRoomLobby({session,teamNames,onStart,onClose}){
  const [code,setCode]=useState('');
- const {room,notice,join,approve}=session;
+ const {room,notice,join,approve,remove}=session;
+ const hostPlays=room?.hostPlays!==false,offset=hostPlays?1:0;
  const approved=room?.people.filter(p=>p.approved)||[];
  return <div className="wj-room-overlay"><section className="wj-room-panel" role="dialog" aria-modal="true" aria-label="端末対戦ルーム">
  <header><span>🌐 WORLD JOURNEY · MULTIPLAYER</span><button onClick={onClose} aria-label="閉じる">×</button></header>
@@ -24,11 +25,12 @@ export default function JourneyRoomLobby({session,teamNames,onStart,onClose}){
  {room?.role==='host'?<>
  <p>別の端末でワールドジャーニーを開き、「複数端末で遊ぶ → ルームに参加」を選んでね。</p>
  <div className="wj-room-code" aria-label="ルームコード">{room.code}</div>
- <p role="status">{room.status==='connecting'?'接続準備中…':room.status==='ready'?'参加受付中':'接続エラー'} · {approved.length+1}/{room.teamCount}チーム</p>
- <div className="wj-room-list"><div><b>チーム1 · {teamNames[0]||'ホスト'}</b><span>✓ ホスト</span></div>
- {Array.from({length:room.teamCount-1},(_,i)=>{const p=approved.find(x=>x.team===i+1);return <div key={i}><b>チーム{i+2} · {teamNames[i+1]||'参加待ち'}</b><span>{p?'✓ '+p.name:'接続待ち'}</span></div>;})}
- {room.people.filter(p=>!p.approved).map(p=><div key={p.id}><b>{p.name}</b><button onClick={()=>approve(p.id)}>参加を許可</button></div>)}</div>
- <button className="wg-primary" disabled={room.status!=='ready'||approved.length!==room.teamCount-1} onClick={onStart}>🚀 全員でゲーム開始</button>
+ <p role="status">{room.status==='connecting'?'接続準備中…':room.status==='ready'?'参加受付中':'接続エラー'} · {approved.length+offset}/{room.teamCount}チーム</p>
+ <p>{hostPlays?'ホストもチーム1として参加します。':'ホストは進行・投影専用。全チームが別端末で参加できます。'}</p>
+ <div className="wj-room-list">{hostPlays?<div><b>チーム1 · {teamNames[0]||'ホスト'}</b><span>✓ ホスト</span></div>:<div><b>ホスト · 進行・投影</b><span>参加枠に含まない</span></div>}
+ {Array.from({length:Math.max(0,(room.teamCount||0)-offset)},(_,i)=>{const team=i+offset,p=approved.find(x=>x.team===team);return <div key={team}><b>チーム{team+1} · {teamNames[team]||'参加待ち'}</b><span>{p?'✓ '+p.name:'接続待ち'} {p&&<button onClick={()=>remove(p.id)} aria-label={'チーム'+(team+1)+'の接続を解除'}>解除</button>}</span></div>;})}
+ {room.people.filter(p=>!p.approved).map(p=><div key={p.id}><b>{p.name}</b><span><button onClick={()=>approve(p.id)}>参加を許可</button> <button onClick={()=>remove(p.id)}>解除</button></span></div>)}</div>
+ <button className="wg-primary" disabled={room.status!=='ready'||approved.length!==room.teamCount-offset} onClick={onStart}>🚀 全員でゲーム開始</button>
  </>:room&&room.status!=='error'?<>
  <div className="wj-room-code">{room.code}</div>
  <p role="status">{room.status==='connecting'?'接続中…':room.status==='waiting'?'ホストの参加許可を待っています…':room.status==='ready'?'チーム'+(room.team+1)+'で参加しました！ ゲーム開始までお待ちください。':'接続が停止しました'}</p>

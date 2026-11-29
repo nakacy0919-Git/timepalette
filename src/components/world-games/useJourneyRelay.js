@@ -4,7 +4,7 @@ import {journeyDiceCount} from '../../utils/journeyRace.js';
 import {TRAVEL_MODES} from '../../utils/worldGameStrategy.js';
 import {publicGame,restoreGame,acceptsJourneyAction,applyJourneyAction} from '../../utils/journeyRoomProtocol.js';
 
-const messages={room_unavailable:'ルームが終了したか、コードが違います。',room_full:'満員、またはゲーム開始済みです。',room_not_ready:'参加者を確認してください。',stale_action:'ゲームの進行が更新されました。',relay_unavailable:'通信サービスに接続できません。再試行してください。'};
+const messages={room_unavailable:'ルームが終了したか、コードが違います。',room_full:'参加枠が満員です。ホストに空き枠を確認してください。',room_started:'ゲームがすでに開始されています。',room_not_ready:'参加者を確認してください。',stale_action:'ゲームの進行が更新されました。',relay_unavailable:'通信サービスに接続できません。再試行してください。'};
 const token=()=>Array.from(crypto.getRandomValues(new Uint8Array(32)),x=>x.toString(16).padStart(2,'0')).join('');
 async function request(op,session,extra={}){
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),30000);
@@ -28,7 +28,7 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
  const fail=message=>{setNotice(message);if(roomRef.current)update({...roomRef.current,status:'error'});};
  const applyView=data=>{
   if(!session.current)return;
-  update({role:data.role,code:data.code,status:data.status,people:data.people||[],teamCount:data.teamCount,team:data.team});
+  update({role:data.role,code:data.code,status:data.status,people:data.people||[],teamCount:data.teamCount,hostPlays:data.hostPlays!==false,team:data.team});
   setNotice('');
   if(data.role==='guest'&&data.snapshot&&data.snapshot.seq>guestSeq.current){
    const s=data.snapshot;guestSeq.current=s.seq;rollRef.current=s.roll;setRoll(s.roll);guestRef.current(restoreGame(s.game),s.config);
@@ -86,22 +86,29 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
   }
   if(id===epoch.current)pollTimer.current=setTimeout(()=>poll(id),document.hidden?3500:1200);
  };
- const enter=async(role,code,teamCount)=>{
+ const enter=async(role,code,teamCount,hostPlays=true)=>{
   reset();const id=epoch.current,s={token:token(),...(code?{code}:{})};
-  update({role,code:code||'------',status:'connecting',teamCount,people:[],team:null});setBusy(true);
+  update({role,code:code||'------',status:'connecting',teamCount,hostPlays,people:[],team:null});setBusy(true);
   try{
-   const data=await request(role==='host'?'create':'join',s,{teamCount});
+   const data=await request(role==='host'?'create':'join',s,{teamCount,hostPlays});
    if(id!==epoch.current){request(role==='host'?'close':'leave',{...s,code:data.code}).catch(()=>{});return;}
    session.current={...s,code:data.code};applyView(data);void poll(id);
   }catch(e){if(id===epoch.current)fail(e.message);}
   finally{if(id===epoch.current)setBusy(false);}
  };
- const openHost=teamCount=>void enter('host',null,teamCount);
+ const openHost=(teamCount,hostPlays)=>void enter('host',null,teamCount,hostPlays);
  const join=code=>{if(!/^\d{6}$/.test(code)){setNotice('6桁の数字を入力してください。');return;}void enter('guest',code);};
  const approve=async id=>{
   if(!session.current||acting.current)return;
   acting.current=true;const e=epoch.current;
   try{const data=await request('approve',session.current,{id});if(e===epoch.current)applyView(data);}
+  catch(err){if(e===epoch.current)setNotice(err.message);}
+  finally{if(e===epoch.current)acting.current=false;}
+ };
+ const remove=async id=>{
+  if(!session.current||acting.current)return;
+  acting.current=true;const e=epoch.current;
+  try{const data=await request('remove',session.current,{id});if(e===epoch.current)applyView(data);}
   catch(err){if(e===epoch.current)setNotice(err.message);}
   finally{if(e===epoch.current)acting.current=false;}
  };
@@ -115,5 +122,5 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
   catch(err){if(e===epoch.current)setNotice(err.message);}
   finally{if(e===epoch.current){acting.current=false;setBusy(false);}}
  };
- return {room,notice,roll,busy,openHost,join,approve,close,action,canControl:!room||(room.status==='ready'&&!busy&&(room.role==='host'||room.team===game?.turn))};
+ return {room,notice,roll,busy,openHost,join,approve,remove,close,action,canControl:!room||(room.status==='ready'&&!busy&&(room.role==='host'||room.team===game?.turn))};
 }

@@ -23,11 +23,11 @@ export default async function handler(req,res){
  try{
   if(b.op==='create'){
    for(let i=0;i<5;i++){
-    const code=newCode(),record=createRoom(code,b.token,b.teamCount);
+    const code=newCode(),record=createRoom(code,b.token,b.teamCount,Date.now(),b.hostPlays!==false);
     if(!record)return res.status(400).json({ok:false,error:'invalid_config'});
     const old=await read(code);
     if(old&&!old.record.closed&&old.record.expires>Date.now())continue;
-    try{await write(code,record,old?.etag);return res.status(201).json({ok:true,code,teamCount:record.teamCount,people:[],role:'host',team:null,status:'ready',actions:[]});}
+    try{await write(code,record,old?.etag);return res.status(201).json({ok:true,code,teamCount:record.teamCount,hostPlays:record.hostPlays,people:[],role:'host',team:null,status:'ready',actions:[]});}
     catch(e){if(e instanceof BlobPreconditionFailedError||String(e.message).includes('already exists'))continue;throw e;}
    }
    return res.status(503).json({ok:false,error:'busy'});
