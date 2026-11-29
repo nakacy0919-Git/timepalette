@@ -51,3 +51,5 @@ test('display-only host admits two iPads for two teams and can release an occupi
  assert.equal(apply(r,'join',stranger).data.error,'room_started');
  assert.equal(apply(r,'action',guest,{id:'first-team',action:{type:'roll',round:0,phase:'select',travel:'standard'}}).status,200);
 });
+
+test('dynamic lobby automatically assigns named devices and locks actual roster',()=>{let r=createRoom('089267',host,undefined,now,false,true);assert.equal(apply(r,'join',guest).status,400);r=apply(r,'join',guest,{name:'Anna'}).record;r=apply(r,'join',stranger,{name:'Team B'}).record;assert.equal(r.teamCount,2);assert.equal(r.people[0].approved,true);assert.equal(apply(r,'lock',host,{ids:[1]}).data.error,'roster_changed');r=apply(r,'lock',host,{ids:[1,2]}).record;assert.equal(apply(r,'join','d'.repeat(64),{name:'C'}).data.error,'room_started');const snapshot={seq:1,game:{mode:'journey',teams:[{},{}],route:['jp']},config:{}};assert.equal(apply(r,'publish',host,{snapshot}).status,200);});
