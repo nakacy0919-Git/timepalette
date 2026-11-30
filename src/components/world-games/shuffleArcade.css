@@ -44,7 +44,7 @@
 .wg-theme-shuffle .wg-wizard-footer small{font-size:12px;color:#58789a;font-weight:700}
 .wg-theme-shuffle .wg-primary,.wg-theme-shuffle .wg-row .wg-primary{background:linear-gradient(160deg,#ffea76,#ffbd39);border:2px solid #fff8d4;color:#663900!important;border-radius:15px;font-weight:950;font-size:clamp(16px,1.8vw,22px);padding:10px 25px;min-height:48px;box-shadow:0 4px 0 #d98b15,0 7px 17px #e8a32838;text-shadow:0 1px #fff6}
 .wg-theme-shuffle button:not(:disabled){transition:transform .17s,box-shadow .17s,filter .17s}
-.wg-theme-shuffle button:not(:disabled):hover{filter:brightness(1.06);transform:translateY(-2px)}
+@media (hover:hover) and (pointer:fine){.wg-theme-shuffle button:not(:disabled):hover{filter:brightness(1.06);transform:translateY(-2px)}}
 .wg-theme-shuffle button:not(:disabled):active{transform:translateY(2px)}
 /* Active quiz: stage, collectible flag, broadcast scoreboard and four color-coded answer tiles. */
 .wg-theme-shuffle.wg-playing{background:radial-gradient(ellipse at 50% 0,#21b9ff 0,transparent 65%),linear-gradient(135deg,#0755bd,#066ad1 50%,#123c98)}
