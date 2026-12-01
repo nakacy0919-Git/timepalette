@@ -1,5 +1,5 @@
 import {getGeography197Profile} from './geography197.js';
-import {geographicDistance} from './worldGameStrategy.js';
+import {optimizeJourneyCityGroups} from './worldJourneyCityRouting.js';
 // A game itinerary, not a real rail timetable. Three named places per country/region, with an extended Japan route.
 // Small states use real districts/landmarks from the existing geography catalog.
 const featured={
@@ -30,10 +30,7 @@ export function buildJourneyStops(route){
   const places=featured[country]||p?.cities?.slice(0,3).map((c,i)=>[c.labelJa||japaneseStops[country]?.[c.name]||c.name,c.name])||[['到着ゲート','Arrival'],['文化探究','Discovery'],['出発ゲート','Departure']];
   return places.map(([label,labelEn],index)=>({id:country+'-'+index,country,label,labelEn,coordinates:p?.cities?.find(c=>c.name===labelEn)?.coordinates||featuredCoordinates[labelEn]||p?.center||null,index,named:!!p,continent:p?.continent||'',landlocked:!!p?.landlocked,icon:['🏙️','🚉','📍'][index%3]}));
  });
- // Deterministic city ordering; keep the first stop and country blocks fixed.
- const cost=(g,prev,next)=>{let d=prev?geographicDistance(prev,g[0].coordinates):0;for(let i=1;i<g.length;i++)d+=geographicDistance(g[i-1].coordinates,g[i].coordinates);return d+(next?geographicDistance(g.at(-1).coordinates,next):0);};
- for(let pass=0;pass<5;pass++){let changed=false;for(let k=0;k<groups.length;k++){const g=groups[k];if(g.length<2)continue;const prev=groups.length>1?groups[(k+groups.length-1)%groups.length].at(-1).coordinates:null,next=groups.length>1?groups[(k+1)%groups.length][0].coordinates:null;const anchor=k===0?1:0;let best=cost(g,prev,next);for(let i=anchor;i<g.length-1;i++)for(let j=i+1;j<g.length;j++){const candidate=[...g.slice(0,i),...g.slice(i,j+1).reverse(),...g.slice(j+1)],value=cost(candidate,prev,next);if(value+1e-6<best){g.splice(0,g.length,...candidate);best=value;changed=true;}}}if(!changed)break;}
- return groups.flat();
+ return optimizeJourneyCityGroups(groups);
 }
 export function journeyStop(game,position){return game.journeyStops?.[position]||{country:game.route[position],label:'',index:0};}
 export function journeyPage(game,cursor,compact=false){

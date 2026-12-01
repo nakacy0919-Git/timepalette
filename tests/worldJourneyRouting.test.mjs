@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {WORLD_JOURNEY_COUNTRIES,fixedJourneyRoute} from '../src/utils/worldJourneyRoute.js';
+import {buildJourneyStops} from '../src/utils/worldJourneyStops.js';
+import {getGeography197CountryCodes} from '../src/utils/geography197.js';
+import {createGame} from '../src/utils/worldGameEngine.js';
+import {publicGame,restoreGame} from '../src/utils/journeyRoomProtocol.js';
+const east=['jp','kr','kp','cn','tw','ph'];
+const labels=(stops,country)=>stops.filter(s=>s.country===country).map(s=>s.labelEn);
+test('fixed route covers the catalog exactly and is independent of selection order',()=>{assert.equal(new Set(WORLD_JOURNEY_COUNTRIES).size,197);assert.deepEqual([...WORLD_JOURNEY_COUNTRIES].sort(),getGeography197CountryCodes().sort());assert.deepEqual(fixedJourneyRoute([...east].reverse()),east);assert.deepEqual(fixedJourneyRoute(['ph','kp','tw','jp']),['jp','kp','tw','ph']);assert.deepEqual(fixedJourneyRoute(['ph','kp','tw','jp'],'tw'),['tw','ph','jp','kp']);});
+test('east Asia country and city corridors are stable',()=>{const stops=buildJourneyStops(east);assert.deepEqual(labels(stops,'jp'),['Sapporo','Aomori','Sendai','Niigata','Tokyo','Nagano','Kanazawa','Nagoya','Osaka','Hiroshima','Fukuoka']);assert.deepEqual(labels(stops,'kr'),['Jeju','Busan','Seoul']);assert.deepEqual(labels(stops,'kp'),['Namp’o','Pyongyang','Hamhŭng']);assert.deepEqual(labels(stops,'cn'),['Beijing','Xi’an','Shanghai']);assert.deepEqual(labels(stops,'tw'),['Taipei','New Taipei City','Taichung']);assert.deepEqual(labels(stops,'ph'),['Quezon City','Manila','Davao']);});
+test('all 599 cities stay in consecutive country blocks and sync identically',()=>{const stops=buildJourneyStops(WORLD_JOURNEY_COUNTRIES);assert.equal(stops.length,599);assert.equal(new Set(stops.map(s=>s.id)).size,599);assert.ok(stops.every(s=>s.coordinates?.length===2&&s.coordinates.every(Number.isFinite)));assert.deepEqual(stops.filter((s,i)=>!i||s.country!==stops[i-1].country).map(s=>s.country),WORLD_JOURNEY_COUNTRIES);assert.deepEqual(restoreGame(publicGame({route:WORLD_JOURNEY_COUNTRIES,journeyStops:stops})).journeyStops,stops);});
+test('non-Japan starting country is stable even when the question deck is shuffled',()=>{const pool=['tw','ph','kr'].flatMap(country=>[0,1].map(i=>({id:country+i,country,domain:'place',prompt:'?',choices:['a','b','c','d'],correctIndex:0,explanation:'a'})));for(const random of [()=>0,()=>0.99,()=>0.5])assert.deepEqual(createGame({mode:'journey',pool,limit:6,random}).route,['kr','tw','ph']);});

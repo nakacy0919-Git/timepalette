@@ -1,3 +1,4 @@
+import {fixedJourneyRoute} from './worldJourneyRoute.js';
 import countrySouvenirCatalog from '../data/world-games/journeySouvenirs.json' with {type:'json'};
 // Platform-neutral educational geography and game economy rules.
 export const TRAVEL_MODES=Object.freeze({
@@ -23,18 +24,8 @@ export function geographicDistance(a,b){
 }
 // A virtual itinerary, not actual direct flights or border-crossing advice.
 export function buildJourneyRoute(ids,geo,start){
- const rest=[...new Set(ids)],route=[];
- if(!rest.length)return route;
- let current=rest.includes(start)?start:rest[0];
- while(rest.length){
-  route.push(current);rest.splice(rest.indexOf(current),1);
-  if(!rest.length)break;
-  const from=geo[current]?.center;
-  current=rest.reduce((best,c)=>geographicDistance(from,geo[c]?.center)<geographicDistance(from,geo[best]?.center)?c:best,rest[0]);
- }
- // Improve the closed itinerary while preserving its start and one visit per country.
- for(let pass=0;pass<8;pass++){let changed=false;for(let i=1;i<route.length-1;i++)for(let j=i+1;j<route.length;j++){const a=geo[route[i-1]]?.center,b=geo[route[i]]?.center,c=geo[route[j]]?.center,d=geo[route[(j+1)%route.length]]?.center;const old=geographicDistance(a,b)+geographicDistance(c,d),next=geographicDistance(a,c)+geographicDistance(b,d);if(next+1e-6<old){route.splice(i,j-i+1,...route.slice(i,j+1).reverse());changed=true;}}if(!changed)break;}
- return route;
+ // Preserve the forward circuit even when only a few countries are selected.
+ return fixedJourneyRoute(ids,start);
 }
 export function territoryChoices(game){
  const used=new Set(game.used),available=game.route.filter(c=>game.pool.some(q=>q.country===c&&!used.has(q.id)));

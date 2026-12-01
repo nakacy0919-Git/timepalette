@@ -45,7 +45,7 @@ export function createGame({mode,pool,limit,teamCount=2,teamNames=[],geo={},stra
  const actualLimit=playableLimit(mode,limit,pool.length,n);
  if(actualLimit<1)throw Error('各チームが1回以上挑戦できる問題数を選んでください。');
  const ids=shuffled([...new Set(pool.map(q=>q.country))],random);
- const route=mode==='journey'?buildJourneyRoute(ids,geo,ids.includes('jp')?'jp':ids[0]):ids;
+ const route=mode==='journey'?buildJourneyRoute(ids,geo,ids.includes('jp')?'jp':undefined):ids;
  const deck=balancedDeck(pool,actualLimit,random);
  const stops=mode==='journey'?buildJourneyStops(route):null;
  const goalIndex=stops?chooseJourneyGoal(stops,actualLimit,n,diceCount,random):null;

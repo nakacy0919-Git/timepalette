@@ -94,7 +94,7 @@ test('region badge is awarded once when the selected region is completed',()=>{
  assert.equal(g.teams[0].score,400);assert.deepEqual(g.teams[0].regionsEarned,['Asia']);assert.equal(g.last.newRegions.length,1);
 });
 test('travel route, paid passes, souvenir purchase and total asset accounting',()=>{
- assert.deepEqual(buildJourneyRoute(['uz','ge','az'],geo,'az'),['az','ge','uz']);
+ assert.deepEqual(buildJourneyRoute(['uz','ge','az'],geo,'az'),['az','uz','ge']);
  let g=createGame({mode:'journey',pool:[q('a','az'),q('b','ge'),q('c','uz'),q('d','uz'),q('e','az'),q('f','ge')],limit:6,geo,travelEconomy:true,random});
  assert.equal(rollJourney(g,1,random,'air'),g);
  g=rollJourney(g,1,random);g=answerGame(g,g.question.correctIndex,random);
