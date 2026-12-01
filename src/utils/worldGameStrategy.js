@@ -23,9 +23,9 @@ export function geographicDistance(a,b){
  return 6371*2*Math.asin(Math.sqrt(Math.max(0,Math.min(1,h))));
 }
 // A virtual itinerary, not actual direct flights or border-crossing advice.
-export function buildJourneyRoute(ids,geo,start){
+export function buildJourneyRoute(ids,geo,start,heading='auto'){
  // Preserve the forward circuit even when only a few countries are selected.
- return fixedJourneyRoute(ids,start);
+ return fixedJourneyRoute(ids,start,heading,geo);
 }
 export function territoryChoices(game){
  const used=new Set(game.used),available=game.route.filter(c=>game.pool.some(q=>q.country===c&&!used.has(q.id)));

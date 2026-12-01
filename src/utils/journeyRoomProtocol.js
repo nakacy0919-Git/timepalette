@@ -5,9 +5,9 @@ export function roomCode(){return String(crypto.getRandomValues(new Uint32Array(
 export function publicGame(game){
  if(!game)return null;
  const {pool,deck,geo,journeyStops,...state}=game;
- return state;
+ return {...state,...(journeyStops?{journeyStopIds:journeyStops.map(s=>s.id)}:{})};
 }
-export function restoreGame(state){return state?{...state,journeyStops:buildJourneyStops(state.route)}:null;}
+export function restoreGame(state){if(!state)return null;const generated=buildJourneyStops(state.route,state.journeyHeading),byId=new Map(generated.map(s=>[s.id,s])),ids=state.journeyStopIds;const exact=Array.isArray(ids)&&ids.length===generated.length&&new Set(ids).size===ids.length&&ids.every(id=>byId.has(id));return {...state,journeyStops:exact?ids.map(id=>byId.get(id)):generated};}
 export function acceptsJourneyAction(game,action,team=null){
  return !!game&&!!action&&game.mode==='journey'&&action.round===game.round&&action.phase===game.phase&&(team===null||team===game.turn);
 }

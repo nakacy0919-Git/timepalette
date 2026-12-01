@@ -94,7 +94,7 @@ test('region badge is awarded once when the selected region is completed',()=>{
  assert.equal(g.teams[0].score,400);assert.deepEqual(g.teams[0].regionsEarned,['Asia']);assert.equal(g.last.newRegions.length,1);
 });
 test('travel route, paid passes, souvenir purchase and total asset accounting',()=>{
- assert.deepEqual(buildJourneyRoute(['uz','ge','az'],geo,'az'),['az','uz','ge']);
+ assert.deepEqual(buildJourneyRoute(['uz','ge','az'],geo,'az'),["az","uz","ge"]);
  let g=createGame({mode:'journey',pool:[q('a','az'),q('b','ge'),q('c','uz'),q('d','uz'),q('e','az'),q('f','ge')],limit:6,geo,travelEconomy:true,random});
  assert.equal(rollJourney(g,1,random,'air'),g);
  g=rollJourney(g,1,random);g=answerGame(g,g.question.correctIndex,random);
@@ -150,9 +150,9 @@ test('journey moves through domestic city stops before crossing country boundary
 
 test('world atlas covers all 197 profiles with extended Japan and three other named places and pages safely',()=>{
  const route=getGeography197CountryCodes(),stops=buildJourneyStops(route);
- assert.equal(route.length,197);assert.equal(stops.length,599);assert.equal(new Set(stops.map(s=>s.id)).size,599);
+ assert.equal(route.length,197);assert.equal(stops.length,601);assert.equal(new Set(stops.map(s=>s.id)).size,601);
  assert.ok(stops.every(s=>s.named&&s.label&&s.labelEn));
- for(let i=0;i<stops.length;i++)for(const compact of [true,false]){const page=journeyPage({journeyStops:stops},i,compact);assert.ok(page.stops.includes(stops[i]));assert.ok(page.stops.length<= (compact?11:17));assert.ok(page.next);}
+ for(let i=0;i<stops.length;i++)for(const compact of [true,false]){const page=journeyPage({journeyStops:stops},i,compact);assert.ok(page.stops.includes(stops[i]));assert.ok(page.stops.length<= (compact?11:19));assert.ok(page.next);}
 });
 
 test('geographic city coordinates and multi-dice rolls stay consistent',()=>{

@@ -1,31 +1,21 @@
-// Educational world circuit; fixed forward itinerary, not real travel or border advice.
-export const WORLD_JOURNEY_COUNTRIES=Object.freeze([
- 'jp kr kp cn tw ph',
- 'bn tl id sg my',
- 'th kh vn la mm',
- 'bd bt np in lk mv',
- 'pk af tm uz tj kg kz mn',
- 'ru fi se no is ie gb dk',
- 'nl be lu fr pt es ad mc',
- 'it va sm mt ch li at de cz sk pl',
- 'lt lv ee by ua md ro',
- 'hu si hr ba me al mk rs bg gr',
- 'cy tr ge am az',
- 'ir iq kw bh qa ae om ye sa jo ps il lb sy',
- 'eg ly tn dz ma eh mr',
- 'sn gm gw gn sl lr ci gh tg bj bf ml ne td sd er dj so et ss',
- 'ug ke rw bi tz km sc mu mg',
- 'mz mw zm zw bw sz ls za na ao',
- 'cd cg ga gq st cm cf ng cv',
- 'br py uy ar cl bo pe ec co ve gy sr',
- 'tt gd vc bb lc dm ag kn do ht jm cu bs',
- 'pa cr ni hn sv gt bz mx us ca',
- 'ki ws to tv fj vu nz au pg sb nr mh fm pw',
-].join(' ').split(' '));
-const order=new Map(WORLD_JOURNEY_COUNTRIES.map((code,i)=>[code,i]));
-export function fixedJourneyRoute(ids,start){
- const selected=[...new Set(ids)];
- const route=selected.sort((a,b)=>(order.get(a)??Infinity)-(order.get(b)??Infinity)||a.localeCompare(b));
- const offset=route.indexOf(start);
- return offset>0?[...route.slice(offset),...route.slice(0,offset)]:route;
+// Audited virtual geography circuits: one block per selected country/region.
+const plans=Object.freeze({
+ west:Object.freeze('jp kr kp cn tw ph tl id bn sg my th kh vn la mm bd bt np lk mv in pk af tj uz kg kz mn ru ee fi se no ie is gb fr mc ch li lu be nl dk de it va sm si hr ba me al mk bg ro md ua by lt lv pl sk at cz hu rs gr tr ge am az tm ir bh qa ae om ye dj so ke sc mu mg km mz sz ls bw zm cd cg ao na za zw mw tz bi rw ug ss sd et er sa kw iq sy jo lb cy il ps eg ly mt tn dz pt es ad ma eh mr ml bf ne cm gq st ga cf td ng bj tg gh ci gn sl lr gw gm sn cv br py uy ar cl bo pe ec co ve sr gy tt gd vc bb lc dm ag kn do ht cu bs jm pa cr ni sv gt hn bz mx us ca mh ki tv ws to fj vu nz au pw fm nr sb pg'.split(' ')),
+ east:Object.freeze('jp ca us mx gt sv hn bz ni cr pa jm bs cu ht do kn ag dm lc bb vc gd tt ve co ec pe bo cl ar uy py br gy sr cv sn gm gw lr sl gn ci gh tg bj ng cm gq st ga cd cg ao na zm mw zw bw za ls sz mz km mg mu sc tz bi rw ug ke so dj et er sd ss cf td ne bf ml mr eh ma dz tn ly eg gr mt va it sm mc ad pt es fr gb ie is no se dk nl be lu ch li de pl cz at sk hu rs mk al me hr si ba bg ro md ua by lt lv ee fi ru tr cy lb il ps jo sy ge az am iq kw bh qa sa ye ae om pk af ir tm tj uz kg kz mn bt np in mv lk bd mm th la kh my sg id tl bn vn cn kr kp tw ph pw fm nr mh ki tv ws to fj vu sb pg nz au'.split(' ')),
+ north:Object.freeze('jp ru ee fi se no dk de li ch ad pt es mc sm it va mt fr gb is ie nl be lu cz hu rs bg ro md ua by lt lv pl sk at si hr ba me al mk gr eg ly tn dz ma eh mr ml bf ne ng td ss sd er et dj so ke ug rw bi tz sc mu mg km mz sz ls za bw zw mw zm na ao cg cd cf cm gq ga st bj tg gh ci gn sl lr gw gm sn cv br py uy ar cl bo pe ec co ve sr gy tt gd vc bb lc dm ag kn do ht cu bs jm pa cr ni sv gt hn bz mx us ca mh ki tv ws to fj vu nz au pw fm nr sb pg tl id sg my th mm bd bt np in lk mv pk af ir bh qa ae om ye sa kw iq sy jo ps il lb cy tr ge am az tm tj uz kg kz mn vn kh la bn ph tw cn kp kr'.split(' ')),
+ south:Object.freeze('jp tw ph tl id sg my kh th mm la vn bn pw fm nr fj vu sb pg au nz to ws tv ki mh ca us mx gt sv hn bz ni cr pa jm bs cu ht do kn ag dm lc bb vc gd tt ve co ec pe bo cl ar uy py br gy sr cv mr sn gm gw lr sl gn ci tg gh ml bf ne ng bj cm gq st ga cd cg ao na za ls sz mz km zw bw zm mw mg mu sc so tz bi rw ug ke dj et er sd ss cf td eg ly tn dz ma eh pt es ad fr gb ie is no se dk nl be lu li ch mc sm si hr me al mk gr mt va it de pl cz at sk hu ba rs bg ro md ua by lt lv ee fi ru kz kg uz tj tm az am ge tr cy lb il ps jo sy iq kw ir af pk ye sa bh qa ae om in mv lk bd bt np mn cn kr kp'.split(' ')),
+});
+export const WORLD_JOURNEY_COUNTRIES=plans.west;
+export const JOURNEY_HEADINGS=Object.freeze([['auto','おまかせ','🧭','地理的に自然な基本ルート'],['east','東回り','➡️','太平洋・アメリカ方面へ'],['west','西回り','⬅️','大陸側・アジア方面へ'],['north','北方向','⬆️','北にある国・地域へ'],['south','南方向','⬇️','南にある国・地域へ']]);
+export function normalizeJourneyHeading(heading){return JOURNEY_HEADINGS.some(([id])=>id===heading)?heading:'auto';}
+function directionDelta(a,b){return [((b[0]-a[0]+540)%360)-180,b[1]-a[1]];}
+export function headingMatches(a,b,heading){if(heading==='auto')return true;if(!a||!b||!a.every(Number.isFinite)||!b.every(Number.isFinite))return false;const [x,y]=directionDelta(a,b);return (heading==='east'?x:heading==='west'?-x:heading==='north'?y:-y)>0.0001;}
+function rotated(plan,ids,start){const index=new Map(plan.map((k,i)=>[k,i]));const list=[...new Set(ids)].sort((a,b)=>(index.get(a)??Infinity)-(index.get(b)??Infinity)||a.localeCompare(b));const i=list.indexOf(start);return i>0?[...list.slice(i),...list.slice(0,i)]:list;}
+export function fixedJourneyRoute(ids,start,heading='auto',geo={}){
+ heading=normalizeJourneyHeading(heading);const initial=rotated(plans.west,ids,start);if(initial.length<2||heading==='auto')return initial;
+ const chosen=rotated(plans[heading],ids,initial[0]),from=geo[chosen[0]]?.center;
+ if(!from||headingMatches(from,geo[chosen[1]]?.center,heading))return chosen;
+ for(const plan of Object.values(plans)){const alt=rotated(plan,ids,initial[0]);if(headingMatches(from,geo[alt[1]]?.center,heading))return alt;}
+ const eligible=chosen.slice(1).filter(k=>headingMatches(from,geo[k]?.center,heading));if(!eligible.length)return chosen;
+ const distance=k=>{const [x,y]=directionDelta(from,geo[k].center);return Math.hypot(x*Math.cos(from[1]*Math.PI/180),y);};eligible.sort((a,b)=>distance(a)-distance(b)||chosen.indexOf(a)-chosen.indexOf(b));const next=eligible[0];return [chosen[0],next,...chosen.slice(1).filter(k=>k!==next)];
 }
