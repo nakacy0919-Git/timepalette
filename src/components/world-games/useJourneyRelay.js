@@ -16,11 +16,11 @@ async function request(op,session,extra={}){
 }
 export function useJourneyRoom({game,setGame,config,onGuestGame}){
  const [room,setRoom]=useState(null),[notice,setNotice]=useState(''),[roll,setRoll]=useState(null),[busy,setBusy]=useState(false);
- const session=useRef(null),epoch=useRef(0),roomRef=useRef(null),gameRef=useRef(game),configRef=useRef(config),guestRef=useRef(onGuestGame),rollRef=useRef(null),timer=useRef(null),pollTimer=useRef(null),seq=useRef(0),guestSeq=useRef(-1),seen=useRef(new Set()),pending=useRef(null),publishing=useRef(false),acting=useRef(false),afterPublish=useRef(null);
+ const session=useRef(null),epoch=useRef(0),roomRef=useRef(null),gameRef=useRef(game),configRef=useRef(config),guestRef=useRef(onGuestGame),rollRef=useRef(null),timer=useRef(null),pollTimer=useRef(null),seq=useRef(0),guestSeq=useRef(-1),seen=useRef(new Set()),pending=useRef(null),publishing=useRef(false),acting=useRef(false),afterPublish=useRef(null),submitted=useRef(null),lastAction=useRef(null);
  gameRef.current=game;configRef.current=config;guestRef.current=onGuestGame;
  const update=value=>{roomRef.current=value;setRoom(value);};
  const reset=()=>{
-  epoch.current++;clearTimeout(timer.current);clearTimeout(pollTimer.current);session.current=null;rollRef.current=null;pending.current=null;afterPublish.current=null;publishing.current=false;acting.current=false;seen.current.clear();guestSeq.current=-1;seq.current=0;
+  epoch.current++;clearTimeout(timer.current);clearTimeout(pollTimer.current);session.current=null;rollRef.current=null;pending.current=null;afterPublish.current=null;submitted.current=null;lastAction.current=null;publishing.current=false;acting.current=false;seen.current.clear();guestSeq.current=-1;seq.current=0;
   setRoll(null);update(null);setNotice('');setBusy(false);
  };
  const close=()=>{const s=session.current,r=roomRef.current;if(s)request(r?.role==='host'?'close':'leave',s).catch(()=>{});reset();};
@@ -31,10 +31,10 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
   update({role:data.role,code:data.code,status:data.status,people:data.people||[],teamCount:data.teamCount,hostPlays:data.hostPlays!==false,dynamic:!!data.dynamic,locked:!!data.locked,team:data.team});
   setNotice('');
   if(data.role==='guest'&&data.snapshot&&data.snapshot.seq>guestSeq.current){
-   const s=data.snapshot;guestSeq.current=s.seq;rollRef.current=s.roll;setRoll(s.roll);guestRef.current(restoreGame(s.game),s.config);
+   const s=data.snapshot;guestSeq.current=s.seq;const w=submitted.current;if(w&&(s.actionId===w.id||s.roll||s.game.round!==w.round||s.game.phase!==w.phase||s.game.turn!==w.turn)){submitted.current=null;setBusy(false);}rollRef.current=s.roll;setRoll(s.roll);guestRef.current(restoreGame(s.game),s.config);
   }
  };
- const snapshot=()=>({seq:++seq.current,game:publicGame(gameRef.current),config:configRef.current,roll:rollRef.current});
+ const snapshot=()=>({seq:++seq.current,game:publicGame(gameRef.current),config:configRef.current,roll:rollRef.current,actionId:lastAction.current});
  const flush=async()=>{
   if(publishing.current||!pending.current||!session.current)return;
   const id=epoch.current,s=session.current;publishing.current=true;
@@ -50,21 +50,21 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
  };
  const publish=()=>{if(roomRef.current?.role==='host'&&gameRef.current){pending.current=snapshot();void flush();}};
  useEffect(()=>{if(roomRef.current?.role==='host'&&game)publish();},[game]);
- const actHost=(action,team=null)=>{
+ const actHost=(action,team=null,id=null)=>{
   const g=gameRef.current;if(rollRef.current||!acceptsJourneyAction(g,action,team))return;
   if(action.type==='roll'){
    const travel=g.travelEconomy?action.travel:'standard',ticket=TRAVEL_MODES[travel];
    if(g.phase!=='select'||!Object.hasOwn(TRAVEL_MODES,travel)||!ticket||g.teams[g.turn].money<ticket.cost)return;
    const values=Array.from({length:journeyDiceCount(g)},()=>1+Math.floor(Math.random()*6)),next=rollJourney(g,values,Math.random,travel);
    if(next===g)return;
-   const plan={id:++seq.current,values,travel,round:g.round,startAt:Date.now()+2800,steps:next.moveSteps??values.reduce((a,b)=>a+b,0)+ticket.extra};
-   rollRef.current=plan;setRoll(plan);
+   const plan={id:++seq.current,values,travel,round:g.round,startAt:Date.now()+1200,steps:next.moveSteps??values.reduce((a,b)=>a+b,0)+ticket.extra};
+   lastAction.current=id;rollRef.current=plan;setRoll(plan);
    const steps=plan.steps;
-   afterPublish.current={id:plan.id,run:()=>{timer.current=setTimeout(()=>{rollRef.current=null;setRoll(null);gameRef.current=next;setGame(next);},Math.max(2800,plan.startAt-Date.now())+2440+1600+steps*(configRef.current.speed==='fast'?230:850)+600);}};
+   afterPublish.current={id:plan.id,run:()=>{timer.current=setTimeout(()=>{rollRef.current=null;setRoll(null);gameRef.current=next;setGame(next);},Math.max(0,plan.startAt-Date.now())+2440+1600+steps*(configRef.current.speed==='fast'?230:850)+600);}};
    publish();
    return;
   }
-  const next=applyJourneyAction(g,action,team);if(next!==g){gameRef.current=next;setGame(next);}
+  const next=applyJourneyAction(g,action,team);if(next!==g){lastAction.current=id;gameRef.current=next;setGame(next);publish();}else if(id){lastAction.current=id;publish();}
  };
  const poll=async id=>{
   if(id!==epoch.current||!session.current)return;
@@ -75,7 +75,7 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
    applyView(data);
    if(data.role==='host'){
     const ids=[];
-    for(const a of data.actions||[]){ids.push(a.id);if(!seen.current.has(a.id)){seen.current.add(a.id);actHost(a.action,a.team);}}
+    for(const a of data.actions||[]){ids.push(a.id);if(!seen.current.has(a.id)){seen.current.add(a.id);actHost(a.action,a.team,a.id);}}
     if(ids.length){await request('ack',s,{ids});for(const a of ids)seen.current.delete(a);}
     if(pending.current)void flush();
    }
@@ -84,7 +84,7 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
    if(e.status===404||e.status===403){fail(e.message);return;}
    setNotice('通信が不安定です。自動で再接続しています…');
   }
-  if(id===epoch.current)pollTimer.current=setTimeout(()=>poll(id),document.hidden?3500:1200);
+  if(id===epoch.current)pollTimer.current=setTimeout(()=>poll(id),document.hidden?3500:gameRef.current?850:1200);
  };
  const enter=async(role,code,teamCount,hostPlays=true,name='')=>{
   reset();const id=epoch.current,s={token:token(),...(code?{code}:{})};
@@ -122,12 +122,12 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
  const action=async(type,extra={})=>{
   const g=gameRef.current;if(!g||rollRef.current)return;
   const msg={type,round:g.round,phase:g.phase,...extra};
-  if(roomRef.current?.role==='host'){actHost(msg);return;}
-  if(roomRef.current?.role!=='guest'||roomRef.current.status!=='ready'||roomRef.current.team!==g.turn||acting.current||!session.current)return;
-  acting.current=true;setBusy(true);const e=epoch.current;
-  try{await request('action',session.current,{id:crypto.randomUUID(),action:msg});}
-  catch(err){if(e===epoch.current)setNotice(err.message);}
-  finally{if(e===epoch.current){acting.current=false;setBusy(false);}}
+  if(roomRef.current?.role==='host'){if(roomRef.current.hostPlays===true&&g.turn===0)actHost(msg,0);return;}
+  if(roomRef.current?.role!=='guest'||roomRef.current.status!=='ready'||roomRef.current.team!==g.turn||acting.current||submitted.current||!session.current)return;
+  const id=crypto.randomUUID(),s=session.current,e=epoch.current;submitted.current={id,round:g.round,phase:g.phase,turn:g.turn};acting.current=true;setBusy(true);
+  try{try{await request('action',s,{id,action:msg});}catch(err){if(err.status&&err.status<500)throw err;await request('action',s,{id,action:msg});}}
+  catch(err){if(e===epoch.current&&submitted.current?.id===id){submitted.current=null;setBusy(false);setNotice(err.message);}}
+  finally{if(e===epoch.current)acting.current=false;}
  };
- return {room,notice,roll,busy,openHost,join,approve,remove,lock,unlock,close,action,canControl:!room||(room.status==='ready'&&!busy&&(room.role==='host'||room.team===game?.turn))};
+ return {room,notice,roll,busy,openHost,join,approve,remove,lock,unlock,close,action,canControl:!room||(room.status==='ready'&&!busy&&!roll&&(room.role==='host'?room.hostPlays===true&&game?.turn===0:room.role==='guest'&&room.team===game?.turn))};
 }
