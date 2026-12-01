@@ -148,11 +148,11 @@ test('journey moves through domestic city stops before crossing country boundary
  assert.equal(g.dice,2);
 });
 
-test('world atlas covers all 197 profiles with extended Japan and three other named places and pages safely',()=>{
+test('world atlas covers all 197 profiles with extended Japan, Russia and China city corridors and pages safely',()=>{
  const route=getGeography197CountryCodes(),stops=buildJourneyStops(route);
- assert.equal(route.length,197);assert.equal(stops.length,601);assert.equal(new Set(stops.map(s=>s.id)).size,601);
+ assert.equal(route.length,197);assert.equal(stops.length,603);assert.equal(new Set(stops.map(s=>s.id)).size,603);
  assert.ok(stops.every(s=>s.named&&s.label&&s.labelEn));
- for(let i=0;i<stops.length;i++)for(const compact of [true,false]){const page=journeyPage({journeyStops:stops},i,compact);assert.ok(page.stops.includes(stops[i]));assert.ok(page.stops.length<= (compact?11:19));assert.ok(page.next);}
+ for(let i=0;i<stops.length;i++)for(const compact of [true,false]){const page=journeyPage({journeyStops:stops},i,compact);assert.ok(page.stops.includes(stops[i]));assert.ok(page.stops.length<= (compact?11:21));assert.ok(page.next);}
 });
 
 test('geographic city coordinates and multi-dice rolls stay consistent',()=>{
