@@ -32,6 +32,8 @@ export function buildJourneyRoute(ids,geo,start){
   const from=geo[current]?.center;
   current=rest.reduce((best,c)=>geographicDistance(from,geo[c]?.center)<geographicDistance(from,geo[best]?.center)?c:best,rest[0]);
  }
+ // Improve the closed itinerary while preserving its start and one visit per country.
+ for(let pass=0;pass<8;pass++){let changed=false;for(let i=1;i<route.length-1;i++)for(let j=i+1;j<route.length;j++){const a=geo[route[i-1]]?.center,b=geo[route[i]]?.center,c=geo[route[j]]?.center,d=geo[route[(j+1)%route.length]]?.center;const old=geographicDistance(a,b)+geographicDistance(c,d),next=geographicDistance(a,c)+geographicDistance(b,d);if(next+1e-6<old){route.splice(i,j-i+1,...route.slice(i,j+1).reverse());changed=true;}}if(!changed)break;}
  return route;
 }
 export function territoryChoices(game){
