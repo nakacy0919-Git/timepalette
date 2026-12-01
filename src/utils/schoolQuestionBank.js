@@ -2,7 +2,7 @@ import {validQuestion} from './worldGameEngine.js';
 import {hasEnglishQuestion} from './worldGameLanguage.js';
 export const SCHOOL_LEVELS=[['all','すべての学年','🌍'],['elementary','小学生','🎒'],['middle','中学生','📘'],['high','高校生','🎓']];
 const grades=new Set(SCHOOL_LEVELS.slice(1).map(x=>x[0]));
-const hasKanji=/[一-龯々〆]/u;
+const hasKanji=/[\p{Script=Han}々〆]/u;
 export function rubySegments(text,readings){
  const s=String(text??''),keys=Object.keys(readings||{}).filter(k=>k&&readings[k]).sort((a,b)=>b.length-a.length);
  const parts=[];let i=0,plain='';
@@ -11,7 +11,7 @@ export function rubySegments(text,readings){
 }
 export function hasCompleteReadings(q){return [q.prompt,...q.choices,q.explanation].every(s=>rubySegments(s,q.readings).every(v=>v.reading||!hasKanji.test(v.text)));}
 export function provisionalGrade(q,index){
- if(grades.has(q.gradeBand))return q;
+ if(grades.has(q.gradeBand))return q.gradeBand==='elementary'&&!hasCompleteReadings(q)?{...q,gradeBand:'middle',gradeReview:'provisional'}:q;
  const tag=index?.[q.id];
  if(tag&&grades.has(tag.gradeBand)){
   const next={...q,...tag,gradeReview:'provisional'};

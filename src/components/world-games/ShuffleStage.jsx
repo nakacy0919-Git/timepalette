@@ -31,7 +31,7 @@ export default function ShuffleStage({game,setGame,teacher,timer,voiceMode,setVo
  useEffect(()=>{if(review)playUiSound(game.last?.correct?'correct':'wrong');},[review]);
  const selected=review?game.answers[game.turn]:choice;
  const media=review?reviewMedia:questionMedia;
- return <section className={'wst-stage'+(review?' wst-review':'')+(voiceMode?' wst-voice':'')+(media?' wst-has-media':'')} aria-label={tr('大型クイズ画面','Quiz stage')} lang={english?'en':'ja'}>
+ return <section className={'wst-stage'+(review?' wst-review':'')+(voiceMode?' wst-voice':'')+(media?' wst-has-media':'')+(!english&&q.gradeBand==='elementary'?' wg-furigana-question':'')} aria-label={tr('大型クイズ画面','Quiz stage')} lang={english?'en':'ja'}>
  <header className="wst-head"><button className="wst-utility" onClick={onExit}>‹ {tr('終了','Exit')}</button><div className="wst-brand"><span>TIMEPALETTE PRESENTS</span><strong>WORLD <i>SHUFFLE</i></strong></div><div className="wst-utilities">{!review&&<button className="wst-utility" aria-pressed={voiceMode} onClick={toggleVoice}>🎙 {voiceMode?'VOICE ON':'VOICE OFF'}</button>}<button className="wst-utility" onClick={onFullscreen}>{full?tr('全画面解除','Exit fullscreen'):'⛶ '+tr('全画面','Fullscreen')}</button></div></header>
  <div className="wst-progress" role="progressbar" aria-valuemin={0} aria-valuemax={game.limit} aria-valuenow={game.round+1} aria-label={tr('進捗','Progress')}><i style={{width:100*(game.round+1)/game.limit+'%'}}/></div>
  <div className="wst-body" ref={fitRef}>
