@@ -58,10 +58,9 @@ export default function useJourneyMusic(stop){
  },[region,play]);
  const toggle=useCallback(()=>{
   const audio=audioRef.current;if(!audio)return;
-  if(enabledRef.current&&blocked){void play();return;}
   const next=!enabledRef.current;enabledRef.current=next;setEnabled(next);
   try{localStorage.setItem(STORAGE,String(next));}catch{}
   if(next)void play();else{generation.current++;audio.pause();setBlocked(false);}
- },[blocked,play]);
+ },[play]);
  return {enabled,blocked,toggle,label:labels[fallback?'theme':region]};
 }

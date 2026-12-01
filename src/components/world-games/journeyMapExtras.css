@@ -19,3 +19,6 @@
 .wj-vehicle-select button small{font-size:10px;line-height:1.2;white-space:normal}
 .wj-vehicle-select p{margin:8px 0;font-size:11px;color:#37678b}
 @media(max-width:600px){.wj-map-corner{right:5px;top:46px;padding:3px;gap:4px}.wj-map-corner button{min-width:34px;min-height:34px;font-size:18px}.wj-vehicle-select button span{font-size:26px}.wj-vehicle-select button small{font-size:9px}.wj-map-corner{z-index:11}}
+
+/* One-tap BGM toggle in the existing right-side map toolbar. */
+.wj-map-corner .wj-map-bgm{min-width:44px;min-height:52px;gap:1px;padding:3px;line-height:1;box-sizing:border-box;touch-action:manipulation}.wj-map-bgm span{font-size:10px;font-weight:900;letter-spacing:.02em}.wj-map-bgm small{font-size:9px;font-weight:900}.wj-map-corner .wj-map-bgm[aria-pressed=false]{background:#e7edf2;color:#40576a;border-color:#a7b8c5;box-shadow:0 2px 0 #9baeba}.wj-map-bgm:focus-visible{outline:3px solid #f7b52d;outline-offset:2px}@media(max-width:700px){.wj-map-corner .wj-map-bgm{min-width:42px;min-height:48px}}
