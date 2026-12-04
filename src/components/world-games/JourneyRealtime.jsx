@@ -21,7 +21,7 @@ export default function JourneyRealtime({game,session,onExit,onFullscreen,countr
  const goal=game.journeyStops[game.goalIndex],rank=realtimeRank(game),done=game.phase==='finished',review=['review','rescueReview'].includes(lane?.phase);
  return <main className="wjrt-shell">
  <header className="wjrt-header"><div><small>TIMEPALETTE · LIVE RACE</small><h1>WORLD JOURNEY</h1><span>リアルタイム対戦 · {session.room?.code}</span></div><div className="wjrt-clock"><small>残り時間</small><b>{clock(game.endsAt-now)}</b></div><div className="wjrt-tools"><button onClick={onFullscreen}>⛶ 全画面</button><button onClick={onExit}>終了</button></div></header>
- {session.notice&&<p role="status">{session.notice}</p>}
+ {session.notice&&<p role="status">{session.notice}</p>}{session.room?.status==='error'&&<button onClick={onExit}>接続が切れました · 設定に戻る</button>}
  <div className="wjrt-layout">
  <section className="wjrt-map"><div className="wjrt-destination"><span>🏁 DESTINATION</span><strong>{goal&&countryFlag(goal.country)} {goal?.label}</strong><small>ぴったりの出目で到着！</small></div>
  <ComposableMap projection="geoEqualEarth" width={800} height={400} projectionConfig={{scale:145}}><Geographies geography={world}>{({geographies})=>geographies.map(geo=><Geography key={geo.rsmKey} geography={geo} fill="#B7D8D0" stroke="#F8FBFC" strokeWidth={.6}/>)}</Geographies>
