@@ -1,5 +1,6 @@
 import {useEffect,useRef,useState} from 'react';
 import {rollJourney} from '../../utils/worldGameEngine.js';
+import {realtimeAction,expireRealtime} from '../../utils/journeyRealtime.js';
 import {journeyDiceCount} from '../../utils/journeyRace.js';
 import {TRAVEL_MODES} from '../../utils/worldGameStrategy.js';
 import {publicGame,restoreGame,acceptsJourneyAction,applyJourneyAction} from '../../utils/journeyRoomProtocol.js';
@@ -31,7 +32,7 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
   update({role:data.role,code:data.code,status:data.status,people:data.people||[],teamCount:data.teamCount,hostPlays:data.hostPlays!==false,dynamic:!!data.dynamic,locked:!!data.locked,team:data.team});
   setNotice('');
   if(data.role==='guest'&&data.snapshot&&data.snapshot.seq>guestSeq.current){
-   const s=data.snapshot;guestSeq.current=s.seq;const w=submitted.current;if(w&&(s.actionId===w.id||s.roll||s.game.round!==w.round||s.game.phase!==w.phase||s.game.turn!==w.turn)){submitted.current=null;setBusy(false);}rollRef.current=s.roll;setRoll(s.roll);guestRef.current(restoreGame(s.game),s.config);
+   const s=data.snapshot;guestSeq.current=s.seq;const w=submitted.current;if(w&&(s.game.realtime?(s.game.phase==='finished'||s.game.lanes?.[data.team]?.lastActionId===w.id||s.game.lanes?.[data.team]?.round!==w.round||s.game.lanes?.[data.team]?.phase!==w.phase):(s.actionId===w.id||s.roll||s.game.round!==w.round||s.game.phase!==w.phase||s.game.turn!==w.turn))){submitted.current=null;setBusy(false);}rollRef.current=s.roll;setRoll(s.roll);guestRef.current(restoreGame(s.game),s.config);
   }
  };
  const snapshot=()=>({seq:++seq.current,game:publicGame(gameRef.current),config:configRef.current,roll:rollRef.current,actionId:lastAction.current});
@@ -50,8 +51,10 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
  };
  const publish=()=>{if(roomRef.current?.role==='host'&&gameRef.current){pending.current=snapshot();void flush();}};
  useEffect(()=>{if(roomRef.current?.role==='host'&&game)publish();},[game]);
- const actHost=(action,team=null,id=null)=>{
-  const g=gameRef.current;if(rollRef.current||!acceptsJourneyAction(g,action,team))return;
+ const actHost=(action,team=null,id=null,receivedAt=Date.now())=>{
+  const g=gameRef.current;
+  if(g?.realtime){const next=realtimeAction(g,action,team,Math.random,receivedAt,id);if(next!==g){gameRef.current=next;setGame(next);publish();}else if(id&&g.lanes[team]&&g.phase!=='finished'){const lanes=g.lanes.map((l,i)=>i===team?{...l,lastActionId:id}:l);const acknowledged={...g,lanes};gameRef.current=acknowledged;setGame(acknowledged);publish();}return;}
+  if(rollRef.current||!acceptsJourneyAction(g,action,team))return;
   if(action.type==='roll'){
    const travel=g.travelEconomy?action.travel:'standard',ticket=TRAVEL_MODES[travel];
    if(g.phase!=='select'||!Object.hasOwn(TRAVEL_MODES,travel)||!ticket||g.teams[g.turn].money<ticket.cost)return;
@@ -75,7 +78,7 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
    applyView(data);
    if(data.role==='host'){
     const ids=[];
-    for(const a of data.actions||[]){ids.push(a.id);if(!seen.current.has(a.id)){seen.current.add(a.id);actHost(a.action,a.team,a.id);}}
+    for(const a of data.actions||[]){ids.push(a.id);if(!seen.current.has(a.id)){seen.current.add(a.id);actHost(a.action,a.team,a.id,a.receivedAt);}}
     if(ids.length){await request('ack',s,{ids});for(const a of ids)seen.current.delete(a);}
     if(pending.current)void flush();
    }
@@ -121,13 +124,16 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
  const unlock=async()=>{if(session.current){try{applyView(await request('unlock',session.current));}catch(err){setNotice(err.message);}}};
  const action=async(type,extra={})=>{
   const g=gameRef.current;if(!g||rollRef.current)return;
-  const msg={type,round:g.round,phase:g.phase,...extra};
+  const lane=g.realtime?g.lanes?.[roomRef.current?.team]:null;
+  if(g.realtime&&(!lane||g.phase==='finished'||lane.phase==='finished'))return;
+  const msg={type,round:lane?.round??g.round,phase:lane?.phase??g.phase,...extra};
   if(roomRef.current?.role==='host'){if(roomRef.current.hostPlays===true&&g.turn===0)actHost(msg,0);return;}
-  if(roomRef.current?.role!=='guest'||roomRef.current.status!=='ready'||roomRef.current.team!==g.turn||acting.current||submitted.current||!session.current)return;
-  const id=crypto.randomUUID(),s=session.current,e=epoch.current;submitted.current={id,round:g.round,phase:g.phase,turn:g.turn};acting.current=true;setBusy(true);
+  if(roomRef.current?.role!=='guest'||roomRef.current.status!=='ready'||(!g.realtime&&roomRef.current.team!==g.turn)||acting.current||submitted.current||!session.current)return;
+  const id=crypto.randomUUID(),s=session.current,e=epoch.current;submitted.current={id,round:msg.round,phase:msg.phase,turn:g.turn};acting.current=true;setBusy(true);
   try{try{await request('action',s,{id,action:msg});}catch(err){if(err.status&&err.status<500)throw err;await request('action',s,{id,action:msg});}}
   catch(err){if(e===epoch.current&&submitted.current?.id===id){submitted.current=null;setBusy(false);setNotice(err.message);}}
   finally{if(e===epoch.current)acting.current=false;}
  };
+ useEffect(()=>{if(!game?.realtime||game.phase==='finished'||room?.role!=='host')return;const check=()=>{const g=gameRef.current,next=expireRealtime(g);if(next!==g){gameRef.current=next;setGame(next);publish();}};const tick=setInterval(check,500);check();return()=>clearInterval(tick);},[game?.realtime,game?.phase,room?.role]);
  return {room,notice,roll,busy,openHost,join,approve,remove,lock,unlock,close,action,canControl:!room||(room.status==='ready'&&!busy&&!roll&&(room.role==='host'?room.hostPlays===true&&game?.turn===0:room.role==='guest'&&room.team===game?.turn))};
 }
