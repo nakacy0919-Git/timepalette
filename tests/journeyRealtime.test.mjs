@@ -9,8 +9,8 @@ test('independent rolls, stale and unauthorized actions, fast answer',()=>{
  let g=setup();const initial=g;
  g=act(g,0,'roll',{travel:'standard'});assert.equal(g.lanes[0].phase,'question');assert.equal(g.lanes[1].phase,'select');assert.equal(g.teams[0].position,1);assert.equal(g.teams[1].position,0);
  g=act(g,1,'roll',{travel:'standard'});assert.equal(g.lanes[1].phase,'question');assert.equal(g.lanes[0].phase,'question');
- assert.equal(realtimeAction(g,{type:'roll',phase:'select',round:0,travel:'standard'},0),g);
- assert.equal(realtimeAction(g,{type:'roll',phase:'select',round:0,travel:'standard'},9),g);
+ assert.equal(realtimeAction(g,{type:'roll',phase:'select',round:0,travel:'standard'},0,()=>.1,2500),g);
+ assert.equal(realtimeAction(g,{type:'roll',phase:'select',round:0,travel:'standard'},9,()=>.1,2500),g);
  g=act(g,0,'answer',{index:g.lanes[0].question.correctIndex},()=>.9,5000);
  assert.equal(g.teams[0].extraDice,1);assert.equal(g.lanes[0].last.fast,true);assert.equal(g.lanes[1].phase,'question');assert.equal(initial.teams[0].position,0);
  g=act(g,0,'next',{},()=>.9,6000);assert.equal(g.lanes[0].phase,'select');assert.equal(g.lanes[0].round,1);assert.equal(g.lanes[1].round,0);
