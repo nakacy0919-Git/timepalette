@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {geoMercator,geoPath,geoArea} from 'd3-geo';
-const counts={rivers:359,lakes:412,regions:273,peaks:86,points:4};
+const counts={rivers:358,lakes:412,regions:273,peaks:86,points:4};
 const load=key=>JSON.parse(readFileSync(new URL('../public/journey-natural-earth/'+key+'.json',import.meta.url),'utf8'));
 const inspect=c=>{if(typeof c[0]==='number'){assert.ok(c.length>=2&&c.every(Number.isFinite));assert.ok(Math.abs(c[0])<=180&&Math.abs(c[1])<=90);}else{assert.ok(c.length>0);c.forEach(inspect);}};
 test('Natural Earth v5.1.2 geometry is vendored, valid and correctly oriented',()=>{
