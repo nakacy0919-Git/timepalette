@@ -49,6 +49,21 @@ function loadDiscovery(){
  if(!discoveryCache) discoveryCache=fetch(import.meta.env.BASE_URL+'journey-discovery/entries.json').then(r=>{if(!r.ok)throw Error('discovery');return r.json();}).then(d=>{if(d.schemaVersion!==1||!Array.isArray(d.entries))throw Error('schema');return d.entries;}).catch(e=>{discoveryCache=null;throw e;});
  return discoveryCache;
 }
+function DiscoveryVideo({video,english}){
+ const [opened,setOpened]=useState(false);
+ if(!/^[\w-]{11}$/.test(video.id))return null;
+ const start=Number.isSafeInteger(video.startSeconds)&&video.startSeconds>0?video.startSeconds:0;
+ const watch='https://www.youtube.com/watch?v='+video.id+(start?'&t='+start+'s':'');
+ const canEmbed=video.reviewStatus==='approved'&&video.embeddingConfirmed===true;
+ const embed='https://www.youtube-nocookie.com/embed/'+video.id+(start?'?start='+start:'');
+ return <div className="wj-discovery-video-card">
+  <p>{video.title}</p>
+  {video.channel&&<small>{video.channel}</small>}
+  {canEmbed&&(opened?<><iframe title={video.title} src={embed} loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowFullScreen style={{width:'100%',minHeight:200,aspectRatio:'16 / 9',border:0}}/><button type="button" onClick={()=>setOpened(false)}>{english?'Close player':'プレーヤーを閉じる'}</button></>:<button type="button" onClick={()=>setOpened(true)}>{english?'Load YouTube player':'YouTubeプレーヤーを表示'}</button>)}
+  <a className="wj-discovery-video" href={watch} target="_blank" rel="noopener noreferrer">{english?'Watch on YouTube ↗':'YouTubeで視聴 ↗'}</a>
+  {canEmbed&&<small>{english?'YouTube loads only when you open the player. Playback is controlled by YouTube.':'プレーヤーを開くとYouTubeに接続します。再生はYouTubeの仕様に従います。'}</small>}
+ </div>;
+}
 function DiscoveryMedia({spot}){
  const [entries,setEntries]=useState(null),[failed,setFailed]=useState(false),[retry,setRetry]=useState(0),[english,setEnglish]=useState(false),[featureIndex,setFeatureIndex]=useState(null);
  useEffect(()=>{let active=true;loadDiscoveryIndex().then(d=>{if(active)setFeatureIndex(d);}).catch(()=>{});return()=>{active=false;};},[]);
@@ -70,7 +85,7 @@ function DiscoveryMedia({spot}){
  {(entry.pendingMedia?.photos?.length>0||entry.pendingMedia?.videos?.length>0)&&<small>{english?'Additional media candidates are under review.':'追加の写真・動画候補を確認中です。'}</small>}
  {!!entry.sources?.length&&<div>{entry.sources.map(s=><a key={s.url} href={s.url} target="_blank" rel="noopener noreferrer">{s.label} ↗</a>)}</div>}
  {!!entry.photos?.length&&<><h3>{english?'Photo Gallery':'写真で見る'}</h3><div className="wj-discovery-gallery">{entry.photos.map(p=>{const file=encodeURIComponent(p.file.replaceAll(' ','_'));const source=p.sourceUrl||'https://commons.wikimedia.org/wiki/File:'+file;const caption=english?(p.captionEn||p.caption):p.caption;return <figure key={p.file}><a href={source} target="_blank" rel="noopener noreferrer"><img src={'https://commons.wikimedia.org/wiki/Special:FilePath/'+file+'?width=800'} alt={caption} loading="lazy" referrerPolicy="no-referrer" onError={e=>{e.currentTarget.hidden=true;}}/></a><figcaption lang={english&&p.captionEn?'en':'ja'}>{caption}<small>{p.author} · {p.changes?(english?'Resized only · ':'サイズ調整のみ · '):''}<a href={p.licenseUrl} target="_blank" rel="noopener noreferrer">{p.license}</a> · <a href={source} target="_blank" rel="noopener noreferrer">{english?'Source / photograph':'出典・写真を見る'}</a></small></figcaption></figure>;})}</div></>}
- {!!entry.videos?.length&&<><h3>{english?'Virtual Travel':'映像で旅する'}</h3>{entry.videos.map(v=><a className="wj-discovery-video" key={v.id} href={'https://www.youtube.com/watch?v='+encodeURIComponent(v.id)} target="_blank" rel="noopener noreferrer">▶ {v.title} ↗</a>)}</>}
+ {!!entry.videos?.length&&<><h3>{english?'Virtual Travel':'映像で旅する'}</h3>{entry.videos.map(v=><DiscoveryVideo key={v.id} video={v} english={english}/>)}</>}
  </>}
  <div className="wj-discovery-links"><a href={'https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search='+commons} target="_blank" rel="noopener noreferrer">{english?'Find photos on Wikimedia Commons ↗':'Wikimedia Commonsで写真を探す ↗'}</a><a href={'https://www.youtube.com/results?search_query='+search} target="_blank" rel="noopener noreferrer">{english?'Find travel videos on YouTube ↗':'YouTubeで現地Vlogを探す ↗'}</a></div>
  {hasCoords&&<div className="wj-discovery-links"><a href={'https://www.openstreetmap.org/?mlat='+encodeURIComponent(coords[1].toFixed(5))+'&mlon='+encodeURIComponent(coords[0].toFixed(5))+'#map=8/'+coords[1].toFixed(5)+'/'+coords[0].toFixed(5)} target="_blank" rel="noopener noreferrer">{english?'Explore the mapped location ↗':'地図上の代表位置を詳しく見る ↗'}</a></div>}
