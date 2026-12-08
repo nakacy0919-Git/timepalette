@@ -32,12 +32,14 @@ async function query(q){
 // Stable offsets across import batches: filter after slicing the original index.
 const queue=entries.slice(offset,offset+limit).filter(e=>!known.get(e.kind+':'+e.name)?.photos?.length);
 const results=[];
+await mkdir(new URL('research/journey-discovery/',root),{recursive:true});
+const out='research/journey-discovery/commons-'+offset+'-'+limit+'.json';
+const save=async()=>writeFile(new URL(out,root),JSON.stringify({schemaVersion:1,reviewStatus:'unreviewed',results},null,2)+'\n');
 for(const e of queue){
  const q=known.get(e.kind+':'+e.name)?.searchQuery||e.searchQuery;
  try{results.push({kind:e.kind,name:e.name,query:q,candidates:await query(q)});}catch(e2){results.push({kind:e.kind,name:e.name,query:q,error:String(e2),candidates:[]});}
+ await save();
  await wait(1000);
 }
-await mkdir(new URL('research/journey-discovery/',root),{recursive:true});
-const out='research/journey-discovery/commons-'+offset+'-'+limit+'.json';
-await writeFile(new URL(out,root),JSON.stringify({schemaVersion:1,reviewStatus:'unreviewed',results},null,2)+'\n');
+await save();
 console.log(out,results.length,'features;',results.reduce((n,e)=>n+e.candidates.length,0),'candidates');
