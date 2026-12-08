@@ -16,3 +16,24 @@ test('Discovery entries match existing Natural Earth names and kinds',()=>{
   for(const v of e.videos){assert.match(v.id,/^[\w-]{11}$/);assert.ok(v.title);}
  }
 });
+
+test('Discovery index and catalog cover every named feature exactly once',()=>{
+ const index=read('journey-discovery/feature-index.json');
+ const catalog=read('journey-discovery/entries.json');
+ const key=e=>e.kind+':'+e.name;
+ const expected=new Set(['rivers','lakes','regions','peaks','points'].flatMap(layer=>read('journey-natural-earth/'+layer+'.json').features).map(f=>f.properties).filter(p=>typeof p.en==='string'&&p.en.trim()&&p.kind).map(p=>p.kind+':'+p.en));
+ assert.equal(index.schemaVersion,1);
+ assert.equal(index.entries.length,993);
+ assert.equal(new Set(index.entries.map(key)).size,index.entries.length);
+ assert.deepEqual(new Set(index.entries.map(key)),expected);
+ assert.equal(catalog.entries.length,index.entries.length);
+ assert.deepEqual(new Set(catalog.entries.map(key)),expected);
+ for(const e of catalog.entries){
+  assert.ok(['draft','map_only'].includes(e.reviewStatus),key(e));
+  assert.ok(e.searchQuery?.trim(),key(e));
+  assert.ok(Array.isArray(e.photos)&&Array.isArray(e.videos),key(e));
+  assert.equal(new Set(e.photos.map(p=>p.file)).size,e.photos.length,key(e));
+  assert.equal(new Set(e.videos.map(v=>v.id)).size,e.videos.length,key(e));
+  if(e.reviewStatus==='map_only')assert.match(e.summaryEn,/await verification/);
+ }
+});
