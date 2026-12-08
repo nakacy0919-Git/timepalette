@@ -40,15 +40,21 @@ export function NaturalEarthDetails({spot,onClose}){
 
 // Discovery content is separate from map geometry and loaded only when a feature is opened.
 let discoveryCache;
+let discoveryIndexCache;
+function loadDiscoveryIndex(){
+ if(!discoveryIndexCache) discoveryIndexCache=fetch(import.meta.env.BASE_URL+'journey-discovery/feature-index.json').then(r=>{if(!r.ok)throw Error('index');return r.json();}).then(d=>{if(d.schemaVersion!==1||!Array.isArray(d.entries))throw Error('index schema');return new Map(d.entries.map(e=>[e.kind+':'+e.name,e]));}).catch(e=>{discoveryIndexCache=null;throw e;});
+ return discoveryIndexCache;
+}
 function loadDiscovery(){
  if(!discoveryCache) discoveryCache=fetch(import.meta.env.BASE_URL+'journey-discovery/entries.json').then(r=>{if(!r.ok)throw Error('discovery');return r.json();}).then(d=>{if(d.schemaVersion!==1||!Array.isArray(d.entries))throw Error('schema');return d.entries;}).catch(e=>{discoveryCache=null;throw e;});
  return discoveryCache;
 }
 function DiscoveryMedia({spot}){
- const [entries,setEntries]=useState(null),[failed,setFailed]=useState(false),[retry,setRetry]=useState(0),[english,setEnglish]=useState(false);
+ const [entries,setEntries]=useState(null),[failed,setFailed]=useState(false),[retry,setRetry]=useState(0),[english,setEnglish]=useState(false),[featureIndex,setFeatureIndex]=useState(null);
+ useEffect(()=>{let active=true;loadDiscoveryIndex().then(d=>{if(active)setFeatureIndex(d);}).catch(()=>{});return()=>{active=false;};},[]);
  useEffect(()=>{let active=true;loadDiscovery().then(d=>{if(active){setEntries(d);setFailed(false);}}).catch(()=>{if(active)setFailed(true);});return()=>{active=false;};},[retry]);
  const entry=entries?.find(x=>x.kind===spot.kind&&x.name===spot.en);
- const query=entry?.searchQuery?.trim()||[spot.en||spot.name,spot.kind==='River'?'river':/Lake|Reservoir/.test(spot.kind)?'lake':spot.kind==='mountain'?'mountain':spot.kind==='waterfall'?'waterfall':''].filter(Boolean).join(' ');
+ const query=entry?.searchQuery?.trim()||featureIndex?.get(spot.kind+':'+spot.en)?.searchQuery||[spot.en||spot.name,spot.kind==='River'?'river':/Lake|Reservoir/.test(spot.kind)?'lake':spot.kind==='mountain'?'mountain':spot.kind==='waterfall'?'waterfall':''].filter(Boolean).join(' ');
  const search=encodeURIComponent(query+' travel vlog');
  const commons=encodeURIComponent(query);
  return <section className="wj-discovery-media" aria-label="世界の自然を探究">
@@ -59,7 +65,7 @@ function DiscoveryMedia({spot}){
  {!entry.photos?.length&&<p>確認済みの写真は準備中です。</p>}
  {!entry.videos?.length&&<p>確認済みの動画は準備中です。</p>}
  {!!entry.sources?.length&&<div>{entry.sources.map(s=><a key={s.url} href={s.url} target="_blank" rel="noopener noreferrer">{s.label} ↗</a>)}</div>}
- {!!entry.photos?.length&&<><h3>写真で見る / Photo Gallery</h3><div className="wj-discovery-gallery">{entry.photos.map(p=>{const file=encodeURIComponent(p.file.replaceAll(' ','_'));const source='https://commons.wikimedia.org/wiki/File:'+file;return <figure key={p.file}><a href={source} target="_blank" rel="noopener noreferrer"><img src={'https://commons.wikimedia.org/wiki/Special:FilePath/'+file+'?width=800'} alt={p.caption} loading="lazy" referrerPolicy="no-referrer" onError={e=>{e.currentTarget.hidden=true;}}/></a><figcaption>{p.caption}<small>{p.author} · <a href={p.licenseUrl} target="_blank" rel="noopener noreferrer">{p.license}</a> · <a href={source} target="_blank" rel="noopener noreferrer">出典・写真を見る</a></small></figcaption></figure>;})}</div></>}
+ {!!entry.photos?.length&&<><h3>写真で見る / Photo Gallery</h3><div className="wj-discovery-gallery">{entry.photos.map(p=>{const file=encodeURIComponent(p.file.replaceAll(' ','_'));const source='https://commons.wikimedia.org/wiki/File:'+file;return <figure key={p.file}><a href={source} target="_blank" rel="noopener noreferrer"><img src={'https://commons.wikimedia.org/wiki/Special:FilePath/'+file+'?width=800'} alt={p.caption} loading="lazy" referrerPolicy="no-referrer" onError={e=>{e.currentTarget.hidden=true;}}/></a><figcaption>{p.caption}<small>{p.author} · {p.changes?'サイズ調整のみ · ':''}<a href={p.licenseUrl} target="_blank" rel="noopener noreferrer">{p.license}</a> · <a href={source} target="_blank" rel="noopener noreferrer">出典・写真を見る</a></small></figcaption></figure>;})}</div></>}
  {!!entry.videos?.length&&<><h3>映像で旅する / Virtual Travel</h3>{entry.videos.map(v=><a className="wj-discovery-video" key={v.id} href={'https://www.youtube.com/watch?v='+encodeURIComponent(v.id)} target="_blank" rel="noopener noreferrer">▶ {v.title} ↗</a>)}</>}
  </>}
  <div className="wj-discovery-links"><a href={'https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search='+commons} target="_blank" rel="noopener noreferrer">Wikimedia Commonsで写真を探す ↗</a><a href={'https://www.youtube.com/results?search_query='+search} target="_blank" rel="noopener noreferrer">YouTubeで現地Vlogを探す ↗</a></div>
