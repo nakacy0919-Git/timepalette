@@ -1,0 +1,32 @@
+name: Journey photo exact metadata review
+on:
+  workflow_dispatch:
+  push:
+    branches: [feat/geography-discovery-media-20261208]
+    paths:
+      - '.github/workflows/journey-photo-exact-review.yml'
+permissions:
+  contents: read
+concurrency:
+  group: journey-photo-exact-review
+  cancel-in-progress: false
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      COMMONS_USER_AGENT: 'TimePaletteMediaResearch/1.0 (https://github.com/nakacy0919-Git/timepalette)'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check exact file metadata
+        run: node scripts/check-journey-photo-candidates.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: journey-photo-exact-review
+          path: research/journey-discovery/photo-exact-review.json
+          if-no-files-found: error
+          retention-days: 7
