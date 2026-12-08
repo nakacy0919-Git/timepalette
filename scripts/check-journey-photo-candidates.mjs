@@ -25,8 +25,8 @@ for(let offset=0;offset<titles.length;offset+=20){
    const title='File:'+row.file,p=pages.get(aliases.get(title)??title),i=p?.imageinfo?.[0],m=i?.extmetadata??{},get=k=>clean(m[k]?.value);
    const license=get('LicenseShortName'),licenseUrl=get('LicenseUrl').replace(/^http:/,'https:').replace(/\/?$/,'/'),author=get('Artist');
    const restrictions=get('Restrictions'),description=get('ImageDescription');
-   const cc0=license.toUpperCase()==='CC0 1.0'&&licenseUrl==='https://creativecommons.org/publicdomain/zero/1.0/';
-   const eligible=Boolean(i&&cc0&&author&&!restrictions&&/^image\/(jpeg|png|webp)$/.test(i.mime)&&i.descriptionurl?.startsWith('https://commons.wikimedia.org/wiki/File:'));
+   const cc0=/^CC0(?: 1\.0)?$/i.test(license)&&/^https:\/\/creativecommons\.org\/publicdomain\/zero\/1\.0(?:\/deed(?:\.[a-zA-Z_-]+)?|\/legalcode(?:\.[a-zA-Z_-]+)?)?\/?$/.test(licenseUrl);
+   const eligible=Boolean(i&&cc0&&author&&(!restrictions||/^(?:false|none|no)$/i.test(restrictions))&&/^image\/(jpeg|png|webp)$/.test(i.mime)&&i.descriptionurl?.startsWith('https://commons.wikimedia.org/wiki/File:'));
    const candidate={...row,reviewStatus:eligible?'api_cc0_metadata_match':'needs_review',license,licenseUrl,author,description,restrictions,sourceUrl:i?.descriptionurl,sourceRevision:p?.revisions?.[0]?.revid,locationConfirmed:false,rightsConfirmed:false};
    results.push(candidate);
   }
