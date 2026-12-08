@@ -17,7 +17,8 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Everestpanoram.jpg",
           "reviewStatus": "source_metadata_verified",
           "verifiedOn": "2026-12-09",
-          "changes": "Uncropped; resized for display"
+          "changes": "Uncropped; resized for display",
+          "sourceReviewMethod": "file_page_summary_and_license"
         }
       ],
       "videos": [
@@ -97,12 +98,32 @@
             "reviewStatus": "search_result_only",
             "retrievedOn": "2026-12-09",
             "reviewNote": "File-specific CC0 label in search excerpt; verify full source, creator and depicted subject before use."
+          },
+          {
+            "file": "النيل، الخرطوم ،السودان.jpg",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%86%D9%8A%D9%84%D8%8C_%D8%A7%D9%84%D8%AE%D8%B1%D8%B7%D9%88%D9%85_%D8%8C%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86.jpg",
+            "licenseHint": "CC0 1.0",
+            "authorHint": "سندس ادريس",
+            "reviewStatus": "search_result_only",
+            "retrievedOn": "2026-12-09"
           }
         ],
         "videos": [
           {
             "id": "f0WDuUeEklY",
             "title": "ナイル川の帆船で過ごす旅 — Kritika Goel"
+          },
+          {
+            "id": "5FJN0AvNlbw",
+            "title": "Aswan Egypt Travel Vlog- Nubian Village, Felucca on the Nile River, Elephantine Island, Aswan Museum",
+            "channel": "Natalie's Passport",
+            "startSeconds": 48,
+            "sourceUrl": "https://www.youtube.com/watch?v=5FJN0AvNlbw",
+            "reviewStatus": "metadata_checked_pending_playback",
+            "metadataCheckedOn": "2026-12-09",
+            "embeddingConfirmed": false,
+            "playbackConfirmed": false,
+            "educationalSuitabilityConfirmed": false
           }
         ]
       },
@@ -327,7 +348,22 @@
       "name": "Himalayas",
       "summary": "アジア南部の高い山々が連なる山脈。氷河は周辺の河川にも関わっている。",
       "summaryEn": "A high mountain range in southern Asia whose glaciers contribute to regional river systems.",
-      "photos": [],
+      "photos": [
+        {
+          "file": "Himalayas of India.jpg",
+          "author": "Aaryan.kumar.rana",
+          "caption": "インドのカングラ渓谷から見たヒマラヤ山脈",
+          "captionEn": "Himalayan landscape viewed from Kangra Valley, India",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalayas_of_India.jpg",
+          "sourceRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1078955665",
+          "reviewStatus": "source_metadata_verified",
+          "verifiedOn": "2026-12-09",
+          "sourceReviewMethod": "file_page_summary_and_license",
+          "changes": "Uncropped; resized for display"
+        }
+      ],
       "videos": [],
       "reviewStatus": "draft",
       "searchQuery": "Himalayas mountains",
@@ -367,20 +403,52 @@
             "reviewNote": "File-specific CC0 label in search excerpt; verify full source, creator and depicted subject before use."
           },
           {
-            "file": "Himalayas of India.jpg",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalayas_of_India.jpg",
-            "licenseHint": "CC0 1.0",
-            "reviewStatus": "search_result_only",
-            "retrievedOn": "2026-12-09",
-            "reviewNote": "File-specific CC0 label in search excerpt; verify full source, creator and depicted subject before use."
-          },
-          {
             "file": "Kangra valley.jpg",
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kangra_valley.jpg",
             "licenseHint": "CC0 1.0",
             "reviewStatus": "search_result_only",
             "retrievedOn": "2026-12-09",
             "reviewNote": "File-specific CC0 label in search excerpt; verify full source, creator and depicted subject before use."
+          },
+          {
+            "file": "Trek The Himalayas.jpg",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trek_The_Himalayas.jpg",
+            "licenseHint": "CC0 1.0",
+            "authorHint": "Subhash.sp",
+            "reviewStatus": "search_result_only",
+            "retrievedOn": "2026-12-09"
+          },
+          {
+            "file": "The Himalayas visible from India.jpg",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Himalayas_visible_from_India.jpg",
+            "licenseHint": "CC0 1.0",
+            "authorHint": null,
+            "reviewStatus": "search_result_only",
+            "retrievedOn": "2026-12-09"
+          },
+          {
+            "file": "Parvati valley himalayas.jpg",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parvati_valley_himalayas.jpg",
+            "licenseHint": "CC0 1.0",
+            "authorHint": "Indianroots5",
+            "reviewStatus": "search_result_only",
+            "retrievedOn": "2026-12-09"
+          },
+          {
+            "file": "Toughest track in the western Himalayas.jpg",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toughest_track_in_the_western_Himalayas.jpg",
+            "licenseHint": "CC0 1.0",
+            "authorHint": "BhotaRohit",
+            "reviewStatus": "search_result_only",
+            "retrievedOn": "2026-12-09"
+          },
+          {
+            "file": "Valleys in Himalaya.jpg",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valleys_in_Himalaya.jpg",
+            "licenseHint": "CC0 1.0",
+            "authorHint": "Amolmore8999",
+            "reviewStatus": "search_result_only",
+            "retrievedOn": "2026-12-09"
           }
         ],
         "videos": []
@@ -678,6 +746,14 @@
             "licenseHint": "CC0 1.0",
             "reviewStatus": "search_result_only",
             "reviewNote": "Search excerpt explicitly mentions CC0 dedication; full file page inaccessible during review. Photo subject and rights require direct verification.",
+            "retrievedOn": "2026-12-09"
+          },
+          {
+            "file": "Danube river Grocka.jpg",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danube_river_Grocka.jpg",
+            "licenseHint": "CC0 1.0",
+            "authorHint": "Master Zarko",
+            "reviewStatus": "search_result_only",
             "retrievedOn": "2026-12-09"
           }
         ],
@@ -1010,7 +1086,8 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Titicaca_(Unsplash_JbiN3xQ5efk).jpg",
           "reviewStatus": "source_metadata_verified",
           "verifiedOn": "2026-12-09",
-          "changes": "Uncropped; resized for display"
+          "changes": "Uncropped; resized for display",
+          "sourceReviewMethod": "file_page_summary_and_license"
         }
       ],
       "videos": [],
@@ -1130,7 +1207,8 @@
           "sourceRevisionUrl": "https://commons.wikimedia.org/w/index.php?title=File:Old_Woman_Bay.jpg&oldid=839888176",
           "reviewStatus": "source_metadata_verified",
           "verifiedOn": "2026-12-09",
-          "changes": "Uncropped; resized for display"
+          "changes": "Uncropped; resized for display",
+          "sourceReviewMethod": "file_page_summary_and_license"
         }
       ],
       "videos": [],
@@ -1336,7 +1414,22 @@
       "summary": "ヨーロッパ中央部の山脈。氷河や谷、山岳観光が特徴で、周辺の河川の源流域でもある。",
       "summaryEn": "The Alps cross central Europe, with glaciers, valleys, mountain tourism and major river headwaters.",
       "searchQuery": "European Alps",
-      "photos": [],
+      "photos": [
+        {
+          "file": "Landscape with clouds.jpg",
+          "author": "Aammell",
+          "caption": "雲と木々の向こうに広がるバイエルン・アルプス",
+          "captionEn": "Trees and clouds against the Bavarian Alps",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_with_clouds.jpg",
+          "sourceRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1048543422",
+          "reviewStatus": "source_metadata_verified",
+          "verifiedOn": "2026-12-09",
+          "sourceReviewMethod": "file_page_summary_and_license",
+          "changes": "Uncropped; resized for display"
+        }
+      ],
       "videos": [],
       "reviewStatus": "draft",
       "sources": [
@@ -1370,6 +1463,22 @@
             "reviewStatus": "search_result_only",
             "retrievedOn": "2026-12-09",
             "reviewNote": "File-specific CC0 label in search excerpt; verify full source, creator and depicted subject before use."
+          },
+          {
+            "file": "Alpine meadows and mountains 01.jpg",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpine_meadows_and_mountains_01.jpg",
+            "licenseHint": "CC0 1.0",
+            "authorHint": "Thisik",
+            "reviewStatus": "search_result_only",
+            "retrievedOn": "2026-12-09"
+          },
+          {
+            "file": "Flight over the Alps.jpg",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flight_over_the_Alps.jpg",
+            "licenseHint": "CC0 1.0",
+            "authorHint": "Stinglehammer",
+            "reviewStatus": "search_result_only",
+            "retrievedOn": "2026-12-09"
           }
         ],
         "videos": [
@@ -1764,7 +1873,7 @@
       "photos": [
         {
           "file": "Victoria Falls Close-up.JPG",
-          "author": "Velatrix (Nicolas M. Perrault)",
+          "author": "Velatrix",
           "caption": "ザンビア側の滝の近景",
           "captionEn": "Close view of the Zambian side of Victoria Falls",
           "license": "CC0 1.0",
@@ -1773,7 +1882,8 @@
           "sourceRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=960471590",
           "reviewStatus": "source_metadata_verified",
           "verifiedOn": "2026-12-09",
-          "changes": "Uncropped; resized for display"
+          "changes": "Uncropped; resized for display",
+          "sourceReviewMethod": "file_page_summary_and_license"
         }
       ],
       "videos": [],
@@ -2657,7 +2767,8 @@
           "sourceRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=874111672",
           "reviewStatus": "source_metadata_verified",
           "verifiedOn": "2026-12-09",
-          "changes": "Uncropped; resized for display"
+          "changes": "Uncropped; resized for display",
+          "sourceReviewMethod": "file_page_summary_and_license"
         }
       ],
       "videos": [],
@@ -3188,7 +3299,8 @@
           "sourceRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1105918446",
           "reviewStatus": "source_metadata_verified",
           "verifiedOn": "2026-12-09",
-          "changes": "Uncropped; resized for display"
+          "changes": "Uncropped; resized for display",
+          "sourceReviewMethod": "file_page_summary_and_license"
         }
       ],
       "videos": [],
@@ -3275,7 +3387,8 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Tekapo%2C_New_Zealand_(Unsplash).jpg",
           "reviewStatus": "source_metadata_verified",
           "verifiedOn": "2026-12-09",
-          "changes": "Uncropped; resized for display"
+          "changes": "Uncropped; resized for display",
+          "sourceReviewMethod": "file_page_summary_and_license"
         }
       ],
       "videos": [],
