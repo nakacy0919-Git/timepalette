@@ -61,7 +61,8 @@ function DiscoveryMedia({spot}){
  {failed?<p role="status">追加教材を読み込めませんでした。 <button type="button" onClick={()=>{setFailed(false);setRetry(x=>x+1);}}>再試行</button></p>:!entries?<p role="status">探究教材を読み込み中…</p>:!entry?<><div className="wj-discovery-heading"><h3>基本情報 / Map facts</h3><button type="button" aria-pressed={english} onClick={()=>setEnglish(v=>!v)}>{english?'日本語':'English'}</button></div><p lang={english?'en':'ja'}>{english?(spot.en||spot.name)+' — '+spot.kind:spot.name+' — '+spot.kindLabel}</p><p>{english?'The position and geographic category come from Natural Earth. Individual explanations and reviewed media are not yet available.':'位置・地形の分類はNatural Earthの収録データです。個別解説と確認済み写真・動画は準備中です。'}</p></>:<>
  <div className="wj-discovery-heading"><h3>自然を知る / Discover</h3><button type="button" aria-pressed={english} onClick={()=>setEnglish(v=>!v)}>{english?'日本語':'English'}</button></div>
  <p lang={english?'en':'ja'}>{english?entry.summaryEn:entry.summary}</p>
- {entry.reviewStatus==='draft'&&<small>解説は編集中の教材です。</small>}
+ {entry.reviewStatus==='draft'&&<small>{english?'Editorial draft — facts await review.':'解説は編集中の教材です。'}</small>}
+ {entry.reviewStatus==='map_only'&&<small>{english?'Map-derived information only — identity and details await review.':'地図由来の基本情報のみ・詳細確認中です。'}</small>}
  {!entry.photos?.length&&<p>確認済みの写真は準備中です。</p>}
  {!entry.videos?.length&&<p>確認済みの動画は準備中です。</p>}
  {!!entry.sources?.length&&<div>{entry.sources.map(s=><a key={s.url} href={s.url} target="_blank" rel="noopener noreferrer">{s.label} ↗</a>)}</div>}
