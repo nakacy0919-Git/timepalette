@@ -21,7 +21,9 @@
     "qa:original-wave2": "node --test tests/worldOriginalQuizWave2.test.mjs",
     "discovery:collect": "node scripts/collect-journey-discovery-media.mjs",
     "test:discovery": "node --test tests/journeyDiscovery.test.mjs",
-    "discovery:import": "node scripts/import-journey-discovery-media.mjs"
+    "discovery:import": "node scripts/import-journey-discovery-media.mjs",
+    "discovery:collect-vlogs": "node scripts/collect-journey-discovery-vlogs.mjs",
+    "discovery:merge-candidates": "node scripts/merge-journey-discovery-candidates.mjs"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "3.1142.0",
