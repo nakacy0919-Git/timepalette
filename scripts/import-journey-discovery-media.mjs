@@ -33,9 +33,9 @@ for(const record of reviewed.results){
  }
  for(const v of record.videos??[]){
   if(v.reviewStatus!=='approved')continue;
-  if(!/^[\w-]{11}$/.test(v.id)||!nonempty(v.title)||!nonempty(v.reviewer)||!date(v.reviewedOn)||v.locationConfirmed!==true||v.educationalSuitabilityConfirmed!==true||v.playbackConfirmed!==true)throw Error('Incomplete video review: '+key(record));
+  if(!/^[\w-]{11}$/.test(v.id)||!nonempty(v.title)||!nonempty(v.reviewer)||!date(v.reviewedOn)||v.locationConfirmed!==true||v.educationalSuitabilityConfirmed!==true||v.playbackConfirmed!==true||v.embeddingConfirmed!==true)throw Error('Incomplete video review: '+key(record));
   if(e.videos.some(x=>x.id===v.id)){duplicates++;continue}
-  e.videos.push({id:v.id,title:v.title,linkVerifiedOn:v.reviewedOn,reviewer:v.reviewer,reviewStatus:'approved'});
+  e.videos.push({id:v.id,title:v.title,channel:nonempty(v.channel)?v.channel:undefined,startSeconds:Number.isSafeInteger(v.startSeconds)&&v.startSeconds>=0?v.startSeconds:0,linkVerifiedOn:v.reviewedOn,reviewer:v.reviewer,reviewStatus:'approved',embeddingConfirmed:true});
   videos++;
  }
 }
