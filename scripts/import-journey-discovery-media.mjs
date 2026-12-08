@@ -10,7 +10,7 @@ const reviewed=JSON.parse(await readFile(resolve(input),'utf8'));
 if(reviewed.schemaVersion!==1||!Array.isArray(reviewed.results))throw Error('Invalid review schema');
 const key=e=>e.kind+':'+e.name;
 const entries=new Map(catalog.entries.map(e=>[key(e),e]));
-const allowed=/^(CC BY(?:-SA)? [34]\.0|CC0 1\.0)$/;
+const allowed=/^(CC0 1\.0|Public domain \(worldwide\))$/;
 function licenseUrl(license){
  if(license==='CC0 1.0')return 'https://creativecommons.org/publicdomain/zero/1.0/';
  const [,type,version]=license.match(/^CC (BY(?:-SA)?) ([34]\.0)$/);
@@ -24,7 +24,7 @@ for(const record of reviewed.results){
  if(!e)throw Error('Unknown feature: '+key(record));
  for(const p of record.candidates??[]){
   if(p.reviewStatus!=='approved')continue;
-  if(!nonempty(p.file)||!nonempty(p.author)||!allowed.test(p.license)||p.licenseUrl!==licenseUrl(p.license)||!nonempty(p.caption)||!nonempty(p.captionEn)||!nonempty(p.reviewer)||!date(p.reviewedOn)||p.locationConfirmed!==true||p.rightsConfirmed!==true)throw Error('Incomplete photo review: '+key(record));
+  if(!nonempty(p.file)||!nonempty(p.author)||!allowed.test(p.license)||(p.license==='Public domain (worldwide)'?(p.licenseUrl!==p.sourceUrl||p.worldwideReleaseConfirmed!==true):p.licenseUrl!==licenseUrl(p.license))||!nonempty(p.caption)||!nonempty(p.captionEn)||!nonempty(p.reviewer)||!date(p.reviewedOn)||p.locationConfirmed!==true||p.rightsConfirmed!==true)throw Error('Incomplete photo review: '+key(record));
   const source=new URL(p.sourceUrl);
   if(source.origin!=='https://commons.wikimedia.org'||decodeURIComponent(source.pathname).replaceAll('_',' ')!=='/wiki/File:'+p.file.replaceAll('_',' '))throw Error('Photo source mismatch: '+p.file);
   if(e.photos.some(x=>x.file.replaceAll('_',' ')===p.file.replaceAll('_',' '))){duplicates++;continue}
