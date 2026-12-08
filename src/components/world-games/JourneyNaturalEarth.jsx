@@ -55,6 +55,8 @@ function DiscoveryMedia({spot}){
  useEffect(()=>{let active=true;loadDiscovery().then(d=>{if(active){setEntries(d);setFailed(false);}}).catch(()=>{if(active)setFailed(true);});return()=>{active=false;};},[retry]);
  const entry=entries?.find(x=>x.kind===spot.kind&&x.name===spot.en);
  const query=entry?.searchQuery?.trim()||featureIndex?.get(spot.kind+':'+spot.en)?.searchQuery||[spot.en||spot.name,spot.kind==='River'?'river':/Lake|Reservoir/.test(spot.kind)?'lake':spot.kind==='mountain'?'mountain':spot.kind==='waterfall'?'waterfall':''].filter(Boolean).join(' ');
+ const coords=spot.coordinates;
+ const hasCoords=Array.isArray(coords)&&coords.length===2&&coords.every(Number.isFinite);
  const search=encodeURIComponent(query+' travel vlog');
  const commons=encodeURIComponent(query);
  return <section className="wj-discovery-media" aria-label="世界の自然を探究">
@@ -65,11 +67,13 @@ function DiscoveryMedia({spot}){
  {entry.reviewStatus==='map_only'&&<small>{english?'Map-derived information only — identity and details await review.':'地図由来の基本情報のみ・詳細確認中です。'}</small>}
  {!entry.photos?.length&&<p>{english?'Reviewed photographs are not yet available.':'確認済みの写真は準備中です。'}</p>}
  {!entry.videos?.length&&<p>{english?'Reviewed videos are not yet available.':'確認済みの動画は準備中です。'}</p>}
+ {(entry.pendingMedia?.photos?.length>0||entry.pendingMedia?.videos?.length>0)&&<small>{english?'Additional media candidates are under review.':'追加の写真・動画候補を確認中です。'}</small>}
  {!!entry.sources?.length&&<div>{entry.sources.map(s=><a key={s.url} href={s.url} target="_blank" rel="noopener noreferrer">{s.label} ↗</a>)}</div>}
  {!!entry.photos?.length&&<><h3>{english?'Photo Gallery':'写真で見る'}</h3><div className="wj-discovery-gallery">{entry.photos.map(p=>{const file=encodeURIComponent(p.file.replaceAll(' ','_'));const source=p.sourceUrl||'https://commons.wikimedia.org/wiki/File:'+file;const caption=english?(p.captionEn||p.caption):p.caption;return <figure key={p.file}><a href={source} target="_blank" rel="noopener noreferrer"><img src={'https://commons.wikimedia.org/wiki/Special:FilePath/'+file+'?width=800'} alt={caption} loading="lazy" referrerPolicy="no-referrer" onError={e=>{e.currentTarget.hidden=true;}}/></a><figcaption lang={english&&p.captionEn?'en':'ja'}>{caption}<small>{p.author} · {p.changes?(english?'Resized only · ':'サイズ調整のみ · '):''}<a href={p.licenseUrl} target="_blank" rel="noopener noreferrer">{p.license}</a> · <a href={source} target="_blank" rel="noopener noreferrer">{english?'Source / photograph':'出典・写真を見る'}</a></small></figcaption></figure>;})}</div></>}
  {!!entry.videos?.length&&<><h3>{english?'Virtual Travel':'映像で旅する'}</h3>{entry.videos.map(v=><a className="wj-discovery-video" key={v.id} href={'https://www.youtube.com/watch?v='+encodeURIComponent(v.id)} target="_blank" rel="noopener noreferrer">▶ {v.title} ↗</a>)}</>}
  </>}
  <div className="wj-discovery-links"><a href={'https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search='+commons} target="_blank" rel="noopener noreferrer">{english?'Find photos on Wikimedia Commons ↗':'Wikimedia Commonsで写真を探す ↗'}</a><a href={'https://www.youtube.com/results?search_query='+search} target="_blank" rel="noopener noreferrer">{english?'Find travel videos on YouTube ↗':'YouTubeで現地Vlogを探す ↗'}</a></div>
- <small>外部サイトの写真・動画は各サイトの利用条件に従ってください。検索結果は未審査です。</small>
+ {hasCoords&&<div className="wj-discovery-links"><a href={'https://www.openstreetmap.org/?mlat='+encodeURIComponent(coords[1].toFixed(5))+'&mlon='+encodeURIComponent(coords[0].toFixed(5))+'#map=8/'+coords[1].toFixed(5)+'/'+coords[0].toFixed(5)} target="_blank" rel="noopener noreferrer">{english?'Explore the mapped location ↗':'地図上の代表位置を詳しく見る ↗'}</a></div>}
+ <small lang={english?'en':'ja'}>{english?'External media follows each provider’s terms. Search results have not been reviewed. The mapped point is approximate.':'外部サイトの写真・動画は各サイトの利用条件に従ってください。検索結果は未審査です。地図上の位置は概略です。'}</small>
  </section>;
 }
