@@ -48,12 +48,16 @@ function DiscoveryMedia({spot}){
  const [entries,setEntries]=useState(null),[failed,setFailed]=useState(false),[retry,setRetry]=useState(0),[english,setEnglish]=useState(false);
  useEffect(()=>{let active=true;loadDiscovery().then(d=>{if(active){setEntries(d);setFailed(false);}}).catch(()=>{if(active)setFailed(true);});return()=>{active=false;};},[retry]);
  const entry=entries?.find(x=>x.kind===spot.kind&&x.name===spot.en);
- const search=encodeURIComponent((spot.en||spot.name)+' travel vlog');
- const commons=encodeURIComponent(spot.en||spot.name);
+ const query=entry?.searchQuery?.trim()||[spot.en||spot.name,spot.kind==='River'?'river':/Lake|Reservoir/.test(spot.kind)?'lake':spot.kind==='mountain'?'mountain':spot.kind==='waterfall'?'waterfall':''].filter(Boolean).join(' ');
+ const search=encodeURIComponent(query+' travel vlog');
+ const commons=encodeURIComponent(query);
  return <section className="wj-discovery-media" aria-label="世界の自然を探究">
  {failed?<p role="status">追加教材を読み込めませんでした。 <button type="button" onClick={()=>{setFailed(false);setRetry(x=>x+1);}}>再試行</button></p>:!entries?<p role="status">探究教材を読み込み中…</p>:!entry?<p>この地点の追加教材は準備中です。</p>:<>
  <div className="wj-discovery-heading"><h3>自然を知る / Discover</h3><button type="button" aria-pressed={english} onClick={()=>setEnglish(v=>!v)}>{english?'日本語':'English'}</button></div>
  <p lang={english?'en':'ja'}>{english?entry.summaryEn:entry.summary}</p>
+ {entry.reviewStatus==='draft'&&<small>解説は編集中の教材です。</small>}
+ {!entry.photos?.length&&<p>確認済みの写真は準備中です。</p>}
+ {!entry.videos?.length&&<p>確認済みの動画は準備中です。</p>}
  {!!entry.sources?.length&&<div>{entry.sources.map(s=><a key={s.url} href={s.url} target="_blank" rel="noopener noreferrer">{s.label} ↗</a>)}</div>}
  {!!entry.photos?.length&&<><h3>写真で見る / Photo Gallery</h3><div className="wj-discovery-gallery">{entry.photos.map(p=>{const file=encodeURIComponent(p.file.replaceAll(' ','_'));const source='https://commons.wikimedia.org/wiki/File:'+file;return <figure key={p.file}><a href={source} target="_blank" rel="noopener noreferrer"><img src={'https://commons.wikimedia.org/wiki/Special:FilePath/'+file+'?width=800'} alt={p.caption} loading="lazy" referrerPolicy="no-referrer" onError={e=>{e.currentTarget.hidden=true;}}/></a><figcaption>{p.caption}<small>{p.author} · <a href={p.licenseUrl} target="_blank" rel="noopener noreferrer">{p.license}</a> · <a href={source} target="_blank" rel="noopener noreferrer">出典・写真を見る</a></small></figcaption></figure>;})}</div></>}
  {!!entry.videos?.length&&<><h3>映像で旅する / Virtual Travel</h3>{entry.videos.map(v=><a className="wj-discovery-video" key={v.id} href={'https://www.youtube.com/watch?v='+encodeURIComponent(v.id)} target="_blank" rel="noopener noreferrer">▶ {v.title} ↗</a>)}</>}
