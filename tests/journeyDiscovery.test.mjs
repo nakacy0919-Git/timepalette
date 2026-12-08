@@ -37,3 +37,15 @@ test('Discovery index and catalog cover every named feature exactly once',()=>{
   if(e.reviewStatus==='map_only')assert.match(e.summaryEn,/await verification/);
  }
 });
+
+test('Source-checked photographs retain bilingual captions and original file URLs',()=>{
+ const catalog=read('journey-discovery/entries.json');
+ for(const e of catalog.entries)for(const p of e.photos){
+  if(p.reviewStatus!=='source_metadata_verified')continue;
+  assert.ok(p.captionEn?.trim(),p.file);
+  assert.match(p.verifiedOn,/^\d{4}-\d{2}-\d{2}$/);
+  const url=new URL(p.sourceUrl);
+  assert.equal(url.origin,'https://commons.wikimedia.org');
+  assert.equal(decodeURIComponent(url.pathname).replaceAll('_',' '),'/wiki/File:'+p.file.replaceAll('_',' '));
+ }
+});
