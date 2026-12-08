@@ -12,7 +12,7 @@ test('Discovery entries match existing Natural Earth names and kinds',()=>{
   assert.ok(!seen.has(key),key);seen.add(key);
   assert.ok(features.some(f=>f.properties.kind===e.kind&&f.properties.en===e.name),key);
   assert.ok(e.summary.trim()&&e.summaryEn.trim(),key);
-  for(const p of e.photos){assert.ok(p.file&&p.author&&p.caption);assert.match(p.license,/^(CC0 1\.0|CC BY(?:-SA)? [34]\.0)$/);assert.match(p.licenseUrl,/^https:\/\/creativecommons\.org\//);}
+  for(const p of e.photos){assert.ok(p.file&&p.author&&p.caption);assert.ok(['CC0 1.0','Public domain (worldwide)'].includes(p.license));if(p.license==='CC0 1.0')assert.equal(p.licenseUrl,'https://creativecommons.org/publicdomain/zero/1.0/');else assert.equal(p.licenseUrl,p.sourceUrl);}
   for(const v of e.videos){assert.match(v.id,/^[\w-]{11}$/);assert.ok(v.title);}
  }
 });
