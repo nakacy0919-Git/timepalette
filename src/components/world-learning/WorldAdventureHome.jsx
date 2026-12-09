@@ -7,10 +7,10 @@ import { playUiSound } from '../../utils/uiSound';
 import './worldActivityHome.css';
 
 const ACTIVITIES=[
- {id:'adventure',name:'Adventure',ja:'世界の冒険学習',description:'世界の国をめぐり、6つの分野で学ぶ',Icon:Compass},
+ {id:'journey',name:'Journey',ja:'世界旅行すごろく',description:'旅をしてTimePalette Moneyを集めよう',Icon:Dices},
  {id:'shuffle',name:'Shuffle',ja:'世界ランダムクイズ',description:'国・地域を選んでランダム4択',Icon:Shuffle},
  {id:'battle',name:'Quiz Battle',ja:'世界クイズ対抗戦',description:'みんなで答えるチーム対抗戦',Icon:Trophy},
- {id:'journey',name:'Journey',ja:'世界旅行すごろく',description:'旅をしてTimePalette Moneyを集めよう',Icon:Dices},
+ {id:'adventure',name:'Adventure',ja:'世界の冒険学習',description:'世界の国をめぐり、6つの分野で学ぶ',Icon:Compass},
 ];
 function ActivityTile({activity,onSelect}){
  const {id,name,ja,description,Icon}=activity;
