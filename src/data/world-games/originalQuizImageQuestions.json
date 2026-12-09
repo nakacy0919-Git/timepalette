@@ -7971,5 +7971,1637 @@
     },
     "observationJa": "カナディアン・ロッキーとレイク・ルイーズ",
     "observationEn": "Canadian Rockies and Lake Louise"
+  },
+  {
+    "id": "tp-original-image-v6-kg-e",
+    "country": "kg",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(42812885110).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kg-2.jpg",
+      "sha256": "e047fdd61a052ea6d648fc8edf07c0326aae5ca09ec140f435aca715eb82edda"
+    },
+    "prompt": "イシク・クルこの しゃしんの おくに ある しぜんの けしきは？",
+    "choices": [
+      "やまなみ",
+      "サンゴしょう",
+      "さばくの すなの うみ",
+      "おおきな たき"
+    ],
+    "correctIndex": 0,
+    "explanation": "しゃしんの おくには テンシャンの やまなみが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What natural feature is in the distance in this Lake Issyk-Kul photo?",
+        "choices": [
+          "A mountain range",
+          "A coral reef",
+          "A sea of desert dunes",
+          "A large waterfall"
+        ],
+        "explanation": "The Tian Shan mountains are visible across the lake."
+      }
+    },
+    "observationJa": "イシク・クル湖",
+    "observationEn": "Lake Issyk-Kul"
+  },
+  {
+    "id": "tp-original-image-v6-kg-h",
+    "country": "kg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(42812885110).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kg-2.jpg",
+      "sha256": "e047fdd61a052ea6d648fc8edf07c0326aae5ca09ec140f435aca715eb82edda"
+    },
+    "prompt": "イシク・クル湖は海へ流れ出る河川を持たない内陸湖である。水収支を調べる際に重要な情報は？",
+    "choices": [
+      "周辺の地名の数だけ",
+      "流入量・降水量・蒸発量",
+      "湖の観光客数だけ",
+      "湖岸道路の幅だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "湖の水量の変化を考えるには、水が入る量と失われる量を比較します。",
+    "translations": {
+      "en": {
+        "prompt": "Issyk-Kul is an endorheic lake with no outlet to the sea. What information helps study its water balance?",
+        "choices": [
+          "Number of local place names alone",
+          "Inflow, precipitation and evaporation",
+          "Tourist counts alone",
+          "Shore road width alone"
+        ],
+        "explanation": "Water balance compares gains and losses of water."
+      }
+    },
+    "observationJa": "イシク・クル湖",
+    "observationEn": "Lake Issyk-Kul"
+  },
+  {
+    "id": "tp-original-image-v6-ki-e",
+    "country": "ki",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiritimati_AKK_Aerial.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ki-2.jpg",
+      "sha256": "82e160c6f73635ff578eb36bee1c33b15cb82ef0c60148021f8b3900a79566b7"
+    },
+    "prompt": "キリスィマスィとうを うえから みた しゃしんで、まんなかに あるのは？",
+    "choices": [
+      "たかい ビル",
+      "おおきな たき",
+      "みずの ひろがり",
+      "ゆきの やま"
+    ],
+    "correctIndex": 2,
+    "explanation": "この しゃしんは しまの まんなかの ラグーンを うつしています。",
+    "translations": {
+      "en": {
+        "prompt": "What is in the center of this aerial photo of Kiritimati?",
+        "choices": [
+          "A tall building",
+          "A large waterfall",
+          "A large area of water",
+          "A snowy mountain"
+        ],
+        "explanation": "The photo shows the atoll's central lagoon."
+      }
+    },
+    "observationJa": "キリスィマスィ島",
+    "observationEn": "Kiritimati Atoll"
+  },
+  {
+    "id": "tp-original-image-v6-ki-h",
+    "country": "ki",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiritimati_AKK_Aerial.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ki-2.jpg",
+      "sha256": "82e160c6f73635ff578eb36bee1c33b15cb82ef0c60148021f8b3900a79566b7"
+    },
+    "prompt": "環礁の上空写真を用いて海面上昇への適応策を検討する際、追加すべき資料は？",
+    "choices": [
+      "島の面積だけ",
+      "写真の色だけ",
+      "一日の観光客数",
+      "地盤の標高・海面の長期変化・浸水想定"
+    ],
+    "correctIndex": 3,
+    "explanation": "環礁の形だけでは浸水リスクは確定しません。標高と水位の情報を合わせます。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence would best support adaptation planning for sea-level rise on this atoll?",
+        "choices": [
+          "Island area alone",
+          "Image colors alone",
+          "One day's visitor count",
+          "Land elevations, sea-level trends and flood scenarios"
+        ],
+        "explanation": "Atoll shape alone does not determine flood risk. Elevation and water-level data are needed."
+      }
+    },
+    "observationJa": "キリスィマスィ島",
+    "observationEn": "Kiritimati Atoll"
+  },
+  {
+    "id": "tp-original-image-v6-kp-e",
+    "country": "kp",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stone_Sheep_at_King_Kongmin%27s_Mausoleum.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kp-2.jpg",
+      "sha256": "c5cfb002aa6e8cc7ba13bfb75880b252fad6db5a686d7e65a076a2d025ead42c"
+    },
+    "prompt": "おうの おはかの しゃしんに ある いしの どうぶつは？",
+    "choices": [
+      "ペンギン",
+      "ヒツジ",
+      "イルカ",
+      "キリン"
+    ],
+    "correctIndex": 1,
+    "explanation": "これは コンミンおうの おはかに ある いしの ヒツジです。",
+    "translations": {
+      "en": {
+        "prompt": "Which animal is depicted in stone at the royal tomb?",
+        "choices": [
+          "A penguin",
+          "A sheep",
+          "A dolphin",
+          "A giraffe"
+        ],
+        "explanation": "This is a stone sheep at King Kongmin's tomb."
+      }
+    },
+    "observationJa": "北朝鮮の景観（Stone Sheep at King Kongmin's Mausoleum）",
+    "observationEn": "Stone Sheep at King Kongmin's Mausoleum"
+  },
+  {
+    "id": "tp-original-image-v6-kp-h",
+    "country": "kp",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stone_Sheep_at_King_Kongmin%27s_Mausoleum.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kp-2.jpg",
+      "sha256": "c5cfb002aa6e8cc7ba13bfb75880b252fad6db5a686d7e65a076a2d025ead42c"
+    },
+    "prompt": "高麗時代の王墓にある石像の意味を研究する際、写真と組み合わせるべき資料は？",
+    "choices": [
+      "石像の写真の容量",
+      "撮影時の天候だけ",
+      "当時の葬送習慣に関する史料と類似遺跡",
+      "現在の動物園の地図"
+    ],
+    "correctIndex": 2,
+    "explanation": "石像の外形だけでその象徴的意味を断定せず、時代背景と比較資料を調べます。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence would help interpret a stone figure at a Goryeo royal tomb?",
+        "choices": [
+          "Photo file size",
+          "Weather at the time of photography alone",
+          "Historical records of funerary practices and comparable sites",
+          "A modern zoo map"
+        ],
+        "explanation": "Interpret symbolism through historical context and comparable evidence rather than shape alone."
+      }
+    },
+    "observationJa": "北朝鮮の景観（Stone Sheep at King Kongmin's Mausoleum）",
+    "observationEn": "Stone Sheep at King Kongmin's Mausoleum"
+  },
+  {
+    "id": "tp-original-image-v6-kr-e",
+    "country": "kr",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huijeongdang_Hall_interior_through_open_doors_at_Changdeokgung_Palace_in_Seoul.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kr-2.jpg",
+      "sha256": "f3853fc598f7e4b6d7a26f82ebbb39bd03c097ad4c27ab3c726cbbbeb504a753"
+    },
+    "prompt": "チャンドックンの しゃしんは たてものの どこを うつしていますか？",
+    "choices": [
+      "やねの うえ",
+      "ちかの トンネル",
+      "そとの ひろば",
+      "へやの なか"
+    ],
+    "correctIndex": 3,
+    "explanation": "この しゃしんは あいた とびらから へやの なかを うつした ものです。",
+    "translations": {
+      "en": {
+        "prompt": "Which part of the building is shown in this Changdeokgung photo?",
+        "choices": [
+          "On the roof",
+          "An underground tunnel",
+          "An outdoor square",
+          "Inside a room"
+        ],
+        "explanation": "The photograph looks through open doors into a palace hall."
+      }
+    },
+    "observationJa": "韓国の景観（Huijeongdang Hall interior through open doors at Changdeokgung Palace in Seoul）",
+    "observationEn": "Huijeongdang Hall interior through open doors at Changdeokgung Palace in Seoul"
+  },
+  {
+    "id": "tp-original-image-v6-kr-h",
+    "country": "kr",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huijeongdang_Hall_interior_through_open_doors_at_Changdeokgung_Palace_in_Seoul.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kr-2.jpg",
+      "sha256": "f3853fc598f7e4b6d7a26f82ebbb39bd03c097ad4c27ab3c726cbbbeb504a753"
+    },
+    "prompt": "昌徳宮の室内写真と日本の歴史的な建物を比較する場合、どの観点が有効？",
+    "choices": [
+      "空間の使い方・建材・儀礼の目的",
+      "撮影機材の価格",
+      "建物名の文字数",
+      "現代の入場料だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "外観の優劣ではなく、空間や用途の共通点と相違点を考えます。",
+    "translations": {
+      "en": {
+        "prompt": "What is useful when comparing this palace interior with historic Japanese buildings?",
+        "choices": [
+          "Use of space, materials and ceremonial functions",
+          "Camera price",
+          "Length of building names",
+          "Modern entrance fees alone"
+        ],
+        "explanation": "Compare shared and different functions of spaces rather than ranking appearances."
+      }
+    },
+    "observationJa": "韓国の景観（Huijeongdang Hall interior through open doors at Changdeokgung Palace in Seoul）",
+    "observationEn": "Huijeongdang Hall interior through open doors at Changdeokgung Palace in Seoul"
+  },
+  {
+    "id": "tp-original-image-v6-kz-m",
+    "country": "kz",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petroglyphs_in_Tamgaly,_Kazakhstan_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kz-2.jpg",
+      "sha256": "adb541f40c170d6e60984fd59e634fb4415dd75188bedf66070540a44e84b8cc"
+    },
+    "prompt": "タムガリの写真に記録された文化資料は？",
+    "choices": [
+      "布に描いた地図",
+      "金属製の楽器",
+      "岩に刻まれた絵",
+      "印刷された新聞"
+    ],
+    "correctIndex": 2,
+    "explanation": "タムガリには岩に刻まれた絵が残されています。",
+    "translations": {
+      "en": {
+        "prompt": "What cultural evidence is documented in this Tamgaly photo?",
+        "choices": [
+          "Maps drawn on cloth",
+          "Metal instruments",
+          "Rock carvings",
+          "Printed newspapers"
+        ],
+        "explanation": "Tamgaly preserves petroglyphs carved into rock."
+      }
+    },
+    "observationJa": "タムガリの岩絵群",
+    "observationEn": "Petroglyphs of Tamgaly"
+  },
+  {
+    "id": "tp-original-image-v6-kz-h",
+    "country": "kz",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petroglyphs_in_Tamgaly,_Kazakhstan_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kz-2.jpg",
+      "sha256": "adb541f40c170d6e60984fd59e634fb4415dd75188bedf66070540a44e84b8cc"
+    },
+    "prompt": "タムガリの岩絵が制作された時代の生活を考察するには？",
+    "choices": [
+      "現代の国旗",
+      "写真の画素数",
+      "現代の観光客の服装",
+      "考古学的な年代資料と他の遺物"
+    ],
+    "correctIndex": 3,
+    "explanation": "岩絵の図像は手がかりですが、年代や当時の生活の解釈には他の資料が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence would help investigate life in the periods when the Tamgaly petroglyphs were made?",
+        "choices": [
+          "Modern national flags",
+          "Image pixel count",
+          "Clothing of present-day tourists",
+          "Archaeological dating and other artifacts"
+        ],
+        "explanation": "Images provide clues, while dating and interpreting past life require other archaeological evidence."
+      }
+    },
+    "observationJa": "タムガリの岩絵群",
+    "observationEn": "Petroglyphs of Tamgaly"
+  },
+  {
+    "id": "tp-original-image-v6-lc-m",
+    "country": "lc",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:World_Heritage_Site_Pitons_Management_Area.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lc-1.jpg",
+      "sha256": "3026e1f4d0e0d883e9aa169bd3848ca24af3f58dbb1dea6f012ee463486a1656"
+    },
+    "prompt": "ピトン管理地域に設置されたこのプレートは何を知らせている？",
+    "choices": [
+      "世界遺産であること",
+      "空港の開港",
+      "国際競技大会の開催",
+      "新しい通貨の発行"
+    ],
+    "correctIndex": 0,
+    "explanation": "このプレートはピトン管理地域が世界遺産であることを示しています。",
+    "translations": {
+      "en": {
+        "prompt": "What does this plaque at the Pitons Management Area announce?",
+        "choices": [
+          "World Heritage status",
+          "Opening of an airport",
+          "An international sports event",
+          "Issue of a new currency"
+        ],
+        "explanation": "The plaque identifies the Pitons Management Area as a World Heritage Site."
+      }
+    },
+    "observationJa": "セントルシアの景観（World Heritage Site Pitons Management Area）",
+    "observationEn": "World Heritage Site Pitons Management Area"
+  },
+  {
+    "id": "tp-original-image-v6-lc-h",
+    "country": "lc",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:World_Heritage_Site_Pitons_Management_Area.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lc-1.jpg",
+      "sha256": "3026e1f4d0e0d883e9aa169bd3848ca24af3f58dbb1dea6f012ee463486a1656"
+    },
+    "prompt": "世界遺産の表示板だけでは、地域の保全状況について何が分からない？",
+    "choices": [
+      "表示板が記録されたこと",
+      "現在の生態系の状態と保全の成果",
+      "表示板があること",
+      "掲示されている遺産名"
+    ],
+    "correctIndex": 1,
+    "explanation": "登録を示す表示と、実際の保全の成果は異なる資料で検証します。",
+    "translations": {
+      "en": {
+        "prompt": "What cannot be established from this World Heritage plaque alone?",
+        "choices": [
+          "The fact that the plaque was photographed",
+          "Current ecosystem condition and conservation outcomes",
+          "The existence of the plaque",
+          "The displayed site name"
+        ],
+        "explanation": "Heritage designation and conservation outcomes require different kinds of evidence."
+      }
+    },
+    "observationJa": "セントルシアの景観（World Heritage Site Pitons Management Area）",
+    "observationEn": "World Heritage Site Pitons Management Area"
+  },
+  {
+    "id": "tp-original-image-v6-lb-m",
+    "country": "lb",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pano_Baalbek_1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lb-2.jpg",
+      "sha256": "de67dad9ff17dbe3134e87cddb33a6ab15a1b2d373af1b35c1165c78e822d380"
+    },
+    "prompt": "バールベックの大中庭の写真が紹介する歴史的施設は？",
+    "choices": [
+      "近代の鉄道駅",
+      "現代の大学病院",
+      "水力発電所",
+      "神殿の遺跡"
+    ],
+    "correctIndex": 3,
+    "explanation": "資料はレバノンのバールベック神殿群の大中庭を記録しています。",
+    "translations": {
+      "en": {
+        "prompt": "What historic complex is introduced by this photo of the Great Court at Baalbek?",
+        "choices": [
+          "A modern railway station",
+          "A modern university hospital",
+          "A hydroelectric plant",
+          "A temple complex"
+        ],
+        "explanation": "The source documents the Great Court of the Baalbek temple complex in Lebanon."
+      }
+    },
+    "observationJa": "レバノンの景観（Pano Baalbek 1）",
+    "observationEn": "Pano Baalbek 1"
+  },
+  {
+    "id": "tp-original-image-v6-lb-h",
+    "country": "lb",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pano_Baalbek_1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lb-2.jpg",
+      "sha256": "de67dad9ff17dbe3134e87cddb33a6ab15a1b2d373af1b35c1165c78e822d380"
+    },
+    "prompt": "バールベックの遺跡で失われた建築部分の元の姿を検討するには？",
+    "choices": [
+      "発掘記録・実測図・歴史的な図像",
+      "現在の写真一枚だけ",
+      "現在の入場料",
+      "周辺道路の交通量だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "復元には残された構造と複数の記録を照合し、不確かな部分を区別する必要があります。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence would help reconstruct missing architectural features at Baalbek?",
+        "choices": [
+          "Excavation records, measured plans and historical images",
+          "One modern photo alone",
+          "Current admission prices",
+          "Nearby traffic volume alone"
+        ],
+        "explanation": "Reconstruction requires comparing surviving structures and records while marking uncertainties."
+      }
+    },
+    "observationJa": "レバノンの景観（Pano Baalbek 1）",
+    "observationEn": "Pano Baalbek 1"
+  },
+  {
+    "id": "tp-original-image-v6-lk-e",
+    "country": "lk",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sigiriya_Sri_Lanka.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lk-1.jpg",
+      "sha256": "fa35e04d01d1116e4fe3106f6548240a213caebc2764c1c3ea8cf90029ce210e"
+    },
+    "prompt": "シギリヤの しゃしんで しょうかいされる ようさいは、なにと つながりが ありますか？",
+    "choices": [
+      "すなはま",
+      "おおきな いわ",
+      "うみの そこ",
+      "こおりの どうくつ"
+    ],
+    "correctIndex": 1,
+    "explanation": "シギリヤは おおきな いわに かかわる れきしの ばしょです。",
+    "translations": {
+      "en": {
+        "prompt": "What natural feature is associated with Sigiriya fortress?",
+        "choices": [
+          "A sandy beach",
+          "A large rock",
+          "The seabed",
+          "An ice cave"
+        ],
+        "explanation": "Sigiriya is a historic rock fortress."
+      }
+    },
+    "observationJa": "古代都市シギリヤ",
+    "observationEn": "Ancient City of Sigiriya"
+  },
+  {
+    "id": "tp-original-image-v6-lk-h",
+    "country": "lk",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sigiriya_Sri_Lanka.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lk-1.jpg",
+      "sha256": "fa35e04d01d1116e4fe3106f6548240a213caebc2764c1c3ea8cf90029ce210e"
+    },
+    "prompt": "シギリヤの地形と要塞の立地の関係を調べる場合、最も有効な方法は？",
+    "choices": [
+      "現代の国土面積を比較する",
+      "観光写真の人気順を調べる",
+      "標高・接近経路・遺構の位置を重ねて分析する",
+      "岩の色だけで判断する"
+    ],
+    "correctIndex": 2,
+    "explanation": "地形による移動や見通しの特徴と遺構の配置を結び付けて考察できます。",
+    "translations": {
+      "en": {
+        "prompt": "How could you investigate the relationship between Sigiriya's terrain and its defensive location?",
+        "choices": [
+          "Compare modern national areas",
+          "Rank tourist photos",
+          "Analyze elevation, access routes and locations of remains together",
+          "Judge from rock color alone"
+        ],
+        "explanation": "Combine terrain, accessibility and the layout of remains."
+      }
+    },
+    "observationJa": "古代都市シギリヤ",
+    "observationEn": "Ancient City of Sigiriya"
+  },
+  {
+    "id": "tp-original-image-v6-ls-e",
+    "country": "ls",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sehlabathebe_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ls-2.jpg",
+      "sha256": "503675420cc6fa05c5164fca0110622d6881c22c98f553f10aab3d5c7568d4ed"
+    },
+    "prompt": "セアラバセベの しゃしんは どんな けしきですか？",
+    "choices": [
+      "くさの はえる ひろい ところ",
+      "ビルの まち",
+      "サンゴしょう",
+      "うみの みなと"
+    ],
+    "correctIndex": 0,
+    "explanation": "この しゃしんは レソトの そうげんです。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of landscape is shown at Sehlabathebe?",
+        "choices": [
+          "Grassland",
+          "A city of tall buildings",
+          "A coral reef",
+          "A seaport"
+        ],
+        "explanation": "This photo shows grassland in Lesotho."
+      }
+    },
+    "observationJa": "セアラバセベ国立公園",
+    "observationEn": "Sehlabathebe National Park"
+  },
+  {
+    "id": "tp-original-image-v6-ls-h",
+    "country": "ls",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sehlabathebe_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ls-2.jpg",
+      "sha256": "503675420cc6fa05c5164fca0110622d6881c22c98f553f10aab3d5c7568d4ed"
+    },
+    "prompt": "草原の生態系に家畜の放牧が及ぼす影響を検証するには？",
+    "choices": [
+      "家畜の写真を一枚選ぶ",
+      "放牧条件の異なる区画の植生を継続比較する",
+      "草の色を一度だけ見る",
+      "公園の名称だけを調べる"
+    ],
+    "correctIndex": 1,
+    "explanation": "条件の異なる場所を継続的に比較すると、放牧と植生の関係を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence would help test the impact of grazing on this grassland ecosystem?",
+        "choices": [
+          "Select one livestock photo",
+          "Compare vegetation over time in plots with different grazing conditions",
+          "Look at grass color once",
+          "Research only the park name"
+        ],
+        "explanation": "Repeated comparison of sites with different conditions helps investigate grazing impacts."
+      }
+    },
+    "observationJa": "セアラバセベ国立公園",
+    "observationEn": "Sehlabathebe National Park"
+  },
+  {
+    "id": "tp-original-image-v6-lt-m",
+    "country": "lt",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Curonian_spit,_Lithuania.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lt-2.jpg",
+      "sha256": "909cdf3e96ca7f720e787a711d13b3e8747c5aa2d1d3bd011853539bd720cbfe"
+    },
+    "prompt": "クルシュー砂州はどのような地形に分類される？",
+    "choices": [
+      "火山の火口",
+      "内陸の塩湖",
+      "細長く延びる砂の地形",
+      "氷河の谷"
+    ],
+    "correctIndex": 2,
+    "explanation": "砂州は砂の堆積で形成される地形の一つです。",
+    "translations": {
+      "en": {
+        "prompt": "What type of landform is the Curonian Spit?",
+        "choices": [
+          "A volcanic crater",
+          "An inland salt lake",
+          "A long, narrow sandy landform",
+          "A glacial valley"
+        ],
+        "explanation": "A spit is a landform created by sand deposition."
+      }
+    },
+    "observationJa": "クルシュー砂州",
+    "observationEn": "Curonian Spit"
+  },
+  {
+    "id": "tp-original-image-v6-lt-h",
+    "country": "lt",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Curonian_spit,_Lithuania.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lt-2.jpg",
+      "sha256": "909cdf3e96ca7f720e787a711d13b3e8747c5aa2d1d3bd011853539bd720cbfe"
+    },
+    "prompt": "クルシュー砂州の形が変わる過程を調べるには？",
+    "choices": [
+      "一枚の写真だけで将来を断定する",
+      "砂州の名称の由来だけを調べる",
+      "周辺国の人口だけを比べる",
+      "異なる年代の海岸線と波・風の記録を比較する"
+    ],
+    "correctIndex": 3,
+    "explanation": "砂の移動を考えるには地形の変化と波や風の条件を照合します。",
+    "translations": {
+      "en": {
+        "prompt": "How could you investigate changes in the shape of the Curonian Spit?",
+        "choices": [
+          "Predict the future from one photo",
+          "Study only the name's origin",
+          "Compare only national populations",
+          "Compare historical shorelines with wave and wind records"
+        ],
+        "explanation": "Studying sand movement requires comparing landform changes with waves and wind."
+      }
+    },
+    "observationJa": "クルシュー砂州",
+    "observationEn": "Curonian Spit"
+  },
+  {
+    "id": "tp-original-image-v6-lu-e",
+    "country": "lu",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luxembourg_(LU),_Fort_Obergr%C3%BCnewald_--_2023_--_8127.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lu-2.jpg",
+      "sha256": "816a6cc23d27080e7dfc9d550e5cd401341032465f6d73b05f5a0f3537d67e76"
+    },
+    "prompt": "オーバーグリューネヴァルトの しゃしんが しょうかいする たてものは？",
+    "choices": [
+      "スタジアム",
+      "ようさい",
+      "すいぞくかん",
+      "くうこう"
+    ],
+    "correctIndex": 1,
+    "explanation": "ルクセンブルクの まちに ある ようさいの しゃしんです。",
+    "translations": {
+      "en": {
+        "prompt": "What structure is introduced by the Obergrünewald photo?",
+        "choices": [
+          "A stadium",
+          "A fort",
+          "An aquarium",
+          "An airport"
+        ],
+        "explanation": "This is a fort in Luxembourg City."
+      }
+    },
+    "observationJa": "ルクセンブルクの景観（Luxembourg (LU), Fort Obergrünewald -- 2023 -- 8127）",
+    "observationEn": "Luxembourg (LU), Fort Obergrünewald -- 2023 -- 8127"
+  },
+  {
+    "id": "tp-original-image-v6-lu-h",
+    "country": "lu",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luxembourg_(LU),_Fort_Obergr%C3%BCnewald_--_2023_--_8127.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lu-2.jpg",
+      "sha256": "816a6cc23d27080e7dfc9d550e5cd401341032465f6d73b05f5a0f3537d67e76"
+    },
+    "prompt": "歴史的な要塞の保存と現代の都市利用を両立させるために必要な調査は？",
+    "choices": [
+      "城壁の色だけ",
+      "国旗の色の数だけ",
+      "遺構の保存状態と住民の利用・移動の実態",
+      "写真の人気順だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "保存の必要性と現在の生活への影響を両方調べることが大切です。",
+    "translations": {
+      "en": {
+        "prompt": "What investigation helps balance preservation of a historic fort with modern urban use?",
+        "choices": [
+          "Wall color alone",
+          "Number of flag colors alone",
+          "Condition of remains and residents' access and use",
+          "Photo popularity alone"
+        ],
+        "explanation": "Consider preservation needs and effects on present-day life together."
+      }
+    },
+    "observationJa": "ルクセンブルクの景観（Luxembourg (LU), Fort Obergrünewald -- 2023 -- 8127）",
+    "observationEn": "Luxembourg (LU), Fort Obergrünewald -- 2023 -- 8127"
+  },
+  {
+    "id": "tp-original-image-v6-lv-m",
+    "country": "lv",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Riga_panorama.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lv-2.jpg",
+      "sha256": "e6437e8ff859ca1004554a011a05519d49f69177fc90f5ec9e5cc88b0db88176"
+    },
+    "prompt": "このリガの写真は何を記録した資料？",
+    "choices": [
+      "海底の生物",
+      "砂漠の動物",
+      "山岳の氷河",
+      "旧市街の広い眺め"
+    ],
+    "correctIndex": 3,
+    "explanation": "写真はラトビアのリガ旧市街のパノラマです。",
+    "translations": {
+      "en": {
+        "prompt": "What does this Riga photograph document?",
+        "choices": [
+          "Underwater wildlife",
+          "Desert animals",
+          "A mountain glacier",
+          "A panoramic view of the Old Town"
+        ],
+        "explanation": "The photograph is a panorama of Old Riga in Latvia."
+      }
+    },
+    "observationJa": "ラトビアの景観（Old Riga panorama）",
+    "observationEn": "Old Riga panorama"
+  },
+  {
+    "id": "tp-original-image-v6-lv-h",
+    "country": "lv",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Riga_panorama.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lv-2.jpg",
+      "sha256": "e6437e8ff859ca1004554a011a05519d49f69177fc90f5ec9e5cc88b0db88176"
+    },
+    "prompt": "リガの旧市街の景観が長期的にどう変わったか調べるために役立つ方法は？",
+    "choices": [
+      "年代の異なる写真と都市計画図を照合する",
+      "現代の一枚から昔の景観を断定する",
+      "観光案内の文字数を比べる",
+      "現在の人口だけを調べる"
+    ],
+    "correctIndex": 0,
+    "explanation": "撮影時期や視点を確認した複数資料が景観変化の分析に役立ちます。",
+    "translations": {
+      "en": {
+        "prompt": "How could you study long-term changes in Riga's Old Town landscape?",
+        "choices": [
+          "Compare photographs from different dates and urban plans",
+          "Infer the past from one modern photo",
+          "Compare brochure word counts",
+          "Study current population alone"
+        ],
+        "explanation": "Multiple dated and located sources support analysis of landscape change."
+      }
+    },
+    "observationJa": "ラトビアの景観（Old Riga panorama）",
+    "observationEn": "Old Riga panorama"
+  },
+  {
+    "id": "tp-original-image-v6-mc-e",
+    "country": "mc",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hafen_und_Felsen_von_Monaco-La_Turbie.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mc-2.jpg",
+      "sha256": "d0b7a71d926cddb7145769a6ced0f7bbc2f6fd6f08b6c623b399b3601d55f7d6"
+    },
+    "prompt": "モナコの しゃしんには、うみの どんな ばしょが ありますか？",
+    "choices": [
+      "ひょうが",
+      "さばく",
+      "みなと",
+      "たき"
+    ],
+    "correctIndex": 2,
+    "explanation": "この しゃしんは モナコの みなとを うつしています。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of coastal place is shown in this Monaco photo?",
+        "choices": [
+          "A glacier",
+          "A desert",
+          "A harbor",
+          "A waterfall"
+        ],
+        "explanation": "This photo shows Monaco's harbor."
+      }
+    },
+    "observationJa": "モナコの景観（Hafen und Felsen von Monaco-La Turbie）",
+    "observationEn": "Hafen und Felsen von Monaco-La Turbie"
+  },
+  {
+    "id": "tp-original-image-v6-mc-h",
+    "country": "mc",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hafen_und_Felsen_von_Monaco-La_Turbie.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mc-2.jpg",
+      "sha256": "d0b7a71d926cddb7145769a6ced0f7bbc2f6fd6f08b6c623b399b3601d55f7d6"
+    },
+    "prompt": "モナコの海岸と市街地の関係から土地利用の制約を考えるには？",
+    "choices": [
+      "海の色だけ",
+      "建物の名前だけ",
+      "写真のサイズだけ",
+      "地形の標高と土地利用の分布"
+    ],
+    "correctIndex": 3,
+    "explanation": "地形と土地利用を重ねると、限られた土地の使い方を考察できます。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence helps investigate land-use constraints in coastal Monaco?",
+        "choices": [
+          "Sea color alone",
+          "Building names alone",
+          "Photo size alone",
+          "Elevation and the distribution of land uses"
+        ],
+        "explanation": "Combining terrain and land-use maps helps study use of limited land."
+      }
+    },
+    "observationJa": "モナコの景観（Hafen und Felsen von Monaco-La Turbie）",
+    "observationEn": "Hafen und Felsen von Monaco-La Turbie"
+  },
+  {
+    "id": "tp-original-image-v6-qa-e",
+    "country": "qa",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khor_Al_Adaid_Inland_Sea_and_desert_in_Katar.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/qa-2.jpg",
+      "sha256": "257106bc11254b8f976c5b47b76a9d12a297f7d022fb4f09a732d12bbec62ef5"
+    },
+    "prompt": "ホール・アル・ウデイドの しゃしんで みられる けしきの くみあわせは？",
+    "choices": [
+      "うみと さばく",
+      "もりと ひょうが",
+      "たきと ゆきやま",
+      "みずうみと こおり"
+    ],
+    "correctIndex": 0,
+    "explanation": "カタールの うみと さばくが となりあう けしきです。",
+    "translations": {
+      "en": {
+        "prompt": "What combination of landscapes is shown at Khor Al Adaid?",
+        "choices": [
+          "Sea and desert",
+          "Forest and glacier",
+          "Waterfall and snowy mountains",
+          "Lake and ice"
+        ],
+        "explanation": "This Qatar landscape combines sea and desert."
+      }
+    },
+    "observationJa": "ホール・アル・ウデイド",
+    "observationEn": "Khor Al Adaid"
+  },
+  {
+    "id": "tp-original-image-v6-qa-h",
+    "country": "qa",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khor_Al_Adaid_Inland_Sea_and_desert_in_Katar.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/qa-2.jpg",
+      "sha256": "257106bc11254b8f976c5b47b76a9d12a297f7d022fb4f09a732d12bbec62ef5"
+    },
+    "prompt": "砂漠と海が接する地域で砂の移動を調べるため、何を記録するとよい？",
+    "choices": [
+      "観光客の国籍だけ",
+      "風向・風速・波と砂丘の位置の変化",
+      "砂の色だけ",
+      "撮影者の人数"
+    ],
+    "correctIndex": 1,
+    "explanation": "風や水による砂の移動は継続的な地形観測と合わせて検討します。",
+    "translations": {
+      "en": {
+        "prompt": "What records would help study sand movement where desert meets sea?",
+        "choices": [
+          "Tourists' nationalities alone",
+          "Wind direction and speed, waves and changing dune positions",
+          "Sand color alone",
+          "Number of photographers"
+        ],
+        "explanation": "Sand movement by wind and water can be studied through repeated landform observations."
+      }
+    },
+    "observationJa": "ホール・アル・ウデイド",
+    "observationEn": "Khor Al Adaid"
+  },
+  {
+    "id": "tp-original-image-v6-ro-e",
+    "country": "ro",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danube_Delta,_fisherman.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ro-2.jpg",
+      "sha256": "ffcdee7577a21629333654288ac7ac0cdf1f83ea4265ef2619c5e96f3557e39c"
+    },
+    "prompt": "ドナウがわの しゃしんの ひとは なにを する しごとを していますか？",
+    "choices": [
+      "くるまを つくる",
+      "パンを やく",
+      "ゆきを かく",
+      "さかなを とる"
+    ],
+    "correctIndex": 3,
+    "explanation": "しゃしんは ドナウがわの デルタの りょうしを うつしています。",
+    "translations": {
+      "en": {
+        "prompt": "What work is associated with the person shown in the Danube Delta photo?",
+        "choices": [
+          "Making cars",
+          "Baking bread",
+          "Shoveling snow",
+          "Fishing"
+        ],
+        "explanation": "The photo shows a fisherman in the Danube Delta."
+      }
+    },
+    "observationJa": "ドナウ・デルタ",
+    "observationEn": "Danube Delta"
+  },
+  {
+    "id": "tp-original-image-v6-ro-h",
+    "country": "ro",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danube_Delta,_fisherman.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ro-2.jpg",
+      "sha256": "ffcdee7577a21629333654288ac7ac0cdf1f83ea4265ef2619c5e96f3557e39c"
+    },
+    "prompt": "ドナウ・デルタで漁業と生態系保全を両立する方法を検討するには？",
+    "choices": [
+      "魚の個体数・漁獲量・漁期の記録",
+      "漁師一人の写真だけ",
+      "河川名の由来だけ",
+      "観光案内のページ数"
+    ],
+    "correctIndex": 0,
+    "explanation": "生物資源の変化と利用の実態を合わせて調べます。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence would help assess sustainable fishing in the Danube Delta?",
+        "choices": [
+          "Fish populations, catches and fishing-season records",
+          "One fisherman's photo alone",
+          "The river name's origin alone",
+          "Brochure page count"
+        ],
+        "explanation": "Compare changes in fish populations with fishing practices."
+      }
+    },
+    "observationJa": "ドナウ・デルタ",
+    "observationEn": "Danube Delta"
+  },
+  {
+    "id": "tp-original-image-v6-sg-e",
+    "country": "sg",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Branches_of_a_Ficus_kurzii_reflecting_in_the_water_at_Singapore_Botanic_Gardens.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sg-2.jpg",
+      "sha256": "c14920970eebe7e1af98c74a6d75e81bed405fb70764c18ff31ebec484b234ca"
+    },
+    "prompt": "シンガポールの しょくぶつえんの しゃしんでは、きの えだが どこに うつっていますか？",
+    "choices": [
+      "すなの うえ",
+      "みずの ひょうめん",
+      "そらの くも",
+      "いしの かべ"
+    ],
+    "correctIndex": 1,
+    "explanation": "きの えだが いけの みずに うつっています。",
+    "translations": {
+      "en": {
+        "prompt": "Where are the tree branches reflected in this garden photo?",
+        "choices": [
+          "On the sand",
+          "On the water surface",
+          "In the clouds",
+          "On a stone wall"
+        ],
+        "explanation": "The branches are reflected in the pond."
+      }
+    },
+    "observationJa": "シンガポールの景観（Branches of a Ficus kurzii reflecting in the water at Singapore Botanic Gardens）",
+    "observationEn": "Branches of a Ficus kurzii reflecting in the water at Singapore Botanic Gardens"
+  },
+  {
+    "id": "tp-original-image-v6-sg-h",
+    "country": "sg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Branches_of_a_Ficus_kurzii_reflecting_in_the_water_at_Singapore_Botanic_Gardens.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sg-2.jpg",
+      "sha256": "c14920970eebe7e1af98c74a6d75e81bed405fb70764c18ff31ebec484b234ca"
+    },
+    "prompt": "都市の植物園が生物多様性に果たす役割を評価するには？",
+    "choices": [
+      "園の面積だけ",
+      "入園者数だけ",
+      "栽培種・在来種・保全活動の記録",
+      "木一本の写真だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "植物園の保全上の役割は、複数の植物と管理活動の資料から評価します。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence would help assess the role of an urban botanical garden in biodiversity?",
+        "choices": [
+          "Garden area alone",
+          "Visitor numbers alone",
+          "Records of cultivated and native species and conservation programs",
+          "One tree photo alone"
+        ],
+        "explanation": "Assess conservation roles through species and management records."
+      }
+    },
+    "observationJa": "シンガポールの景観（Branches of a Ficus kurzii reflecting in the water at Singapore Botanic Gardens）",
+    "observationEn": "Branches of a Ficus kurzii reflecting in the water at Singapore Botanic Gardens"
+  },
+  {
+    "id": "tp-original-image-v6-sv-m",
+    "country": "sv",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ES_Joya_Ceren_05_2012_Estructura_3_Area_3_1470.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sv-1.jpg",
+      "sha256": "8392e589043ebe1cc13247dca46a5330cf78582915c90f35e5c86ca969dfd579"
+    },
+    "prompt": "ホヤ・デ・セレン遺跡が地中に埋まった原因は？",
+    "choices": [
+      "火山の噴火",
+      "氷河の移動",
+      "現代の地下鉄工事",
+      "海底の地滑り"
+    ],
+    "correctIndex": 0,
+    "explanation": "資料によると、このマヤの集落は火山噴火で埋まりました。",
+    "translations": {
+      "en": {
+        "prompt": "What caused the burial of the settlement at Joya de Cerén?",
+        "choices": [
+          "A volcanic eruption",
+          "Glacier movement",
+          "Modern subway construction",
+          "A submarine landslide"
+        ],
+        "explanation": "The source describes a Maya settlement buried by a volcanic eruption."
+      }
+    },
+    "observationJa": "ホヤ・デ・セレン遺跡",
+    "observationEn": "Joya de Cerén Archaeological Site"
+  },
+  {
+    "id": "tp-original-image-v6-sv-h",
+    "country": "sv",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ES_Joya_Ceren_05_2012_Estructura_3_Area_3_1470.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sv-1.jpg",
+      "sha256": "8392e589043ebe1cc13247dca46a5330cf78582915c90f35e5c86ca969dfd579"
+    },
+    "prompt": "ホヤ・デ・セレンで当時の日常生活を復元する際に重要な証拠は？",
+    "choices": [
+      "一枚の遠景写真だけ",
+      "住居跡と出土した生活道具の位置関係",
+      "遺跡名の長さ",
+      "現代の観光客数"
+    ],
+    "correctIndex": 1,
+    "explanation": "遺物がどこで発見されたかを含めて調べると、当時の生活空間を考察できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence helps reconstruct everyday life at Joya de Cerén?",
+        "choices": [
+          "One distant photo alone",
+          "Spatial relationships between homes and excavated household objects",
+          "Length of the site name",
+          "Modern tourist numbers"
+        ],
+        "explanation": "Artifact contexts help reconstruct how past living spaces were used."
+      }
+    },
+    "observationJa": "ホヤ・デ・セレン遺跡",
+    "observationEn": "Joya de Cerén Archaeological Site"
+  },
+  {
+    "id": "tp-original-image-v6-td-m",
+    "country": "td",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:S46-84-051_-_STS-046_-_Ennedi_Plateau,_Chad-Sudan_Border,_Africa_-_DPLA_-_a597da0ede3522f40d8d97f275c9fc90.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/td-2.jpg",
+      "sha256": "e869648147b9eab76210036259453a92887881cb0d5a7950ce62ea6a351394ef"
+    },
+    "prompt": "エネディ高地のこの写真はどのような視点から撮影された？",
+    "choices": [
+      "海底",
+      "地面のすぐ近く",
+      "宇宙から見下ろす視点",
+      "洞窟の中"
+    ],
+    "correctIndex": 2,
+    "explanation": "資料は宇宙から撮影されたサハラ東部の地形を紹介しています。",
+    "translations": {
+      "en": {
+        "prompt": "From what viewpoint was this Ennedi Plateau image taken?",
+        "choices": [
+          "Under the sea",
+          "Just above the ground",
+          "A view from space",
+          "Inside a cave"
+        ],
+        "explanation": "The source documents an image from space of the eastern Sahara landscape."
+      }
+    },
+    "observationJa": "チャド・エネディ高地の衛星写真",
+    "observationEn": "Ennedi Chad landscape"
+  },
+  {
+    "id": "tp-original-image-v6-td-h",
+    "country": "td",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:S46-84-051_-_STS-046_-_Ennedi_Plateau,_Chad-Sudan_Border,_Africa_-_DPLA_-_a597da0ede3522f40d8d97f275c9fc90.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/td-2.jpg",
+      "sha256": "e869648147b9eab76210036259453a92887881cb0d5a7950ce62ea6a351394ef"
+    },
+    "prompt": "エネディ高地の衛星写真を利用して風食の変化を検証するには？",
+    "choices": [
+      "異なる縮尺の一枚ずつを無条件に比較する",
+      "画像の容量だけで風食量を求める",
+      "撮影者の国籍を調べる",
+      "同じ範囲の時系列画像と風の観測を比較する"
+    ],
+    "correctIndex": 3,
+    "explanation": "撮影範囲・縮尺・時期をそろえて地形の変化を比較します。",
+    "translations": {
+      "en": {
+        "prompt": "How could satellite images help investigate changes caused by wind erosion at Ennedi?",
+        "choices": [
+          "Compare single images at different scales without adjustment",
+          "Infer erosion from file size",
+          "Research the photographer's nationality",
+          "Compare time-series images of the same area and wind observations"
+        ],
+        "explanation": "Match coverage, scale and timing when comparing landform changes."
+      }
+    },
+    "observationJa": "チャド・エネディ高地の衛星写真",
+    "observationEn": "Ennedi Chad landscape"
+  },
+  {
+    "id": "tp-original-image-v6-tg-m",
+    "country": "tg",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Koutammakou,_pays_des_Batammariba_du_Togo.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tg-1.jpg",
+      "sha256": "3a457a229875fd5fee75464b9a3b5e3a728b3e3a7641131d395c1244c2fad484"
+    },
+    "prompt": "クタマクの文化的景観を学ぶ際、建物と合わせて理解したいものは？",
+    "choices": [
+      "大都市の地下鉄路線",
+      "地域に受け継がれる暮らしや習慣",
+      "現代の宇宙船の構造",
+      "北極の海氷"
+    ],
+    "correctIndex": 1,
+    "explanation": "資料は物質的な景観と無形の文化が関わる地域を紹介しています。",
+    "translations": {
+      "en": {
+        "prompt": "When studying Koutammakou, what should be understood alongside its buildings?",
+        "choices": [
+          "Metropolitan subway routes",
+          "Local ways of life and traditions",
+          "Modern spacecraft design",
+          "Arctic sea ice"
+        ],
+        "explanation": "The source describes a landscape where tangible and intangible heritage are intertwined."
+      }
+    },
+    "observationJa": "クタマク",
+    "observationEn": "Koutammakou"
+  },
+  {
+    "id": "tp-original-image-v6-tg-h",
+    "country": "tg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Koutammakou,_pays_des_Batammariba_du_Togo.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tg-1.jpg",
+      "sha256": "3a457a229875fd5fee75464b9a3b5e3a728b3e3a7641131d395c1244c2fad484"
+    },
+    "prompt": "クタマクの文化を外部からの写真だけで紹介する場合の注意点は？",
+    "choices": [
+      "建物の形だけで文化を評価する",
+      "一枚を全地域の代表とする",
+      "地域の人々の説明や視点を取り入れる",
+      "外見だけから全住民の考えを決める"
+    ],
+    "correctIndex": 2,
+    "explanation": "文化的景観には地域の人々の知識や暮らしも関係しています。",
+    "translations": {
+      "en": {
+        "prompt": "What is important when presenting Koutammakou's culture using photographs taken by outsiders?",
+        "choices": [
+          "Judge culture only by building shapes",
+          "Treat one photo as representative of the whole region",
+          "Include local people's accounts and perspectives",
+          "Infer everyone's views from appearances"
+        ],
+        "explanation": "Cultural landscapes include local knowledge and ways of life."
+      }
+    },
+    "observationJa": "クタマク",
+    "observationEn": "Koutammakou"
+  },
+  {
+    "id": "tp-original-image-v6-sz-m",
+    "country": "sz",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mlilwane_Wildlife_Sanctuary_in_Eswatini_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sz-1.jpg",
+      "sha256": "f57765c538aefdeb8792de1058c0e813da1365774f9702e02174140df16ed021"
+    },
+    "prompt": "ムリルワネは何を守ることを目的とした場所？",
+    "choices": [
+      "空港の滑走路",
+      "地下鉄の車両",
+      "工業製品の倉庫",
+      "野生生物とその生息環境"
+    ],
+    "correctIndex": 3,
+    "explanation": "ムリルワネはエスワティニの野生生物保護区です。",
+    "translations": {
+      "en": {
+        "prompt": "What is Mlilwane Wildlife Sanctuary intended to protect?",
+        "choices": [
+          "Airport runways",
+          "Subway vehicles",
+          "Industrial warehouses",
+          "Wildlife and habitat"
+        ],
+        "explanation": "Mlilwane is a wildlife sanctuary in Eswatini."
+      }
+    },
+    "observationJa": "ムリルワネ野生生物保護区",
+    "observationEn": "Mlilwane Wildlife Sanctuary"
+  },
+  {
+    "id": "tp-original-image-v6-sz-h",
+    "country": "sz",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mlilwane_Wildlife_Sanctuary_in_Eswatini_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sz-1.jpg",
+      "sha256": "f57765c538aefdeb8792de1058c0e813da1365774f9702e02174140df16ed021"
+    },
+    "prompt": "野生生物保護区の活動が有効か判断するには？",
+    "choices": [
+      "生息環境と個体数を長期的に監視した記録",
+      "来訪者数だけ",
+      "一日の天候だけ",
+      "保護区の名称だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "保全の成果を判断するには継続的な観察が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence would help assess the effectiveness of wildlife conservation at this sanctuary?",
+        "choices": [
+          "Long-term habitat and population monitoring",
+          "Visitor counts alone",
+          "One day's weather alone",
+          "The sanctuary name alone"
+        ],
+        "explanation": "Conservation outcomes require monitoring over time."
+      }
+    },
+    "observationJa": "ムリルワネ野生生物保護区",
+    "observationEn": "Mlilwane Wildlife Sanctuary"
+  },
+  {
+    "id": "tp-original-image-v6-st-e",
+    "country": "st",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A3o_Grande_et_C%C3%A3o_Pequeno_%C3%A0_S%C3%A3o_Tom%C3%A9_(1).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/st-2.jpg",
+      "sha256": "13cc2832d093bdea0f00cb34f456b05a6fb32b3bb6bdf3eb7c77379e4502c85d"
+    },
+    "prompt": "サントメとうの しゃしんに ある カオ・グランデと カオ・ペケーノは なに？",
+    "choices": [
+      "うみの いきもの",
+      "まちの でんしゃ",
+      "やまの みね",
+      "おおきな ふね"
+    ],
+    "correctIndex": 2,
+    "explanation": "この しゃしんは ふねから ふたつの みねを うつした ものです。",
+    "translations": {
+      "en": {
+        "prompt": "What are Cão Grande and Cão Pequeno in this São Tomé photo?",
+        "choices": [
+          "Sea animals",
+          "City trains",
+          "Mountain peaks",
+          "Large ships"
+        ],
+        "explanation": "This photograph shows the two peaks from a boat."
+      }
+    },
+    "observationJa": "サントメ・プリンシペの景観（Cão Grande et Cão Pequeno à São Tomé (1)）",
+    "observationEn": "Cão Grande et Cão Pequeno à São Tomé (1)"
+  },
+  {
+    "id": "tp-original-image-v6-st-h",
+    "country": "st",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A3o_Grande_et_C%C3%A3o_Pequeno_%C3%A0_S%C3%A3o_Tom%C3%A9_(1).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/st-2.jpg",
+      "sha256": "13cc2832d093bdea0f00cb34f456b05a6fb32b3bb6bdf3eb7c77379e4502c85d"
+    },
+    "prompt": "海上から写した山の見かけの大きさから、実際の標高を比べる場合に注意すべき点は？",
+    "choices": [
+      "山の色だけ",
+      "画像の横幅だけ",
+      "島名の文字数",
+      "撮影地点からの距離と地形の標高資料"
+    ],
+    "correctIndex": 3,
+    "explanation": "写真の遠近によって見かけの大きさは変わるため、標高資料も必要です。",
+    "translations": {
+      "en": {
+        "prompt": "What matters when comparing actual mountain elevations from their apparent sizes in this offshore photograph?",
+        "choices": [
+          "Mountain color alone",
+          "Image width alone",
+          "Length of island names",
+          "Distance from the camera and elevation data"
+        ],
+        "explanation": "Perspective changes apparent size, so elevation data are also needed."
+      }
+    },
+    "observationJa": "サントメ・プリンシペの景観（Cão Grande et Cão Pequeno à São Tomé (1)）",
+    "observationEn": "Cão Grande et Cão Pequeno à São Tomé (1)"
+  },
+  {
+    "id": "tp-original-image-v6-sn-e",
+    "country": "sn",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senegal_Gor%C3%A9e_island_harbor.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sn-2.jpg",
+      "sha256": "e3eb0aad4caae6220c8cddc3addb01b598e444b61831f32b5fe2751d4dce0e56"
+    },
+    "prompt": "ゴレとうの しゃしんが しょうかいする ばしょは？",
+    "choices": [
+      "みなと",
+      "ひょうが",
+      "さばく",
+      "ゆきやま"
+    ],
+    "correctIndex": 0,
+    "explanation": "ゴレとうの みなとの しゃしんです。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of place is introduced by this Gorée Island photo?",
+        "choices": [
+          "A harbor",
+          "A glacier",
+          "A desert",
+          "A snowy mountain"
+        ],
+        "explanation": "This photo shows the harbor of Gorée Island."
+      }
+    },
+    "observationJa": "セネガルの景観（Senegal Gorée island harbor）",
+    "observationEn": "Senegal Gorée island harbor"
+  },
+  {
+    "id": "tp-original-image-v6-sn-h",
+    "country": "sn",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senegal_Gor%C3%A9e_island_harbor.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sn-2.jpg",
+      "sha256": "e3eb0aad4caae6220c8cddc3addb01b598e444b61831f32b5fe2751d4dce0e56"
+    },
+    "prompt": "ゴレ島の港の歴史を学ぶ際、景観写真だけでなく重視すべき資料は？",
+    "choices": [
+      "現在の水温だけ",
+      "交易記録と地域の人々の歴史に関する資料",
+      "現在の船の色だけ",
+      "一枚の現代写真だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "歴史的な港の役割や人々の経験は、複数の歴史資料から学ぶ必要があります。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence should accompany a harbor photograph when studying the history of Gorée Island?",
+        "choices": [
+          "Current water temperature alone",
+          "Trade records and sources on local people's history",
+          "Modern ship colors alone",
+          "One modern photograph alone"
+        ],
+        "explanation": "Understanding a historic harbor and people's experiences requires multiple historical sources."
+      }
+    },
+    "observationJa": "セネガルの景観（Senegal Gorée island harbor）",
+    "observationEn": "Senegal Gorée island harbor"
+  },
+  {
+    "id": "tp-original-image-v6-rw-m",
+    "country": "rw",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ground_of_Kigali_genocide_memorials.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/rw-2.jpg",
+      "sha256": "062b571b380ec68eb1808bc9aae1986c7eacd1d1dd747530ae3a67558fd6f4bb"
+    },
+    "prompt": "キガリの記念施設に写る「Kwibuka」という言葉が関連する主題は？",
+    "choices": [
+      "競技記録の更新",
+      "新しい鉄道の開通",
+      "農産物の品評",
+      "記憶と追悼"
+    ],
+    "correctIndex": 3,
+    "explanation": "この写真はジェノサイドの犠牲者を記憶する場所を紹介しています。",
+    "translations": {
+      "en": {
+        "prompt": "What theme is associated with the word Kwibuka at the Kigali memorial?",
+        "choices": [
+          "Breaking sports records",
+          "Opening a new railway",
+          "Judging agricultural produce",
+          "Remembrance and commemoration"
+        ],
+        "explanation": "The photograph documents a place of remembrance for victims of genocide."
+      }
+    },
+    "observationJa": "ジェノサイド記憶の場所",
+    "observationEn": "Genocide Memorial Sites"
+  },
+  {
+    "id": "tp-original-image-v6-rw-h",
+    "country": "rw",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ground_of_Kigali_genocide_memorials.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/rw-2.jpg",
+      "sha256": "062b571b380ec68eb1808bc9aae1986c7eacd1d1dd747530ae3a67558fd6f4bb"
+    },
+    "prompt": "キガリの記念施設の写真を歴史学習に利用する際に適切な姿勢は？",
+    "choices": [
+      "犠牲者への敬意を保ち、歴史資料と当事者の証言を学ぶ",
+      "施設の見た目だけで歴史を判断する",
+      "悲劇を単なる娯楽として扱う",
+      "写真の美しさだけで評価する"
+    ],
+    "correctIndex": 0,
+    "explanation": "追悼施設は人々の経験と歴史を尊重しながら学ぶ場所です。",
+    "translations": {
+      "en": {
+        "prompt": "What is an appropriate approach when using a photo of the Kigali memorial in history education?",
+        "choices": [
+          "Respect victims and study historical sources and testimony",
+          "Judge history only by the site's appearance",
+          "Treat tragedy as entertainment",
+          "Evaluate only the photo's beauty"
+        ],
+        "explanation": "Memorial sites call for respectful learning about history and human experiences."
+      }
+    },
+    "observationJa": "ジェノサイド記憶の場所",
+    "observationEn": "Genocide Memorial Sites"
+  },
+  {
+    "id": "tp-original-image-v6-gw-m",
+    "country": "gw",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_building_independence_Guinea-Bissau_Madina_de_Bo%C3%A9.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gw-2.jpg",
+      "sha256": "8d29ed46061d40c061da196c4d3339ff5c3fc68ebbe6215b4fc12696a7261bb8"
+    },
+    "prompt": "マディナ・ド・ボエのこの記念建物が伝える歴史上の出来事は？",
+    "choices": [
+      "オリンピック開催",
+      "ギニアビサウの独立宣言",
+      "最初の宇宙飛行",
+      "国際鉄道の開通"
+    ],
+    "correctIndex": 1,
+    "explanation": "資料は1973年9月24日の独立宣言を記念する建物と説明しています。",
+    "translations": {
+      "en": {
+        "prompt": "What historic event is commemorated by this building at Madina de Boé?",
+        "choices": [
+          "Hosting the Olympics",
+          "Guinea-Bissau's declaration of independence",
+          "The first spaceflight",
+          "Opening of an international railway"
+        ],
+        "explanation": "The source identifies a memorial to the declaration of independence on 24 September 1973."
+      }
+    },
+    "observationJa": "ギニアビサウ・マディナ・ド・ボエの建物",
+    "observationEn": "Bissau Guinea Bissau buildings"
+  },
+  {
+    "id": "tp-original-image-v6-gw-h",
+    "country": "gw",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_building_independence_Guinea-Bissau_Madina_de_Bo%C3%A9.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gw-2.jpg",
+      "sha256": "8d29ed46061d40c061da196c4d3339ff5c3fc68ebbe6215b4fc12696a7261bb8"
+    },
+    "prompt": "独立宣言を記念する建物の写真から歴史的経緯を深く学ぶには？",
+    "choices": [
+      "現代の観光客数",
+      "写真の撮影機材だけ",
+      "独立宣言の文書と複数の立場からの歴史資料",
+      "建物の外観だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "記念建物は歴史への入口です。文書や異なる視点から出来事の背景を学びます。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence would deepen understanding of the history behind this independence memorial?",
+        "choices": [
+          "Modern visitor counts",
+          "Camera equipment alone",
+          "The declaration and historical sources from multiple perspectives",
+          "Building appearance alone"
+        ],
+        "explanation": "Memorials introduce history; documents and diverse perspectives help explain its context."
+      }
+    },
+    "observationJa": "ギニアビサウ・マディナ・ド・ボエの建物",
+    "observationEn": "Bissau Guinea Bissau buildings"
   }
 ]
