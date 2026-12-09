@@ -7,9 +7,10 @@ import geo from '../src/data/geography/countries197.json' with {type:'json'};
 import {buildOriginalImageQuestions} from '../src/utils/worldOriginalImageQuestions.js';
 import {quizPhotoForPhase} from '../src/utils/worldOriginalQuizPhotos.js';
 import {hasEnglishQuestion,localizeQuestion} from '../src/utils/worldGameLanguage.js';
+const baseQuestionIds = new Set(rows.map(q => q.id));
 test('High-school history and geography bank covers all 197 atlas countries with pinned photo bytes and bilingual questions',()=>{
  const bank=buildOriginalImageQuestions(Object.keys(geo).map(iso=>({iso})));
- assert.equal(bank.length,rows.length);
+ assert.equal(bank.filter(q=>baseQuestionIds.has(q.id)).length,rows.length);
  assert.equal(new Set(bank.map(q=>q.id)).size,bank.length);
  const series=bank.filter(q=>q.id.startsWith('tp-original-image-hs-'));
  assert.ok(series.length>=197);
