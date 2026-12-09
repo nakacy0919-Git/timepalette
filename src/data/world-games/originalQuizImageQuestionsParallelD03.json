@@ -449,25 +449,25 @@
       "deliveryUrl": "/geography/photos197/jm-2.jpg",
       "sha256": "1455215d3b1370b32cb32a0d4b0a5fc4502ba3207998ac380ffec3428bc6eea4"
     },
-    "prompt": "ジャマイカの Dunn's River Falls の falls は ここでは なにを いみする？",
+    "prompt": "ジャマイカの ダンズリバーの たきを しょうかいする『water flows downstream』の downstream は どちらの ほう？",
     "choices": [
-      "たき",
-      "さばく",
-      "はたけ",
-      "いけ"
+      "かわの したの ほう",
+      "かわの はじまりの ほう",
+      "そらの ほう",
+      "かわから はなれる ほう"
     ],
     "correctIndex": 0,
-    "explanation": "Falls は みずが たかい ところから おちる たきを いみします。",
+    "explanation": "downstream は みずが ながれていく かわの したの ほうです。",
     "translations": {
       "en": {
-        "prompt": "What does falls mean in the name Dunn's River Falls?",
+        "prompt": "In a description of Jamaica's Dunn's River Falls, what does downstream mean in 'water flows downstream'?",
         "choices": [
-          "Waterfall",
-          "Desert",
-          "Field",
-          "Pond"
+          "In the direction the river flows",
+          "Toward the river's source",
+          "Toward the sky",
+          "Away from the river"
         ],
-        "explanation": "In a place name, falls refers to a waterfall."
+        "explanation": "Downstream means in the direction of the river's flow."
       }
     },
     "observationJa": "ダンズ・リバー・フォールズ",
