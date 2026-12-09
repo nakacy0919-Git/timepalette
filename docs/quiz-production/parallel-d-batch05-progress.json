@@ -1,0 +1,241 @@
+{
+  "updatedDate": "2026-12-10",
+  "ownerLane": "parallel-d",
+  "branch": "feat/photo-quiz-parallel-d-20261210",
+  "newFile": "src/data/world-games/originalQuizImageQuestionsParallelD05.json",
+  "batch": 5,
+  "newRows": 24,
+  "laneStagedTotal": 120,
+  "domains": {
+    "lifeCulture": 4,
+    "place": 4,
+    "time": 4,
+    "thinkConnect": 4,
+    "language": 4,
+    "japanConnection": 4
+  },
+  "gradeBands": {
+    "middle": 10,
+    "high": 7,
+    "elementary": 7
+  },
+  "status": "staged only; cross-lane exact duplicate check pending; visual/browser and final editorial review pending",
+  "topics": [
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-bd-001",
+      "country": "bd",
+      "domain": "lifeCulture",
+      "prompt": "パハルプールの仏教僧院の中央にある聖堂は、上から見た平面がどのような形？",
+      "enPrompt": "What is the ground-plan shape of the central shrine at Paharpur monastery?",
+      "answer": "Cruciform",
+      "photo": "/geography/photos197/bd-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-in-002",
+      "country": "in",
+      "domain": "lifeCulture",
+      "prompt": "ハンピの寺院に設けられた広い街路と柱のある建物は、寺院祭礼で何を移動させるために使われた？",
+      "enPrompt": "What moved along the broad ceremonial streets associated with temples at Hampi?",
+      "answer": "Festival chariots",
+      "photo": "/geography/photos197/in-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-my-003",
+      "country": "my",
+      "domain": "lifeCulture",
+      "prompt": "マラッカの歴史的な街並みに多いショップハウスは、一般にどのような用途を組み合わせた建物？",
+      "enPrompt": "What functions are generally combined in the shophouses characteristic of historic Melaka?",
+      "answer": "Shop and dwelling",
+      "photo": "/geography/photos197/my-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-la-004",
+      "country": "la",
+      "domain": "place",
+      "prompt": "ワット・プーの文化的景観では、寺院群を配置する軸はプーカオ山と何を結ぶ？",
+      "enPrompt": "The planned landscape of Vat Phou connects Phou Kao Mountain with which geographical feature?",
+      "answer": "Mekong River",
+      "photo": "/geography/photos197/la-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-sa-005",
+      "country": "sa",
+      "domain": "time",
+      "prompt": "ヘグラのナバテア人の装飾墓は紀元前1世紀から紀元1世紀のものが多い。この範囲に入る年は？",
+      "enPrompt": "Many decorated Nabataean tombs at Hegra date from the first centuries BCE and CE. Which year falls within that range?",
+      "answer": "40 BCE",
+      "photo": "/geography/photos197/sa-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-qa-006",
+      "country": "qa",
+      "domain": "lifeCulture",
+      "prompt": "アル・ズバラ遺跡で真珠採取の歴史を直接示す出土品としてユネスコが挙げるものは？",
+      "enPrompt": "Which excavated object is identified by UNESCO as evidence of pearl diving at Al Zubarah?",
+      "answer": "Pearl divers' weights",
+      "photo": "/geography/photos197/qa-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-np-007",
+      "country": "np",
+      "domain": "place",
+      "prompt": "ネパールの ナムチェバザールの ような やまの まちで、たかさを くらべるとき、うみの たかさを 0と して はかる ものは？",
+      "enPrompt": "What measures how high a place such as Namche Bazaar is above sea level?",
+      "answer": "Elevation",
+      "photo": "/geography/photos197/np-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-af-008",
+      "country": "af",
+      "domain": "thinkConnect",
+      "prompt": "バーミヤン渓谷の石窟壁面の変化を保存調査で把握するために、どの方法が適切？",
+      "enPrompt": "Which method helps conservators track changes to cave surfaces in the Bamiyan Valley?",
+      "answer": "Compare detailed records of the same locations over time",
+      "photo": "/geography/photos197/af-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-pk-009",
+      "country": "pk",
+      "domain": "language",
+      "prompt": "パキスタンの Badshahi Mosque の mosque は どんな ばしょ？",
+      "enPrompt": "What is a mosque, as in Badshahi Mosque?",
+      "answer": "A place of Muslim worship",
+      "photo": "/geography/photos197/pk-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-lk-010",
+      "country": "lk",
+      "domain": "thinkConnect",
+      "prompt": "シーギリヤの岩山に登る経路の傾斜を調べるには、水平距離と何を測るとよい？",
+      "enPrompt": "To estimate the slope of a route up Sigiriya, what should be measured along with horizontal distance?",
+      "answer": "Change in elevation",
+      "photo": "/geography/photos197/lk-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-mv-011",
+      "country": "mv",
+      "domain": "japanConnection",
+      "prompt": "モルディブのバー環礁と沖縄のサンゴ礁で、海水温上昇と白化の関係を比較するには？",
+      "enPrompt": "How could researchers compare the relationship between warming seawater and coral bleaching in Baa Atoll and Okinawa?",
+      "answer": "Monitor water temperature and bleaching rates using consistent methods",
+      "photo": "/geography/photos197/mv-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-cn-012",
+      "country": "cn",
+      "domain": "place",
+      "prompt": "万里の長城の山地に沿った経路を地形図で調べるとき、尾根の特徴はどれ？",
+      "enPrompt": "When studying mountain sections of the Great Wall on a topographic map, what is a ridge?",
+      "answer": "A linear area of high ground between valleys",
+      "photo": "/geography/photos197/cn-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-tw-013",
+      "country": "tw",
+      "domain": "thinkConnect",
+      "prompt": "台北101のような高層建築の揺れの変化を地震時に記録するため、どの測定器が直接役立つ？",
+      "enPrompt": "Which instrument directly helps record shaking in a tall building such as Taipei 101 during an earthquake?",
+      "answer": "Accelerometer",
+      "photo": "/geography/photos197/tw-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-kr-014",
+      "country": "kr",
+      "domain": "japanConnection",
+      "prompt": "韓国の昌徳宮と日本の伝統的な木造建築の修理方法を比較するとき、木の継ぎ手について何を記録するとよい？",
+      "enPrompt": "What should be recorded to compare traditional timber joints at Changdeokgung and historic Japanese buildings?",
+      "answer": "Joint shapes and timber materials",
+      "photo": "/geography/photos197/kr-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-kp-015",
+      "country": "kp",
+      "domain": "language",
+      "prompt": "高麗時代の王陵を紹介する英語で使われる mausoleum は、どのような建物を指す？",
+      "enPrompt": "What kind of structure is a mausoleum in a description of the royal tombs of Kaesong?",
+      "answer": "A monumental tomb",
+      "photo": "/geography/photos197/kp-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-id-016",
+      "country": "id",
+      "domain": "japanConnection",
+      "prompt": "インドネシアの コモドこくりつこうえんと にほんの しぜんこうえんで、やせいの どうぶつを みつけたら どうする？",
+      "enPrompt": "What should visitors do when they find wild animals in Komodo National Park or a nature park in Japan?",
+      "answer": "Observe from the required safe distance",
+      "photo": "/geography/photos197/id-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-sg-017",
+      "country": "sg",
+      "domain": "language",
+      "prompt": "シンガポールの しょくぶつえんで きの えだを branches と しょうかいします。branch は なに？",
+      "enPrompt": "What is a branch in a description of a tree at Singapore Botanic Gardens?",
+      "answer": "Part growing out from a tree's trunk",
+      "photo": "/geography/photos197/sg-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-th-018",
+      "country": "th",
+      "domain": "time",
+      "prompt": "タイの ドイインタノンの けしきを しょうかいする はっぴょうが 10じ45ぷんから 30ぷん あります。なんじに おわる？",
+      "enPrompt": "A presentation about Doi Inthanon begins at 10:45 and lasts 30 minutes. When does it end?",
+      "answer": "11:15",
+      "photo": "/geography/photos197/th-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-kh-019",
+      "country": "kh",
+      "domain": "thinkConnect",
+      "prompt": "アンコール・ワットを水面に映した写真で、風が強くなると像が乱れるのはなぜ？",
+      "enPrompt": "Why does Angkor Wat's reflection in water become distorted when the wind creates ripples?",
+      "answer": "The orientation of the water surface keeps changing",
+      "photo": "/geography/photos197/kh-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-vn-020",
+      "country": "vn",
+      "domain": "japanConnection",
+      "prompt": "ホイアンの歴史地区と日本の歴史的な町並みで、観光による住民生活への影響を比較するには？",
+      "enPrompt": "Which method helps compare tourism's effects on residents in Hoi An and historic Japanese towns?",
+      "answer": "Compare changes in residential use and resident surveys over time",
+      "photo": "/geography/photos197/vn-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-mm-021",
+      "country": "mm",
+      "domain": "time",
+      "prompt": "バガンの写真を紹介する交流会をミャンマーUTC+6:30の14時から45分間行う。日本UTC+9での終了時刻は？",
+      "enPrompt": "A 45-minute photo exchange about Bagan begins at 14:00 in Myanmar (UTC+6:30). When does it end in Japan (UTC+9)?",
+      "answer": "17:15",
+      "photo": "/geography/photos197/mm-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-ph-022",
+      "country": "ph",
+      "domain": "place",
+      "prompt": "フィリピンの プエルトプリンセサには、じめんの したの どうくつを ながれる かわが あります。この かわは どこを ながれる？",
+      "enPrompt": "Where does an underground river such as the one at Puerto Princesa flow?",
+      "answer": "Beneath the ground",
+      "photo": "/geography/photos197/ph-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-ir-023",
+      "country": "ir",
+      "domain": "language",
+      "prompt": "イランのナクシェ・ジャハーン広場を紹介する square は、ここではどんな場所を意味する？",
+      "enPrompt": "What does square mean in the name Naqsh-e Jahan Square?",
+      "answer": "An urban public space",
+      "photo": "/geography/photos197/ir-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b05-iq-024",
+      "country": "iq",
+      "domain": "time",
+      "prompt": "イラクの アルビルの しゃしんを みる じかんが 7ぷん、はなす じかんが 13ぷんです。ぜんぶで なんぷん？",
+      "enPrompt": "A class spends seven minutes looking at an Erbil photo and thirteen minutes discussing it. How long is that altogether?",
+      "answer": "20 minutes",
+      "photo": "/geography/photos197/iq-2.jpg"
+    }
+  ]
+}
