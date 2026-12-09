@@ -1,3 +1,4 @@
+import {JAPAN_REGIONAL_CATEGORY_TOPICS} from '../data/world-games/japanRegionalCategoryTopics.js';
 import {JAPAN_PREFECTURE_TOPICS} from '../data/world-games/japanPrefectureTopics.js';
 
 // Individually selected Commons file pages. Never substitute a generic or unrelated photo.
@@ -95,8 +96,8 @@ export function commonsPhotoFromPage(page,expectedFile){
  }
  return {url,sourceUrl,title:expectedFile,author,license:normalizedLicense,licenseUrl:normalizedUrl,stage:'question',kind:'subject',localAsset:false,changes:'Resized, uncropped',photoReview:'Named Commons file; license metadata checked at load; visual review pending'};
 }
-export async function resolvePrefecturePhotos(fetcher=fetch){
- const entries=Object.entries(PREFECTURE_PHOTO_FILES);
+export async function resolvePrefecturePhotos(fetcher=fetch, fileMap=PREFECTURE_PHOTO_FILES){
+ const entries=Object.entries(fileMap);
  const files=entries.map(e=>e[1]);
  const photos=(await Promise.all(chunks(files).map(async group=>{
   const q=await request(COMMONS,{prop:'imageinfo',iiprop:'url|mime|extmetadata',iiurlwidth:'640',iiextmetadatafilter:'Artist|Attribution|LicenseShortName|LicenseUrl|Restrictions',titles:group.map(file=>'File:'+file).join('|')},fetcher);
@@ -135,6 +136,21 @@ export function buildPrefectureQuestions(photos){
   });
  });
 }
+// Each new topic has three independently authored grade-specific questions.
+export function buildRegionalCategoryQuestions(photos){
+ return JAPAN_REGIONAL_CATEGORY_TOPICS.flatMap(t=>{
+  const photo=photos.get('regional-'+t.slug);
+  if(!photo)return [];
+  const image={...photo,altJa:t.topic,altEn:t.topicEn,observationJa:'しゃしんを みて かんがえよう。',observationEn:'Look at the photograph and think about the question.'};
+  const source='https://en.wikipedia.org/wiki/'+encodeURIComponent(t.article.replaceAll(' ','_'));
+  return t.questions.map((q,i)=>{
+   const shift=(Number(t.code)+i+t.slug.length)%4;
+   return {id:'tp-japan-regional-'+t.slug+'-'+q.gradeBand,country:'jp',prefectureCode:t.code,prefectureJa:t.prefectureJa,prefectureEn:t.prefectureEn,regionJa:t.regionJa,domain:q.domain,subcategory:t.category,topicJa:t.topic,topicEn:t.topicEn,gradeBand:q.gradeBand,gradeReview:'curated',prompt:q.prompt,choices:rotate(q.choices,shift),correctIndex:shift,explanation:q.explanation,translations:{en:{prompt:q.en.prompt,choices:rotate(q.en.choices,shift),explanation:q.en.explanation,subcategory:t.topicEn}},origin:'TimePalette Japan regional culture and geography photo quiz',sources:[source,image.sourceUrl],photoQuestion:true,requiresReading:false,image};
+  });
+ });
+}
 export async function loadPrefecturePhotoQuestions(fetcher=fetch){
- return buildPrefectureQuestions(await resolvePrefecturePhotos(fetcher));
+ const regionalFiles=Object.fromEntries(JAPAN_REGIONAL_CATEGORY_TOPICS.map(t=>['regional-'+t.slug,t.file]));
+ const photos=await resolvePrefecturePhotos(fetcher,{...PREFECTURE_PHOTO_FILES,...regionalFiles});
+ return [...buildPrefectureQuestions(photos),...buildRegionalCategoryQuestions(photos)];
 }
