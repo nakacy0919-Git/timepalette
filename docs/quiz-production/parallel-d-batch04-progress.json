@@ -19,7 +19,7 @@
     "high": 8,
     "elementary": 7
   },
-  "status": "staged only; exact duplicate audit pending; actual photo display and final editorial review pending",
+  "status": "staged only; exact prompt and ID duplicate checks completed; related topics manually inspected; semantic uniqueness not certified; photo rendering and final editorial review pending",
   "topics": [
     {
       "id": "tp-original-image-parallel-d-20261210-b04-ao-001",
@@ -237,5 +237,19 @@
       "answer": "08:55 next day",
       "photo": "/geography/photos197/mr-1.jpg"
     }
-  ]
+  ],
+  "exactDuplicateCheck": {
+    "comparedRows": 2781,
+    "includesOverlappingBranchCopies": true,
+    "duplicateIdsOrNormalizedJaOrEnPrompts": 0,
+    "snapshots": [
+      "164c861b",
+      "88c8fbd7",
+      "37ac82fa",
+      "03b3e568",
+      "a6dd2cf9",
+      "a129dff1",
+      "parallel-d prior batches"
+    ]
+  }
 }
