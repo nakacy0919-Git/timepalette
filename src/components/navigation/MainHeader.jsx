@@ -452,6 +452,7 @@ export default function MainHeader({
             <div className="grid grid-cols-2 gap-2">
 
               {[
+                ['worldExplorer3D', 'World Explorer 3D'],
                 [
                   'timer',
                   'Timer',
