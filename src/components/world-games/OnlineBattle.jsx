@@ -10,7 +10,7 @@ const cleanCode=v=>v.trim().toUpperCase();
 const validCode=v=>/^[0-9A-F]{8}$/.test(v);
 const validToken=v=>/^[0-9a-f]{48}$/.test(v);
 
-export default function OnlineBattle({endpoint,config,onBack}){
+export default function OnlineBattle({endpoint,config,loading=false,onBack}){
  const client=useMemo(()=>{try{return createBattleClient(endpoint);}catch{return null;}},[endpoint]);
  const [screen,setScreen]=useState('entry'),[code,setCode]=useState(''),[key,setKey]=useState(''),[teamToken,setTeamToken]=useState('');
  const [session,setSession]=useState(null),[view,setView]=useState(null),[invites,setInvites]=useState([]),[inviteId,setInviteId]=useState(null);
@@ -49,7 +49,7 @@ export default function OnlineBattle({endpoint,config,onBack}){
  const execute=async fn=>{
   if(lock.current||!client)return;
   lock.current=true;setBusy(true);setError('');setNotice('');
-  const current=epoch.current,controller=new AbortController();active.current=controller;const timeout=setTimeout(()=>controller.abort(),15000);
+  const current=epoch.current,controller=new AbortController();active.current=controller;const timeout=setTimeout(()=>controller.abort(),45000);
   const alive=()=>mounted.current&&current===epoch.current;
   try{await fn(controller.signal,alive);}catch(e){if(alive())setError(message(e));}
   finally{clearTimeout(timeout);if(alive()){lock.current=false;setBusy(false);active.current=null;}}
@@ -80,7 +80,7 @@ export default function OnlineBattle({endpoint,config,onBack}){
   {!session?<section className="wg-settings wb-entry"><p className="wb-eyebrow">CONNECT · THINK · PLAY</p><h1>World Quiz Battle Online</h1><p>先生とチームが別々の端末から参加します。チーム名のみで利用できます。</p>
    <div className="wg-row"><button aria-pressed={screen==='host'} onClick={()=>{setScreen('host');setError('');}} disabled={!client||busy}>先生：ルーム作成</button><button aria-pressed={screen==='team'} onClick={()=>{setScreen('team');setError('');}} disabled={!client||busy}>生徒：ルーム参加</button></div>
    {!client&&<p>オンラインAPIの設定がありません。</p>}
-   {screen==='host'&&<form onSubmit={e=>{e.preventDefault();enter('host');}}><p>{config.teamNames.length}チーム · 最大{config.limit}問 · {config.language==='en'?'English':'日本語'}</p><label className="wg-label">先生用作成キー<input type="password" autoComplete="off" value={key} onChange={e=>setKey(e.target.value)} required/></label><button className="wg-primary" disabled={busy||key.length<32||!config.countries.length||!config.domains.length}>ルームを作成</button></form>}
+   {screen==='host'&&<form onSubmit={e=>{e.preventDefault();enter('host');}}><p>{config.teamNames.length}チーム · 最大{config.limit}問 · {config.language==='en'?'English':'日本語'} · {{elementary:'小学生',middle:'中学生',high:'高校生'}[config.grade]||'全学年'}</p>{loading&&<p role="status">写真付き問題を確認しています…</p>}<label className="wg-label">先生用作成キー<input type="password" autoComplete="off" value={key} onChange={e=>setKey(e.target.value)} required/></label><button className="wg-primary" disabled={busy||loading||key.length<32||!config.countries.length||!config.domains.length||(config.countries.length===1&&config.countries[0]==='jp'&&!config.japanQuestionIds?.length)}>ルームを作成</button></form>}
    {screen==='team'&&<form onSubmit={e=>{e.preventDefault();enter('team');}}><label className="wg-label">ルームコード<input value={code} onChange={e=>setCode(e.target.value)} maxLength={8} autoCapitalize="characters" autoComplete="off" required/></label><label className="wg-label">チーム参加キー<input type="password" value={teamToken} onChange={e=>setTeamToken(e.target.value)} autoComplete="off" required/></label><button className="wg-primary" disabled={busy||!validCode(cleanCode(code))||!validToken(teamToken.trim())}>参加する</button><p>再参加するときも同じコードとキーを使います。</p></form>}
    <p className="wg-note">参加キーはチームごとに異なります。公開スクリーンに表示せず、個別に共有してください。</p>
   </section>:<><section className="wg-settings wb-room"><div className="wb-room-head"><div><small>ROOM CODE</small><h1>{session.code}</h1></div><div><b>{host?'HOST / 先生':team?.name}</b><p role="status">{network==='online'?'接続中':network==='ended'?'ルーム終了':'再接続中…'}</p></div></div>
@@ -90,7 +90,7 @@ export default function OnlineBattle({endpoint,config,onBack}){
   </section>
   {view.phase!=='lobby'&&question&&<section className="wg-question wb-question" lang={question.language==='en'?'en':'ja'}><header><span>QUESTION {view.round} / {view.total}</span><span>{answered} / {view.teams.length} 回答済み</span></header>
    {view.phase==='question'&&seconds!==null&&<div className="wb-clock" role="timer">{seconds===0?'時間終了':seconds+' 秒'}</div>}
-   <h2>{question.prompt}</h2><div className="wg-options">{question.choices.map((v,i)=><button key={i} aria-pressed={!review&&(view.ownAnswer===i||choice===i)} className={review?(i===question.correctIndex?'correct':view.ownAnswer===i?'wrong':''):choice===i||view.ownAnswer===i?'selected':''} disabled={host||review||!canAct||view.ownAnswer!==null||seconds===0} onClick={()=>setChoice(i)}><b>{'ABCD'[i]}</b><span>{v}</span></button>)}</div>
+   <h2>{question.prompt}</h2>{question.image?.url&&<figure className="wg-editorial-photo"><div className="wg-editorial-photo-frame"><img key={question.id} src={question.image.localAsset?import.meta.env.BASE_URL+question.image.url.replace(/^\//,''):question.image.url} alt={review?(question.language==='en'?question.image.altEn:question.image.altJa):(question.language==='en'?'Question photo':'問題の写真')} referrerPolicy="no-referrer" /></div>{review&&<figcaption>{question.image.author} · <a href={question.image.licenseUrl} target="_blank" rel="noreferrer">{question.image.license}</a> · <a href={question.image.sourceUrl} target="_blank" rel="noreferrer">写真出典</a></figcaption>}</figure>}<div className="wg-options">{question.choices.map((v,i)=><button key={i} aria-pressed={!review&&(view.ownAnswer===i||choice===i)} className={review?(i===question.correctIndex?'correct':view.ownAnswer===i?'wrong':''):choice===i||view.ownAnswer===i?'selected':''} disabled={host||review||!canAct||view.ownAnswer!==null||seconds===0} onClick={()=>setChoice(i)}><b>{'ABCD'[i]}</b><span>{v}</span></button>)}</div>
    {view.phase==='question'&&(host?<button className="wg-primary" disabled={!canAct} onClick={()=>{if(answered===view.teams.length||seconds===0||window.confirm('まだ回答していないチームがあります。正解を発表しますか？'))action('reveal');}}>正解発表</button>:view.ownAnswer!==null?<p role="status">✓ 回答を受け付けました。正解発表をお待ちください。</p>:<button className="wg-primary" disabled={!canAct||choice===null||seconds===0} onClick={()=>action('answer',{round:view.round,questionId:question.id,index:choice})}>回答を確定</button>)}
    {review&&<div className="wg-feedback"><h3>正解：{question.choices[question.correctIndex]}</h3><p>{question.explanation}</p>{view.teams.map(t=><p key={t.id}>{t.name}：{view.answers?.[t.id]===question.correctIndex?'✓ 正解':view.answers?.[t.id]===undefined?'未回答':'不正解'}</p>)}{host&&view.phase==='review'&&<button className="wg-primary" disabled={!canAct} onClick={()=>action('next')}>{view.round===view.total?'最終結果':'次の問題'}</button>}</div>}
   </section>}

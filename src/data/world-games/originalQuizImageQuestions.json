@@ -26854,5 +26854,531 @@
     "observationJa": "台北101",
     "observationEn": "Taipei 101",
     "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Taipei_101.JPG"
+  },
+  {
+    "id": "tp-original-image-v10-al-riverside",
+    "country": "al",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berat_Castle_in_Berat,_Albania.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/al-901.webp",
+      "sha256": "7eb83d9c554ee8d6be41596fa1336b0396a78c026b345ac04c7e6c29bad48c37"
+    },
+    "correctIndex": 1,
+    "prompt": "しゃしんの ベラトの まちは、なにに そって ひろがって いますか？",
+    "choices": [
+      "うみ",
+      "かわ",
+      "みずうみ",
+      "さばく"
+    ],
+    "explanation": "ベラトの まちは、オスムがわに そって ひろがって います。",
+    "translations": {
+      "en": {
+        "prompt": "What runs beside the town of Berat in the photo?",
+        "choices": [
+          "A sea",
+          "A river",
+          "A lake",
+          "A desert"
+        ],
+        "explanation": "Berat lies along the Osum River."
+      }
+    },
+    "observationJa": "オスム川沿いのベラトの街並み",
+    "observationEn": "Berat neighbourhood beside the Osum River",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/569/"
+  },
+  {
+    "id": "tp-original-image-v10-md-meridian",
+    "country": "md",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Struve_Rudi.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/md-901.webp",
+      "sha256": "eedbba7a9f1042922474d9360f49e875888f39ecc17c38bc9df2f4e93584a544"
+    },
+    "correctIndex": 2,
+    "prompt": "写真はシュトルーヴェの測量地点の一つです。この国際的な測量で何を求めましたか？",
+    "choices": [
+      "大西洋の平均水深",
+      "月までの距離",
+      "地球の大きさと形",
+      "大陸の移動速度"
+    ],
+    "explanation": "19世紀に長い子午線弧を測り、その結果から地球の大きさと形をより正確に求めました。",
+    "translations": {
+      "en": {
+        "prompt": "The photo shows a station on the Struve Geodetic Arc. What did the international survey help determine?",
+        "choices": [
+          "The mean depth of the Atlantic",
+          "The distance to the Moon",
+          "Earth’s size and shape",
+          "How fast the continents move"
+        ],
+        "explanation": "Surveyors measured a long segment of a meridian in the 19th century, refining estimates of Earth’s size and shape."
+      }
+    },
+    "observationJa": "ルディの測量地点を示す記念標",
+    "observationEn": "Monument marking the survey station at Rudi",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1187/",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-v10-tz-ocean-trade",
+    "country": "tz",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Fort_of_Zanzibar_in_Stone_town_area.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tz-901.webp",
+      "sha256": "865ba8af027f9757c76fa014820276d01104892f22e0feafcd6079bcd415615f"
+    },
+    "correctIndex": 3,
+    "prompt": "写真の旧要塞があるザンジバルのストーン・タウンは、どの海の交易で栄えましたか？",
+    "choices": [
+      "地中海",
+      "大西洋",
+      "太平洋",
+      "インド洋"
+    ],
+    "explanation": "ストーン・タウンは東アフリカ沿岸の港町です。インド洋を通じてアラビア半島やインドなどとつながりました。",
+    "translations": {
+      "en": {
+        "prompt": "On which ocean did Stone Town, home of the Old Fort in the photo, flourish as a trading port?",
+        "choices": [
+          "Mediterranean Sea",
+          "Atlantic Ocean",
+          "Pacific Ocean",
+          "Indian Ocean"
+        ],
+        "explanation": "Stone Town is an East African port. Indian Ocean trade linked it with places including the Arabian Peninsula and India."
+      }
+    },
+    "observationJa": "ザンジバルの旧要塞の中庭と城壁",
+    "observationEn": "Courtyard and walls of the Old Fort of Zanzibar",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/173/"
+  },
+  {
+    "id": "tp-original-image-v10-ng-sacred-grove",
+    "country": "ng",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osun-Osogbo_Sacred_Grove,_Osun_State.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ng-901.webp",
+      "sha256": "57c120cead5e1548dfbeca1b5974fed131af14260b852135c5d8c1d80d0f8c8e"
+    },
+    "correctIndex": 0,
+    "prompt": "写真の彫刻があるナイジェリアの聖なる森は、どの文化の信仰と結び付いていますか？",
+    "choices": [
+      "ヨルバ",
+      "アカン",
+      "ショナ",
+      "マサイ"
+    ],
+    "explanation": "この森では、ヨルバの女神オスンなどをたたえる彫刻や祭祀の場が守られています。",
+    "translations": {
+      "en": {
+        "prompt": "The sculptures stand in a sacred grove in Nigeria. Which culture’s religious traditions are associated with it?",
+        "choices": [
+          "Yoruba",
+          "Akan",
+          "Shona",
+          "Maasai"
+        ],
+        "explanation": "The grove protects sculptures and shrines honouring Osun and other Yoruba deities."
+      }
+    },
+    "observationJa": "オスン＝オショグボの聖なる森の彫刻",
+    "observationEn": "Sculptures in the Osun-Osogbo Sacred Grove",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1118/"
+  },
+  {
+    "id": "tp-original-image-v10-sk-ice-wall",
+    "country": "sk",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dob%C5%A1insk%C3%A1_Ice_Cave.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sk-901.webp",
+      "sha256": "cdad68fb3583d8895690afb13c29f1057ecbae8e8abafe7918e13edd366fa1ba"
+    },
+    "correctIndex": 2,
+    "prompt": "スロバキアの どうくつです。しゃしんで、つうろの となりに ある おおきな かべは なにで できて いますか？",
+    "choices": [
+      "すな",
+      "き",
+      "こおり",
+      "れんが"
+    ],
+    "explanation": "この どうくつの なかには、おおきな こおりの かべが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What forms the large wall next to the walkway in this Slovak cave?",
+        "choices": [
+          "Sand",
+          "Wood",
+          "Ice",
+          "Brick"
+        ],
+        "explanation": "This cave contains large walls of ice."
+      }
+    },
+    "observationJa": "ドブシンスカー氷穴の氷の壁と見学路",
+    "observationEn": "Ice wall and walkway inside Dobšinská Ice Cave",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/725/maps/"
+  },
+  {
+    "id": "tp-original-image-v10-mk-lakeshore",
+    "country": "mk",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ohrid_Kaneo.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mk-901.webp",
+      "sha256": "5a6eb7234216ede9e37ada30dfa8ded2357bcd608d6a18916e7aae677c25a10a"
+    },
+    "correctIndex": 3,
+    "prompt": "しゃしんの オフリドの きょうかいは、どんな ばしょに たって いますか？",
+    "choices": [
+      "しまの まんなか",
+      "かわの なか",
+      "やまの てっぺん",
+      "みずうみに つきでた みさき"
+    ],
+    "explanation": "きょうかいは、オフリドこの ほとりの みさきに あります。",
+    "translations": {
+      "en": {
+        "prompt": "Where does the church in Ohrid stand?",
+        "choices": [
+          "In the middle of an island",
+          "In the middle of a river",
+          "On a mountaintop",
+          "On a headland above a lake"
+        ],
+        "explanation": "The church is on a headland by Lake Ohrid."
+      }
+    },
+    "observationJa": "湖から見たカネオの岬と教会",
+    "observationEn": "Kaneo headland and its church seen from the lake",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/99/"
+  },
+  {
+    "id": "tp-original-image-v10-ht-palace",
+    "country": "ht",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palais_Sans-Souci,_Milot.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ht-901.webp",
+      "sha256": "a2bde3bb3bb6000db138ee2d51984566a21a489b0211e662e25ee17bd285cf43"
+    },
+    "correctIndex": 1,
+    "prompt": "ハイチのミロにある写真のサン・スーシは、何のために建てられましたか？",
+    "choices": [
+      "港の倉庫",
+      "王の宮殿",
+      "修道院",
+      "鉄道駅"
+    ],
+    "explanation": "アンリ・クリストフが、要塞へ向かう道のふもとに宮殿を建てました。",
+    "translations": {
+      "en": {
+        "prompt": "What was Sans-Souci, the building in the photo at Milot, Haiti, built to be?",
+        "choices": [
+          "A port warehouse",
+          "A royal palace",
+          "A monastery",
+          "A railway station"
+        ],
+        "explanation": "Henry Christophe built his palace near the foot of the road to the Citadelle."
+      }
+    },
+    "observationJa": "ミロに残るサン・スーシ宮殿の石造遺構",
+    "observationEn": "Stone ruins of the Sans-Souci Palace at Milot",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/180/"
+  },
+  {
+    "id": "tp-original-image-v10-bj-relief",
+    "country": "bj",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Palaces_of_Abomey-133475.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bj-901.webp",
+      "sha256": "b931dd84287f0297ac13fb430c3c8ee7c3be41cc323f16e417ced2c4e91ecc62"
+    },
+    "correctIndex": 0,
+    "prompt": "アボメイの おうきゅうの かべに うきぼりで あらわされて いる いきものは？",
+    "choices": [
+      "さかな",
+      "へび",
+      "とり",
+      "かめ"
+    ],
+    "explanation": "かべから すこし もりあがった かたちで、さかなが つくられて います。",
+    "translations": {
+      "en": {
+        "prompt": "Which animal is shown in relief on the palace wall at Abomey?",
+        "choices": [
+          "A fish",
+          "A snake",
+          "A bird",
+          "A turtle"
+        ],
+        "explanation": "The shape of a fish projects from the surface of the wall."
+      }
+    },
+    "observationJa": "アボメイ王宮の壁に施された魚の浮き彫り",
+    "observationEn": "Fish relief on a wall at the Royal Palaces of Abomey",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/323/"
+  },
+  {
+    "id": "tp-original-image-v10-mw-painted-rock",
+    "country": "mw",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chongoni_Rock-Art_Area-110128.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mw-901.webp",
+      "sha256": "68d7a295bbb474d9ac138d5971eea3c4af00b3dee3735fd9731d53c515accd75"
+    },
+    "correctIndex": 2,
+    "prompt": "チョンゴニの むかしの えは、どこに かかれて いますか？",
+    "choices": [
+      "ぬの",
+      "きの いた",
+      "いわの ひょうめん",
+      "かみ"
+    ],
+    "explanation": "チョンゴニには、いわに かかれた むかしの えが のこって います。",
+    "translations": {
+      "en": {
+        "prompt": "What surface were the old paintings at Chongoni made on?",
+        "choices": [
+          "Cloth",
+          "Wooden boards",
+          "Rock",
+          "Paper"
+        ],
+        "explanation": "Ancient paintings survive on rock surfaces at Chongoni."
+      }
+    },
+    "observationJa": "チョンゴニの岩肌に残る赤や白の顔料の模様",
+    "observationEn": "Red and white pigment marks at Chongoni Rock-Art Area",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/476/"
+  },
+  {
+    "id": "tp-original-image-v10-mw-chewa",
+    "country": "mw",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chongoni_Rock-Art_Area-110128.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mw-901.webp",
+      "sha256": "68d7a295bbb474d9ac138d5971eea3c4af00b3dee3735fd9731d53c515accd75"
+    },
+    "correctIndex": 3,
+    "prompt": "チョンゴニで岩絵の伝統を20世紀まで続けた農耕民は？",
+    "choices": [
+      "マサイ",
+      "ズールー",
+      "サン",
+      "チェワ"
+    ],
+    "explanation": "チョンゴニには狩猟採集民バトワの絵も残ります。ここで20世紀まで岩絵を描いていたのは農耕を営むチェワの人々です。",
+    "translations": {
+      "en": {
+        "prompt": "Which farming community continued to paint on rock at Chongoni into the twentieth century?",
+        "choices": [
+          "Maasai",
+          "Zulu",
+          "San",
+          "Chewa"
+        ],
+        "explanation": "Chongoni also preserves art by BaTwa hunter-gatherers. The Chewa farming community continued painting into the twentieth century."
+      }
+    },
+    "observationJa": "チョンゴニの岩肌に残る赤や白の顔料の模様",
+    "observationEn": "Red and white pigment marks at Chongoni Rock-Art Area",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/476/"
+  },
+  {
+    "id": "tp-original-image-v10-ne-minaret",
+    "country": "ne",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Mosque_Agadez.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ne-901.webp",
+      "sha256": "3ae7e830e83611bee96b7246e8eb633f6277cd7c87090586877e0362fe001bcb"
+    },
+    "correctIndex": 1,
+    "prompt": "ニジェールのアガデスにある大モスクです。写真の塔を築いた主な材料は？",
+    "choices": [
+      "切り出した花こう岩",
+      "日干しれんが",
+      "焼いたガラス板",
+      "鉄骨"
+    ],
+    "explanation": "この塔には土で作った日干しれんがが使われています。アガデス旧市街を特徴づける建築技術です。",
+    "translations": {
+      "en": {
+        "prompt": "What is the principal material of the minaret at the Grand Mosque of Agadez in Niger?",
+        "choices": [
+          "Cut granite",
+          "Sun-dried mud bricks",
+          "Fired glass panels",
+          "Steel framing"
+        ],
+        "explanation": "The minaret is built of sun-dried mud bricks, a characteristic building technique in historic Agadez."
+      }
+    },
+    "observationJa": "アガデスの大モスクの土造りの壁と塔",
+    "observationEn": "Earthen walls and minaret of the Grand Mosque of Agadez",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1268/"
+  },
+  {
+    "id": "tp-original-image-v10-my-bats",
+    "country": "my",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_inside_Deer_Cave.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/my-901.webp",
+      "sha256": "9f88ac26d1d3ff110247857c6b995866a7a8594b625a744ad1242115db34fe64"
+    },
+    "correctIndex": 0,
+    "prompt": "マレーシアのディア洞窟に大きな群れで暮らす哺乳類は？",
+    "choices": [
+      "コウモリ",
+      "カワウソ",
+      "リス",
+      "サル"
+    ],
+    "explanation": "ディア洞窟には、オヒキコウモリの大きな群れがすみついています。",
+    "translations": {
+      "en": {
+        "prompt": "Which mammals live in large colonies in Malaysia’s Deer Cave?",
+        "choices": [
+          "Bats",
+          "Otters",
+          "Squirrels",
+          "Monkeys"
+        ],
+        "explanation": "Deer Cave is home to a large colony of free-tailed bats."
+      }
+    },
+    "observationJa": "ディア洞窟の内部から見た洞口",
+    "observationEn": "Opening viewed from inside Deer Cave",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1013/"
+  },
+  {
+    "id": "tp-original-image-v10-mv-coral-stone",
+    "country": "mv",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male%27_Hukuru_Miskiy_2.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mv-901.webp",
+      "sha256": "9fb36da3acfbdfd65a9e5d4697c0e3afb6f376e0cd6f2bb6f5151f77d7fdf8a9"
+    },
+    "correctIndex": 2,
+    "prompt": "モルディブのマレにある金曜モスクです。写真の彫刻のある壁に使われた石材は？",
+    "choices": [
+      "大理石",
+      "玄武岩",
+      "サンゴ石",
+      "砂岩"
+    ],
+    "explanation": "伝統建築では、サンゴ由来の石材を切り出し、組み合わせて模様を刻みました。",
+    "translations": {
+      "en": {
+        "prompt": "What material was used for the carved walls of the Friday Mosque in Malé, Maldives?",
+        "choices": [
+          "Marble",
+          "Basalt",
+          "Coral stone",
+          "Sandstone"
+        ],
+        "explanation": "Builders cut and fitted blocks of coral stone and carved patterns into them."
+      }
+    },
+    "observationJa": "マレの金曜モスクの彫刻を施した外壁",
+    "observationEn": "Carved exterior walls of the Friday Mosque in Malé",
+    "contentSourceUrl": "https://whc.unesco.org/en/tentativelists/5812/"
+  },
+  {
+    "id": "tp-original-image-v10-zm-border",
+    "country": "zm",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Knife_edge_bridge_over_a_chasm_at_the_Victoria_Falls.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zm-901.webp",
+      "sha256": "7b4438e8860581f77a416f894a363616b574fea9358a9993a41108cfff0a8f74"
+    },
+    "correctIndex": 3,
+    "prompt": "写真の橋はヴィクトリアの滝のザンビア側にあります。この滝の反対側にある国は？",
+    "choices": [
+      "アンゴラ",
+      "モザンビーク",
+      "ナミビア",
+      "ジンバブエ"
+    ],
+    "explanation": "ヴィクトリアの滝は、ザンビアとジンバブエの国境を流れるザンベジ川にあります。",
+    "translations": {
+      "en": {
+        "prompt": "The bridge is on the Zambian side of Victoria Falls. Which country lies on the other side of the falls?",
+        "choices": [
+          "Angola",
+          "Mozambique",
+          "Namibia",
+          "Zimbabwe"
+        ],
+        "explanation": "Victoria Falls lies on the Zambezi River between Zambia and Zimbabwe."
+      }
+    },
+    "observationJa": "ザンビア側の渓谷に架かるナイフエッジ橋と滝のしぶき",
+    "observationEn": "Knife-Edge Bridge and waterfall spray on the Zambian side of the gorge",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/509/"
+  },
+  {
+    "id": "tp-original-image-v10-sa-carved-facade",
+    "country": "sa",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qasr_al-Farid,_a_1st-century_AD_Nabatean_unfinished_tomb_carved_into_a_giant_boulder_in_Hegra_(Mada%27in_Salih),_the_kingdom%27s_second_Nabatean_capital_after_Petra,_Saudi_Arabia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sa-901.webp",
+      "sha256": "13a171d990f7d385d713cb71084bdf04067dd51a49ecc5da30b180118065ed30"
+    },
+    "correctIndex": 1,
+    "prompt": "ヘグラの墓の写真です。正面の装飾はどのように作られましたか？",
+    "choices": [
+      "木の板を組み合わせた",
+      "一つの大きな岩を彫った",
+      "日干しれんがを積んだ",
+      "石の板を金具でつないだ"
+    ],
+    "explanation": "岩の表面を削って、柱や段のように見える装飾を彫り出しました。",
+    "translations": {
+      "en": {
+        "prompt": "How was the decorative front of this tomb at Hegra made?",
+        "choices": [
+          "By joining wooden boards",
+          "By carving a single large rock",
+          "By stacking sun-dried bricks",
+          "By joining stone panels with metal fasteners"
+        ],
+        "explanation": "Carvers cut into the rock face to make features resembling columns and steps."
+      }
+    },
+    "observationJa": "ヘグラで一枚岩の正面に彫られたカスル・アル＝ファリード",
+    "observationEn": "Qasr al-Farid carved into a single rock at Hegra",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1293/"
   }
 ]

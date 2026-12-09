@@ -1,5 +1,6 @@
 import rows from '../data/world-games/originalQuizImageQuestions.json' with {type:'json'};
 import audit from '../data/world-games/originalQuizPhotoAudit.json' with {type:'json'};
+import wave10Photos from '../data/world-games/originalQuizPhotoWave10.json' with {type:'json'};
 import geographyPhotos from '../data/geography/photos197.json' with {type:'json'};
 import {localPhoto,withOriginalQuizPhoto} from './worldOriginalQuizPhotos.js';
 import {validQuestion} from './worldGameEngine.js';
@@ -12,7 +13,9 @@ export function buildOriginalImageQuestions(countries){
   if(!codes.has(r.country))return [];
   if(r.localPhotoPin){
    const pin=r.localPhotoPin;
-   const p=(geographyPhotos[r.country]||[]).find(p=>p.sourceUrl===r.sourceUrl&&p.deliveryUrl===pin.deliveryUrl&&p.sha256===pin.sha256);
+   const photoMatches=p=>p?.sourceUrl===r.sourceUrl&&p.deliveryUrl===pin.deliveryUrl&&p.sha256===pin.sha256;
+   const wavePhoto=wave10Photos[r.country];
+   const p=photoMatches(wavePhoto)?wavePhoto:(geographyPhotos[r.country]||[]).find(photoMatches);
    const image=localPhoto(p,'place');if(!image)return [];
    const q={...r,origin:'TimePalette local geography photo quiz',subcategory:'photo_observation',photoQuestion:true,reviewStatus:'draft',gradeReview:'provisional',originalDraft:true,practiceDraft:true,gameEligible:false,requiresReading:false,sources:[r.contentSourceUrl,r.sourceUrl].filter(Boolean),image:{...image,stage:'question',auditStatus:'topic-metadata-reviewed',observationJa:r.observationJa,observationEn:r.observationEn}};
    return validQuestion(q)&&hasEnglishQuestion(q)&&(q.gradeBand!=='elementary'||hasCompleteReadings(q))?[q]:[];

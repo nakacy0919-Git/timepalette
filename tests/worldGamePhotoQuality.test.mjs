@@ -5,7 +5,7 @@ import {isQualityPhotoQuestion,photoQuestionScreenReason} from '../src/utils/wor
 import {localizeQuestion} from '../src/utils/worldGameLanguage.js';
 test('screened game bank uses only pinned local photo questions and excludes inquiry prompts',()=>{
  const bank=buildOriginalImageQuestions(Object.keys(geo).map(iso=>({iso}))),allowed=bank.filter(isQualityPhotoQuestion);
- assert.equal(bank.length,766);assert.equal(allowed.length,533);assert.deepEqual(allowed.reduce((m,q)=>(m[q.gradeBand]=(m[q.gradeBand]||0)+1,m),{}),{"middle":251,"elementary":76,"high":206});
+ assert.equal(bank.length,781);assert.equal(allowed.length,548);assert.deepEqual(allowed.reduce((m,q)=>(m[q.gradeBand]=(m[q.gradeBand]||0)+1,m),{}),{"middle":258,"elementary":81,"high":209});
  assert.equal(new Set(allowed.map(q=>q.country)).size,197);
  for(const q of allowed){
   const b=readFileSync(new URL('../public'+q.image.url,import.meta.url));

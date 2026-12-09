@@ -55,5 +55,10 @@ export function validateConfig(input){
  !input.countries.every(v=>typeof v==='string'&&/^[a-z]{2}$/.test(v))||
  !Array.isArray(input.domains)||!input.domains.length||input.domains.length>6||
  !input.domains.every(v=>['place','time','language','lifeCulture','japanConnection','thinkConnect'].includes(v)))return null;
- return {teamNames:input.teamNames.map(v=>v.trim()),seconds:input.seconds,limit:input.limit,language:input.language,countries:[...new Set(input.countries)],domains:[...new Set(input.domains)]};
+ const grade=input.grade??null;
+ if(grade!==null&&!['elementary','middle','high'].includes(grade))return null;
+ const japanQuestionIds=input.japanQuestionIds??null;
+ if(japanQuestionIds!==null&&(!Array.isArray(japanQuestionIds)||japanQuestionIds.length>228||!japanQuestionIds.every(id=>typeof id==='string'&&/^tp-japan-(?:photo|prefecture|regional)-[a-z0-9-]{1,72}$/.test(id))))return null;
+ if(input.photoOnly!==undefined&&typeof input.photoOnly!=='boolean')return null;
+ return {teamNames:input.teamNames.map(v=>v.trim()),seconds:input.seconds,limit:input.limit,language:input.language,countries:[...new Set(input.countries)],domains:[...new Set(input.domains)],grade,japanQuestionIds:japanQuestionIds===null?null:[...new Set(japanQuestionIds)],photoOnly:input.photoOnly===true};
 }
