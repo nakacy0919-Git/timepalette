@@ -353,25 +353,25 @@
       "deliveryUrl": "/geography/photos197/mz-2.jpg",
       "sha256": "5a2ddeb9882025443bb8b299721c2dd2b5d137b06e016e31d8741bf37e3466ee"
     },
-    "prompt": "モザンビークの ふねに ついている かぜを うける おおきな ぬのを えいごで なんと いう？",
+    "prompt": "モザンビークの ふねの しゃしんに あう えいごの ぶんは どれ？",
     "choices": [
-      "deck",
-      "sail",
-      "wheel",
-      "anchor"
+      "Nobody is on the boat.",
+      "Several people are on the boat.",
+      "The boat is on a railway.",
+      "The boat has four wheels."
     ],
     "correctIndex": 1,
-    "explanation": "sail は かぜを うける ほです。",
+    "explanation": "ふねに なんにんかの ひとが のっています。",
     "translations": {
       "en": {
-        "prompt": "Which English word names the large piece of fabric catching the wind on the boat?",
+        "prompt": "Which English sentence matches this photograph of a boat in Mozambique?",
         "choices": [
-          "deck",
-          "sail",
-          "wheel",
-          "anchor"
+          "Nobody is on the boat.",
+          "Several people are on the boat.",
+          "The boat is on a railway.",
+          "The boat has four wheels."
         ],
-        "explanation": "A sail catches wind to help move a boat."
+        "explanation": "Several people are visible on the boat."
       }
     },
     "observationJa": "モザンビークの景観（Mozambique - traditional sailboat）",
@@ -697,25 +697,25 @@
       "deliveryUrl": "/geography/photos197/ad-2.jpg",
       "sha256": "a02b47c24c5f5732d3c596f41db3a655564c16b45151bdefedcabad1e9c5026c"
     },
-    "prompt": "アンドラの しゃしんで、やまと やまの あいだの ひくい ところを なんと いう？",
+    "prompt": "アンドラの しゃしんでは、やまの しゃめんに きが たくさん はえています。やまに あめが ふった とき、きや くさの ねが つちを ささえると、どんな はたらきが ある？",
     "choices": [
-      "みさき",
-      "たに",
-      "さきゅう",
-      "しま"
+      "いわが すべて きに かわる",
+      "つちが ながれだすのを へらす",
+      "つちが すべて こおる",
+      "あめが ふらなくなる"
     ],
     "correctIndex": 1,
-    "explanation": "やまの あいだの ひくい ところを たにと いいます。",
+    "explanation": "しょくぶつの ねは つちを ささえ、あめで つちが ながれだすのを へらす はたらきが あります。",
     "translations": {
       "en": {
-        "prompt": "What is the low area between the mountain slopes in this Andorran landscape called?",
+        "prompt": "Trees and grass grow on the slopes in this Andorran landscape. How can plant roots help the soil during rainfall?",
         "choices": [
-          "A cape",
-          "A valley",
-          "A sand dune",
-          "An island"
+          "Turn all rocks into trees",
+          "Reduce soil erosion",
+          "Freeze all the soil",
+          "Stop rain from falling"
         ],
-        "explanation": "A valley is a low area between higher land."
+        "explanation": "Plant roots can stabilize soil and reduce erosion."
       }
     },
     "observationJa": "アンドラの景観（Vall del Madriu-Perafita-Claror - 52）",
@@ -869,25 +869,25 @@
       "deliveryUrl": "/geography/photos/ba.jpg",
       "sha256": "d632fb96b6333c7beb1c82c6f2d5cf726d815d2d51e16e622cd7aaa2ff18165b"
     },
-    "prompt": "モスタルの石造アーチ橋を模型で再現するとき、アーチを構成する石材に主に働く力は？",
+    "prompt": "モスタルの石造橋のような橋の写真を横から撮影し、橋の曲線を数式で近似したい。画像上の複数の点を座標として記録する理由は？",
     "choices": [
-      "引っ張る力だけ",
-      "圧縮力",
-      "磁力",
-      "浮力"
+      "写真の色を自動的に決定するため",
+      "曲線モデルと実際の輪郭のずれを評価するため",
+      "撮影したカメラの価格を求めるため",
+      "橋の建設年を座標だけで断定するため"
     ],
     "correctIndex": 1,
-    "explanation": "石造アーチは主に圧縮力を通して荷重を両側の支持部へ伝える構造です。",
+    "explanation": "複数の点を使うことで、仮定した曲線モデルが実際の輪郭にどれくらい合うかを比較できます。遠近法の影響も考慮します。",
     "translations": {
       "en": {
-        "prompt": "In a model of Mostar's masonry arch bridge, what force is primarily transmitted through the arch stones?",
+        "prompt": "Why record coordinates of several points along the outline of Mostar's stone bridge when fitting a mathematical curve to a side-view image?",
         "choices": [
-          "Tension alone",
-          "Compression",
-          "Magnetic force",
-          "Buoyancy"
+          "To determine image colors automatically",
+          "To evaluate differences between the model curve and the observed outline",
+          "To determine the camera's price",
+          "To establish the construction year using coordinates alone"
         ],
-        "explanation": "Masonry arches mainly transfer loads through compression to their supports."
+        "explanation": "Multiple points help evaluate how well a curve fits the observed outline, with perspective effects taken into account."
       }
     },
     "observationJa": "モスタル旧市街と古橋",
