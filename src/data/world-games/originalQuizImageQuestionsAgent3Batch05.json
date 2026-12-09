@@ -1,0 +1,690 @@
+[
+  {
+    "id": "tp-original-image-agent3-20261210-b05-gh-001",
+    "country": "gh",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kakum_National_Park,_Ghana.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gh-2.jpg",
+      "sha256": "0993609f46ab98bf186ab0bc4bf9f316f5521fc70450b668322682c79d3685db"
+    },
+    "prompt": "カクム国立公園のあるガーナから日本はカカオを輸入しています。日本政府が支援したILOのカカオ産地の事業では、気候変動への対応とともに何を目指した？",
+    "choices": [
+      "農村の学校の廃止",
+      "児童労働の撤廃",
+      "カカオの輸出停止",
+      "単一品種への完全統一"
+    ],
+    "correctIndex": 1,
+    "explanation": "農家の生計を強化し、地域で子どもを保護することで、児童労働のリスクを減らす事業です。写真は国立公園で、カカオ農園ではありません。",
+    "translations": {
+      "en": {
+        "prompt": "In Ghana, home to Kakum National Park, a Japan-funded ILO project in cocoa-growing communities addressed climate change alongside what goal?",
+        "choices": [
+          "Closing rural schools",
+          "Eliminating child labour",
+          "Ending cocoa exports",
+          "Replacing all varieties with one"
+        ],
+        "explanation": "The project strengthened livelihoods and community-based child protection. The image shows a national park, not a cocoa farm."
+      }
+    },
+    "observationJa": "カクム国立公園",
+    "observationEn": "Kakum National Park",
+    "contentSourceUrl": "https://www.ilo.org/resource/news/climate-smart-cocoa-project-funded-government-japan-helps-tackle-child",
+    "photoReview": {
+      "location": "Kakum National Park",
+      "author": "ZSM",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b05-uy-002",
+    "country": "uy",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fray_Bentos_industrial_plant.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uy-2.jpg",
+      "sha256": "4eafc844f44c3c5c6d42ce7e8346910d456f03d5b24e24cff4dcd60ac1f4b44b"
+    },
+    "prompt": "写真はウルグアイのフライ・ベントスに残る食肉加工工場です。2019年2月に同国から日本への輸出が19年ぶりに再開された畜産物は？",
+    "choices": [
+      "牛肉",
+      "羊毛",
+      "鶏卵",
+      "生乳"
+    ],
+    "correctIndex": 0,
+    "explanation": "ウルグアイ政府は2019年2月に牛肉の日本向け出荷が再開されたと発表しました。写真の工場が現在の輸出元という意味ではありません。",
+    "translations": {
+      "en": {
+        "prompt": "The photograph shows a historic meat-processing plant in Fray Bentos, Uruguay. Which livestock product resumed shipments from Uruguay to Japan in February 2019 after 19 years?",
+        "choices": [
+          "Beef",
+          "Wool",
+          "Eggs",
+          "Raw milk"
+        ],
+        "explanation": "Uruguay announced the resumption of beef shipments in February 2019. The historic plant is not claimed to be the present exporter."
+      }
+    },
+    "observationJa": "フライ・ベントスの産業景観",
+    "observationEn": "Fray Bentos Industrial Landscape",
+    "contentSourceUrl": "https://www.gub.uy/presidencia/comunicacion/noticias/uruguay-exporto-primeros-cuatro-contenedores-carne-vacuna-japon-despues-19",
+    "photoReview": {
+      "location": "Fray Bentos Industrial Landscape",
+      "author": "Mx. Granger",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b05-tr-003",
+    "country": "tr",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkey.Pamukkale025.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tr-2.jpg",
+      "sha256": "2576dbc403330bff45d2d962c703f50031f72a703584529245614213897bc876"
+    },
+    "prompt": "パムッカレのあるトルコと日本の友好史で、2015年に日トルコ合作映画が題材にした二つの出来事に共通するものは？",
+    "choices": [
+      "両国の鉄道開通式",
+      "共同の月面探査",
+      "両国間の関税協定",
+      "危機に直面した他国の人々を助ける行動"
+    ],
+    "correctIndex": 3,
+    "explanation": "映画『海難1890』はエルトゥールル号の遭難と1985年のイラン在留邦人救出を通じて相互の助け合いを描きました。",
+    "translations": {
+      "en": {
+        "prompt": "In the friendship between Japan and Türkiye, what connects the two historical events featured in their 2015 joint film Kainan 1890?",
+        "choices": [
+          "Railway opening ceremonies",
+          "Joint lunar exploration",
+          "A customs agreement",
+          "Helping people of another country in danger"
+        ],
+        "explanation": "The film depicts mutual assistance through the Ertuğrul maritime disaster and the rescue of Japanese nationals in Iran in 1985."
+      }
+    },
+    "observationJa": "ヒエラポリス＝パムッカレ",
+    "observationEn": "Hierapolis-Pamukkale",
+    "contentSourceUrl": "https://www.mofa.go.jp/region/middle_e/turkey/data.html",
+    "photoReview": {
+      "location": "Hierapolis-Pamukkale",
+      "author": "Georges Jansoone (JoJan)",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b05-gh-004",
+    "country": "gh",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kakum_National_Park,_Ghana.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gh-2.jpg",
+      "sha256": "0993609f46ab98bf186ab0bc4bf9f316f5521fc70450b668322682c79d3685db"
+    },
+    "prompt": "ガーナの もりの しゃしんに みえる つりばしを えいごで suspension bridge と いいます。bridge は なに？",
+    "choices": [
+      "まど",
+      "やね",
+      "はし",
+      "かいだん"
+    ],
+    "correctIndex": 2,
+    "explanation": "bridge は かわや たになどを わたる はしです。",
+    "translations": {
+      "en": {
+        "prompt": "In the forest photo from Ghana, what does the English word bridge refer to?",
+        "choices": [
+          "A window",
+          "A roof",
+          "A structure for crossing a gap",
+          "A staircase"
+        ],
+        "explanation": "A bridge enables people to cross a gap or other obstacle."
+      }
+    },
+    "observationJa": "カクム国立公園",
+    "observationEn": "Kakum National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kakum_National_Park,_Ghana.jpg",
+    "photoReview": {
+      "location": "Kakum National Park",
+      "author": "ZSM",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b05-bw-005",
+    "country": "bw",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bw-2.jpg",
+      "sha256": "47a931090fa4657cf6eecfd6aa2f1fbb1b3b6de47ae73572a3b7b6033512ed14"
+    },
+    "prompt": "ボツワナの しゃしんの シマウマたちが たっている みずべを えいごで shallow water と しょうかいします。shallow は どんな いみ？",
+    "choices": [
+      "つめたい",
+      "あさい",
+      "ふかい",
+      "あつい"
+    ],
+    "correctIndex": 1,
+    "explanation": "shallow は ふかさが すくない ことを あらわします。",
+    "translations": {
+      "en": {
+        "prompt": "What does shallow mean in the description shallow water for these zebras in Botswana?",
+        "choices": [
+          "Cold",
+          "Not deep",
+          "Deep",
+          "Hot"
+        ],
+        "explanation": "Shallow describes water with little depth."
+      }
+    },
+    "observationJa": "ボツワナの景観（Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30）",
+    "observationEn": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+    "photoReview": {
+      "location": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b05-id-006",
+    "country": "id",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_at_Komodo_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/id-2.jpg",
+      "sha256": "aae0d8bbc7a087118d96eccd3cefebfc3bfc59c2a173c11423757e126aa13297"
+    },
+    "prompt": "コモドおおとかげの しゃしんを みて、えいごの tail が あらわす からだの ぶぶんを えらぼう。",
+    "choices": [
+      "しっぽ",
+      "した",
+      "あし",
+      "め"
+    ],
+    "correctIndex": 0,
+    "explanation": "tail は しっぽです。",
+    "translations": {
+      "en": {
+        "prompt": "Which body part of the Komodo dragon does the English word tail refer to?",
+        "choices": [
+          "Its tail",
+          "Its tongue",
+          "Its foot",
+          "Its eye"
+        ],
+        "explanation": "Tail refers to the long rear appendage of the animal."
+      }
+    },
+    "observationJa": "コモド国立公園",
+    "observationEn": "Komodo National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_at_Komodo_National_Park.jpg",
+    "photoReview": {
+      "location": "Komodo National Park",
+      "author": "Adhi Rachdian from Indonesia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b05-hr-007",
+    "country": "hr",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/hr-2.jpg",
+      "sha256": "5e625ba3bc791ae3964c9f7846e9a96bbbb49321e11a5dbad600828825eded6a"
+    },
+    "prompt": "ドゥブロヴニクの写真のように建物の周りを囲む city walls の wall と、屋根を指す roof の組み合わせは？",
+    "choices": [
+      "屋根・壁",
+      "窓・扉",
+      "道路・港",
+      "壁・屋根"
+    ],
+    "correctIndex": 3,
+    "explanation": "wall は壁、roof は屋根です。写真には城壁とオレンジ色の屋根が見えます。",
+    "translations": {
+      "en": {
+        "prompt": "Which meanings match wall and roof in a description of Dubrovnik's old town?",
+        "choices": [
+          "The top covering; a vertical enclosing structure",
+          "A window; a door",
+          "A road; a harbour",
+          "A vertical enclosing structure; the top covering of a building"
+        ],
+        "explanation": "Walls enclose areas or buildings; roofs cover buildings from above."
+      }
+    },
+    "observationJa": "クロアチアの景観（Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 07）",
+    "observationEn": "Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 07",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG",
+    "photoReview": {
+      "location": "Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 07",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b05-lk-008",
+    "country": "lk",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160124_Sri_Lanka_3805_Sigiriya_sRGB_(25144199213).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lk-2.jpg",
+      "sha256": "2d05be3a312a8f0553b1085165c196741ff18a925514ee232ba0dccbde21a89f"
+    },
+    "prompt": "シーギリヤの階段を見学する班は現地9:45（UTC+5:30）に出発し、1時間10分後に終了します。日本（UTC+9）で終了する時刻は？",
+    "choices": [
+      "14:55",
+      "15:25",
+      "14:25",
+      "13:15"
+    ],
+    "correctIndex": 2,
+    "explanation": "現地10:55に3時間30分を加えると日本14:25です。",
+    "translations": {
+      "en": {
+        "prompt": "A group begins visiting the Sigiriya stairways at 09:45 local time (UTC+5:30) and finishes 70 minutes later. When is the finish in Japan (UTC+9)?",
+        "choices": [
+          "14:55",
+          "15:25",
+          "14:25",
+          "13:15"
+        ],
+        "explanation": "The local finish is 10:55; add 3 hours 30 minutes."
+      }
+    },
+    "observationJa": "スリランカの景観（20160124 Sri Lanka 3805 Sigiriya sRGB (25144199213)）",
+    "observationEn": "20160124 Sri Lanka 3805 Sigiriya sRGB (25144199213)",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "20160124 Sri Lanka 3805 Sigiriya sRGB (25144199213)",
+      "author": "Dan Lundberg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b05-cm-009",
+    "country": "cm",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_herd_of_Camels_off_the_Northern_part_of_the_Waza_National_Park_03.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cm-2.jpg",
+      "sha256": "7cd3f08bda24939fd7d085b17bd22b468c8e761411d815abe9c41201a4f02d59"
+    },
+    "prompt": "カメルーンの写真を紹介する交流が現地UTC+1の15:20から始まります。日本UTC+9で23:50までに終了するには、交流時間は最大何分？",
+    "choices": [
+      "50分",
+      "30分",
+      "20分",
+      "40分"
+    ],
+    "correctIndex": 1,
+    "explanation": "現地15:20は日本23:20なので、23:50まで30分あります。",
+    "translations": {
+      "en": {
+        "prompt": "An exchange about this Cameroon photo starts at 15:20 local time (UTC+1). If it must end by 23:50 in Japan (UTC+9), what is its maximum duration?",
+        "choices": [
+          "50 minutes",
+          "30 minutes",
+          "20 minutes",
+          "40 minutes"
+        ],
+        "explanation": "The start is 23:20 in Japan, leaving 30 minutes."
+      }
+    },
+    "observationJa": "カメルーンの景観（A herd of Camels off the Northern part of the Waza National Park 03）",
+    "observationEn": "A herd of Camels off the Northern part of the Waza National Park 03",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "A herd of Camels off the Northern part of the Waza National Park 03",
+      "author": "Adesolive",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b05-hr-010",
+    "country": "hr",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/hr-2.jpg",
+      "sha256": "5e625ba3bc791ae3964c9f7846e9a96bbbb49321e11a5dbad600828825eded6a"
+    },
+    "prompt": "ドゥブロヴニクの学校が現地午前10時に交流します。冬はUTC+1、夏はUTC+2、日本はUTC+9とする。日本側で17時までに開始できるのは？",
+    "choices": [
+      "夏だけ",
+      "冬だけ",
+      "どちらも",
+      "どちらも不可"
+    ],
+    "correctIndex": 0,
+    "explanation": "冬の日本時刻は18時、夏は17時となるため夏だけです。",
+    "translations": {
+      "en": {
+        "prompt": "A Dubrovnik school starts at 10:00 local time. Assume UTC+1 in winter, UTC+2 in summer and UTC+9 in Japan. In which season can the Japanese school start by 17:00?",
+        "choices": [
+          "Summer only",
+          "Winter only",
+          "Both seasons",
+          "Neither season"
+        ],
+        "explanation": "The Japanese start is 18:00 in winter and 17:00 in summer."
+      }
+    },
+    "observationJa": "クロアチアの景観（Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 07）",
+    "observationEn": "Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 07",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 07",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b05-bw-011",
+    "country": "bw",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bw-2.jpg",
+      "sha256": "47a931090fa4657cf6eecfd6aa2f1fbb1b3b6de47ae73572a3b7b6033512ed14"
+    },
+    "prompt": "オカバンゴの しゃしんでは、シマウマが あしを みずに つけています。みずと りくの りょうほうが まじりあう このような ばしょを なんと いう？",
+    "choices": [
+      "さばく",
+      "ひょうが",
+      "かざん",
+      "しっち"
+    ],
+    "correctIndex": 3,
+    "explanation": "しっちは みずで おおわれたり、じめんが みずを ふくんだりする ばしょです。",
+    "translations": {
+      "en": {
+        "prompt": "The zebras in this Okavango photograph stand in water near land. What type of environment is this?",
+        "choices": [
+          "Desert",
+          "Glacier",
+          "Volcano",
+          "Wetland"
+        ],
+        "explanation": "Wetlands are areas where water covers or saturates the ground."
+      }
+    },
+    "observationJa": "ボツワナの景観（Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30）",
+    "observationEn": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+    "photoReview": {
+      "location": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b05-tr-012",
+    "country": "tr",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkey.Pamukkale025.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tr-2.jpg",
+      "sha256": "2576dbc403330bff45d2d962c703f50031f72a703584529245614213897bc876"
+    },
+    "prompt": "パムッカレの白い段状の地形は、水に溶けていた炭酸カルシウムが析出してできる。水から二酸化炭素が抜けることは析出にどう関係する？",
+    "choices": [
+      "析出が必ず停止する",
+      "水が完全に凍結する",
+      "炭酸カルシウムが析出しやすくなる",
+      "すべての岩石が塩化ナトリウムになる"
+    ],
+    "correctIndex": 2,
+    "explanation": "二酸化炭素の放出は炭酸カルシウムの析出を促し、トラバーチンの形成につながります。",
+    "translations": {
+      "en": {
+        "prompt": "Pamukkale's white terraces form as dissolved calcium carbonate precipitates. How does loss of carbon dioxide from the water affect precipitation?",
+        "choices": [
+          "Precipitation necessarily stops",
+          "The water completely freezes",
+          "It promotes calcium carbonate precipitation",
+          "All rocks turn into sodium chloride"
+        ],
+        "explanation": "Carbon dioxide degassing can promote calcium carbonate precipitation and travertine formation."
+      }
+    },
+    "observationJa": "ヒエラポリス＝パムッカレ",
+    "observationEn": "Hierapolis-Pamukkale",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/485/",
+    "photoReview": {
+      "location": "Hierapolis-Pamukkale",
+      "author": "Georges Jansoone (JoJan)",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b05-lk-013",
+    "country": "lk",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160124_Sri_Lanka_3805_Sigiriya_sRGB_(25144199213).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lk-2.jpg",
+      "sha256": "2d05be3a312a8f0553b1085165c196741ff18a925514ee232ba0dccbde21a89f"
+    },
+    "prompt": "シーギリヤの しゃしんでは、せまい かいだんに たくさんの ひとが います。みんなが あんぜんに のぼるために どうする？",
+    "choices": [
+      "かいだんを はしって おりる",
+      "じゅんばんを まもって すすむ",
+      "まえの ひとを おす",
+      "てすりを のりこえる"
+    ],
+    "correctIndex": 1,
+    "explanation": "じゅんばんと あんぜんを まもって いどうします。",
+    "translations": {
+      "en": {
+        "prompt": "Many visitors are on a narrow staircase at Sigiriya. What helps everyone climb safely?",
+        "choices": [
+          "Run down the stairs",
+          "Wait your turn and move carefully",
+          "Push the person ahead",
+          "Climb over the railing"
+        ],
+        "explanation": "Orderly movement helps keep visitors safe."
+      }
+    },
+    "observationJa": "スリランカの景観（20160124 Sri Lanka 3805 Sigiriya sRGB (25144199213)）",
+    "observationEn": "20160124 Sri Lanka 3805 Sigiriya sRGB (25144199213)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:20160124_Sri_Lanka_3805_Sigiriya_sRGB_(25144199213).jpg",
+    "photoReview": {
+      "location": "20160124 Sri Lanka 3805 Sigiriya sRGB (25144199213)",
+      "author": "Dan Lundberg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b05-uy-014",
+    "country": "uy",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fray_Bentos_industrial_plant.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uy-2.jpg",
+      "sha256": "4eafc844f44c3c5c6d42ce7e8346910d456f03d5b24e24cff4dcd60ac1f4b44b"
+    },
+    "prompt": "フライ・ベントスの工場跡が食肉加工の歴史を伝える資料であることを学ぶには、写真に加えて何を調べるとよい？",
+    "choices": [
+      "加工工程の記録・機械・労働者の証言",
+      "現在の観光客の服装だけ",
+      "遠隔地の気象記録だけ",
+      "建物写真の解像度だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "工場の設備、作業記録、労働者の経験を組み合わせると産業と暮らしの歴史を理解できます。",
+    "translations": {
+      "en": {
+        "prompt": "What additional evidence would help explain the history of meat processing at the Fray Bentos industrial site?",
+        "choices": [
+          "Production records, machinery and workers' testimony",
+          "Only present-day tourists' clothing",
+          "Only distant weather records",
+          "Only image resolution"
+        ],
+        "explanation": "Industrial equipment, records and workers' experiences illuminate the history of production and daily life."
+      }
+    },
+    "observationJa": "フライ・ベントスの産業景観",
+    "observationEn": "Fray Bentos Industrial Landscape",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1464/",
+    "photoReview": {
+      "location": "Fray Bentos Industrial Landscape",
+      "author": "Mx. Granger",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b05-gh-015",
+    "country": "gh",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kakum_National_Park,_Ghana.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gh-2.jpg",
+      "sha256": "0993609f46ab98bf186ab0bc4bf9f316f5521fc70450b668322682c79d3685db"
+    },
+    "prompt": "カクムのつり橋の上と林床で光の強さを比較する。高さによる違いを調べる際に、天候による違いを減らすにはどう測定する？",
+    "choices": [
+      "晴れた日の橋と雨の日の林床を1回ずつ測る",
+      "異なる単位の値をそのまま比べる",
+      "写真の明るさだけで決める",
+      "同じ時間帯に両地点で測定を繰り返す"
+    ],
+    "correctIndex": 3,
+    "explanation": "同時期に同じ測定方法を使い、繰り返すことで天候などの影響を減らせます。",
+    "translations": {
+      "en": {
+        "prompt": "To compare light levels on Kakum's canopy bridge and forest floor, how can researchers reduce differences caused by weather?",
+        "choices": [
+          "Measure the bridge on a sunny day and floor on a rainy day once",
+          "Compare different units without conversion",
+          "Use only photo brightness",
+          "Take repeated measurements at both levels during the same periods"
+        ],
+        "explanation": "Repeated comparable measurements help control weather effects."
+      }
+    },
+    "observationJa": "カクム国立公園",
+    "observationEn": "Kakum National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kakum_National_Park,_Ghana.jpg",
+    "photoReview": {
+      "location": "Kakum National Park",
+      "author": "ZSM",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b05-id-016",
+    "country": "id",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_at_Komodo_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/id-2.jpg",
+      "sha256": "aae0d8bbc7a087118d96eccd3cefebfc3bfc59c2a173c11423757e126aa13297"
+    },
+    "prompt": "写真のコモドオオトカゲの体の大きさを測りたい。写真から実際の長さを推定するとき、最も有用な追加情報は？",
+    "choices": [
+      "写真の保存形式",
+      "撮影場所の名前の文字数",
+      "同じ距離にある長さが既知の物体",
+      "撮影者の年齢"
+    ],
+    "correctIndex": 2,
+    "explanation": "同じ距離にある物体を尺度とすれば遠近法による誤差を抑えられます。野生動物には近づかず既存資料を利用します。",
+    "translations": {
+      "en": {
+        "prompt": "To estimate the Komodo dragon's real length from this photograph, what additional information would be most useful?",
+        "choices": [
+          "The image file format",
+          "The number of letters in the place name",
+          "A known-length object at approximately the same distance",
+          "The photographer's age"
+        ],
+        "explanation": "A scale at similar distance reduces perspective errors. Use existing information without approaching wildlife."
+      }
+    },
+    "observationJa": "コモド国立公園",
+    "observationEn": "Komodo National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_at_Komodo_National_Park.jpg",
+    "photoReview": {
+      "location": "Komodo National Park",
+      "author": "Adhi Rachdian from Indonesia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]
