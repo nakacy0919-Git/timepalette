@@ -1,3 +1,4 @@
+import {shuffleOptions} from '../../utils/worldGameEngine.js';
 // Browser-only prewarming; the actual displayed image must also finish decoding.
 export function photoAssetUrl(photo,base='/'){
  if(!photo?.url)return null;
@@ -14,10 +15,15 @@ export function warmShufflePhoto(url){
  while(warmCache.size>4)warmCache.delete(warmCache.keys().next().value);
 }
 export const settlePhotoState=(previous,next)=>previous==='pending'?next:previous;
-export const shuffleIntroReady=(elapsed,photoState,hasClue)=>elapsed&&(photoState==='ready'||(photoState==='error'&&hasClue));
+export const shuffleIntroReady=(elapsed,photoState)=>elapsed&&photoState==='ready';
 // A missing image is not a wrong answer: don't change scores, streaks or history.
 export function skipUnavailableShuffleQuestion(game,questionId){
  if(game?.mode!=='shuffle'||game.phase!=='question'||game.question?.id!==questionId)return game;
- const round=game.round+1,finished=round>=game.limit||!game.deck?.[round];
- return {...game,round,used:[...game.used,questionId],mediaSkipped:(game.mediaSkipped||0)+1,answers:{},last:null,phase:finished?'finished':'question',question:finished?null:game.deck[round]};
+ const used=[...(game.used||[]),questionId],deck=[...game.deck],failedPhotoUrls=[...new Set([...(game.failedPhotoUrls||[]),game.question.image?.url||game.question.previewImage?.url].filter(Boolean))];
+ const blocked=new Set([...used,...deck.map(q=>q.id)]),countries=new Set(deck.filter((_,i)=>i!==game.round).map(q=>q.country));
+ const reserve=(game.pool||[]).filter(q=>!blocked.has(q.id)&&(!game.question.photoQuestion||q.photoQuestion===true)&&!failedPhotoUrls.includes(q.image?.url)&&!failedPhotoUrls.includes(q.previewImage?.url));
+ const replacement=reserve.find(q=>!countries.has(q.country))||reserve[0];
+ if(replacement)deck[game.round]=shuffleOptions(replacement);else deck.splice(game.round,1);
+ const limit=deck.length,finished=game.round>=limit||!deck[game.round];
+ return {...game,deck,limit,used,failedPhotoUrls,mediaSkipped:(game.mediaSkipped||0)+1,answers:{},last:null,phase:finished?'finished':'question',question:finished?null:deck[game.round]};
 }

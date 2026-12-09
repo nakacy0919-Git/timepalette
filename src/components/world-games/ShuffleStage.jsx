@@ -10,13 +10,12 @@ import './shuffleTheater.css';
 
 export default function ShuffleStage({game,setGame,teacher,timer,voiceMode,setVoiceMode,onExit,onFullscreen,full,countryJa,countryEn,countryFlag,domain,questionMedia,reviewMedia,questionPhoto}){
  const q=game.question,english=q.language==='en',tr=(ja,en)=>english?en:ja,review=game.phase==='review';
- const hasPhoto=!!questionPhoto?.url;
- const [photoState,setPhotoState]=useState(hasPhoto?'pending':'ready'),[introElapsed,setIntroElapsed]=useState(false);
- const observation=english?questionPhoto?.observationEn:questionPhoto?.observationJa;
- const clue=typeof observation==='string'&&observation.trim()?observation:null;
- const stageReady=review||shuffleIntroReady(introElapsed,photoState,!!clue);
+ const hasPhoto=!!questionPhoto?.url,requiresPhoto=hasPhoto||q.photoQuestion===true;
+ const [photoState,setPhotoState]=useState(hasPhoto?'pending':requiresPhoto?'error':'ready'),[introElapsed,setIntroElapsed]=useState(false);
+ const stageReady=review||shuffleIntroReady(introElapsed,photoState);
  const showIntro=!review&&!stageReady;
- const unavailable=photoState==='error'&&!clue;
+ const unavailable=photoState==='error';
+ useEffect(()=>{if(review||!unavailable)return;const id=setTimeout(()=>setGame(g=>skipUnavailableShuffleQuestion(g,q.id)),500);return()=>clearTimeout(id);},[review,unavailable,q.id,setGame]);
  useEffect(()=>{const min=setTimeout(()=>setIntroElapsed(true),hasPhoto?1200:850);const max=hasPhoto?setTimeout(()=>setPhotoState(p=>settlePhotoState(p,'error')),6500):null;return()=>{clearTimeout(min);clearTimeout(max);};},[hasPhoto]);
  useEffect(()=>{if(photoState==='pending')return;const current=quizPhotoForPhase(q,true);const next=game.round+1<game.limit?game.deck?.[game.round+1]:null;const upcoming=next&&!next.dataVisual?quizPhotoForPhase(next,false):null;const currentUrl=photoAssetUrl(questionPhoto,import.meta.env.BASE_URL);const urls=new Set([photoAssetUrl(current,import.meta.env.BASE_URL),upcoming?.stage==='question'?photoAssetUrl(upcoming,import.meta.env.BASE_URL):null]);for(const url of urls)if(url&&url!==currentUrl)warmShufflePhoto(url);},[photoState,q,game.round,game.limit,game.deck,questionPhoto]);
  const [choice,setChoice]=useState(null),[remaining,setRemaining]=useState(timer*1000),[paused,setPaused]=useState(false),[closed,setClosed]=useState(false);
@@ -28,7 +27,7 @@ export default function ShuffleStage({game,setGame,teacher,timer,voiceMode,setVo
  const [dictation,setDictation]=useState(''),[dictationOpen,setDictationOpen]=useState(false);
  const manual=teacher||voiceMode,canChoose=stageReady&&!review&&(!voiceMode||closed);
  const read=value=>!english&&q.gradeBand==='elementary'&&q.readings?rubySegments(value,q.readings).map((part,i)=>part.reading?<ruby key={i}>{part.text}<rt>{part.reading}</rt></ruby>:part.text):value;
- const answer=i=>{prepareUiSound();voice.stop();setGame(g=>g.phase==='question'&&g.question?.id===q.id?answerGame(g,i):g);};
+ const answer=i=>{if(!stageReady||review)return;prepareUiSound();voice.stop();setGame(g=>g.phase==='question'&&g.question?.id===q.id?answerGame(g,i):g);};
  const endVote=()=>{voice.stop();setClosed(true);setChoice(summary.leaders.length===1?summary.leaders[0]:null);};
  const choose=i=>{if(!canChoose)return;playUiSound('tap');if(manual)setChoice(i);else answer(i);};
  const toggleVoice=()=>{voice.reset();setClosed(false);setChoice(null);setVoiceMode(!voiceMode);};
@@ -47,7 +46,7 @@ export default function ShuffleStage({game,setGame,teacher,timer,voiceMode,setVo
  },[seconds,review,stageReady,timer,voiceMode,closed,teacher]);
  useEffect(()=>{if(review&&!playedReveal.current){playedReveal.current=true;playUiSound(game.last?.correct?'shuffleCorrect':'shuffleTryAgain');}},[review,game.last?.correct]);
  const selected=review?game.answers[game.turn]:choice;
- const media=hasPhoto&&photoState==='error'?(clue?<div className="wst-photo-fallback" role="status"><strong>{tr('写真の代わりに観察の手がかり','Observation clue instead of photo')}</strong><p>{read(clue)}</p></div>:null):hasPhoto&&questionMedia?cloneElement(questionMedia,{onPhotoReady:()=>setPhotoState(p=>settlePhotoState(p,'ready')),onPhotoError:()=>setPhotoState(p=>settlePhotoState(p,'error'))}):questionMedia;
+ const media=requiresPhoto&&photoState==='error'?null:hasPhoto&&questionMedia?cloneElement(questionMedia,{onPhotoReady:()=>setPhotoState(p=>settlePhotoState(p,'ready')),onPhotoError:()=>setPhotoState('error')}):questionMedia;
  const answerMedia=reviewMedia||media;
  const correct=!!game.last?.correct;
  const skipped=review&&selected===-1;
@@ -61,8 +60,8 @@ export default function ShuffleStage({game,setGame,teacher,timer,voiceMode,setVo
   <div className="wst-preshow-number">QUESTION <b>{String(game.round+1).padStart(2,'0')}</b><span> / {game.limit}</span></div>
   <div className="wst-preshow-country"><img src={countryFlag} alt=""/><strong>{english?countryEn:countryJa}</strong></div>
   <h2>{unavailable?tr('写真を取得できませんでした','Photo unavailable'):tr('次の冒険へ！','NEXT CHALLENGE')}</h2>
-  <p>{unavailable?tr('この問題は採点せず、次へ進めます。','Skip this question without affecting your score.'):tr('問題を準備しています…','Preparing your question…')}</p>
-  {unavailable?<button className="wst-gold" onClick={()=>setGame(g=>skipUnavailableShuffleQuestion(g,q.id))}>{game.round+1===game.limit?tr('結果を見る','Results'):tr('次の問題へ','Next question')} →</button>:<div className="wst-preshow-loader" aria-hidden="true"><i/></div>}
+  <p>{unavailable?tr('採点せずに次の問題へ自動で切り替えます。','Automatically moving to another question without scoring.'):tr('問題を準備しています…','Preparing your question…')}</p>
+  <div className="wst-preshow-loader" aria-hidden="true"><i/></div>
  </div>}
  <div className={'wst-body'+(showIntro?' wst-preparing':' wst-stage-ready')} inert={showIntro?true:undefined} aria-hidden={showIntro?true:undefined}>
  <div className="wst-instruments"><div className="wst-country"><img src={countryFlag} alt={countryJa+'の国旗'}/><div><small>NOW EXPLORING</small><strong>{english?countryEn:countryJa}</strong><span>{english?countryJa:countryEn} · {domain}</span></div></div><div className="wst-round"><small>QUESTION</small><b>{String(game.round+1).padStart(2,'0')}<em> / {game.limit}</em></b></div><div className="wst-score"><small>★ SCORE</small><b>{game.teams[0]?.score||0}</b><span>🔥 {game.teams[0]?.streak||0} {tr('連続正解','STREAK')}</span></div>{timer>0&&!review&&<button type="button" className={'wst-clock wst-ring-clock '+timerTone+(paused?' paused':'')} aria-label={tr('残り '+seconds+' 秒・'+(paused?'再開':'一時停止'),seconds+' seconds remaining · '+(paused?'Resume':'Pause'))} aria-pressed={paused} onClick={()=>setPaused(p=>!p)}><svg viewBox="0 0 100 100" aria-hidden="true"><circle className="wst-ring-track" cx="50" cy="50" r="43"/><circle className="wst-ring-fill" cx="50" cy="50" r="43" pathLength="100" strokeDasharray="100" strokeDashoffset={100*(1-fraction)} transform="rotate(-90 50 50)"/></svg><span className="wst-ring-face"><small>{paused?'PAUSED':'TIME'}</small><b>{seconds}<em>s</em></b><span>{seconds===0?tr('終了','END'):paused?'▶':'Ⅱ'}</span></span></button>}</div>
