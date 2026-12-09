@@ -21,7 +21,7 @@
     "elementary": 7
   },
   "officialSourceContextCount": 16,
-  "status": "staged only; duplicate audit pending; actual photo rendering and final editorial review pending",
+  "status": "staged only; original batch exact duplicate audit completed, five manual revisions; actual photo rendering and final editorial review pending",
   "topics": [
     {
       "id": "tp-original-image-parallel-d-20261210-b08-pg-001",
@@ -63,9 +63,9 @@
       "id": "tp-original-image-parallel-d-20261210-b08-ag-005",
       "country": "ag",
       "domain": "place",
-      "prompt": "アンティグアのイングリッシュ・ハーバーが歴史的な造船・修理拠点に適していた地形上の特徴は？",
-      "enPrompt": "Which geographical features made English Harbour in Antigua suitable as a historic naval dockyard?",
-      "answer": "Deep sheltered water, a narrow entrance and surrounding hills",
+      "prompt": "アンティグアの歴史的な造船所に船が入れるかを調べる場合、海図に示された水深と比較すべき船の値は？",
+      "enPrompt": "When checking whether a ship can enter Antigua's historic naval harbour, which vessel measurement should be compared with charted water depth?",
+      "answer": "Draft (depth of the hull below water)",
       "photo": "/geography/photos/ag.jpg"
     },
     {
@@ -90,9 +90,9 @@
       "id": "tp-original-image-parallel-d-20261210-b08-ve-008",
       "country": "ve",
       "domain": "place",
-      "prompt": "ベネズエラの カナイマには テプイと よばれる やまが あります。どんな かたちの やま？",
-      "enPrompt": "What shape characterizes the tepui mountains of Canaima in Venezuela?",
-      "answer": "Flat tops and steep sides",
+      "prompt": "ベネズエラの カナイマの たきでは、みずが いわの うえから ながれおちます。たきの したで みずが たまりやすい ところは？",
+      "enPrompt": "Below a waterfall in Venezuela's Canaima, where is water most likely to collect?",
+      "answer": "In a depression in the ground",
       "photo": "/geography/photos197/ve-1.jpg"
     },
     {
@@ -135,9 +135,9 @@
       "id": "tp-original-image-parallel-d-20261210-b08-fj-013",
       "country": "fj",
       "domain": "time",
-      "prompt": "フィジーのレブカが英国に割譲された1874年は、何世紀の出来事？",
-      "enPrompt": "Levuka in Fiji became a British colonial capital following cession in 1874. Which century was this?",
-      "answer": "19th century",
+      "prompt": "レブカは1874年に英国の植民地の首都となり、2013年に世界遺産に登録された。二つの出来事の間は何年？",
+      "enPrompt": "Levuka became a British colonial capital in 1874 and was inscribed on the World Heritage List in 2013. How many years separate the events?",
+      "answer": "139 years",
       "photo": "/geography/photos197/fj-1.jpg"
     },
     {
@@ -162,9 +162,9 @@
       "id": "tp-original-image-parallel-d-20261210-b08-tn-016",
       "country": "tn",
       "domain": "time",
-      "prompt": "カルタゴが紀元前146年にローマに破壊された。この年より50年前は何年？",
-      "enPrompt": "Carthage was destroyed by Rome in 146 BCE. What year was 50 years earlier?",
-      "answer": "196 BCE",
+      "prompt": "カルタゴの遺跡にはフェニキア・ポエニ時代とローマ時代の遺構が残る。カルタゴがローマに破壊された紀元前146年と、紀元前9世紀の都市創建のうち、古い出来事は？",
+      "enPrompt": "Carthage contains Phoenician-Punic and Roman remains. Which event occurred earlier: its founding in the ninth century BCE or its destruction by Rome in 146 BCE?",
+      "answer": "The founding in the ninth century BCE",
       "photo": "/geography/photos197/tn-2.jpg"
     },
     {
@@ -198,9 +198,9 @@
       "id": "tp-original-image-parallel-d-20261210-b08-kn-020",
       "country": "kn",
       "domain": "language",
-      "prompt": "セントクリストファー・ネービスの Brimstone Hill Fortress の fortress は どんな たてもの？",
-      "enPrompt": "What does fortress mean in Brimstone Hill Fortress?",
-      "answer": "A fortified defensive structure",
+      "prompt": "セントクリストファー・ネービスの とりでを しょうかいする stone walls の stone は なに？",
+      "enPrompt": "In the phrase stone walls describing Brimstone Hill Fortress, what does stone mean?",
+      "answer": "Rock used as building material",
       "photo": "/geography/photos197/kn-1.jpg"
     },
     {
@@ -239,5 +239,20 @@
       "answer": "Compare images from the same season each year",
       "photo": "/geography/photos197/tj-1.jpg"
     }
-  ]
+  ],
+  "exactDuplicateCheck": {
+    "comparedRows": 4270,
+    "includesOverlappingBranchCopies": true,
+    "originalBatchDuplicateIdsOrNormalizedPrompts": 0,
+    "manualRevision": "Five related topics revised (ag, ve, kn, fj, tn); revised questions structurally checked; full post-revision cross-branch audit pending",
+    "snapshots": [
+      "336ab489",
+      "bb675048",
+      "9b70ddb5",
+      "7cdc6e7d",
+      "3dc2fbc8",
+      "a6dd2cf9",
+      "parallel-d prior batches"
+    ]
+  }
 }
