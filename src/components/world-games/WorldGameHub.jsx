@@ -8,6 +8,7 @@ import {withOriginalQuizPhoto,quizPhotoForPhase} from '../../utils/worldOriginal
 import {buildOriginalImageQuestions} from '../../utils/worldOriginalImageQuestions.js';
 import {getGeography197Profile} from '../../utils/geography197';
 import {isQualityPhotoQuestion} from '../../utils/worldGamePhotoQuality.js';
+import japanReleasePhotos from '../../data/world-games/japanReleasePhotoQuestions.json';
 import {makeLocalGameBank} from '../../utils/worldGameBank';
 import {loadAiaPracticeBank} from '../../utils/aiaPracticeBank.js';
 import {loadSchoolQuestionBank,provisionalGrade,SCHOOL_LEVELS,rubySegments} from '../../utils/schoolQuestionBank.js';
@@ -53,7 +54,7 @@ const byIso=Object.fromEntries(countries.map(c=>[c.iso,c]));
 const byAtlas=Object.fromEntries(countries.map(c=>[c.atlasName,c.iso]));
 const baseBank=makeLocalGameBank(countries).map(withOriginalQuizPhoto);
 const originalAtlasCountries=getOriginalQuizAtlasCountries();
-const originalImageBank=buildOriginalImageQuestions(originalAtlasCountries);
+const originalImageBank=[...buildOriginalImageQuestions(originalAtlasCountries),...japanReleasePhotos];
 const uniqueQuestions=items=>[...new Map(items.map(q=>[q.id,q])).values()];
 const domainEn={place:'Geography',time:'Time & Time Zones',language:'Language',lifeCulture:'Life & Culture',japanConnection:'Connections with Japan',thinkConnect:'Think & Connect'};
 const geo=Object.fromEntries(countries.map(c=>{const p=getGeography197Profile(c.iso);return [c.iso,{center:p?.center,neighbors:(p?.neighbors||[]).map(n=>n.iso),region:c.region}];}));
