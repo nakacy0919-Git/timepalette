@@ -29409,5 +29409,2165 @@
     "observationEn": "Cape Coast Castle",
     "sourceReviewStatus": "pending",
     "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-am-h",
+    "country": "am",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Gavit,_Armenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/am-2.jpg",
+      "sha256": "95a392384be4376ee5ca3e5cd8b0e7999d4c16008c1252672c053f59725c85c5"
+    },
+    "prompt": "ゲガルド修道院の岩窟建築の保存で、岩盤の亀裂を調査する目的は？",
+    "choices": [
+      "建築年代を色だけで判定",
+      "宗教の起源を決定",
+      "崩落リスクの把握",
+      "観光客数を推計"
+    ],
+    "correctIndex": 2,
+    "explanation": "岩盤の状態を調べることは構造的安全性の評価に役立ちます。",
+    "translations": {
+      "en": {
+        "prompt": "Why monitor fractures in the rock surrounding Geghard Monastery?",
+        "choices": [
+          "Date buildings by color alone",
+          "Determine the origin of a religion",
+          "Assess collapse risk",
+          "Estimate visitor numbers"
+        ],
+        "explanation": "Rock conditions help assess structural safety."
+      }
+    },
+    "observationJa": "ゲガルド修道院とアザト川上流域",
+    "observationEn": "Monastery of Geghard and the Upper Azat Valley",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-ch-h",
+    "country": "ch",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City_and_the_Aare_river_-_Bern,_Switzerland_-_panoramio.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ch-2.jpg",
+      "sha256": "7456b76133a4572e0ff00a921802903ff29695113667298637791baa85f9de3a"
+    },
+    "prompt": "ベルンのように蛇行する河川に囲まれた都市で洪水リスクを評価するための情報は？",
+    "choices": [
+      "建物の色と屋根の形だけ",
+      "河川水位と市街地の標高",
+      "都市の公用語だけ",
+      "経度だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "河川水位と地盤の高さを比較すると浸水の可能性を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which data help assess flood risk in a city surrounded by a meandering river such as Bern?",
+        "choices": [
+          "Building colors and roof shapes alone",
+          "River levels and urban elevation",
+          "Official languages alone",
+          "Longitude alone"
+        ],
+        "explanation": "Comparing river levels and ground elevation helps assess inundation risk."
+      }
+    },
+    "observationJa": "スイスの景観（Old City and the Aare river - Bern, Switzerland - panoramio）",
+    "observationEn": "Old City and the Aare river - Bern, Switzerland - panoramio",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-fr-h",
+    "country": "fr",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Versailles_Palace.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fr-2.jpg",
+      "sha256": "5d36ab90b1fed652e67aee322f5480de852b10d587e03aefefecaa4113184ccf"
+    },
+    "prompt": "ヴェルサイユ宮殿に貴族を集めたルイ14世の政策にはどのような政治的効果があった？",
+    "choices": [
+      "貴族を王の宮廷に依存させる",
+      "地方貴族の完全な独立",
+      "王権の廃止",
+      "議会による共和制の確立"
+    ],
+    "correctIndex": 0,
+    "explanation": "宮廷への参加や恩恵を通じ貴族を王権に結び付けました。",
+    "translations": {
+      "en": {
+        "prompt": "What political effect did Louis XIV's gathering of nobles at Versailles have?",
+        "choices": [
+          "Make nobles dependent on the royal court",
+          "Grant nobles complete independence",
+          "Abolish monarchy",
+          "Establish a parliamentary republic"
+        ],
+        "explanation": "Court participation and patronage tied nobles to royal authority."
+      }
+    },
+    "observationJa": "ヴェルサイユ宮殿",
+    "observationEn": "Palace of Versailles",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-ma-h",
+    "country": "ma",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kasbah_ait_ben_haddou.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ma-2.jpg",
+      "sha256": "62b1c3aa4d87e5f0e6a9c84bcfb5ff9ad3fb110f529e97e6919ce2e945b46487"
+    },
+    "prompt": "アイット・ベン・ハドゥのような土造りの集落が乾燥地域に適応する特徴は？",
+    "choices": [
+      "全面ガラスによる日射の最大化",
+      "氷の壁による冷却",
+      "すべての建物を水上に建てる",
+      "厚い土壁による室内温度の変動緩和"
+    ],
+    "correctIndex": 3,
+    "explanation": "厚い壁は熱を蓄え室温の急激な変化を緩和します。",
+    "translations": {
+      "en": {
+        "prompt": "Which feature helps earthen settlements such as Aït Ben Haddou adapt to dry climates?",
+        "choices": [
+          "Maximize sunlight through all-glass walls",
+          "Cooling with ice walls",
+          "Construct all buildings over water",
+          "Thick earthen walls moderate indoor temperature swings"
+        ],
+        "explanation": "Thick walls store heat and moderate rapid indoor temperature changes."
+      }
+    },
+    "observationJa": "モロッコ・アイット・ベン・ハドゥ",
+    "observationEn": "Kasbah ait ben haddou",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-pt-h",
+    "country": "pt",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belem_Tower.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pt-1.jpg",
+      "sha256": "9f9d11d5df42f31340f5d84e41166bd0304602a370d910614eac614300b65f1c"
+    },
+    "prompt": "ベレンの塔が建設された頃のポルトガルのインド洋進出で重要だった航路は？",
+    "choices": [
+      "北極横断航路",
+      "パナマ運河経由",
+      "喜望峰を回る航路",
+      "スエズ運河経由"
+    ],
+    "correctIndex": 2,
+    "explanation": "ポルトガルはアフリカ南端を回るインド洋航路を開拓しました。",
+    "translations": {
+      "en": {
+        "prompt": "Which route was important to Portuguese expansion into the Indian Ocean around the time Belém Tower was built?",
+        "choices": [
+          "Trans-Arctic route",
+          "Via the Panama Canal",
+          "Route around the Cape of Good Hope",
+          "Via the Suez Canal"
+        ],
+        "explanation": "Portugal developed a route to the Indian Ocean around southern Africa."
+      }
+    },
+    "observationJa": "ベレンの塔",
+    "observationEn": "Belém Tower",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-ar-h",
+    "country": "ar",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iguazu_Falls.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ar.jpg",
+      "sha256": "f50195f765add21970b6abf71d0a6a7dfedb24f72037fb71c006ec0ec4c82c07"
+    },
+    "prompt": "イグアスの滝のような地形で滝が長期的に上流へ後退する主な仕組みは？",
+    "choices": [
+      "海水の凍結",
+      "滝の基部の侵食と岩盤の崩落",
+      "サンゴ礁の成長",
+      "風による砂の堆積だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "基部の侵食が上部の岩盤の崩落を引き起こすことがあります。",
+    "translations": {
+      "en": {
+        "prompt": "What process can cause waterfalls such as Iguazú to retreat upstream over time?",
+        "choices": [
+          "Freezing seawater",
+          "Erosion at the base and rock collapse",
+          "Coral reef growth",
+          "Wind deposition alone"
+        ],
+        "explanation": "Erosion at the base can cause overlying rock to collapse."
+      }
+    },
+    "observationJa": "イグアス国立公園",
+    "observationEn": "Iguazú National Park",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-dk-h",
+    "country": "dk",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kronborg_Castle-Denmark-5.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dk-1.jpg",
+      "sha256": "747810997b7a84b17232eeb895faf226d8f411fe4d192c2ca01e5faa0a387a86"
+    },
+    "prompt": "クロンボー城の立地を利用した歴史的な収入源は？",
+    "choices": [
+      "海峡を通過する船への通行税",
+      "砂漠の石油採掘",
+      "近代の航空運賃",
+      "アルプスのスキー料金"
+    ],
+    "correctIndex": 0,
+    "explanation": "デンマークはエーレスンド海峡を通る船に通行税を課していました。",
+    "translations": {
+      "en": {
+        "prompt": "What historical revenue source was associated with Kronborg's strategic location?",
+        "choices": [
+          "Tolls on ships passing through the strait",
+          "Desert oil extraction",
+          "Modern airfares",
+          "Alpine ski fees"
+        ],
+        "explanation": "Denmark historically collected tolls from ships passing through the Øresund."
+      }
+    },
+    "observationJa": "クロンボー城",
+    "observationEn": "Kronborg Castle",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-ec-h",
+    "country": "ec",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Center_of_Quito,_Calle_Gal%C3%A1pagos,_Quito,_Ecuador.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ec-2.jpg",
+      "sha256": "d4792f47886091544fb3146b319965cdde46d8947fe25292ec8738fcde34b3a3"
+    },
+    "prompt": "キトの歴史的都市景観を形成した植民地期の主要な欧州勢力は？",
+    "choices": [
+      "オランダ",
+      "デンマーク",
+      "ロシア",
+      "スペイン"
+    ],
+    "correctIndex": 3,
+    "explanation": "キトの歴史地区にはスペイン植民地期の建築が残ります。",
+    "translations": {
+      "en": {
+        "prompt": "Which European colonial power shaped historic Quito?",
+        "choices": [
+          "Netherlands",
+          "Denmark",
+          "Russia",
+          "Spain"
+        ],
+        "explanation": "Quito preserves architecture from the Spanish colonial period."
+      }
+    },
+    "observationJa": "キト歴史地区",
+    "observationEn": "Historic Centre of Quito",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-zw-h",
+    "country": "zw",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Zimbabwe_8.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zw-1.jpg",
+      "sha256": "71115a473aedcc9ce0f693b6e0a5204e2c6ffc500a3938f32c549451bc49e7cf"
+    },
+    "prompt": "グレート・ジンバブエの遺跡から遠隔地との交易を裏付ける証拠として適切なのは？",
+    "choices": [
+      "現代の道路地図だけ",
+      "石壁の高さだけ",
+      "遠隔地由来と確認された出土品",
+      "観光客の国籍"
+    ],
+    "correctIndex": 2,
+    "explanation": "産地を特定できる出土品は過去の交流を考察する手がかりになります。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence could support long-distance trade at Great Zimbabwe?",
+        "choices": [
+          "Modern road maps alone",
+          "Wall height alone",
+          "Artifacts identified as originating in distant regions",
+          "Tourist nationalities"
+        ],
+        "explanation": "Artifacts with identifiable origins help reconstruct historical exchanges."
+      }
+    },
+    "observationJa": "大ジンバブエ遺跡",
+    "observationEn": "Great Zimbabwe National Monument",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-gn-h",
+    "country": "gn",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mont_Nimba_landscape.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gn-1.jpg",
+      "sha256": "5cdf759a6f0d4443b3d1a0b9247e511c710d2f892d7aa4168c3c303736a83c13"
+    },
+    "prompt": "ニンバ山の自然保護を国際的な協力で進める必要がある理由は？",
+    "choices": [
+      "動物は国境を認識する",
+      "山地の生態系が国境を越えて広がる",
+      "気候は国境で必ず変化する",
+      "保護地域は一国だけで全て管理できる"
+    ],
+    "correctIndex": 1,
+    "explanation": "山地や生物の生息地は行政上の境界と一致しないことがあります。",
+    "translations": {
+      "en": {
+        "prompt": "Why does conservation of Mount Nimba benefit from international cooperation?",
+        "choices": [
+          "Animals recognize national borders",
+          "Mountain ecosystems extend across borders",
+          "Climate always changes at borders",
+          "One country can manage every protected area alone"
+        ],
+        "explanation": "Habitats and mountain ecosystems do not necessarily follow political borders."
+      }
+    },
+    "observationJa": "ニンバ山厳正自然保護区",
+    "observationEn": "Mount Nimba Strict Nature Reserve",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-kg-h",
+    "country": "kg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(42812885110).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kg-2.jpg",
+      "sha256": "e047fdd61a052ea6d648fc8edf07c0326aae5ca09ec140f435aca715eb82edda"
+    },
+    "prompt": "イシク・クル湖のように流出口のない湖で塩類が蓄積しやすい理由は？",
+    "choices": [
+      "蒸発で水が失われても溶解した塩類が残る",
+      "蒸発で塩類もすべて消える",
+      "水の流入は常に純水である",
+      "湖底が常に氷に覆われる"
+    ],
+    "correctIndex": 0,
+    "explanation": "流出口がない水域では溶解物質が蓄積することがあります。",
+    "translations": {
+      "en": {
+        "prompt": "Why can salts accumulate in a closed lake such as Issyk-Kul?",
+        "choices": [
+          "Evaporation removes water but leaves dissolved salts",
+          "Evaporation removes all salts",
+          "All inflows are pure water",
+          "The lake bed is permanently covered by ice"
+        ],
+        "explanation": "Dissolved substances can accumulate in closed basins."
+      }
+    },
+    "observationJa": "イシク・クル湖",
+    "observationEn": "Lake Issyk-Kul",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-st-h",
+    "country": "st",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Tom%C3%A9_-_Pico_C%C3%A3o_Grande.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/st-1.jpg",
+      "sha256": "d05041e4431391cdade61db15f1d8ccfb583cbf980341b85c6d312f074f4ef50"
+    },
+    "prompt": "火山性の島の山地で風上側の降水量が増える仕組みは？",
+    "choices": [
+      "空気が下降するほど必ず冷える",
+      "標高が高いほど海水温が上がる",
+      "山が潮汐を止める",
+      "湿った空気が上昇して冷却される"
+    ],
+    "correctIndex": 3,
+    "explanation": "湿った空気が山地で上昇すると凝結が起こりやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "Why can windward mountain slopes on volcanic islands receive more rain?",
+        "choices": [
+          "Descending air always cools",
+          "Higher elevation raises seawater temperature",
+          "Mountains stop tides",
+          "Moist air rises and cools"
+        ],
+        "explanation": "Rising moist air cools and can condense to produce rain."
+      }
+    },
+    "observationJa": "サントメ・プリンシペの景観（São Tomé - Pico Cão Grande）",
+    "observationEn": "São Tomé - Pico Cão Grande",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-bd-h",
+    "country": "bd",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SUNDARBAN.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bd.jpg",
+      "sha256": "132164a5638fbf357def1566a95f91f203f1cd3461e5d222c599a1aef4b41e11"
+    },
+    "prompt": "スンダルバンスのマングローブ林が高潮被害を緩和する仕組みは？",
+    "choices": [
+      "海面を常に低下させる",
+      "台風の発生を完全に止める",
+      "植生が水の流れや波のエネルギーを弱める",
+      "海岸を不透水性の岩に変える"
+    ],
+    "correctIndex": 2,
+    "explanation": "マングローブの幹や根は波や流れを弱める働きを持ちます。",
+    "translations": {
+      "en": {
+        "prompt": "How can Sundarbans mangroves reduce storm surge impacts?",
+        "choices": [
+          "Permanently lower sea levels",
+          "Prevent all cyclones",
+          "Vegetation slows water and dissipates wave energy",
+          "Turn the coast into impermeable rock"
+        ],
+        "explanation": "Mangrove trunks and roots can reduce wave and flow energy."
+      }
+    },
+    "observationJa": "シュンドルボン",
+    "observationEn": "The Sundarbans",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-cd-h",
+    "country": "cd",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virunga_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cd-1.jpg",
+      "sha256": "86bc0e9e933d1337ca11271dc9b1ab4e3ff01019720ac4e03fc1121ea9d8c554"
+    },
+    "prompt": "ヴィルンガの希少動物の生息地を分断する開発への対策として有効なのは？",
+    "choices": [
+      "道路をすべての生息地に増設する",
+      "生態系を結ぶ移動回廊を確保する",
+      "保護区間の移動を遮断する",
+      "単一の個体だけを保護する"
+    ],
+    "correctIndex": 1,
+    "explanation": "移動回廊は生息地間の移動や遺伝子交流を支えます。",
+    "translations": {
+      "en": {
+        "prompt": "What can reduce habitat fragmentation for threatened wildlife in Virunga?",
+        "choices": [
+          "Build roads through every habitat",
+          "Maintain ecological corridors",
+          "Block movement between reserves",
+          "Protect only one individual"
+        ],
+        "explanation": "Corridors support movement and genetic exchange between habitats."
+      }
+    },
+    "observationJa": "ヴィルンガ国立公園",
+    "observationEn": "Virunga National Park",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-gd-h",
+    "country": "gd",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grenada_Underwater_Sculpture_Park_(Boris_Kasimov)_-_Flickr.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gd-2.jpg",
+      "sha256": "857afeaea022a0f22df12c91cb8ae57ab1625d86e77eb83b9b49e29f0d87c841"
+    },
+    "prompt": "海中彫刻公園の設置が海洋生態系に与える影響を評価する適切な方法は？",
+    "choices": [
+      "設置前後と比較海域の生物調査",
+      "彫刻数だけを数える",
+      "観光広告だけを調べる",
+      "水深だけを測る"
+    ],
+    "correctIndex": 0,
+    "explanation": "経時的な調査と比較海域を用いると変化の原因を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "How should ecological effects of underwater sculptures be evaluated?",
+        "choices": [
+          "Survey before and after installation and at reference sites",
+          "Count sculptures alone",
+          "Examine tourism advertising alone",
+          "Measure depth alone"
+        ],
+        "explanation": "Repeated surveys and reference sites help assess causes of change."
+      }
+    },
+    "observationJa": "モリネール海中彫刻公園",
+    "observationEn": "Molinere Underwater Sculpture Park",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-au-h",
+    "country": "au",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Barrier_Reef_(aerial_view).JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/au.jpg",
+      "sha256": "882b497c5050500e967d4e2d3f6df18adee2d7b2b5c689d7a1817f3c7871af74"
+    },
+    "prompt": "グレートバリアリーフで海洋酸性化がサンゴに与える影響は？",
+    "choices": [
+      "サンゴの石灰化を必ず促す",
+      "海水を淡水に変える",
+      "海水温を必ず下げる",
+      "炭酸カルシウム骨格の形成を難しくする"
+    ],
+    "correctIndex": 3,
+    "explanation": "海洋酸性化は炭酸イオンの利用可能性を低下させることがあります。",
+    "translations": {
+      "en": {
+        "prompt": "How can ocean acidification affect corals on the Great Barrier Reef?",
+        "choices": [
+          "Always accelerate calcification",
+          "Turn seawater into freshwater",
+          "Always lower seawater temperature",
+          "Make calcium carbonate skeleton formation harder"
+        ],
+        "explanation": "Ocean acidification can reduce carbonate ion availability."
+      }
+    },
+    "observationJa": "グレート・バリア・リーフ",
+    "observationEn": "Great Barrier Reef",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-dz-h",
+    "country": "dz",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_tassili_of_Algeria.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/dz.jpg",
+      "sha256": "4c428d9de9d93d20460f4bc01447e212ba8aae16f9c6334875520f8add0b5823"
+    },
+    "prompt": "タッシリ・ナジェールの岩絵と現在の乾燥景観を比較する際、古気候の変化を検討する補助資料は？",
+    "choices": [
+      "現在の観光客数だけ",
+      "国旗の色",
+      "堆積物や花粉などの古環境資料",
+      "現代の道路交通量"
+    ],
+    "correctIndex": 2,
+    "explanation": "花粉や堆積物などは過去の環境を復元する資料になります。",
+    "translations": {
+      "en": {
+        "prompt": "What additional evidence helps study past climate using Tassili rock art and today's arid landscape?",
+        "choices": [
+          "Current visitor counts alone",
+          "Flag colors",
+          "Paleoenvironmental evidence such as sediments and pollen",
+          "Modern traffic volumes"
+        ],
+        "explanation": "Pollen and sediments help reconstruct past environments."
+      }
+    },
+    "observationJa": "タッシリ・ナジェール",
+    "observationEn": "Tassili n'Ajjer",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-sg-h",
+    "country": "sg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Singapore_Botanic_Gardens.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sg-1.jpg",
+      "sha256": "8e00e0461696bf36ed3eee455b53f2fb554fdf77b897a1e86b4c1bc54e04b835"
+    },
+    "prompt": "シンガポール植物園のような都市緑地がヒートアイランド現象を緩和する仕組みは？",
+    "choices": [
+      "地表全面の舗装",
+      "日陰と植物の蒸散",
+      "排熱の増加",
+      "風の完全遮断"
+    ],
+    "correctIndex": 1,
+    "explanation": "植生は日射を遮り蒸散によって周囲を冷却する働きがあります。",
+    "translations": {
+      "en": {
+        "prompt": "How can urban green spaces such as Singapore Botanic Gardens reduce urban heat?",
+        "choices": [
+          "Paving all surfaces",
+          "Shade and plant transpiration",
+          "Increasing waste heat",
+          "Completely blocking wind"
+        ],
+        "explanation": "Vegetation provides shade and cooling through transpiration."
+      }
+    },
+    "observationJa": "シンガポール植物園",
+    "observationEn": "Singapore Botanic Gardens",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-in-h",
+    "country": "in",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Lotus_Mahal.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/in-2.jpg",
+      "sha256": "38dbfa8bd96a0652a3b0ce78c5fabd8759b862c8183aa0a1bd8282dd31b94f70"
+    },
+    "prompt": "ハンピが首都として栄えた南インドの歴史的王国は？",
+    "choices": [
+      "ヴィジャヤナガル帝国",
+      "ムガル帝国",
+      "マウリヤ朝",
+      "グプタ朝"
+    ],
+    "correctIndex": 0,
+    "explanation": "ハンピはヴィジャヤナガル帝国の首都の遺跡です。",
+    "translations": {
+      "en": {
+        "prompt": "Which southern Indian empire had its capital at Hampi?",
+        "choices": [
+          "Vijayanagara Empire",
+          "Mughal Empire",
+          "Maurya Empire",
+          "Gupta Empire"
+        ],
+        "explanation": "Hampi preserves the capital of the Vijayanagara Empire."
+      }
+    },
+    "observationJa": "ハンピの建造物群",
+    "observationEn": "Group of Monuments at Hampi",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-es-h",
+    "country": "es",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alhambra_Granada_Spain.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/es-1.jpg",
+      "sha256": "9fbe4e5eb905f4df37f0f590f7f02774f4c6a6775edb410367c6a2521d23e92d"
+    },
+    "prompt": "アルハンブラ宮殿に関連する1492年のスペイン史上の出来事は？",
+    "choices": [
+      "ローマ帝国の成立",
+      "スペイン内戦の開始",
+      "ナポレオンの即位",
+      "グラナダのナスル朝の降伏"
+    ],
+    "correctIndex": 3,
+    "explanation": "1492年にグラナダが降伏しイベリア半島のイスラム王国の支配が終わりました。",
+    "translations": {
+      "en": {
+        "prompt": "Which event in Spanish history in 1492 is associated with the Alhambra?",
+        "choices": [
+          "Foundation of the Roman Empire",
+          "Start of the Spanish Civil War",
+          "Napoleon's coronation",
+          "Surrender of Nasrid Granada"
+        ],
+        "explanation": "Granada surrendered in 1492, ending Muslim dynastic rule in Iberia."
+      }
+    },
+    "observationJa": "アルハンブラ宮殿",
+    "observationEn": "Alhambra",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-mw-h",
+    "country": "mw",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_malawi_national_park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mw-2.jpg",
+      "sha256": "59c5745c29a23870d91e7bcd0d1b597e8df93c0905855681c334496878427ce5"
+    },
+    "prompt": "マラウイ湖のシクリッドの多様化を説明する進化の概念は？",
+    "choices": [
+      "遺伝子の完全消滅",
+      "全個体の同一化",
+      "適応放散",
+      "進化の完全停止"
+    ],
+    "correctIndex": 2,
+    "explanation": "異なる環境や餌資源への適応によって多くの種が生じる場合があります。",
+    "translations": {
+      "en": {
+        "prompt": "Which evolutionary concept helps explain cichlid diversification in Lake Malawi?",
+        "choices": [
+          "Complete disappearance of genes",
+          "All individuals becoming identical",
+          "Adaptive radiation",
+          "Complete cessation of evolution"
+        ],
+        "explanation": "Adaptation to different environments and food resources can produce many species."
+      }
+    },
+    "observationJa": "マラウイの景観（Lake malawi national park）",
+    "observationEn": "Lake malawi national park",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-fi-h",
+    "country": "fi",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suomenlinna.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fi-1.jpg",
+      "sha256": "799399d493105186a90eedf6c1b4b85bba7b1646ea4d445b1b16c9ebc0d349f9"
+    },
+    "prompt": "スオメンリンナ要塞の歴史がフィンランドの国際関係を学ぶうえで重要な理由は？",
+    "choices": [
+      "古代エジプトの王朝を伝える",
+      "スウェーデンとロシアの支配の変遷を伝える",
+      "太平洋の植民地史を伝える",
+      "インカ帝国の拡大を伝える"
+    ],
+    "correctIndex": 1,
+    "explanation": "要塞はスウェーデン時代に建設され後にロシアの支配下に置かれました。",
+    "translations": {
+      "en": {
+        "prompt": "Why is Suomenlinna relevant to Finland's international history?",
+        "choices": [
+          "It documents ancient Egyptian dynasties",
+          "It reflects changing Swedish and Russian rule",
+          "It documents Pacific colonial history",
+          "It documents Inca expansion"
+        ],
+        "explanation": "The fortress was built under Swedish rule and later came under Russian control."
+      }
+    },
+    "observationJa": "スオメンリンナの要塞",
+    "observationEn": "Fortress of Suomenlinna",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-gb-h",
+    "country": "gb",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stonehenge,_United_Kingdom..jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gb-1.jpg",
+      "sha256": "b841b2bdb610051e55d8e94ed70be8c63e967874ab0cf33d5847009957f4568c"
+    },
+    "prompt": "ストーンヘンジの巨石の産地を推定するため有効な自然科学的手法は？",
+    "choices": [
+      "岩石の鉱物・化学組成を産地候補と比較する",
+      "石の色だけで断定する",
+      "現代の国境から推定する",
+      "石の写真の画素数を比較する"
+    ],
+    "correctIndex": 0,
+    "explanation": "岩石の特徴を産地候補と比較することは起源の推定に役立ちます。",
+    "translations": {
+      "en": {
+        "prompt": "Which scientific method helps identify where Stonehenge's stones originated?",
+        "choices": [
+          "Compare mineral and chemical composition with potential sources",
+          "Decide solely from color",
+          "Infer from modern borders",
+          "Compare image pixel counts"
+        ],
+        "explanation": "Comparing rock characteristics helps identify possible origins."
+      }
+    },
+    "observationJa": "ストーンヘンジ",
+    "observationEn": "Stonehenge",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-vn-h",
+    "country": "vn",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_-_Vietnam.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vn-1.jpg",
+      "sha256": "4a6ebef305f76bab3b85d1aff6d65c7303041f3e92b0b1278e6400acbb1701e1"
+    },
+    "prompt": "ハロン湾の石灰岩地形が海に囲まれるようになった背景として考えられる過程は？",
+    "choices": [
+      "大陸氷床の全面形成",
+      "砂丘の全域舗装",
+      "火山灰が海水を完全に吸収",
+      "海面上昇による低地の水没"
+    ],
+    "correctIndex": 3,
+    "explanation": "海面上昇により低地が水没すると岩峰が島として残る場合があります。",
+    "translations": {
+      "en": {
+        "prompt": "Which process can help explain how Ha Long Bay's limestone landscape became surrounded by seawater?",
+        "choices": [
+          "Formation of a continental ice sheet",
+          "Paving all dunes",
+          "Volcanic ash absorbing all seawater",
+          "Flooding of low areas by sea-level rise"
+        ],
+        "explanation": "Rising seas can flood lowlands and leave rocky peaks as islands."
+      }
+    },
+    "observationJa": "ハロン湾＝カットバー群島",
+    "observationEn": "Ha Long Bay–Cat Ba Archipelago",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-at-h",
+    "country": "at",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schonbrunn_Palace.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/at.jpg",
+      "sha256": "afd0986b12a7a32e7ee96936e449b0c563d6d9adfc6a93c3a0d1751d583814e2"
+    },
+    "prompt": "シェーンブルン宮殿に関係するマリア・テレジアの時代の改革の特徴は？",
+    "choices": [
+      "封建制度の世界的復活",
+      "全官僚制の廃止",
+      "国家による教育制度の整備",
+      "産業の全面禁止"
+    ],
+    "correctIndex": 2,
+    "explanation": "マリア・テレジアは初等教育の整備など国家制度の改革を進めました。",
+    "translations": {
+      "en": {
+        "prompt": "Which reform was associated with Maria Theresa's reign?",
+        "choices": [
+          "Worldwide restoration of feudalism",
+          "Abolition of all bureaucracy",
+          "Development of state schooling",
+          "Prohibition of all industry"
+        ],
+        "explanation": "Maria Theresa promoted state reforms including elementary schooling."
+      }
+    },
+    "observationJa": "シェーンブルン宮殿と庭園群",
+    "observationEn": "Palace and Gardens of Schönbrunn",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-cn-h",
+    "country": "cn",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Wall_Of_China.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cn-1.jpg",
+      "sha256": "0e6d7ee5e870c47e8caa6455619c6ca30e1836ffaf9366d0150e7ee17f71cbb1"
+    },
+    "prompt": "万里の長城の歴史を農耕社会と遊牧社会の関係から考える際、適切な理解は？",
+    "choices": [
+      "両社会には一切交流がなかったと考える",
+      "防御と交易・交流の両面から考える",
+      "現代の国境と完全に同一視する",
+      "すべての時代に同じ役割だったと考える"
+    ],
+    "correctIndex": 1,
+    "explanation": "長城の役割は時代により異なり周辺社会との交流も存在しました。",
+    "translations": {
+      "en": {
+        "prompt": "How should the Great Wall be interpreted in the history of agrarian and pastoral societies?",
+        "choices": [
+          "Assume there was no contact",
+          "Consider defense as well as trade and exchange",
+          "Treat it as identical to modern borders",
+          "Assume one unchanged role in every era"
+        ],
+        "explanation": "The wall's roles varied over time alongside exchanges among neighboring societies."
+      }
+    },
+    "observationJa": "万里の長城",
+    "observationEn": "Great Wall of China",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-lb-h",
+    "country": "lb",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pano_Baalbek_1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lb-2.jpg",
+      "sha256": "de67dad9ff17dbe3134e87cddb33a6ab15a1b2d373af1b35c1165c78e822d380"
+    },
+    "prompt": "バールベックのローマ時代の神殿群が示す帝国の文化的特徴は？",
+    "choices": [
+      "帝国各地に広がる建築文化と地域的適応",
+      "帝国全域で宗教施設を禁止",
+      "建築技術の交流を完全に遮断",
+      "古代都市の全面廃止"
+    ],
+    "correctIndex": 0,
+    "explanation": "ローマ帝国の建築は各地に広がり地域の伝統とも関係しました。",
+    "translations": {
+      "en": {
+        "prompt": "What cultural feature of the Roman Empire is illustrated by Baalbek's temples?",
+        "choices": [
+          "Empire-wide architectural traditions and local adaptation",
+          "A ban on religious buildings across the empire",
+          "Complete isolation of architectural techniques",
+          "Abolition of ancient cities"
+        ],
+        "explanation": "Roman architecture spread across regions and interacted with local traditions."
+      }
+    },
+    "observationJa": "レバノンの景観（Pano Baalbek 1）",
+    "observationEn": "Pano Baalbek 1",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-lt-h",
+    "country": "lt",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Curonian_spit,_Lithuania.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lt-2.jpg",
+      "sha256": "909cdf3e96ca7f720e787a711d13b3e8747c5aa2d1d3bd011853539bd720cbfe"
+    },
+    "prompt": "クルシュー砂州のような地形が形成される主な堆積作用は？",
+    "choices": [
+      "氷河の全面融解だけ",
+      "溶岩の連続噴出",
+      "地震による断層運動だけ",
+      "沿岸流と波による砂の運搬・堆積"
+    ],
+    "correctIndex": 3,
+    "explanation": "波や沿岸流は砂を運び海岸に堆積させます。",
+    "translations": {
+      "en": {
+        "prompt": "Which depositional process contributes to the formation of spits such as the Curonian Spit?",
+        "choices": [
+          "Glacier melting alone",
+          "Continuous lava eruption",
+          "Fault movement alone",
+          "Sand transport and deposition by currents and waves"
+        ],
+        "explanation": "Waves and coastal currents transport and deposit sand."
+      }
+    },
+    "observationJa": "クルシュー砂州",
+    "observationEn": "Curonian Spit",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-cz-h",
+    "country": "cz",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prague-Castle-04.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cz-1.jpg",
+      "sha256": "1ff9bc9fa40fce6e4bb4696b9f9015656ea3cbd86b2b50d529ab76f7fa335abc"
+    },
+    "prompt": "プラハの歴史を1618年の事件と関連付けると、どの戦争の開始に結び付く？",
+    "choices": [
+      "百年戦争",
+      "クリミア戦争",
+      "三十年戦争",
+      "七年戦争"
+    ],
+    "correctIndex": 2,
+    "explanation": "1618年のプラハ窓外投擲事件は三十年戦争の契機となりました。",
+    "translations": {
+      "en": {
+        "prompt": "Which war began in connection with events in Prague in 1618?",
+        "choices": [
+          "Hundred Years' War",
+          "Crimean War",
+          "Thirty Years' War",
+          "Seven Years' War"
+        ],
+        "explanation": "The 1618 Defenestration of Prague helped trigger the Thirty Years' War."
+      }
+    },
+    "observationJa": "プラハ歴史地区とプラハ城",
+    "observationEn": "Historic Prague and Prague Castle",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-et-h",
+    "country": "et",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rock-Hewn_Churches,_Lalibela_Ethiopia_(1).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/et-1.jpg",
+      "sha256": "4d3fb435422fad36dc69ab36db3bba81ab1602b13eb3a3acecb2b21d7abc0619"
+    },
+    "prompt": "ラリベラの岩窟教会のように岩を掘り下げる工法と石を積む工法の基本的な違いは？",
+    "choices": [
+      "宗教建築か住宅か",
+      "材料を削り取るか積み上げるか",
+      "必ず木材を使うか否か",
+      "平地か海底か"
+    ],
+    "correctIndex": 1,
+    "explanation": "岩窟建築は岩体を掘削し空間を造る工法です。",
+    "translations": {
+      "en": {
+        "prompt": "What distinguishes rock-hewn construction such as Lalibela from masonry construction?",
+        "choices": [
+          "Religious versus residential buildings",
+          "Removing material versus adding blocks",
+          "Whether wood is always used",
+          "Plains versus seabed"
+        ],
+        "explanation": "Rock-hewn architecture creates spaces by excavating solid rock."
+      }
+    },
+    "observationJa": "ラリベラの岩窟教会群",
+    "observationEn": "Rock-Hewn Churches of Lalibela",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-cr-h",
+    "country": "cr",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arenal_Volcano,_Costa_Rica.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cr-1.jpg",
+      "sha256": "c21892d00de49f5a8a881e04d1b8068401ba55b8e976d918cd8d7006c603cf7b"
+    },
+    "prompt": "コスタリカのアレナル火山の形成に関係するプレート運動は？",
+    "choices": [
+      "海洋プレートの沈み込み",
+      "大陸プレートの移動停止",
+      "氷床の拡大",
+      "海水の蒸発"
+    ],
+    "correctIndex": 0,
+    "explanation": "ココスプレートの沈み込みが中央アメリカの火山活動に関係します。",
+    "translations": {
+      "en": {
+        "prompt": "Which plate movement contributes to the formation of Costa Rica's Arenal Volcano?",
+        "choices": [
+          "Oceanic plate subduction",
+          "Complete cessation of continental plate movement",
+          "Ice-sheet expansion",
+          "Seawater evaporation"
+        ],
+        "explanation": "Subduction of the Cocos Plate contributes to Central American volcanism."
+      }
+    },
+    "observationJa": "アレナル火山",
+    "observationEn": "Arenal Volcano",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-co-h",
+    "country": "co",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cartagena_de_Indias_Colombia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/co-1.jpg",
+      "sha256": "b2ea4056847bd25b4630ebe8df427146c072947e9dcf1ff8f866428cfd11a83c"
+    },
+    "prompt": "カルタヘナのような植民地港を要塞化した経済的背景は？",
+    "choices": [
+      "農業の全面廃止",
+      "海上交通の禁止",
+      "内陸の雪山観光",
+      "海上交易と輸送する富の保護"
+    ],
+    "correctIndex": 3,
+    "explanation": "植民地港は交易や貴重品の輸送を守るため要塞化されました。",
+    "translations": {
+      "en": {
+        "prompt": "What economic motive contributed to fortifying colonial ports such as Cartagena?",
+        "choices": [
+          "Abolition of all farming",
+          "Prohibition of shipping",
+          "Inland snow tourism",
+          "Protection of maritime trade and transported wealth"
+        ],
+        "explanation": "Colonial ports were fortified to protect trade and valuable cargo."
+      }
+    },
+    "observationJa": "カルタヘナの港、要塞、歴史地区",
+    "observationEn": "Port, Fortresses, and Historic Centre of Cartagena",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-cu-h",
+    "country": "cu",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Havana_Cuba.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cu-1.jpg",
+      "sha256": "61332628c5ad8583481fc0ef19ecc019bacaba0ce7f8afbb094a4f5a59fbcf58"
+    },
+    "prompt": "ハバナの港が大西洋交易で重要となった地理的要因は？",
+    "choices": [
+      "太平洋中央部にある",
+      "高山に囲まれた内陸湖",
+      "カリブ海とメキシコ湾の航路に近い",
+      "北極海沿岸にある"
+    ],
+    "correctIndex": 2,
+    "explanation": "ハバナはカリブ海の主要航路を結ぶ位置にあります。",
+    "translations": {
+      "en": {
+        "prompt": "What geographic factor made Havana important in Atlantic trade?",
+        "choices": [
+          "Location in the central Pacific",
+          "A landlocked alpine lake",
+          "Proximity to Caribbean and Gulf of Mexico routes",
+          "Location on the Arctic coast"
+        ],
+        "explanation": "Havana lies near important Caribbean shipping routes."
+      }
+    },
+    "observationJa": "オールド・ハバナと要塞群",
+    "observationEn": "Old Havana and Its Fortification System",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-pe-h",
+    "country": "pe",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nazca-lineas-colibri-c01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pe-2.jpg",
+      "sha256": "60a511963b8d836d3dcb4cdb966f3ac9d1c0e59d1000b0c2dce2fabbbf456cb5"
+    },
+    "prompt": "ナスカの地上絵が乾燥地域で長期間残りやすかった理由は？",
+    "choices": [
+      "熱帯雨林が全面を覆う",
+      "降水量が少なく水による侵食が比較的弱い",
+      "毎年氷河が表面を削る",
+      "海水に常時浸かる"
+    ],
+    "correctIndex": 1,
+    "explanation": "乾燥した環境は地表に描かれた線の保存に寄与しました。",
+    "translations": {
+      "en": {
+        "prompt": "Why have the Nazca Lines survived for long periods in an arid region?",
+        "choices": [
+          "Dense rainforest covers them",
+          "Low rainfall limits water erosion",
+          "Glaciers scrape them annually",
+          "They are permanently submerged"
+        ],
+        "explanation": "The dry environment helped preserve the surface markings."
+      }
+    },
+    "observationJa": "ナスカとパルパの地上絵",
+    "observationEn": "Nazca and Palpa Lines and Geoglyphs",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-mk-h",
+    "country": "mk",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Ohrid_North_Macedonia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mk-1.jpg",
+      "sha256": "4d98e043b8fab371266af91c483ff956ef7a96b92d5256092cf7fc3220af6988"
+    },
+    "prompt": "国境をまたぐオフリド湖の水質保全に必要な管理方法は？",
+    "choices": [
+      "両国による流域の共同管理",
+      "国境を境に水質調査を完全に分離する",
+      "流入河川を調べない",
+      "観光収益だけを評価する"
+    ],
+    "correctIndex": 0,
+    "explanation": "水域が国境を越えるため流域全体での協力が重要です。",
+    "translations": {
+      "en": {
+        "prompt": "Which management approach helps protect water quality in transboundary Lake Ohrid?",
+        "choices": [
+          "Joint basin management by both countries",
+          "Completely separate monitoring at the border",
+          "Ignore inflowing rivers",
+          "Evaluate tourism income alone"
+        ],
+        "explanation": "Shared waters benefit from cooperation across the whole basin."
+      }
+    },
+    "observationJa": "オフリド地域の自然・文化遺産",
+    "observationEn": "Natural and Cultural Heritage of the Ohrid Region",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-bg-h",
+    "country": "bg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rila_monastery_-_bulgaria.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bg.jpg",
+      "sha256": "bed10688f813ae2b276af184b53e85d280b99ad692365b7286ce433bd61ed44e"
+    },
+    "prompt": "リラ修道院がオスマン帝国支配期のブルガリア史を学ぶ資料となる理由は？",
+    "choices": [
+      "オスマン帝国の首都だった",
+      "産業革命の蒸気機関工場だった",
+      "北極探検の基地だった",
+      "宗教・文学などの文化的伝統の維持に関係した"
+    ],
+    "correctIndex": 3,
+    "explanation": "修道院はブルガリアの宗教や文化の維持に重要な役割を果たしました。",
+    "translations": {
+      "en": {
+        "prompt": "Why is Rila Monastery important for studying Bulgarian history under Ottoman rule?",
+        "choices": [
+          "It was the Ottoman capital",
+          "It was a steam-engine factory",
+          "It was a polar expedition base",
+          "It helped preserve religious and literary traditions"
+        ],
+        "explanation": "The monastery played an important role in sustaining Bulgarian religion and culture."
+      }
+    },
+    "observationJa": "リラ修道院",
+    "observationEn": "Rila Monastery",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-ls-h",
+    "country": "ls",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:685_Thaba_Bosiu.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ls-1.jpg",
+      "sha256": "2adf523492d345083e036616cf9b7e402681631607ed6e5a86825180877237fb"
+    },
+    "prompt": "タバ・ボシウのような高台が歴史的な集落の防御に適した地理的理由は？",
+    "choices": [
+      "海底に自由に移動できる",
+      "全方向から同じように接近できる",
+      "接近経路が限られ周囲を見渡しやすい",
+      "雪が必ず防壁になる"
+    ],
+    "correctIndex": 2,
+    "explanation": "高台の地形は監視や接近経路の管理に役立ちます。",
+    "translations": {
+      "en": {
+        "prompt": "Why were elevated sites such as Thaba Bosiu useful for historical settlement defense?",
+        "choices": [
+          "Free movement underwater",
+          "Equal access from every direction",
+          "Limited access routes and broad visibility",
+          "Snow always forms a barrier"
+        ],
+        "explanation": "Elevated terrain aids observation and management of access."
+      }
+    },
+    "observationJa": "レソト・タバ・ボシウ",
+    "observationEn": "685 Thaba Bosiu",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-gt-h",
+    "country": "gt",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tikal_-_Guatemala,_Guatemala.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gt-1.jpg",
+      "sha256": "85e54219074abc7ba15d7167d523fe2d8c792adb37e3ce44c4fdc28345b895ee"
+    },
+    "prompt": "ティカルの都市が熱帯地域で発展するために重要だった資源管理は？",
+    "choices": [
+      "海氷の採掘",
+      "雨水の貯留と利用",
+      "石油の大量輸入",
+      "高山の氷河を直接利用"
+    ],
+    "correctIndex": 1,
+    "explanation": "ティカルでは貯水施設などによる水の管理が都市生活を支えました。",
+    "translations": {
+      "en": {
+        "prompt": "What resource management was important for Tikal's development in the tropics?",
+        "choices": [
+          "Sea-ice extraction",
+          "Rainwater storage and use",
+          "Mass oil imports",
+          "Direct use of alpine glaciers"
+        ],
+        "explanation": "Reservoirs and water management supported urban life at Tikal."
+      }
+    },
+    "observationJa": "ティカル国立公園",
+    "observationEn": "Tikal National Park",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-br-h",
+    "country": "br",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iguazu_Falls.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/br-2.jpg",
+      "sha256": "be2622af23a72de7145a1333993ea5f0647e5c966148a240164cc2987c4cdbd9"
+    },
+    "prompt": "イグアス川流域で上流の土地利用が滝周辺の水環境に影響する理由は？",
+    "choices": [
+      "流出量や土砂・汚染物質の流入が変化する",
+      "上流と下流の水は全く関係しない",
+      "河川は国境で止まる",
+      "上流の土地利用は水に一切影響しない"
+    ],
+    "correctIndex": 0,
+    "explanation": "流域内の土地利用は河川の流量や水質に影響します。",
+    "translations": {
+      "en": {
+        "prompt": "Why can upstream land use affect water conditions around Iguaçu Falls?",
+        "choices": [
+          "Runoff, sediment and pollutant inputs can change",
+          "Upstream and downstream waters are unrelated",
+          "Rivers stop at borders",
+          "Land use has no effect on water"
+        ],
+        "explanation": "Land use within a basin affects river flow and water quality."
+      }
+    },
+    "observationJa": "イグアス国立公園",
+    "observationEn": "Iguaçu National Park",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-cy-h",
+    "country": "cy",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paphos_Cyprus_2015.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cy-1.jpg",
+      "sha256": "bd32789b3715f0604b12a7f411522eb3d5577163ff513ed7c86482c78906c8c2"
+    },
+    "prompt": "パフォスの古代モザイクを通じて歴史を学ぶ際、有効な分析対象は？",
+    "choices": [
+      "現代の交通量だけ",
+      "写真のファイル容量",
+      "今日の気温だけ",
+      "図像の主題や材料と出土した文脈"
+    ],
+    "correctIndex": 3,
+    "explanation": "図像や材料は当時の文化や技術を理解する手がかりです。",
+    "translations": {
+      "en": {
+        "prompt": "What can be analyzed in ancient Paphos mosaics to study history?",
+        "choices": [
+          "Modern traffic alone",
+          "Image file size",
+          "Today's temperature alone",
+          "Imagery, materials and archaeological context"
+        ],
+        "explanation": "Imagery and materials help illuminate past culture and technology."
+      }
+    },
+    "observationJa": "パフォスの考古遺跡",
+    "observationEn": "Archaeological Sites of Paphos",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-ge-h",
+    "country": "ge",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ushguli_towers_in_Svaneti,_Georgia.png",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ge-2.jpg",
+      "sha256": "1b141d7ab86aadff45689b3a693fddcc3dee09a51b2260ef7063654f425f6164"
+    },
+    "prompt": "上スヴァネティの山岳集落で独自の文化が維持される背景として考えられる地理的要因は？",
+    "choices": [
+      "全地域が同じ平地にある",
+      "海上交通だけで結ばれる",
+      "山地による交通の制約と地域的交流の特徴",
+      "すべての文化交流が存在しない"
+    ],
+    "correctIndex": 2,
+    "explanation": "山岳地形は移動や交流の形に影響する場合があります。",
+    "translations": {
+      "en": {
+        "prompt": "What geographic factor can help explain the persistence of distinctive culture in Upper Svaneti?",
+        "choices": [
+          "All regions occupy identical plains",
+          "Connections exclusively by sea",
+          "Mountain travel constraints and patterns of local exchange",
+          "Complete absence of cultural contact"
+        ],
+        "explanation": "Mountain terrain can influence patterns of mobility and exchange."
+      }
+    },
+    "observationJa": "上スヴァネティ",
+    "observationEn": "Upper Svaneti",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-eg-h",
+    "country": "eg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_Temple_Egypt.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/eg-2.jpg",
+      "sha256": "1f82eca9f71a8a55cbe74410d832532e267bab10b686dee7a3739573092f137a"
+    },
+    "prompt": "アブ・シンベル神殿が1960年代に移設された理由は？",
+    "choices": [
+      "地中海の海岸浸食を防ぐため",
+      "アスワン・ハイ・ダムによる水没を防ぐため",
+      "火山の溶岩流を避けるため",
+      "ピラミッド建設のため"
+    ],
+    "correctIndex": 1,
+    "explanation": "ダム建設による貯水池の形成に備え神殿が移設されました。",
+    "translations": {
+      "en": {
+        "prompt": "Why were the Abu Simbel temples relocated in the 1960s?",
+        "choices": [
+          "To stop Mediterranean coastal erosion",
+          "To prevent inundation from the Aswan High Dam",
+          "To avoid lava flows",
+          "To build pyramids"
+        ],
+        "explanation": "The temples were relocated ahead of reservoir inundation."
+      }
+    },
+    "observationJa": "アブ・シンベル神殿",
+    "observationEn": "Abu Simbel Temples",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-gr-h",
+    "country": "gr",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acropolis,_Athens.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gr-1.jpg",
+      "sha256": "c59bdb536a6e5e8f439cf0f6e32cbe604836035923182d867799e757cb7c3406"
+    },
+    "prompt": "アクロポリスの建築が栄えた紀元前5世紀のアテネの海上勢力を支えた同盟は？",
+    "choices": [
+      "デロス同盟",
+      "ペロポネソス同盟",
+      "ハンザ同盟",
+      "神聖同盟"
+    ],
+    "correctIndex": 0,
+    "explanation": "デロス同盟はペルシア戦争後に成立しアテネが主導しました。",
+    "translations": {
+      "en": {
+        "prompt": "Which alliance supported Athens' maritime power in the fifth century BCE?",
+        "choices": [
+          "Delian League",
+          "Peloponnesian League",
+          "Hanseatic League",
+          "Holy Alliance"
+        ],
+        "explanation": "The Delian League was formed after the Persian Wars under Athenian leadership."
+      }
+    },
+    "observationJa": "アテネのアクロポリス",
+    "observationEn": "Acropolis of Athens",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-ht-h",
+    "country": "ht",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sans-Souci_Palace,_National_History_Park,_Haiti.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ht-2.jpg",
+      "sha256": "444f51ee8c65383b9d6710604b8c44d0ec7d6b83325072bb35cfb08bd64e686b"
+    },
+    "prompt": "サン・スーシ宮殿の建設と関連する独立後のハイチ北部の統治者は？",
+    "choices": [
+      "シモン・ボリバル",
+      "ナポレオン3世",
+      "ジョージ3世",
+      "アンリ・クリストフ"
+    ],
+    "correctIndex": 3,
+    "explanation": "アンリ・クリストフは独立後のハイチ北部で王国を統治しました。",
+    "translations": {
+      "en": {
+        "prompt": "Which ruler of northern Haiti after independence is associated with Sans-Souci Palace?",
+        "choices": [
+          "Simón Bolívar",
+          "Napoleon III",
+          "George III",
+          "Henri Christophe"
+        ],
+        "explanation": "Henri Christophe ruled a kingdom in northern Haiti after independence."
+      }
+    },
+    "observationJa": "サン＝スーシ宮殿",
+    "observationEn": "Sans-Souci Palace",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-my-h",
+    "country": "my",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Building_Melaka.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/my-1.jpg",
+      "sha256": "19faaf49ece7850636ef57c2bfbeb0e2e4e960b368c2bd23716463bb0845603c"
+    },
+    "prompt": "マラッカの歴史的な港町が複数の言語や文化を持つ社会になった背景は？",
+    "choices": [
+      "長期間の完全な交通遮断",
+      "全住民の単一職業化",
+      "海上交易に伴う商人の移住と交流",
+      "農村への移住の全面禁止"
+    ],
+    "correctIndex": 2,
+    "explanation": "交易港には異なる出身の人々が集まり文化が交流しました。",
+    "translations": {
+      "en": {
+        "prompt": "What helped historic Melaka develop a multilingual and multicultural society?",
+        "choices": [
+          "Complete long-term isolation",
+          "All residents adopting one occupation",
+          "Merchant migration and interaction through maritime trade",
+          "A ban on rural migration"
+        ],
+        "explanation": "Trading ports brought together people from different origins."
+      }
+    },
+    "observationJa": "マレーシアの景観（Old Building Melaka）",
+    "observationEn": "Old Building Melaka",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-sv-h",
+    "country": "sv",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ES_Joya_Ceren_05_2012_Estructura_3_Area_3_1470.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sv-1.jpg",
+      "sha256": "8392e589043ebe1cc13247dca46a5330cf78582915c90f35e5c86ca969dfd579"
+    },
+    "prompt": "ホヤ・デ・セレンで火山灰が日常生活の遺物の保存に役立った理由は？",
+    "choices": [
+      "すべての遺物を金属に変えた",
+      "遺物を急速に覆い外部の影響を減らした",
+      "遺物を海へ運び去った",
+      "古代の記録を全て新しくした"
+    ],
+    "correctIndex": 1,
+    "explanation": "急速な埋没は遺物の位置や状態を保存する場合があります。",
+    "translations": {
+      "en": {
+        "prompt": "Why did volcanic ash help preserve everyday remains at Joya de Cerén?",
+        "choices": [
+          "It turned all artifacts into metal",
+          "It rapidly buried remains and reduced exposure",
+          "It carried artifacts into the sea",
+          "It replaced all ancient records"
+        ],
+        "explanation": "Rapid burial can preserve the positions and conditions of remains."
+      }
+    },
+    "observationJa": "ホヤ・デ・セレン遺跡",
+    "observationEn": "Joya de Cerén Archaeological Site",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-la-h",
+    "country": "la",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-11-15_Vat_Phou_15.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/la-2.jpg",
+      "sha256": "087680ae7a6b7a6e5c7dab66abafa7afc520455d03a508828424554c22e47cf7"
+    },
+    "prompt": "ワット・プーの遺跡を東南アジア史と関連付ける王国は？",
+    "choices": [
+      "クメール王国",
+      "マジャパヒト王国",
+      "パガン王朝",
+      "スコータイ王朝"
+    ],
+    "correctIndex": 0,
+    "explanation": "ワット・プーはクメールの歴史的文化圏に関係する遺跡です。",
+    "translations": {
+      "en": {
+        "prompt": "Which historical kingdom is associated with Vat Phou?",
+        "choices": [
+          "Khmer Empire",
+          "Majapahit",
+          "Bagan Kingdom",
+          "Sukhothai Kingdom"
+        ],
+        "explanation": "Vat Phou is associated with the historical Khmer cultural sphere."
+      }
+    },
+    "observationJa": "ワット・プーと周辺の文化的景観",
+    "observationEn": "Vat Phou and Associated Cultural Landscape",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-id-h",
+    "country": "id",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_at_Komodo_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/id-2.jpg",
+      "sha256": "aae0d8bbc7a087118d96eccd3cefebfc3bfc59c2a173c11423757e126aa13297"
+    },
+    "prompt": "コモド島のような島の生物を保全する際に重要な生態学的考え方は？",
+    "choices": [
+      "全個体群が無限に増えると仮定する",
+      "すべての島で同じ種が生息すると仮定する",
+      "生息地の面積を無視する",
+      "限られた生息地と個体群の規模を考慮する"
+    ],
+    "correctIndex": 3,
+    "explanation": "島の限られた環境では生息地の消失が個体群に大きく影響する場合があります。",
+    "translations": {
+      "en": {
+        "prompt": "Which ecological principle matters when conserving wildlife on islands such as Komodo?",
+        "choices": [
+          "Assume populations grow without limit",
+          "Assume identical species on all islands",
+          "Ignore habitat area",
+          "Account for limited habitat and population size"
+        ],
+        "explanation": "Habitat loss can strongly affect populations in restricted island environments."
+      }
+    },
+    "observationJa": "コモド国立公園",
+    "observationEn": "Komodo National Park",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-iq-h",
+    "country": "iq",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Babylon_iraq.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/iq-1.jpg",
+      "sha256": "679a2df5ebe47a0ba5dd7ff0fae7e3f7b649a855ea312db426a10791cc438307"
+    },
+    "prompt": "バビロンのようなメソポタミア都市で農業生産を支えた主要な仕組みは？",
+    "choices": [
+      "海氷の利用",
+      "極地の狩猟",
+      "河川を利用した灌漑",
+      "永久凍土の利用"
+    ],
+    "correctIndex": 2,
+    "explanation": "河川の水を農地へ供給する灌漑は古代都市の食料生産を支えました。",
+    "translations": {
+      "en": {
+        "prompt": "What major system supported agriculture in Mesopotamian cities such as Babylon?",
+        "choices": [
+          "Use of sea ice",
+          "Polar hunting",
+          "River-based irrigation",
+          "Use of permafrost"
+        ],
+        "explanation": "Irrigation supplied river water to farmland and supported urban food production."
+      }
+    },
+    "observationJa": "古代都市バビロン",
+    "observationEn": "Babylon",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-ki-h",
+    "country": "ki",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikumaroro_Lagoon_Entrance_AKK.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ki-1.jpg",
+      "sha256": "0eec70dfc9de15d4c14e7f61c4f84da6cfb1ac9908366046a62885798ac7d3cb"
+    },
+    "prompt": "フェニックス諸島の広い海洋保護区で回遊魚を守るため重要な国際協力は？",
+    "choices": [
+      "すべての魚が保護区に留まると仮定する",
+      "保護区外も含む漁業管理",
+      "隣接海域の漁獲を記録しない",
+      "海洋資源を無制限に利用する"
+    ],
+    "correctIndex": 1,
+    "explanation": "回遊魚は行政上の境界を越えるため広域的な管理が重要です。",
+    "translations": {
+      "en": {
+        "prompt": "What international cooperation helps protect migratory fish around the Phoenix Islands?",
+        "choices": [
+          "Assume all fish stay inside the reserve",
+          "Fisheries management beyond protected boundaries",
+          "Do not record catches in neighboring waters",
+          "Allow unlimited extraction"
+        ],
+        "explanation": "Migratory fish cross jurisdictional boundaries and benefit from regional management."
+      }
+    },
+    "observationJa": "フェニックス諸島保護地域",
+    "observationEn": "Phoenix Islands Protected Area",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-lk-h",
+    "country": "lk",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sigiriya_Sri_Lanka.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lk-1.jpg",
+      "sha256": "fa35e04d01d1116e4fe3106f6548240a213caebc2764c1c3ea8cf90029ce210e"
+    },
+    "prompt": "シギリヤのような岩山上の王宮で水資源を確保する重要性は？",
+    "choices": [
+      "居住や庭園への水供給が必要だった",
+      "水は高所で自動的に無限に生じる",
+      "すべての生活用水を海から直接得る",
+      "雨季と乾季の違いがない"
+    ],
+    "correctIndex": 0,
+    "explanation": "貯水や給水の仕組みは高所の居住や庭園を支えます。",
+    "translations": {
+      "en": {
+        "prompt": "Why was water management important for a royal complex on a rock such as Sigiriya?",
+        "choices": [
+          "Water was needed for habitation and gardens",
+          "Water appears infinitely at high elevations",
+          "All water came directly from the sea",
+          "Wet and dry seasons never differ"
+        ],
+        "explanation": "Water storage and supply support elevated settlements and gardens."
+      }
+    },
+    "observationJa": "古代都市シギリヤ",
+    "observationEn": "Ancient City of Sigiriya",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-is-h",
+    "country": "is",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thingvellir,_Iceland_landscape.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/is-1.jpg",
+      "sha256": "79e5158bdeaac98423bf2f1501dd4fb28d530b795b995cf662f6393cb7761ab2"
+    },
+    "prompt": "シンクヴェトリルの地形が示すプレート境界の種類は？",
+    "choices": [
+      "収束境界のみ",
+      "プレートが存在しない境界",
+      "氷床の境界",
+      "発散境界"
+    ],
+    "correctIndex": 3,
+    "explanation": "北米プレートとユーラシアプレートが離れる地帯にあります。",
+    "translations": {
+      "en": {
+        "prompt": "What type of plate boundary is illustrated at Þingvellir?",
+        "choices": [
+          "Convergent boundary only",
+          "A boundary without plates",
+          "Ice-sheet boundary",
+          "Divergent boundary"
+        ],
+        "explanation": "It lies in a zone where the North American and Eurasian plates diverge."
+      }
+    },
+    "observationJa": "シンクヴェトリル国立公園",
+    "observationEn": "Þingvellir National Park",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-it-h",
+    "country": "it",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venezia_Venice_Italy_-_Creative_Commons_by_gnuckx.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/it-2.jpg",
+      "sha256": "fc84391f764746fe31179e50d3cebf95fd277f423b0f4f95b1bb434ea5f73bee"
+    },
+    "prompt": "ヴェネツィアの歴史的な潟の都市で高潮対策が特に重要な理由は？",
+    "choices": [
+      "全市街地が標高の高い山頂にあるため",
+      "海岸から遠く離れた内陸国だから",
+      "低い土地に市街地が広がるため",
+      "海面の変動が全くないため"
+    ],
+    "correctIndex": 2,
+    "explanation": "低い市街地は高潮や海面変化の影響を受けやすい環境です。",
+    "translations": {
+      "en": {
+        "prompt": "Why is flood protection especially important in Venice's historic lagoon city?",
+        "choices": [
+          "The entire city is on a high summit",
+          "It is far inland",
+          "Urban areas occupy low-lying land",
+          "Sea levels never vary"
+        ],
+        "explanation": "Low-lying urban areas are vulnerable to storm surges and sea-level changes."
+      }
+    },
+    "observationJa": "ヴェネツィアと潟",
+    "observationEn": "Venice and Its Lagoon",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-ru-h",
+    "country": "ru",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20170306_Lake_Baikal_Russia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ru-2.jpg",
+      "sha256": "b415dbf3fc67f315b62fd2b8d6ce51728a1879518711d59c7e141229e33463ad"
+    },
+    "prompt": "バイカル湖に固有種が多いことを説明する要因の一つは？",
+    "choices": [
+      "すべての湖との自由な交流",
+      "長期にわたる独自の環境と隔離",
+      "湖が毎年完全に干上がる",
+      "生物の変異が全くない"
+    ],
+    "correctIndex": 1,
+    "explanation": "長期の隔離と環境への適応が固有種の形成に関係します。",
+    "translations": {
+      "en": {
+        "prompt": "What contributes to the high number of endemic species in Lake Baikal?",
+        "choices": [
+          "Unrestricted exchange with every lake",
+          "Long-term distinctive conditions and isolation",
+          "The lake dries out completely each year",
+          "Complete absence of biological variation"
+        ],
+        "explanation": "Long-term isolation and adaptation contribute to endemism."
+      }
+    },
+    "observationJa": "バイカル湖",
+    "observationEn": "Lake Baikal",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-tz-h",
+    "country": "tz",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serengeti_National.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tz-1.jpg",
+      "sha256": "3ea30a77abf5150838e4d32ef0eca2d1f5ef1d930e88a0a1f3be246e5a6de684"
+    },
+    "prompt": "セレンゲティのヌーの大移動を調べる際に、降水量と組み合わせるべき情報は？",
+    "choices": [
+      "草地の生育状況と動物の移動記録",
+      "国旗の色",
+      "現代の国境の名称だけ",
+      "火山の高さだけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "水や草資源の季節変化と移動の関係を調査できます。",
+    "translations": {
+      "en": {
+        "prompt": "What should be combined with rainfall data when studying wildebeest migrations in the Serengeti?",
+        "choices": [
+          "Grass growth and animal movement records",
+          "Flag colors",
+          "Names of modern borders alone",
+          "Volcano height alone"
+        ],
+        "explanation": "These data help investigate links between seasonal resources and migration."
+      }
+    },
+    "observationJa": "セレンゲティ国立公園",
+    "observationEn": "Serengeti National Park",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-ml-h",
+    "country": "ml",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timbuktu_Mosque_Sankore.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ml-1.jpg",
+      "sha256": "dc3bee17bbf4a4cb31f2d1d42d5d966baf745fa1969e319972ac1d660b36ecd4"
+    },
+    "prompt": "トンブクトゥの歴史的な写本が示すサハラ交易の文化的側面は？",
+    "choices": [
+      "文字の全面廃止",
+      "交易に文化交流がなかったこと",
+      "海上航空技術の発明",
+      "知識や学問の交流"
+    ],
+    "correctIndex": 3,
+    "explanation": "トンブクトゥは商業とイスラム学問の重要な中心でした。",
+    "translations": {
+      "en": {
+        "prompt": "What cultural aspect of Saharan trade is documented by Timbuktu's manuscripts?",
+        "choices": [
+          "Abolition of writing",
+          "An absence of cultural exchange",
+          "Invention of maritime aviation",
+          "Exchange of knowledge and scholarship"
+        ],
+        "explanation": "Timbuktu was a major center of commerce and Islamic scholarship."
+      }
+    },
+    "observationJa": "トンブクトゥ",
+    "observationEn": "Timbuktu",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-kh-h",
+    "country": "kh",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_in_Cambodia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kh-1.jpg",
+      "sha256": "c3d04c70b26c23dc640abdead6885197743cf08dce1d1c8515123528d9184a7a"
+    },
+    "prompt": "アンコール・ワットの周辺で大規模な水管理施設が発達した背景として適切なのは？",
+    "choices": [
+      "一年中の海氷の利用",
+      "降雨の完全な欠如",
+      "季節的な降雨変化への対応",
+      "極地の永久凍土への対応"
+    ],
+    "correctIndex": 2,
+    "explanation": "モンスーンによる季節変化に対して水を管理することは都市生活に重要でした。",
+    "translations": {
+      "en": {
+        "prompt": "What helps explain extensive water infrastructure around Angkor Wat?",
+        "choices": [
+          "Year-round use of sea ice",
+          "Complete absence of rainfall",
+          "Adaptation to seasonal rainfall variation",
+          "Adaptation to polar permafrost"
+        ],
+        "explanation": "Water management was important for urban life under monsoon seasonality."
+      }
+    },
+    "observationJa": "アンコール・ワット",
+    "observationEn": "Angkor Wat",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-bi-h",
+    "country": "bi",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_tanganyika.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bi-2.jpg",
+      "sha256": "814439646ed5fd2e4be2feda766e32c300d85da23d819409c9e6bfd7c79bdee2"
+    },
+    "prompt": "タンガニーカ湖のような深い湖で表層と深層の水温や酸素濃度が異なる理由は？",
+    "choices": [
+      "全ての深さで風が直接吹く",
+      "水の成層により混合が制限される",
+      "水温は深さに関係なく常に同じ",
+      "湖水は常に完全に凍る"
+    ],
+    "correctIndex": 1,
+    "explanation": "密度差による成層は深い湖の混合や酸素供給に影響します。",
+    "translations": {
+      "en": {
+        "prompt": "Why can temperature and oxygen differ between surface and deep water in Lake Tanganyika?",
+        "choices": [
+          "Wind acts directly at all depths",
+          "Stratification limits mixing",
+          "Temperature is always identical at all depths",
+          "Lake water is permanently frozen"
+        ],
+        "explanation": "Density stratification affects mixing and oxygen supply in deep lakes."
+      }
+    },
+    "observationJa": "タンガニーカ湖",
+    "observationEn": "Lake Tanganyika",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-mx-h",
+    "country": "mx",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teotihuacan_Mexico.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mx-2.jpg",
+      "sha256": "6d6d4c1bf81f16b65ac3492aac4c298a8dea587c88fa5d1baa7c321da7d85594"
+    },
+    "prompt": "テオティワカンの大規模な都市計画が示す古代社会の特徴は？",
+    "choices": [
+      "労働力や資源を組織する社会的仕組み",
+      "都市の建設に共同作業が不要だった",
+      "全住民が常に遊牧していた",
+      "都市に政治的機能が存在しなかった"
+    ],
+    "correctIndex": 0,
+    "explanation": "計画的な都市建設には資源や労働力の組織化が必要でした。",
+    "translations": {
+      "en": {
+        "prompt": "What does Teotihuacan's large-scale urban planning suggest about ancient society?",
+        "choices": [
+          "Social organization coordinating labor and resources",
+          "No collective labor was necessary",
+          "All residents were permanently nomadic",
+          "Urban areas had no political functions"
+        ],
+        "explanation": "Planned urban construction required coordination of labor and resources."
+      }
+    },
+    "observationJa": "テオティワカン",
+    "observationEn": "Teotihuacan",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v14-za-h",
+    "country": "za",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-Section_courtyard,_Maximum_Security_Prison,_Robben_Island_(01).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/za-2.jpg",
+      "sha256": "5b3bcb307c5cb7bc1b2d7ad98b7425540f9fc2c62f3287a1927b211f314ae340"
+    },
+    "prompt": "ロベン島の歴史を理解するためにアパルトヘイトの制度とともに重要な史料は？",
+    "choices": [
+      "現代の観光広告だけ",
+      "島の面積だけ",
+      "現在の海水温",
+      "収監された人々の証言や記録"
+    ],
+    "correctIndex": 3,
+    "explanation": "人々の経験を伝える史料は制度が生活に及ぼした影響を理解する助けになります。",
+    "translations": {
+      "en": {
+        "prompt": "Which sources complement the study of apartheid laws when learning about Robben Island?",
+        "choices": [
+          "Modern tourist advertising alone",
+          "Island area alone",
+          "Current seawater temperature",
+          "Testimonies and records of imprisoned people"
+        ],
+        "explanation": "Personal accounts help explain the effects of institutions on people's lives."
+      }
+    },
+    "observationJa": "南アフリカの景観（B-Section courtyard, Maximum Security Prison, Robben Island (01)）",
+    "observationEn": "B-Section courtyard, Maximum Security Prison, Robben Island (01)",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
   }
 ]
