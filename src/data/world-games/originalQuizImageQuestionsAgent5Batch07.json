@@ -9,25 +9,25 @@
       "deliveryUrl": "/geography/photos197/dm-2.jpg",
       "sha256": "09daf3290fb868c982a982cafe5a51207d887235ec6a28667ddacc66dea9bedb"
     },
-    "prompt": "ドミニカこくの たきの しゃしんです。たきの したで みずが たまる ところを なんと いう？",
+    "prompt": "トラファルガーの たきの ように、かわの みずが たかい ところから おちる とき、みずが すすむ むきは？",
     "choices": [
-      "たきつぼ",
-      "さんちょう",
-      "さきゅう",
-      "かこう"
+      "したむき",
+      "うえむき",
+      "いつも きたむき",
+      "いつも みなみむき"
     ],
     "correctIndex": 0,
-    "explanation": "たきつぼは たきの したで みずが たまる ところです。",
+    "explanation": "たきの みずは じゅうりょくで したへ おちます。",
     "translations": {
       "en": {
-        "prompt": "What is a pool at the base of a waterfall such as Trafalgar Falls called?",
+        "prompt": "At a waterfall such as Trafalgar Falls, in which direction does falling water move?",
         "choices": [
-          "Plunge pool",
-          "Mountain summit",
-          "Sand dune",
-          "Volcanic crater"
+          "Downward",
+          "Upward",
+          "Always northward",
+          "Always southward"
         ],
-        "explanation": "A plunge pool forms at the base of a waterfall."
+        "explanation": "Gravity makes falling water move downward."
       }
     },
     "observationJa": "トラファルガー滝",
@@ -138,25 +138,25 @@
       "deliveryUrl": "/geography/photos197/td-1.jpg",
       "sha256": "a83df7cc4be21ea8e794f543ca0a880aa32e19b47c8d323a85553a00fab96694"
     },
-    "prompt": "エネディ山地のような乾燥地域で、普段は水がなく雨の後などに水が流れる谷を指す地理用語は？",
+    "prompt": "エネディ山地のような乾燥地域の地形図で、谷底と台地の標高差を調べるために利用する線は？",
     "choices": [
-      "フィヨルド",
-      "モレーン",
-      "干潟",
-      "ワジ"
+      "等圧線",
+      "等温線",
+      "等深線",
+      "等高線"
     ],
     "correctIndex": 3,
-    "explanation": "ワジは乾燥地域に多い、断続的に水が流れる谷や河床です。",
+    "explanation": "等高線は同じ標高の地点を結ぶため、地形の高低差を読み取れます。",
     "translations": {
       "en": {
-        "prompt": "What geographical term describes a valley or channel in an arid region that is usually dry but can carry water after rain?",
+        "prompt": "Which lines on a topographic map help determine the elevation difference between a valley floor and plateau in the Ennedi Massif?",
         "choices": [
-          "Fjord",
-          "Moraine",
-          "Tidal flat",
-          "Wadi"
+          "Isobars",
+          "Isotherms",
+          "Depth contours",
+          "Contour lines"
         ],
-        "explanation": "A wadi is a valley or channel with intermittent flow in an arid region."
+        "explanation": "Contour lines join points of equal elevation and help reveal height differences."
       }
     },
     "observationJa": "エネディ山地とゲルタ・ダルシェイ",
@@ -396,30 +396,30 @@
       "deliveryUrl": "/geography/photos197/st-1.jpg",
       "sha256": "d05041e4431391cdade61db15f1d8ccfb583cbf980341b85c6d312f074f4ef50"
     },
-    "prompt": "サントメの やまの けしきを えいごで peak と しょうかいします。peak は やまの どこ？",
+    "prompt": "サントメの とがった やまを えいごで せつめいする とき、steep は どんな さか？",
     "choices": [
-      "うみの そこ",
-      "いちばん たかい ところ",
-      "いちばん ひくい たに",
-      "ふもとの みち"
+      "ふかい うみ",
+      "けわしい さか",
+      "ほとんど たいらな みち",
+      "まるい みずうみ"
     ],
     "correctIndex": 1,
-    "explanation": "peak は やまの いただきなどを いみします。",
+    "explanation": "steep は かたむきが おおきい さかなどを いみします。",
     "translations": {
       "en": {
-        "prompt": "In a description of São Tomé's mountain scenery, what is a peak?",
+        "prompt": "When describing the steep slopes of São Tomé's rocky peaks, what does steep mean?",
         "choices": [
-          "The seabed",
-          "The top of a mountain",
-          "The lowest valley",
-          "A road at the foot"
+          "Deep ocean",
+          "Rising or falling sharply",
+          "Almost flat",
+          "A round lake"
         ],
-        "explanation": "A peak is a mountain top."
+        "explanation": "Steep means rising or falling at a sharp angle."
       }
     },
     "observationJa": "サントメ・プリンシペの景観（São Tomé - Pico Cão Grande）",
     "observationEn": "São Tomé - Pico Cão Grande",
-    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/english/peak",
+    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/english/steep",
     "photoReview": {
       "location": "São Tomé - Pico Cão Grande",
       "author": "Rui Almeida",
@@ -525,25 +525,25 @@
       "deliveryUrl": "/geography/photos197/cv-1.jpg",
       "sha256": "44793dd20debe89a9f7b9603b234b38c3d5f843223c8e4807b000cd9e0d91232"
     },
-    "prompt": "シダーデ・ヴェーリャの まちを しょうかいする はっぴょうは 5ぷんです。1ぷんは60びょうなので、5ぷんは なんびょう？",
+    "prompt": "シダーデ・ヴェーリャの まちを しょうかいする しゃしんを 3まい みせます。1まい 20びょうずつ みせると、ぜんぶで なんぷん？",
     "choices": [
-      "300びょう",
-      "120びょう",
-      "180びょう",
-      "600びょう"
+      "1ぷん",
+      "2ぷん",
+      "3ぷん",
+      "4ぷん"
     ],
     "correctIndex": 0,
-    "explanation": "60びょうが5つで300びょうです。",
+    "explanation": "20びょうが3つで60びょう、つまり1ぷんです。",
     "translations": {
       "en": {
-        "prompt": "A presentation about Cidade Velha lasts five minutes. How many seconds is that?",
+        "prompt": "Three photos of Cidade Velha are shown for 20 seconds each. How many minutes is that?",
         "choices": [
-          "300 seconds",
-          "120 seconds",
-          "180 seconds",
-          "600 seconds"
+          "1 minute",
+          "2 minutes",
+          "3 minutes",
+          "4 minutes"
         ],
-        "explanation": "Five times sixty is three hundred seconds."
+        "explanation": "Three times 20 seconds is 60 seconds, or one minute."
       }
     },
     "observationJa": "シダーデ・ヴェーリャ",
