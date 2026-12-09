@@ -611,30 +611,30 @@
       "deliveryUrl": "/geography/photos197/se-1.jpg",
       "sha256": "7835a8bca3a1d440aaf3f74d01be092f18a9f37277a7051cd11fa35ab0ec64da"
     },
-    "prompt": "ドロットニングホルムの きゅうでんの まわりの にわを garden と いいます。garden は なに？",
+    "prompt": "ドロットニングホルムの きゅうでんを royal palace と しょうかいします。royal は だれに かんけいする ことば？",
     "choices": [
-      "かわ",
-      "はし",
-      "にわ",
-      "へや"
+      "やまの どうぶつ",
+      "まちの バス",
+      "おうや おうの かぞく",
+      "うみの さかな"
     ],
     "correctIndex": 2,
-    "explanation": "garden は にわを いみします。",
+    "explanation": "royal は おうや おうの かぞくに かんけいする ことばです。",
     "translations": {
       "en": {
-        "prompt": "What does garden mean when describing the grounds of Drottningholm Palace?",
+        "prompt": "Drottningholm is a royal palace. Who does royal refer to?",
         "choices": [
-          "River",
-          "Bridge",
-          "A planted area",
-          "Room"
+          "Mountain animals",
+          "City buses",
+          "A king or queen and their family",
+          "Fish in the sea"
         ],
-        "explanation": "A garden is an area where plants are grown."
+        "explanation": "Royal relates to a king, queen or royal family."
       }
     },
     "observationJa": "スウェーデンの景観（Stockholm Sweden Royal-Domain-of Drottningholm-03）",
     "observationEn": "Stockholm Sweden Royal-Domain-of Drottningholm-03",
-    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/english/garden",
+    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/english/royal",
     "photoReview": {
       "location": "Stockholm Sweden Royal-Domain-of Drottningholm-03",
       "author": "CEphoto, Uwe Aranas",
@@ -1032,44 +1032,44 @@
     }
   },
   {
-    "id": "tp-original-image-agent5-b06-20261210-au-001",
-    "country": "au",
+    "id": "tp-original-image-agent5-b06-20261210-fi-001",
+    "country": "fi",
     "gradeBand": "high",
     "domain": "japanConnection",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acanthurus_lineatus_Flynn_Reef.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wanhaa_Raumaa_Old_Rauma.JPG",
     "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/au-2.jpg",
-      "sha256": "7110ffa7532dd8f5512eac8ded562929c5c23d5fad06316aeb496a5dcfb87399"
+      "deliveryUrl": "/geography/photos197/fi-2.jpg",
+      "sha256": "1de0dd78ada553af79c56f81af9090ee66a27fd91e38fb1e38c18cb6713214ad"
     },
-    "prompt": "グレートバリアリーフと沖縄のサンゴ礁の魚を比較する共同研究で、種数の比較を公平にするためにそろえるべき条件は？",
+    "prompt": "ラウマ旧市街の木造建築を手がかりに、フィンランドと日本が協力を深めようとしている資源利用の分野を学びます。2025年の両国共同声明に挙げられた分野は？",
     "choices": [
-      "調査面積と観察時間・方法",
-      "観察者の国籍",
-      "カメラの色",
-      "写真のファイル名"
+      "林業と循環型バイオエコノミー",
+      "深海の石油採掘",
+      "宇宙観光",
+      "砂漠の大規模採鉱"
     ],
     "correctIndex": 0,
-    "explanation": "調査努力や方法をそろえることで種数の比較がしやすくなります。",
+    "explanation": "2025年の共同声明では、林業や循環型バイオエコノミーなどの協力の可能性が示されました。写真はフィンランドの木造文化を紹介するものです。",
     "translations": {
       "en": {
-        "prompt": "What should be standardized in a joint study comparing reef fish species richness in the Great Barrier Reef and Okinawa?",
+        "prompt": "Using Old Rauma's wooden buildings as context, which resource-related field did Finland and Japan identify for further cooperation in their 2025 joint statement?",
         "choices": [
-          "Survey area, observation time and method",
-          "Observers' nationality",
-          "Camera color",
-          "Photo filenames"
+          "Forestry and circular bioeconomy",
+          "Deep-sea oil drilling",
+          "Space tourism",
+          "Large-scale desert mining"
         ],
-        "explanation": "Standardized sampling effort makes species counts more comparable."
+        "explanation": "The joint statement identified potential cooperation in forestry and circular bioeconomy. The photo illustrates Finland's wooden heritage."
       }
     },
-    "observationJa": "オーストラリアの景観（Acanthurus lineatus Flynn Reef）",
-    "observationEn": "Acanthurus lineatus Flynn Reef",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Acanthurus_lineatus_Flynn_Reef.jpg",
+    "observationJa": "ラウマ旧市街",
+    "observationEn": "Old Rauma",
+    "contentSourceUrl": "https://www.presidentti.fi/joint-statement-on-reinforced-cooperation-in-the-future-between-japan-and-the-republic-of-finland/",
     "photoReview": {
-      "location": "Acanthurus lineatus Flynn Reef",
-      "author": "Toby Hudson",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "location": "Old Rauma",
+      "author": "Pöllö",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
     }
@@ -1161,42 +1161,42 @@
     }
   },
   {
-    "id": "tp-original-image-agent5-b06-20261210-fr-001",
-    "country": "fr",
+    "id": "tp-original-image-agent5-b06-20261210-de-001",
+    "country": "de",
     "gradeBand": "middle",
     "domain": "japanConnection",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mont-saint-Michel_(France).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_facade_of_Cologne_cathedral.jpg",
     "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/fr-1.jpg",
-      "sha256": "3e4ca908411dbfdf51819751bc85f2cfcca5663789a6514e3a41a8f2951cf3ef"
+      "deliveryUrl": "/geography/photos197/de-1.jpg",
+      "sha256": "c87885270d8cd349896fda6d4db5fad81722a61b30a3f1f30a5b799c65ba6264"
     },
-    "prompt": "モン・サン・ミシェルと厳島神社のように潮の影響を受ける場所の訪問計画を立てる際、どの情報が共通して役立つ？",
+    "prompt": "ケルン大聖堂があるケルン市は京都市の姉妹都市です。2012年に京都で両市の高校生などが参加した青少年会議では、主に何について意見交換した？",
     "choices": [
-      "国旗の色",
-      "建物名の文字数",
-      "観光客の年齢だけ",
-      "潮位の予測と現地の通行規則"
+      "古代の王位継承",
+      "月面探査の設計",
+      "プロサッカーの移籍",
+      "環境問題"
     ],
     "correctIndex": 3,
-    "explanation": "潮位と通行規則を確認すると、水辺を安全に訪問する計画に役立ちます。",
+    "explanation": "京都市の記録によると、姉妹都市の青少年と京都の高校生が環境問題について意見を交換しました。",
     "translations": {
       "en": {
-        "prompt": "What information helps plan visits to tidal sites such as Mont-Saint-Michel and Itsukushima Shrine in Japan?",
+        "prompt": "Cologne, shown here through its cathedral, is Kyoto's sister city. What topic did young participants from sister cities and Kyoto discuss at a 2012 youth conference?",
         "choices": [
-          "Flag colors",
-          "Length of building names",
-          "Only visitors' ages",
-          "Tide forecasts and local access rules"
+          "Ancient royal succession",
+          "Designing lunar exploration",
+          "Professional football transfers",
+          "Environmental issues"
         ],
-        "explanation": "Tides and access rules help visitors plan safely."
+        "explanation": "Kyoto's records describe young people exchanging ideas about environmental issues."
       }
     },
-    "observationJa": "モン・サン＝ミシェル",
-    "observationEn": "Mont-Saint-Michel",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mont-saint-Michel_(France).jpg",
+    "observationJa": "ケルン大聖堂",
+    "observationEn": "Cologne Cathedral",
+    "contentSourceUrl": "https://www.city.kyoto.lg.jp/sogo/page/0000067495.html",
     "photoReview": {
-      "location": "Mont-Saint-Michel",
-      "author": "Freddy de Hosdent",
+      "location": "Cologne Cathedral",
+      "author": "Yair-haklai",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "review": "existing-local-asset-metadata-matched",
@@ -1204,44 +1204,44 @@
     }
   },
   {
-    "id": "tp-original-image-agent5-b06-20261210-pk-001",
-    "country": "pk",
+    "id": "tp-original-image-agent5-b06-20261210-nl-001",
+    "country": "nl",
     "gradeBand": "high",
     "domain": "japanConnection",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohenjodaro.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Singel_--_2015_--_7171.jpg",
     "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/pk-1.jpg",
-      "sha256": "b6ee01147751c2c52b5f9cb30cc242d1dafccb48b5dc1d2955bc6e56290b1884"
+      "deliveryUrl": "/geography/photos197/nl-1.jpg",
+      "sha256": "03a7d51ef1a7410e5347dc60daaefcacb67ee353acbfb08e7cab0fe27f08b741"
     },
-    "prompt": "モヘンジョダロの古代排水設備と日本の歴史都市の水路を比較する際、水管理の仕組みを理解するには？",
+    "prompt": "アムステルダムの運河はオランダの水との関わりを伝えます。1873年に来日したオランダ人技師デ・レーケが日本の近代化に貢献した主な分野は？",
     "choices": [
-      "水路の勾配・接続関係・出口を調べる",
-      "遺跡の名前の文字数を数える",
-      "写真の明るさだけを比較する",
-      "現在の観光料金を比べる"
+      "河川・港湾の土木事業",
+      "航空機の設計",
+      "電話交換機の製造",
+      "近代医学の教育"
     ],
     "correctIndex": 0,
-    "explanation": "水路の傾斜と接続から水の流れや排水方法を考察できます。",
+    "explanation": "デ・レーケは河川や港湾の整備に携わりました。写真の運河そのものが日本での事業を示すわけではありません。",
     "translations": {
       "en": {
-        "prompt": "How can students compare water management in Mohenjo-daro and historical Japanese towns?",
+        "prompt": "Amsterdam's canals provide context for Dutch water engineering. In which field did Dutch engineer Johannis de Rijke, who arrived in Japan in 1873, contribute to Japan's modernization?",
         "choices": [
-          "Study gradients, connections and outlets of waterways",
-          "Count letters in site names",
-          "Compare only photo brightness",
-          "Compare admission prices"
+          "River and harbor engineering",
+          "Aircraft design",
+          "Telephone switch manufacturing",
+          "Modern medical education"
         ],
-        "explanation": "Gradients and connections help explain water flow and drainage."
+        "explanation": "De Rijke worked on rivers and harbors in Japan. The canal photo provides Dutch context rather than showing his Japanese projects."
       }
     },
-    "observationJa": "モヘンジョダロ",
-    "observationEn": "Mohenjo-daro",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mohenjodaro.jpg",
+    "observationJa": "オランダの景観（Amsterdam (NL), Singel -- 2015 -- 7171）",
+    "observationEn": "Amsterdam (NL), Singel -- 2015 -- 7171",
+    "contentSourceUrl": "https://www.qsr.mlit.go.jp/suishin/story2019/english/03_4.html",
     "photoReview": {
-      "location": "Mohenjo-daro",
-      "author": "Noor-ul-Huda Arif",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "location": "Amsterdam (NL), Singel -- 2015 -- 7171",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
     }
