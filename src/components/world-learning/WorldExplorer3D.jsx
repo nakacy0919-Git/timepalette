@@ -80,7 +80,7 @@ function EarthTexture({center,zoom,night,onReady}){
    const render=()=>{if(disposed)return;const d=Math.min(1.5,devicePixelRatio||1),w=Math.max(1,Math.round(canvas.clientWidth*d)),h=Math.max(1,Math.round(canvas.clientHeight*d));if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}gl.viewport(0,0,w,h);const m=Math.min(w,h),v=params.current;gl.uniform2f(u.aspect,w/m,h/m);gl.uniform1f(u.scale,.92*v.zoom);gl.uniform1f(u.lo,v.center[0]*rad);gl.uniform1f(u.la,v.center[1]*rad);gl.uniform1f(u.night,v.night?1:0);const now=new Date(),lng=(180-(now.getUTCHours()+now.getUTCMinutes()/60)*15)*rad,lat=23.44*Math.sin(2*Math.PI*(now.getTime()/86400000-79)/365.2422)*rad;gl.uniform3f(u.sun,Math.cos(lat)*Math.sin(lng),Math.sin(lat),Math.cos(lat)*Math.cos(lng));gl.drawArrays(gl.TRIANGLE_STRIP,0,4);};
    im=new Image();im.crossOrigin='anonymous';im.onload=()=>{if(disposed)return;try{gl.bindTexture(gl.TEXTURE_2D,tex);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,im);if(gl.getError()!==gl.NO_ERROR)return;engine.current=render;render();ready.current(true);observer=new ResizeObserver(render);observer.observe(canvas)}catch{}};im.src=texture;
   }catch{}
-  return()=>{disposed=true;cancelAnimationFrame(frame);observer?.disconnect();engine.current=null;if(im)im.onload=null;gl?.getExtension('WEBGL_lose_context')?.loseContext()};
+  return()=>{disposed=true;cancelAnimationFrame(frame);observer?.disconnect();engine.current=null;if(im)im.onload=null;};
  },[]);
  useEffect(()=>{engine.current?.()},[center,zoom,night]);
  return <canvas ref={ref} className="wex-earth-canvas" aria-hidden="true"/>;
