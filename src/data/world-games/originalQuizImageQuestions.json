@@ -12867,5 +12867,3185 @@
     },
     "observationJa": "ドゥルミトル国立公園",
     "observationEn": "Durmitor National Park"
+  },
+  {
+    "id": "tp-original-image-hs-v1-eg-giza",
+    "country": "eg",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_pyramids_of_Giza.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/eg-1.jpg",
+      "sha256": "3eed2535b4cd214a908fa57c3f5d8f69a10a11842701f7879bd90d69f397d87f"
+    },
+    "prompt": "ギザのピラミッドは主に何のために建てられたか？",
+    "choices": [
+      "ファラオの墓",
+      "軍隊の兵舎",
+      "商人の市場",
+      "天文観測所"
+    ],
+    "correctIndex": 0,
+    "explanation": "古王国時代の王たちの墓として造られた。",
+    "translations": {
+      "en": {
+        "prompt": "What was the main purpose of the pyramids at Giza?",
+        "choices": [
+          "Royal tombs",
+          "Military barracks",
+          "Merchants’ markets",
+          "Astronomical observatories"
+        ],
+        "explanation": "They were built as royal tombs during Egypt’s Old Kingdom."
+      }
+    },
+    "observationJa": "ギザのピラミッド群",
+    "observationEn": "Pyramids of Giza",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/86/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-ir-persepolis",
+    "country": "ir",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Persepolis,1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ir-1.jpg",
+      "sha256": "53688e8ddd8157f6c20104153e5e2a14a70c005fb83732483925f39059107e1a"
+    },
+    "prompt": "ペルセポリスを王都の一つとした古代王朝は？",
+    "choices": [
+      "ササン朝",
+      "アケメネス朝",
+      "セルジューク朝",
+      "サファヴィー朝"
+    ],
+    "correctIndex": 1,
+    "explanation": "ダレイオス1世の時代に建設が始まったアケメネス朝の儀礼的な王都である。",
+    "translations": {
+      "en": {
+        "prompt": "Which ancient dynasty made Persepolis one of its royal capitals?",
+        "choices": [
+          "Sasanian",
+          "Achaemenid",
+          "Seljuk",
+          "Safavid"
+        ],
+        "explanation": "Persepolis was an Achaemenid ceremonial capital whose construction began under Darius I."
+      }
+    },
+    "observationJa": "ペルセポリス",
+    "observationEn": "Persepolis",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/114/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-iq-babylon",
+    "country": "iq",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Babylon_iraq.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/iq-1.jpg",
+      "sha256": "679a2df5ebe47a0ba5dd7ff0fae7e3f7b649a855ea312db426a10791cc438307"
+    },
+    "prompt": "バビロンを都とした新バビロニア王国で、都市を大規模に整備した王は？",
+    "choices": [
+      "キュロス2世",
+      "アレクサンドロス大王",
+      "ネブカドネザル2世",
+      "アウグストゥス"
+    ],
+    "correctIndex": 2,
+    "explanation": "ネブカドネザル2世は紀元前6世紀にバビロンを大規模に整備した。",
+    "translations": {
+      "en": {
+        "prompt": "Which king of the Neo-Babylonian Empire extensively rebuilt Babylon?",
+        "choices": [
+          "Cyrus II",
+          "Alexander the Great",
+          "Nebuchadnezzar II",
+          "Augustus"
+        ],
+        "explanation": "Nebuchadnezzar II rebuilt Babylon extensively in the sixth century BCE."
+      }
+    },
+    "observationJa": "古代都市バビロン",
+    "observationEn": "Babylon",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/278/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-gr-acropolis",
+    "country": "gr",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acropolis,_Athens.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gr-1.jpg",
+      "sha256": "c59bdb536a6e5e8f439cf0f6e32cbe604836035923182d867799e757cb7c3406"
+    },
+    "prompt": "アテネのアクロポリスのパルテノン神殿が建てられた紀元前5世紀、アテネで発達していた政治制度は？",
+    "choices": [
+      "絶対王政",
+      "封建制",
+      "神権政治",
+      "市民による直接民主政"
+    ],
+    "correctIndex": 3,
+    "explanation": "成人男性市民を中心とした直接民主政が発展した。女性や奴隷などには参政権がなかった。",
+    "translations": {
+      "en": {
+        "prompt": "Which political system developed in Athens in the fifth century BCE, when the Parthenon was built?",
+        "choices": [
+          "Absolute monarchy",
+          "Feudalism",
+          "Theocracy",
+          "Direct citizen democracy"
+        ],
+        "explanation": "Direct democracy developed among adult male citizens; women and enslaved people were excluded."
+      }
+    },
+    "observationJa": "アテネのアクロポリス",
+    "observationEn": "Acropolis of Athens",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/404/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-it-colosseum",
+    "country": "it",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colosseum_italy.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/it-1.jpg",
+      "sha256": "f0c4451437ac46968e64beb5089a5e75d40a85d4975ab11c850e04b4948b8480"
+    },
+    "prompt": "ローマのコロッセオの建設が始まったのはどの時代か？",
+    "choices": [
+      "ローマ帝政期",
+      "ローマ王政期",
+      "西ローマ帝国滅亡後",
+      "イタリア統一後"
+    ],
+    "correctIndex": 0,
+    "explanation": "紀元1世紀、フラウィウス朝のウェスパシアヌス帝のもとで建設が始まった。",
+    "translations": {
+      "en": {
+        "prompt": "During which period did construction of the Colosseum begin?",
+        "choices": [
+          "Roman imperial period",
+          "Roman monarchy",
+          "After the fall of the Western Roman Empire",
+          "After Italian unification"
+        ],
+        "explanation": "Construction began under Emperor Vespasian of the Flavian dynasty in the first century CE."
+      }
+    },
+    "observationJa": "コロッセオ",
+    "observationEn": "Colosseum",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/91/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-pk-indus",
+    "country": "pk",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohenjodaro.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pk-1.jpg",
+      "sha256": "b6ee01147751c2c52b5f9cb30cc242d1dafccb48b5dc1d2955bc6e56290b1884"
+    },
+    "prompt": "モヘンジョダロの計画的な街路や排水設備は、どの文明の都市生活を示しているか？",
+    "choices": [
+      "メソポタミア文明",
+      "インダス文明",
+      "黄河文明",
+      "クレタ文明"
+    ],
+    "correctIndex": 1,
+    "explanation": "インダス文明では計画的な都市と排水設備が発達した。",
+    "translations": {
+      "en": {
+        "prompt": "The planned streets and drainage of Mohenjo-daro illustrate urban life in which civilization?",
+        "choices": [
+          "Mesopotamian",
+          "Indus Valley",
+          "Yellow River",
+          "Minoan"
+        ],
+        "explanation": "The Indus civilization developed planned cities and sophisticated drainage."
+      }
+    },
+    "observationJa": "モヘンジョダロ",
+    "observationEn": "Mohenjo-daro",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/138/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-in-taj",
+    "country": "in",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra_India.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/in-1.jpg",
+      "sha256": "f51e90ba9e72a0dcba8ef4ba965c9e5bf18d4c25ab4c958b0f584a36898b49ac"
+    },
+    "prompt": "タージ・マハルを建てさせたムガル帝国の皇帝は？",
+    "choices": [
+      "アクバル",
+      "バーブル",
+      "シャー・ジャハーン",
+      "アウラングゼーブ"
+    ],
+    "correctIndex": 2,
+    "explanation": "シャー・ジャハーンが妃ムムターズ・マハルのために建てた霊廟である。",
+    "translations": {
+      "en": {
+        "prompt": "Which Mughal emperor commissioned the Taj Mahal?",
+        "choices": [
+          "Akbar",
+          "Babur",
+          "Shah Jahan",
+          "Aurangzeb"
+        ],
+        "explanation": "Shah Jahan commissioned it as a mausoleum for Mumtaz Mahal."
+      }
+    },
+    "observationJa": "タージ・マハル",
+    "observationEn": "Taj Mahal",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/252/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-kh-angkor",
+    "country": "kh",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_in_Cambodia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kh-1.jpg",
+      "sha256": "c3d04c70b26c23dc640abdead6885197743cf08dce1d1c8515123528d9184a7a"
+    },
+    "prompt": "アンコール・ワットが12世紀に建てられた当初、主に捧げられた神は？",
+    "choices": [
+      "ブラフマー",
+      "インドラ",
+      "シヴァ",
+      "ヴィシュヌ"
+    ],
+    "correctIndex": 3,
+    "explanation": "スーリヤヴァルマン2世の時代にヴィシュヌ神に捧げる寺院として造られ、後に仏教寺院となった。",
+    "translations": {
+      "en": {
+        "prompt": "To which deity was Angkor Wat originally dedicated in the twelfth century?",
+        "choices": [
+          "Brahma",
+          "Indra",
+          "Shiva",
+          "Vishnu"
+        ],
+        "explanation": "It was built under Suryavarman II as a temple dedicated to Vishnu and later became a Buddhist site."
+      }
+    },
+    "observationJa": "アンコール・ワット",
+    "observationEn": "Angkor Wat",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/668/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-id-borobudur",
+    "country": "id",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Borobudur-Nothwest-view.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/id-1.jpg",
+      "sha256": "e8f4699ce0633df3b75c709946e0b4471210b3030e6d22f8981ba32d4ba4040b"
+    },
+    "prompt": "ボロブドゥールの建造当時、ジャワ島で栄えた宗教文化は？",
+    "choices": [
+      "大乗仏教",
+      "イスラム教スンナ派",
+      "ローマ・カトリック",
+      "東方正教"
+    ],
+    "correctIndex": 0,
+    "explanation": "8〜9世紀に造られた大乗仏教の遺跡で、仏教の宇宙観が建築に表されている。",
+    "translations": {
+      "en": {
+        "prompt": "Which religious tradition flourished in Java when Borobudur was built?",
+        "choices": [
+          "Mahayana Buddhism",
+          "Sunni Islam",
+          "Roman Catholicism",
+          "Eastern Orthodoxy"
+        ],
+        "explanation": "This eighth- to ninth-century Mahayana Buddhist monument embodies Buddhist cosmology."
+      }
+    },
+    "observationJa": "インドネシア・ボロブドゥール寺院",
+    "observationEn": "Borobudur temple panorama",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/592/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-uz-samarkand",
+    "country": "uz",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Registan_Samarkand.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uz-1.jpg",
+      "sha256": "24c9bcc1f99ca767b1c4b05b91ecbbf2400475cd8f29180122663128aad3689b"
+    },
+    "prompt": "14世紀後半にサマルカンドを首都とした征服者は？",
+    "choices": [
+      "チンギス・ハン",
+      "ティムール",
+      "フビライ・ハン",
+      "バーブル"
+    ],
+    "correctIndex": 1,
+    "explanation": "ティムールが首都とし、交易と文化の中心として発展した。",
+    "translations": {
+      "en": {
+        "prompt": "Which conqueror made Samarkand his capital in the late fourteenth century?",
+        "choices": [
+          "Genghis Khan",
+          "Timur",
+          "Kublai Khan",
+          "Babur"
+        ],
+        "explanation": "Timur made Samarkand his capital, and it flourished as a center of trade and culture."
+      }
+    },
+    "observationJa": "サマルカンド",
+    "observationEn": "Samarkand",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/603/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-jo-petra",
+    "country": "jo",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petra_-_The_Treasury.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jo-1.jpg",
+      "sha256": "c37ec3302fb47b2bb8a39ecd4156e57a3b0d6123096fd2fefd0a88faa258e992"
+    },
+    "prompt": "ペトラを隊商交易の中心として発展させた人々は？",
+    "choices": [
+      "フェニキア人",
+      "ミケーネ人",
+      "ナバテア人",
+      "エトルリア人"
+    ],
+    "correctIndex": 2,
+    "explanation": "ナバテア人は交易路を活用し、乾燥地で水利技術を発達させた。",
+    "translations": {
+      "en": {
+        "prompt": "Which people developed Petra as a center of caravan trade?",
+        "choices": [
+          "Phoenicians",
+          "Mycenaeans",
+          "Nabataeans",
+          "Etruscans"
+        ],
+        "explanation": "The Nabataeans developed trade networks and water management in an arid environment."
+      }
+    },
+    "observationJa": "ペトラ",
+    "observationEn": "Petra",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/326/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-cn-wall",
+    "country": "cn",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Wall_Of_China.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cn-1.jpg",
+      "sha256": "0e6d7ee5e870c47e8caa6455619c6ca30e1836ffaf9366d0150e7ee17f71cbb1"
+    },
+    "prompt": "現在残る万里の長城の主要な部分を大規模に整備した王朝は？",
+    "choices": [
+      "唐",
+      "宋",
+      "元",
+      "明"
+    ],
+    "correctIndex": 3,
+    "explanation": "現在よく知られる煉瓦や石の長城の多くは明代に整備された。",
+    "translations": {
+      "en": {
+        "prompt": "Which dynasty extensively rebuilt many of the surviving sections of the Great Wall?",
+        "choices": [
+          "Tang",
+          "Song",
+          "Yuan",
+          "Ming"
+        ],
+        "explanation": "Many familiar brick and stone sections date from the Ming dynasty."
+      }
+    },
+    "observationJa": "万里の長城",
+    "observationEn": "Great Wall of China",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/438/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-ml-timbuktu",
+    "country": "ml",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timbuktu_Mosque_Sankore.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ml-1.jpg",
+      "sha256": "dc3bee17bbf4a4cb31f2d1d42d5d966baf745fa1969e319972ac1d660b36ecd4"
+    },
+    "prompt": "15〜16世紀のトンブクトゥがサハラ交易とともに発展させた活動は？",
+    "choices": [
+      "イスラム学問と写本文化",
+      "大西洋捕鯨",
+      "蒸気機関製造",
+      "印刷による宗教改革"
+    ],
+    "correctIndex": 0,
+    "explanation": "トンブクトゥはサハラ交易とイスラムの学問・写本文化の中心となった。",
+    "translations": {
+      "en": {
+        "prompt": "What flourished alongside trans-Saharan trade in Timbuktu in the fifteenth and sixteenth centuries?",
+        "choices": [
+          "Islamic scholarship and manuscript culture",
+          "Atlantic whaling",
+          "Steam-engine manufacturing",
+          "Reformation printing"
+        ],
+        "explanation": "Timbuktu became a center of trans-Saharan commerce, Islamic scholarship and manuscripts."
+      }
+    },
+    "observationJa": "トンブクトゥ",
+    "observationEn": "Timbuktu",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/119/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-ao-kongo",
+    "country": "ao",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desfile_Provincial_do_Carnaval_em_Mbanza_Kongo.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ao-2.jpg",
+      "sha256": "60feb5e9ca6dc160cb54d700e100ae7f0dd21b334a9ffe8d9d1b73da2cfd4f49"
+    },
+    "prompt": "ムバンザ・コンゴがかつて首都だった王国は？",
+    "choices": [
+      "ベニン王国",
+      "コンゴ王国",
+      "マリ王国",
+      "アクスム王国"
+    ],
+    "correctIndex": 1,
+    "explanation": "コンゴ王国の政治・宗教の中心で、ポルトガルとの接触を通じてキリスト教が広まった。",
+    "translations": {
+      "en": {
+        "prompt": "Mbanza Kongo was the capital of which kingdom?",
+        "choices": [
+          "Kingdom of Benin",
+          "Kingdom of Kongo",
+          "Mali Empire",
+          "Kingdom of Aksum"
+        ],
+        "explanation": "It was the political and spiritual center of Kongo, where Christianity spread through Portuguese contacts."
+      }
+    },
+    "observationJa": "ンバンザ・コンゴ",
+    "observationEn": "Mbanza Kongo",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1511/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-zw-zimbabwe",
+    "country": "zw",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Zimbabwe_8.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zw-1.jpg",
+      "sha256": "71115a473aedcc9ce0f693b6e0a5204e2c6ffc500a3938f32c549451bc49e7cf"
+    },
+    "prompt": "グレート・ジンバブエが発展した背景として適切なものは？",
+    "choices": [
+      "地中海の穀物交易",
+      "北極圏の毛皮交易",
+      "金などを扱うインド洋交易網",
+      "バルト海の木材交易"
+    ],
+    "correctIndex": 2,
+    "explanation": "内陸の金などの産品が東アフリカ沿岸を通じて広域交易網につながっていた。",
+    "translations": {
+      "en": {
+        "prompt": "Which trade network helped Great Zimbabwe prosper?",
+        "choices": [
+          "Mediterranean grain trade",
+          "Arctic fur trade",
+          "Indian Ocean trade including gold",
+          "Baltic timber trade"
+        ],
+        "explanation": "Inland commodities such as gold reached wider markets through the East African coast."
+      }
+    },
+    "observationJa": "大ジンバブエ遺跡",
+    "observationEn": "Great Zimbabwe National Monument",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/364/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-et-lalibela",
+    "country": "et",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rock-Hewn_Churches,_Lalibela_Ethiopia_(1).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/et-1.jpg",
+      "sha256": "4d3fb435422fad36dc69ab36db3bba81ab1602b13eb3a3acecb2b21d7abc0619"
+    },
+    "prompt": "ラリベラの岩窟教会群が示すエチオピアの歴史的な宗教伝統は？",
+    "choices": [
+      "ゾロアスター教",
+      "チベット仏教",
+      "ヒンドゥー教",
+      "エチオピア正教"
+    ],
+    "correctIndex": 3,
+    "explanation": "岩を掘り抜いて造られた教会群はエチオピアの長いキリスト教の伝統を示す。",
+    "translations": {
+      "en": {
+        "prompt": "Which historical religious tradition is represented by the rock-hewn churches of Lalibela?",
+        "choices": [
+          "Zoroastrianism",
+          "Tibetan Buddhism",
+          "Hinduism",
+          "Ethiopian Orthodox Christianity"
+        ],
+        "explanation": "The rock-hewn churches reflect Ethiopia’s longstanding Christian tradition."
+      }
+    },
+    "observationJa": "ラリベラの岩窟教会群",
+    "observationEn": "Rock-Hewn Churches of Lalibela",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/18/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-za-robben",
+    "country": "za",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robben_Island_Cape_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/za-1.jpg",
+      "sha256": "d53109f7a90a35b03eb28973d67ac88ebc22307288166a2f066b8c91a6173a1d"
+    },
+    "prompt": "ロベン島に長く収監されたネルソン・マンデラが反対した制度は？",
+    "choices": [
+      "アパルトヘイト",
+      "農奴制",
+      "カースト制度",
+      "絶対王政"
+    ],
+    "correctIndex": 0,
+    "explanation": "人種隔離政策であるアパルトヘイトに反対し、民主化を求めた。",
+    "translations": {
+      "en": {
+        "prompt": "Which system did Nelson Mandela, imprisoned on Robben Island, oppose?",
+        "choices": [
+          "Apartheid",
+          "Serfdom",
+          "Caste system",
+          "Absolute monarchy"
+        ],
+        "explanation": "He opposed apartheid, a system of racial segregation, and fought for democracy."
+      }
+    },
+    "observationJa": "ロベン島",
+    "observationEn": "Robben Island",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/916/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-tn-carthage",
+    "country": "tn",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archaeological_Site_of_Carthage-130237.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tn-2.jpg",
+      "sha256": "dda8d10879b0ef2f403fc3d7f82767d94a6af365450dd01a9347f90e64989a3b"
+    },
+    "prompt": "カルタゴとローマが地中海の覇権を争った戦争は？",
+    "choices": [
+      "ペルシア戦争",
+      "ポエニ戦争",
+      "ペロポネソス戦争",
+      "百年戦争"
+    ],
+    "correctIndex": 1,
+    "explanation": "カルタゴとローマは紀元前3〜2世紀にポエニ戦争を戦った。",
+    "translations": {
+      "en": {
+        "prompt": "Which wars were fought between Carthage and Rome over Mediterranean power?",
+        "choices": [
+          "Persian Wars",
+          "Punic Wars",
+          "Peloponnesian War",
+          "Hundred Years’ War"
+        ],
+        "explanation": "Carthage and Rome fought the Punic Wars in the third and second centuries BCE."
+      }
+    },
+    "observationJa": "チュニジアの景観（Archaeological Site of Carthage-130237）",
+    "observationEn": "Archaeological Site of Carthage-130237",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/37/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-fr-versailles",
+    "country": "fr",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Versailles_Palace.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fr-2.jpg",
+      "sha256": "5d36ab90b1fed652e67aee322f5480de852b10d587e03aefefecaa4113184ccf"
+    },
+    "prompt": "ヴェルサイユ宮殿を宮廷政治の中心としたルイ14世の統治体制は？",
+    "choices": [
+      "共和政",
+      "立憲君主制",
+      "絶対王政",
+      "連邦共和制"
+    ],
+    "correctIndex": 2,
+    "explanation": "ルイ14世は宮廷をヴェルサイユに移し、王権を集中させた。",
+    "translations": {
+      "en": {
+        "prompt": "Which form of government characterized Louis XIV, who made Versailles the center of court life?",
+        "choices": [
+          "Republic",
+          "Constitutional monarchy",
+          "Absolute monarchy",
+          "Federal republic"
+        ],
+        "explanation": "Louis XIV moved his court to Versailles and centralized royal authority."
+      }
+    },
+    "observationJa": "ヴェルサイユ宮殿",
+    "observationEn": "Palace of Versailles",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/83/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-es-alhambra",
+    "country": "es",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alhambra_Granada_Spain.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/es-1.jpg",
+      "sha256": "9fbe4e5eb905f4df37f0f590f7f02774f4c6a6775edb410367c6a2521d23e92d"
+    },
+    "prompt": "グラナダのアルハンブラ宮殿を主に造営したイスラム王朝は？",
+    "choices": [
+      "ウマイヤ朝（ダマスクス）",
+      "アッバース朝",
+      "ファーティマ朝",
+      "ナスル朝"
+    ],
+    "correctIndex": 3,
+    "explanation": "ナスル朝はイベリア半島最後のイスラム王朝で、1492年にグラナダが陥落した。",
+    "translations": {
+      "en": {
+        "prompt": "Which Islamic dynasty principally built the Alhambra in Granada?",
+        "choices": [
+          "Umayyads of Damascus",
+          "Abbasids",
+          "Fatimids",
+          "Nasrids"
+        ],
+        "explanation": "The Nasrids were the last Muslim dynasty in Iberia; Granada fell in 1492."
+      }
+    },
+    "observationJa": "アルハンブラ宮殿",
+    "observationEn": "Alhambra",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/314/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-pt-belem",
+    "country": "pt",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belem_Tower.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pt-1.jpg",
+      "sha256": "9f9d11d5df42f31340f5d84e41166bd0304602a370d910614eac614300b65f1c"
+    },
+    "prompt": "ベレンの塔が建設された16世紀初め、ポルトガルが進めていた世界史上の活動は？",
+    "choices": [
+      "アフリカ沿岸からインド洋へ向かう海上進出",
+      "北米大陸横断鉄道の建設",
+      "シベリアへの陸上進出",
+      "地中海の十字軍遠征"
+    ],
+    "correctIndex": 0,
+    "explanation": "ポルトガルはアフリカ沿岸を経由してインド洋へ進出し、リスボンは海上交易の拠点となった。",
+    "translations": {
+      "en": {
+        "prompt": "What global activity was Portugal pursuing when Belém Tower was built in the early sixteenth century?",
+        "choices": [
+          "Maritime expansion around Africa into the Indian Ocean",
+          "Construction of a North American transcontinental railroad",
+          "Overland expansion into Siberia",
+          "Mediterranean crusades"
+        ],
+        "explanation": "Portugal expanded around Africa into the Indian Ocean; Lisbon became a maritime trading hub."
+      }
+    },
+    "observationJa": "ベレンの塔",
+    "observationEn": "Belém Tower",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/263/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-is-althing",
+    "country": "is",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thingvellir,_Iceland_landscape.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/is-1.jpg",
+      "sha256": "79e5158bdeaac98423bf2f1501dd4fb28d530b795b995cf662f6393cb7761ab2"
+    },
+    "prompt": "シンクヴェトリルで930年ごろに始まったアルシングとは何か？",
+    "choices": [
+      "修道院の組織",
+      "議会・集会",
+      "王立海軍",
+      "貿易会社"
+    ],
+    "correctIndex": 1,
+    "explanation": "アルシングはアイスランドの歴史的な集会で、法や紛争について審議した。",
+    "translations": {
+      "en": {
+        "prompt": "What was the Althing, established around 930 at Thingvellir?",
+        "choices": [
+          "Monastic order",
+          "Parliamentary assembly",
+          "Royal navy",
+          "Trading company"
+        ],
+        "explanation": "The Althing was a historic Icelandic assembly that deliberated on laws and disputes."
+      }
+    },
+    "observationJa": "シンクヴェトリル国立公園",
+    "observationEn": "Þingvellir National Park",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1152/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-pe-inca",
+    "country": "pe",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_1605_Machu_Picchu_-_Peru.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pe-1.jpg",
+      "sha256": "34a99bd86bc667f20ef72c538e64b26a05032b89bc7a9622a8f64b99604b6732"
+    },
+    "prompt": "マチュ・ピチュを築いた文明は？",
+    "choices": [
+      "マヤ文明",
+      "アステカ文明",
+      "インカ文明",
+      "オルメカ文明"
+    ],
+    "correctIndex": 2,
+    "explanation": "15世紀のインカ帝国の遺跡で、アンデス山地の地形に合わせて建設された。",
+    "translations": {
+      "en": {
+        "prompt": "Which civilization built Machu Picchu?",
+        "choices": [
+          "Maya",
+          "Aztec",
+          "Inca",
+          "Olmec"
+        ],
+        "explanation": "This fifteenth-century Inca site was built to fit the mountainous Andean terrain."
+      }
+    },
+    "observationJa": "マチュ・ピチュ",
+    "observationEn": "Machu Picchu",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/274/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-mx-chichen",
+    "country": "mx",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_Mexico.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mx-1.jpg",
+      "sha256": "bb0eb633642d8c65cadd675878fbbb76829c9c5adccdeb2e0c7bfcd01ca24263"
+    },
+    "prompt": "チチェン・イッツァを発展させたメソアメリカの文明は？",
+    "choices": [
+      "インカ",
+      "モチェ",
+      "ナスカ",
+      "マヤ"
+    ],
+    "correctIndex": 3,
+    "explanation": "チチェン・イッツァはユカタン半島のマヤ文明の都市である。",
+    "translations": {
+      "en": {
+        "prompt": "Which Mesoamerican civilization developed Chichén Itzá?",
+        "choices": [
+          "Inca",
+          "Moche",
+          "Nazca",
+          "Maya"
+        ],
+        "explanation": "Chichén Itzá was a Maya city on the Yucatán Peninsula."
+      }
+    },
+    "observationJa": "チチェン・イッツァ",
+    "observationEn": "Chichén Itzá",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/483/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-ht-citadel",
+    "country": "ht",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citadelle_La_Ferri%C3%A8re_Haiti_(8070539824).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ht-1.jpg",
+      "sha256": "d4278a14f6363b7f8c4eb398f58899eaa26e5c375b6f5ecf6ff7036e437d8914"
+    },
+    "prompt": "ハイチのシタデル要塞の建設につながった歴史的出来事は？",
+    "choices": [
+      "1804年のハイチ独立",
+      "1868年の明治維新",
+      "1822年のブラジル独立",
+      "1898年の米西戦争"
+    ],
+    "correctIndex": 0,
+    "explanation": "独立後、再侵攻への備えとしてアンリ・クリストフのもとで要塞が築かれた。",
+    "translations": {
+      "en": {
+        "prompt": "Which historical event led to the construction of Haiti’s Citadelle?",
+        "choices": [
+          "Haitian independence in 1804",
+          "Meiji Restoration in 1868",
+          "Brazilian independence in 1822",
+          "Spanish–American War in 1898"
+        ],
+        "explanation": "After independence, Henri Christophe had the fortress built to prepare for possible reinvasion."
+      }
+    },
+    "observationJa": "シタデル・ラフェリエール",
+    "observationEn": "Citadelle Laferrière",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/180/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-co-cartagena",
+    "country": "co",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cartagena_de_Indias_Colombia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/co-1.jpg",
+      "sha256": "b2ea4056847bd25b4630ebe8df427146c072947e9dcf1ff8f866428cfd11a83c"
+    },
+    "prompt": "カルタヘナの要塞を建設・整備し、植民地港として利用した欧州の国は？",
+    "choices": [
+      "ポルトガル",
+      "スペイン",
+      "オランダ",
+      "デンマーク"
+    ],
+    "correctIndex": 1,
+    "explanation": "スペインはカリブ海交易の重要港カルタヘナの防御を強化した。",
+    "translations": {
+      "en": {
+        "prompt": "Which European power fortified Cartagena and used it as a colonial port?",
+        "choices": [
+          "Portugal",
+          "Spain",
+          "Netherlands",
+          "Denmark"
+        ],
+        "explanation": "Spain fortified Cartagena, an important port in Caribbean commerce."
+      }
+    },
+    "observationJa": "カルタヘナの港、要塞、歴史地区",
+    "observationEn": "Port, Fortresses, and Historic Centre of Cartagena",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/285/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-my-melaka",
+    "country": "my",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Building_Melaka.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/my-1.jpg",
+      "sha256": "19faaf49ece7850636ef57c2bfbeb0e2e4e960b368c2bd23716463bb0845603c"
+    },
+    "prompt": "マラッカをポルトガルが占領した1511年、その戦略的価値は主に何に由来したか？",
+    "choices": [
+      "大西洋への出口",
+      "北極航路の中継",
+      "インド洋と東アジアを結ぶ海上交通",
+      "シベリア横断の陸路"
+    ],
+    "correctIndex": 2,
+    "explanation": "マラッカ海峡はインド洋と東アジアを結ぶ海上交易の要衝だった。",
+    "translations": {
+      "en": {
+        "prompt": "Why was Melaka strategically valuable when Portugal captured it in 1511?",
+        "choices": [
+          "Access to the Atlantic",
+          "A stop on Arctic routes",
+          "Maritime trade between the Indian Ocean and East Asia",
+          "Overland routes across Siberia"
+        ],
+        "explanation": "The Strait of Malacca was a key passage in Asian maritime trade."
+      }
+    },
+    "observationJa": "マレーシアの景観（Old Building Melaka）",
+    "observationEn": "Old Building Melaka",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1223/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-vn-hoian",
+    "country": "vn",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoi_An_Ancient_town_(98823).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vn-2.jpg",
+      "sha256": "a7a964686e3776f70482d95c2a5ffba3fb8edcde69f205cb71dd68023ac25548"
+    },
+    "prompt": "ホイアンが16〜19世紀に栄えた主な理由は？",
+    "choices": [
+      "炭鉱開発",
+      "高原の牧畜",
+      "自動車工業",
+      "国際海上交易"
+    ],
+    "correctIndex": 3,
+    "explanation": "ホイアンは外国商人が訪れる東南アジアの交易港として繁栄した。",
+    "translations": {
+      "en": {
+        "prompt": "Why did Hoi An prosper from the sixteenth to the nineteenth centuries?",
+        "choices": [
+          "Coal mining",
+          "Highland pastoralism",
+          "Automobile manufacturing",
+          "International maritime trade"
+        ],
+        "explanation": "Hoi An flourished as a Southeast Asian trading port visited by foreign merchants."
+      }
+    },
+    "observationJa": "ホイアン古都",
+    "observationEn": "Hoi An Ancient Town",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/948/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-fj-levuka",
+    "country": "fj",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BeachStreetLevuka.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fj-1.jpg",
+      "sha256": "50d136ee4084eb665ddb2e0dab8f26d33624c4d36be107e703d06af004d5df0e"
+    },
+    "prompt": "レブカが19世紀後半に初期の植民地首都となったとき、フィジーを統治した国は？",
+    "choices": [
+      "イギリス",
+      "フランス",
+      "ドイツ",
+      "スペイン"
+    ],
+    "correctIndex": 0,
+    "explanation": "フィジーは1874年にイギリスの植民地となり、レブカが初期の首都となった。",
+    "translations": {
+      "en": {
+        "prompt": "Which power ruled Fiji when Levuka became an early colonial capital in the late nineteenth century?",
+        "choices": [
+          "Britain",
+          "France",
+          "Germany",
+          "Spain"
+        ],
+        "explanation": "Fiji became a British colony in 1874, and Levuka served as its early capital."
+      }
+    },
+    "observationJa": "レブカ歴史的港町",
+    "observationEn": "Levuka Historical Port Town",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1399/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-fm-nanmadol",
+    "country": "fm",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nan_Madol_megalithic_site,_Pohnpei_(Federated_States_of_Micronesia)_5.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fm-1.jpg",
+      "sha256": "50c0d197c1a1e86c607ab4847681b83ac2b3d2ba2087a09bce045a28c749816e"
+    },
+    "prompt": "ナン・マドールの人工島と石造遺構は、ポンペイ島のどのような歴史を伝えるか？",
+    "choices": [
+      "ヨーロッパの産業革命",
+      "サウデルール王朝の政治・儀礼の中心",
+      "太平洋戦争後の空港建設",
+      "19世紀の砂糖工場"
+    ],
+    "correctIndex": 1,
+    "explanation": "ナン・マドールはサウデルール王朝の政治・儀礼の中心として発展した。",
+    "translations": {
+      "en": {
+        "prompt": "What history do Nan Madol’s artificial islets and stone structures represent?",
+        "choices": [
+          "European industrialization",
+          "Political and ceremonial center of the Saudeleur dynasty",
+          "Postwar airport construction",
+          "Nineteenth-century sugar industry"
+        ],
+        "explanation": "Nan Madol developed as the political and ceremonial center of the Saudeleur dynasty."
+      }
+    },
+    "observationJa": "ミクロネシア連邦の景観（Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 5）",
+    "observationEn": "Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 5",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1503/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-ec-galapagos",
+    "country": "ec",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gal%C3%A1pagos_Islands_(Ecuador).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ec-1.jpg",
+      "sha256": "935e6ddfd3d63c49eea97c24151a4066c785d2c4231e0909c35368803535984c"
+    },
+    "prompt": "ガラパゴス諸島で島ごとに生物の特徴が異なる要因として最も適切なのは？",
+    "choices": [
+      "全島の気候が完全に同じ",
+      "各島の生物が常に自由に移動",
+      "地理的隔離と環境への適応",
+      "大陸から陸続きであること"
+    ],
+    "correctIndex": 2,
+    "explanation": "海による隔離と異なる環境への適応が、生物の分化を促す。",
+    "translations": {
+      "en": {
+        "prompt": "Which factor best explains differences among species on the Galápagos Islands?",
+        "choices": [
+          "Identical climates on every island",
+          "Unrestricted movement between islands",
+          "Geographic isolation and adaptation",
+          "Continuous land connection to the mainland"
+        ],
+        "explanation": "Isolation by water and adaptation to different environments promote divergence."
+      }
+    },
+    "observationJa": "ガラパゴス諸島",
+    "observationEn": "Galápagos Islands",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-bw-okavango",
+    "country": "bw",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Okavango_Delta,_Botswana.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bw.jpg",
+      "sha256": "c77d341112c13e2584cd912535823c8139c5499949437ee21dd97f9a8847170e"
+    },
+    "prompt": "オカバンゴ・デルタが一般的な河口デルタと異なる点は？",
+    "choices": [
+      "潮汐だけで形成される",
+      "海底に位置する",
+      "氷河が形成した",
+      "河川が海に達せず内陸に広がる"
+    ],
+    "correctIndex": 3,
+    "explanation": "オカバンゴ川の水は海に流れず、内陸の湿地に広がる。",
+    "translations": {
+      "en": {
+        "prompt": "How does the Okavango Delta differ from a typical river-mouth delta?",
+        "choices": [
+          "It is formed solely by tides",
+          "It lies on the seabed",
+          "It was formed by glaciers",
+          "The river spreads inland without reaching the sea"
+        ],
+        "explanation": "The Okavango River spreads into inland wetlands rather than flowing to the sea."
+      }
+    },
+    "observationJa": "オカバンゴ・デルタ",
+    "observationEn": "Okavango Delta",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1432/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-no-fjord",
+    "country": "no",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_Norwegian_Fjords_%E2%80%93_Geirangerfjord_and_N%C3%A6r%C3%B8yfjord-113749.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/no-1.jpg",
+      "sha256": "c6f1a0adfdab3f6b55c7199d021f72e491b62e5487ccd0a8ae4f1d3101c14cd3"
+    },
+    "prompt": "ノルウェーのフィヨルドが形成された主要な過程は？",
+    "choices": [
+      "氷河が谷を削り、後に海水が入り込む",
+      "河川が砂を堆積させる",
+      "サンゴが環礁を形成する",
+      "風が砂丘を移動させる"
+    ],
+    "correctIndex": 0,
+    "explanation": "氷河の侵食で形成された深い谷に海水が入り込んだ。",
+    "translations": {
+      "en": {
+        "prompt": "What process primarily formed Norwegian fjords?",
+        "choices": [
+          "Glacial erosion followed by seawater flooding",
+          "River sediment deposition",
+          "Coral atoll formation",
+          "Wind-driven dune migration"
+        ],
+        "explanation": "Seawater flooded deep valleys carved by glaciers."
+      }
+    },
+    "observationJa": "ノルウェーの景観（West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113749）",
+    "observationEn": "West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113749",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1195/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-us-canyon",
+    "country": "us",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_USA.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/us-1.jpg",
+      "sha256": "02fce71796ce64727da658cbddde85cf5c7d478251234332f16028dbef13e9b5"
+    },
+    "prompt": "グランドキャニオンの形成に最も大きく関わった河川は？",
+    "choices": [
+      "ミシシッピ川",
+      "コロラド川",
+      "コロンビア川",
+      "ハドソン川"
+    ],
+    "correctIndex": 1,
+    "explanation": "コロラド川と支流による侵食が、隆起した地層を深く刻んだ。",
+    "translations": {
+      "en": {
+        "prompt": "Which river played the main role in carving the Grand Canyon?",
+        "choices": [
+          "Mississippi",
+          "Colorado",
+          "Columbia",
+          "Hudson"
+        ],
+        "explanation": "The Colorado River and its tributaries eroded deeply into uplifted rock layers."
+      }
+    },
+    "observationJa": "グランド・キャニオン国立公園",
+    "observationEn": "Grand Canyon National Park",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/75/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-ru-baikal",
+    "country": "ru",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20170306_Lake_Baikal_Russia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ru-2.jpg",
+      "sha256": "b415dbf3fc67f315b62fd2b8d6ce51728a1879518711d59c7e141229e33463ad"
+    },
+    "prompt": "バイカル湖が非常に深い湖となった主な地質学的背景は？",
+    "choices": [
+      "河口の砂州による閉塞",
+      "サンゴ礁による囲い込み",
+      "地殻の伸張による地溝形成",
+      "火山の噴火でできた小型火口"
+    ],
+    "correctIndex": 2,
+    "explanation": "地殻が引き伸ばされるバイカル地溝帯の深い盆地に水がたまった。",
+    "translations": {
+      "en": {
+        "prompt": "What geological process chiefly explains Lake Baikal’s great depth?",
+        "choices": [
+          "Blocking by a river-mouth sandbar",
+          "Enclosure by a coral reef",
+          "Crustal extension and rift formation",
+          "Formation of a small volcanic crater"
+        ],
+        "explanation": "Water fills a deep basin in the Baikal rift zone, where the crust is extending."
+      }
+    },
+    "observationJa": "バイカル湖",
+    "observationEn": "Lake Baikal",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/754/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-au-reef",
+    "country": "au",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Barrier_Reef_(aerial_view).JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/au.jpg",
+      "sha256": "882b497c5050500e967d4e2d3f6df18adee2d7b2b5c689d7a1817f3c7871af74"
+    },
+    "prompt": "グレートバリアリーフで海水温が長期間高くなると起こりやすい現象は？",
+    "choices": [
+      "氷河の形成",
+      "海底の石炭形成",
+      "永久凍土の拡大",
+      "サンゴの白化"
+    ],
+    "correctIndex": 3,
+    "explanation": "高水温ストレスによりサンゴが共生藻を失うなどして白化することがある。",
+    "translations": {
+      "en": {
+        "prompt": "What can prolonged high sea temperatures cause on the Great Barrier Reef?",
+        "choices": [
+          "Glacier formation",
+          "Seafloor coal formation",
+          "Permafrost expansion",
+          "Coral bleaching"
+        ],
+        "explanation": "Heat stress can cause corals to lose their symbiotic algae and bleach."
+      }
+    },
+    "observationJa": "グレート・バリア・リーフ",
+    "observationEn": "Great Barrier Reef",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/154/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-ar-iguazu",
+    "country": "ar",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iguazu_Falls.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ar.jpg",
+      "sha256": "f50195f765add21970b6abf71d0a6a7dfedb24f72037fb71c006ec0ec4c82c07"
+    },
+    "prompt": "イグアスの滝はどの2国の国境付近にあるか？",
+    "choices": [
+      "アルゼンチンとブラジル",
+      "チリとペルー",
+      "ボリビアとパラグアイ",
+      "コロンビアとベネズエラ"
+    ],
+    "correctIndex": 0,
+    "explanation": "イグアス川がアルゼンチンとブラジルの国境を流れ、両国に国立公園がある。",
+    "translations": {
+      "en": {
+        "prompt": "Near the border of which two countries are Iguazú Falls?",
+        "choices": [
+          "Argentina and Brazil",
+          "Chile and Peru",
+          "Bolivia and Paraguay",
+          "Colombia and Venezuela"
+        ],
+        "explanation": "The Iguazú River forms part of the Argentina–Brazil border; both countries have national parks there."
+      }
+    },
+    "observationJa": "イグアス国立公園",
+    "observationEn": "Iguazú National Park",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/303/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v1-tz-kilimanjaro",
+    "country": "tz",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tz-2.jpg",
+      "sha256": "76bc3467632d273eb2b6d070ab777e3a02b6e7bcb2dc58e60fcf8b66a2114187"
+    },
+    "prompt": "赤道に近いキリマンジャロ山で山頂付近の気温が低い主な理由は？",
+    "choices": [
+      "経度が大きいから",
+      "標高が高いから",
+      "海流が直接山頂を流れるから",
+      "昼夜の長さが極端に違うから"
+    ],
+    "correctIndex": 1,
+    "explanation": "一般に対流圏では標高が上がると気温が低下する。",
+    "translations": {
+      "en": {
+        "prompt": "Why is it cold near the summit of Kilimanjaro despite its proximity to the equator?",
+        "choices": [
+          "Its longitude is large",
+          "Its elevation is high",
+          "Ocean currents flow across the summit",
+          "Day length varies extremely"
+        ],
+        "explanation": "In the troposphere, temperature generally decreases with increasing altitude."
+      }
+    },
+    "observationJa": "キリマンジャロ国立公園",
+    "observationEn": "Kilimanjaro National Park",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/403/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-tt-m",
+    "country": "tt",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trinidad,_Pitch_Lake.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tt-1.jpg",
+      "sha256": "751d9213c38de75b5da96f1dd0af56720e5c2de1758686df79725136fca4b75b"
+    },
+    "prompt": "ピッチ湖に多く含まれる天然資源は？",
+    "choices": [
+      "天然アスファルト",
+      "岩塩",
+      "鉄鉱石",
+      "石炭"
+    ],
+    "correctIndex": 0,
+    "explanation": "ピッチ湖は天然アスファルトの堆積地です。",
+    "translations": {
+      "en": {
+        "prompt": "What resource is abundant at Pitch Lake?",
+        "choices": [
+          "Natural asphalt",
+          "Rock salt",
+          "Iron ore",
+          "Coal"
+        ],
+        "explanation": "Pitch Lake is a natural asphalt deposit."
+      }
+    },
+    "observationJa": "ピッチ湖",
+    "observationEn": "Pitch Lake",
+    "contentSourceUrl": "https://nationaltrust.tt/location/pitch-lake/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-tt-h",
+    "country": "tt",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trinidad,_Pitch_Lake.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tt-1.jpg",
+      "sha256": "751d9213c38de75b5da96f1dd0af56720e5c2de1758686df79725136fca4b75b"
+    },
+    "prompt": "この天然資源の代表的な用途は？",
+    "choices": [
+      "綿織物",
+      "道路舗装",
+      "ガラス製造",
+      "製紙"
+    ],
+    "correctIndex": 1,
+    "explanation": "天然アスファルトは道路舗装に利用されます。",
+    "translations": {
+      "en": {
+        "prompt": "What is a common use of this natural resource?",
+        "choices": [
+          "Cotton textiles",
+          "Road paving",
+          "Glass production",
+          "Paper making"
+        ],
+        "explanation": "Natural asphalt is used in road paving."
+      }
+    },
+    "observationJa": "ピッチ湖",
+    "observationEn": "Pitch Lake",
+    "contentSourceUrl": "https://nationaltrust.tt/location/pitch-lake/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-mg-m",
+    "country": "mg",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha_Strict_Nature_Reserve.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mg-2.jpg",
+      "sha256": "1aa08f5019c9f33c713c4612d576536baf67b7783d025bedd3f29cf812ea3177"
+    },
+    "prompt": "ツィンギの鋭い岩峰をつくる主な岩石は？",
+    "choices": [
+      "花こう岩",
+      "石炭",
+      "石灰岩",
+      "黒曜石"
+    ],
+    "correctIndex": 2,
+    "explanation": "ツィンギは石灰岩の岩峰で知られます。",
+    "translations": {
+      "en": {
+        "prompt": "What rock mainly forms these sharp pinnacles?",
+        "choices": [
+          "Granite",
+          "Coal",
+          "Limestone",
+          "Obsidian"
+        ],
+        "explanation": "Tsingy is known for its limestone pinnacles."
+      }
+    },
+    "observationJa": "マダガスカルの景観（Tsingy de Bemaraha Strict Nature Reserve）",
+    "observationEn": "Tsingy de Bemaraha Strict Nature Reserve",
+    "contentSourceUrl": "https://iugs-geoheritage.org/geoheritage_sites/tsingy-of-bemaraha/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-mg-h",
+    "country": "mg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha_Strict_Nature_Reserve.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mg-2.jpg",
+      "sha256": "1aa08f5019c9f33c713c4612d576536baf67b7783d025bedd3f29cf812ea3177"
+    },
+    "prompt": "この地形をつくる主な化学作用は？",
+    "choices": [
+      "溶岩の噴出",
+      "氷河の堆積",
+      "海水の凍結",
+      "水による石灰岩の溶食"
+    ],
+    "correctIndex": 3,
+    "explanation": "二酸化炭素を含む水が石灰岩を溶かします。",
+    "translations": {
+      "en": {
+        "prompt": "Which chemical process shapes this landscape?",
+        "choices": [
+          "Lava eruption",
+          "Glacial deposition",
+          "Seawater freezing",
+          "Limestone dissolution by water"
+        ],
+        "explanation": "Water containing carbon dioxide dissolves limestone."
+      }
+    },
+    "observationJa": "マダガスカルの景観（Tsingy de Bemaraha Strict Nature Reserve）",
+    "observationEn": "Tsingy de Bemaraha Strict Nature Reserve",
+    "contentSourceUrl": "https://iugs-geoheritage.org/geoheritage_sites/tsingy-of-bemaraha/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-hn-m",
+    "country": "hn",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CopanRuins.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/hn-1.jpg",
+      "sha256": "af870c712c3bfd619d9ee69dfb7ac1a7cc9d46bd987c991ac1afb1e503206d60"
+    },
+    "prompt": "コパンの遺跡はどの文明に属する？",
+    "choices": [
+      "マヤ文明",
+      "インカ文明",
+      "エジプト文明",
+      "メソポタミア文明"
+    ],
+    "correctIndex": 0,
+    "explanation": "コパンはマヤ文明の都市です。",
+    "translations": {
+      "en": {
+        "prompt": "Which civilization built Copán?",
+        "choices": [
+          "Maya",
+          "Inca",
+          "Egyptian",
+          "Mesopotamian"
+        ],
+        "explanation": "Copán was a Maya city."
+      }
+    },
+    "observationJa": "コパンのマヤ遺跡",
+    "observationEn": "Maya Site of Copán",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-hn-h",
+    "country": "hn",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CopanRuins.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/hn-1.jpg",
+      "sha256": "af870c712c3bfd619d9ee69dfb7ac1a7cc9d46bd987c991ac1afb1e503206d60"
+    },
+    "prompt": "コパンの石碑の文字は何の研究に役立つ？",
+    "choices": [
+      "近代航空機",
+      "王朝の歴史と政治",
+      "大西洋海流",
+      "産業革命"
+    ],
+    "correctIndex": 1,
+    "explanation": "マヤの碑文には統治者や歴史的出来事が記録されています。",
+    "translations": {
+      "en": {
+        "prompt": "What can Copán's inscriptions help historians study?",
+        "choices": [
+          "Modern aircraft",
+          "Dynastic history and politics",
+          "Atlantic currents",
+          "The Industrial Revolution"
+        ],
+        "explanation": "Maya inscriptions record rulers and historical events."
+      }
+    },
+    "observationJa": "コパンのマヤ遺跡",
+    "observationEn": "Maya Site of Copán",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-uy-m",
+    "country": "uy",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fray_Bentos_industrial_plant.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uy-2.jpg",
+      "sha256": "4eafc844f44c3c5c6d42ce7e8346910d456f03d5b24e24cff4dcd60ac1f4b44b"
+    },
+    "prompt": "フライ・ベントスで発達した主な産業は？",
+    "choices": [
+      "半導体製造",
+      "真珠養殖",
+      "食肉加工",
+      "製紙"
+    ],
+    "correctIndex": 2,
+    "explanation": "この産業景観は食肉加工の歴史を伝えます。",
+    "translations": {
+      "en": {
+        "prompt": "Which industry developed at Fray Bentos?",
+        "choices": [
+          "Semiconductor manufacturing",
+          "Pearl farming",
+          "Meat processing",
+          "Paper making"
+        ],
+        "explanation": "The site documents meat-processing history."
+      }
+    },
+    "observationJa": "フライ・ベントスの産業景観",
+    "observationEn": "Fray Bentos Industrial Landscape",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-uy-h",
+    "country": "uy",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fray_Bentos_industrial_plant.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uy-2.jpg",
+      "sha256": "4eafc844f44c3c5c6d42ce7e8346910d456f03d5b24e24cff4dcd60ac1f4b44b"
+    },
+    "prompt": "この工場と世界経済を結びつけたものは？",
+    "choices": [
+      "国内の物々交換のみ",
+      "砂漠の灌漑",
+      "金鉱山の開発",
+      "食肉加工品の輸出"
+    ],
+    "correctIndex": 3,
+    "explanation": "加工した食肉製品は海外市場に輸出されました。",
+    "translations": {
+      "en": {
+        "prompt": "What linked this factory to the global economy?",
+        "choices": [
+          "Domestic barter alone",
+          "Desert irrigation",
+          "Gold mining",
+          "Exports of processed meat"
+        ],
+        "explanation": "Processed meat products were exported overseas."
+      }
+    },
+    "observationJa": "フライ・ベントスの産業景観",
+    "observationEn": "Fray Bentos Industrial Landscape",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-ps-m",
+    "country": "ps",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity,_Bethlehem,_Palestine.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ps-1.jpg",
+      "sha256": "46a0a4a1cbd06d44a8f7818af1c2f610e983e1dd2edc249cead9d789affd8c73"
+    },
+    "prompt": "ベツレヘムの聖誕教会が関連する宗教は？",
+    "choices": [
+      "キリスト教",
+      "仏教",
+      "ヒンドゥー教",
+      "神道"
+    ],
+    "correctIndex": 0,
+    "explanation": "この教会はキリスト教の重要な聖地です。",
+    "translations": {
+      "en": {
+        "prompt": "Which religion is associated with the Church of the Nativity?",
+        "choices": [
+          "Christianity",
+          "Buddhism",
+          "Hinduism",
+          "Shinto"
+        ],
+        "explanation": "The church is an important Christian holy site."
+      }
+    },
+    "observationJa": "ベツレヘムの降誕教会",
+    "observationEn": "Church of the Nativity, Bethlehem",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-ps-h",
+    "country": "ps",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity,_Bethlehem,_Palestine.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ps-1.jpg",
+      "sha256": "46a0a4a1cbd06d44a8f7818af1c2f610e983e1dd2edc249cead9d789affd8c73"
+    },
+    "prompt": "教会の歴史的価値を研究する適切な方法は？",
+    "choices": [
+      "写真容量を比較する",
+      "建築の変遷と巡礼記録を調べる",
+      "現在の気温だけを測る",
+      "車の色を数える"
+    ],
+    "correctIndex": 1,
+    "explanation": "建築史と巡礼資料は宗教文化の継続性を理解する手がかりです。",
+    "translations": {
+      "en": {
+        "prompt": "Which approach helps study the church's historical importance?",
+        "choices": [
+          "Compare file sizes",
+          "Study architectural changes and pilgrimage records",
+          "Measure today's temperature only",
+          "Count car colors"
+        ],
+        "explanation": "Architecture and pilgrimage records illuminate religious continuity."
+      }
+    },
+    "observationJa": "ベツレヘムの降誕教会",
+    "observationEn": "Church of the Nativity, Bethlehem",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-pg-m",
+    "country": "pg",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kuk_New_Guinea_2002.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pg-1.jpg",
+      "sha256": "af5f73c5694c2a28a69fb2b690bdad7b0e6034e02ba701fdd9fd8ffb3fd738c1"
+    },
+    "prompt": "クック遺跡は何の発達を伝える？",
+    "choices": [
+      "鉄道",
+      "航空機",
+      "農業",
+      "印刷機"
+    ],
+    "correctIndex": 2,
+    "explanation": "クックには初期農業の考古学的証拠があります。",
+    "translations": {
+      "en": {
+        "prompt": "What development does the Kuk site document?",
+        "choices": [
+          "Railways",
+          "Aircraft",
+          "Agriculture",
+          "Printing presses"
+        ],
+        "explanation": "Kuk preserves evidence of early agriculture."
+      }
+    },
+    "observationJa": "クックの初期農耕遺跡",
+    "observationEn": "Kuk Early Agricultural Site",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/887",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-pg-h",
+    "country": "pg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kuk_New_Guinea_2002.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pg-1.jpg",
+      "sha256": "af5f73c5694c2a28a69fb2b690bdad7b0e6034e02ba701fdd9fd8ffb3fd738c1"
+    },
+    "prompt": "クック遺跡が世界史で重要な理由は？",
+    "choices": [
+      "最初の蒸気機関",
+      "ローマの道路網",
+      "最初の海底トンネル",
+      "ニューギニア独自の農業発達の証拠"
+    ],
+    "correctIndex": 3,
+    "explanation": "農業が複数の地域で独自に発達したことを示します。",
+    "translations": {
+      "en": {
+        "prompt": "Why is Kuk important in world history?",
+        "choices": [
+          "The first steam engine",
+          "Roman roads",
+          "The first undersea tunnel",
+          "Evidence of independent agriculture in New Guinea"
+        ],
+        "explanation": "It supports the independent development of agriculture in multiple regions."
+      }
+    },
+    "observationJa": "クックの初期農耕遺跡",
+    "observationEn": "Kuk Early Agricultural Site",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/887",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-tv-m",
+    "country": "tv",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Funafuti_Atoll,_Tuvalu_(153047_-_funafuti_oli_20230928_lrg).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tv-1.jpg",
+      "sha256": "1d6b7934312a5a22589cb74de171734c7084c250755ad9c41ec76adebf8ee0f8"
+    },
+    "prompt": "環礁は一般にどのような形？",
+    "choices": [
+      "礁がラグーンを囲む",
+      "氷河が谷を埋める",
+      "砂丘が山を覆う",
+      "川が滝になる"
+    ],
+    "correctIndex": 0,
+    "explanation": "環礁では礁がラグーンを取り囲みます。",
+    "translations": {
+      "en": {
+        "prompt": "What is the typical shape of an atoll?",
+        "choices": [
+          "A reef surrounding a lagoon",
+          "A glacier filling a valley",
+          "Dunes covering a mountain",
+          "A river becoming a waterfall"
+        ],
+        "explanation": "An atoll typically encloses a lagoon with a reef."
+      }
+    },
+    "observationJa": "フナフティ環礁",
+    "observationEn": "Funafuti Atoll",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-tv-h",
+    "country": "tv",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Funafuti_Atoll,_Tuvalu_(153047_-_funafuti_oli_20230928_lrg).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tv-1.jpg",
+      "sha256": "1d6b7934312a5a22589cb74de171734c7084c250755ad9c41ec76adebf8ee0f8"
+    },
+    "prompt": "低い環礁で海面上昇が問題になる理由は？",
+    "choices": [
+      "積雪の急増",
+      "浸水と淡水への塩水侵入",
+      "大気中の酸素消失",
+      "経度の変化"
+    ],
+    "correctIndex": 1,
+    "explanation": "低地では浸水や地下水の塩水化の危険が高まります。",
+    "translations": {
+      "en": {
+        "prompt": "Why is rising sea level a concern for low atolls?",
+        "choices": [
+          "Rapid snowfall",
+          "Flooding and saltwater intrusion",
+          "Loss of atmospheric oxygen",
+          "Changing longitude"
+        ],
+        "explanation": "Low-lying land faces flooding and freshwater salinization."
+      }
+    },
+    "observationJa": "フナフティ環礁",
+    "observationEn": "Funafuti Atoll",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-bh-m",
+    "country": "bh",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qal%27at_al-Bahrain_1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bh.jpg",
+      "sha256": "92b0f0604282aa9090799ec19211408b8526ff88e9f9e42773432ea8e98ca3e1"
+    },
+    "prompt": "バーレーンはどの海域に位置する？",
+    "choices": [
+      "バルト海",
+      "カリブ海",
+      "ペルシャ湾",
+      "北海"
+    ],
+    "correctIndex": 2,
+    "explanation": "バーレーンはペルシャ湾の島国です。",
+    "translations": {
+      "en": {
+        "prompt": "Where is Bahrain located?",
+        "choices": [
+          "Baltic Sea",
+          "Caribbean Sea",
+          "Persian Gulf",
+          "North Sea"
+        ],
+        "explanation": "Bahrain is an island country in the Persian Gulf."
+      }
+    },
+    "observationJa": "カルアト・アル＝バーレーン",
+    "observationEn": "Qal'at al-Bahrain",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-bh-h",
+    "country": "bh",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qal%27at_al-Bahrain_1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bh.jpg",
+      "sha256": "92b0f0604282aa9090799ec19211408b8526ff88e9f9e42773432ea8e98ca3e1"
+    },
+    "prompt": "バーレーン要塞から学べる古代交易の中心地は？",
+    "choices": [
+      "アステカ",
+      "ヴァイキングのアイスランド",
+      "アンコール",
+      "ディルムン"
+    ],
+    "correctIndex": 3,
+    "explanation": "この遺跡は古代ディルムンの交易を伝えます。",
+    "translations": {
+      "en": {
+        "prompt": "Which ancient trading civilization is associated with Bahrain Fort?",
+        "choices": [
+          "Aztec",
+          "Viking Iceland",
+          "Angkor",
+          "Dilmun"
+        ],
+        "explanation": "The site documents ancient Dilmun trade."
+      }
+    },
+    "observationJa": "カルアト・アル＝バーレーン",
+    "observationEn": "Qal'at al-Bahrain",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-bz-m",
+    "country": "bz",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bz-2.jpg",
+      "sha256": "da69592b9fefe8a3ebac33c1c244299c59097e7a88edcc454c2e19e5d9ba4174"
+    },
+    "prompt": "海中にあるグレート・ブルーホールの地形は？",
+    "choices": [
+      "沈水した陥没地形",
+      "砂丘",
+      "氷河",
+      "溶岩流"
+    ],
+    "correctIndex": 0,
+    "explanation": "ブルーホールは海水に満たされた陥没地形です。",
+    "translations": {
+      "en": {
+        "prompt": "What landform is the Great Blue Hole?",
+        "choices": [
+          "Submerged sinkhole",
+          "Sand dune",
+          "Glacier",
+          "Lava flow"
+        ],
+        "explanation": "A blue hole is a sinkhole filled with seawater."
+      }
+    },
+    "observationJa": "ベリーズの景観（Great Blue Hole）",
+    "observationEn": "Great Blue Hole",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-bz-h",
+    "country": "bz",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bz-2.jpg",
+      "sha256": "da69592b9fefe8a3ebac33c1c244299c59097e7a88edcc454c2e19e5d9ba4174"
+    },
+    "prompt": "形成に関係した過去の環境変化は？",
+    "choices": [
+      "永久凍土の拡大",
+      "石灰岩の溶食と後の海面上昇",
+      "砂漠の風食だけ",
+      "海水の全面凍結"
+    ],
+    "correctIndex": 1,
+    "explanation": "陸上で形成された石灰岩の地形が海水に覆われました。",
+    "translations": {
+      "en": {
+        "prompt": "What past environmental change helped form it?",
+        "choices": [
+          "Permafrost expansion",
+          "Limestone dissolution followed by rising seas",
+          "Desert wind erosion alone",
+          "Complete seawater freezing"
+        ],
+        "explanation": "Limestone landforms formed on land and were later flooded."
+      }
+    },
+    "observationJa": "ベリーズの景観（Great Blue Hole）",
+    "observationEn": "Great Blue Hole",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-sl-m",
+    "country": "sl",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunce_Island_Beach.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sl-1.jpg",
+      "sha256": "a720673c71d1ab000b6281e8f09b2e3b944782e0ccd0febd2909ad0f8799a6c6"
+    },
+    "prompt": "バンス島の歴史は主にどの海洋の交易と関係する？",
+    "choices": [
+      "太平洋",
+      "北極海",
+      "大西洋",
+      "南極海"
+    ],
+    "correctIndex": 2,
+    "explanation": "バンス島は大西洋を越える交易の歴史に関係します。",
+    "translations": {
+      "en": {
+        "prompt": "Which ocean's trade history is linked to Bunce Island?",
+        "choices": [
+          "Pacific",
+          "Arctic",
+          "Atlantic",
+          "Southern"
+        ],
+        "explanation": "Bunce Island is linked to transatlantic trade."
+      }
+    },
+    "observationJa": "シエラレオネ・バンス島の海岸",
+    "observationEn": "Bunce Island Beach",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-sl-h",
+    "country": "sl",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunce_Island_Beach.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sl-1.jpg",
+      "sha256": "a720673c71d1ab000b6281e8f09b2e3b944782e0ccd0febd2909ad0f8799a6c6"
+    },
+    "prompt": "バンス島の歴史から学ぶべき重要なテーマは？",
+    "choices": [
+      "宇宙開発競争",
+      "極地探検",
+      "近代航空機の発明",
+      "大西洋奴隷貿易による強制移動"
+    ],
+    "correctIndex": 3,
+    "explanation": "島の歴史は奴隷貿易による強制移動とその影響を伝えます。",
+    "translations": {
+      "en": {
+        "prompt": "What major historical issue can be studied through Bunce Island?",
+        "choices": [
+          "The space race",
+          "Polar exploration",
+          "Invention of aircraft",
+          "Forced migration through the transatlantic slave trade"
+        ],
+        "explanation": "The island documents forced migration and the effects of the slave trade."
+      }
+    },
+    "observationJa": "シエラレオネ・バンス島の海岸",
+    "observationEn": "Bunce Island Beach",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-vc-m",
+    "country": "vc",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wallibou,_Hot_ashes_falling_into_newly_eroded_ash_YORYM-TA0047.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vc-2.jpg",
+      "sha256": "6eeb21932464ec9b064a097b111e0d1813a3aceef9c67662b6b3bea215bf341b"
+    },
+    "prompt": "ラ・スフリエールはどのような山？",
+    "choices": [
+      "火山",
+      "人工の丘",
+      "砂丘",
+      "氷河の山"
+    ],
+    "correctIndex": 0,
+    "explanation": "ラ・スフリエールはセントビンセント島の火山です。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of mountain is La Soufrière?",
+        "choices": [
+          "Volcano",
+          "Artificial hill",
+          "Sand dune",
+          "Glacial mountain"
+        ],
+        "explanation": "La Soufrière is a volcano on Saint Vincent."
+      }
+    },
+    "observationJa": "セントビンセント島・ワリブーの1902年噴火後の景観",
+    "observationEn": "La Soufriere Saint Vincent landscape",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-vc-h",
+    "country": "vc",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wallibou,_Hot_ashes_falling_into_newly_eroded_ash_YORYM-TA0047.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vc-2.jpg",
+      "sha256": "6eeb21932464ec9b064a097b111e0d1813a3aceef9c67662b6b3bea215bf341b"
+    },
+    "prompt": "この地域の火山を形成する主なプレート運動は？",
+    "choices": [
+      "プレートの運動停止",
+      "海洋プレートの沈み込み",
+      "大陸内部の砂の堆積",
+      "氷床の融解だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "小アンティル諸島の火山弧は沈み込みに関係します。",
+    "translations": {
+      "en": {
+        "prompt": "Which plate motion produces volcanoes in this region?",
+        "choices": [
+          "Cessation of plate motion",
+          "Oceanic plate subduction",
+          "Continental sand deposition",
+          "Ice-sheet melting alone"
+        ],
+        "explanation": "The Lesser Antilles volcanic arc is related to subduction."
+      }
+    },
+    "observationJa": "セントビンセント島・ワリブーの1902年噴火後の景観",
+    "observationEn": "La Soufriere Saint Vincent landscape",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-ye-m",
+    "country": "ye",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City,_Sana%27a.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ye-1.jpg",
+      "sha256": "df3fe64bcbd5b67db091b5217380eeb856dc08768e40b6ccfb1e28204fab6949"
+    },
+    "prompt": "サナア旧市街がある国は？",
+    "choices": [
+      "オマーン",
+      "カタール",
+      "イエメン",
+      "クウェート"
+    ],
+    "correctIndex": 2,
+    "explanation": "サナアはイエメンの歴史都市です。",
+    "translations": {
+      "en": {
+        "prompt": "Which country contains the Old City of Sana'a?",
+        "choices": [
+          "Oman",
+          "Qatar",
+          "Yemen",
+          "Kuwait"
+        ],
+        "explanation": "Sana'a is a historic city in Yemen."
+      }
+    },
+    "observationJa": "サナア旧市街",
+    "observationEn": "Old City of Sana'a",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-ye-h",
+    "country": "ye",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City,_Sana%27a.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ye-1.jpg",
+      "sha256": "df3fe64bcbd5b67db091b5217380eeb856dc08768e40b6ccfb1e28204fab6949"
+    },
+    "prompt": "伝統的な高層住宅を研究する適切な視点は？",
+    "choices": [
+      "宇宙開発",
+      "海底資源の採掘",
+      "氷河の移動",
+      "地域の建材と気候への適応"
+    ],
+    "correctIndex": 3,
+    "explanation": "地域の材料や気候と建築の関係を調べられます。",
+    "translations": {
+      "en": {
+        "prompt": "Which perspective helps study traditional tower houses?",
+        "choices": [
+          "Space exploration",
+          "Seabed mining",
+          "Glacier movement",
+          "Local materials and climate adaptation"
+        ],
+        "explanation": "Materials and climate help explain architectural forms."
+      }
+    },
+    "observationJa": "サナア旧市街",
+    "observationEn": "Old City of Sana'a",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-de-m",
+    "country": "de",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_facade_of_Cologne_cathedral.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/de-1.jpg",
+      "sha256": "c87885270d8cd349896fda6d4db5fad81722a61b30a3f1f30a5b799c65ba6264"
+    },
+    "prompt": "ケルン大聖堂の主な建築様式は？",
+    "choices": [
+      "ゴシック",
+      "バウハウス",
+      "古代エジプト",
+      "書院造"
+    ],
+    "correctIndex": 0,
+    "explanation": "ケルン大聖堂はゴシック建築の代表例です。",
+    "translations": {
+      "en": {
+        "prompt": "Which style characterizes Cologne Cathedral?",
+        "choices": [
+          "Gothic",
+          "Bauhaus",
+          "Ancient Egyptian",
+          "Japanese shoin"
+        ],
+        "explanation": "Cologne Cathedral is a major Gothic building."
+      }
+    },
+    "observationJa": "ケルン大聖堂",
+    "observationEn": "Cologne Cathedral",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-de-h",
+    "country": "de",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_facade_of_Cologne_cathedral.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/de-1.jpg",
+      "sha256": "c87885270d8cd349896fda6d4db5fad81722a61b30a3f1f30a5b799c65ba6264"
+    },
+    "prompt": "ゴシック建築の高い天井や大きな窓を可能にした工夫は？",
+    "choices": [
+      "鉄筋コンクリートのみ",
+      "尖頭アーチや飛び梁",
+      "竹の柱だけ",
+      "空気で膨らませた壁"
+    ],
+    "correctIndex": 1,
+    "explanation": "尖頭アーチや飛び梁などが構造を支えます。",
+    "translations": {
+      "en": {
+        "prompt": "What innovations enabled tall ceilings and large windows in Gothic buildings?",
+        "choices": [
+          "Reinforced concrete alone",
+          "Pointed arches and flying buttresses",
+          "Bamboo pillars alone",
+          "Inflatable walls"
+        ],
+        "explanation": "Pointed arches and flying buttresses helped support the structure."
+      }
+    },
+    "observationJa": "ケルン大聖堂",
+    "observationEn": "Cologne Cathedral",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-tr-m",
+    "country": "tr",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cappadocia_in_Turkey.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tr-1.jpg",
+      "sha256": "23fb3aea820fa3c3c919b97731e5df061ec173d4ade446c3dee5492205382c8a"
+    },
+    "prompt": "カッパドキアの奇岩には何が関係する？",
+    "choices": [
+      "サンゴ礁の成長",
+      "氷山の漂着",
+      "火山活動と侵食",
+      "海水の凍結"
+    ],
+    "correctIndex": 2,
+    "explanation": "火山性の地層が侵食されて独特の地形ができました。",
+    "translations": {
+      "en": {
+        "prompt": "What shaped Cappadocia's unusual rocks?",
+        "choices": [
+          "Coral growth",
+          "Drifting icebergs",
+          "Volcanism and erosion",
+          "Freezing seawater"
+        ],
+        "explanation": "Erosion of volcanic deposits shaped the landforms."
+      }
+    },
+    "observationJa": "ギョレメ国立公園とカッパドキア",
+    "observationEn": "Göreme National Park and Cappadocia",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-tr-h",
+    "country": "tr",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cappadocia_in_Turkey.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tr-1.jpg",
+      "sha256": "23fb3aea820fa3c3c919b97731e5df061ec173d4ade446c3dee5492205382c8a"
+    },
+    "prompt": "岩を掘って住居や教会を造れた理由は？",
+    "choices": [
+      "岩がすべて鉄",
+      "年中凍結",
+      "永久に海中",
+      "比較的加工しやすい火山性岩石"
+    ],
+    "correctIndex": 3,
+    "explanation": "比較的軟らかい凝灰岩などが岩窟建築を可能にしました。",
+    "translations": {
+      "en": {
+        "prompt": "Why could people carve homes and churches into rock here?",
+        "choices": [
+          "All rocks were iron",
+          "Year-round freezing",
+          "Permanent underwater conditions",
+          "Relatively workable volcanic rock"
+        ],
+        "explanation": "Relatively soft volcanic tuff enabled rock-cut architecture."
+      }
+    },
+    "observationJa": "ギョレメ国立公園とカッパドキア",
+    "observationEn": "Göreme National Park and Cappadocia",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-sa-m",
+    "country": "sa",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qasr_al-Farid,_Hegra_(Madain_Salih),_1st_cent._CE,_Saudi_Arabia_(8).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sa-1.jpg",
+      "sha256": "d8b7e4ac517d053ba7421cbd8c3464eea2a36853a668e7b449a2626512543108"
+    },
+    "prompt": "ヘグラの岩を掘って造った主な建造物は？",
+    "choices": [
+      "墓",
+      "現代の駅",
+      "発電所",
+      "競技場"
+    ],
+    "correctIndex": 0,
+    "explanation": "ヘグラは岩を切り出した墓で知られます。",
+    "translations": {
+      "en": {
+        "prompt": "What are the main rock-cut structures at Hegra?",
+        "choices": [
+          "Tombs",
+          "Modern stations",
+          "Power stations",
+          "Stadiums"
+        ],
+        "explanation": "Hegra is known for rock-cut tombs."
+      }
+    },
+    "observationJa": "サウジアラビアの景観（Qasr al-Farid, Hegra (Madain Salih), 1st cent. CE, Saudi Arabia (8)）",
+    "observationEn": "Qasr al-Farid, Hegra (Madain Salih), 1st cent. CE, Saudi Arabia (8)",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-sa-h",
+    "country": "sa",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qasr_al-Farid,_Hegra_(Madain_Salih),_1st_cent._CE,_Saudi_Arabia_(8).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sa-1.jpg",
+      "sha256": "d8b7e4ac517d053ba7421cbd8c3464eea2a36853a668e7b449a2626512543108"
+    },
+    "prompt": "ヘグラはどの古代王国の交易活動を伝える？",
+    "choices": [
+      "マヤ王国",
+      "ナバテア王国",
+      "朝鮮王朝",
+      "インカ帝国"
+    ],
+    "correctIndex": 1,
+    "explanation": "ナバテア人はアラビア半島などの交易路で活動しました。",
+    "translations": {
+      "en": {
+        "prompt": "Which ancient kingdom's trade is reflected at Hegra?",
+        "choices": [
+          "Maya kingdoms",
+          "Nabataean Kingdom",
+          "Joseon dynasty",
+          "Inca Empire"
+        ],
+        "explanation": "The Nabataeans traded along routes in Arabia and beyond."
+      }
+    },
+    "observationJa": "サウジアラビアの景観（Qasr al-Farid, Hegra (Madain Salih), 1st cent. CE, Saudi Arabia (8)）",
+    "observationEn": "Qasr al-Farid, Hegra (Madain Salih), 1st cent. CE, Saudi Arabia (8)",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-nl-m",
+    "country": "nl",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Singel_--_2015_--_7171.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nl-1.jpg",
+      "sha256": "03a7d51ef1a7410e5347dc60daaefcacb67ee353acbfb08e7cab0fe27f08b741"
+    },
+    "prompt": "アムステルダムのこの都市景観の特徴は？",
+    "choices": [
+      "氷河",
+      "砂丘",
+      "運河",
+      "活火山"
+    ],
+    "correctIndex": 2,
+    "explanation": "アムステルダムには運河が発達しています。",
+    "translations": {
+      "en": {
+        "prompt": "Which feature characterizes this Amsterdam cityscape?",
+        "choices": [
+          "Glaciers",
+          "Sand dunes",
+          "Canals",
+          "Active volcanoes"
+        ],
+        "explanation": "Amsterdam has an extensive canal network."
+      }
+    },
+    "observationJa": "オランダの景観（Amsterdam (NL), Singel -- 2015 -- 7171）",
+    "observationEn": "Amsterdam (NL), Singel -- 2015 -- 7171",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-nl-h",
+    "country": "nl",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Singel_--_2015_--_7171.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nl-1.jpg",
+      "sha256": "03a7d51ef1a7410e5347dc60daaefcacb67ee353acbfb08e7cab0fe27f08b741"
+    },
+    "prompt": "運河網の発達と近世の都市経済の関係は？",
+    "choices": [
+      "遊牧だけによる発展",
+      "航空貨物",
+      "氷河採掘",
+      "水運による輸送と商業"
+    ],
+    "correctIndex": 3,
+    "explanation": "運河は商品の輸送や商業活動と結びついていました。",
+    "translations": {
+      "en": {
+        "prompt": "How did canals relate to the early modern urban economy?",
+        "choices": [
+          "Growth solely through nomadism",
+          "Air cargo",
+          "Glacier mining",
+          "Waterborne transport and trade"
+        ],
+        "explanation": "Canals were linked to transport and trade."
+      }
+    },
+    "observationJa": "オランダの景観（Amsterdam (NL), Singel -- 2015 -- 7171）",
+    "observationEn": "Amsterdam (NL), Singel -- 2015 -- 7171",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-np-m",
+    "country": "np",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-2.jpg",
+      "sha256": "6b0050924b70e9bec0db39c7a8ce4f18839378e33e7519398b1e371f7ad98c88"
+    },
+    "prompt": "ナムチェ・バザールの周囲に広がる山脈は？",
+    "choices": [
+      "ヒマラヤ",
+      "アンデス",
+      "アルプス",
+      "アパラチア"
+    ],
+    "correctIndex": 0,
+    "explanation": "ナムチェ・バザールはヒマラヤ地域にあります。",
+    "translations": {
+      "en": {
+        "prompt": "Which mountain range surrounds Namche Bazaar?",
+        "choices": [
+          "Himalayas",
+          "Andes",
+          "Alps",
+          "Appalachians"
+        ],
+        "explanation": "Namche Bazaar is in the Himalayas."
+      }
+    },
+    "observationJa": "ネパール・ナムチェバザールの町と山々",
+    "observationEn": "Namche Bazaar facing Kongde Ri towards west",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-np-h",
+    "country": "np",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-2.jpg",
+      "sha256": "6b0050924b70e9bec0db39c7a8ce4f18839378e33e7519398b1e371f7ad98c88"
+    },
+    "prompt": "ヒマラヤの隆起に関係するプレート運動は？",
+    "choices": [
+      "大西洋中央海嶺の拡大だけ",
+      "インドとユーラシアのプレートの衝突",
+      "南極プレートの停止",
+      "サンゴ礁の成長"
+    ],
+    "correctIndex": 1,
+    "explanation": "大陸プレート同士の衝突でヒマラヤが隆起しました。",
+    "translations": {
+      "en": {
+        "prompt": "Which plate motion raised the Himalayas?",
+        "choices": [
+          "Mid-Atlantic spreading alone",
+          "Collision of Indian and Eurasian plates",
+          "Cessation of Antarctic plate motion",
+          "Coral growth"
+        ],
+        "explanation": "Continental collision raised the Himalayas."
+      }
+    },
+    "observationJa": "ネパール・ナムチェバザールの町と山々",
+    "observationEn": "Namche Bazaar facing Kongde Ri towards west",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-ke-m",
+    "country": "ke",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ke-2.jpg",
+      "sha256": "78409ac8264a4087a362bc9f6ace480b1c69558db38b87446575689863b527e6"
+    },
+    "prompt": "ラム旧市街はどの海に面する沿岸にある？",
+    "choices": [
+      "北海",
+      "地中海",
+      "インド洋",
+      "カリブ海"
+    ],
+    "correctIndex": 2,
+    "explanation": "ラムはケニアのインド洋沿岸にあります。",
+    "translations": {
+      "en": {
+        "prompt": "Which ocean borders the coast where Lamu lies?",
+        "choices": [
+          "North Sea",
+          "Mediterranean",
+          "Indian Ocean",
+          "Caribbean"
+        ],
+        "explanation": "Lamu is on Kenya's Indian Ocean coast."
+      }
+    },
+    "observationJa": "ラム旧市街",
+    "observationEn": "Lamu Old Town",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-ke-h",
+    "country": "ke",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ke-2.jpg",
+      "sha256": "78409ac8264a4087a362bc9f6ace480b1c69558db38b87446575689863b527e6"
+    },
+    "prompt": "ラムのスワヒリ文化の発展に関係したものは？",
+    "choices": [
+      "北極の捕鯨だけ",
+      "南極基地の建設",
+      "大西洋横断鉄道",
+      "インド洋を通じたアフリカとアジアの交易"
+    ],
+    "correctIndex": 3,
+    "explanation": "インド洋交易はアフリカ沿岸とアラブ・アジア地域を結びました。",
+    "translations": {
+      "en": {
+        "prompt": "What influenced Lamu's Swahili culture?",
+        "choices": [
+          "Arctic whaling alone",
+          "Antarctic bases",
+          "Transatlantic railway",
+          "Indian Ocean trade linking Africa and Asia"
+        ],
+        "explanation": "Indian Ocean trade linked Africa with Arabia and Asia."
+      }
+    },
+    "observationJa": "ラム旧市街",
+    "observationEn": "Lamu Old Town",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-gm-m",
+    "country": "gm",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JamesIsland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gm-1.jpg",
+      "sha256": "30c3d9a5d56362dbb6964a0de38432f1205aae00acf03f6d1cd2fab226fa9536"
+    },
+    "prompt": "クンタ・キンテ島はどの川にある？",
+    "choices": [
+      "ガンビア川",
+      "ナイル川",
+      "アマゾン川",
+      "ライン川"
+    ],
+    "correctIndex": 0,
+    "explanation": "島はガンビア川にあります。",
+    "translations": {
+      "en": {
+        "prompt": "In which river is Kunta Kinteh Island?",
+        "choices": [
+          "Gambia",
+          "Nile",
+          "Amazon",
+          "Rhine"
+        ],
+        "explanation": "The island lies in the Gambia River."
+      }
+    },
+    "observationJa": "クンタ・キンテ島",
+    "observationEn": "Kunta Kinteh Island",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/761/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-gm-h",
+    "country": "gm",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JamesIsland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gm-1.jpg",
+      "sha256": "30c3d9a5d56362dbb6964a0de38432f1205aae00acf03f6d1cd2fab226fa9536"
+    },
+    "prompt": "この島が伝える主要な歴史的テーマは？",
+    "choices": [
+      "産業革命の蒸気機関",
+      "大西洋奴隷貿易とその廃止",
+      "冷戦の宇宙開発",
+      "古代オリンピック"
+    ],
+    "correctIndex": 1,
+    "explanation": "関連遺跡は奴隷貿易と廃止の歴史を伝えます。",
+    "translations": {
+      "en": {
+        "prompt": "What historical theme does this island document?",
+        "choices": [
+          "Industrial steam engines",
+          "The transatlantic slave trade and its abolition",
+          "Cold War space exploration",
+          "Ancient Olympics"
+        ],
+        "explanation": "The island documents the slave trade and abolition."
+      }
+    },
+    "observationJa": "クンタ・キンテ島",
+    "observationEn": "Kunta Kinteh Island",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/761/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-vu-m",
+    "country": "vu",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Yasur_2013-09-09_(9726114421).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vu-2.jpg",
+      "sha256": "ff5cb63bed1c2456b6554802443835d4fa716078895415b5881aa06343cd7e71"
+    },
+    "prompt": "ヤスール山はどんな自然現象で知られる？",
+    "choices": [
+      "流氷",
+      "砂嵐だけ",
+      "火山活動",
+      "永久凍土"
+    ],
+    "correctIndex": 2,
+    "explanation": "ヤスール山は活動的な火山です。",
+    "translations": {
+      "en": {
+        "prompt": "What natural phenomenon is Mount Yasur known for?",
+        "choices": [
+          "Drifting sea ice",
+          "Sandstorms alone",
+          "Volcanic activity",
+          "Permafrost"
+        ],
+        "explanation": "Mount Yasur is an active volcano."
+      }
+    },
+    "observationJa": "ヤスール山",
+    "observationEn": "Mount Yasur",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-vu-h",
+    "country": "vu",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Yasur_2013-09-09_(9726114421).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vu-2.jpg",
+      "sha256": "ff5cb63bed1c2456b6554802443835d4fa716078895415b5881aa06343cd7e71"
+    },
+    "prompt": "火山観光の安全性を高めるために必要な情報は？",
+    "choices": [
+      "観光客の服の色",
+      "ホテルの部屋数のみ",
+      "国旗の模様",
+      "火山監視情報と立入規制"
+    ],
+    "correctIndex": 3,
+    "explanation": "活動状況と立入規制に従うことが重要です。",
+    "translations": {
+      "en": {
+        "prompt": "What information helps improve safety in volcanic tourism?",
+        "choices": [
+          "Clothing colors",
+          "Hotel room counts alone",
+          "Flag patterns",
+          "Volcano monitoring and access restrictions"
+        ],
+        "explanation": "Volcano monitoring and access restrictions guide safe decisions."
+      }
+    },
+    "observationJa": "ヤスール山",
+    "observationEn": "Mount Yasur",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-rs-m",
+    "country": "rs",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Studenica_monastery_(Manastir_Studenica)_-_by_Pudelek.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/rs-1.jpg",
+      "sha256": "6c406e765472ea7aa16911c1287476212ab243a757a95c6abf9eb6ca8a4dec95"
+    },
+    "prompt": "ストゥデニツァはどのような施設？",
+    "choices": [
+      "修道院",
+      "港の倉庫",
+      "空港",
+      "市場"
+    ],
+    "correctIndex": 0,
+    "explanation": "セルビアの歴史的修道院です。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of complex is Studenica?",
+        "choices": [
+          "Monastery",
+          "Port warehouse",
+          "Airport",
+          "Market"
+        ],
+        "explanation": "It is a historic Serbian monastery."
+      }
+    },
+    "observationJa": "セルビアの景観（Studenica monastery (Manastir Studenica) - by Pudelek）",
+    "observationEn": "Studenica monastery (Manastir Studenica) - by Pudelek",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-rs-h",
+    "country": "rs",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Studenica_monastery_(Manastir_Studenica)_-_by_Pudelek.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/rs-1.jpg",
+      "sha256": "6c406e765472ea7aa16911c1287476212ab243a757a95c6abf9eb6ca8a4dec95"
+    },
+    "prompt": "修道院の歴史はどの宗教文化に結びつく？",
+    "choices": [
+      "上座部仏教",
+      "セルビア正教",
+      "神道",
+      "古代マヤ宗教"
+    ],
+    "correctIndex": 1,
+    "explanation": "修道院はセルビア正教の文化を伝えます。",
+    "translations": {
+      "en": {
+        "prompt": "Which religious tradition is central to the monastery?",
+        "choices": [
+          "Theravada Buddhism",
+          "Serbian Orthodox Christianity",
+          "Shinto",
+          "Ancient Maya religion"
+        ],
+        "explanation": "The monastery reflects Serbian Orthodox culture."
+      }
+    },
+    "observationJa": "セルビアの景観（Studenica monastery (Manastir Studenica) - by Pudelek）",
+    "observationEn": "Studenica monastery (Manastir Studenica) - by Pudelek",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-pa-m",
+    "country": "pa",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Panama_Canal.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pa-1.jpg",
+      "sha256": "9d3b04a6eef2dbaccd3908f8ec9dbd29ed3c29ce62fc653b2aa91eb2fec37df0"
+    },
+    "prompt": "パナマ運河が結ぶ二つの大洋は？",
+    "choices": [
+      "インド洋と北極海",
+      "南極海と北極海",
+      "大西洋と太平洋",
+      "インド洋と大西洋"
+    ],
+    "correctIndex": 2,
+    "explanation": "運河は大西洋側と太平洋側を結びます。",
+    "translations": {
+      "en": {
+        "prompt": "Which oceans does the Panama Canal connect?",
+        "choices": [
+          "Indian and Arctic",
+          "Southern and Arctic",
+          "Atlantic and Pacific",
+          "Indian and Atlantic"
+        ],
+        "explanation": "The canal links the Atlantic and Pacific sides."
+      }
+    },
+    "observationJa": "パナマ運河",
+    "observationEn": "Panama Canal",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-pa-h",
+    "country": "pa",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Panama_Canal.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pa-1.jpg",
+      "sha256": "9d3b04a6eef2dbaccd3908f8ec9dbd29ed3c29ce62fc653b2aa91eb2fec37df0"
+    },
+    "prompt": "運河の閘門が船を移動させる仕組みは？",
+    "choices": [
+      "船を分解して運ぶ",
+      "海水を凍らせる",
+      "船を空輸する",
+      "水位を変えて船を上げ下げする"
+    ],
+    "correctIndex": 3,
+    "explanation": "閘門は水位の調節によって船を異なる高さへ移動させます。",
+    "translations": {
+      "en": {
+        "prompt": "How do canal locks move ships between elevations?",
+        "choices": [
+          "Dismantle ships",
+          "Freeze seawater",
+          "Airlift ships",
+          "Adjust water levels to raise or lower ships"
+        ],
+        "explanation": "Locks adjust water levels to move ships between elevations."
+      }
+    },
+    "observationJa": "パナマ運河",
+    "observationEn": "Panama Canal",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-ph-m",
+    "country": "ph",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PUERTO_PRINCESA_UNDERGROUND_RIVER.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ph-2.jpg",
+      "sha256": "b79e84066ca8b41f3aa06ec67ed4483eb60263d64cc74831b53aa93b40ab93bd"
+    },
+    "prompt": "プエルト・プリンセサ国立公園で知られる自然地形は？",
+    "choices": [
+      "洞窟を流れる地下河川",
+      "大規模な砂丘",
+      "氷河湖",
+      "溶岩湖"
+    ],
+    "correctIndex": 0,
+    "explanation": "石灰岩の洞窟を流れる地下河川で知られます。",
+    "translations": {
+      "en": {
+        "prompt": "What natural feature is this national park known for?",
+        "choices": [
+          "Underground river through caves",
+          "Large dunes",
+          "Glacial lake",
+          "Lava lake"
+        ],
+        "explanation": "It is known for an underground river in limestone caves."
+      }
+    },
+    "observationJa": "プエルト・プリンセサ地下河川国立公園",
+    "observationEn": "Puerto-Princesa Subterranean River National Park",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-ph-h",
+    "country": "ph",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PUERTO_PRINCESA_UNDERGROUND_RIVER.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ph-2.jpg",
+      "sha256": "b79e84066ca8b41f3aa06ec67ed4483eb60263d64cc74831b53aa93b40ab93bd"
+    },
+    "prompt": "地下河川の洞窟形成に重要な作用は？",
+    "choices": [
+      "玄武岩の噴出だけ",
+      "水による石灰岩の溶食",
+      "砂の風による堆積だけ",
+      "海氷の形成"
+    ],
+    "correctIndex": 1,
+    "explanation": "石灰岩が水で溶かされるカルスト作用が関係します。",
+    "translations": {
+      "en": {
+        "prompt": "What process helps form underground river caves?",
+        "choices": [
+          "Basalt eruption alone",
+          "Dissolution of limestone by water",
+          "Wind deposition alone",
+          "Sea-ice formation"
+        ],
+        "explanation": "Karst dissolution contributes to cave formation."
+      }
+    },
+    "observationJa": "プエルト・プリンセサ地下河川国立公園",
+    "observationEn": "Puerto-Princesa Subterranean River National Park",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-tm-m",
+    "country": "tm",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merv_(3891847139).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tm-1.jpg",
+      "sha256": "a9d43368a3f6c21ea99ae875a38124a2031b4148da4adcf0afe152ed899fa9e2"
+    },
+    "prompt": "古代都市メルブが位置する地域は？",
+    "choices": [
+      "北欧",
+      "南米",
+      "中央アジア",
+      "東アフリカ"
+    ],
+    "correctIndex": 2,
+    "explanation": "メルブはトルクメニスタンの歴史都市です。",
+    "translations": {
+      "en": {
+        "prompt": "In which region is ancient Merv located?",
+        "choices": [
+          "Northern Europe",
+          "South America",
+          "Central Asia",
+          "East Africa"
+        ],
+        "explanation": "Merv is a historic city in Turkmenistan."
+      }
+    },
+    "observationJa": "古代都市メルブ",
+    "observationEn": "Ancient Merv",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v9-tm-h",
+    "country": "tm",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merv_(3891847139).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tm-1.jpg",
+      "sha256": "a9d43368a3f6c21ea99ae875a38124a2031b4148da4adcf0afe152ed899fa9e2"
+    },
+    "prompt": "メルブが歴史的に繁栄した重要な理由は？",
+    "choices": [
+      "北極圏の漁業",
+      "大西洋の港湾",
+      "南米の銀鉱山",
+      "シルクロードの交易とオアシス"
+    ],
+    "correctIndex": 3,
+    "explanation": "中央アジアのオアシス都市は長距離交易を支えました。",
+    "translations": {
+      "en": {
+        "prompt": "What contributed to Merv's historical prosperity?",
+        "choices": [
+          "Arctic fishing",
+          "Atlantic seaport",
+          "South American silver mines",
+          "Silk Road trade and oasis location"
+        ],
+        "explanation": "Central Asian oasis cities supported long-distance trade."
+      }
+    },
+    "observationJa": "古代都市メルブ",
+    "observationEn": "Ancient Merv",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
   }
 ]
