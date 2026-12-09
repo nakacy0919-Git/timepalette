@@ -31208,5 +31208,973 @@
       "instant": "2026-07-15T03:00:00.000Z",
       "format": "date-time"
     }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-sy-a",
+    "country": "sy",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Damascus,_Syria,_Street_in_the_Old_City_of_Damascus.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sy-1.jpg",
+      "sha256": "47f6919c229996372f7ca556d79203aea4d6b67ef3c38d234d1f2585203ae7da"
+    },
+    "prompt": "ダマスカス旧市街の古い街路を、住民の生活を守りながら保存する計画では、最初に何を調べるべきか？",
+    "choices": [
+      "住民の移動や商売の必要性",
+      "観光客の国籍の順位",
+      "近隣国の国旗の色",
+      "遠く離れた都市の人口だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "文化財の保存は、住民の日常生活と両立させる必要がある。",
+    "translations": {
+      "en": {
+        "prompt": "When planning to preserve old streets in Damascus while protecting daily life, what should be studied first?",
+        "choices": [
+          "Residents' mobility and business needs",
+          "Tourists' nationalities ranked",
+          "Colors of neighboring flags",
+          "Only a distant city's population"
+        ],
+        "explanation": "Preservation should take residents' daily needs into account."
+      }
+    },
+    "observationJa": "シリアの景観（Damascus, Syria, Street in the Old City of Damascus）",
+    "observationEn": "Damascus, Syria, Street in the Old City of Damascus",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Damascus,_Syria,_Street_in_the_Old_City_of_Damascus.jpg",
+    "photoReview": {
+      "location": "Damascus, Syria, Street in the Old City of Damascus",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ps-a",
+    "country": "ps",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity,_Bethlehem,_Palestine.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ps-1.jpg",
+      "sha256": "46a0a4a1cbd06d44a8f7818af1c2f610e983e1dd2edc249cead9d789affd8c73"
+    },
+    "prompt": "ベツレヘムの きょうかいを けんがくします。おいのりを している ひとが いたら どうする？",
+    "choices": [
+      "おおきな こえで はなす",
+      "しずかに まつ",
+      "かってに さわる",
+      "まえを はしる"
+    ],
+    "correctIndex": 1,
+    "explanation": "おいのりを している ひとの じかんを たいせつに します。",
+    "translations": {
+      "en": {
+        "prompt": "You visit a church in Bethlehem. What should you do if someone is praying?",
+        "choices": [
+          "Speak loudly",
+          "Wait quietly",
+          "Touch things without asking",
+          "Run past them"
+        ],
+        "explanation": "Respect other people's time for prayer."
+      }
+    },
+    "observationJa": "ベツレヘムの降誕教会",
+    "observationEn": "Church of the Nativity, Bethlehem",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity,_Bethlehem,_Palestine.jpg",
+    "photoReview": {
+      "location": "Church of the Nativity, Bethlehem",
+      "author": "Lewis Larsson, American Colony",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-eh-a",
+    "country": "eh",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dakhla,_Western_Sahara.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/eh-1.jpg",
+      "sha256": "1c728bb35ef3a5c6cdfc621a31fa826e9431ab70eebf63afa516d88ffde5f40d"
+    },
+    "prompt": "ダフラの景観写真を見て、地域全体の水不足の程度を調べるには、どの追加資料が最も有用か？",
+    "choices": [
+      "観光写真の枚数",
+      "建物の外壁の色",
+      "降水量と水利用の長期統計",
+      "海岸の写真の解像度"
+    ],
+    "correctIndex": 2,
+    "explanation": "水不足の評価には、水の供給と需要の両方を示す時系列資料が必要である。",
+    "translations": {
+      "en": {
+        "prompt": "Which additional evidence is most useful for assessing water scarcity around Dakhla?",
+        "choices": [
+          "Number of tourist photographs",
+          "Colors of building walls",
+          "Long-term rainfall and water-use data",
+          "Resolution of coastal photos"
+        ],
+        "explanation": "Water scarcity depends on both water availability and demand over time."
+      }
+    },
+    "observationJa": "ダフラ半島とラグーン",
+    "observationEn": "Dakhla Peninsula and Lagoon",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Dakhla,_Western_Sahara.jpg",
+    "photoReview": {
+      "location": "Dakhla Peninsula and Lagoon",
+      "author": "YoTuT from United States",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-bs-a",
+    "country": "bs",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spiaggia_Exuma.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bs.jpg",
+      "sha256": "dc6b192c1a2ce520f78e8544500e62f66ac595337cf7db923f4c5cbc3634c36a"
+    },
+    "prompt": "バハマの うみで あそぶ とき、うみを まもる ために どうする？",
+    "choices": [
+      "ごみを すなに うめる",
+      "ごみを うみに ながす",
+      "ごみを いわの かげに おく",
+      "ごみを もちかえる"
+    ],
+    "correctIndex": 3,
+    "explanation": "ごみを もちかえると、うみに すむ いきものを まもる ことに つながります。",
+    "translations": {
+      "en": {
+        "prompt": "How can you help protect the sea when visiting a beach in the Bahamas?",
+        "choices": [
+          "Bury litter in the sand",
+          "Wash litter into the sea",
+          "Hide litter behind rocks",
+          "Take litter away with you"
+        ],
+        "explanation": "Taking litter away helps protect marine life."
+      }
+    },
+    "observationJa": "エグズーマ諸島",
+    "observationEn": "Exuma Islands",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Spiaggia_Exuma.JPG",
+    "photoReview": {
+      "location": "Exuma Islands",
+      "author": "Cappo80",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-km-a",
+    "country": "km",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Karthala_(11000398163).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/km-1.jpg",
+      "sha256": "811858aff36fcee65ab86e3327da07391b2adcf57c89d9168552b6912fe1ef7e"
+    },
+    "prompt": "コモロのカルタラ山と日本の火山について、防災学習で共通して確認すべき情報は？",
+    "choices": [
+      "火山の標高の順位",
+      "噴火時の避難経路と警報",
+      "国旗の配色",
+      "観光土産の価格"
+    ],
+    "correctIndex": 1,
+    "explanation": "火山のある地域では、警報の意味と安全な避難経路を理解することが重要である。",
+    "translations": {
+      "en": {
+        "prompt": "What information is useful for volcano preparedness at Karthala in Comoros and at volcanoes in Japan?",
+        "choices": [
+          "A ranking of mountain heights",
+          "Eruption alerts and evacuation routes",
+          "National flag colors",
+          "Souvenir prices"
+        ],
+        "explanation": "Understanding warnings and evacuation routes is important in volcanic areas."
+      }
+    },
+    "observationJa": "カルタラ山",
+    "observationEn": "Mount Karthala",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Karthala_(11000398163).jpg",
+    "photoReview": {
+      "location": "Mount Karthala",
+      "author": "David Stanley from Nanaimo, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ly-a",
+    "country": "ly",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leptis_Magna,_Libya.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ly-1.jpg",
+      "sha256": "9b8b308e580b5de94ecfcbfb1ea1af08f2c715fdfb7e5aaccf42b34a1929f324"
+    },
+    "prompt": "レプティス・マグナのような石造遺跡で、石の表面に直接名前を書かない理由は？",
+    "choices": [
+      "遺跡の温度が上がるから",
+      "文字の発音が変わるから",
+      "歴史資料の表面を損なうから",
+      "遺跡の方角が変わるから"
+    ],
+    "correctIndex": 2,
+    "explanation": "石の表面も歴史資料の一部であり、落書きは保存を妨げる。",
+    "translations": {
+      "en": {
+        "prompt": "Why should visitors not write their names directly on stones at ruins such as Leptis Magna?",
+        "choices": [
+          "It raises the temperature of the site",
+          "It changes the pronunciation of words",
+          "It damages historical surfaces",
+          "It changes the direction of the ruins"
+        ],
+        "explanation": "Stone surfaces are historical evidence; graffiti can damage them."
+      }
+    },
+    "observationJa": "レプティス・マグナ",
+    "observationEn": "Leptis Magna",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Leptis_Magna,_Libya.jpg",
+    "photoReview": {
+      "location": "Leptis Magna",
+      "author": "AbdAlrhman Abdulrasol",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-mh-a",
+    "country": "mh",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bikini_Atoll_Nuclear_Test_Site-115017.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mh-1.jpg",
+      "sha256": "66e89c93a119f6b57fc581578d45a8563f45b738be7f2a4441ab4fabcddb35ff"
+    },
+    "prompt": "ビキニ環礁の歴史について、当時の住民の経験を研究するため、政府の記録に加えて重視すべき資料は？",
+    "choices": [
+      "現代の航空券価格",
+      "環礁のロゴデザイン",
+      "近隣のホテル広告",
+      "住民の証言や聞き取り記録"
+    ],
+    "correctIndex": 3,
+    "explanation": "公的記録と住民の証言を比較すると、政策の影響を異なる視点から検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "To study residents' experiences in Bikini Atoll's history, what should supplement government records?",
+        "choices": [
+          "Today's airfares",
+          "An atoll logo design",
+          "Hotel advertisements nearby",
+          "Residents' testimony and oral histories"
+        ],
+        "explanation": "Comparing official records with personal accounts helps reveal different perspectives."
+      }
+    },
+    "observationJa": "マーシャル諸島の景観（Bikini Atoll Nuclear Test Site-115017）",
+    "observationEn": "Bikini Atoll Nuclear Test Site-115017",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bikini_Atoll_Nuclear_Test_Site-115017.jpg",
+    "photoReview": {
+      "location": "Bikini Atoll Nuclear Test Site-115017",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-so-a",
+    "country": "so",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Somaliland,_Las_Geel_Caves_(29558477986).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/so-1.jpg",
+      "sha256": "5b12bafa155b5e9ebfcdf99b4ee6fb2bed5d862aa6b96b020d9be21b57f1d734"
+    },
+    "prompt": "ラース・ゲールの岩絵を記録する研究で、後の研究者が色の変化を比較できるようにするには？",
+    "choices": [
+      "同じ照明条件と色見本で撮影する",
+      "毎回異なる色フィルターを使う",
+      "絵の表面に新しい色を塗る",
+      "撮影日を記録しない"
+    ],
+    "correctIndex": 0,
+    "explanation": "撮影条件をそろえ、色見本を使うと、異なる時期の写真を比較しやすい。",
+    "translations": {
+      "en": {
+        "prompt": "How should researchers photograph Las Geel rock art so later researchers can compare color changes?",
+        "choices": [
+          "Use consistent lighting and a color reference",
+          "Use a different color filter each time",
+          "Paint new colors on the art",
+          "Do not record the date"
+        ],
+        "explanation": "Consistent conditions and a color reference improve comparison over time."
+      }
+    },
+    "observationJa": "ソマリアの景観（Somaliland, Las Geel Caves (29558477986)）",
+    "observationEn": "Somaliland, Las Geel Caves (29558477986)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Somaliland,_Las_Geel_Caves_(29558477986).jpg",
+    "photoReview": {
+      "location": "Somaliland, Las Geel Caves (29558477986)",
+      "author": "Clay Gilliland from Chandler, U.S.A.",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-va-a",
+    "country": "va",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Peter%27s_Basilica_in_Vatican_City.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/va-1.jpg",
+      "sha256": "570f601404fc28acaef8b573ec0119f5cef4c1120168d7e35e3a8fb9e154a6c4"
+    },
+    "prompt": "バチカンの たてものを えいごで しょうかいします。『きょうかい』を あらわす ことばは？",
+    "choices": [
+      "bridge",
+      "church",
+      "station",
+      "school"
+    ],
+    "correctIndex": 1,
+    "explanation": "church は きょうかいを あらわす えいごです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes a place of Christian worship like this building in Vatican City?",
+        "choices": [
+          "Bridge",
+          "Church",
+          "Station",
+          "School"
+        ],
+        "explanation": "A church is a place of Christian worship."
+      }
+    },
+    "observationJa": "サン・ピエトロ大聖堂",
+    "observationEn": "St. Peter's Basilica",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:St._Peter%27s_Basilica_in_Vatican_City.jpg",
+    "photoReview": {
+      "location": "St. Peter's Basilica",
+      "author": "Didier Moïse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-vc-a",
+    "country": "vc",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tobago_Cays.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vc-1.jpg",
+      "sha256": "7362ae33e7bc1c294811899e05a63a03ae77cdd8ca9e805da70e38f347eebe7b"
+    },
+    "prompt": "トバゴ・ケイズの海でシュノーケリングをするとき、サンゴを傷めない行動は？",
+    "choices": [
+      "サンゴを踏んで休む",
+      "サンゴを持ち帰る",
+      "サンゴに触れずに泳ぐ",
+      "サンゴを足場にする"
+    ],
+    "correctIndex": 2,
+    "explanation": "サンゴは生き物であり、接触や踏みつけによって損傷することがある。",
+    "translations": {
+      "en": {
+        "prompt": "Which snorkeling behavior helps protect corals in the Tobago Cays?",
+        "choices": [
+          "Stand on corals to rest",
+          "Take corals home",
+          "Swim without touching corals",
+          "Use corals as footholds"
+        ],
+        "explanation": "Corals are living organisms and can be damaged by contact."
+      }
+    },
+    "observationJa": "トバゴ・ケイズ海洋公園",
+    "observationEn": "Tobago Cays Marine Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tobago_Cays.jpg",
+    "photoReview": {
+      "location": "Tobago Cays Marine Park",
+      "author": "Kevin Gabbert - User: (WT-shared) Kevin James at  wts wikivoyage",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-mg-a",
+    "country": "mg",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mg-1.jpg",
+      "sha256": "9428d47a73faed9d0cfcd04cdd59cc61dc8dd08953995c7d4c446d50520786a3"
+    },
+    "prompt": "マダガスカルの とがった いわの けしきと、にほんの しぜんの しゃしんを くらべます。はじめに なにを くらべる？",
+    "choices": [
+      "いわの かたち",
+      "カメラの ねだん",
+      "しゃしんの もちぬしの なまえ",
+      "りょこうの チケットの ねだん"
+    ],
+    "correctIndex": 0,
+    "explanation": "いわの かたちを くらべると、しぜんの けしきの ちがいに きづけます。",
+    "translations": {
+      "en": {
+        "prompt": "You compare Madagascar's sharp rock formations with a nature photo from Japan. What should you compare first?",
+        "choices": [
+          "Shapes of the rocks",
+          "Price of the camera",
+          "Name of the photo owner",
+          "Price of travel tickets"
+        ],
+        "explanation": "Comparing rock shapes helps us notice differences in landscapes."
+      }
+    },
+    "observationJa": "ツィンギ・デ・ベマラ厳正自然保護区",
+    "observationEn": "Tsingy de Bemaraha Strict Nature Reserve",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha.jpg",
+    "photoReview": {
+      "location": "Tsingy de Bemaraha Strict Nature Reserve",
+      "author": "My father (who approves of its use)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-sc-a",
+    "country": "sc",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_Mai_Nature_Reserve-109518.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sc-1.jpg",
+      "sha256": "6db4c4bf21c89ad1ef7acb2582ac88e656d6cb5f9f2d0e0c24979f4e50ba03a2"
+    },
+    "prompt": "ヴァレ・ド・メのような自然保護区で観光客の増加が植物に与える影響を調べる方法は？",
+    "choices": [
+      "来訪者の服装だけを記録",
+      "歩道周辺と離れた地点の植生を継続比較",
+      "一日の天気だけを記録",
+      "国の面積だけを比較"
+    ],
+    "correctIndex": 1,
+    "explanation": "観光利用の程度が異なる地点で長期観測すると、植生の変化を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers assess tourism's effect on vegetation in a reserve such as Vallée de Mai?",
+        "choices": [
+          "Record only visitors' clothing",
+          "Monitor vegetation near and away from trails over time",
+          "Record just one day's weather",
+          "Compare only national land areas"
+        ],
+        "explanation": "Monitoring sites with different exposure over time helps evaluate vegetation change."
+      }
+    },
+    "observationJa": "セーシェルの景観（Vallée de Mai Nature Reserve-109518）",
+    "observationEn": "Vallée de Mai Nature Reserve-109518",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_Mai_Nature_Reserve-109518.jpg",
+    "photoReview": {
+      "location": "Vallée de Mai Nature Reserve-109518",
+      "author": "Marc Patry",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ua-a",
+    "country": "ua",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lviv,_Rynok_square.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ua-2.jpg",
+      "sha256": "d452434d90a90ae06c819cd4dc3adf6ab4dfa73577ee3d92fab4c4cefabb6d27"
+    },
+    "prompt": "リヴィウ旧市街の歴史的な広場を、歩行者が利用しやすくする工夫として最も適切なのは？",
+    "choices": [
+      "歩道に荷物を放置する",
+      "横断場所をなくす",
+      "安全な歩行空間と段差への配慮を設ける",
+      "案内板をすべて撤去する"
+    ],
+    "correctIndex": 2,
+    "explanation": "安全な歩行空間や段差への配慮は、多様な利用者の移動を支える。",
+    "translations": {
+      "en": {
+        "prompt": "Which measure makes a historic square such as Lviv's more accessible to pedestrians?",
+        "choices": [
+          "Leave goods on the sidewalks",
+          "Remove crossing points",
+          "Provide safe walking space and accessible routes",
+          "Remove all signs"
+        ],
+        "explanation": "Safe and accessible routes support people with different mobility needs."
+      }
+    },
+    "observationJa": "リヴィウ歴史地区",
+    "observationEn": "Lviv Historic Centre",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lviv,_Rynok_square.jpg",
+    "photoReview": {
+      "location": "Lviv Historic Centre",
+      "author": "Star61",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-mt-a",
+    "country": "mt",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valletta_Malta.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mt-1.jpg",
+      "sha256": "54a545cc06d4271979c8bdc3281a0edc76aa19166bd081a6d82b17434dd92981"
+    },
+    "prompt": "マルタの まちを しょうかいする えいごで、『まち』に ちかい ことばは？",
+    "choices": [
+      "river",
+      "forest",
+      "mountain",
+      "city"
+    ],
+    "correctIndex": 3,
+    "explanation": "city は まちや としを あらわす ことばです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes an urban place such as Valletta in Malta?",
+        "choices": [
+          "River",
+          "Forest",
+          "Mountain",
+          "City"
+        ],
+        "explanation": "City refers to a large urban settlement."
+      }
+    },
+    "observationJa": "バレッタ市街",
+    "observationEn": "City of Valletta",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Valletta_Malta.jpg",
+    "photoReview": {
+      "location": "City of Valletta",
+      "author": "Alexyves13",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-sa-a",
+    "country": "sa",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qasr_al-Farid,_Hegra_(Madain_Salih),_1st_cent._CE,_Saudi_Arabia_(8).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sa-1.jpg",
+      "sha256": "d8b7e4ac517d053ba7421cbd8c3464eea2a36853a668e7b449a2626512543108"
+    },
+    "prompt": "ヘグラの岩窟墓の用途を考古学的に調べるとき、建築の外観に加えて最も直接的な資料は？",
+    "choices": [
+      "墓に関連する碑文と発掘記録",
+      "現代の道路交通量",
+      "近隣の空港時刻表",
+      "現在の観光ポスター"
+    ],
+    "correctIndex": 0,
+    "explanation": "碑文や発掘記録は、建造物の使用者や機能について直接的な手掛かりを与える。",
+    "translations": {
+      "en": {
+        "prompt": "Beyond the exterior of Hegra's rock-cut tombs, which evidence is most directly useful for studying their purpose?",
+        "choices": [
+          "Associated inscriptions and excavation records",
+          "Modern traffic volumes",
+          "Nearby airport schedules",
+          "Current tourism posters"
+        ],
+        "explanation": "Inscriptions and excavation records offer direct clues about use and users."
+      }
+    },
+    "observationJa": "サウジアラビアの景観（Qasr al-Farid, Hegra (Madain Salih), 1st cent. CE, Saudi Arabia (8)）",
+    "observationEn": "Qasr al-Farid, Hegra (Madain Salih), 1st cent. CE, Saudi Arabia (8)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Qasr_al-Farid,_Hegra_(Madain_Salih),_1st_cent._CE,_Saudi_Arabia_(8).jpg",
+    "photoReview": {
+      "location": "Qasr al-Farid, Hegra (Madain Salih), 1st cent. CE, Saudi Arabia (8)",
+      "author": "Richard Mortel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-pl-a",
+    "country": "pl",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wieliczka_salt_mine,_Krakow,_Poland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pl-1.jpg",
+      "sha256": "9ce11ec8cb1d07e71abbd8da2699e2fb3d980828276a6c7f039e92e30ec4115f"
+    },
+    "prompt": "ヴィエリチカ岩塩坑のような産業遺産が文化学習に役立つ理由は？",
+    "choices": [
+      "天気予報を正確にできる",
+      "過去の仕事や技術を学べる",
+      "外国語が自動的に話せる",
+      "現在の人口が写真だけで分かる"
+    ],
+    "correctIndex": 1,
+    "explanation": "産業遺産は、昔の労働、技術、社会の関係を伝える。",
+    "translations": {
+      "en": {
+        "prompt": "Why are industrial heritage sites such as the Wieliczka Salt Mine useful for cultural learning?",
+        "choices": [
+          "They make weather forecasts accurate",
+          "They teach us about past work and technology",
+          "They automatically teach foreign languages",
+          "They show today's population in a photo"
+        ],
+        "explanation": "Industrial heritage preserves evidence of labor, technology and society."
+      }
+    },
+    "observationJa": "ヴィエリチカ岩塩坑",
+    "observationEn": "Wieliczka Salt Mine",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Wieliczka_salt_mine,_Krakow,_Poland.jpg",
+    "photoReview": {
+      "location": "Wieliczka Salt Mine",
+      "author": "juliadbau",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ht-a",
+    "country": "ht",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citadelle_La_Ferri%C3%A8re_Haiti_(8070539824).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ht-1.jpg",
+      "sha256": "d4278a14f6363b7f8c4eb398f58899eaa26e5c375b6f5ecf6ff7036e437d8914"
+    },
+    "prompt": "ハイチのシタデル要塞について、建設当時の目的を調べる際に最も適切な資料の組合せは？",
+    "choices": [
+      "現代の料理本と時刻表",
+      "現在の土産物とホテル広告",
+      "当時の文書と建築遺構",
+      "現代の天気予報と道路案内"
+    ],
+    "correctIndex": 2,
+    "explanation": "当時の文書と現存する建築を照合すると、建設目的や防御設計を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "Which combination of sources is best for investigating the original purpose of Haiti's Citadelle?",
+        "choices": [
+          "Modern cookbooks and schedules",
+          "Today's souvenirs and hotel ads",
+          "Contemporary historical documents and architectural remains",
+          "Modern forecasts and road guides"
+        ],
+        "explanation": "Written records from the time and surviving architecture can clarify purpose and design."
+      }
+    },
+    "observationJa": "シタデル・ラフェリエール",
+    "observationEn": "Citadelle Laferrière",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Citadelle_La_Ferri%C3%A8re_Haiti_(8070539824).jpg",
+    "photoReview": {
+      "location": "Citadelle Laferrière",
+      "author": "Stefan Krasowski from New York, NY, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-my-a",
+    "country": "my",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Street_Melaka_2.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/my-2.jpg",
+      "sha256": "ebd6b93cdea1b43d8fab5cb36a788836473b045708e40d38d3ff71a3bf1cedbd"
+    },
+    "prompt": "マラッカの歴史的な街路を訪れ、読めない言語の案内板に出会った。意味を確かめる最も丁寧な英語の質問は？",
+    "choices": [
+      "Where is your passport?",
+      "How old are you?",
+      "Can I take this sign?",
+      "Could you tell me what this sign means?"
+    ],
+    "correctIndex": 3,
+    "explanation": "案内板の意味を丁寧に尋ねる表現は Could you tell me what this sign means? である。",
+    "translations": {
+      "en": {
+        "prompt": "You see a sign in an unfamiliar language in historic Melaka. Which is a polite way to ask what it says?",
+        "choices": [
+          "Where is your passport?",
+          "How old are you?",
+          "Can I take this sign?",
+          "Could you tell me what this sign means?"
+        ],
+        "explanation": "This question politely asks for the meaning of a sign."
+      }
+    },
+    "observationJa": "マレーシアの景観（Old Street Melaka 2）",
+    "observationEn": "Old Street Melaka 2",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Street_Melaka_2.jpg",
+    "photoReview": {
+      "location": "Old Street Melaka 2",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-iq-a",
+    "country": "iq",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Babylon_iraq.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/iq-1.jpg",
+      "sha256": "679a2df5ebe47a0ba5dd7ff0fae7e3f7b649a855ea312db426a10791cc438307"
+    },
+    "prompt": "イラクの バビロンの いせきを けんがくします。むかしの たてものを まもる ために どうする？",
+    "choices": [
+      "きめられた みちを あるく",
+      "いしを もちかえる",
+      "かべに えを かく",
+      "きけんな ところに のぼる"
+    ],
+    "correctIndex": 0,
+    "explanation": "きめられた みちを あるくと、いせきを きずつけにくく なります。",
+    "translations": {
+      "en": {
+        "prompt": "How can you help protect the ancient ruins of Babylon in Iraq?",
+        "choices": [
+          "Walk on marked paths",
+          "Take stones home",
+          "Draw on walls",
+          "Climb unsafe areas"
+        ],
+        "explanation": "Marked paths help protect fragile remains."
+      }
+    },
+    "observationJa": "古代都市バビロン",
+    "observationEn": "Babylon",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Babylon_iraq.jpg",
+    "photoReview": {
+      "location": "Babylon",
+      "author": "ahmed_macro",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-tz-a",
+    "country": "tz",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tz-2.jpg",
+      "sha256": "76bc3467632d273eb2b6d070ab777e3a02b6e7bcb2dc58e60fcf8b66a2114187"
+    },
+    "prompt": "キリマンジャロと日本の富士山を比較する授業で、山の高さと気温の関係を調べるなら、どんな資料が有用か？",
+    "choices": [
+      "登山者の靴の色",
+      "山の名前の文字数",
+      "複数の標高で測定した気温",
+      "観光ポスターの枚数"
+    ],
+    "correctIndex": 2,
+    "explanation": "標高ごとの気温の観測値を比較すると、高さと気温の関係を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing Kilimanjaro and Mount Fuji, which data help study the relationship between altitude and temperature?",
+        "choices": [
+          "Colors of hikers' shoes",
+          "Length of mountain names",
+          "Temperatures measured at several elevations",
+          "Number of tourism posters"
+        ],
+        "explanation": "Measurements at multiple elevations help reveal the altitude-temperature relationship."
+      }
+    },
+    "observationJa": "キリマンジャロ国立公園",
+    "observationEn": "Kilimanjaro National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+    "photoReview": {
+      "location": "Kilimanjaro National Park",
+      "author": "Sergey Pesterev",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-vu-a",
+    "country": "vu",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Yasur_2013-09-09_(9726114421).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vu-2.jpg",
+      "sha256": "ff5cb63bed1c2456b6554802443835d4fa716078895415b5881aa06343cd7e71"
+    },
+    "prompt": "バヌアツの ヤスールかざんを しょうかいする とき、『かざん』は えいごで なんという？",
+    "choices": [
+      "valley",
+      "waterfall",
+      "island",
+      "volcano"
+    ],
+    "correctIndex": 3,
+    "explanation": "volcano は かざんという いみです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word means a volcanic mountain such as Mount Yasur in Vanuatu?",
+        "choices": [
+          "Valley",
+          "Waterfall",
+          "Island",
+          "Volcano"
+        ],
+        "explanation": "A volcano is a place where magma can reach the Earth's surface."
+      }
+    },
+    "observationJa": "ヤスール山",
+    "observationEn": "Mount Yasur",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Yasur_2013-09-09_(9726114421).jpg",
+    "photoReview": {
+      "location": "Mount Yasur",
+      "author": "Vincent Albanese from Rooty Hill, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-tv-a",
+    "country": "tv",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Funafuti_Atoll_from_the_Airplane.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tv-2.jpg",
+      "sha256": "20a5173af8b75d6d25ff81ef5eed77f1d3789f5ff307ac5bbceaa2f2918a7285"
+    },
+    "prompt": "ツバルのフナフティ環礁と日本の沿岸地域の防災を比較する際、浸水リスクを調べるための共通資料は？",
+    "choices": [
+      "標高データと想定浸水範囲",
+      "国歌の歌詞と楽譜",
+      "観光名所の写真枚数",
+      "道路標識の字体"
+    ],
+    "correctIndex": 0,
+    "explanation": "地表の標高と浸水想定を組み合わせることで、危険な低地や避難計画を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "What common evidence helps compare flood preparedness at Funafuti Atoll and coastal communities in Japan?",
+        "choices": [
+          "Elevation data and modeled inundation areas",
+          "National anthem lyrics and music",
+          "Number of landmark photos",
+          "Fonts on road signs"
+        ],
+        "explanation": "Elevation and inundation estimates help identify exposed areas and plan evacuation."
+      }
+    },
+    "observationJa": "ツバルの景観（Tuvalu Funafuti Atoll from the Airplane）",
+    "observationEn": "Tuvalu Funafuti Atoll from the Airplane",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Funafuti_Atoll_from_the_Airplane.jpg",
+    "photoReview": {
+      "location": "Tuvalu Funafuti Atoll from the Airplane",
+      "author": "Rosodo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
   }
 ]
