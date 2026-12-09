@@ -1,0 +1,862 @@
+[
+  {
+    "id": "tp-original-image-agent3-20261210-b10-bn-001",
+    "country": "bn",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bn-2.jpg",
+      "sha256": "b7ed0d1b2506759e0d36029a4ca4b7b40eab8ff6df2bc660dcc2bad9f9261667"
+    },
+    "prompt": "水上集落のあるブルネイから日本へ1972年に輸出が始まったLNGは、天然ガスをどのような状態にしたもの？",
+    "choices": [
+      "金属",
+      "液体",
+      "固体の石炭",
+      "常温の粉末"
+    ],
+    "correctIndex": 1,
+    "explanation": "LNGは天然ガスを冷却して液化したもので、船での大量輸送に適しています。写真の小型船がLNGを運ぶわけではありません。",
+    "translations": {
+      "en": {
+        "prompt": "Brunei, home to this water village, began exporting LNG to Japan in 1972. What form of natural gas is LNG?",
+        "choices": [
+          "Metal",
+          "Liquid",
+          "Solid coal",
+          "Room-temperature powder"
+        ],
+        "explanation": "LNG is natural gas cooled into liquid form for transport. The small boats shown are not LNG carriers."
+      }
+    },
+    "observationJa": "ブルネイの景観（Kampong Ayer, Brunei in January 2026 (DSCF1416)）",
+    "observationEn": "Kampong Ayer, Brunei in January 2026 (DSCF1416)",
+    "contentSourceUrl": "https://www.mofa.go.jp/mofaj/area/brunei/kankei.html",
+    "photoReview": {
+      "location": "Kampong Ayer, Brunei in January 2026 (DSCF1416)",
+      "author": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-ec-002",
+    "country": "ec",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Center_of_Quito,_Calle_Gal%C3%A1pagos,_Quito,_Ecuador.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ec-2.jpg",
+      "sha256": "d4792f47886091544fb3146b319965cdde46d8947fe25292ec8738fcde34b3a3"
+    },
+    "prompt": "写真はキトの街路です。エクアドルで2017年から日本が支援した防災事業では、地震に強い建物の建築を進めるため、どのような取り組みを行った？",
+    "choices": [
+      "建築制度の運用改善",
+      "地震発生時だけ建築基準を緩和",
+      "地震計を建築許可の代わりにする",
+      "古い建物の一律の使用禁止"
+    ],
+    "correctIndex": 0,
+    "explanation": "JICAは自治体の防災計画や避難訓練に加え、耐震建築に関する制度の運用改善を支援しました。写真は事業対象地そのものを示すものではありません。",
+    "translations": {
+      "en": {
+        "prompt": "This image shows a street in Quito. In Japan's disaster risk reduction project in Ecuador starting in 2017, what measure supported earthquake-resistant construction?",
+        "choices": [
+          "Improving implementation of building regulations",
+          "Relaxing building standards only during earthquakes",
+          "Replacing building permits with seismometers",
+          "Banning all use of old buildings"
+        ],
+        "explanation": "JICA supported disaster planning, drills and improved implementation of earthquake-resistant building regulations. The photo is not evidence of a specific project site."
+      }
+    },
+    "observationJa": "キト歴史地区",
+    "observationEn": "Historic Centre of Quito",
+    "contentSourceUrl": "https://www.jica.go.jp/oda/project/1602298/",
+    "photoReview": {
+      "location": "Historic Centre of Quito",
+      "author": "David Adam Kess",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-ug-003",
+    "country": "ug",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bwindi_Impenetrable_National_Park_20190924_080342.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ug-1.jpg",
+      "sha256": "29406b7e97b1b38aee6e80e36d069392900bfc280041f11802c2717592e41593"
+    },
+    "prompt": "ブウィンディ国立公園のあるウガンダで、日本が普及を支援したネリカ米のNERICAは何の略称？",
+    "choices": [
+      "National Rivers of Africa",
+      "New Roads in Central Africa",
+      "Natural Resources in Asia",
+      "New Rice for Africa"
+    ],
+    "correctIndex": 3,
+    "explanation": "NERICAはアジアイネとアフリカ稲を交配して作られた品種群の名称です。写真は農地ではなく森林です。",
+    "translations": {
+      "en": {
+        "prompt": "In Uganda, home to Bwindi National Park, Japan supported the promotion of NERICA rice. What does NERICA stand for?",
+        "choices": [
+          "National Rivers of Africa",
+          "New Roads in Central Africa",
+          "Natural Resources in Asia",
+          "New Rice for Africa"
+        ],
+        "explanation": "NERICA refers to rice varieties developed by crossing Asian and African rice. The photograph shows a forest, not a farm."
+      }
+    },
+    "observationJa": "ブウィンディ原生国立公園",
+    "observationEn": "Bwindi Impenetrable National Park",
+    "contentSourceUrl": "https://www.jica.go.jp/activities/issues/agricul/approach/nerica.html",
+    "photoReview": {
+      "location": "Bwindi Impenetrable National Park",
+      "author": "Josefito123",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-si-004",
+    "country": "si",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Bled_Slovenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/si-1.jpg",
+      "sha256": "cf1df0422066388b15eda30589bd14eff18d6a8b68fa3cabdab53c9e30985f28"
+    },
+    "prompt": "ブレッド湖のあるスロベニアと日本の2026年2月の科学技術協議で、ロボット工学や水素に加えて話し合われた研究分野は？",
+    "choices": [
+      "深海魚の分類学",
+      "森林の年輪分析",
+      "高エネルギー加速器研究",
+      "古代陶器の年代測定"
+    ],
+    "correctIndex": 2,
+    "explanation": "両国はロボット工学、水素、高エネルギー加速器研究などの協力について意見交換しました。写真は同国の自然・文化景観です。",
+    "translations": {
+      "en": {
+        "prompt": "At the February 2026 science and technology consultation between Japan and Slovenia, which research field was discussed alongside robotics and hydrogen?",
+        "choices": [
+          "Deep-sea fish taxonomy",
+          "Tree-ring analysis",
+          "High-energy accelerator research",
+          "Dating ancient pottery"
+        ],
+        "explanation": "The consultation included robotics, hydrogen and high-energy accelerator research. The photo shows Slovenia's landscape."
+      }
+    },
+    "observationJa": "ブレッド湖",
+    "observationEn": "Lake Bled",
+    "contentSourceUrl": "https://www.mofa.go.jp/erp/erp_2/si/pagewe_000001_00333.html",
+    "photoReview": {
+      "location": "Lake Bled",
+      "author": "Booyabazooka",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-bn-005",
+    "country": "bn",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bn-2.jpg",
+      "sha256": "b7ed0d1b2506759e0d36029a4ca4b7b40eab8ff6df2bc660dcc2bad9f9261667"
+    },
+    "prompt": "ブルネイの ふねの しゃしんを みて、そらの ようすを あらわす えいごを えらぼう。",
+    "choices": [
+      "clear",
+      "cloudy",
+      "snowy",
+      "starry"
+    ],
+    "correctIndex": 1,
+    "explanation": "そらに くもが たくさん みえます。cloudy は くもりの ことです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word best describes the sky in the Brunei photograph?",
+        "choices": [
+          "clear",
+          "cloudy",
+          "snowy",
+          "starry"
+        ],
+        "explanation": "Many clouds are visible in the sky."
+      }
+    },
+    "observationJa": "ブルネイの景観（Kampong Ayer, Brunei in January 2026 (DSCF1416)）",
+    "observationEn": "Kampong Ayer, Brunei in January 2026 (DSCF1416)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "photoReview": {
+      "location": "Kampong Ayer, Brunei in January 2026 (DSCF1416)",
+      "author": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-ec-006",
+    "country": "ec",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Center_of_Quito,_Calle_Gal%C3%A1pagos,_Quito,_Ecuador.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ec-2.jpg",
+      "sha256": "d4792f47886091544fb3146b319965cdde46d8947fe25292ec8738fcde34b3a3"
+    },
+    "prompt": "キトの しゃしんで、でんせんを ささえる たかい はしらを あらわす えいごは？",
+    "choices": [
+      "pole",
+      "carpet",
+      "drawer",
+      "plate"
+    ],
+    "correctIndex": 0,
+    "explanation": "pole は ながい はしらなどを あらわします。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word names the tall structure supporting the wires in the Quito photo?",
+        "choices": [
+          "pole",
+          "carpet",
+          "drawer",
+          "plate"
+        ],
+        "explanation": "A pole is a long upright support."
+      }
+    },
+    "observationJa": "キト歴史地区",
+    "observationEn": "Historic Centre of Quito",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Center_of_Quito,_Calle_Gal%C3%A1pagos,_Quito,_Ecuador.jpg",
+    "photoReview": {
+      "location": "Historic Centre of Quito",
+      "author": "David Adam Kess",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-ug-007",
+    "country": "ug",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bwindi_Impenetrable_National_Park_20190924_080342.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ug-1.jpg",
+      "sha256": "29406b7e97b1b38aee6e80e36d069392900bfc280041f11802c2717592e41593"
+    },
+    "prompt": "森林の看板の NO VEHICLE/MOTORCYCLE BEYOND HERE の beyond here は何を示す？",
+    "choices": [
+      "ここまでの道だけ",
+      "看板の裏側",
+      "ここから戻る方向だけ",
+      "ここより先"
+    ],
+    "correctIndex": 3,
+    "explanation": "beyond here はこの地点より先を指します。看板は車両やオートバイの進入を制限しています。",
+    "translations": {
+      "en": {
+        "prompt": "In the forest sign reading NO VEHICLE/MOTORCYCLE BEYOND HERE, what does beyond here mean?",
+        "choices": [
+          "Only the road up to this point",
+          "Behind the sign",
+          "Only the direction back from here",
+          "Past this point"
+        ],
+        "explanation": "Beyond here means farther than this point."
+      }
+    },
+    "observationJa": "ブウィンディ原生国立公園",
+    "observationEn": "Bwindi Impenetrable National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bwindi_Impenetrable_National_Park_20190924_080342.jpg",
+    "photoReview": {
+      "location": "Bwindi Impenetrable National Park",
+      "author": "Josefito123",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-lu-008",
+    "country": "lu",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vianden_Castle_in_Luxembourg_-_51129171857.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lu-1.jpg",
+      "sha256": "86a496067d2f8cda0faa89ccd4e13d7519500585f45136b4a1c489ac306e0378"
+    },
+    "prompt": "ルクセンブルクの おしろの へやで、ほんが ひらかれて おかれている かぐを えいごで なんと いう？",
+    "choices": [
+      "mirror",
+      "pillow",
+      "table",
+      "curtain"
+    ],
+    "correctIndex": 2,
+    "explanation": "ほんは テーブルの うえに あります。",
+    "translations": {
+      "en": {
+        "prompt": "Which piece of furniture supports the open book in the castle room?",
+        "choices": [
+          "mirror",
+          "pillow",
+          "table",
+          "curtain"
+        ],
+        "explanation": "The open book is on a table."
+      }
+    },
+    "observationJa": "ヴィアンデン城",
+    "observationEn": "Vianden Castle",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Vianden_Castle_in_Luxembourg_-_51129171857.jpg",
+    "photoReview": {
+      "location": "Vianden Castle",
+      "author": "TimeTravelRome",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-be-009",
+    "country": "be",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_184-186_HDR.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/be-2.jpg",
+      "sha256": "7b78dc4513da52f667d1363c1ddeff425780390ee9d31586bedc012add84564c"
+    },
+    "prompt": "ブリュッセルの夜景のように建物が照明で明るく照らされている状態を英語で表す形容詞は？",
+    "choices": [
+      "collapsed",
+      "illuminated",
+      "abandoned",
+      "submerged"
+    ],
+    "correctIndex": 1,
+    "explanation": "illuminated は光で照らされた状態を表します。",
+    "translations": {
+      "en": {
+        "prompt": "Which English adjective describes buildings lit by lamps as in this Brussels night scene?",
+        "choices": [
+          "collapsed",
+          "illuminated",
+          "abandoned",
+          "submerged"
+        ],
+        "explanation": "Illuminated means lit up."
+      }
+    },
+    "observationJa": "ベルギーの景観（Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR）",
+    "observationEn": "Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_184-186_HDR.jpg",
+    "photoReview": {
+      "location": "Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-om-010",
+    "country": "om",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahla_Fort.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/om-1.jpg",
+      "sha256": "69553dd800c4eedb70dd4ff0effc78df7671fb20629443c5d6018944f3e6b768"
+    },
+    "prompt": "バハラ要塞の紹介動画を現地UTC+4の午後4時に公開します。日本UTC+9の生徒が公開から2時間後に見ると、日本では何時？",
+    "choices": [
+      "23:00",
+      "21:00",
+      "22:00",
+      "翌日1:00"
+    ],
+    "correctIndex": 0,
+    "explanation": "現地16時は日本21時です。2時間後は23時です。",
+    "translations": {
+      "en": {
+        "prompt": "A video about Bahla Fort is released at 16:00 local time (UTC+4). A student in Japan (UTC+9) watches two hours later. What time is it in Japan?",
+        "choices": [
+          "23:00",
+          "21:00",
+          "22:00",
+          "01:00 next day"
+        ],
+        "explanation": "16:00 locally is 21:00 in Japan. Two hours later is 23:00."
+      }
+    },
+    "observationJa": "バハラ城塞",
+    "observationEn": "Bahla Fort",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Bahla Fort",
+      "author": "Francisco Anzola",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-bz-011",
+    "country": "bz",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Blue_Hole,_Belize.png",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bz.png",
+      "sha256": "6913ee560f68dbf3169797322e62f86108acc6d00862cdee0569f7a0293b488e"
+    },
+    "prompt": "ベリーズ（UTC−6）の海洋観測班と日本（UTC+9）の班が、同じ瞬間に正午を迎えることはある？ 標準時が変わらないと仮定する。",
+    "choices": [
+      "ある。日付が変われば同時になる",
+      "ある。両国が北半球なら同時になる",
+      "ある。満月の日だけ同時になる",
+      "ない。15時間の時差がある"
+    ],
+    "correctIndex": 3,
+    "explanation": "両国の時計は15時間ずれているため、同じ瞬間に両方の時計が12:00を示すことはありません。",
+    "translations": {
+      "en": {
+        "prompt": "Can the observation teams in Belize (UTC−6) and Japan (UTC+9) both have 12:00 noon at the same instant, assuming fixed offsets?",
+        "choices": [
+          "Yes; changing the date makes them coincide",
+          "Yes; both are in the Northern Hemisphere",
+          "Yes; only during a full moon",
+          "No; the clocks differ by 15 hours"
+        ],
+        "explanation": "The clocks are 15 hours apart, so their noon times cannot coincide."
+      }
+    },
+    "observationJa": "グレート・ブルーホール",
+    "observationEn": "Great Blue Hole",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Great Blue Hole",
+      "author": "SentinelHub",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-mx-012",
+    "country": "mx",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teotihuacan_Mexico.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mx-2.jpg",
+      "sha256": "6d6d4c1bf81f16b65ac3492aac4c298a8dea587c88fa5d1baa7c321da7d85594"
+    },
+    "prompt": "テオティワカンの現地時刻をUTC−6とする。日本UTC+9で12月10日午前8:10までに写真を受け取りたい。送信に10分かかる場合、現地の送信開始期限は？",
+    "choices": [
+      "12月9日17:10",
+      "12月9日23:00",
+      "12月9日17:00",
+      "12月10日17:00"
+    ],
+    "correctIndex": 2,
+    "explanation": "日本の8:10は現地前日17:10です。送信時間10分を引くと前日17:00です。",
+    "translations": {
+      "en": {
+        "prompt": "Assume Teotihuacan uses UTC−6. Photos must arrive in Japan (UTC+9) by 08:10 on December 10. Transfer takes ten minutes. What is the local sending deadline?",
+        "choices": [
+          "December 9, 17:10",
+          "December 9, 23:00",
+          "December 9, 17:00",
+          "December 10, 17:00"
+        ],
+        "explanation": "08:10 in Japan corresponds to 17:10 the previous day locally; subtract ten minutes."
+      }
+    },
+    "observationJa": "テオティワカン",
+    "observationEn": "Teotihuacan",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Teotihuacan",
+      "author": "MongeNajera",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-mt-013",
+    "country": "mt",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_Gate,_Valletta_002.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mt-2.jpg",
+      "sha256": "3c7db3dd2cf6c4c802464d16335eff1ee89b197eef4271f73bd73cb961c7ee74"
+    },
+    "prompt": "マルタの まちの しゃしんを みる じゅぎょうが ごぜん10じ55ふんに はじまり、20ぷん つづきます。おわるのは なんじ？",
+    "choices": [
+      "10じ35ふん",
+      "11じ15ふん",
+      "10じ15ふん",
+      "11じ25ふん"
+    ],
+    "correctIndex": 1,
+    "explanation": "10じ55ふんに20ぷんを たすと11じ15ふんです。",
+    "translations": {
+      "en": {
+        "prompt": "A lesson about the Malta city photo begins at 10:55 a.m. and lasts 20 minutes. When does it finish?",
+        "choices": [
+          "10:35",
+          "11:15",
+          "10:15",
+          "11:25"
+        ],
+        "explanation": "Adding 20 minutes to 10:55 gives 11:15."
+      }
+    },
+    "observationJa": "マルタの景観（City Gate, Valletta 002）",
+    "observationEn": "City Gate, Valletta 002",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:City_Gate,_Valletta_002.jpg",
+    "photoReview": {
+      "location": "City Gate, Valletta 002",
+      "author": "Matthew Axiak",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-si-014",
+    "country": "si",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Bled_Slovenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/si-1.jpg",
+      "sha256": "cf1df0422066388b15eda30589bd14eff18d6a8b68fa3cabdab53c9e30985f28"
+    },
+    "prompt": "ブレッドこの しまに ある きの おおい ところと みずの ところを くらべよう。きの ねが ふつう はっているのは どちら？",
+    "choices": [
+      "しまの じめん",
+      "みずの ひょうめん",
+      "そらの くも",
+      "みずの うえの なみ"
+    ],
+    "correctIndex": 0,
+    "explanation": "しゃしんの きは しまの じめんに はえています。",
+    "translations": {
+      "en": {
+        "prompt": "Where are the roots of the trees in this Bled Island photo normally growing?",
+        "choices": [
+          "In the island's soil",
+          "On the water surface",
+          "In clouds",
+          "On waves"
+        ],
+        "explanation": "The trees grow on the island's ground."
+      }
+    },
+    "observationJa": "ブレッド湖",
+    "observationEn": "Lake Bled",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Bled_Slovenia.jpg",
+    "photoReview": {
+      "location": "Lake Bled",
+      "author": "Booyabazooka",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-om-015",
+    "country": "om",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahla_Fort.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/om-1.jpg",
+      "sha256": "69553dd800c4eedb70dd4ff0effc78df7671fb20629443c5d6018944f3e6b768"
+    },
+    "prompt": "バハラ要塞の写真には丸い塔と厚い壁が見えます。塔の平面図を上から見た場合、円筒形の塔の外周に最も近い形は？",
+    "choices": [
+      "正三角形",
+      "ひし形",
+      "五角形",
+      "円"
+    ],
+    "correctIndex": 3,
+    "explanation": "円筒の水平断面の外周は円になります。写真の塔は厳密な円筒とは限りません。",
+    "translations": {
+      "en": {
+        "prompt": "Bahla Fort has rounded towers. In a top-down plan of a cylindrical tower, which shape best represents its outer boundary?",
+        "choices": [
+          "Equilateral triangle",
+          "Rhombus",
+          "Pentagon",
+          "Circle"
+        ],
+        "explanation": "A horizontal cross-section of a cylinder has a circular boundary."
+      }
+    },
+    "observationJa": "バハラ城塞",
+    "observationEn": "Bahla Fort",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bahla_Fort.jpg",
+    "photoReview": {
+      "location": "Bahla Fort",
+      "author": "Francisco Anzola",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-lu-016",
+    "country": "lu",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vianden_Castle_in_Luxembourg_-_51129171857.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lu-1.jpg",
+      "sha256": "86a496067d2f8cda0faa89ccd4e13d7519500585f45136b4a1c489ac306e0378"
+    },
+    "prompt": "ヴィアンデン城の室内展示には衣服や家具が置かれています。当時の本物か後世の復元品かを区別するには、まず何を確認する？",
+    "choices": [
+      "観覧者の人数",
+      "家具の色の好み",
+      "展示ラベルの制作年代と来歴",
+      "展示室の広さ"
+    ],
+    "correctIndex": 2,
+    "explanation": "展示資料の制作年代・来歴・復元の説明を確認すると、資料の性質を区別できます。",
+    "translations": {
+      "en": {
+        "prompt": "The Vianden Castle room displays clothing and furniture. What should visitors first check to distinguish original objects from later reproductions?",
+        "choices": [
+          "Visitor numbers",
+          "Personal color preferences",
+          "Dates and provenance on exhibit labels",
+          "The room's size"
+        ],
+        "explanation": "Dates, provenance and reproduction notes help distinguish the types of objects."
+      }
+    },
+    "observationJa": "ヴィアンデン城",
+    "observationEn": "Vianden Castle",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Vianden_Castle_in_Luxembourg_-_51129171857.jpg",
+    "photoReview": {
+      "location": "Vianden Castle",
+      "author": "TimeTravelRome",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-mt-017",
+    "country": "mt",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_Gate,_Valletta_002.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mt-2.jpg",
+      "sha256": "3c7db3dd2cf6c4c802464d16335eff1ee89b197eef4271f73bd73cb961c7ee74"
+    },
+    "prompt": "ヴァレッタの入口の写真では歴史的な石壁と現代的な形の建築が隣接しています。新しい公共建築の計画で住民や文化財専門家から意見を聞く理由は？",
+    "choices": [
+      "建物の用途を一切決めないため",
+      "日常利用と歴史的景観への影響を両方検討するため",
+      "専門家だけで観光客の人数を決めるため",
+      "過去の建築をすべて同じ形にするため"
+    ],
+    "correctIndex": 1,
+    "explanation": "多様な意見を集めることで、使いやすさと歴史的景観の保全を合わせて検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "At Valletta's entrance, historic stone walls stand beside contemporary forms. Why consult residents and heritage specialists when planning a new public building?",
+        "choices": [
+          "To avoid deciding any building purpose",
+          "To consider everyday use and effects on the historic landscape",
+          "To let specialists determine visitor numbers alone",
+          "To make all past buildings identical"
+        ],
+        "explanation": "Consultation helps consider usability and heritage conservation together."
+      }
+    },
+    "observationJa": "マルタの景観（City Gate, Valletta 002）",
+    "observationEn": "City Gate, Valletta 002",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:City_Gate,_Valletta_002.jpg",
+    "photoReview": {
+      "location": "City Gate, Valletta 002",
+      "author": "Matthew Axiak",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-bz-018",
+    "country": "bz",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Blue_Hole,_Belize.png",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bz.png",
+      "sha256": "6913ee560f68dbf3169797322e62f86108acc6d00862cdee0569f7a0293b488e"
+    },
+    "prompt": "ブルーホールの衛星画像で暗い水域を見つけました。画像の色だけで水深を断定せず、水深測定と比較する理由は？",
+    "choices": [
+      "水の濁りや海底の材質も画像の色に影響するため",
+      "衛星画像には色が一切ないため",
+      "深い水は常に白色に見えるため",
+      "測定機器が水深を記録できないため"
+    ],
+    "correctIndex": 0,
+    "explanation": "水深のほか、水質や底質なども見かけの色に影響します。独立した水深データで確認することが重要です。",
+    "translations": {
+      "en": {
+        "prompt": "Why should researchers compare the dark water in this Blue Hole satellite image with measured depths rather than infer depth from color alone?",
+        "choices": [
+          "Turbidity and seabed materials also affect image color",
+          "Satellite images contain no color",
+          "Deep water always appears white",
+          "Instruments cannot record depth"
+        ],
+        "explanation": "Water quality and bottom materials affect color as well as depth; independent measurements help validate interpretations."
+      }
+    },
+    "observationJa": "グレート・ブルーホール",
+    "observationEn": "Great Blue Hole",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Blue_Hole,_Belize.png",
+    "photoReview": {
+      "location": "Great Blue Hole",
+      "author": "SentinelHub",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-be-019",
+    "country": "be",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_184-186_HDR.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/be-2.jpg",
+      "sha256": "7b78dc4513da52f667d1363c1ddeff425780390ee9d31586bedc012add84564c"
+    },
+    "prompt": "グラン・プラスの夜間照明をLEDに変更する仮の計画で、同じ明るさを得るため100Wの照明10台を30Wの照明10台に交換し、5時間点灯する。削減できる電力量は？",
+    "choices": [
+      "0.7kWh",
+      "5kWh",
+      "1.5kWh",
+      "3.5kWh"
+    ],
+    "correctIndex": 3,
+    "explanation": "消費電力の差は70W×10＝700W。5時間で3500Wh＝3.5kWhです。実際の広場の設備を示す数値ではありません。",
+    "translations": {
+      "en": {
+        "prompt": "In a hypothetical lighting plan for Grand-Place, ten 100 W lamps are replaced by ten 30 W lamps of equivalent brightness. How much electrical energy is saved in five hours?",
+        "choices": [
+          "0.7 kWh",
+          "5 kWh",
+          "1.5 kWh",
+          "3.5 kWh"
+        ],
+        "explanation": "The power saving is 700 W. Over five hours this is 3.5 kWh. These are hypothetical figures."
+      }
+    },
+    "observationJa": "ベルギーの景観（Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR）",
+    "observationEn": "Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_184-186_HDR.jpg",
+    "photoReview": {
+      "location": "Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b10-mx-020",
+    "country": "mx",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teotihuacan_Mexico.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mx-2.jpg",
+      "sha256": "6d6d4c1bf81f16b65ac3492aac4c298a8dea587c88fa5d1baa7c321da7d85594"
+    },
+    "prompt": "テオティワカンの写真に見える大きな広場の利用人数を推定する。実際の広場の面積が分かっているとき、ある時点の人数の概算に必要な追加情報は？",
+    "choices": [
+      "遺跡の名前の文字数",
+      "遠くの山の標高",
+      "単位面積当たりの平均人数",
+      "広場の石の平均重量"
+    ],
+    "correctIndex": 2,
+    "explanation": "面積に単位面積当たりの平均人数を掛けると概算できます。人の分布に偏りがある場合は区画別に推定します。",
+    "translations": {
+      "en": {
+        "prompt": "If the actual area of a plaza at Teotihuacan is known, what additional information is needed to estimate the number of people present at a given time?",
+        "choices": [
+          "Number of letters in the site's name",
+          "Elevation of the distant mountain",
+          "Average number of people per unit area",
+          "Average weight of the stones"
+        ],
+        "explanation": "Multiplying area by average people per unit area gives an estimate; use separate zones if density varies."
+      }
+    },
+    "observationJa": "テオティワカン",
+    "observationEn": "Teotihuacan",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Teotihuacan_Mexico.jpg",
+    "photoReview": {
+      "location": "Teotihuacan",
+      "author": "MongeNajera",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]
