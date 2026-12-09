@@ -310,25 +310,25 @@
       "deliveryUrl": "/geography/photos197/kz-2.jpg",
       "sha256": "adb541f40c170d6e60984fd59e634fb4415dd75188bedf66070540a44e84b8cc"
     },
-    "prompt": "タンガリの岩絵を紹介する英文 Rock carvings の carving は、この写真ではどのようなものを指す？",
+    "prompt": "タンガリの岩絵の写真で、動物の頭から伸びる曲がった角を表す英語は？",
     "choices": [
-      "布に縫われた図柄",
-      "水面に映った図柄",
-      "岩に刻まれた図柄",
-      "紙に印刷された図柄"
+      "feathers",
+      "fins",
+      "horns",
+      "hooves"
     ],
     "correctIndex": 2,
-    "explanation": "carving は材料を削ったり刻んだりして作られたものです。",
+    "explanation": "horns は動物の角を表します。hooves はひづめ、feathers は羽毛、fins はひれです。",
     "translations": {
       "en": {
-        "prompt": "In the phrase rock carvings describing Tamgaly, what does carving refer to?",
+        "prompt": "Which English word describes the curved structures extending from the animal's head in the Tamgaly rock art?",
         "choices": [
-          "A design sewn into cloth",
-          "A design reflected in water",
-          "A design cut into rock",
-          "A design printed on paper"
+          "feathers",
+          "fins",
+          "horns",
+          "hooves"
         ],
-        "explanation": "A carving is formed by cutting into a material."
+        "explanation": "Horns are structures extending from an animal's head; hooves, feathers and fins refer to other body parts."
       }
     },
     "observationJa": "タムガリの岩絵群",
@@ -568,25 +568,25 @@
       "deliveryUrl": "/geography/photos197/kg-2.jpg",
       "sha256": "e047fdd61a052ea6d648fc8edf07c0326aae5ca09ec140f435aca715eb82edda"
     },
-    "prompt": "イシク・クル湖の写真のような湖で、水位が長期的に変化する原因を調べる際、どのデータの組み合わせが水収支の分析に役立つ？",
+    "prompt": "イシク・クル湖の写真で遠くの山が青白くかすんで見えることがあります。遠くの物体の色や輪郭が近くの物体より不鮮明になる主な理由は？",
     "choices": [
-      "流入河川の水量・降水量・蒸発量",
-      "湖の写真の色・撮影者の名前・ファイル名",
-      "観光客の国籍・通貨・言語",
-      "周辺の道路標識・店の数・郵便番号"
+      "光が長い距離の大気を通り、散乱するため",
+      "遠くの岩石がすべて白く変化するため",
+      "遠くの物体は光をまったく反射しないため",
+      "山の実際の高さが見るたびに変わるため"
     ],
     "correctIndex": 0,
-    "explanation": "湖の水収支を分析するには、水が入る量と出る量に関係するデータを組み合わせます。",
+    "explanation": "大気中の分子や微粒子による光の散乱によって、遠景の色やコントラストが変化することがあります。",
     "translations": {
       "en": {
-        "prompt": "Which measurements help analyze long-term water balance in a lake like Issyk-Kul?",
+        "prompt": "Why can distant mountains in the Issyk-Kul photograph appear hazier and less sharply defined than nearby trees?",
         "choices": [
-          "River inflow, precipitation and evaporation",
-          "Photo colors, photographer names and filenames",
-          "Tourists' nationalities, currencies and languages",
-          "Road signs, shop counts and postal codes"
+          "Light travels through more atmosphere and is scattered",
+          "All distant rocks turn white",
+          "Distant objects reflect no light",
+          "Mountain heights change each time they are viewed"
         ],
-        "explanation": "Water-balance analysis requires data on inputs and losses of water."
+        "explanation": "Scattering by molecules and particles in the atmosphere can reduce contrast and alter the appearance of distant objects."
       }
     },
     "observationJa": "イシク・クル湖",
@@ -654,30 +654,30 @@
       "deliveryUrl": "/geography/photos197/dk-2.jpg",
       "sha256": "7f65bdfe13a22d3091e6f90707265481a3953ea66f5b5055f9ecd62f2706c961"
     },
-    "prompt": "ロスキレ大聖堂の写真に見られる赤褐色の小さな直方体を積み上げる建築材料は何？",
+    "prompt": "ロスキレ大聖堂のような歴史的建造物の外壁を修復するとき、古い壁を保護するうえで補修材料を選ぶ基準として適切なのは？",
     "choices": [
-      "大理石の一枚板",
-      "鋼板",
-      "れんが",
-      "竹"
+      "材料の価格の高さだけ",
+      "現代の建物と同じ外観になること",
+      "元の材料との強度や透湿性の相性",
+      "新しい材料の色の鮮やかさだけ"
     ],
     "correctIndex": 2,
-    "explanation": "写真に見える外壁の材料はれんがです。ロスキレ大聖堂は北ヨーロッパの初期のれんが造りゴシック大聖堂として知られます。",
+    "explanation": "補修材料の強度や水分の通し方が元の壁と合わないと、古い材料を傷める場合があります。文化財では既存材料との適合性が重要です。",
     "translations": {
       "en": {
-        "prompt": "Which building material forms the reddish-brown rectangular units visible in Roskilde Cathedral's walls?",
+        "prompt": "When repairing historic walls like those of Roskilde Cathedral, which criterion is important for choosing repair materials?",
         "choices": [
-          "Single marble slabs",
-          "Steel sheets",
-          "Brick",
-          "Bamboo"
+          "Only the highest price",
+          "Making the exterior look like a modern building",
+          "Compatibility with original materials in strength and moisture permeability",
+          "Only the brightness of the new material's color"
         ],
-        "explanation": "The walls are brick. Roskilde is known as an early brick Gothic cathedral in northern Europe."
+        "explanation": "Incompatible strength or moisture behavior can damage historic materials, so material compatibility matters."
       }
     },
     "observationJa": "ロスキレ大聖堂",
     "observationEn": "Roskilde Cathedral",
-    "contentSourceUrl": "https://whc.unesco.org/en/list/695/",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Roskilde_Cathedral_dk.jpg",
     "photoReview": {
       "location": "Roskilde Cathedral",
       "author": "FaceMePLS from The Hague, The Netherlands",
