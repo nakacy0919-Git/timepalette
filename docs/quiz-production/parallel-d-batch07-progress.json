@@ -20,7 +20,7 @@
     "elementary": 7
   },
   "verifiedOfficialSourceExcerptCount": 11,
-  "status": "staged only; cross-lane exact duplicate audit pending; photo display and final editorial review pending",
+  "status": "staged only; original batch exact duplicate audit completed; five manual revisions; actual photo rendering and final editorial review pending",
   "topics": [
     {
       "id": "tp-original-image-parallel-d-20261210-b07-fi-001",
@@ -107,9 +107,9 @@
       "id": "tp-original-image-parallel-d-20261210-b07-ch-010",
       "country": "ch",
       "domain": "place",
-      "prompt": "スイスの ベルンでは アーレがわが まちの まわりを まがって ながれます。かわが おおきく まがる ことを なんと いう？",
-      "enPrompt": "What is a large winding bend in a river such as the Aare around Bern called?",
-      "answer": "A meander",
+      "prompt": "スイスの ベルンの ように かわに かこまれた まちで、かわの むこうがわに わたる ための たてものは？",
+      "enPrompt": "In a city surrounded by a river like Bern, which structure lets people cross to the opposite bank?",
+      "answer": "A bridge",
       "photo": "/geography/photos197/ch-2.jpg"
     },
     {
@@ -125,9 +125,9 @@
       "id": "tp-original-image-parallel-d-20261210-b07-gr-012",
       "country": "gr",
       "domain": "place",
-      "prompt": "ギリシャの メテオラの ような たかい いわで、ほとんど まっすぐに きりたっている ところは？",
-      "enPrompt": "What do we call a steep, nearly vertical rock face like those at Meteora?",
-      "answer": "A cliff",
+      "prompt": "ギリシャの メテオラの いわの うえに ある たてものへ いくには、ふつう どちらへ すすむ？",
+      "enPrompt": "To reach a building on top of a Meteora rock formation, which direction must you generally travel?",
+      "answer": "Uphill",
       "photo": "/geography/photos197/gr-2.jpg"
     },
     {
@@ -152,9 +152,9 @@
       "id": "tp-original-image-parallel-d-20261210-b07-gb-015",
       "country": "gb",
       "domain": "thinkConnect",
-      "prompt": "ストーンヘンジの石がどの地域から運ばれたかという仮説を検証するには、どんな資料が有効？",
-      "enPrompt": "Which evidence could test a hypothesis about where Stonehenge's stones originated?",
-      "answer": "Comparing mineral and chemical signatures with candidate rock sources",
+      "prompt": "ストーンヘンジの石柱が現在も少しずつ傾いているかを検証するには、どの測定方法が最適？",
+      "enPrompt": "Which method would best test whether the standing stones of Stonehenge are gradually tilting today?",
+      "answer": "Repeat precise angle measurements from stable reference points",
       "photo": "/geography/photos197/gb-1.jpg"
     },
     {
@@ -188,18 +188,18 @@
       "id": "tp-original-image-parallel-d-20261210-b07-bg-019",
       "country": "bg",
       "domain": "language",
-      "prompt": "リラ修道院の壁画を表す fresco は、どのような技法の名称？",
-      "enPrompt": "What technique does fresco refer to in a description of Rila Monastery's wall paintings?",
-      "answer": "Painting onto wet plaster",
+      "prompt": "リラ修道院の壁画を説明する英語で pigment は、絵を構成する何を指す？",
+      "enPrompt": "In a description of wall paintings at Rila Monastery, what is a pigment?",
+      "answer": "A substance that gives colour",
       "photo": "/geography/photos197/bg-2.jpg"
     },
     {
       "id": "tp-original-image-parallel-d-20261210-b07-hu-020",
       "country": "hu",
       "domain": "language",
-      "prompt": "ハンガリーの Hungarian Parliament Building の parliament は どんな ところ？",
-      "enPrompt": "What is a parliament, as in the Hungarian Parliament Building?",
-      "answer": "A body that debates and makes laws",
+      "prompt": "ハンガリーの ぎかいの たてものを しょうかいする riverbank は どこ？",
+      "enPrompt": "What does riverbank mean in a description of the Hungarian Parliament Building?",
+      "answer": "The land along a river's edge",
       "photo": "/geography/photos197/hu-2.jpg"
     },
     {
@@ -238,5 +238,20 @@
       "answer": "03:00 next day",
       "photo": "/geography/photos197/es-2.jpg"
     }
-  ]
+  ],
+  "exactDuplicateCheck": {
+    "comparedRows": 4137,
+    "includesOverlappingBranchCopies": true,
+    "originalBatchDuplicateIdsOrNormalizedPrompts": 0,
+    "manualRevision": "Five related topics revised; revised questions structurally checked, not yet fully re-audited across all snapshots",
+    "snapshots": [
+      "1a90fcf2",
+      "a6366fe5",
+      "7aa87d28",
+      "8661c352",
+      "a6dd2cf9",
+      "6ca6c3e4",
+      "parallel-d prior batches"
+    ]
+  }
 }
