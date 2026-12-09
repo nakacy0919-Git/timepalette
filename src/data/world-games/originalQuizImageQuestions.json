@@ -33552,5 +33552,973 @@
       "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
     }
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-er-b",
+    "country": "er",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Massawa_Eritrea.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/er-2.jpg",
+      "sha256": "fc111d5065ecfe4864cdd801f9997fd1f40da5ab5eafd2d88ada7e6ea8796d49"
+    },
+    "prompt": "マッサワの港町を紹介する英文で、船が荷物を積み降ろしする場所を指す語は？",
+    "choices": [
+      "port",
+      "border",
+      "market",
+      "station"
+    ],
+    "correctIndex": 0,
+    "explanation": "port は船が出入りし、貨物や人を運ぶための港を表す。",
+    "translations": {
+      "en": {
+        "prompt": "Which word describes a place where ships load and unload cargo, such as Massawa?",
+        "choices": [
+          "Port",
+          "Border",
+          "Market",
+          "Station"
+        ],
+        "explanation": "A port is a place where ships load or unload cargo and passengers."
+      }
+    },
+    "observationJa": "マッサワ旧市街",
+    "observationEn": "Historic Massawa",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Massawa_Eritrea.jpg",
+    "photoReview": {
+      "location": "Historic Massawa",
+      "author": "Clay Gilliland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-li-b",
+    "country": "li",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liechtenstein_Schloss_Vaduz.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/li-1.jpg",
+      "sha256": "f30b80e4f538b20265a246f89cb7cb0624d3091a05fbefa172098297d01c64c1"
+    },
+    "prompt": "ファドゥーツの おしろを えいごで しょうかいします。『おしろ』は どの ことば？",
+    "choices": [
+      "tower",
+      "castle",
+      "palace garden",
+      "bridge"
+    ],
+    "correctIndex": 1,
+    "explanation": "castle は おしろを あらわす えいごです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word means a fortified building like Vaduz Castle?",
+        "choices": [
+          "Tower",
+          "Castle",
+          "Palace garden",
+          "Bridge"
+        ],
+        "explanation": "A castle is a fortified building."
+      }
+    },
+    "observationJa": "ファドゥーツ城",
+    "observationEn": "Vaduz Castle",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Liechtenstein_Schloss_Vaduz.jpg",
+    "photoReview": {
+      "location": "Vaduz Castle",
+      "author": "St9191",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ne-b",
+    "country": "ne",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Today%C2%B4s_CBERS4_MUX_A%C3%AFr_and_T%C3%A9n%C3%A9r%C3%A9_Natural_Reserves_image._UNESCO_World_Heritage_Site_in_Northern_Niger.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ne-2.jpg",
+      "sha256": "af41dc5629bae186d64beba993f10f68968742dbbd5513206a826e98038e31ce"
+    },
+    "prompt": "ニジェール北部の衛星写真を使い、砂丘の移動距離を10年間で推定するには？",
+    "choices": [
+      "異なる縮尺の画像をそのまま重ねる",
+      "最も鮮明な1枚だけから速度を求める",
+      "同じ地点の位置を補正した複数年の画像を比較する",
+      "1枚の画像の色の濃淡を比較する"
+    ],
+    "correctIndex": 2,
+    "explanation": "位置と縮尺をそろえた時系列画像で、砂丘の同じ特徴の位置変化を測る。",
+    "translations": {
+      "en": {
+        "prompt": "How could satellite images estimate dune movement in northern Niger over ten years?",
+        "choices": [
+          "Overlay images at different scales without correction",
+          "Calculate speed from the sharpest single image",
+          "Compare georeferenced images of the same site across years",
+          "Compare colors within a single image"
+        ],
+        "explanation": "Georeferenced time-series images allow the displacement of the same dune features to be measured."
+      }
+    },
+    "observationJa": "ニジェールの景観（Today´s CBERS4 MUX Aïr and Ténéré Natural Reserves image. UNESCO World Heritage Site in Northern Niger）",
+    "observationEn": "Today´s CBERS4 MUX Aïr and Ténéré Natural Reserves image. UNESCO World Heritage Site in Northern Niger",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Today%C2%B4s_CBERS4_MUX_A%C3%AFr_and_T%C3%A9n%C3%A9r%C3%A9_Natural_Reserves_image._UNESCO_World_Heritage_Site_in_Northern_Niger.jpg",
+    "photoReview": {
+      "location": "Today´s CBERS4 MUX Aïr and Ténéré Natural Reserves image. UNESCO World Heritage Site in Northern Niger",
+      "author": "Coordenação-Geral de Observação da Terra/INPE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-zm-b",
+    "country": "zm",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victoria_falls,_zambia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zm-1.jpg",
+      "sha256": "e35af8f5ef70be8df5824bc5f2b8654c8eedbb8bd82400003b760d35a178eae2"
+    },
+    "prompt": "ビクトリアの たきを けんがくします。9じ20ぷんに はじまり、40ぷん かかります。おわるのは なんじ？",
+    "choices": [
+      "9じ40ぷん",
+      "10じ20ぷん",
+      "10じ40ぷん",
+      "10じ"
+    ],
+    "correctIndex": 3,
+    "explanation": "9じ20ぷんに 40ぷんを たすと 10じです。",
+    "translations": {
+      "en": {
+        "prompt": "A visit to Victoria Falls starts at 9:20 and lasts 40 minutes. When does it finish?",
+        "choices": [
+          "9:40",
+          "10:20",
+          "10:40",
+          "10:00"
+        ],
+        "explanation": "Adding 40 minutes to 9:20 gives 10:00."
+      }
+    },
+    "observationJa": "モシ・オ・トゥニャ／ヴィクトリアの滝",
+    "observationEn": "Mosi-oa-Tunya / Victoria Falls",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Victoria_falls,_zambia.jpg",
+    "photoReview": {
+      "location": "Mosi-oa-Tunya / Victoria Falls",
+      "author": "Someone35",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-sk-b",
+    "country": "sk",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bansk%C3%A1_%C5%A0tiavnica_-_Nov%C3%BD_z%C3%A1mok1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sk-1.jpg",
+      "sha256": "0ee242893beb92113f77bd19cb8b7559836567eaf138c8864cb8669387099ba1"
+    },
+    "prompt": "バンスカー・シュティアヴニツァの旧鉱山都市で、古い建物の改修前後を公平に比較する写真記録の方法は？",
+    "choices": [
+      "同じ場所・方向から改修前後に撮影する",
+      "改修後の写真だけを残す",
+      "改修前は夜、改修後は昼に限定する",
+      "異なる建物を前後の写真として使う"
+    ],
+    "correctIndex": 0,
+    "explanation": "同じ視点で記録すると、建物の形や保存状態の変化を比較しやすい。",
+    "translations": {
+      "en": {
+        "prompt": "How should photographs document restoration in historic Banská Štiavnica for a fair before-and-after comparison?",
+        "choices": [
+          "Photograph from the same position and direction before and after",
+          "Keep only post-restoration photographs",
+          "Use night photos before and daylight photos after",
+          "Use different buildings for the two photographs"
+        ],
+        "explanation": "Matching viewpoints makes changes in the building easier to compare."
+      }
+    },
+    "observationJa": "スロバキアの景観（Banská Štiavnica - Nový zámok1）",
+    "observationEn": "Banská Štiavnica - Nový zámok1",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bansk%C3%A1_%C5%A0tiavnica_-_Nov%C3%BD_z%C3%A1mok1.jpg",
+    "photoReview": {
+      "location": "Banská Štiavnica - Nový zámok1",
+      "author": "Pudelek (Marcin Szala)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-md-b",
+    "country": "md",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_Orheiul_Vechi,_Orhei,_Moldavia,_2023-11-02,_DD_23.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/md-2.jpg",
+      "sha256": "d46ec97b1d6627a29fc9dd520f0b2b908c9d4449fde33a3145372dc6f553ad06"
+    },
+    "prompt": "オルヘイ・ヴェキの修道院を紹介する英文の monastery は、主にどのような施設を指す？",
+    "choices": [
+      "宗教行事用の野外広場",
+      "修道生活を営む施設",
+      "宗教資料を販売する書店",
+      "宗教美術を展示する美術館"
+    ],
+    "correctIndex": 1,
+    "explanation": "monastery は修道士などが共同で宗教生活を送る修道院を指す。",
+    "translations": {
+      "en": {
+        "prompt": "In a description of Orheiul Vechi, what is a monastery?",
+        "choices": [
+          "An outdoor square for religious events",
+          "A community where people live a monastic religious life",
+          "A shop selling religious books",
+          "A museum displaying religious art"
+        ],
+        "explanation": "A monastery is a place where a religious community lives a monastic life."
+      }
+    },
+    "observationJa": "モルドバの景観（Monasterio Orheiul Vechi, Orhei, Moldavia, 2023-11-02, DD 23）",
+    "observationEn": "Monasterio Orheiul Vechi, Orhei, Moldavia, 2023-11-02, DD 23",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_Orheiul_Vechi,_Orhei,_Moldavia,_2023-11-02,_DD_23.jpg",
+    "photoReview": {
+      "location": "Monasterio Orheiul Vechi, Orhei, Moldavia, 2023-11-02, DD 23",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ug-b",
+    "country": "ug",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bwindi_Impenetrable_National_Park_20190924_080342.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ug-1.jpg",
+      "sha256": "29406b7e97b1b38aee6e80e36d069392900bfc280041f11802c2717592e41593"
+    },
+    "prompt": "ウガンダを紹介する写真です。JICAが2008〜2011年に実施したネリカ米振興事業は、主にどの分野の協力か？",
+    "choices": [
+      "山岳道路の舗装技術",
+      "湖沼での養殖技術",
+      "稲作の生産技術と普及",
+      "野生動物の繁殖技術"
+    ],
+    "correctIndex": 2,
+    "explanation": "ネリカ米振興事業は陸稲の生産性・品質向上や技術普及を支援した。写真は国の景観であり、事業現場ではない。",
+    "translations": {
+      "en": {
+        "prompt": "This photo introduces Uganda. What was the main focus of JICA's 2008–2011 NERICA Rice Promotion Project?",
+        "choices": [
+          "Mountain road paving",
+          "Lake aquaculture techniques",
+          "Rice production techniques and extension",
+          "Wildlife breeding techniques"
+        ],
+        "explanation": "The project supported upland rice production, quality and agricultural extension. The photo is country context, not the project site."
+      }
+    },
+    "observationJa": "ブウィンディ原生国立公園",
+    "observationEn": "Bwindi Impenetrable National Park",
+    "contentSourceUrl": "https://www.jica.go.jp/english/overseas/uganda/information/topics/2024/1545346_53531.html",
+    "photoReview": {
+      "location": "Bwindi Impenetrable National Park",
+      "author": "Josefito123",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Country context photo, not the project or event site; fact supported by separate institutional source."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-uz-b",
+    "country": "uz",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Centre_of_Bukhara_2023.9.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uz-2.jpg",
+      "sha256": "76b926fd185f22aed981087620e722fa07bfa518a4881713daef1a1992f55968"
+    },
+    "prompt": "交易都市ブハラを通じた文化交流を調べる。異なる地域の職人が技法を伝え合ったことを示す最も直接的な資料は？",
+    "choices": [
+      "現在の市内バス路線",
+      "現在の住宅価格の平均",
+      "都市の月別降水量",
+      "職人の移動記録と共通する制作技法"
+    ],
+    "correctIndex": 3,
+    "explanation": "職人の移動記録と制作技法を照合すると、技術伝播の可能性を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence would best support the exchange of craft techniques through the trading city of Bukhara?",
+        "choices": [
+          "Today's city bus routes",
+          "Today's average housing prices",
+          "Monthly rainfall totals",
+          "Records of artisans' movements and shared techniques"
+        ],
+        "explanation": "Movement records and shared techniques help investigate the spread of craftsmanship."
+      }
+    },
+    "observationJa": "ブハラ歴史地区",
+    "observationEn": "Historic Centre of Bukhara",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Centre_of_Bukhara_2023.9.jpg",
+    "photoReview": {
+      "location": "Historic Centre of Bukhara",
+      "author": "ほっきー",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-tj-b",
+    "country": "tj",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tajikistan._Iskander-Kul.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tj-1.jpg",
+      "sha256": "ad0bf0dc3f58f698b159ccf6d4a54c563fa37b070ba361bb1a74235198a99ccb"
+    },
+    "prompt": "イスカンデルクルこを しょうかいする えいごで、『みずうみ』を あらわす ことばは？",
+    "choices": [
+      "lake",
+      "river",
+      "pond",
+      "sea"
+    ],
+    "correctIndex": 0,
+    "explanation": "lake は みずうみを あらわします。",
+    "translations": {
+      "en": {
+        "prompt": "Which word means a lake such as Iskanderkul?",
+        "choices": [
+          "Lake",
+          "River",
+          "Pond",
+          "Sea"
+        ],
+        "explanation": "A lake is an inland body of water."
+      }
+    },
+    "observationJa": "イスカンデルクル湖",
+    "observationEn": "Iskanderkul Lake",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tajikistan._Iskander-Kul.jpg",
+    "photoReview": {
+      "location": "Iskanderkul Lake",
+      "author": "Dan Lundberg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ir-b",
+    "country": "ir",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naqsh-e-jahan.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ir-2.jpg",
+      "sha256": "95c6de27b1261f373fcfe04f63bf4218e571bfb4103767659d9cd9cfe2106a12"
+    },
+    "prompt": "ナクシェ・ジャハーン広場で15:45に集合し、見学に1時間35分かかる予定です。終了予定時刻は？",
+    "choices": [
+      "17:30",
+      "17:20",
+      "16:20",
+      "17:10"
+    ],
+    "correctIndex": 1,
+    "explanation": "15:45から1時間後は16:45。さらに35分で17:20になる。",
+    "translations": {
+      "en": {
+        "prompt": "A visit to Naqsh-e Jahan Square begins at 15:45 and lasts 1 hour 35 minutes. When will it end?",
+        "choices": [
+          "17:30",
+          "17:20",
+          "16:20",
+          "17:10"
+        ],
+        "explanation": "One hour after 15:45 is 16:45; 35 more minutes gives 17:20."
+      }
+    },
+    "observationJa": "イスファハンのイマーム広場",
+    "observationEn": "Naqsh-e Jahan Square",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Naqsh-e-jahan.jpg",
+    "photoReview": {
+      "location": "Naqsh-e Jahan Square",
+      "author": "Ebrdarab",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-rs-b",
+    "country": "rs",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Studenica_monastery_(Manastir_Studenica)_-_by_Pudelek.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/rs-1.jpg",
+      "sha256": "6c406e765472ea7aa16911c1287476212ab243a757a95c6abf9eb6ca8a4dec95"
+    },
+    "prompt": "ストゥデニツァ修道院のような現役の宗教施設で、見学者の写真撮影について最も適切な判断は？",
+    "choices": [
+      "フラッシュを使わなければ必ず撮影できる",
+      "入場料を払えばすべての場所で撮影できる",
+      "施設の撮影規則と利用者のプライバシーを確認する",
+      "屋外であれば人物を必ず自由に撮影できる"
+    ],
+    "correctIndex": 2,
+    "explanation": "宗教施設では場所ごとの規則や個人のプライバシーへの配慮が必要である。",
+    "translations": {
+      "en": {
+        "prompt": "What should visitors consider before photographing an active religious site such as Studenica Monastery?",
+        "choices": [
+          "Assume photography is always allowed without flash",
+          "Assume admission allows photography everywhere",
+          "Check photography rules and people's privacy",
+          "Assume all people outdoors may be freely photographed"
+        ],
+        "explanation": "Site-specific rules and people's privacy must be respected."
+      }
+    },
+    "observationJa": "セルビアの景観（Studenica monastery (Manastir Studenica) - by Pudelek）",
+    "observationEn": "Studenica monastery (Manastir Studenica) - by Pudelek",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Studenica_monastery_(Manastir_Studenica)_-_by_Pudelek.jpg",
+    "photoReview": {
+      "location": "Studenica monastery (Manastir Studenica) - by Pudelek",
+      "author": "Pudelek (Marcin Szala)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-za-b",
+    "country": "za",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robben_Island_Cape_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/za-1.jpg",
+      "sha256": "d53109f7a90a35b03eb28973d67ac88ebc22307288166a2f066b8c91a6173a1d"
+    },
+    "prompt": "ロベン島の歴史展示で、収監された人々の経験を多角的に学ぶために最も適した資料の組合せは？",
+    "choices": [
+      "現在の旅行パンフレット3種類",
+      "現代の地図と気温記録",
+      "映画のあらすじと観客数",
+      "元収監者の証言・公文書・当時の施設記録"
+    ],
+    "correctIndex": 3,
+    "explanation": "性質の異なる一次資料を照合することで、制度と個人の経験の関係を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "Which combination best supports a multi-perspective study of prisoners' experiences on Robben Island?",
+        "choices": [
+          "Three current travel brochures",
+          "Modern maps and temperature records",
+          "Film summaries and audience numbers",
+          "Former prisoners' testimony, official documents and facility records"
+        ],
+        "explanation": "Comparing different primary sources helps relate institutional practices to personal experiences."
+      }
+    },
+    "observationJa": "ロベン島",
+    "observationEn": "Robben Island",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Robben_Island_Cape_Town.jpg",
+    "photoReview": {
+      "location": "Robben Island",
+      "author": "PHParsons",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-il-b",
+    "country": "il",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masada_Israel.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/il-2.jpg",
+      "sha256": "13780d46eabf9fa3fddd23dc53e88b4ad5959969e13ee87d5b59415b88d8d48a"
+    },
+    "prompt": "マサダのような高台の遺跡について、周囲の土地を見渡せる範囲を地形から推定するために必要な資料は？",
+    "choices": [
+      "地形の標高データと観測地点の高さ",
+      "年間の観光客の総数",
+      "石材の色の分類表",
+      "近隣都市の人口密度"
+    ],
+    "correctIndex": 0,
+    "explanation": "標高データと観測地点の高さから、地形に遮られず見通せる範囲を推定できる。",
+    "translations": {
+      "en": {
+        "prompt": "Which data help estimate the area visible from a hilltop archaeological site such as Masada?",
+        "choices": [
+          "Terrain elevation and the observer's height",
+          "Total annual visitor count",
+          "A classification of stone colors",
+          "Population density of nearby cities"
+        ],
+        "explanation": "Elevation and observer height allow terrain-based visibility to be estimated."
+      }
+    },
+    "observationJa": "マサダ",
+    "observationEn": "Masada",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Masada_Israel.jpg",
+    "photoReview": {
+      "location": "Masada",
+      "author": "MotherForker",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-nr-b",
+    "country": "nr",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Living_on_a_Blue_Planet_-_Nauru.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nr-2.jpg",
+      "sha256": "91c2026a5508de3166608c5fdaf4b76a935cfd9ba5f3628b5eaa7a311a020dff"
+    },
+    "prompt": "ナウルの うみべで 10じ30ぷんから 20ぷん かんさつします。おわるのは？",
+    "choices": [
+      "10じ40ぷん",
+      "11じ",
+      "11じ20ぷん",
+      "10じ50ぷん"
+    ],
+    "correctIndex": 3,
+    "explanation": "10じ30ぷんに 20ぷんを たすと 10じ50ぷんです。",
+    "translations": {
+      "en": {
+        "prompt": "A beach observation in Nauru starts at 10:30 and lasts 20 minutes. When does it end?",
+        "choices": [
+          "10:40",
+          "11:00",
+          "11:20",
+          "10:50"
+        ],
+        "explanation": "Adding 20 minutes to 10:30 gives 10:50."
+      }
+    },
+    "observationJa": "ナオエロ（旧称ナウル）の海岸",
+    "observationEn": "Anibare Bay Nauru",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Living_on_a_Blue_Planet_-_Nauru.jpg",
+    "photoReview": {
+      "location": "Anibare Bay Nauru",
+      "author": "Hadi Zaher from Melbourne, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-mn-b",
+    "country": "mn",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley_02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mn-1.jpg",
+      "sha256": "30b4efca9678c83450a35a5765d519d7a5231f4f42a5ab740d77738b17fcfb75"
+    },
+    "prompt": "モンゴルの ヤギの しゃしんです。ヤギを そだてる とき、まいにち ひつような ものは？",
+    "choices": [
+      "えさと みず",
+      "かみと えんぴつ",
+      "いとと はさみ",
+      "えのぐと ふで"
+    ],
+    "correctIndex": 0,
+    "explanation": "ヤギも いきものなので、えさと みずが ひつようです。",
+    "translations": {
+      "en": {
+        "prompt": "The photo shows goats in Mongolia. What do goats need every day?",
+        "choices": [
+          "Food and water",
+          "Paper and pencils",
+          "Thread and scissors",
+          "Paint and brushes"
+        ],
+        "explanation": "Goats need food and water to stay healthy."
+      }
+    },
+    "observationJa": "モンゴルの景観（Goats in Orkhon Valley 02）",
+    "observationEn": "Goats in Orkhon Valley 02",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley_02.jpg",
+    "photoReview": {
+      "location": "Goats in Orkhon Valley 02",
+      "author": "Bernard Gagnon",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ng-b",
+    "country": "ng",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sukur_Cultural_Landscape_(2).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ng-1.jpg",
+      "sha256": "ab1ed0bf8abbebe817e5e788203021f7925888317e32a160805b53e469168e2c"
+    },
+    "prompt": "スクルの文化的景観にある石造の囲いを、地域の建築技術の資料として記録するとき、何を記録すべきか？",
+    "choices": [
+      "周辺の宿泊施設の料金",
+      "石の積み方・接合方法・材料",
+      "見学者の服の色・人数",
+      "撮影者の年齢・国籍"
+    ],
+    "correctIndex": 1,
+    "explanation": "材料や石の組み方は建築技術を理解する直接的な手掛かりとなる。",
+    "translations": {
+      "en": {
+        "prompt": "What should be recorded to study building techniques in the stone enclosures at Sukur?",
+        "choices": [
+          "Prices of nearby hotels",
+          "Stone arrangement, joining methods and materials",
+          "Visitors' clothing colors and numbers",
+          "Photographers' ages and nationalities"
+        ],
+        "explanation": "Materials and construction methods provide direct evidence of building technology."
+      }
+    },
+    "observationJa": "ナイジェリアの景観（Sukur Cultural Landscape (2)）",
+    "observationEn": "Sukur Cultural Landscape (2)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sukur_Cultural_Landscape_(2).jpg",
+    "photoReview": {
+      "location": "Sukur Cultural Landscape (2)",
+      "author": "DipoTayo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ao-b",
+    "country": "ao",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalandula_waterfalls_of_the_Lucala-River_in_Malange,_Angola.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ao.jpg",
+      "sha256": "8da8636de6cdf1d308a0652d53b880aebf3afd8a021270085c72ddf1f837770e"
+    },
+    "prompt": "アンゴラの カランドゥーラの たきです。『たき』を あらわす えいごは？",
+    "choices": [
+      "lake",
+      "spring",
+      "waterfall",
+      "river"
+    ],
+    "correctIndex": 2,
+    "explanation": "waterfall は みずが たかい ところから おちる たきを あらわします。",
+    "translations": {
+      "en": {
+        "prompt": "Which word means a waterfall such as Kalandula Falls in Angola?",
+        "choices": [
+          "Lake",
+          "Spring",
+          "Waterfall",
+          "River"
+        ],
+        "explanation": "A waterfall is water falling from a height."
+      }
+    },
+    "observationJa": "アンゴラのカランドゥーラ滝",
+    "observationEn": "Kalandula Falls, Angola",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kalandula_waterfalls_of_the_Lucala-River_in_Malange,_Angola.JPG",
+    "photoReview": {
+      "location": "Kalandula Falls, Angola",
+      "author": "Paulo César Santos",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-bn-b",
+    "country": "bn",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KAMPONG_AYER,_BRUNEI.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bn.jpg",
+      "sha256": "7e5f7eeb6005f8034e10b35ce04e10da183fd0602e6d3963b3e9bb936b47cca2"
+    },
+    "prompt": "カンポン・アイールの水上集落で通学時の安全を改善する計画では、最初にどの情報を集めるのがよいか？",
+    "choices": [
+      "学校の校歌の長さ",
+      "住居の壁の色の順位",
+      "旅行者の平均滞在日数",
+      "生徒が使う経路と事故・危険箇所の記録"
+    ],
+    "correctIndex": 3,
+    "explanation": "実際の通学経路と危険箇所が分かると、安全対策の優先順位を決めやすい。",
+    "translations": {
+      "en": {
+        "prompt": "What should planners collect first to improve school travel safety in Kampong Ayer?",
+        "choices": [
+          "Length of school songs",
+          "A ranking of house wall colors",
+          "Tourists' average length of stay",
+          "Students' routes and records of accidents or hazards"
+        ],
+        "explanation": "Actual routes and hazard records help prioritize safety measures."
+      }
+    },
+    "observationJa": "カンポン・アイール",
+    "observationEn": "Kampong Ayer",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:KAMPONG_AYER,_BRUNEI.jpg",
+    "photoReview": {
+      "location": "Kampong Ayer",
+      "author": "JERRYE AND ROY KLOTZ MD",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-kn-b",
+    "country": "kn",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brimstone_Hill_Fortress_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kn-1.jpg",
+      "sha256": "a231c9b31cc53afa751887c58f4052d221cb14a676bf4702b72bbad8fc66326a"
+    },
+    "prompt": "ブリムストーン・ヒル要塞のような傾斜地で、同じ距離の二つの経路のうち登りの負担が小さい方を選ぶには、何を比較する？",
+    "choices": [
+      "経路の累積標高上昇と傾斜",
+      "経路の名称の長さ",
+      "入口の案内板の色",
+      "写真の解像度"
+    ],
+    "correctIndex": 0,
+    "explanation": "累積標高上昇と傾斜は歩行時の登りの負担を判断する重要な要素である。",
+    "translations": {
+      "en": {
+        "prompt": "For two routes of equal length near Brimstone Hill Fortress, what helps identify the less demanding uphill route?",
+        "choices": [
+          "Cumulative elevation gain and slope",
+          "Length of route names",
+          "Colors of entrance signs",
+          "Photograph resolution"
+        ],
+        "explanation": "Elevation gain and slope help assess the physical demands of climbing."
+      }
+    },
+    "observationJa": "ブリムストーン・ヒル要塞国立公園",
+    "observationEn": "Brimstone Hill Fortress National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Brimstone_Hill_Fortress_National_Park.jpg",
+    "photoReview": {
+      "location": "Brimstone Hill Fortress National Park",
+      "author": "Thank You (23 Millions+) views",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-kw-b",
+    "country": "kw",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archeological_site_of_Failaka,Kuwait.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kw-1.jpg",
+      "sha256": "612edc1f3a51ecc8db1c2e7740ee0927d085d5f639075fac9909267e82d066f9"
+    },
+    "prompt": "ファイラカ島の発掘で異なる地域に由来する土器が見つかった場合、交易を研究するために有効な分析は？",
+    "choices": [
+      "現代の土産物店の売上比較",
+      "土器の材料・産地・出土層の比較",
+      "土器の写真のファイルサイズ比較",
+      "現在の観光客の国籍比較"
+    ],
+    "correctIndex": 1,
+    "explanation": "材料や産地を調べ、出土層の年代と照合すると、物の移動や交流を研究できる。",
+    "translations": {
+      "en": {
+        "prompt": "If pottery from different regions is found at Failaka, which analysis helps investigate trade?",
+        "choices": [
+          "Compare modern souvenir-shop sales",
+          "Compare materials, origins and archaeological layers",
+          "Compare photo file sizes",
+          "Compare today's tourists' nationalities"
+        ],
+        "explanation": "Origins, materials and archaeological context help reconstruct movements of goods."
+      }
+    },
+    "observationJa": "ファイラカ島の考古遺跡",
+    "observationEn": "Archaeological Sites of Failaka Island",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Archeological_site_of_Failaka,Kuwait.jpg",
+    "photoReview": {
+      "location": "Archaeological Sites of Failaka Island",
+      "author": "Kishore R Sudarsan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-me-b",
+    "country": "me",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kotor_Montenegro.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/me-1.jpg",
+      "sha256": "ad319c42c4162f4777d84810a363afcf625be59756a7c8a1b1558271fcee472e"
+    },
+    "prompt": "コトルの旧市街で案内所の人に、徒歩で港に行けるかを聞く英文として最も適切なのは？",
+    "choices": [
+      "How many harbors are in the world?",
+      "Is the harbor larger than the airport?",
+      "Can I walk to the harbor from here?",
+      "Did you walk to the harbor yesterday?"
+    ],
+    "correctIndex": 2,
+    "explanation": "Can I walk to ... from here? はここから徒歩で行けるかを尋ねる表現。",
+    "translations": {
+      "en": {
+        "prompt": "Which question asks whether you can reach the harbor on foot from Kotor's old town?",
+        "choices": [
+          "How many harbors are in the world?",
+          "Is the harbor larger than the airport?",
+          "Can I walk to the harbor from here?",
+          "Did you walk to the harbor yesterday?"
+        ],
+        "explanation": "The first question asks whether walking from the current location is possible."
+      }
+    },
+    "observationJa": "コトルの自然と文化歴史地域",
+    "observationEn": "Natural and Culturo-Historical Region of Kotor",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kotor_Montenegro.jpg",
+    "photoReview": {
+      "location": "Natural and Culturo-Historical Region of Kotor",
+      "author": "Jason Rogers",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo tied to named location; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-tn-b",
+    "country": "tn",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sidi_Bou_Said_-_Tunisia.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tn-1.jpg",
+      "sha256": "ab58692dd605906fa9bc58fc5e5b2521fb3b403135c32c68fe8b0e13a0643101"
+    },
+    "prompt": "チュニジアのシディ・ブ・サイドを紹介する写真です。2022年にチュニジアで開催された、日本も共催するアフリカ開発に関する国際会議は？",
+    "choices": [
+      "COP 21",
+      "G20大阪サミット",
+      "APEC 2020",
+      "TICAD 8"
+    ],
+    "correctIndex": 3,
+    "explanation": "第8回アフリカ開発会議（TICAD 8）は2022年8月にチュニジアで開催された。写真は開催会場ではない。",
+    "translations": {
+      "en": {
+        "prompt": "The photo introduces Sidi Bou Said, Tunisia. Which international conference on African development, co-organized by Japan, was held in Tunisia in 2022?",
+        "choices": [
+          "COP 21",
+          "G20 Osaka Summit",
+          "APEC 2020",
+          "TICAD 8"
+        ],
+        "explanation": "The eighth Tokyo International Conference on African Development was held in Tunisia in August 2022. The photo is not the conference venue."
+      }
+    },
+    "observationJa": "シディ・ブ・サイド",
+    "observationEn": "Sidi Bou Said",
+    "contentSourceUrl": "https://www.mofa.go.jp/afr/af2/page24e_000325.html",
+    "photoReview": {
+      "location": "Sidi Bou Said",
+      "author": "DrFO.Jr.Tn",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Country context photo, not the project or event site; fact supported by separate institutional source."
   }
 ]
