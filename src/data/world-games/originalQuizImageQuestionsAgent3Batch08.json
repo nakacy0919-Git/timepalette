@@ -1,0 +1,862 @@
+[
+  {
+    "id": "tp-original-image-agent3-20261210-b08-gt-001",
+    "country": "gt",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antigua_Guatemala_-_Volc%C3%A1n_de_Agua.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gt-2.jpg",
+      "sha256": "927cd1a81025c196b55be1e6baf8f1c9ac110b0952e88a54eeb9f33119b3069b"
+    },
+    "prompt": "グアテマラでは日本が協力するBOSAI事業で、フエゴ火山周辺の住民が外部の指示を待たずに避難を判断できるようにした。何を高める取り組み？",
+    "choices": [
+      "火山灰の販売量",
+      "地域住民の防災対応力",
+      "火山の観光収入だけ",
+      "火山の標高"
+    ],
+    "correctIndex": 1,
+    "explanation": "早期警報や防災教育によって住民自身の判断力を高めます。写真の山はフエゴ火山ではなくアグア火山です。",
+    "translations": {
+      "en": {
+        "prompt": "In Guatemala, Japan supported the BOSAI project so communities around Fuego Volcano could make evacuation decisions without waiting for outside instructions. What capacity does this strengthen?",
+        "choices": [
+          "Sales of volcanic ash",
+          "Community disaster preparedness",
+          "Only tourism revenue",
+          "Volcano elevation"
+        ],
+        "explanation": "Early warning and disaster education strengthen local decision-making. The photograph shows Agua Volcano, not Fuego."
+      }
+    },
+    "observationJa": "アンティグア・グアテマラ",
+    "observationEn": "Antigua Guatemala",
+    "contentSourceUrl": "https://www.jica.go.jp/spanish/overseas/guatemala/activities/activity02_10.html",
+    "photoReview": {
+      "location": "Antigua Guatemala",
+      "author": "Josué Goge",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-zw-002",
+    "country": "zw",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Island_in_the_Zambezi_River_at_Mana_Pools_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zw-2.jpg",
+      "sha256": "a0d949a5d0b63926f7aa71f475e2fe1474af8493dc45738a47142dc365bc5c5f"
+    },
+    "prompt": "ジンバブエのニャコンバ灌漑事業を日本が支援した結果、降雨の変動や干ばつに対する農家の対応力が高まった。直接的な仕組みは？",
+    "choices": [
+      "必要な時期に農地へ水を供給できる",
+      "降雨を人工的に常に一定にする",
+      "すべての作物を同じ品種にする",
+      "農地から水を完全に除く"
+    ],
+    "correctIndex": 0,
+    "explanation": "灌漑施設は水の供給を改善し、雨だけに頼らない栽培を可能にします。写真は別の地域のザンベジ川です。",
+    "translations": {
+      "en": {
+        "prompt": "Japan's Nyakomba irrigation support in Zimbabwe improved resilience to rainfall variability. What is the direct mechanism?",
+        "choices": [
+          "Supplying water to farmland when needed",
+          "Keeping rainfall artificially constant",
+          "Replacing all crops with a single variety",
+          "Removing all water from farmland"
+        ],
+        "explanation": "Irrigation reduces dependence on rainfall. The photograph shows the Zambezi River elsewhere in Zimbabwe."
+      }
+    },
+    "observationJa": "マナ・プールズ国立公園",
+    "observationEn": "Mana Pools National Park",
+    "contentSourceUrl": "https://www.jica.go.jp/english/overseas/zimbabwe/information/topics/2022/220531.html",
+    "photoReview": {
+      "location": "Mana Pools National Park",
+      "author": "Babakathy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-do-003",
+    "country": "do",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahia_de_las_Aguilas.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/do-2.jpg",
+      "sha256": "457a23a6233667ade69ae6f05ade0672bd397747dffb20a7804adcb0736ea87e"
+    },
+    "prompt": "ビーチリゾートで知られるドミニカ共和国で、日本が北部の観光開発を支援した際、大型リゾートだけに頼らないため重視したのは？",
+    "choices": [
+      "全国の海岸の立入禁止",
+      "海外企業だけによる観光経営",
+      "観光産業の廃止",
+      "地域の特色を生かした住民主体の観光"
+    ],
+    "correctIndex": 3,
+    "explanation": "JICAは地域性を生かすコミュニティ主体の持続的観光開発を支援しました。写真は同国南西部の海岸です。",
+    "translations": {
+      "en": {
+        "prompt": "In the Dominican Republic, what did Japan support in northern tourism development as an alternative to relying only on large beach resorts?",
+        "choices": [
+          "Closing all beaches",
+          "Tourism managed only by overseas companies",
+          "Ending tourism altogether",
+          "Community-based tourism using local characteristics"
+        ],
+        "explanation": "JICA supported sustainable community-based tourism. The photograph shows a beach in the southwest of the country."
+      }
+    },
+    "observationJa": "バイア・デ・ラス・アギラス",
+    "observationEn": "Bahía de las Águilas",
+    "contentSourceUrl": "https://www.jica.go.jp/overseas/dominicanrep/index.html",
+    "photoReview": {
+      "location": "Bahía de las Águilas",
+      "author": "Scmjht",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-ch-004",
+    "country": "ch",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City_and_the_Aare_river_-_Bern,_Switzerland_-_panoramio.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ch-2.jpg",
+      "sha256": "7456b76133a4572e0ff00a921802903ff29695113667298637791baa85f9de3a"
+    },
+    "prompt": "ベルンの街があるスイスと日本が1864年に最初の修好通商条約を結んだとき、日本はどの時代だった？",
+    "choices": [
+      "大正時代",
+      "昭和時代",
+      "江戸時代",
+      "明治時代"
+    ],
+    "correctIndex": 2,
+    "explanation": "1864年は江戸時代末期で、明治時代の開始は1868年です。",
+    "translations": {
+      "en": {
+        "prompt": "When Switzerland, home to Bern, and Japan concluded their first treaty of friendship and commerce in 1864, which historical period was Japan in?",
+        "choices": [
+          "Taisho period",
+          "Showa period",
+          "Edo period",
+          "Meiji period"
+        ],
+        "explanation": "1864 was near the end of the Edo period. The Meiji period began in 1868."
+      }
+    },
+    "observationJa": "スイスの景観（Old City and the Aare river - Bern, Switzerland - panoramio）",
+    "observationEn": "Old City and the Aare river - Bern, Switzerland - panoramio",
+    "contentSourceUrl": "https://www.ch.emb-japan.go.jp/anniversary2014/history_e.html",
+    "photoReview": {
+      "location": "Old City and the Aare river - Bern, Switzerland - panoramio",
+      "author": "Sergey Ashmarin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-cz-005",
+    "country": "cz",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Prague_Castle_guard.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cz-2.jpg",
+      "sha256": "2e67b9d6226051d84ee319dc5b1b11c5827edd036631714e909a77bc93a97417"
+    },
+    "prompt": "プラハじょうの しゃしんで、ひとが てに つけている しろい ものを えいごで なんと いう？",
+    "choices": [
+      "scarves",
+      "gloves",
+      "socks",
+      "boots"
+    ],
+    "correctIndex": 1,
+    "explanation": "gloves は てぶくろです。",
+    "translations": {
+      "en": {
+        "prompt": "What are the white items worn on the guard's hands called in English?",
+        "choices": [
+          "scarves",
+          "gloves",
+          "socks",
+          "boots"
+        ],
+        "explanation": "Gloves are worn on the hands."
+      }
+    },
+    "observationJa": "チェコの景観（A Prague Castle guard）",
+    "observationEn": "A Prague Castle guard",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:A_Prague_Castle_guard.jpg",
+    "photoReview": {
+      "location": "A Prague Castle guard",
+      "author": "Skelanard (Aleksandr Petukhov)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-hu-006",
+    "country": "hu",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Hungarian_parliament_as_seen_from_Buda_(4888668133).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/hu-2.jpg",
+      "sha256": "47907358a0bba950f18b15355ee1bee1497beb12b89c9997f5af4073c30dd787"
+    },
+    "prompt": "ハンガリーの国会議事堂の中央にある丸みを帯びた屋根を英語で表す語は？",
+    "choices": [
+      "dome",
+      "chimney",
+      "balcony",
+      "fence"
+    ],
+    "correctIndex": 0,
+    "explanation": "dome はドーム状の屋根を表します。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes the rounded central roof of the Hungarian Parliament Building?",
+        "choices": [
+          "dome",
+          "chimney",
+          "balcony",
+          "fence"
+        ],
+        "explanation": "A dome is a rounded roof or covering."
+      }
+    },
+    "observationJa": "ハンガリー国会議事堂",
+    "observationEn": "Hungarian Parliament Building",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Hungarian_parliament_as_seen_from_Buda_(4888668133).jpg",
+    "photoReview": {
+      "location": "Hungarian Parliament Building",
+      "author": "Filip Maljković from Pancevo, Serbia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-at-007",
+    "country": "at",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palacio_de_Sch%C3%B6nbrunn,_Viena,_Austria,_2020-02-02,_DD_10.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/at-2.jpg",
+      "sha256": "65956aa879635915949c20b1c05755e256dc2586dadc4c0e472cc05ccaaaa4f0"
+    },
+    "prompt": "オーストリアの たてものの まんなかに ある くぐれる まるい かたちを えいごで なんと いう？",
+    "choices": [
+      "stair",
+      "bench",
+      "wall",
+      "arch"
+    ],
+    "correctIndex": 3,
+    "explanation": "arch は ゆみの ように まがった こうぞうです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes the curved opening in the middle of this Austrian pavilion?",
+        "choices": [
+          "stair",
+          "bench",
+          "wall",
+          "arch"
+        ],
+        "explanation": "An arch is a curved structure spanning an opening."
+      }
+    },
+    "observationJa": "オーストリアの景観（Palacio de Schönbrunn, Viena, Austria, 2020-02-02, DD 10）",
+    "observationEn": "Palacio de Schönbrunn, Viena, Austria, 2020-02-02, DD 10",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Palacio_de_Sch%C3%B6nbrunn,_Viena,_Austria,_2020-02-02,_DD_10.jpg",
+    "photoReview": {
+      "location": "Palacio de Schönbrunn, Viena, Austria, 2020-02-02, DD 10",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-gt-008",
+    "country": "gt",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antigua_Guatemala_-_Volc%C3%A1n_de_Agua.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gt-2.jpg",
+      "sha256": "927cd1a81025c196b55be1e6baf8f1c9ac110b0952e88a54eeb9f33119b3069b"
+    },
+    "prompt": "アンティグアの通りに敷かれた石の路面を英語で cobblestone street と呼ぶ場合、cobblestone は何を指す？",
+    "choices": [
+      "木製の窓",
+      "街灯の電球",
+      "舗装に使う石",
+      "屋根の瓦"
+    ],
+    "correctIndex": 2,
+    "explanation": "cobblestone は道路などの舗装に使われる石を指します。",
+    "translations": {
+      "en": {
+        "prompt": "In the expression cobblestone street describing Antigua, what does cobblestone refer to?",
+        "choices": [
+          "Wooden windows",
+          "Streetlight bulbs",
+          "Stone used for paving",
+          "Roof tiles"
+        ],
+        "explanation": "Cobblestones are stones used to pave streets."
+      }
+    },
+    "observationJa": "アンティグア・グアテマラ",
+    "observationEn": "Antigua Guatemala",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Antigua_Guatemala_-_Volc%C3%A1n_de_Agua.jpg",
+    "photoReview": {
+      "location": "Antigua Guatemala",
+      "author": "Josué Goge",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-zm-009",
+    "country": "zm",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lower_Zambezi,_Zambia_(2518067857).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zm-2.jpg",
+      "sha256": "12576e0e4751972c81612d5455667e9c6a4f659a8db825b1ff8f642306f22794"
+    },
+    "prompt": "ザンビアの ゾウの くちの そばに ある しろく まがった きばを えいごで なんと いう？",
+    "choices": [
+      "fins",
+      "tusks",
+      "wings",
+      "claws"
+    ],
+    "correctIndex": 1,
+    "explanation": "tusks は ゾウなどの ながい きばです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word names the curved white teeth visible beside the elephant's mouth?",
+        "choices": [
+          "fins",
+          "tusks",
+          "wings",
+          "claws"
+        ],
+        "explanation": "Tusks are long projecting teeth."
+      }
+    },
+    "observationJa": "ローワー・ザンベジ国立公園",
+    "observationEn": "Lower Zambezi National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lower_Zambezi,_Zambia_(2518067857).jpg",
+    "photoReview": {
+      "location": "Lower Zambezi National Park",
+      "author": "Joachim Huber from Switzerland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-hu-010",
+    "country": "hu",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Hungarian_parliament_as_seen_from_Buda_(4888668133).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/hu-2.jpg",
+      "sha256": "47907358a0bba950f18b15355ee1bee1497beb12b89c9997f5af4073c30dd787"
+    },
+    "prompt": "ブダペストの学校は夏時間UTC+2、日本はUTC+9。現地の午後3時以降に開始し、日本では午後10時までに終える30分の交流は可能？",
+    "choices": [
+      "不可能。最も早い開始でも日本で22時になる",
+      "可能。日本で21時に開始できる",
+      "可能。時差は2時間だけ",
+      "可能。現地15時は日本14時"
+    ],
+    "correctIndex": 0,
+    "explanation": "現地15時は日本22時なので、30分の交流は日本22時までに終了できません。",
+    "translations": {
+      "en": {
+        "prompt": "Budapest uses UTC+2 in summer and Japan UTC+9. Can a 30-minute exchange start at or after 15:00 in Budapest and finish by 22:00 in Japan?",
+        "choices": [
+          "No; even the earliest start is 22:00 in Japan",
+          "Yes; it can start at 21:00 in Japan",
+          "Yes; the difference is only two hours",
+          "Yes; 15:00 locally is 14:00 in Japan"
+        ],
+        "explanation": "15:00 in Budapest is 22:00 in Japan, too late for a 30-minute session ending by 22:00."
+      }
+    },
+    "observationJa": "ハンガリー国会議事堂",
+    "observationEn": "Hungarian Parliament Building",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Hungarian Parliament Building",
+      "author": "Filip Maljković from Pancevo, Serbia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-jm-011",
+    "country": "jm",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dunn%27s_River_Falls,_Ocho_Rios,_Jamaica.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jm-2.jpg",
+      "sha256": "1455215d3b1370b32cb32a0d4b0a5fc4502ba3207998ac380ffec3428bc6eea4"
+    },
+    "prompt": "ジャマイカのダンズリバーの滝で現地UTC−5の16:40に撮影を終え、20分で動画を送る。日本UTC+9で受け取りが終わるのは？",
+    "choices": [
+      "翌日6:40",
+      "当日7:00",
+      "翌日5:00",
+      "翌日7:00"
+    ],
+    "correctIndex": 3,
+    "explanation": "現地17:00に14時間を足すと日本の翌日7:00です。",
+    "translations": {
+      "en": {
+        "prompt": "Filming at Dunn's River Falls ends at 16:40 in Jamaica (UTC−5). A video takes 20 minutes to transfer. When is it received in Japan (UTC+9)?",
+        "choices": [
+          "06:40 the next day",
+          "07:00 the same day",
+          "05:00 the next day",
+          "07:00 the next day"
+        ],
+        "explanation": "17:00 in Jamaica plus 14 hours gives 07:00 the next day in Japan."
+      }
+    },
+    "observationJa": "ダンズ・リバー・フォールズ",
+    "observationEn": "Dunn's River Falls",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Dunn's River Falls",
+      "author": "User: (WT-shared) Bz3rk at  wts wikivoyage",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-tg-012",
+    "country": "tg",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waterfalls_from_Akwapim-Togo_range.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tg-2.jpg",
+      "sha256": "e760415d7d41620bbf2fd7f6e95e1e3bc2b4e91dcb0a8f8607c63563a206c297"
+    },
+    "prompt": "トーゴの滝からのライブ配信を現地UTC+0の13:15に始める。日本UTC+9では23時までに終了したい。最大何分間配信できる？",
+    "choices": [
+      "30分",
+      "75分",
+      "45分",
+      "15分"
+    ],
+    "correctIndex": 2,
+    "explanation": "現地13:15は日本22:15です。23:00まで45分あります。",
+    "translations": {
+      "en": {
+        "prompt": "A live broadcast from a waterfall in Togo (UTC+0) starts at 13:15. How long can it last if it must finish by 23:00 in Japan (UTC+9)?",
+        "choices": [
+          "30 minutes",
+          "75 minutes",
+          "45 minutes",
+          "15 minutes"
+        ],
+        "explanation": "13:15 in Togo corresponds to 22:15 in Japan, leaving 45 minutes."
+      }
+    },
+    "observationJa": "クパリメ周辺の滝",
+    "observationEn": "Waterfalls near Kpalimé",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Waterfalls near Kpalimé",
+      "author": "Akiwumi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-at-013",
+    "country": "at",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palacio_de_Sch%C3%B6nbrunn,_Viena,_Austria,_2020-02-02,_DD_10.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/at-2.jpg",
+      "sha256": "65956aa879635915949c20b1c05755e256dc2586dadc4c0e472cc05ccaaaa4f0"
+    },
+    "prompt": "ウィーンの現地正午は、冬UTC+1と夏UTC+2で日本UTC+9の時刻が異なる。日本で19時に視聴したい場合、現地正午と一致するのは？",
+    "choices": [
+      "どちらでもない",
+      "夏のみ",
+      "冬のみ",
+      "両方"
+    ],
+    "correctIndex": 1,
+    "explanation": "冬の現地12時は日本20時、夏は19時です。",
+    "translations": {
+      "en": {
+        "prompt": "Vienna uses UTC+1 in winter and UTC+2 in summer. In which season does local noon coincide with 19:00 in Japan (UTC+9)?",
+        "choices": [
+          "Neither",
+          "Summer only",
+          "Winter only",
+          "Both"
+        ],
+        "explanation": "Local noon is 20:00 in Japan in winter and 19:00 in summer."
+      }
+    },
+    "observationJa": "オーストリアの景観（Palacio de Schönbrunn, Viena, Austria, 2020-02-02, DD 10）",
+    "observationEn": "Palacio de Schönbrunn, Viena, Austria, 2020-02-02, DD 10",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Palacio de Schönbrunn, Viena, Austria, 2020-02-02, DD 10",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-do-014",
+    "country": "do",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahia_de_las_Aguilas.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/do-2.jpg",
+      "sha256": "457a23a6233667ade69ae6f05ade0672bd397747dffb20a7804adcb0736ea87e"
+    },
+    "prompt": "ドミニカきょうわこくの しゃしんで、なみが うちよせる しろい すなの ばしょを なんと いう？",
+    "choices": [
+      "すなはま",
+      "そうげん",
+      "ひょうが",
+      "どうくつ"
+    ],
+    "correctIndex": 0,
+    "explanation": "すなはまは うみの そばに すなが たまった ばしょです。",
+    "translations": {
+      "en": {
+        "prompt": "What is the white sandy area beside the sea in this Dominican Republic photo called?",
+        "choices": [
+          "A sandy beach",
+          "A grassland",
+          "A glacier",
+          "A cave"
+        ],
+        "explanation": "A sandy beach is a shore covered with sand."
+      }
+    },
+    "observationJa": "バイア・デ・ラス・アギラス",
+    "observationEn": "Bahía de las Águilas",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bahia_de_las_Aguilas.jpg",
+    "photoReview": {
+      "location": "Bahía de las Águilas",
+      "author": "Scmjht",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-zw-015",
+    "country": "zw",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Island_in_the_Zambezi_River_at_Mana_Pools_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zw-2.jpg",
+      "sha256": "a0d949a5d0b63926f7aa71f475e2fe1474af8493dc45738a47142dc365bc5c5f"
+    },
+    "prompt": "ザンベジ川の写真のような川の中州が増水時に水没する可能性があるのはなぜ？",
+    "choices": [
+      "中州は増水時に必ず海へ移動するから",
+      "川底がすべて岩に変わるから",
+      "増水で水の密度が必ずゼロになるから",
+      "川の水位が中州の高さを超えることがあるから"
+    ],
+    "correctIndex": 3,
+    "explanation": "増水で水位が上がり、中州の地面を上回ると水没します。",
+    "translations": {
+      "en": {
+        "prompt": "Why can a river island like the one pictured in the Zambezi become submerged during high water?",
+        "choices": [
+          "The island always moves to the ocean",
+          "The entire riverbed turns to rock",
+          "Water density always becomes zero",
+          "The river level can rise above the island surface"
+        ],
+        "explanation": "Rising water can cover low-lying islands."
+      }
+    },
+    "observationJa": "マナ・プールズ国立公園",
+    "observationEn": "Mana Pools National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Island_in_the_Zambezi_River_at_Mana_Pools_National_Park.jpg",
+    "photoReview": {
+      "location": "Mana Pools National Park",
+      "author": "Babakathy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-cz-016",
+    "country": "cz",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Prague_Castle_guard.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cz-2.jpg",
+      "sha256": "2e67b9d6226051d84ee319dc5b1b11c5827edd036631714e909a77bc93a97417"
+    },
+    "prompt": "プラハ城の衛兵の写真から、公的な儀礼の服装を研究する際、当時と現在の制服の違いを調べるのに適切な資料は？",
+    "choices": [
+      "城の周辺の気温だけ",
+      "現在の交通量だけ",
+      "年代が明記された制服写真と規定",
+      "観光客の靴のサイズ"
+    ],
+    "correctIndex": 2,
+    "explanation": "年代と服装規定が分かると、時代による変化を根拠をもって比較できます。",
+    "translations": {
+      "en": {
+        "prompt": "To study how ceremonial uniforms at Prague Castle have changed over time, which evidence is useful?",
+        "choices": [
+          "Only temperatures near the castle",
+          "Only current traffic volumes",
+          "Dated uniform photographs and regulations",
+          "Tourists' shoe sizes"
+        ],
+        "explanation": "Dated records and dress regulations support historical comparison."
+      }
+    },
+    "observationJa": "チェコの景観（A Prague Castle guard）",
+    "observationEn": "A Prague Castle guard",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:A_Prague_Castle_guard.jpg",
+    "photoReview": {
+      "location": "A Prague Castle guard",
+      "author": "Skelanard (Aleksandr Petukhov)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-ch-017",
+    "country": "ch",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City_and_the_Aare_river_-_Bern,_Switzerland_-_panoramio.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ch-2.jpg",
+      "sha256": "7456b76133a4572e0ff00a921802903ff29695113667298637791baa85f9de3a"
+    },
+    "prompt": "ベルンの川沿いに歴史的建物が並ぶ写真です。歴史的街並みを保ちながら住み続けるため、改修計画で両立すべきなのは？",
+    "choices": [
+      "外壁の色を毎年変えること",
+      "文化的価値の保全と安全・居住性能",
+      "外観の全面撤去と観光客数だけ",
+      "建物への入居の永久禁止"
+    ],
+    "correctIndex": 1,
+    "explanation": "歴史的価値を尊重しつつ、安全性や生活に必要な性能を確保することが重要です。",
+    "translations": {
+      "en": {
+        "prompt": "When renovating historic riverside housing like that in Bern, what goals should be balanced to keep it livable?",
+        "choices": [
+          "Changing exterior colors every year",
+          "Heritage conservation and safety and living standards",
+          "Demolishing all facades and maximizing visitors only",
+          "Permanently banning residents"
+        ],
+        "explanation": "Renovation should respect heritage while ensuring safe and suitable living conditions."
+      }
+    },
+    "observationJa": "スイスの景観（Old City and the Aare river - Bern, Switzerland - panoramio）",
+    "observationEn": "Old City and the Aare river - Bern, Switzerland - panoramio",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City_and_the_Aare_river_-_Bern,_Switzerland_-_panoramio.jpg",
+    "photoReview": {
+      "location": "Old City and the Aare river - Bern, Switzerland - panoramio",
+      "author": "Sergey Ashmarin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-at-018",
+    "country": "at",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palacio_de_Sch%C3%B6nbrunn,_Viena,_Austria,_2020-02-02,_DD_10.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/at-2.jpg",
+      "sha256": "65956aa879635915949c20b1c05755e256dc2586dadc4c0e472cc05ccaaaa4f0"
+    },
+    "prompt": "シェーンブルン宮殿の庭園建築の写真で中央のアーチを通る縦の線を考えます。左右の柱や装飾の配置がおおむね鏡のように対応する特徴は？",
+    "choices": [
+      "線対称",
+      "点対称だけ",
+      "平行移動だけ",
+      "拡大のみ"
+    ],
+    "correctIndex": 0,
+    "explanation": "中央の縦線を軸に左右の配置が対応するため、線対称の特徴が見られます。細部まで完全に一致するとは限りません。",
+    "translations": {
+      "en": {
+        "prompt": "Consider a vertical line through the center of the arch in this Schönbrunn garden pavilion. What property describes the roughly mirror-like arrangement of columns on either side?",
+        "choices": [
+          "Reflection symmetry",
+          "Only rotational symmetry through 180 degrees",
+          "Only translation",
+          "Only enlargement"
+        ],
+        "explanation": "The composition is approximately symmetric across a vertical axis."
+      }
+    },
+    "observationJa": "オーストリアの景観（Palacio de Schönbrunn, Viena, Austria, 2020-02-02, DD 10）",
+    "observationEn": "Palacio de Schönbrunn, Viena, Austria, 2020-02-02, DD 10",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Palacio_de_Sch%C3%B6nbrunn,_Viena,_Austria,_2020-02-02,_DD_10.jpg",
+    "photoReview": {
+      "location": "Palacio de Schönbrunn, Viena, Austria, 2020-02-02, DD 10",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-jm-019",
+    "country": "jm",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dunn%27s_River_Falls,_Ocho_Rios,_Jamaica.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jm-2.jpg",
+      "sha256": "1455215d3b1370b32cb32a0d4b0a5fc4502ba3207998ac380ffec3428bc6eea4"
+    },
+    "prompt": "ダンズリバーの滝のような段状の水流で、ある段を毎秒0.5立方メートルの水が通ると仮定する。2分間に通過する水量は？",
+    "choices": [
+      "1立方メートル",
+      "30立方メートル",
+      "120立方メートル",
+      "60立方メートル"
+    ],
+    "correctIndex": 3,
+    "explanation": "2分は120秒なので0.5×120=60立方メートルです。実際の流量を示す値ではありません。",
+    "translations": {
+      "en": {
+        "prompt": "Suppose 0.5 cubic meters of water per second flows over one step of Dunn's River Falls. How much passes in two minutes?",
+        "choices": [
+          "1 cubic meter",
+          "30 cubic meters",
+          "120 cubic meters",
+          "60 cubic meters"
+        ],
+        "explanation": "Two minutes is 120 seconds; 0.5 × 120 = 60 cubic meters. This is a hypothetical flow rate."
+      }
+    },
+    "observationJa": "ダンズ・リバー・フォールズ",
+    "observationEn": "Dunn's River Falls",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Dunn%27s_River_Falls,_Ocho_Rios,_Jamaica.jpg",
+    "photoReview": {
+      "location": "Dunn's River Falls",
+      "author": "User: (WT-shared) Bz3rk at  wts wikivoyage",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b08-zm-020",
+    "country": "zm",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lower_Zambezi,_Zambia_(2518067857).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zm-2.jpg",
+      "sha256": "12576e0e4751972c81612d5455667e9c6a4f659a8db825b1ff8f642306f22794"
+    },
+    "prompt": "ザンビアの水辺でゾウを観察した写真をもとに、ゾウが昼と夜のどちらに水辺を多く利用するか調べたい。適切な調査方法は？",
+    "choices": [
+      "写真の明るさだけで利用回数を決める",
+      "異なる季節の昼夜を一度ずつ比較する",
+      "昼夜とも同じ観測地点・時間幅で複数日記録する",
+      "昼間だけ観察して夜間を推測する"
+    ],
+    "correctIndex": 2,
+    "explanation": "昼夜の調査条件をそろえ、複数日記録することで利用頻度を比較しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers compare daytime and nighttime use of waterside habitats by elephants in Zambia?",
+        "choices": [
+          "Use photo brightness to determine visit frequency",
+          "Compare one day and one night in different seasons",
+          "Record multiple days at the same locations with comparable day and night observation periods",
+          "Observe only during the day and guess nighttime use"
+        ],
+        "explanation": "Comparable repeated observations reduce sampling bias."
+      }
+    },
+    "observationJa": "ローワー・ザンベジ国立公園",
+    "observationEn": "Lower Zambezi National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lower_Zambezi,_Zambia_(2518067857).jpg",
+    "photoReview": {
+      "location": "Lower Zambezi National Park",
+      "author": "Joachim Huber from Switzerland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]
