@@ -1,5 +1,5 @@
-// One distinct regional topic per prefecture; the first answer of each fact row is correct.
-// Image sources are resolved separately and must pass licensing and loading checks.
+// One distinct regional topic per prefecture; first fact answer is correct.
+// Photos are pinned separately and require license and load checks.
 export const JAPAN_PREFECTURE_TOPICS = [
   [
     "01",
@@ -318,7 +318,7 @@ export const JAPAN_PREFECTURE_TOPICS = [
     "鋸山",
     "のこぎりやま",
     "Mount Nokogiri",
-    "Mount Nokogiri",
+    "Mount Nokogiri (Chiba)",
     "place",
     "鋸山の切り立った岩壁の一部は何によって形成された？",
     "What helped create some of the steep rock faces of Mount Nokogiri?",
@@ -399,24 +399,24 @@ export const JAPAN_PREFECTURE_TOPICS = [
     "新潟県",
     "にいがたけん",
     "Niigata",
-    "佐渡島",
-    "さどがしま",
-    "Sado Island",
-    "Sado Island",
-    "place",
-    "佐渡島の歴史を特徴づける産業は？",
-    "Which industry is particularly significant in Sado Island's history?",
+    "佐渡金山",
+    "さどきんざん",
+    "Sado Gold Mine",
+    "Sado mine",
+    "lifeCulture",
+    "佐渡金山で歴史的に採掘された主な金属は？",
+    "Which metals were historically mined at Sado Gold Mine?",
     [
-      "金銀の採掘",
-      "石油の海上精製だけ",
-      "サトウキビ製糖だけ",
-      "航空機製造だけ"
+      "金と銀",
+      "アルミニウムだけ",
+      "チタンだけ",
+      "リチウムだけ"
     ],
     [
-      "Gold and silver mining",
-      "Offshore oil refining alone",
-      "Sugarcane processing alone",
-      "Aircraft manufacturing alone"
+      "Gold and silver",
+      "Only aluminium",
+      "Only titanium",
+      "Only lithium"
     ],
     "佐渡では金銀の採掘が長く行われ、鉱山文化が発展しました。",
     "Gold and silver were mined on Sado for centuries, shaping its mining heritage."
@@ -1242,7 +1242,7 @@ export const JAPAN_PREFECTURE_TOPICS = [
     "高千穂峡",
     "たかちほきょう",
     "Takachiho Gorge",
-    "Takachiho Gorge",
+    "Takachiho, Miyazaki",
     "place",
     "高千穂峡の柱状の岩壁は何と関係する？",
     "What are the column-like rock faces of Takachiho Gorge associated with?",
