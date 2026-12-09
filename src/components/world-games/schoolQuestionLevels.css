@@ -37,3 +37,29 @@
 
 /* Five accessible direction choices: keep touch targets generous on phones and tablets. */
 .wg-guided-choices.wg-journey-headings{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.wg-journey-headings button{min-width:0;min-height:92px;padding:8px}.wg-journey-headings button:first-child{grid-column:1/-1;min-height:70px}.wg-journey-headings button strong{white-space:normal}.wg-journey-headings button small{white-space:normal;overflow-wrap:anywhere}@media(max-width:600px){.wg-guided-choices.wg-journey-headings{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.wg-journey-headings button{min-height:86px}.wg-journey-headings button small{font-size:11px}}
+
+/* Compact, directly visible learning choices in all World Games themes. */
+.wg-quick-learning .wg-wizard-body{gap:6px!important;align-content:start}
+.wg-quick-learning .wg-wizard-body>p[role=status]{margin:0;font-size:11px;line-height:1.25;color:#55728e}
+.wg-quick-learning .wg-guided-choices{gap:7px;padding:0 2px 3px}
+.wg-quick-learning .wg-guided-choices button{min-height:58px;padding:5px 8px;gap:2px}
+.wg-quick-learning .wg-guided-choices button>span{font-size:20px}
+.wg-quick-learning .wg-guided-choices button strong{font-size:clamp(15px,1.6vw,21px)}
+.wg-quick-learning .wg-guided-choices button small{font-size:10px}
+.wg-quick-learning .wg-school-choices.wg-three-levels{grid-template-columns:repeat(3,minmax(0,1fr))}
+.wg-quick-learning .wg-learning-direct{display:grid;gap:7px;margin:0;padding:8px 10px 10px;border:1px solid #c6dbea;border-radius:13px;background:#f7fbff;min-width:0}
+.wg-quick-learning .wg-learning-type,.wg-quick-learning .wg-learning-category-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.wg-quick-learning .wg-learning-category-head h3 small{font-size:11px;font-weight:650;color:#55728e;margin-left:8px}
+.wg-quick-learning .wg-type-choices,.wg-quick-learning .wg-category-actions{display:flex;gap:6px;flex-wrap:wrap}
+.wg-quick-learning .wg-type-choices button,.wg-quick-learning .wg-category-actions button,.wg-quick-learning .wg-learning-status button{border:1px solid #b2cde3;background:#fff;color:#194676;border-radius:9px;padding:6px 10px;font-size:12px;font-weight:800;min-height:32px;cursor:pointer}
+.wg-quick-learning .wg-type-choices button[aria-pressed=true]{border-color:#0877ed;background:#d9efff;box-shadow:0 0 0 1px #9dcdf5}
+.wg-quick-learning .wg-domain-cards{grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;padding-bottom:3px}
+.wg-quick-learning .wg-domain-cards button{min-height:66px!important;padding:5px 3px;gap:2px;border-radius:11px;min-width:0}
+.wg-quick-learning .wg-domain-icon{font-size:23px!important;line-height:1.1}
+.wg-quick-learning .wg-domain-cards strong{font-size:clamp(11px,1.1vw,15px);line-height:1.2;white-space:normal}
+.wg-quick-learning .wg-domain-cards small{font-size:10px}
+.wg-quick-learning .wg-domain-check{width:17px!important;height:17px!important;font-size:11px}
+.wg-quick-learning .wg-learning-status{font-size:11px;color:#55728e}
+@media(max-width:850px){.wg-quick-learning .wg-domain-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.wg-quick-learning .wg-learning-direct{padding:6px;gap:5px}.wg-quick-learning .wg-learning-type{align-items:flex-start}.wg-quick-learning .wg-type-choices{display:grid;grid-template-columns:1fr 1fr;width:100%}.wg-quick-learning .wg-type-choices button{padding:4px;font-size:11px}.wg-quick-learning .wg-domain-cards button{min-height:57px!important}.wg-quick-learning .wg-guided-choices button{min-height:49px}.wg-quick-learning .wg-domain-icon{font-size:19px!important}.wg-quick-learning .wg-category-actions button{min-height:28px;padding:4px 8px}}
+@media(min-width:851px) and (max-height:780px){.wg-arcade .wg-setup-overlay .wg-quick-learning{padding:13px 18px!important;gap:6px}.wg-quick-learning .wg-wizard-head{padding:7px 14px!important}.wg-quick-learning .wg-wizard-head h2{font-size:26px!important}.wg-quick-learning .wg-wizard-footer{padding-top:5px}.wg-quick-learning .wg-guided-choices button{min-height:55px}}
