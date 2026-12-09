@@ -1,0 +1,690 @@
+[
+  {
+    "id": "tp-original-image-agent3-20261210-b06-kg-001",
+    "country": "kg",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(42812885110).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kg-2.jpg",
+      "sha256": "e047fdd61a052ea6d648fc8edf07c0326aae5ca09ec140f435aca715eb82edda"
+    },
+    "prompt": "イシク・クル湖の周辺で始まった日本の協力による一村一品運動では、地域の経済を元気にするために何を重視した？",
+    "choices": [
+      "地域の小規模事業をなくすこと",
+      "地域の材料を生かした特産品の開発",
+      "外国の製品だけを販売すること",
+      "すべての村で同じ商品を作ること"
+    ],
+    "correctIndex": 1,
+    "explanation": "地域の素材を生かした商品づくりと販売を支援し、地域の収入や雇用を増やすことが目的です。",
+    "translations": {
+      "en": {
+        "prompt": "What does the Japan-supported One Village One Product initiative, which began around Issyk-Kul, emphasize to strengthen local economies?",
+        "choices": [
+          "Eliminating small local businesses",
+          "Developing distinctive products using local materials",
+          "Selling only foreign products",
+          "Making identical products in every village"
+        ],
+        "explanation": "The initiative supports locally distinctive products and marketing to improve incomes and employment."
+      }
+    },
+    "observationJa": "イシク・クル湖",
+    "observationEn": "Lake Issyk-Kul",
+    "contentSourceUrl": "https://www.jica.go.jp/information/topics/2022/20230124_01.html",
+    "photoReview": {
+      "location": "Lake Issyk-Kul",
+      "author": "Ninara from Helsinki, Finland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b06-np-002",
+    "country": "np",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-2.jpg",
+      "sha256": "6b0050924b70e9bec0db39c7a8ce4f18839378e33e7519398b1e371f7ad98c88"
+    },
+    "prompt": "ヒマラヤの山々が見えるネパールのナムチェ・バザールの写真です。1975年に日本の田部井淳子さんが達成した登山の世界初の記録は？",
+    "choices": [
+      "女性として初めてエベレスト登頂",
+      "女性として初めて富士山登頂",
+      "女性として初めて南極点到達",
+      "女性として初めてキリマンジャロ登頂"
+    ],
+    "correctIndex": 0,
+    "explanation": "田部井淳子さんは1975年5月16日に女性として世界で初めてエベレストに登頂しました。写真の山はエベレストそのものではありません。",
+    "translations": {
+      "en": {
+        "prompt": "This photo shows the Himalayan town of Namche Bazaar. What world-first mountaineering achievement did Japan's Junko Tabei accomplish in 1975?",
+        "choices": [
+          "First woman to summit Everest",
+          "First woman to summit Mount Fuji",
+          "First woman to reach the South Pole",
+          "First woman to summit Kilimanjaro"
+        ],
+        "explanation": "Tabei became the first woman to summit Everest on May 16, 1975. The peaks in the photo are not claimed to be Everest."
+      }
+    },
+    "observationJa": "ネパール・ナムチェバザールの町と山々",
+    "observationEn": "Namche Bazaar facing Kongde Ri towards west",
+    "contentSourceUrl": "https://www.np.emb-japan.go.jp/history/himalaya.html",
+    "photoReview": {
+      "location": "Namche Bazaar facing Kongde Ri towards west",
+      "author": "Nirojsedhai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b06-ke-003",
+    "country": "ke",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ke-2.jpg",
+      "sha256": "78409ac8264a4087a362bc9f6ace480b1c69558db38b87446575689863b527e6"
+    },
+    "prompt": "写真はケニアのラム旧市街です。同じ国のモンバサ港を日本が整備することは、ウガンダなどの内陸国にも利益をもたらします。その主な理由は？",
+    "choices": [
+      "内陸国が新たに海岸線を取得するため",
+      "モンバサがウガンダの首都になるため",
+      "すべての陸上輸送が不要になるため",
+      "内陸国の輸出入貨物もこの港を経由するため"
+    ],
+    "correctIndex": 3,
+    "explanation": "モンバサ港はケニアだけでなく周辺の内陸国にとっても国際物流の拠点です。写真はモンバサではなくラムです。",
+    "translations": {
+      "en": {
+        "prompt": "This photo shows Lamu in Kenya. Why can Japan-supported improvements to Kenya's separate port of Mombasa also benefit landlocked Uganda?",
+        "choices": [
+          "Landlocked countries acquire new coastlines",
+          "Mombasa becomes Uganda's capital",
+          "All land transport becomes unnecessary",
+          "Landlocked countries use the port for imports and exports"
+        ],
+        "explanation": "Mombasa handles international cargo for Kenya and nearby landlocked countries. This image shows Lamu, not Mombasa."
+      }
+    },
+    "observationJa": "ラム旧市街",
+    "observationEn": "Lamu Old Town",
+    "contentSourceUrl": "https://www.jica.go.jp/oda/project/KE-P30/",
+    "photoReview": {
+      "location": "Lamu Old Town",
+      "author": "Almaddy2022",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b06-kz-004",
+    "country": "kz",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petroglyphs_in_Tamgaly,_Kazakhstan_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kz-2.jpg",
+      "sha256": "adb541f40c170d6e60984fd59e634fb4415dd75188bedf66070540a44e84b8cc"
+    },
+    "prompt": "岩絵のあるカザフスタンでは、独立後に日本が新首都の都市計画作成を支援しました。JICAが紹介するその都市は？",
+    "choices": [
+      "タシュケント",
+      "ビシュケク",
+      "アスタナ",
+      "アルマトイ"
+    ],
+    "correctIndex": 2,
+    "explanation": "JICAは独立後のカザフスタンのアスタナの都市計画やインフラ整備を支援しました。写真はタンガリの岩絵です。",
+    "translations": {
+      "en": {
+        "prompt": "In Kazakhstan, home to the rock carvings shown here, Japan supported urban planning for the new capital after independence. Which city was it?",
+        "choices": [
+          "Tashkent",
+          "Bishkek",
+          "Astana",
+          "Almaty"
+        ],
+        "explanation": "JICA supported urban planning and infrastructure in Astana. The photograph shows Tamgaly rock art."
+      }
+    },
+    "observationJa": "タムガリの岩絵群",
+    "observationEn": "Petroglyphs of Tamgaly",
+    "contentSourceUrl": "https://www.jica.go.jp/overseas/kazakhstan/",
+    "photoReview": {
+      "location": "Petroglyphs of Tamgaly",
+      "author": "Ninaras",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b06-gr-005",
+    "country": "gr",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meteora_-Greece-_Kalambaka.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gr-2.jpg",
+      "sha256": "4921c6c2a9a85d435148fa2add5846accce124332eb37ad74df962c83714e8e4"
+    },
+    "prompt": "ギリシャの メテオラの しゃしんを みて、いわが たかく そびえる けしきを ただしく せつめいした えいごは どれ？",
+    "choices": [
+      "A train crosses a bridge.",
+      "Tall rocks rise above the trees.",
+      "A ship sails across the sea.",
+      "Snow covers a city street."
+    ],
+    "correctIndex": 1,
+    "explanation": "きの うえに たかい いわが そびえています。",
+    "translations": {
+      "en": {
+        "prompt": "Which English sentence best describes this photo of Meteora?",
+        "choices": [
+          "A train crosses a bridge.",
+          "Tall rocks rise above the trees.",
+          "A ship sails across the sea.",
+          "Snow covers a city street."
+        ],
+        "explanation": "Tall rock formations rise above the trees."
+      }
+    },
+    "observationJa": "メテオラ",
+    "observationEn": "Meteora",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Meteora_-Greece-_Kalambaka.jpg",
+    "photoReview": {
+      "location": "Meteora",
+      "author": "Dimitris9444",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b06-dk-006",
+    "country": "dk",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roskilde_Cathedral_dk.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dk-2.jpg",
+      "sha256": "7f65bdfe13a22d3091e6f90707265481a3953ea66f5b5055f9ecd62f2706c961"
+    },
+    "prompt": "デンマークの しゃしんの たてものに ある、とがった とうの さきを えいごで spire と いいます。どんな かたち？",
+    "choices": [
+      "うえに いくほど ほそく とがる",
+      "まるい ボールの かたち",
+      "ひらたい しかくの かたち",
+      "したに だけ ひろがる あな"
+    ],
+    "correctIndex": 0,
+    "explanation": "spire は たかく ほそく とがった とうなどを あらわします。",
+    "translations": {
+      "en": {
+        "prompt": "What shape does the word spire describe on the building in this photograph from Denmark?",
+        "choices": [
+          "A tall structure tapering to a point",
+          "A round ball",
+          "A flat square",
+          "A hole widening downward"
+        ],
+        "explanation": "A spire is a tall pointed structure."
+      }
+    },
+    "observationJa": "ロスキレ大聖堂",
+    "observationEn": "Roskilde Cathedral",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Roskilde_Cathedral_dk.jpg",
+    "photoReview": {
+      "location": "Roskilde Cathedral",
+      "author": "FaceMePLS from The Hague, The Netherlands",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b06-kg-007",
+    "country": "kg",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(42812885110).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kg-2.jpg",
+      "sha256": "e047fdd61a052ea6d648fc8edf07c0326aae5ca09ec140f435aca715eb82edda"
+    },
+    "prompt": "イシク・クル湖の写真を英語で説明するとき、遠くの山と手前の木を区別する表現 foreground はどこを指す？",
+    "choices": [
+      "写真の奥",
+      "写真の上端だけ",
+      "写真の外側",
+      "写真の手前"
+    ],
+    "correctIndex": 3,
+    "explanation": "foreground は写真や絵の手前の部分を表します。",
+    "translations": {
+      "en": {
+        "prompt": "In describing this Issyk-Kul photo, which part does foreground refer to?",
+        "choices": [
+          "The distant part",
+          "Only the top edge",
+          "The area outside the photo",
+          "The part closest to the viewer"
+        ],
+        "explanation": "Foreground refers to the part of an image closest to the viewer."
+      }
+    },
+    "observationJa": "イシク・クル湖",
+    "observationEn": "Lake Issyk-Kul",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(42812885110).jpg",
+    "photoReview": {
+      "location": "Lake Issyk-Kul",
+      "author": "Ninara from Helsinki, Finland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b06-kz-008",
+    "country": "kz",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petroglyphs_in_Tamgaly,_Kazakhstan_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kz-2.jpg",
+      "sha256": "adb541f40c170d6e60984fd59e634fb4415dd75188bedf66070540a44e84b8cc"
+    },
+    "prompt": "タンガリの岩絵を紹介する英文 Rock carvings の carving は、この写真ではどのようなものを指す？",
+    "choices": [
+      "布に縫われた図柄",
+      "水面に映った図柄",
+      "岩に刻まれた図柄",
+      "紙に印刷された図柄"
+    ],
+    "correctIndex": 2,
+    "explanation": "carving は材料を削ったり刻んだりして作られたものです。",
+    "translations": {
+      "en": {
+        "prompt": "In the phrase rock carvings describing Tamgaly, what does carving refer to?",
+        "choices": [
+          "A design sewn into cloth",
+          "A design reflected in water",
+          "A design cut into rock",
+          "A design printed on paper"
+        ],
+        "explanation": "A carving is formed by cutting into a material."
+      }
+    },
+    "observationJa": "タムガリの岩絵群",
+    "observationEn": "Petroglyphs of Tamgaly",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Petroglyphs_in_Tamgaly,_Kazakhstan_01.jpg",
+    "photoReview": {
+      "location": "Petroglyphs of Tamgaly",
+      "author": "Ninaras",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b06-dk-009",
+    "country": "dk",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roskilde_Cathedral_dk.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dk-2.jpg",
+      "sha256": "7f65bdfe13a22d3091e6f90707265481a3953ea66f5b5055f9ecd62f2706c961"
+    },
+    "prompt": "ロスキレの見学を現地9:20から75分間行う計画です。夏時間UTC+2、日本UTC+9とすると、日本では見学終了は何時？",
+    "choices": [
+      "19:35",
+      "17:35",
+      "16:35",
+      "18:35"
+    ],
+    "correctIndex": 1,
+    "explanation": "現地10:35に7時間を加えると日本17:35です。",
+    "translations": {
+      "en": {
+        "prompt": "A 75-minute visit in Roskilde begins at 09:20 local daylight time (UTC+2). When does it finish in Japan (UTC+9)?",
+        "choices": [
+          "19:35",
+          "17:35",
+          "16:35",
+          "18:35"
+        ],
+        "explanation": "The local finish is 10:35; add seven hours."
+      }
+    },
+    "observationJa": "ロスキレ大聖堂",
+    "observationEn": "Roskilde Cathedral",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Roskilde Cathedral",
+      "author": "FaceMePLS from The Hague, The Netherlands",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b06-kz-010",
+    "country": "kz",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petroglyphs_in_Tamgaly,_Kazakhstan_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kz-2.jpg",
+      "sha256": "adb541f40c170d6e60984fd59e634fb4415dd75188bedf66070540a44e84b8cc"
+    },
+    "prompt": "タンガリの写真を紹介するカザフスタンの学校（UTC+5）と日本の学校（UTC+9）が、それぞれ現地9:00〜15:00に30分の交流をする。日本側が開始できる最も早い時刻は？",
+    "choices": [
+      "13:00",
+      "12:30",
+      "9:00",
+      "14:30"
+    ],
+    "correctIndex": 0,
+    "explanation": "カザフスタンの9:00は日本13:00です。日本で15:00までに終えられるため条件を満たします。",
+    "translations": {
+      "en": {
+        "prompt": "Schools in Kazakhstan (UTC+5) and Japan (UTC+9) plan a 30-minute exchange entirely within 09:00–15:00 at both locations. What is the earliest Japanese start time?",
+        "choices": [
+          "13:00",
+          "12:30",
+          "09:00",
+          "14:30"
+        ],
+        "explanation": "09:00 in Kazakhstan corresponds to 13:00 in Japan, and the meeting can finish before 15:00."
+      }
+    },
+    "observationJa": "タムガリの岩絵群",
+    "observationEn": "Petroglyphs of Tamgaly",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Petroglyphs of Tamgaly",
+      "author": "Ninaras",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b06-np-011",
+    "country": "np",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-2.jpg",
+      "sha256": "6b0050924b70e9bec0db39c7a8ce4f18839378e33e7519398b1e371f7ad98c88"
+    },
+    "prompt": "ナムチェ・バザールから現地時間（UTC+5:45）17:50に動画を送り、転送に25分かかる。日本（UTC+9）で受け取りが完了する時刻は？",
+    "choices": [
+      "21:05",
+      "20:30",
+      "22:15",
+      "21:30"
+    ],
+    "correctIndex": 3,
+    "explanation": "現地17:50は日本21:05です。25分後は21:30になります。",
+    "translations": {
+      "en": {
+        "prompt": "A video leaves Namche Bazaar at 17:50 local time (UTC+5:45), taking 25 minutes to transfer. When is it received in Japan (UTC+9)?",
+        "choices": [
+          "21:05",
+          "20:30",
+          "22:15",
+          "21:30"
+        ],
+        "explanation": "17:50 locally is 21:05 in Japan; add 25 minutes."
+      }
+    },
+    "observationJa": "ネパール・ナムチェバザールの町と山々",
+    "observationEn": "Namche Bazaar facing Kongde Ri towards west",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Namche Bazaar facing Kongde Ri towards west",
+      "author": "Nirojsedhai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b06-ke-012",
+    "country": "ke",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ke-2.jpg",
+      "sha256": "78409ac8264a4087a362bc9f6ace480b1c69558db38b87446575689863b527e6"
+    },
+    "prompt": "ラムの まちの しゃしんでは、みなとに ふねが とまっています。うみを わたって まちへ にもつを はこぶ ときに つかえる のりものは？",
+    "choices": [
+      "でんしゃ",
+      "じてんしゃ",
+      "ふね",
+      "バス"
+    ],
+    "correctIndex": 2,
+    "explanation": "ふねは みずの うえを すすみ、にもつや ひとを はこべます。",
+    "translations": {
+      "en": {
+        "prompt": "Boats are visible in the harbor at Lamu. Which vehicle can carry goods across the sea to the town?",
+        "choices": [
+          "A train",
+          "A bicycle",
+          "A boat",
+          "A bus"
+        ],
+        "explanation": "Boats can transport goods and people over water."
+      }
+    },
+    "observationJa": "ラム旧市街",
+    "observationEn": "Lamu Old Town",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+    "photoReview": {
+      "location": "Lamu Old Town",
+      "author": "Almaddy2022",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b06-gr-013",
+    "country": "gr",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meteora_-Greece-_Kalambaka.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gr-2.jpg",
+      "sha256": "4921c6c2a9a85d435148fa2add5846accce124332eb37ad74df962c83714e8e4"
+    },
+    "prompt": "メテオラの写真にある岩柱の高さを測るため、水平な場所から岩の頂上への仰角を45度と測った。観測点から岩の真下までの水平距離が50mで、目の高さを無視すると岩柱の高さは？",
+    "choices": [
+      "約71m",
+      "50m",
+      "25m",
+      "100m"
+    ],
+    "correctIndex": 1,
+    "explanation": "直角三角形でtan45度=1なので、高さは水平距離と等しく50mです。これは仮定した測定値による計算です。",
+    "translations": {
+      "en": {
+        "prompt": "To estimate a Meteora rock pillar's height, suppose the angle of elevation is 45° and the horizontal distance to its base is 50 m. Ignoring eye height, what is its height?",
+        "choices": [
+          "About 71 m",
+          "50 m",
+          "25 m",
+          "100 m"
+        ],
+        "explanation": "Since tan 45° = 1, the height equals the horizontal distance. These are hypothetical measurements."
+      }
+    },
+    "observationJa": "メテオラ",
+    "observationEn": "Meteora",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Meteora_-Greece-_Kalambaka.jpg",
+    "photoReview": {
+      "location": "Meteora",
+      "author": "Dimitris9444",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b06-kg-014",
+    "country": "kg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(42812885110).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kg-2.jpg",
+      "sha256": "e047fdd61a052ea6d648fc8edf07c0326aae5ca09ec140f435aca715eb82edda"
+    },
+    "prompt": "イシク・クル湖の写真のような湖で、水位が長期的に変化する原因を調べる際、どのデータの組み合わせが水収支の分析に役立つ？",
+    "choices": [
+      "流入河川の水量・降水量・蒸発量",
+      "湖の写真の色・撮影者の名前・ファイル名",
+      "観光客の国籍・通貨・言語",
+      "周辺の道路標識・店の数・郵便番号"
+    ],
+    "correctIndex": 0,
+    "explanation": "湖の水収支を分析するには、水が入る量と出る量に関係するデータを組み合わせます。",
+    "translations": {
+      "en": {
+        "prompt": "Which measurements help analyze long-term water balance in a lake like Issyk-Kul?",
+        "choices": [
+          "River inflow, precipitation and evaporation",
+          "Photo colors, photographer names and filenames",
+          "Tourists' nationalities, currencies and languages",
+          "Road signs, shop counts and postal codes"
+        ],
+        "explanation": "Water-balance analysis requires data on inputs and losses of water."
+      }
+    },
+    "observationJa": "イシク・クル湖",
+    "observationEn": "Lake Issyk-Kul",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(42812885110).jpg",
+    "photoReview": {
+      "location": "Lake Issyk-Kul",
+      "author": "Ninara from Helsinki, Finland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b06-np-015",
+    "country": "np",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-2.jpg",
+      "sha256": "6b0050924b70e9bec0db39c7a8ce4f18839378e33e7519398b1e371f7ad98c88"
+    },
+    "prompt": "ナムチェ・バザールの しゃしんで、まちの うしろの やまの たかい ところを おおっている しろい ものは？",
+    "choices": [
+      "しおの やま",
+      "しろい すな",
+      "わたの はたけ",
+      "ゆきや こおり"
+    ],
+    "correctIndex": 3,
+    "explanation": "たかい やまでは きおんが ひくく、ゆきや こおりが のこる ことが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What covers the high mountain peaks behind Namche Bazaar in this photo?",
+        "choices": [
+          "Piles of salt",
+          "White sand",
+          "Cotton fields",
+          "Snow and ice"
+        ],
+        "explanation": "Snow and ice can remain at high elevations where temperatures are low."
+      }
+    },
+    "observationJa": "ネパール・ナムチェバザールの町と山々",
+    "observationEn": "Namche Bazaar facing Kongde Ri towards west",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "photoReview": {
+      "location": "Namche Bazaar facing Kongde Ri towards west",
+      "author": "Nirojsedhai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b06-dk-016",
+    "country": "dk",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roskilde_Cathedral_dk.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dk-2.jpg",
+      "sha256": "7f65bdfe13a22d3091e6f90707265481a3953ea66f5b5055f9ecd62f2706c961"
+    },
+    "prompt": "ロスキレ大聖堂の写真に見られる赤褐色の小さな直方体を積み上げる建築材料は何？",
+    "choices": [
+      "大理石の一枚板",
+      "鋼板",
+      "れんが",
+      "竹"
+    ],
+    "correctIndex": 2,
+    "explanation": "写真に見える外壁の材料はれんがです。ロスキレ大聖堂は北ヨーロッパの初期のれんが造りゴシック大聖堂として知られます。",
+    "translations": {
+      "en": {
+        "prompt": "Which building material forms the reddish-brown rectangular units visible in Roskilde Cathedral's walls?",
+        "choices": [
+          "Single marble slabs",
+          "Steel sheets",
+          "Brick",
+          "Bamboo"
+        ],
+        "explanation": "The walls are brick. Roskilde is known as an early brick Gothic cathedral in northern Europe."
+      }
+    },
+    "observationJa": "ロスキレ大聖堂",
+    "observationEn": "Roskilde Cathedral",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/695/",
+    "photoReview": {
+      "location": "Roskilde Cathedral",
+      "author": "FaceMePLS from The Hague, The Netherlands",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]
