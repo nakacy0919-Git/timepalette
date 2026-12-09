@@ -10,6 +10,7 @@ import {buildOriginalImageQuestions} from '../../utils/worldOriginalImageQuestio
 import {buildPhotoWave2,buildOriginalDataWave} from '../../utils/worldOriginalQuizWave2.js';
 import {getGeography197Profile} from '../../utils/geography197';
 import {makeLocalGameBank} from '../../utils/worldGameBank';
+import {loadJapanPhotoQuestions,replaceJapanGameQuestions} from '../../utils/japanPhotoQuestionBank.js';
 import {loadAiaPracticeBank} from '../../utils/aiaPracticeBank.js';
 import {loadSchoolQuestionBank,provisionalGrade,SCHOOL_LEVELS,rubySegments} from '../../utils/schoolQuestionBank.js';
 import {localizeQuestion} from '../../utils/worldGameLanguage';
@@ -219,7 +220,9 @@ export default function WorldGameHub({onBackHome,initialMode}){
  useEffect(()=>{let active=true;setPracticeStatus('loading');loadAiaPracticeBank().then(items=>{if(active){setPractice(items);setPracticeStatus('ready');}}).catch(()=>{if(active)setPracticeStatus('error');});return()=>{active=false;};},[practiceRetry]);
  const [includeOriginalPreview,setIncludeOriginalPreview]=useState(preset.includeOriginalPreview===true||preset.questionSet==='preview');
  const originalDrafts=useMemo(()=>includeOriginalPreview&&!photoOnly?getOriginalDrafts():[],[includeOriginalPreview,photoOnly]);
- const allBank=useMemo(()=>uniqueQuestions(photoOnly?originalImageBank:[...originalDrafts,...baseBank,...school.questions,...(includePractice?practice:[])]).map(q=>provisionalGrade(q,school.index)),[includePractice,practice,school,photoOnly,originalDrafts]);
+ const [japanQuestions,setJapanQuestions]=useState([]),[japanPhotosReady,setJapanPhotosReady]=useState(false);
+ useEffect(()=>{let active=true;loadJapanPhotoQuestions().then(items=>{if(active){setJapanQuestions(items);setJapanPhotosReady(true);}}).catch(()=>{if(active)setJapanPhotosReady(true);});return()=>{active=false;};},[]);
+ const allBank=useMemo(()=>uniqueQuestions(replaceJapanGameQuestions(photoOnly?originalImageBank:[...originalDrafts,...baseBank,...school.questions,...(includePractice?practice:[])],japanQuestions)).map(q=>provisionalGrade(q,school.index)),[includePractice,practice,school,photoOnly,originalDrafts,japanQuestions]);
  const bank=useMemo(()=>allBank.filter(q=>q.gradeBand===grade),[allBank,grade]);
  const [online,setOnline]=useState(false);
  const [step,setStep]=useState(0),[countryPage,setCountryPage]=useState(0);
@@ -256,7 +259,7 @@ export default function WorldGameHub({onBackHome,initialMode}){
  const session=useJourneyRoom({game,setGame,config:{speed:journeySpeed,teacher,timer},onGuestGame:(state,cfg)=>{setJourneySpeed(cfg.speed);setTeacher(cfg.teacher);setTimer(cfg.timer);setGame(state);setRoomLobby(false);}});
  const wizardSteps=[{id:'region',title:'冒険する地域・国',icon:'🌍',desc:'好きな地域・国を選ぼう。最初は全世界！'},{id:'learning',title:'出題内容を選ぼう',icon:'📚',desc:'学年と出題言語を選択。カテゴリー等は詳細設定へ。'},{id:'rules',title:'プレイ設定',icon:'🎮',desc:'問題数、チーム数やゲームのルールを設定。'},{id:'confirm',title:'出発の準備',icon:'🚀',desc:'チーム名と設定を確認して、ゲームを始めよう！'}];
  const currentStep=wizardSteps[Math.min(step,3)],stepId=currentStep.id,lastStep=stepId==='confirm';
- const bankLoading=!photoOnly&&(schoolStatus==='loading'||(includePractice&&practiceStatus==='loading'));
+ const bankLoading=(selected.includes('jp')&&!japanPhotosReady)||(!photoOnly&&(schoolStatus==='loading'||(includePractice&&practiceStatus==='loading')));
  const stepBlocked=(stepId==='region'&&!selected.length)||(stepId==='learning'&&(!pool.length||bankLoading));
  const chooseAllDomains=()=>setDomains(DOMAINS.map(([id])=>id));
  const toggle=iso=>setSelected(s=>s.includes(iso)?s.filter(x=>x!==iso):[...s,iso]);
