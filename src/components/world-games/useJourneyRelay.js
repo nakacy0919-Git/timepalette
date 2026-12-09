@@ -84,7 +84,7 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
    if(e.status===404||e.status===403){fail(e.message);return;}
    setNotice('通信が不安定です。自動で再接続しています…');
   }
-  if(id===epoch.current)pollTimer.current=setTimeout(()=>poll(id),document.hidden?3500:gameRef.current?850:1200);
+  if(id===epoch.current&&!(roomRef.current?.role==='guest'&&gameRef.current?.phase==='finished'))pollTimer.current=setTimeout(()=>poll(id),document.hidden?3500:gameRef.current?.phase==='finished'?3500:gameRef.current?850:1200);
  };
  const enter=async(role,code,teamCount,hostPlays=true,name='')=>{
   reset();const id=epoch.current,s={token:token(),...(code?{code}:{})};

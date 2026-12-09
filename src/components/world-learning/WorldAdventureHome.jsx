@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowRight, Compass, Globe2, Shuffle, Trophy, Map, Dices } from 'lucide-react';
+import { ArrowRight, Compass, Globe2, Shuffle, Trophy, Dices } from 'lucide-react';
 import HomeToolsButton from '../navigation/HomeToolsButton';
 import timePaletteLogo from '../../assets/branding/timepalette_global_adventure_logo.png';
 import openingBackground from '../../assets/opening/timepalette_opening_background.png';
@@ -10,7 +10,6 @@ const ACTIVITIES=[
  {id:'adventure',name:'Adventure',ja:'世界の冒険学習',description:'世界の国をめぐり、6つの分野で学ぶ',Icon:Compass},
  {id:'shuffle',name:'Shuffle',ja:'世界ランダムクイズ',description:'国・地域を選んでランダム4択',Icon:Shuffle},
  {id:'battle',name:'Quiz Battle',ja:'世界クイズ対抗戦',description:'みんなで答えるチーム対抗戦',Icon:Trophy},
- {id:'territory',name:'Territory',ja:'世界陣取りゲーム',description:'クイズに正解してエリアを広げよう',Icon:Map},
  {id:'journey',name:'Journey',ja:'世界旅行すごろく',description:'旅をしてTimePalette Moneyを集めよう',Icon:Dices},
 ];
 function ActivityTile({activity,onSelect}){
@@ -37,10 +36,10 @@ export default function WorldAdventureHome({onExploreWorld,onOpenTool,onOpenGame
     <div className="tp-home-copy">
      <div className="tp-home-tag"><Globe2 size={15}/> EXPLORE · LEARN · PLAY</div>
      <h1>世界を、<span>ゲームで冒険する。</span></h1>
-     <p>5つのアクティビティで、世界の知識と出会い、学びをもっと楽しく。</p>
+     <p>4つのアクティビティで、世界の知識と出会い、学びをもっと楽しく。</p>
     </div>
    </section>
-   <section className="tp-home-activities" aria-label="5つのアクティビティ">
+   <section className="tp-home-activities" aria-label="4つのアクティビティ">
     <div className="tp-home-grid">{ACTIVITIES.map(activity=><ActivityTile key={activity.id} activity={activity} onSelect={select}/>)}</div>
    </section>
   </div>
