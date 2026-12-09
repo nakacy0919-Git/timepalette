@@ -47,3 +47,17 @@ jobs:
           endpoint=$(grep -Eo 'https://timepalette-battle-rush-api\.[a-z0-9-]+\.workers\.dev' "$RUNNER_TEMP/rush-deploy.log" | head -n1)
           test -n "$endpoint"
           node scripts/smoke-battle-rush-cloudflare.mjs "$endpoint"
+  verify-live:
+    needs: verify
+    if: github.event.head_commit.message == 'Verify deployed Battle Rush endpoint'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - name: Verify already deployed Worker
+        run: node scripts/smoke-battle-rush-cloudflare.mjs https://timepalette-battle-rush-api.nakacy0919.workers.dev
