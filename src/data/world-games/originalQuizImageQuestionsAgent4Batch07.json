@@ -643,48 +643,5 @@
       "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
     }
-  },
-  {
-    "id": "tp-original-image-agent4-20261210-bz-133",
-    "country": "bz",
-    "gradeBand": "high",
-    "domain": "thinkConnect",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Blue_Hole,_Belize.png",
-    "localPhotoPin": {
-      "deliveryUrl": "/geography/photos/bz.png",
-      "sha256": "6913ee560f68dbf3169797322e62f86108acc6d00862cdee0569f7a0293b488e"
-    },
-    "prompt": "ベリーズのブルーホールのような海洋観光地で、観光船の係留によるサンゴ礁への影響を減らす方法として適切なのは？",
-    "choices": [
-      "毎回サンゴの上にいかりを下ろす",
-      "浅瀬のサンゴに船を乗り上げさせる",
-      "サンゴを切り取って係留場所を作る",
-      "指定された係留ブイを利用してサンゴへの投錨を避ける"
-    ],
-    "correctIndex": 3,
-    "explanation": "指定された係留設備を利用すれば、いかりによるサンゴ礁の損傷を減らすことができます。",
-    "translations": {
-      "en": {
-        "prompt": "How can tourist boats reduce anchoring damage to reefs at a marine destination such as Belize's Blue Hole?",
-        "choices": [
-          "Drop anchors directly onto coral each time",
-          "Run boats aground on shallow reefs",
-          "Cut coral away to make moorings",
-          "Use designated mooring buoys instead of anchoring on coral"
-        ],
-        "explanation": "Designated moorings can reduce damage caused by anchors."
-      }
-    },
-    "observationJa": "グレート・ブルーホール",
-    "observationEn": "Great Blue Hole",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Blue_Hole,_Belize.png",
-    "photoReview": {
-      "location": "Great Blue Hole",
-      "author": "SentinelHub",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "review": "existing-local-asset-metadata-matched",
-      "reviewDate": "2026-12-10"
-    }
   }
 ]
