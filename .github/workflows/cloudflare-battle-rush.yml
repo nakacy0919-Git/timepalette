@@ -1,0 +1,49 @@
+name: Cloudflare Battle Rush deployment
+on:
+  push:
+    branches: [feat/battle-rush-cloudflare-20261209]
+permissions:
+  contents: read
+concurrency:
+  group: battle-rush-cloudflare
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: node --test tests/battleRush.test.mjs
+      - run: node --check cloudflare/timepalette-battle-rush-api/src/index.js
+      - run: npx --yes wrangler@4.172.1 deploy --dry-run --config cloudflare/timepalette-battle-rush-api/wrangler.toml --outdir "$RUNNER_TEMP/battle-rush"
+  deploy:
+    needs: verify
+    if: github.event.head_commit.message == 'Deploy approved Battle Rush Cloudflare Worker'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: cloudflare-staging
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - name: Deploy isolated new Worker
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          npx --yes wrangler@4.172.1 deploy --config cloudflare/timepalette-battle-rush-api/wrangler.toml | tee "$RUNNER_TEMP/rush-deploy.log"
+      - name: Verify live game communication
+        run: |
+          set -euo pipefail
+          endpoint=$(grep -Eo 'https://timepalette-battle-rush-api\.[a-z0-9-]+\.workers\.dev' "$RUNNER_TEMP/rush-deploy.log" | head -n1)
+          test -n "$endpoint"
+          node scripts/smoke-battle-rush-cloudflare.mjs "$endpoint"
