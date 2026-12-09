@@ -1,0 +1,948 @@
+[
+  {
+    "id": "tp-original-image-agent4-20261210-pt-060",
+    "country": "pt",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belem_Tower.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pt-1.jpg",
+      "sha256": "9f9d11d5df42f31340f5d84e41166bd0304602a370d910614eac614300b65f1c"
+    },
+    "prompt": "ポルトガルの ベレンの とうは、かわの そばに あります。かわの みずが ふえると、かわぎしの ひくい ところは どうなる ことが ある？",
+    "choices": [
+      "みずに つかる",
+      "いつも かんそうする",
+      "かわから とおざかる",
+      "やまの てっぺんに なる"
+    ],
+    "correctIndex": 0,
+    "explanation": "かわの みずが ふえると、ひくい ところが みずに つかる ことが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What can happen to low ground beside the river near Belém Tower when the river level rises?",
+        "choices": [
+          "It can become flooded",
+          "It always becomes dry",
+          "It moves away from the river",
+          "It becomes a mountain summit"
+        ],
+        "explanation": "Rising river water can flood low-lying ground."
+      }
+    },
+    "observationJa": "ベレンの塔",
+    "observationEn": "Belém Tower",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Belem_Tower.jpg",
+    "photoReview": {
+      "location": "Belém Tower",
+      "author": "César Torres",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-no-062",
+    "country": "no",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_Norwegian_Fjords_%E2%80%93_Geirangerfjord_and_N%C3%A6r%C3%B8yfjord-113749.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/no-1.jpg",
+      "sha256": "c6f1a0adfdab3f6b55c7199d021f72e491b62e5487ccd0a8ae4f1d3101c14cd3"
+    },
+    "prompt": "ノルウェーの フィヨルドを ふねで みるとき、ふねの なかで あんぜんの ために きる ものは？",
+    "choices": [
+      "スキーの くつ",
+      "ねまき",
+      "きゅうめいどうい",
+      "エプロン"
+    ],
+    "correctIndex": 2,
+    "explanation": "きゅうめいどういは みずに おちた ときに うかぶ ための たすけに なります。",
+    "translations": {
+      "en": {
+        "prompt": "What should passengers wear for water safety when required on a boat visiting Norway's fjords?",
+        "choices": [
+          "Ski boots",
+          "Pajamas",
+          "A life jacket",
+          "An apron"
+        ],
+        "explanation": "A life jacket helps a person stay afloat in water."
+      }
+    },
+    "observationJa": "ノルウェーの景観（West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113749）",
+    "observationEn": "West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113749",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:West_Norwegian_Fjords_%E2%80%93_Geirangerfjord_and_N%C3%A6r%C3%B8yfjord-113749.jpg",
+    "photoReview": {
+      "location": "West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113749",
+      "author": "Vesna Vujicic-Lugassy",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-se-063",
+    "country": "se",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholm_Sweden_Royal-Domain-of_Drottningholm-03.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/se-1.jpg",
+      "sha256": "7835a8bca3a1d440aaf3f74d01be092f18a9f37277a7051cd11fa35ab0ec64da"
+    },
+    "prompt": "スウェーデンの きゅうでんの ような ふるい たてものを、みらいの こどもたちにも のこすために たいせつな ことは？",
+    "choices": [
+      "かべに じゆうに らくがきする",
+      "まいにち かべを けずる",
+      "れきしを しらべずに こわす",
+      "こわれた ところを なおして まもる"
+    ],
+    "correctIndex": 3,
+    "explanation": "ふるい たてものを ていねいに まもると、つぎの せだいにも つたえられます。",
+    "translations": {
+      "en": {
+        "prompt": "How can people help preserve historic buildings such as Sweden's royal palace for future children?",
+        "choices": [
+          "Write graffiti freely on walls",
+          "Scrape the walls every day",
+          "Demolish them without studying their history",
+          "Maintain and repair damaged parts carefully"
+        ],
+        "explanation": "Careful conservation passes historic buildings on to future generations."
+      }
+    },
+    "observationJa": "スウェーデンの景観（Stockholm Sweden Royal-Domain-of Drottningholm-03）",
+    "observationEn": "Stockholm Sweden Royal-Domain-of Drottningholm-03",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholm_Sweden_Royal-Domain-of_Drottningholm-03.jpg",
+    "photoReview": {
+      "location": "Stockholm Sweden Royal-Domain-of Drottningholm-03",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-lv-064",
+    "country": "lv",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gauja_National_Park_Latvia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lv-1.jpg",
+      "sha256": "056309446c401e13dc7155701c4d6d58b45a8c8c11e4d59deaf53d8ebb8dacb6"
+    },
+    "prompt": "ラトビアの ガウヤこくりつこうえんの ような もりで、きの はが あつまって できる かげは、ひなたと くらべて どうなりやすい？",
+    "choices": [
+      "すずしく なる",
+      "いつも あつく なる",
+      "かならず こおる",
+      "ひかりが つよく なる"
+    ],
+    "correctIndex": 0,
+    "explanation": "はが ひかりを さえぎるので、かげは ひなたより すずしく なる ことが あります。",
+    "translations": {
+      "en": {
+        "prompt": "How does shade beneath trees in a forest such as Gauja National Park usually compare with direct sunlight?",
+        "choices": [
+          "It tends to be cooler",
+          "It is always hotter",
+          "It always freezes",
+          "It receives stronger sunlight"
+        ],
+        "explanation": "Leaves block direct sunlight, so shaded areas can be cooler."
+      }
+    },
+    "observationJa": "ガウヤ国立公園",
+    "observationEn": "Gauja National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Gauja_National_Park_Latvia.jpg",
+    "photoReview": {
+      "location": "Gauja National Park",
+      "author": "Raul Cortez999",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-mt-065",
+    "country": "mt",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_Gate,_Valletta_002.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mt-2.jpg",
+      "sha256": "3c7db3dd2cf6c4c802464d16335eff1ee89b197eef4271f73bd73cb961c7ee74"
+    },
+    "prompt": "マルタの バレッタの まちの いりぐちに ある ゲートは、ひとが まちに はいる ときの なにに なる？",
+    "choices": [
+      "ふねの いかり",
+      "とおりみち",
+      "ねる ばしょ",
+      "りょうりの なべ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ゲートは ひとが はいったり でたり する ばしょに なります。",
+    "translations": {
+      "en": {
+        "prompt": "What function does a city gate such as the one in Valletta serve for people entering the city?",
+        "choices": [
+          "A ship's anchor",
+          "A passageway",
+          "A place to sleep",
+          "A cooking pot"
+        ],
+        "explanation": "A gate provides a passage for entering or leaving a place."
+      }
+    },
+    "observationJa": "マルタの景観（City Gate, Valletta 002）",
+    "observationEn": "City Gate, Valletta 002",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:City_Gate,_Valletta_002.jpg",
+    "photoReview": {
+      "location": "City Gate, Valletta 002",
+      "author": "Matthew Axiak",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-qa-066",
+    "country": "qa",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khor_Al_Adaid_Inland_Sea_and_desert_in_Katar.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/qa-2.jpg",
+      "sha256": "257106bc11254b8f976c5b47b76a9d12a297f7d022fb4f09a732d12bbec62ef5"
+    },
+    "prompt": "カタールの すなおかで、かぜが ふくと うごきやすい ものは どれ？",
+    "choices": [
+      "とおくの やま",
+      "うみの そこに ある おおきな いし",
+      "じめんの こまかな すな",
+      "おおきな いわ"
+    ],
+    "correctIndex": 2,
+    "explanation": "かぜは こまかな すなを はこぶ ことが できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which material on Qatar's sand dunes can wind move most easily?",
+        "choices": [
+          "A distant mountain",
+          "A huge rock on the seabed",
+          "Loose fine sand",
+          "A large boulder"
+        ],
+        "explanation": "Wind can carry loose fine sand."
+      }
+    },
+    "observationJa": "ホール・アル・ウデイド",
+    "observationEn": "Khor Al Adaid",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Khor_Al_Adaid_Inland_Sea_and_desert_in_Katar.jpg",
+    "photoReview": {
+      "location": "Khor Al Adaid",
+      "author": "FLASHPACKER TRAVELGUIDE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-az-067",
+    "country": "az",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baku_Maiden_Tower.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/az-2.jpg",
+      "sha256": "2ad9ffa704a101bcdf3209e28f21a1f4fe5c83c1568d6bc594080b427be30e8a"
+    },
+    "prompt": "バクーの おとめの とうを みる じかんが 40ぷん、つぎの ばしょまで あるく じかんが 20ぷんです。あわせて なんじかん？",
+    "choices": [
+      "30ぷん",
+      "1じかん30ぷん",
+      "2じかん",
+      "1じかん"
+    ],
+    "correctIndex": 3,
+    "explanation": "40ぷんと20ぷんを たすと60ぷんで、1じかんです。",
+    "translations": {
+      "en": {
+        "prompt": "You spend 40 minutes visiting the Maiden Tower and 20 minutes walking to the next site. How much time is that in total?",
+        "choices": [
+          "30 minutes",
+          "1 hour 30 minutes",
+          "2 hours",
+          "1 hour"
+        ],
+        "explanation": "40 plus 20 equals 60 minutes, or one hour."
+      }
+    },
+    "observationJa": "アゼルバイジャンの景観（Baku Maiden Tower）",
+    "observationEn": "Baku Maiden Tower",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Baku_Maiden_Tower.jpg",
+    "photoReview": {
+      "location": "Baku Maiden Tower",
+      "author": "Derek Jones, uploaded by Jacobolus 09:16, 17 Jan 2005 (UTC)",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-es-068",
+    "country": "es",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alhambra_Granada_Spain.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/es-1.jpg",
+      "sha256": "9fbe4e5eb905f4df37f0f590f7f02774f4c6a6775edb410367c6a2521d23e92d"
+    },
+    "prompt": "アルハンブラ宮殿の中庭に水を取り入れる設計には、景観を美しくすることのほかにどのような効果が期待できる？",
+    "choices": [
+      "水の蒸発による周囲の冷却",
+      "石材の重さの減少",
+      "建物の標高の上昇",
+      "地震の完全な防止"
+    ],
+    "correctIndex": 0,
+    "explanation": "水が蒸発すると周囲から熱を奪うため、条件によっては中庭の冷却に役立ちます。",
+    "translations": {
+      "en": {
+        "prompt": "Besides its visual appeal, what effect can water features in the Alhambra's courtyards have?",
+        "choices": [
+          "Cooling the surroundings through evaporation",
+          "Reducing the weight of stone",
+          "Increasing the elevation of buildings",
+          "Completely preventing earthquakes"
+        ],
+        "explanation": "Evaporating water absorbs heat and can help cool a courtyard."
+      }
+    },
+    "observationJa": "アルハンブラ宮殿",
+    "observationEn": "Alhambra",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Alhambra_Granada_Spain.jpg",
+    "photoReview": {
+      "location": "Alhambra",
+      "author": "Mgimelfarb",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-dk-069",
+    "country": "dk",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kronborg_Castle-Denmark-5.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dk-1.jpg",
+      "sha256": "747810997b7a84b17232eeb895faf226d8f411fe4d192c2ca01e5faa0a387a86"
+    },
+    "prompt": "クロンボー城のように海峡を見渡す地点が船舶の交通を把握するのに適していた理由は？",
+    "choices": [
+      "海峡では風が吹かないから",
+      "船の通過経路が狭い水域に集まりやすいから",
+      "外洋より海水の密度が必ず高いから",
+      "すべての船が同じ速さで進むから"
+    ],
+    "correctIndex": 1,
+    "explanation": "海峡は海をつなぐ狭い水路であり、船舶の通過経路を把握しやすい場合があります。",
+    "translations": {
+      "en": {
+        "prompt": "Why could a site overlooking a strait, such as Kronborg Castle, be useful for monitoring ships?",
+        "choices": [
+          "Wind never blows in straits",
+          "Shipping routes tend to converge in the narrow waterway",
+          "Seawater is always denser than in the open ocean",
+          "All ships travel at the same speed"
+        ],
+        "explanation": "A strait is a narrow water passage through which vessels can be monitored."
+      }
+    },
+    "observationJa": "クロンボー城",
+    "observationEn": "Kronborg Castle",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kronborg_Castle-Denmark-5.jpg",
+    "photoReview": {
+      "location": "Kronborg Castle",
+      "author": "Yair Haklai",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-lt-070",
+    "country": "lt",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Curonian_spit,_Lithuania.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lt-2.jpg",
+      "sha256": "909cdf3e96ca7f720e787a711d13b3e8747c5aa2d1d3bd011853539bd720cbfe"
+    },
+    "prompt": "クルシュー砂州の砂丘に木製の歩道を設けると、植生の保全にどのように役立つ？",
+    "choices": [
+      "雨水をすべて海へ流す",
+      "海面上昇を完全に止める",
+      "人の歩く範囲を限定して植物の踏みつけを減らす",
+      "砂丘全体の風を止める"
+    ],
+    "correctIndex": 2,
+    "explanation": "歩行経路を限定することで砂丘の植生への直接的な損傷を減らせます。",
+    "translations": {
+      "en": {
+        "prompt": "How can wooden walkways on the Curonian Spit's dunes help conserve vegetation?",
+        "choices": [
+          "They send all rainwater directly into the sea",
+          "They completely halt sea-level rise",
+          "They concentrate foot traffic and reduce trampling",
+          "They stop all wind across the dunes"
+        ],
+        "explanation": "Designated walkways can reduce direct damage to dune vegetation."
+      }
+    },
+    "observationJa": "クルシュー砂州",
+    "observationEn": "Curonian Spit",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Curonian_spit,_Lithuania.jpg",
+    "photoReview": {
+      "location": "Curonian Spit",
+      "author": "Baltictrails",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-be-071",
+    "country": "be",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_184-186_HDR.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/be-2.jpg",
+      "sha256": "7b78dc4513da52f667d1363c1ddeff425780390ee9d31586bedc012add84564c"
+    },
+    "prompt": "ブリュッセルのグラン・プラスのような広場は、建物が密集した歴史都市の公共空間としてどのように利用されてきた？",
+    "choices": [
+      "地中の鉱石を採掘する活動だけ",
+      "海洋での遠洋漁業",
+      "高山での放牧",
+      "市場や集会など人々が集まる活動"
+    ],
+    "correctIndex": 3,
+    "explanation": "都市の中心広場は市場や集会などの公共活動の場として使われてきました。",
+    "translations": {
+      "en": {
+        "prompt": "How have central squares such as Brussels' Grand-Place served as public spaces in historic cities?",
+        "choices": [
+          "Only for mining underground minerals",
+          "For deep-sea fishing",
+          "For high mountain grazing",
+          "For markets, gatherings and other communal activities"
+        ],
+        "explanation": "Central squares have long provided space for markets and gatherings."
+      }
+    },
+    "observationJa": "ベルギーの景観（Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR）",
+    "observationEn": "Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_184-186_HDR.jpg",
+    "photoReview": {
+      "location": "Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-nl-072",
+    "country": "nl",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Singel_--_2015_--_7171.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nl-1.jpg",
+      "sha256": "03a7d51ef1a7410e5347dc60daaefcacb67ee353acbfb08e7cab0fe27f08b741"
+    },
+    "prompt": "アムステルダムの運河沿いに暮らす人の生活への影響を調べるため、観光客の写真に加えて集めるとよい資料は？",
+    "choices": [
+      "住民への聞き取りと交通・騒音の記録",
+      "別の国の火山噴火の回数",
+      "運河の絵はがきの色だけ",
+      "世界の海の深さの平均"
+    ],
+    "correctIndex": 0,
+    "explanation": "住民の意見と交通や騒音の記録を組み合わせると生活への影響を多面的に調べられます。",
+    "translations": {
+      "en": {
+        "prompt": "What additional evidence would help investigate how canal-side tourism affects residents in Amsterdam?",
+        "choices": [
+          "Resident interviews and traffic and noise records",
+          "Volcanic eruption counts in another country",
+          "Only the colors of canal postcards",
+          "Average depth of the world's oceans"
+        ],
+        "explanation": "Interviews and measured conditions provide different perspectives on impacts on residents."
+      }
+    },
+    "observationJa": "オランダの景観（Amsterdam (NL), Singel -- 2015 -- 7171）",
+    "observationEn": "Amsterdam (NL), Singel -- 2015 -- 7171",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Singel_--_2015_--_7171.jpg",
+    "photoReview": {
+      "location": "Amsterdam (NL), Singel -- 2015 -- 7171",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-cy-073",
+    "country": "cy",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paphos_Cyprus_2015.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cy-1.jpg",
+      "sha256": "bd32789b3715f0604b12a7f411522eb3d5577163ff513ed7c86482c78906c8c2"
+    },
+    "prompt": "パフォスの床面モザイクに使われる小さな色付きの石を組み合わせる技法では、図柄の細部を表現するためにどんな工夫が有効？",
+    "choices": [
+      "石片をすべて同じ場所に重ねる",
+      "細かな部分により小さな石片を使う",
+      "すべての石片を一色にする",
+      "石片を完全に離して並べる"
+    ],
+    "correctIndex": 1,
+    "explanation": "細かい石片を使うと輪郭や色の変化を細かく表現しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "What technique can help depict fine details in floor mosaics such as those at Paphos?",
+        "choices": [
+          "Stack all pieces in the same place",
+          "Use smaller pieces of stone in detailed areas",
+          "Make every piece the same color",
+          "Leave every piece completely isolated"
+        ],
+        "explanation": "Smaller pieces allow finer contours and color variations."
+      }
+    },
+    "observationJa": "パフォスの考古遺跡",
+    "observationEn": "Archaeological Sites of Paphos",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Paphos_Cyprus_2015.jpg",
+    "photoReview": {
+      "location": "Archaeological Sites of Paphos",
+      "author": "Liilia Moroz",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-om-074",
+    "country": "om",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bat_Al_Ayn_Beehive_Tombs_UNESCO_Oman.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/om-2.jpg",
+      "sha256": "154a0111c3a66a310c42e5868fc5d2a7cca73672c19f80776d418eb3311ceaf1"
+    },
+    "prompt": "バットとアル・アインの石造墓の形を比較するため、写真とともに記録すると役立つ情報は？",
+    "choices": [
+      "観光バスの座席数",
+      "遠くの都市の平均気温だけ",
+      "建造物の直径や高さなどの実測値",
+      "撮影者の好きな色"
+    ],
+    "correctIndex": 2,
+    "explanation": "実測値をそろえると写真の遠近感による見かけの違いを補えます。",
+    "translations": {
+      "en": {
+        "prompt": "What information should accompany photographs when comparing the shapes of the stone tombs at Bat and Al-Ayn?",
+        "choices": [
+          "The number of tour bus seats",
+          "Only the average temperature of a distant city",
+          "Measured dimensions such as diameter and height",
+          "The photographer's favorite color"
+        ],
+        "explanation": "Measurements help overcome differences caused by photographic perspective."
+      }
+    },
+    "observationJa": "バット、アル＝フトゥム、アル＝アインの考古遺跡群",
+    "observationEn": "Archaeological Sites of Bat, Al-Khutm and Al-Ayn",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bat_Al_Ayn_Beehive_Tombs_UNESCO_Oman.jpg",
+    "photoReview": {
+      "location": "Archaeological Sites of Bat, Al-Khutm and Al-Ayn",
+      "author": "Esra1993",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ir-075",
+    "country": "ir",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Persepolis,1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ir-1.jpg",
+      "sha256": "53688e8ddd8157f6c20104153e5e2a14a70c005fb83732483925f39059107e1a"
+    },
+    "prompt": "ペルセポリスのような古代遺跡の石の浮彫を歴史資料として見るとき、人物の衣服や持ち物を比較することで何を考察できる？",
+    "choices": [
+      "現在の国民全員の服装",
+      "地下の石油の正確な埋蔵量",
+      "明日の気温",
+      "当時の人々の役割や文化の表現"
+    ],
+    "correctIndex": 3,
+    "explanation": "浮彫に表された服装や持ち物は、過去の社会や文化を考察する手がかりになります。",
+    "translations": {
+      "en": {
+        "prompt": "When studying ancient reliefs at sites such as Persepolis, what can comparing depicted clothing and objects help investigate?",
+        "choices": [
+          "The clothing of every current citizen",
+          "Exact underground oil reserves",
+          "Tomorrow's temperature",
+          "Social roles and cultural representations of the past"
+        ],
+        "explanation": "Depicted clothing and objects can provide clues to past societies and cultures."
+      }
+    },
+    "observationJa": "ペルセポリス",
+    "observationEn": "Persepolis",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Persepolis,1.jpg",
+    "photoReview": {
+      "location": "Persepolis",
+      "author": "Sima Heshmati",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ie-076",
+    "country": "ie",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newgrange.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ie-1.jpg",
+      "sha256": "064523883f0579fcb1151c5412049665bd0651c59e2d990d8ca3cebca7270158"
+    },
+    "prompt": "ニューグレンジの入口と冬至の日の出との関係を検討する際、現在の写真のほかに天文学的に考慮すべき長期変化は？",
+    "choices": [
+      "地球の自転軸の傾きなどの変化による太陽の位置の変化",
+      "地球の重力が毎年半分になること",
+      "太陽が毎年地球の周囲を逆回転すること",
+      "地球の公転が毎年停止すること"
+    ],
+    "correctIndex": 0,
+    "explanation": "長い時間の間に地球の自転軸の傾きなどが変化し、日の出の方位にも影響し得ます。",
+    "translations": {
+      "en": {
+        "prompt": "When investigating Newgrange's alignment with the winter-solstice sunrise, what long-term astronomical change should be considered?",
+        "choices": [
+          "Changes in solar position due to variations such as Earth's axial tilt",
+          "Earth's gravity halving every year",
+          "The Sun reversing its orbit around Earth each year",
+          "Earth stopping its orbit every year"
+        ],
+        "explanation": "Long-term variations in Earth's axial tilt can affect sunrise azimuth."
+      }
+    },
+    "observationJa": "ニューグレンジ",
+    "observationEn": "Newgrange",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Newgrange.JPG",
+    "photoReview": {
+      "location": "Newgrange",
+      "author": "Shira",
+      "license": "CC BY 2.5 pl",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/pl/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ro-078",
+    "country": "ro",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danube_Delta,_fisherman.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ro-2.jpg",
+      "sha256": "ffcdee7577a21629333654288ac7ac0cdf1f83ea4265ef2619c5e96f3557e39c"
+    },
+    "prompt": "ドナウ・デルタの湿地が洪水時の水の流れを緩和できる理由として適切なのは？",
+    "choices": [
+      "河川の上流で降雨を止める",
+      "水の密度をゼロにする",
+      "水を一時的に貯留し流れを遅くする場合がある",
+      "水をすべて蒸発させる"
+    ],
+    "correctIndex": 2,
+    "explanation": "湿地は条件によって水を一時的に保持し、洪水のピークを緩和する働きを持ちます。",
+    "translations": {
+      "en": {
+        "prompt": "How can wetlands such as those in the Danube Delta help moderate flood flows?",
+        "choices": [
+          "They stop rainfall upstream",
+          "They reduce water density to zero",
+          "They can temporarily store water and slow its movement",
+          "They evaporate all water"
+        ],
+        "explanation": "Wetlands can temporarily retain water and help moderate peak flows."
+      }
+    },
+    "observationJa": "ドナウ・デルタ",
+    "observationEn": "Danube Delta",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Danube_Delta,_fisherman.jpg",
+    "photoReview": {
+      "location": "Danube Delta",
+      "author": "Raff",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-gr-079",
+    "country": "gr",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meteora_-Greece-_Kalambaka.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gr-2.jpg",
+      "sha256": "4921c6c2a9a85d435148fa2add5846accce124332eb37ad74df962c83714e8e4"
+    },
+    "prompt": "メテオラの岩柱の斜面で、割れ目に入り込んだ水が凍結と融解を繰り返すと起こり得る変化は？",
+    "choices": [
+      "岩石が必ず金属に変化する",
+      "重力が弱くなる",
+      "岩石の質量がすべて失われる",
+      "割れ目が拡大して岩石が崩れやすくなる"
+    ],
+    "correctIndex": 3,
+    "explanation": "水は凍結時に膨張するため、繰り返すと割れ目を拡大させることがあります。",
+    "translations": {
+      "en": {
+        "prompt": "What can repeated freezing and thawing of water in cracks on Meteora's rock pillars cause?",
+        "choices": [
+          "Rock always turns into metal",
+          "Gravity becomes weaker",
+          "All rock mass disappears",
+          "Cracks can widen, making rock breakage more likely"
+        ],
+        "explanation": "Water expands when it freezes and can gradually widen cracks."
+      }
+    },
+    "observationJa": "メテオラ",
+    "observationEn": "Meteora",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Meteora_-Greece-_Kalambaka.jpg",
+    "photoReview": {
+      "location": "Meteora",
+      "author": "Dimitris9444",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-tr-080",
+    "country": "tr",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cappadocia_in_Turkey.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tr-1.jpg",
+      "sha256": "23fb3aea820fa3c3c919b97731e5df061ec173d4ade446c3dee5492205382c8a"
+    },
+    "prompt": "カッパドキアの岩窟建築で室内温度が屋外の昼夜の気温変化より緩やかになり得る理由は？",
+    "choices": [
+      "厚い岩盤が熱の移動を遅らせるため",
+      "岩石は熱を全く伝えないため",
+      "屋内では重力が働かないため",
+      "岩盤が常に発熱するため"
+    ],
+    "correctIndex": 0,
+    "explanation": "厚い岩盤の熱容量などにより、短時間の外気温の変化が室内に伝わりにくくなる場合があります。",
+    "translations": {
+      "en": {
+        "prompt": "Why may indoor temperatures in Cappadocia's rock-cut buildings vary less than outdoor temperatures between day and night?",
+        "choices": [
+          "Thick rock slows the effects of heat transfer",
+          "Rock transmits no heat at all",
+          "Gravity does not work indoors",
+          "Rock always generates heat"
+        ],
+        "explanation": "The thermal mass of thick rock can buffer short-term outdoor temperature changes."
+      }
+    },
+    "observationJa": "ギョレメ国立公園とカッパドキア",
+    "observationEn": "Göreme National Park and Cappadocia",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Cappadocia_in_Turkey.jpg",
+    "photoReview": {
+      "location": "Göreme National Park and Cappadocia",
+      "author": "Brocken Inaglory",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-iq-081",
+    "country": "iq",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erbil_citadel.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/iq-2.jpg",
+      "sha256": "780fa425cc3c08bc34caec2ec59e2475fefc43e58e04bdb18e2b644fbaf0e736"
+    },
+    "prompt": "エルビル城塞のように長期の居住で形成された遺跡を研究するとき、地層が後世の工事で混ざっている可能性を考慮する理由は？",
+    "choices": [
+      "遺跡の年代は標高だけで決まるから",
+      "深い場所から出た遺物が必ず古いとは限らないから",
+      "すべての地層は同時に形成されるから",
+      "工事後は遺物が必ず消滅するから"
+    ],
+    "correctIndex": 1,
+    "explanation": "地層の攪乱により遺物の位置が変わることがあるため、出土状況を慎重に検討します。",
+    "translations": {
+      "en": {
+        "prompt": "Why consider disturbance from later construction when studying a long-occupied site like Erbil Citadel?",
+        "choices": [
+          "Site age depends only on elevation",
+          "Objects found deeper are not necessarily older if layers were mixed",
+          "All layers formed at the same time",
+          "Artifacts always disappear after construction"
+        ],
+        "explanation": "Disturbance can move artifacts between layers, making archaeological context important."
+      }
+    },
+    "observationJa": "アルビール城塞",
+    "observationEn": "Erbil Citadel",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Erbil_citadel.jpg",
+    "photoReview": {
+      "location": "Erbil Citadel",
+      "author": "Halmathalmat",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-sa-082",
+    "country": "sa",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_at_Hegra_(Madain_Salih),_Saudi_Arabia_(3).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sa-2.jpg",
+      "sha256": "5e588a03b15075acc5f2d335300ac6daa01a830880dab575369356c12adae9fa"
+    },
+    "prompt": "ヘグラの乾燥した岩石地帯で、岩の孔隙に入った塩分を含む水が蒸発すると、岩の表面が劣化することがある。主な理由は？",
+    "choices": [
+      "岩石が光合成を始めるため",
+      "塩が重力を打ち消すため",
+      "塩の結晶が成長して孔隙に力を加えるため",
+      "水がすべて鉄に変わるため"
+    ],
+    "correctIndex": 2,
+    "explanation": "孔隙に塩の結晶が成長すると圧力が生じ、岩の劣化につながる場合があります。",
+    "translations": {
+      "en": {
+        "prompt": "Why can evaporation of salty water inside rock pores cause deterioration in a dry area such as Hegra?",
+        "choices": [
+          "Rock begins photosynthesis",
+          "Salt cancels gravity",
+          "Growing salt crystals can exert pressure within pores",
+          "All water changes into iron"
+        ],
+        "explanation": "Salt crystallization within pores can exert pressure and contribute to rock decay."
+      }
+    },
+    "observationJa": "サウジアラビアの景観（Landscape at Hegra (Madain Salih), Saudi Arabia (3)）",
+    "observationEn": "Landscape at Hegra (Madain Salih), Saudi Arabia (3)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_at_Hegra_(Madain_Salih),_Saudi_Arabia_(3).jpg",
+    "photoReview": {
+      "location": "Landscape at Hegra (Madain Salih), Saudi Arabia (3)",
+      "author": "Richard Mortel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-jo-083",
+    "country": "jo",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_in_Jordan.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jo-2.jpg",
+      "sha256": "624e0f9dae5cabe15f17f769958a3696c8e54ef2f7f64e4d5260658a4f2041f5"
+    },
+    "prompt": "ワディ・ラムで砂漠の地表が車両の通行によって変化したかを調べる場合、通行前後の調査と合わせて有用な比較対象は？",
+    "choices": [
+      "海岸の潮位計だけ",
+      "都市の地下鉄の乗客数",
+      "全く異なる気候の森林の樹高",
+      "同様の地形で車両が通行していない地点"
+    ],
+    "correctIndex": 3,
+    "explanation": "通行のない類似地点と比較すると、自然な変化と車両通行による変化を区別する手がかりになります。",
+    "translations": {
+      "en": {
+        "prompt": "When studying surface changes from vehicle traffic in Wadi Rum, what comparison complements before-and-after surveys?",
+        "choices": [
+          "Only a coastal tide gauge",
+          "Urban subway passenger counts",
+          "Tree heights in a forest with a completely different climate",
+          "A similar terrain site without vehicle traffic"
+        ],
+        "explanation": "A comparable undisturbed site helps distinguish natural change from traffic impacts."
+      }
+    },
+    "observationJa": "ワディ・ラム保護区",
+    "observationEn": "Wadi Rum Protected Area",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_in_Jordan.JPG",
+    "photoReview": {
+      "location": "Wadi Rum Protected Area",
+      "author": "High Contrast",
+      "license": "CC BY 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]
