@@ -1,0 +1,268 @@
+{
+  "updatedDate": "2026-12-10",
+  "ownerLane": "parallel-d",
+  "branch": "feat/photo-quiz-parallel-d-20261210",
+  "base": "b1374eb3664692cf2cffbc0947216af5f6ecbcd7",
+  "sourceBranch": "feat/photo-quiz-agent3-20261210",
+  "comparedRows": 1262,
+  "newRows": 24,
+  "domains": {
+    "lifeCulture": 4,
+    "thinkConnect": 4,
+    "place": 4,
+    "japanConnection": 4,
+    "language": 4,
+    "time": 4
+  },
+  "gradeBands": {
+    "elementary": 8,
+    "high": 8,
+    "middle": 8
+  },
+  "countries": [
+    "bt",
+    "bn",
+    "tl",
+    "vu",
+    "ws",
+    "to",
+    "nr",
+    "tv",
+    "ki",
+    "mh",
+    "pw",
+    "sb",
+    "km",
+    "sc",
+    "st",
+    "cv",
+    "dj",
+    "ls",
+    "sz",
+    "bw",
+    "bi",
+    "er",
+    "gm",
+    "gw"
+  ],
+  "newFile": "src/data/world-games/originalQuizImageQuestionsParallelD01.json",
+  "status": "staged only; no loader modification, no production deployment; metadata and exact prompt duplicate checks, visual and independent editorial review pending",
+  "topics": [
+    {
+      "id": "tp-original-image-parallel-d-20261210-bt-001",
+      "country": "bt",
+      "domain": "lifeCulture",
+      "prompt": "パロ・タクツァンの ような てらで、ほかの ひとが しずかに おいのりしていたら、どうする？",
+      "enPrompt": "If people are praying quietly at a temple such as Paro Taktsang, what should a visitor do?",
+      "answer": "Stay quiet",
+      "photo": "/geography/photos197/bt-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-bn-002",
+      "country": "bn",
+      "domain": "thinkConnect",
+      "prompt": "カンポン・アイールの水上住宅で床下の木材の劣化を調べるには、どの調査が最も適切？",
+      "enPrompt": "Which investigation best assesses deterioration of timber supports beneath Kampong Ayer homes?",
+      "answer": "Repeatedly record moisture and decay in multiple supports",
+      "photo": "/geography/photos197/bn-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-tl-003",
+      "country": "tl",
+      "domain": "place",
+      "prompt": "ディリのクリスト・レイ像は海に面した場所にある。地図上で、海と陸地が接する線は何と呼ばれる？",
+      "enPrompt": "Cristo Rei in Dili overlooks the sea. What is the boundary between land and sea on a map called?",
+      "answer": "Coastline",
+      "photo": "/geography/photos197/tl-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-vu-004",
+      "country": "vu",
+      "domain": "japanConnection",
+      "prompt": "バヌアツのヤスール火山と日本の桜島を比較する。どちらの周辺でも火山灰が降るとき、目を守るために役立つものは？",
+      "enPrompt": "Compare Mount Yasur and Sakurajima in Japan. During ashfall near either volcano, what helps protect the eyes?",
+      "answer": "Protective goggles",
+      "photo": "/geography/photos197/vu-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-ws-005",
+      "country": "ws",
+      "domain": "language",
+      "prompt": "サモアの うみと つながる しゃしんを せつめいする ocean は なに？",
+      "enPrompt": "What does ocean mean in a description of this Samoan coastal site?",
+      "answer": "Sea",
+      "photo": "/geography/photos197/ws-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-to-006",
+      "country": "to",
+      "domain": "thinkConnect",
+      "prompt": "ハアモンガ・ア・マウイの巨石がどこから運ばれたかを検証するには、どんな資料が最も有効？",
+      "enPrompt": "Which evidence is most useful for testing where the stones of Haʻamonga ʻa Maui came from?",
+      "answer": "Compare the mineral composition with candidate quarries",
+      "photo": "/geography/photos197/to-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-nr-007",
+      "country": "nr",
+      "domain": "time",
+      "prompt": "ナウルのブアダ・ラグーンの写真を紹介する交流会を計画する。ナウルをUTC+12、日本をUTC+9とすると、ナウルで15時開始の30分間の会は日本で何時に終わる？",
+      "enPrompt": "Plan a photo exchange about Buada Lagoon. Given Nauru UTC+12 and Japan UTC+9, when does a 30-minute meeting starting at 15:00 in Nauru end in Japan?",
+      "answer": "12:30",
+      "photo": "/geography/photos197/nr-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-tv-008",
+      "country": "tv",
+      "domain": "place",
+      "prompt": "フナフティの しゃしんの ような しまの まわりの うみに すむ いきものは？",
+      "enPrompt": "Which living thing inhabits the sea around islands like Funafuti?",
+      "answer": "Coral",
+      "photo": "/geography/photos197/tv-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-ki-009",
+      "country": "ki",
+      "domain": "time",
+      "prompt": "キリティマティ（UTC+14）の写真を現地で1月2日6時に撮ったと仮定する。同じ瞬間のUTCの日付と時刻は？",
+      "enPrompt": "Suppose this Kiritimati photo was taken at 06:00 on January 2 (UTC+14). What is the simultaneous UTC date and time?",
+      "answer": "Jan 1, 16:00",
+      "photo": "/geography/photos197/ki-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-mh-010",
+      "country": "mh",
+      "domain": "lifeCulture",
+      "prompt": "ビキニ環礁の歴史を学ぶとき、かつての住民の強制移住の経験を理解するのに最も直接的な資料は？",
+      "enPrompt": "When studying the history of Bikini Atoll, which source most directly reveals former residents’ experiences of displacement?",
+      "answer": "Testimonies by displaced residents",
+      "photo": "/geography/photos197/mh-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-pw-011",
+      "country": "pw",
+      "domain": "language",
+      "prompt": "パラオの Jellyfish Lake の Lake は どんな ばしょ？",
+      "enPrompt": "What does lake mean in Palau’s Jellyfish Lake?",
+      "answer": "A lake",
+      "photo": "/geography/photos197/pw-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-sb-012",
+      "country": "sb",
+      "domain": "japanConnection",
+      "prompt": "東レンネルと日本の小笠原諸島のような島の自然を守るため、外来生物の侵入を防ぐ共通の対策は？",
+      "enPrompt": "What shared measure can reduce invasive species introductions on islands such as East Rennell and Japan’s Ogasawara Islands?",
+      "answer": "Biosecurity inspections of incoming goods and plants",
+      "photo": "/geography/photos197/sb-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-km-013",
+      "country": "km",
+      "domain": "language",
+      "prompt": "コモロのカルタラ山を説明する volcanic activity という英語は何を意味する？",
+      "enPrompt": "What does volcanic activity mean in a description of Mount Karthala?",
+      "answer": "Activity related to volcanoes",
+      "photo": "/geography/photos197/km-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-sc-014",
+      "country": "sc",
+      "domain": "lifeCulture",
+      "prompt": "ヴァレ・ド・メ自然保護区で植物を傷つけずに学ぶため、来訪者が取るべき行動は？",
+      "enPrompt": "How can visitors learn about plants in Vallée de Mai without damaging them?",
+      "answer": "Observe from designated trails",
+      "photo": "/geography/photos197/sc-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-st-015",
+      "country": "st",
+      "domain": "place",
+      "prompt": "サントメ島の岩峰が海から見える。海上から地形の高さを正確に表す地図の線は？",
+      "enPrompt": "Rock peaks on São Tomé can be seen from the sea. Which map lines connect points of equal elevation?",
+      "answer": "Contour lines",
+      "photo": "/geography/photos197/st-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-cv-016",
+      "country": "cv",
+      "domain": "lifeCulture",
+      "prompt": "カーボベルデの すなはまで サッカーを するとき、ほかの ひとも あそべるように するには？",
+      "enPrompt": "How can children playing football on a Cabo Verde beach share the space fairly?",
+      "answer": "Agree on turns and space together",
+      "photo": "/geography/photos197/cv-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-dj-017",
+      "country": "dj",
+      "domain": "thinkConnect",
+      "prompt": "アベ湖周辺の岩の柱を比較調査するとき、写真の見かけの大きさだけでは高さを判断できない。何を測るとよい？",
+      "enPrompt": "To compare the heights of rock towers near Lake Abbé, what information is needed beyond their apparent size in photographs?",
+      "answer": "Direct measurements or a survey with a known scale",
+      "photo": "/geography/photos197/dj-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-ls-018",
+      "country": "ls",
+      "domain": "time",
+      "prompt": "レソトの こうえんの しゃしんを みながら、にほんの 10じに おはなしする よていです。レソトは にほんより 7じかん おそいとき、レソトは なんじ？",
+      "enPrompt": "A class discusses a Lesotho park photo at 10 a.m. in Japan. If Lesotho is seven hours behind Japan, what time is it there?",
+      "answer": "3 a.m.",
+      "photo": "/geography/photos197/ls-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-sz-019",
+      "country": "sz",
+      "domain": "language",
+      "prompt": "エスワティニの Wildlife Sanctuary の wildlife は なにを いみする？",
+      "enPrompt": "What does wildlife mean in the name of this Eswatini sanctuary?",
+      "answer": "Wild animals and plants",
+      "photo": "/geography/photos197/sz-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-bw-020",
+      "country": "bw",
+      "domain": "japanConnection",
+      "prompt": "ボツワナのシマウマと、日本の奈良で見られるシカを観察するとき、野生動物への影響を減らす共通の行動は？",
+      "enPrompt": "When observing Botswana’s zebras and deer in Nara, Japan, what shared practice reduces disturbance?",
+      "answer": "Keep a safe distance and follow local feeding rules",
+      "photo": "/geography/photos197/bw-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-bi-021",
+      "country": "bi",
+      "domain": "thinkConnect",
+      "prompt": "タンガニーカ湖の水質を比較する際、雨季と乾季の影響を区別するにはどの方法が適切？",
+      "enPrompt": "How should researchers distinguish wet- and dry-season effects on Lake Tanganyika water quality?",
+      "answer": "Sample at the same sites using the same method in both seasons",
+      "photo": "/geography/photos197/bi-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-er-022",
+      "country": "er",
+      "domain": "place",
+      "prompt": "マッサワの みなとの ように、ふねが になもつを はこぶ ばしょは？",
+      "enPrompt": "What kind of place allows ships to load and unload goods, as at Massawa?",
+      "answer": "Port",
+      "photo": "/geography/photos197/er-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-gm-023",
+      "country": "gm",
+      "domain": "time",
+      "prompt": "ガンビアの島の写真を使うオンライン授業を計画する。現地UTC+0で14時から45分、日本UTC+9では日付をまたぐ？",
+      "enPrompt": "A photo lesson about The Gambia runs for 45 minutes from 14:00 local time (UTC+0). Does it cross midnight in Japan (UTC+9)?",
+      "answer": "No; it ends at 23:45",
+      "photo": "/geography/photos197/gm-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-gw-024",
+      "country": "gw",
+      "domain": "japanConnection",
+      "prompt": "ギニアビサウのビジャゴ諸島と日本の瀬戸内海の島々を比較する交流授業で、島の暮らしに共通する交通の課題を調べるには何を比較する？",
+      "enPrompt": "In an exchange comparing the Bijagós Islands and islands in Japan’s Seto Inland Sea, which evidence helps investigate shared transport challenges?",
+      "answer": "Inter-island ferry schedules and operating conditions",
+      "photo": "/geography/photos197/gw-1.jpg"
+    }
+  ]
+}
