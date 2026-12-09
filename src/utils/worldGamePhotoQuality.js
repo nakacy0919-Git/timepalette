@@ -7,7 +7,7 @@ const ambiguous=/最も|もっとも|適切|ふさわし|望まし|すべき|し
 export function photoQuestionScreenReason(q){
  if(!isWorldGameQuestion(q))return 'invalid-or-diary';
  if(!q.photoQuestion||q.requiresReading||q.dataVisual)return 'not-photo-question';
- if(q.domain==='thinkConnect'||ambiguous.test(q.prompt))return 'inquiry-or-ambiguous';
+ if((q.domain==='thinkConnect'&&q.objectivePhotoReasoning!==true)||ambiguous.test(q.prompt))return 'inquiry-or-ambiguous';
  // Only pinned, licensed, locally served photo assets in the first release.
  const image=quizPhotoForPhase(q,false);
  if(!q.localPhotoPin||!image?.localAsset||image.stage!=='question'||image.url!==q.localPhotoPin.deliveryUrl||image.sourceUrl!==q.sourceUrl||!image.author||!image.license||!q.localPhotoPin.sha256)return 'external-or-unpinned';
