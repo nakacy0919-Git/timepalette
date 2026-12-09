@@ -19,7 +19,7 @@
     "high": 7,
     "elementary": 7
   },
-  "status": "staged only; cross-lane exact duplicate check pending; visual/browser and final editorial review pending",
+  "status": "staged only; original batch exact ID and bilingual prompt checks completed; one manual revision; photo display and final editorial review pending",
   "topics": [
     {
       "id": "tp-original-image-parallel-d-20261210-b05-bd-001",
@@ -187,9 +187,9 @@
       "id": "tp-original-image-parallel-d-20261210-b05-kh-019",
       "country": "kh",
       "domain": "thinkConnect",
-      "prompt": "アンコール・ワットを水面に映した写真で、風が強くなると像が乱れるのはなぜ？",
-      "enPrompt": "Why does Angkor Wat's reflection in water become distorted when the wind creates ripples?",
-      "answer": "The orientation of the water surface keeps changing",
+      "prompt": "アンコール・ワットの砂岩の階段が来訪者の歩行で摩耗しているかを検証するには、どの比較が適切？",
+      "enPrompt": "Which comparison would help test whether visitor foot traffic wears down Angkor Wat's sandstone steps?",
+      "answer": "Measure changes in step profiles at different levels of foot traffic",
       "photo": "/geography/photos197/kh-2.jpg"
     },
     {
@@ -237,5 +237,20 @@
       "answer": "20 minutes",
       "photo": "/geography/photos197/iq-2.jpg"
     }
-  ]
+  ],
+  "exactDuplicateCheck": {
+    "comparedRows": 3922,
+    "includesOverlappingBranchCopies": true,
+    "originalBatchDuplicateIdsOrNormalizedPrompts": 0,
+    "manualRevision": "Replaced Cambodia water reflection question after finding closely related question on another branch; revised prompt not yet fully re-audited",
+    "snapshots": [
+      "c90b62da",
+      "3d009124",
+      "f299e9c5",
+      "ff79c4d1",
+      "a6dd2cf9",
+      "6ca6c3e4",
+      "parallel-d prior batches"
+    ]
+  }
 }
