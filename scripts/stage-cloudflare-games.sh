@@ -12,6 +12,6 @@ for game in journey battle; do
   cfg="$(mktemp "$dir/.staging-XXXXXX.toml")"
   configs+=("$cfg")
   sed -e 's/^workers_dev = false$/workers_dev = true/' -e 's/^workers_dev = true$/workers_dev = true/' "$dir/wrangler.toml" > "$cfg"
-  npx --yes wrangler@4 deploy --config "$cfg" --name "timepalette-${game}-api-staging" --var "$(printf '%s' "$game" | tr '[:lower:]' '[:upper:]')_ENABLED:false"
+  npx --yes wrangler@4.172.1 deploy --config "$cfg" --name "timepalette-${game}-api-staging" --var "$(printf '%s' "$game" | tr '[:lower:]' '[:upper:]')_ENABLED:false"
 done
 printf '%s\n' 'Staging Workers uploaded in disabled mode. Configure allowed origins, creation security and run live tests before enabling. Production is unchanged.'

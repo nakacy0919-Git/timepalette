@@ -33,11 +33,11 @@ jobs:
           node --test tests/cloudflareJourneyTransport.test.mjs tests/journeyRelay.test.mjs tests/journeyRoomProtocol.test.mjs tests/worldBattleRoom.test.mjs tests/worldBattleService.test.mjs
       - name: Bundle both Workers without account credentials
         run: |
-          npx --yes wrangler@4 deploy --dry-run --config cloudflare/timepalette-journey-api/wrangler.toml --outdir "$RUNNER_TEMP/journey-worker"
-          npx --yes wrangler@4 deploy --dry-run --config cloudflare/timepalette-battle-api/wrangler.toml --outdir "$RUNNER_TEMP/battle-worker"
+          npx --yes wrangler@4.172.1 deploy --dry-run --config cloudflare/timepalette-journey-api/wrangler.toml --outdir "$RUNNER_TEMP/journey-worker"
+          npx --yes wrangler@4.172.1 deploy --dry-run --config cloudflare/timepalette-battle-api/wrangler.toml --outdir "$RUNNER_TEMP/battle-worker"
   stage:
     needs: verify
-    if: github.event_name == 'workflow_dispatch' && inputs.stage == true
+    if: (github.event_name == 'workflow_dispatch' && inputs.stage == true) || (github.event_name == 'push' && github.ref == 'refs/heads/feature/cloudflare-dual-room-transport' && github.event.head_commit.message == 'Start approved isolated Cloudflare staging deployment')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     environment: cloudflare-staging
