@@ -1732,7 +1732,7 @@ export async function loadJapanPhotoQuestions(){
   const finish=ok=>{if(finished)return;finished=true;clearTimeout(timer);image.onload=null;image.onerror=null;resolve([photo.url,ok]);};
   const timer=setTimeout(()=>finish(false),8000);
   image.referrerPolicy='no-referrer';image.onload=()=>finish(image.naturalWidth>0);image.onerror=()=>finish(false);
-  image.src=photo.localAsset?import.meta.env.BASE_URL+photo.url.replace(/^\\//,''):photo.url;
+  image.src=photo.localAsset?import.meta.env.BASE_URL+photo.url.slice(1):photo.url;
  })));
  const loaded=new Set(checks.filter(([,ok])=>ok).map(([url])=>url));
  return JAPAN_PHOTO_QUESTIONS.filter(q=>loaded.has(q.image.url));
