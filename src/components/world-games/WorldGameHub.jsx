@@ -16,6 +16,7 @@ import {getUiSoundEnabled,setUiSoundEnabled,playUiSound} from '../../utils/uiSou
 import {TRAVEL_MODES,souvenirsForCountry,territoryChoices,regionalCollections,journeyAssets} from '../../utils/worldGameStrategy';
 import './worldGameHub.css';
 import OnlineBattle from './OnlineBattle.jsx';
+import BattleRush from './BattleRush.jsx';
 import JourneyBoard from './JourneyBoard.jsx';
 import ShuffleStage from './ShuffleStage.jsx';
 import {useQuizViewportFit} from './useQuizViewportFit.js';
@@ -35,7 +36,7 @@ const ONLINE_ENDPOINT=import.meta.env.VITE_WORLD_BATTLE_API_URL||'';
 
 const MODES=[
  {id:'shuffle',icon:'🔀',name:'World Shuffle',desc:'国・地域を選んでランダム4択'},
- {id:'battle',icon:'🏆',name:'World Quiz Battle',desc:'先生の端末で順番に答えるチーム対抗戦'},
+ {id:'battle',icon:'🏆',name:'World Quiz Battle',desc:'制限時間内に連続回答！スピードと宝箱で対戦'},
  {id:'journey',icon:'🎲',name:'World Journey',desc:'サイコロで旅してTimePalette Moneyを集めよう'},
 ];
 const DOMAINS=[['place','地理・場所'],['time','時間・時差'],['language','ことば'],['lifeCulture','生活・文化'],['japanConnection','日本とのつながり'],['thinkConnect','比較・思考・交流']];
@@ -259,6 +260,7 @@ export default function WorldGameHub({onBackHome,initialMode}){
  const save=()=>setSaved(persistPreset({mode,selected,domains,limit,teams,teacher,timer,teamNames,strategy,travelEconomy,questionLanguage,diceCount,journeySpeed,journeyHeading,grade,photoOnly,voiceMode})?'この端末に設定を保存しました。':'設定を保存できませんでした。');
  const replay=()=>{const missed=missedQuestions(game);if(missed.length)setGame(createGame({mode:'shuffle',pool:missed,limit:missed.length}));};
  const exit=()=>{if(!game||game.phase==='finished'||window.confirm('現在のゲームを終了しますか？')){session.close();setRoomLobby(false);setGame(null);setStep(0);resetPlay();}};
+ if(mode==='battle'&&!game)return <BattleRush pool={pool} bankLoading={bankLoading} grade={grade} setGrade={setGrade} language={questionLanguage} setLanguage={setQuestionLanguage} selected={selected} setSelected={setSelected} regions={regions} domains={domains} setDomains={setDomains} domainOptions={DOMAINS} countries={countries} regionLabels={regionLabels} photoOnly={photoOnly} setPhotoOnly={setPhotoOnly} countryName={(iso,lang)=>lang==='en'?(byIso[iso]?.nameEn||iso):name(iso)} renderVisual={(data,english)=><QuizDataVisual data={data} english={english}/>} onBack={onBackHome}/>;
  if(online&&ONLINE_ENDPOINT)return <OnlineBattle endpoint={ONLINE_ENDPOINT} config={{teamNames:Array.from({length:teams},(_,i)=>String(teamNames[i]||"").trim()||"TEAM "+(i+1)),limit,seconds:timer,language:questionLanguage,countries:selected,domains}} onBack={()=>setOnline(false)}/>;
  return <main className={"wg-shell wg-bright wg-arcade wg-theme-"+(game?.mode||mode)+(game?" wg-playing":" wg-setup")+(game?.mode==='journey'?' wj-full-map':'')}>
  {(!game||game.mode!=='journey')&&<header className="wg-top"><button className="wg-back" onClick={game?exit:onBackHome}>← {game?'ゲーム設定':'ホーム'}</button><span>TIMEPALETTE / WORLD GAMES</span><div className="wg-top-actions"><button className="wg-back" onClick={fullscreen}>{full?'全画面解除':'⛶ 全画面'}</button><button className="wg-back" aria-pressed={sound} onClick={()=>{setUiSoundEnabled(!sound);setSound(!sound);}}> {sound?'🔊 効果音 ON':'🔇 効果音 OFF'}</button></div></header>}{fullNotice&&<div className="wg-full-notice" role="status" onClick={()=>setFullNotice('')}>{fullNotice}</div>}
