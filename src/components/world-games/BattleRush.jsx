@@ -13,7 +13,8 @@ async function request(body,signal){
  const data=await response.json();if(!response.ok){const e=Error(messages[data.error]||'通信できません。接続を確認してください。');e.status=response.status;e.view=data.view;throw e;}return data;
 }
 function deckFor(pool){
- return photoPriorityDeck(pool,Math.min(120,pool.length)).map(q=>{
+ const available=pool.filter(q=>!q.photoQuestion||quizPhotoForPhase(q,false)?.url);
+ return photoPriorityDeck(available,Math.min(120,available.length)).map(q=>{
   const p=quizPhotoForPhase(q,false);
   const photo=p?.url?{url:p.url,author:p.author,license:p.license,licenseUrl:p.licenseUrl,sourceUrl:p.sourceUrl}:null;
   return {id:q.id,country:q.country,prompt:q.prompt,choices:q.choices,correctIndex:q.correctIndex,explanation:q.explanation,language:q.language,gradeBand:q.gradeBand,readings:q.readings,photo,dataVisual:q.dataVisual};
@@ -77,8 +78,8 @@ export default function BattleRush({pool,bankLoading,grade,setGrade,language,set
  const join=()=>{if(!/^\d{6}$/.test(code)||!team.trim())return;const secret=token();void run({type:'join',code,token:secret,name:team},data=>{const s={code:data.code,token:secret};setSession(s);sessionRef.current=s;setScreen('room');});};
  const back=()=>{if(view?.phase==='playing'&&!window.confirm('ゲームから退出しますか？'))return;if(session&&view?.role==='host')request({...session,type:'close'}).catch(()=>{});onBack();};
  const choose=r=>{setRole(r);setScreen(r==='join'?'join':'settings');setError('');};
- const last=view?.own?.last;
- useEffect(()=>{const k=view?.own?view.own.slot+':'+view.own.cursor+':'+last?.kind+':'+last?.effect:'';if(last&&k!==lastSound.current){lastSound.current=k;playUiSound(last.kind==='answer'?(last.correct?'correct':'wrong'):last.kind==='chest'?'coin':'tap');}},[last,view?.own?.cursor,view?.own?.slot]);
+ const last=view?.local?view.event?.feedback:view?.own?.last;
+ useEffect(()=>{const k=view?.local?String(view.event?.sequence||''):view?.own?view.own.slot+':'+view.own.cursor+':'+last?.kind+':'+last?.effect:'';if(last&&k!==lastSound.current){lastSound.current=k;playUiSound(last.kind==='answer'?(last.correct?'correct':'wrong'):last.kind==='chest'?'coin':'tap');}},[last,view?.own?.cursor,view?.own?.slot]);
  const end=!!view&&view.phase==='finished',host=view?.role==='host'||view?.local;
  const showRules=<div className="br-rule-strip"><span>⚡ 正解 50〜100 pts</span><span>💡 不正解 +10 pts</span><span>🎁 3正解で宝箱</span></div>;
  return <main className="br-arena"><div className="br-bg" aria-hidden="true"/><div className="br-sparks" aria-hidden="true">{Array.from({length:12},(_,i)=><i key={i} style={{'--i':i}}/>)}</div><div className="br-wrap">
