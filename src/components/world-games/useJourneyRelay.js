@@ -1,4 +1,7 @@
 import {useEffect,useRef,useState} from 'react';
+import {raceLane,setRaceRoll,applyRaceAction,finishRaceRoll,journeyStepMs} from '../../utils/independentJourney.js';
+import {connectRoomSignal} from '../../utils/roomSignalClient.js';
+const JOURNEY_ENDPOINT=(import.meta.env.VITE_WORLD_JOURNEY_API_URL||'').replace(/\/$/,'');
 import {rollJourney} from '../../utils/worldGameEngine.js';
 import {journeyDiceCount} from '../../utils/journeyRace.js';
 import {TRAVEL_MODES} from '../../utils/worldGameStrategy.js';
@@ -9,22 +12,25 @@ const token=()=>Array.from(crypto.getRandomValues(new Uint8Array(32)),x=>x.toStr
 async function request(op,session,extra={}){
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),30000);
  try{
-  const response=await fetch('/api/journey-room',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op,...session,...extra}),signal:controller.signal,cache:'no-store'});
+  const response=await fetch(JOURNEY_ENDPOINT?JOURNEY_ENDPOINT+'/room':'/api/journey-room',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op,...session,...extra}),signal:controller.signal,cache:'no-store'});
   const data=await response.json();if(!response.ok||!data.ok){const e=Error(messages[data.error]||'通信に失敗しました。再試行してください。');e.status=response.status;e.code=data.error;throw e;}
   return data;
  }finally{clearTimeout(timer);}
 }
 export function useJourneyRoom({game,setGame,config,onGuestGame}){
  const [room,setRoom]=useState(null),[notice,setNotice]=useState(''),[roll,setRoll]=useState(null),[busy,setBusy]=useState(false);
+ const raceTimers=useRef(new Map());
+ const clearRaceTimers=()=>{for(const t of raceTimers.current.values())clearTimeout(t);raceTimers.current.clear();};
+ const signalRef=useRef(null),pollRunning=useRef(false),pollAgain=useRef(false);
  const session=useRef(null),epoch=useRef(0),roomRef=useRef(null),gameRef=useRef(game),configRef=useRef(config),guestRef=useRef(onGuestGame),rollRef=useRef(null),timer=useRef(null),pollTimer=useRef(null),seq=useRef(0),guestSeq=useRef(-1),seen=useRef(new Set()),pending=useRef(null),publishing=useRef(false),acting=useRef(false),afterPublish=useRef(null),submitted=useRef(null),lastAction=useRef(null);
  gameRef.current=game;configRef.current=config;guestRef.current=onGuestGame;
  const update=value=>{roomRef.current=value;setRoom(value);};
  const reset=()=>{
-  epoch.current++;clearTimeout(timer.current);clearTimeout(pollTimer.current);session.current=null;rollRef.current=null;pending.current=null;afterPublish.current=null;submitted.current=null;lastAction.current=null;publishing.current=false;acting.current=false;seen.current.clear();guestSeq.current=-1;seq.current=0;
+  epoch.current++;clearRaceTimers();signalRef.current?.close();signalRef.current=null;pollRunning.current=false;pollAgain.current=false;clearTimeout(timer.current);clearTimeout(pollTimer.current);session.current=null;rollRef.current=null;pending.current=null;afterPublish.current=null;submitted.current=null;lastAction.current=null;publishing.current=false;acting.current=false;seen.current.clear();guestSeq.current=-1;seq.current=0;
   setRoll(null);update(null);setNotice('');setBusy(false);
  };
  const close=()=>{const s=session.current,r=roomRef.current;if(s)request(r?.role==='host'?'close':'leave',s).catch(()=>{});reset();};
- useEffect(()=>()=>{const s=session.current,r=roomRef.current;if(s)request(r?.role==='host'?'close':'leave',s).catch(()=>{});epoch.current++;clearTimeout(timer.current);clearTimeout(pollTimer.current);},[]);
+ useEffect(()=>()=>{const s=session.current,r=roomRef.current;if(s)request(r?.role==='host'?'close':'leave',s).catch(()=>{});epoch.current++;clearRaceTimers();signalRef.current?.close();clearTimeout(timer.current);clearTimeout(pollTimer.current);},[]);
  const fail=message=>{setNotice(message);if(roomRef.current)update({...roomRef.current,status:'error'});};
  const applyView=data=>{
   if(!session.current)return;
@@ -51,7 +57,20 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
  const publish=()=>{if(roomRef.current?.role==='host'&&gameRef.current){pending.current=snapshot();void flush();}};
  useEffect(()=>{if(roomRef.current?.role==='host'&&game)publish();},[game]);
  const actHost=(action,team=null,id=null)=>{
-  const g=gameRef.current;if(rollRef.current||!acceptsJourneyAction(g,action,team))return;
+  const g=gameRef.current;
+  if(g?.race){
+   const lane=raceLane(g,team);if(!lane||lane.roll||lane.phase!==action.phase||lane.round!==action.round||lane.actionId===id)return;
+   const commit=next=>{if(next===gameRef.current)return;gameRef.current=next;setGame(next);publish();};
+   if(action.type==='roll'){
+    const travel=lane.travelEconomy?action.travel:'standard',ticket=TRAVEL_MODES[travel];if(!ticket||lane.teams[team].money<ticket.cost||lane.phase!=='select')return;
+    const values=Array.from({length:journeyDiceCount(lane)},()=>1+Math.floor(Math.random()*6));const proposed=rollJourney(lane,values,Math.random,travel);if(proposed===lane)return;
+    const plan={id:++seq.current,values,travel,round:lane.round,startAt:Date.now()+1500,steps:proposed.moveSteps??values.reduce((a,b)=>a+b,0)+ticket.extra};
+    commit(setRaceRoll(g,team,plan,id));const e=epoch.current;
+    raceTimers.current.set(team,setTimeout(()=>{raceTimers.current.delete(team);if(e===epoch.current)commit(finishRaceRoll(gameRef.current,team,plan));},Math.max(0,plan.startAt-Date.now())+4040+plan.steps*journeyStepMs(configRef.current.speed)+600));
+   }else commit(applyRaceAction(g,team,action,id));
+   return;
+  }
+  if(rollRef.current||!acceptsJourneyAction(g,action,team))return;
   if(action.type==='roll'){
    const travel=g.travelEconomy?action.travel:'standard',ticket=TRAVEL_MODES[travel];
    if(g.phase!=='select'||!Object.hasOwn(TRAVEL_MODES,travel)||!ticket||g.teams[g.turn].money<ticket.cost)return;
@@ -60,7 +79,7 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
    const plan={id:++seq.current,values,travel,round:g.round,startAt:Date.now()+1200,steps:next.moveSteps??values.reduce((a,b)=>a+b,0)+ticket.extra};
    lastAction.current=id;rollRef.current=plan;setRoll(plan);
    const steps=plan.steps;
-   afterPublish.current={id:plan.id,run:()=>{timer.current=setTimeout(()=>{rollRef.current=null;setRoll(null);gameRef.current=next;setGame(next);},Math.max(0,plan.startAt-Date.now())+2440+1600+steps*(configRef.current.speed==='fast'?230:850)+600);}};
+   afterPublish.current={id:plan.id,run:()=>{timer.current=setTimeout(()=>{rollRef.current=null;setRoll(null);gameRef.current=next;setGame(next);},Math.max(0,plan.startAt-Date.now())+2440+1600+steps*journeyStepMs(configRef.current.speed)+600);}};
    publish();
    return;
   }
@@ -68,6 +87,8 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
  };
  const poll=async id=>{
   if(id!==epoch.current||!session.current)return;
+  if(pollRunning.current){pollAgain.current=true;return;}
+  clearTimeout(pollTimer.current);pollRunning.current=true;pollAgain.current=false;
   const s=session.current;
   try{
    const data=await request('poll',s);
@@ -81,23 +102,23 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
    }
   }catch(e){
    if(id!==epoch.current)return;
-   if(e.status===404||e.status===403){fail(e.message);return;}
+   if(e.status===404||e.status===403){signalRef.current?.close();signalRef.current=null;fail(e.message);return;}
    setNotice('通信が不安定です。自動で再接続しています…');
-  }
-  if(id===epoch.current&&!(roomRef.current?.role==='guest'&&gameRef.current?.phase==='finished'))pollTimer.current=setTimeout(()=>poll(id),document.hidden?3500:gameRef.current?.phase==='finished'?3500:gameRef.current?850:1200);
+  }finally{if(id===epoch.current)pollRunning.current=false;}
+  if(id===epoch.current&&!(roomRef.current?.role==='guest'&&gameRef.current?.phase==='finished'))pollTimer.current=setTimeout(()=>poll(id),pollAgain.current?0:signalRef.current?.connected()?30000:document.hidden||gameRef.current?.phase==='finished'?3500:gameRef.current?850:1200);
  };
- const enter=async(role,code,teamCount,hostPlays=true,name='')=>{
+ const enter=async(role,code,teamCount,hostPlays=true,name='',mascot=null)=>{
   reset();const id=epoch.current,s={token:token(),...(code?{code}:{})};
   update({role,code:code||'------',status:'connecting',teamCount,hostPlays,people:[],team:null});setBusy(true);
   try{
-   const data=await request(role==='host'?'create':'join',s,{teamCount,hostPlays,dynamic:role==='host'&&teamCount==null,name});
+   const data=await request(role==='host'?'create':'join',s,{teamCount,hostPlays,dynamic:role==='host'&&teamCount==null,name,mascot});
    if(id!==epoch.current){request(role==='host'?'close':'leave',{...s,code:data.code}).catch(()=>{});return;}
-   session.current={...s,code:data.code};applyView(data);void poll(id);
+   session.current={...s,code:data.code};applyView(data);if(JOURNEY_ENDPOINT)signalRef.current=connectRoomSignal(JOURNEY_ENDPOINT,session.current,()=>{if(id===epoch.current)void poll(id);});void poll(id);
   }catch(e){if(id===epoch.current)fail(e.message);}
   finally{if(id===epoch.current)setBusy(false);}
  };
  const openHost=(teamCount,hostPlays)=>void enter('host',null,teamCount,hostPlays);
- const join=(code,name)=>{if(!/^\d{6}$/.test(code)){setNotice('6桁の数字を入力してください。');return;}void enter('guest',code,undefined,true,name);};
+ const join=(code,name,mascot)=>{if(!/^\d{6}$/.test(code)){setNotice('6桁の数字を入力してください。');return;}void enter('guest',code,undefined,true,name,mascot);};
  const approve=async id=>{
   if(!session.current||acting.current)return;
   acting.current=true;const e=epoch.current;

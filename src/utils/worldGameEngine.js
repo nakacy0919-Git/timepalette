@@ -53,12 +53,12 @@ export function playableLimit(mode,requested,available,teams){
  const max=Math.max(0,Math.min(requested,available));
  return ['territory','journey'].includes(mode)?Math.floor(max/teams)*teams:max;
 }
-export function createGame({mode,pool,limit,teamCount=2,teamNames=[],geo={},strategy=false,travelEconomy=false,diceCount=1,journeyHeading='auto',random=Math.random,preferPhotos=false}){
+export function createGame({mode,pool,limit,teamCount=2,teamNames=[],teamMascots=[],geo={},strategy=false,travelEconomy=false,diceCount=1,journeyHeading='auto',journeyStartId='',journeyGoalId='',random=Math.random,preferPhotos=false}){
  pool=pool.filter(isWorldGameQuestion);
  if(!GAME_MODES.includes(mode)||!Number.isInteger(limit)||limit<1||!pool.length)throw Error('出題可能な問題がありません。');
  const teamMode=mode!=='shuffle';
  const n=teamMode?Math.min(8,Math.max(2,Number(teamCount)||2)):1;
- const teams=Array.from({length:n},(_,i)=>({id:i,name:teamMode?(String(teamNames[i]||'').trim().slice(0,24)||'TEAM '+(i+1)):'PLAYER',color:TEAM_COLORS[i],score:0,money:0,position:0,correctCount:0,attempts:0,streak:0,bestStreak:0,visits:[],souvenirs:[],regionsEarned:[]}));
+ const teams=Array.from({length:n},(_,i)=>({id:i,name:teamMode?(String(teamNames[i]||'').trim().slice(0,24)||'TEAM '+(i+1)):'PLAYER',color:TEAM_COLORS[i],mascot:typeof teamMascots[i]==='string'?teamMascots[i]:null,score:0,money:0,position:0,correctCount:0,attempts:0,streak:0,bestStreak:0,visits:[],souvenirs:[],regionsEarned:[]}));
  const actualLimit=playableLimit(mode,limit,pool.length,n);
  if(actualLimit<1)throw Error('各チームが1回以上挑戦できる問題数を選んでください。');
  const ids=shuffled([...new Set(pool.map(q=>q.country))],random);
@@ -66,8 +66,11 @@ export function createGame({mode,pool,limit,teamCount=2,teamNames=[],geo={},stra
  const route=mode==='journey'?buildJourneyRoute(ids,geo,ids.includes('jp')?'jp':undefined,journeyHeading):ids;
  const deck=preferPhotos&&['shuffle','battle'].includes(mode)?photoPriorityDeck(pool,actualLimit,random):balancedDeck(pool,actualLimit,random);
  const stops=mode==='journey'?buildJourneyStops(route,journeyHeading):null;
- const goalIndex=stops?chooseJourneyGoal(stops,actualLimit,n,diceCount,random):null;
- return {mode,teams,route,preferPhotos,journeyHeading,diceCount:[1,2,3].includes(diceCount)?diceCount:1,journeyStops:stops,goalIndex,arrivals:[],deck,pool,geo,strategy,travelEconomy,travel:null,limit:actualLimit,round:0,turn:0,used:[],history:[],owners:{},answers:{},phase:['territory','journey'].includes(mode)?'select':'question',question:['territory','journey'].includes(mode)?null:deck[0],target:null,dice:null,last:null};
+ const startIndex=stops?Math.max(0,stops.findIndex(s=>s.id===journeyStartId)):0;
+ const chosenGoal=stops?.findIndex(s=>s.id===journeyGoalId)??-1;
+ const goalIndex=stops?(chosenGoal>=0&&chosenGoal!==startIndex?chosenGoal:(startIndex+chooseJourneyGoal(stops,actualLimit,n,diceCount,random))%stops.length):null;
+ if(stops)for(const team of teams)team.position=startIndex;
+ return {mode,teams,route,preferPhotos,journeyHeading,diceCount:[1,2,3].includes(diceCount)?diceCount:1,journeyStops:stops,startIndex,goalIndex,goalExplicit:chosenGoal>=0&&chosenGoal!==startIndex,arrivals:[],deck,pool,geo,strategy,travelEconomy,travel:null,limit:actualLimit,round:0,turn:0,used:[],history:[],owners:{},answers:{},phase:['territory','journey'].includes(mode)?'select':'question',question:['territory','journey'].includes(mode)?null:deck[0],target:null,dice:null,last:null};
 }
 export function availableTerritories(game){
  return territoryChoices(game).countries;
