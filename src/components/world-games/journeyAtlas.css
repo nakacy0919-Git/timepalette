@@ -12,3 +12,13 @@
 .wg-theme-journey .wj-roll:hover{filter:brightness(1.08)}
 @media(max-width:600px){.wj-atlas{border-radius:12px}.wg-theme-journey .wj-roll{padding:7px 12px}.wg-theme-journey .wj-board-head h2{font-size:23px}}
 @media(prefers-reduced-motion:reduce){.wj-atlas-train,.wj-atlas-halo{transition:none;animation:none}}
+
+/* Map labels are interactive SVG graphics, not selectable page text.
+   Scope to the map so city details, inputs and other content stay selectable. */
+.wj-geo-atlas > svg,
+.wj-geo-atlas > svg * {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
