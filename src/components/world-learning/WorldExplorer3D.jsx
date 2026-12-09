@@ -1,5 +1,5 @@
 import {useEffect,useMemo,useRef,useState} from 'react';
-import {geoOrthographic,geoPath,geoDistance,geoGraticule10,geoCircle} from 'd3-geo';
+import {geoOrthographic,geoPath,geoDistance,geoGraticule10,geoCircle,geoContains} from 'd3-geo';
 import {feature} from 'topojson-client';
 import atlas from 'world-atlas/countries-110m.json';
 import countries197 from '../../data/geography/countries197.json';
@@ -11,7 +11,6 @@ import './worldExplorer3D.css';
 
 const countries=Object.values(countries197);
 const land=feature(atlas,atlas.objects.countries).features;
-const nameMap=new Map(countries.map(c=>[c.atlasName,c]));
 const layers=[['all','🌎','すべて','All'],['heritage','🏛️','世界遺産','Heritage'],['wildlife','🐾','動物','Wildlife'],['nature','⛰️','自然','Nature'],['cities','🏙️','都市','Cities'],['culture','🍲','文化・食事','Culture'],['time','☀️','時間・気候','Time & climate'],['life','🚲','暮らし','Daily life'],['issues','🌱','地球規模の課題','Global issues']];
 const rows=[
 ['heritage','in',78.042,27.175,'🕌','タージ・マハル','Taj Mahal','白大理石で造られた霊廟。','A white marble mausoleum.'],
@@ -88,6 +87,7 @@ function EarthTexture({center,zoom,night,onReady}){
 }
 
 export default function WorldExplorer3D({onBackHome}){
+ const [reviewIds,setReviewIds]=useState([]);
  const [center,setCenter]=useState([109,19]),[zoom,setZoom]=useState(1),[size,setSize]=useState([900,650]),[layer,setLayer]=useState('all'),[lang,setLang]=useState('ja'),[grade,setGrade]=useState('all'),[search,setSearch]=useState(''),[country,setCountry]=useState('jp'),[spot,setSpot]=useState(null),[panel,setPanel]=useState(false),[night,setNight]=useState(false),[borders,setBorders]=useState(true),[auto,setAuto]=useState(false),[textured,setTextured]=useState(false),[progress,setProgress]=useState(readProgress),[questionIndex,setQuestionIndex]=useState(0),[answer,setAnswer]=useState(null),[mode,setMode]=useState('country'),[compare,setCompare]=useState('np'),[failed,setFailed]=useState({}),[japan,setJapan]=useState(null),[teacher,setTeacher]=useState(false),[limit,setLimit]=useState(10);
  const stage=useRef(null),pointers=useRef(new Map()),dragged=useRef(false);
  const en=lang==='en',tr=(j,e)=>en?e:j;
@@ -99,7 +99,7 @@ export default function WorldExplorer3D({onBackHome}){
  const projection=useMemo(()=>geoOrthographic().translate([size[0]/2,size[1]/2]).scale(radius).rotate([-center[0],-center[1],0]).clipAngle(90),[size,radius,center]);
  const path=geoPath(projection);
  const selected=countries197[country]||countries197.jp;
- const pool=useMemo(()=>{const seen=new Set();return bank.filter(q=>{if(!q?.image?.url||failed[q.id]||seen.has(q.id)||(grade!=='all'&&q.gradeBand!==grade))return false;if(mode==='review'){if(progress[q.id]?.correct!==false)return false}else if(q.country!==country)return false;seen.add(q.id);return true}).map(q=>localizeQuestion(q,lang)).filter(Boolean).slice(0,teacher?limit:undefined)},[bank,country,grade,lang,failed,mode,progress,teacher,limit]);
+ const pool=useMemo(()=>{const seen=new Set();return bank.filter(q=>{if(!q?.image?.url||failed[q.id]||seen.has(q.id)||(grade!=='all'&&q.gradeBand!==grade))return false;if(mode==='review'){if(!reviewIds.includes(q.id))return false}else if(q.country!==country)return false;seen.add(q.id);return true}).map(q=>localizeQuestion(q,lang)).filter(Boolean).slice(0,teacher?limit:undefined)},[bank,country,grade,lang,failed,mode,reviewIds,teacher,limit]);
  const q=pool[questionIndex%Math.max(1,pool.length)];
  const progressCountries=new Set(Object.values(progress).filter(x=>x.correct).map(x=>x.country));
  const visibleSpots=useMemo(()=>{const occupied=[];return spots.filter(s=>layer==='all'||s.type===layer).map(s=>({...s,pos:projection(s.coords),distance:geoDistance(center,s.coords)})).filter(s=>s.distance<1.39&&s.pos[0]>18&&s.pos[0]<size[0]-18&&s.pos[1]>24&&s.pos[1]<size[1]-24).sort((a,b)=>a.distance-b.distance).filter(s=>{if(occupied.some(p=>Math.hypot(p[0]-s.pos[0],p[1]-s.pos[1])< (zoom>1.6?31:45)))return false;occupied.push(s.pos);return true})},[projection,layer,center,size,zoom]);
@@ -107,14 +107,14 @@ export default function WorldExplorer3D({onBackHome}){
  const changeZoom=v=>setZoom(z=>Math.max(.65,Math.min(3.8,z*v)));
  const pointerDown=e=>{if(e.button!==0&&e.pointerType==='mouse')return;e.currentTarget.setPointerCapture(e.pointerId);pointers.current.set(e.pointerId,[e.clientX,e.clientY]);dragged.current=false;setAuto(false)};
  const pointerMove=e=>{const p=pointers.current,old=p.get(e.pointerId);if(!old)return;const next=[e.clientX,e.clientY],dx=next[0]-old[0],dy=next[1]-old[1];if(Math.abs(dx)+Math.abs(dy)>1)dragged.current=true;if(p.size===2){const other=[...p].find(([id])=>id!==e.pointerId)[1],before=Math.hypot(old[0]-other[0],old[1]-other[1]),after=Math.hypot(next[0]-other[0],next[1]-other[1]);if(before>5)changeZoom(after/before)}else{setCenter(c=>[(c[0]-dx*90/radius+540)%360-180,Math.max(-85,Math.min(85,c[1]+dy*90/radius))])}p.set(e.pointerId,next)};
- const pointerEnd=e=>{pointers.current.delete(e.pointerId);if(!dragged.current&&e.type==='pointerup'&&pointers.current.size===0){const rect=stage.current.getBoundingClientRect(),point=[e.clientX-rect.left,e.clientY-rect.top];if(Math.hypot(point[0]-size[0]/2,point[1]-size[1]/2)<radius){const ll=projection.invert(point);if(ll){const close=countries.map(c=>[geoDistance(ll,c.center),c]).sort((a,b)=>a[0]-b[0])[0];if(close&&close[0]<.15)choose(close[1].iso)}}}};
+ const pointerEnd=e=>{pointers.current.delete(e.pointerId);if(!dragged.current&&e.type==='pointerup'&&pointers.current.size===0){const rect=stage.current.getBoundingClientRect(),point=[e.clientX-rect.left,e.clientY-rect.top];if(Math.hypot(point[0]-size[0]/2,point[1]-size[1]/2)<radius){const ll=projection.invert(point);if(ll){const hit=land.find(f=>geoContains(f,ll));const exact=hit&&countries.find(c=>c.atlasName===hit.properties?.name||c.nameEn===hit.properties?.name);if(exact){choose(exact.iso);return}const close=countries.map(c=>[geoDistance(ll,c.center),c]).sort((a,b)=>a[0]-b[0])[0];if(close&&close[0]<.15)choose(close[1].iso)}}}};
  const submit=i=>{if(!q||answer!==null)return;setAnswer(i);setProgress(old=>{const next={...old,[q.id]:{correct:i===q.correctIndex,country:q.country}};try{localStorage.setItem('tp-explorer-progress-v2',JSON.stringify(next))}catch{}return next})};
  const nextQuestion=()=>{setQuestionIndex(i=>i+1);setAnswer(null)};
  const day=()=>{const c=countries[Math.floor(Date.now()/86400000)%countries.length];choose(c.iso)};
  const filtered=countries.filter(c=>(c.nameJa+' '+c.nameEn+' '+c.iso).toLowerCase().includes(search.toLowerCase()));
  const sunLng=180-(new Date().getUTCHours()+new Date().getUTCMinutes()/60)*15;
  return <section className="wex-root">
-  <header className="wex-top"><button onClick={onBackHome}>← TimePalette</button><div><small>TIMEPALETTE · DISCOVER THE WORLD</small><h1>World Explorer <em>3D</em></h1></div><div className="wex-actions"><button onClick={day}>{tr('今日の発見','Daily')}</button><button onClick={()=>{setMode('compare');setPanel(true)}}>{tr('比較','Compare')}</button><button onClick={()=>{setMode('review');setQuestionIndex(0);setAnswer(null);setPanel(true)}}>{tr('復習','Review')}</button><button onClick={()=>{setMode('passport');setPanel(true)}}>🌐 {progressCountries.size}/197</button><button onClick={()=>{setLang(l=>l==='ja'?'en':'ja');setAnswer(null);setQuestionIndex(0)}}>{en?'日本語':'EN'}</button></div></header>
+  <header className="wex-top"><button onClick={onBackHome}>← TimePalette</button><div><small>TIMEPALETTE · DISCOVER THE WORLD</small><h1>World Explorer <em>3D</em></h1></div><div className="wex-actions"><button onClick={day}>{tr('今日の発見','Daily')}</button><button onClick={()=>{setMode('compare');setPanel(true)}}>{tr('比較','Compare')}</button><button onClick={()=>{setReviewIds(Object.keys(progress).filter(id=>progress[id]?.correct===false));setMode('review');setQuestionIndex(0);setAnswer(null);setPanel(true)}}>{tr('復習','Review')}</button><button onClick={()=>{setMode('passport');setPanel(true)}}>🌐 {progressCountries.size}/197</button><button onClick={()=>{setLang(l=>l==='ja'?'en':'ja');setAnswer(null);setQuestionIndex(0)}}>{en?'日本語':'EN'}</button></div></header>
   <div className="wex-layout"><nav className="wex-nav"><h2>{tr('地球を探索','Explore Earth')}</h2><div className="wex-layers">{layers.map(([id,icon,ja,english])=><button key={id} aria-pressed={layer===id} onClick={()=>setLayer(id)}><span>{icon}</span>{tr(ja,english)}</button>)}</div><h3>{tr('国・地域','Countries')}</h3><input value={search} placeholder={tr('国名を検索','Search countries')} onChange={e=>setSearch(e.target.value)}/><div className="wex-country-list">{filtered.map(c=><button key={c.iso} aria-pressed={country===c.iso} onClick={()=>choose(c.iso)}>{flag(c.iso)} {tr(c.nameJa,c.nameEn)} {progressCountries.has(c.iso)&&'✓'}</button>)}</div></nav>
    <div className="wex-stage" ref={stage}>
     <EarthTexture center={center} zoom={zoom} night={night} onReady={setTextured}/>
