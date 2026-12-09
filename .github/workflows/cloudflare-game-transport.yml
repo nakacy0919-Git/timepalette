@@ -1,0 +1,56 @@
+name: Cloudflare game transport readiness
+on:
+  push:
+    branches:
+      - feature/cloudflare-dual-room-transport
+  workflow_dispatch:
+    inputs:
+      stage:
+        description: Deploy isolated, disabled staging Workers (never production)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: cloudflare-game-transport-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: npm ci
+      - name: Independent transport regression tests
+        run: |
+          node --check cloudflare/timepalette-journey-api/src/index.js
+          node --check cloudflare/timepalette-battle-api/src/index.js
+          node --test tests/cloudflareJourneyTransport.test.mjs tests/journeyRelay.test.mjs tests/journeyRoomProtocol.test.mjs tests/worldBattleRoom.test.mjs tests/worldBattleService.test.mjs
+      - name: Bundle both Workers without account credentials
+        run: |
+          npx --yes wrangler@4.172.1 deploy --dry-run --config cloudflare/timepalette-journey-api/wrangler.toml --outdir "$RUNNER_TEMP/journey-worker"
+          npx --yes wrangler@4.172.1 deploy --dry-run --config cloudflare/timepalette-battle-api/wrangler.toml --outdir "$RUNNER_TEMP/battle-worker"
+  stage:
+    needs: verify
+    if: (github.event_name == 'workflow_dispatch' && inputs.stage == true) || (github.event_name == 'push' && github.ref == 'refs/heads/feature/cloudflare-dual-room-transport' && github.event.head_commit.message == 'Start approved isolated Cloudflare staging deployment')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: cloudflare-staging
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: npm ci
+      - name: Deploy disabled isolated Workers
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: bash scripts/stage-cloudflare-games.sh

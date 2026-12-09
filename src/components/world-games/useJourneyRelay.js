@@ -1,4 +1,6 @@
 import {useEffect,useRef,useState} from 'react';
+import {connectRoomSignal} from '../../utils/roomSignalClient.js';
+const JOURNEY_ENDPOINT=(import.meta.env.VITE_WORLD_JOURNEY_API_URL||'').replace(/\/$/,'');
 import {rollJourney} from '../../utils/worldGameEngine.js';
 import {journeyDiceCount} from '../../utils/journeyRace.js';
 import {TRAVEL_MODES} from '../../utils/worldGameStrategy.js';
@@ -9,22 +11,23 @@ const token=()=>Array.from(crypto.getRandomValues(new Uint8Array(32)),x=>x.toStr
 async function request(op,session,extra={}){
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),30000);
  try{
-  const response=await fetch('/api/journey-room',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op,...session,...extra}),signal:controller.signal,cache:'no-store'});
+  const response=await fetch(JOURNEY_ENDPOINT?JOURNEY_ENDPOINT+'/room':'/api/journey-room',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op,...session,...extra}),signal:controller.signal,cache:'no-store'});
   const data=await response.json();if(!response.ok||!data.ok){const e=Error(messages[data.error]||'通信に失敗しました。再試行してください。');e.status=response.status;e.code=data.error;throw e;}
   return data;
  }finally{clearTimeout(timer);}
 }
 export function useJourneyRoom({game,setGame,config,onGuestGame}){
  const [room,setRoom]=useState(null),[notice,setNotice]=useState(''),[roll,setRoll]=useState(null),[busy,setBusy]=useState(false);
+ const signalRef=useRef(null),pollRunning=useRef(false),pollAgain=useRef(false);
  const session=useRef(null),epoch=useRef(0),roomRef=useRef(null),gameRef=useRef(game),configRef=useRef(config),guestRef=useRef(onGuestGame),rollRef=useRef(null),timer=useRef(null),pollTimer=useRef(null),seq=useRef(0),guestSeq=useRef(-1),seen=useRef(new Set()),pending=useRef(null),publishing=useRef(false),acting=useRef(false),afterPublish=useRef(null),submitted=useRef(null),lastAction=useRef(null);
  gameRef.current=game;configRef.current=config;guestRef.current=onGuestGame;
  const update=value=>{roomRef.current=value;setRoom(value);};
  const reset=()=>{
-  epoch.current++;clearTimeout(timer.current);clearTimeout(pollTimer.current);session.current=null;rollRef.current=null;pending.current=null;afterPublish.current=null;submitted.current=null;lastAction.current=null;publishing.current=false;acting.current=false;seen.current.clear();guestSeq.current=-1;seq.current=0;
+  epoch.current++;signalRef.current?.close();signalRef.current=null;pollRunning.current=false;pollAgain.current=false;clearTimeout(timer.current);clearTimeout(pollTimer.current);session.current=null;rollRef.current=null;pending.current=null;afterPublish.current=null;submitted.current=null;lastAction.current=null;publishing.current=false;acting.current=false;seen.current.clear();guestSeq.current=-1;seq.current=0;
   setRoll(null);update(null);setNotice('');setBusy(false);
  };
  const close=()=>{const s=session.current,r=roomRef.current;if(s)request(r?.role==='host'?'close':'leave',s).catch(()=>{});reset();};
- useEffect(()=>()=>{const s=session.current,r=roomRef.current;if(s)request(r?.role==='host'?'close':'leave',s).catch(()=>{});epoch.current++;clearTimeout(timer.current);clearTimeout(pollTimer.current);},[]);
+ useEffect(()=>()=>{const s=session.current,r=roomRef.current;if(s)request(r?.role==='host'?'close':'leave',s).catch(()=>{});epoch.current++;signalRef.current?.close();clearTimeout(timer.current);clearTimeout(pollTimer.current);},[]);
  const fail=message=>{setNotice(message);if(roomRef.current)update({...roomRef.current,status:'error'});};
  const applyView=data=>{
   if(!session.current)return;
@@ -68,6 +71,8 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
  };
  const poll=async id=>{
   if(id!==epoch.current||!session.current)return;
+  if(pollRunning.current){pollAgain.current=true;return;}
+  clearTimeout(pollTimer.current);pollRunning.current=true;pollAgain.current=false;
   const s=session.current;
   try{
    const data=await request('poll',s);
@@ -81,10 +86,10 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
    }
   }catch(e){
    if(id!==epoch.current)return;
-   if(e.status===404||e.status===403){fail(e.message);return;}
+   if(e.status===404||e.status===403){signalRef.current?.close();signalRef.current=null;fail(e.message);return;}
    setNotice('通信が不安定です。自動で再接続しています…');
-  }
-  if(id===epoch.current)pollTimer.current=setTimeout(()=>poll(id),document.hidden?3500:gameRef.current?850:1200);
+  }finally{if(id===epoch.current)pollRunning.current=false;}
+  if(id===epoch.current)pollTimer.current=setTimeout(()=>poll(id),pollAgain.current?0:signalRef.current?.connected()?30000:document.hidden?3500:gameRef.current?850:1200);
  };
  const enter=async(role,code,teamCount,hostPlays=true,name='')=>{
   reset();const id=epoch.current,s={token:token(),...(code?{code}:{})};
@@ -92,7 +97,7 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
   try{
    const data=await request(role==='host'?'create':'join',s,{teamCount,hostPlays,dynamic:role==='host'&&teamCount==null,name});
    if(id!==epoch.current){request(role==='host'?'close':'leave',{...s,code:data.code}).catch(()=>{});return;}
-   session.current={...s,code:data.code};applyView(data);void poll(id);
+   session.current={...s,code:data.code};applyView(data);if(JOURNEY_ENDPOINT)signalRef.current=connectRoomSignal(JOURNEY_ENDPOINT,session.current,()=>{if(id===epoch.current)void poll(id);});void poll(id);
   }catch(e){if(id===epoch.current)fail(e.message);}
   finally{if(id===epoch.current)setBusy(false);}
  };
