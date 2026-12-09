@@ -10,6 +10,7 @@ import './battleRush.css';
 import './battlePremium.css';
 import './battleRoleDashboard.css';
 import './battleGuidedSetup.css';
+import {isQualityPhotoQuestion} from '../../utils/worldGamePhotoQuality.js';
 import {setupCanAdvance,selectBattleRegion} from '../../utils/battleSetup.js';
 const clock=()=>Date.now();
 const configuredEndpoint=(import.meta.env.VITE_BATTLE_RUSH_API_URL||'').replace(/\/$/,'');
@@ -22,7 +23,7 @@ async function request(body,signal){
  const data=await response.json();if(!response.ok){const e=Error(messages[data.error]||'通信できません。接続を確認してください。');e.status=response.status;e.view=data.view;throw e;}return data;
 }
 function deckFor(pool){
- const available=pool.filter(q=>!q.photoQuestion||quizPhotoForPhase(q,false)?.url);
+ const available=pool.filter(q=>isQualityPhotoQuestion(q)&&quizPhotoForPhase(q,false)?.url);
  return photoPriorityDeck(available,Math.min(120,available.length)).map(q=>{
   const p=quizPhotoForPhase(q,false);
   const photo=p?.url?{url:p.url,author:p.author,license:p.license,licenseUrl:p.licenseUrl,sourceUrl:p.sourceUrl}:null;
@@ -143,14 +144,14 @@ export default function BattleRush({pool,bankLoading,grade,setGrade,language,set
  useEffect(()=>{const k=view?.local?String(view.event?.sequence||''):view?.own?view.own.slot+':'+view.own.cursor+':'+last?.kind+':'+last?.effect:'';if(last&&k!==lastSound.current){lastSound.current=k;playUiSound(last.kind==='answer'?(last.correct?'correct':'wrong'):last.kind==='chest'?'coin':'tap');}},[last,view?.own?.cursor,view?.own?.slot]);
  const end=!!view&&view.phase==='finished',host=view?.role==='host'||view?.local;
  const isRemoteHost=view?.role==='host',gameNow=now+(local?0:offset);
- const eligibleCount=useMemo(()=>pool.filter(q=>(!q.photoQuestion||quizPhotoForPhase(q,false)?.url)&&q.prompt.length<=2000&&q.choices.every(x=>x.length<=500)).length,[pool]);
+ const eligibleCount=useMemo(()=>pool.filter(q=>isQualityPhotoQuestion(q)&&quizPhotoForPhase(q,false)?.url&&q.prompt.length<=2000&&q.choices.every(x=>x.length<=500)).length,[pool]);
  const allIds=useMemo(()=>countries.map(c=>c.iso),[countries]);
  const allSelected=allIds.length>0&&allIds.every(id=>selected.includes(id));
  const settingsReady=setupCanAdvance({step:setupStep,grade,language,duration,selected,domains,eligibleCount,bankLoading,role,names});
  const headings=['基本設定','出題内容','最終確認'];
  const goSetup=step=>{setSetupStep(step);setError('');};
  const stepBack=()=>{if(screen==='settings'&&setupStep>0){goSetup(setupStep-1);return;}setScreen(screen==='roles'?'mode':screen==='join'||role==='host'?'roles':'mode');setError('');};
- const summary=[['遊び方',role==='single'?'1台で遊ぶ':'複数端末・ホスト'],['学年',({elementary:'小学校',middle:'中学校',high:'高校'})[grade]||grade],['言語',language==='en'?'English':'日本語'],['制限時間',duration/60+'分'],['出題形式',photoOnly?'写真クイズのみ':'すべて（写真優先）'],['地域',allSelected?'全世界':selected.length+'か国・地域'],['カテゴリー',domainOptions.filter(([id])=>domains.includes(id)).map(([,label])=>label).join('・')],['参加チーム',role==='single'?names.length+'チーム':'2〜40チーム（入室時に確定）']];
+ const summary=[['遊び方',role==='single'?'1台で遊ぶ':'複数端末・ホスト'],['学年',({elementary:'小学校',middle:'中学校',high:'高校'})[grade]||grade],['言語',language==='en'?'English':'日本語'],['制限時間',duration/60+'分'],['出題形式','写真クイズのみ'],['地域',allSelected?'全世界':selected.length+'か国・地域'],['カテゴリー',domainOptions.filter(([id])=>domains.includes(id)).map(([,label])=>label).join('・')],['参加チーム',role==='single'?names.length+'チーム':'2〜40チーム（入室時に確定）']];
  const showRules=<div className="br-rule-strip"><span>⚡ 正解 50〜100 pts</span><span>💡 不正解 +10 pts</span><span>🎁 3正解で宝箱</span></div>;
  return <main className={'br-arena'+(view?.phase==='playing'?' br-in-play':'')+(!view||view.phase==='lobby'?' br-guided-arena':'')}><div className="br-bg" aria-hidden="true"/><div className="br-sparks" aria-hidden="true">{Array.from({length:12},(_,i)=><i key={i} style={{'--i':i}}/>)}</div><div className="br-wrap">
   <header className="br-top"><button onClick={back}>← ホーム</button><b>🏆 WORLD QUIZ BATTLE</b><button onClick={()=>document.fullscreenElement?document.exitFullscreen?.():document.documentElement.requestFullscreen?.()}>⛶</button></header>
@@ -167,7 +168,7 @@ export default function BattleRush({pool,bankLoading,grade,setGrade,language,set
      <section className="br-wizard-group"><h3>🎓 学年</h3><div className="br-wizard-choices br-cols-3">{[['elementary','小学校'],['middle','中学校'],['high','高校']].map(([id,label])=><button type="button" key={id} aria-pressed={grade===id} onClick={()=>setGrade(id)}>{label}</button>)}</div></section>
      <section className="br-wizard-group"><h3>🌐 言語</h3><div className="br-wizard-choices br-cols-2">{[['ja','日本語'],['en','English']].map(([id,label])=><button type="button" key={id} aria-pressed={language===id} onClick={()=>setLanguage(id)}>{label}</button>)}</div></section>
      <section className="br-wizard-group"><h3>⏱ 制限時間</h3><div className="br-wizard-choices br-cols-6">{[60,120,180,300,600,900].map(n=><button type="button" key={n} aria-pressed={duration===n} onClick={()=>setDuration(n)}>{n/60}分</button>)}</div></section>
-     <section className="br-wizard-group"><h3>🖼 出題形式</h3><div className="br-wizard-choices br-cols-2"><button type="button" aria-pressed={!photoOnly} onClick={()=>setPhotoOnly(false)}>すべて（写真優先）</button><button type="button" aria-pressed={photoOnly} onClick={()=>setPhotoOnly(true)}>写真クイズのみ</button></div></section>
+     <section className="br-wizard-group"><h3>🖼 出題形式</h3><div className="br-wizard-choices br-cols-2"><button type="button" aria-pressed={true} disabled>📷 写真クイズのみ</button><p className="br-wizard-hint">写真がある一次選別済みの問題で対戦します。</p></div></section>
     </div>}
     {setupStep===1&&<div className="br-wizard-panel br-content-settings">
      <section className="br-wizard-group"><h3>📍 地域 <small>{selected.length}か国・地域</small></h3><div className="br-wizard-choices br-region-choices"><button type="button" aria-pressed={allSelected} onClick={()=>setSelected(allIds)}>🌐 全世界</button>{regions.map(r=>{const ids=countries.filter(c=>c.region===r).map(c=>c.iso),active=!allSelected&&ids.length>0&&ids.every(x=>selected.includes(x));return <button type="button" key={r} aria-pressed={active} onClick={()=>setSelected(old=>selectBattleRegion(old,allIds,ids))}>{regionLabels[r]||r}</button>;})}</div><p className="br-wizard-hint">地域は複数選択できます。全世界から地域を選ぶと、その地域に絞り込みます。</p></section>

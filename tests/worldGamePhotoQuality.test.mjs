@@ -1,0 +1,22 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {createHash} from 'node:crypto';
+import geo from '../src/data/geography/countries197.json' with {type:'json'};
+import {buildOriginalImageQuestions} from '../src/utils/worldOriginalImageQuestions.js';
+import {isQualityPhotoQuestion,photoQuestionScreenReason} from '../src/utils/worldGamePhotoQuality.js';
+import {localizeQuestion} from '../src/utils/worldGameLanguage.js';
+test('screened game bank uses only pinned local photo questions and excludes inquiry prompts',()=>{
+ const bank=buildOriginalImageQuestions(Object.keys(geo).map(iso=>({iso}))),allowed=bank.filter(isQualityPhotoQuestion);
+ assert.equal(bank.length,540);assert.equal(allowed.length,307);assert.deepEqual(allowed.reduce((m,q)=>(m[q.gradeBand]=(m[q.gradeBand]||0)+1,m),{}),{middle:65,elementary:56,high:186});
+ assert.equal(new Set(allowed.map(q=>q.country)).size,189);
+ for(const q of allowed){
+  const b=readFileSync(new URL('../public'+q.image.url,import.meta.url));
+  assert.ok(b.length>1000,q.id);assert.equal(createHash('sha256').update(b).digest('hex'),q.localPhotoPin.sha256,q.id);
+  assert.ok(isQualityPhotoQuestion(localizeQuestion(q,'en')),q.id);
+ }
+ const good=allowed[0];
+ assert.equal(photoQuestionScreenReason({...good,prompt:'日本の学校を紹介するとき、最も適切な説明はどれ？'}),'inquiry-or-ambiguous');
+ assert.equal(photoQuestionScreenReason({...good,domain:'thinkConnect'}),'inquiry-or-ambiguous');
+ assert.equal(photoQuestionScreenReason({...good,localPhotoPin:null}),'external-or-unpinned');
+ assert.equal(isQualityPhotoQuestion({...good,photoQuestion:false}),false);
+ console.log('Screened photo bank: '+allowed.length+'; elementary 56, middle 65, high 186; countries 189');
+});
+test('all three requested game modes use the same screened bank and Battle counts only screened photos',()=>{const hub=readFileSync(new URL('../src/components/world-games/WorldGameHub.jsx',import.meta.url),'utf8'),battle=readFileSync(new URL('../src/components/world-games/BattleRush.jsx',import.meta.url),'utf8');assert.ok(hub.includes("['shuffle','journey','battle'].includes(mode)"));assert.ok(hub.includes('strictPhoto?originalImageBank.filter(isQualityPhotoQuestion)'));assert.ok(battle.includes('const available=pool.filter(q=>isQualityPhotoQuestion(q)'));assert.ok(battle.includes('pool.filter(q=>isQualityPhotoQuestion(q)&&quizPhotoForPhase(q,false)?.url&&q.prompt.length'));});
