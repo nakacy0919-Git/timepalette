@@ -1,4 +1,5 @@
 import {useEffect,useMemo,useRef,useState} from 'react';
+import {connectRoomSignal} from '../../utils/roomSignalClient.js';
 import {createBattleClient,acceptBattleView} from '../../utils/worldGameOnlineClient.js';
 import './onlineBattle.css';
 
@@ -20,10 +21,13 @@ export default function OnlineBattle({endpoint,config,loading=false,onBack}){
  const update=data=>{if(data?.view)setView(old=>acceptBattleView(old,data.view));if(Number.isFinite(data?.serverTime)){const local=clock();setOffset(data.serverTime-local);setNow(local);}};
  useEffect(()=>{
   if(!client||!session)return;
-  let stopped=false,timer,controller;
+  let stopped=false,timer,controller,signal,running=false,again=false;
   const poll=async()=>{
    if(stopped)return;
+   if(running){again=true;return;}
+   clearTimeout(timer);
    if(lock.current){timer=setTimeout(poll,400);return;}
+   running=true;again=false;
    controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),10000);
    try{
     const data=await client.view(session.code,session.token,controller.signal);
@@ -31,14 +35,15 @@ export default function OnlineBattle({endpoint,config,loading=false,onBack}){
     update(data);setNetwork('online');
    }catch(e){
     if(stopped)return;
-    if(e.status===404||e.status===403){setNetwork('ended');setError(message(e));return;}
+    if(e.status===404||e.status===403){signal?.close();setNetwork('ended');setError(message(e));return;}
     setNetwork('offline');
-   }finally{clearTimeout(timeout);}
-   if(!stopped)timer=setTimeout(poll,document.hidden?5000:1500);
+   }finally{clearTimeout(timeout);running=false;}
+   if(!stopped)timer=setTimeout(poll,again?0:signal?.connected()?30000:document.hidden?5000:1500);
   };
+  signal=connectRoomSignal(endpoint,session,()=>void poll());
   timer=setTimeout(poll,1500);
-  return()=>{stopped=true;clearTimeout(timer);controller?.abort();};
- },[client,session]);
+  return()=>{stopped=true;signal.close();clearTimeout(timer);controller?.abort();};
+ },[client,session,endpoint]);
  useEffect(()=>{if(view?.phase!=='question'||!view.deadline)return;const id=setInterval(()=>setNow(clock()),250);return()=>clearInterval(id);},[view?.phase,view?.deadline]);
  useEffect(()=>setChoice(null),[view?.question?.id,view?.round]);
  const execute=async fn=>{

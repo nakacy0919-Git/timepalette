@@ -1,0 +1,39 @@
+import {useEffect,useMemo,useState} from 'react';
+import {geoBounds,geoCentroid,geoPath} from 'd3-geo';
+const root=import.meta.env.BASE_URL+'journey-natural-earth/';
+const keys=['rivers','lakes','regions','peaks','points'];
+let cached=null;
+function prepare(data,key){return data.features.filter(f=>f.geometry).map((f,i)=>({f,key,id:key+'-'+i,bounds:geoBounds(f),center:geoCentroid(f)}));}
+function load(){if(!cached)cached=Promise.all(keys.map(async key=>{const r=await fetch(root+key+'.json');if(!r.ok)throw Error(key);return [key,prepare(await r.json(),key)];})).then(Object.fromEntries).catch(e=>{cached=null;throw e;});return cached;}
+export function useNaturalEarth(enabled){
+ const [data,setData]=useState(null),[status,setStatus]=useState('idle'),[retry,setRetry]=useState(0);
+ useEffect(()=>{if(!enabled||data)return;let active=true;setStatus('loading');load().then(d=>{if(active){setData(d);setStatus('ready');}}).catch(()=>{if(active)setStatus('error');});return()=>{active=false;};},[enabled,data,retry]);
+ return {data,status,retry:()=>setRetry(v=>v+1)};
+}
+const translations={Amazonas:'アマゾン川',Amazon:'アマゾン川',Nile:'ナイル川','Blue Nile':'青ナイル川','White Nile':'白ナイル川',Yangtze:'長江',Huang:'黄河',Yellow:'黄河',Ganges:'ガンジス川',Brahmaputra:'ブラマプトラ川',Indus:'インダス川',Mekong:'メコン川',Danube:'ドナウ川',Rhine:'ライン川',Thames:'テムズ川',Seine:'セーヌ川',Volga:'ヴォルガ川',Mississippi:'ミシシッピ川',Missouri:'ミズーリ川',Congo:'コンゴ川',Niger:'ニジェール川',Zambezi:'ザンベジ川',Lena:'レナ川',Ob:'オビ川',Yukon:'ユーコン川',Amur:'アムール川',Murray:'マレー川',Euphrates:'ユーフラテス川',Tigris:'ティグリス川',Paraná:'パラナ川',Orinoco:'オリノコ川',Columbia:'コロンビア川',Colorado:'コロラド川',Ayeyarwady:'イラワジ川',Mackenzie:'マッケンジー川','St. Lawrence':'セントローレンス川'};
+const nameOf=p=>translations[p.en]||p.name||p.en;
+const regionStyles={'Range/mtn':['#957a58','#c1ad87'],Foothills:['#ad946e','#d2bd99'],Plateau:['#b9a17a','#e0c79c'],Desert:['#ebc47f','#f6dfae'],Tundra:['#b1c8c3','#dce7df'],Basin:['#62a77b','#b0d7a2'],Plain:['#a9cc88','#d9e9a9'],Wetlands:['#78bba3','#c7e3cd'],Delta:['#75bba4','#cae7cb'],Lowland:['#8ebc86','#dcebb0'],Gorge:['#b79a76','#d8c0a2'],Valley:['#92b67c','#d4e6ad']};
+const kindJa={'Range/mtn':'山脈・山地',Foothills:'丘陵',Plateau:'高原',Desert:'砂漠',Tundra:'ツンドラ',Basin:'盆地',Plain:'平原',Wetlands:'湿地',Delta:'三角州',Lowland:'低地',Gorge:'峡谷',Valley:'谷',River:'河川',Lake:'湖',mountain:'山',volcano:'火山',waterfall:'滝'};
+function lonOverlap(w,e,c,r){if(r>=180)return true;return (w<=e?[[w,e]]:[[w,180],[-180,e]]).some(([a,b])=>[-360,0,360].some(s=>a+s<=c+r&&b+s>=c-r));}
+function near(item,viewport){if(!viewport)return true;const [[west,south],[east,north]]=item.bounds;return north>=viewport.south-2&&south<=viewport.north+2&&lonOverlap(west,east,viewport.lon,viewport.radius);}
+function labelPoint(item,projection,w,h){const p=projection(item.center);const inside=q=>q&&q.every(Number.isFinite)&&q[0]>22&&q[0]<w-22&&q[1]>20&&q[1]<h-20;if(inside(p))return p;if(item.key==='rivers'){const g=item.f.geometry,lines=g.type==='LineString'?[g.coordinates]:g.coordinates;for(const line of lines){for(let i=Math.floor(line.length/2),n=0;n<line.length;n++,i=(i+1)%line.length){const q=projection(line[i]);if(inside(q))return q;}}}return null;}
+export function NaturalEarthGeometry({data,projection,viewport,view='world',zoom=1,uid,layers}){
+ const path=useMemo(()=>geoPath(projection),[projection]);
+ if(!data)return null;const max=view==='world'?2:view==='region'?5:10;
+ const render=(key,fn)=>data[key].filter(x=>x.f.properties.rank<=max+(zoom>1.5?2:0)&&near(x,viewport)).map(x=>{const d=path(x.f);return d?fn(x,d):null;});
+ return <g className="wj-natural-geometry" pointerEvents="none"><defs>{Object.entries(regionStyles).map(([kind,[a,b]],i)=><linearGradient key={kind} id={uid+'terrain'+i} x1="0" y1="0" x2="1" y2="1"><stop stopColor={b}/><stop offset=".55" stopColor={a}/><stop offset="1" stopColor={b}/></linearGradient>)}</defs>
+ {layers.terrain&&render('regions',(x,d)=>{const p=x.f.properties,k=Object.keys(regionStyles).indexOf(p.kind);return <path key={x.id} d={d} fill={k>=0?'url(#'+uid+'terrain'+k+')':'#b2cba2'} opacity={p.kind==='Range/mtn'?.55:.48} stroke="none"/>;})}
+ {layers.water&&render('rivers',(x,d)=><path key={x.id} d={d} fill="none" stroke="#398fc4" strokeWidth={x.f.properties.rank<=2?1.9:1.15} strokeLinecap="round" strokeLinejoin="round" opacity=".92"/>)}
+ {layers.water&&render('lakes',(x,d)=><path key={x.id} d={d} fill="#78c6eb" stroke="#4398c5" strokeWidth=".7"/>)}
+ </g>;
+}
+export function NaturalEarthLabels({data,projection,viewport,w,h,view='world',zoom=1,layers,occupied=[],moving=false,onSelect}){
+ if(!data||moving||!layers.labels)return null;
+ const max=view==='world'?2:view==='region'?4:8,chosen=[],rects=[...occupied],seen=new Set(),cap=view==='local'?25:18;
+ const candidates=[...(layers.terrain?[...data.peaks,...data.regions,...data.points]:[]),...(layers.water?[...data.lakes,...data.rivers]:[])].filter(x=>x.f.properties.rank<=max+(zoom>1.5?1:0)&&near(x,viewport)&&nameOf(x.f.properties)).sort((a,b)=>a.f.properties.rank-b.f.properties.rank||(['peaks','points'].includes(a.key)?-1:0)-(['peaks','points'].includes(b.key)?-1:0));
+ for(const item of candidates){const p=item.f.properties,name=nameOf(p);if(seen.has(name))continue;const pt=labelPoint(item,projection,w,h);if(!pt)continue;const [x,y]=pt,width=Math.min(180,Math.max(42,Array.from(name).length*10+20)),r={x:x-width/2,y:y-24,w:width,h:31};if(r.x<0||r.x+r.w>w||r.y<0||r.y+r.h>h||rects.some(b=>r.x<b.x+b.w+5&&r.x+r.w>b.x-5&&r.y<b.y+b.h+5&&r.y+r.h>b.y-5))continue;chosen.push({item,x,y,name});seen.add(name);rects.push(r);if(chosen.length>=cap)break;}
+ return <g className="wj-natural-labels">{chosen.map(({item,x,y,name})=>{const p=item.f.properties,peak=item.key==='peaks',water=['rivers','lakes'].includes(item.key),point=item.key==='points',mountain=p.kind==='Range/mtn'||p.kind==='Foothills';const open=()=>onSelect?.({...p,name,kindLabel:kindJa[p.kind]||p.kind,coordinates:item.center});return <g key={item.id} transform={'translate('+x+' '+y+')'} role="button" tabIndex={0} aria-label={name+'の地理情報'} onPointerDown={e=>e.stopPropagation()} onClick={e=>{e.stopPropagation();open();}} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}}} style={{cursor:'pointer'}}><title>{name} · {p.en}</title>{peak||mountain?<g transform="translate(0 -11)"><path d="M-11 5L0-13 12 5Z" fill="#8e795e" stroke="#fff6e6" strokeWidth="1.1"/><path d="M-5-5L0-13 5-5 2-7 0-4-2-7Z" fill="#fff"/></g>:point?<text y="-10" textAnchor="middle" fontSize="15">💧</text>:null}<text y={peak||mountain||point?8:0} textAnchor="middle" fontSize={view==='local'?12:10} fontWeight="750" fill={water?'#17628f':'#60523d'} stroke="#fffdf0" strokeWidth="2.7" paintOrder="stroke" strokeLinejoin="round">{name}</text></g>;})}</g>;
+}
+export function NaturalEarthDetails({spot,onClose}){
+ if(!spot)return null;const coords=spot.coordinates;return <div className="wj-landmark-overlay" role="dialog" aria-modal="true" aria-label={spot.name+'の地理情報'} onClick={onClose}><section className="wj-landmark-panel" onClick={e=>e.stopPropagation()}><header><div><small>GEOGRAPHY DISCOVERY · {spot.kindLabel}</small><h2>{spot.name}</h2></div><button autoFocus aria-label="閉じる" onClick={onClose}>×</button></header><div className="wj-landmark-detail"><strong>{spot.en}</strong>{Number.isFinite(spot.elevation)&&<p>標高（Natural Earth収録値）：{spot.elevation.toLocaleString()} m</p>}{coords?.every(Number.isFinite)&&<p>代表位置：{Math.abs(coords[1]).toFixed(2)}°{coords[1]>=0?'N':'S'} / {Math.abs(coords[0]).toFixed(2)}°{coords[0]>=0?'E':'W'}</p>}<p>地理データ：Natural Earth 1:50m（地図用に一般化された位置・形状）</p><a href="https://www.naturalearthdata.com/downloads/50m-physical-vectors/" target="_blank" rel="noreferrer">地理データの出典</a><button onClick={onClose}>地図に戻る →</button></div></section></div>;
+}

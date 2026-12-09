@@ -1,5 +1,5 @@
 import {useEffect,useRef,useState} from 'react';
-import {parseVoiceVotes} from '../../utils/shuffleVoiceVotes.js';
+import {resolveVoiceAlternatives} from '../../utils/shuffleVoiceVotes.js';
 import {getSpeechRecognitionErrorMessage} from '../../utils/speechRecognitionDiagnostics.js';
 const empty=()=>[0,0,0,0];
 export function useShuffleVoice(enabled,language,choices,readings){
@@ -7,7 +7,7 @@ export function useShuffleVoice(enabled,language,choices,readings){
  const recognition=useRef(null),wanted=useRef(false),restart=useRef(null),generation=useRef(0);
  const supported=typeof window!=='undefined'&&!!(window.SpeechRecognition||window.webkitSpeechRecognition);
  const stop=()=>{wanted.current=false;generation.current++;clearTimeout(restart.current);const r=recognition.current;recognition.current=null;if(r){r.onend=null;r.onresult=null;r.onerror=null;try{r.abort();}catch{}}setListening(false);setStatus('');};
- const ingest=value=>{const v=parseVoiceVotes(value,choices,readings);setTranscript(value);if(v.some(Boolean)){setCounts(old=>old.map((n,i)=>n+v[i]));setStatus('回答を集計しました');return true;}setStatus('選択肢のフレーズと一致しませんでした');return false;};
+ const ingest=value=>{const result=resolveVoiceAlternatives(Array.isArray(value)?value:[value],choices,readings);const v=result.counts;setTranscript(result.transcript);if(v.some(Boolean)){setCounts(old=>old.map((n,i)=>n+v[i]));setStatus('集計しました：'+v.flatMap((n,i)=>n?['ABCD'[i]+' × '+n]:[]).join(' / '));return true;}setStatus('回答を特定できませんでした。A〜D または選択肢を発言してください。');return false;};
  const start=()=>{
   if(!enabled||!supported||wanted.current)return;
   wanted.current=true;const id=++generation.current;setStatus('マイクを準備中…');setListening(true);
@@ -18,17 +18,17 @@ export function useShuffleVoice(enabled,language,choices,readings){
    const Constructor=window.SpeechRecognition||window.webkitSpeechRecognition;
    let r;
    try{
-    r=new Constructor();recognition.current=r;r.lang=language==='en'?'en-US':'ja-JP';r.continuous=!appleMobile;r.interimResults=true;r.maxAlternatives=3;
+    r=new Constructor();recognition.current=r;r.lang=language==='en'?'en-US':'ja-JP';r.continuous=!appleMobile;r.interimResults=true;r.maxAlternatives=5;
     const seen=new Set();let received=false,interim='';
-    r.onstart=()=>{if(generation.current===id)setStatus(language==='en'?'Listening: say the full answer, not its letter.':'受付中：記号ではなく選択肢の内容を発言');};
-    r.onaudiostart=()=>{if(generation.current===id)setStatus('マイク接続済み：回答フレーズを話してください');};
+    r.onstart=()=>{if(generation.current===id)setStatus(language==='en'?'Listening: say A, B, C, D or the full answer.':'受付中：A〜D・エー・ビー・シー・ディー、または選択肢の内容を発言');};
+    r.onaudiostart=()=>{if(generation.current===id)setStatus('マイク接続済み：A〜D または選択肢を話してください');};
     r.onspeechstart=()=>{if(generation.current===id)setStatus('声を検出しました。認識中…');};
     r.onresult=e=>{
      if(!wanted.current||generation.current!==id)return;
      for(let i=e.resultIndex;i<e.results.length;i++){
       const result=e.results[i];const first=result[0]?.transcript||'';if(first){received=true;setTranscript(first);}
       if(!result.isFinal){interim=first;continue;}if(seen.has(i))continue;seen.add(i);interim='';
-      const alternatives=Array.from(result,a=>a.transcript);const matched=alternatives.find(a=>parseVoiceVotes(a,choices,readings).some(Boolean));ingest(matched||first);
+      const alternatives=Array.from(result,a=>a.transcript);ingest(alternatives);
      }
     };
     r.onerror=e=>{

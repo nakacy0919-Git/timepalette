@@ -1,4 +1,5 @@
 import {DurableObject} from 'cloudflare:workers';
+import {socketCredential,acceptRoomSocket,notifyRoom,rejectUnexpectedMessage} from '../../shared/roomSignals.js';
 import {getGeography197CountryCodes,getGeography197Profile} from '../../../src/utils/geography197.js';
 import {makeLocalGameBank} from '../../../src/utils/worldGameBank.js';
 import {questionPool} from '../../../src/utils/worldGameEngine.js';
@@ -37,6 +38,15 @@ async function serverQuestions(config){
 export class BattleRoom extends DurableObject{
  async fetch(request){
   const op=new URL(request.url).pathname.slice(1),now=Date.now();
+  if(op==='signal'&&request.headers.get('Upgrade')?.toLowerCase()==='websocket'){
+   const secret=socketCredential(request,validToken);if(!secret)return error(403,'invalid_credentials');
+   const actor=await digest(secret);
+   return this.ctx.blockConcurrencyWhile(async()=>{
+    const record=await this.ctx.storage.get('room');
+    if(roomRequest(record,actor,'view',{},Date.now()).status!==200)return error(403,'invalid_credentials');
+    return acceptRoomSocket(this.ctx,actor);
+   });
+  }
   if(request.method!=='POST')return error(405,'method');
   if(op==='create'){
    let config;try{config=validateConfig(await body(request));}catch{return error(400,'invalid_json');}
@@ -58,14 +68,15 @@ export class BattleRoom extends DurableObject{
    const current=Date.now();
    if(old&&current>=old.expiresAt){await this.ctx.storage.deleteAll();return error(404,'room_unavailable');}
    const out=roomRequest(old,actor,op,payload,current);
-   if(out.record!==old){if(out.record)await this.ctx.storage.put('room',out.record);else await this.ctx.storage.deleteAll();}
+   if(out.record!==old){if(out.record)await this.ctx.storage.put('room',out.record);else {await this.ctx.storage.deleteAll();await this.ctx.storage.deleteAlarm();}notifyRoom(this.ctx,actor=>!!out.record&&roomRequest(out.record,actor,'view',{},Date.now()).status===200);}
    return json(out.data,out.status);
   });
  }
+ webSocketMessage(socket,message){rejectUnexpectedMessage(socket,message);}
  async alarm(){
   await this.ctx.blockConcurrencyWhile(async()=>{
    const record=await this.ctx.storage.get('room');
-   if(!record||Date.now()>=record.expiresAt)await this.ctx.storage.deleteAll();
+   if(!record||Date.now()>=record.expiresAt){await this.ctx.storage.deleteAll();notifyRoom(this.ctx,()=>false);}
    else await this.ctx.storage.setAlarm(record.expiresAt);
   });
  }
@@ -83,9 +94,15 @@ export default {
   const allowed=env.BATTLE_ALLOWED_ORIGINS.split(',').map(s=>s.trim());
   if(!origin||!allowed.includes(origin))return error(403,'origin');
   if(request.method==='OPTIONS')return cors(new Response(null,{status:204}),origin);
-  if(request.method!=='POST')return cors(error(405,'method'),origin);
   const path=new URL(request.url).pathname;
+  if(path==='/health'&&request.method==='GET')return cors(json({ok:true,transport:'cloudflare-battle-v1'}),origin);
   try{
+   const signal=/^\/rooms\/([0-9A-F]{8})\/signal$/.exec(path);
+   if(signal&&request.headers.get('Upgrade')?.toLowerCase()==='websocket'){
+    const stub=env.BATTLE_ROOMS.get(env.BATTLE_ROOMS.idFromName(signal[1]));
+    return await stub.fetch(new Request('https://internal/signal',request));
+   }
+   if(request.method!=='POST')return cors(error(405,'method'),origin);
    if(path==='/rooms'){
     const key=request.headers.get('X-Battle-Create-Key')||'';
     if(key.length>256||await digest(key)!==await digest(env.BATTLE_CREATE_KEY))return cors(error(403,'create_forbidden'),origin);

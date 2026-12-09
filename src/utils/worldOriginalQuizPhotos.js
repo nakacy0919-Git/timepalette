@@ -18,7 +18,7 @@ function checkedDelivery(p){
  }catch{}
  return null;
 }
-function localPhoto(p,kind){
+export function localPhoto(p,kind){
  if(!validAsset(p))return null;
  return {url:p.deliveryUrl,localAsset:true,sourceUrl:p.sourceUrl,title:p.fileTitle||p.captionEn,author:p.credit,license:p.license,licenseUrl:p.licenseUrl||p.sourceUrl,altJa:p.captionJa,altEn:p.captionEn,stage:'review',kind,changes:'Previously optimized local copy; display uncropped',verifiedOn:p.metadataCheckedAt||'2026-10-30'};
 }
