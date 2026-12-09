@@ -3,6 +3,7 @@ import {
   Clock3,
   ExternalLink,
   GraduationCap,
+  Globe,
   Hourglass,
   Languages,
   Map,
@@ -15,6 +16,7 @@ import {
 } from '../../utils/uiSound';
 
 const tools = [
+  {id: 'worldExplorer3D', label: 'World Explorer 3D', description: '地球儀を回して世界を学ぶ', icon: Globe},
   {
     id: 'timer',
     label: 'Timer',
@@ -81,7 +83,7 @@ export default function ToolsMenu({
         right-0
         top-[calc(100%+12px)]
         z-50
-        w-[380px]
+        w-[min(380px,calc(100vw-24px))]
         overflow-hidden
         border
         border-slate-200
