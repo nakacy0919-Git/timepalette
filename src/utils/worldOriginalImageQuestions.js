@@ -1,4 +1,5 @@
 import rows from '../data/world-games/originalQuizImageQuestions.json' with {type:'json'};
+import wave13Rows from '../data/world-games/originalQuizImageQuestionsWave13.json' with {type:'json'};
 import audit from '../data/world-games/originalQuizPhotoAudit.json' with {type:'json'};
 import wave10Photos from '../data/world-games/originalQuizPhotoWave10.json' with {type:'json'};
 import geographyPhotos from '../data/geography/photos197.json' with {type:'json'};
@@ -9,7 +10,7 @@ import {hasCompleteReadings} from './schoolQuestionBank.js';
 // Reuse only a pinned, previously visually reviewed asset; no country or filename inference.
 export function buildOriginalImageQuestions(countries){
  const codes=new Set(countries.map(c=>c.iso));
- return rows.flatMap(r=>{
+ return [...rows,...wave13Rows].flatMap(r=>{
   if(!codes.has(r.country))return [];
   if(r.localPhotoPin){
    const pin=r.localPhotoPin;
