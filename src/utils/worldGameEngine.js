@@ -18,6 +18,8 @@ export function validQuestion(q){
 // Reject World Diary references in every game pool, including legacy and copied media metadata.
 export function isWorldGameQuestion(q){
  if(!validQuestion(q)||hasJicaWorldDiaryReference(q))return false;
+ // Retained AIA review candidates are not playable until separately authored and approved.
+ if(q.photoReviewCategory&&q.gameEligible!==true)return false;
  if(q.type==='world-diary-reflection'||q.jicaDiaryMissingSource===true)return false;
  const metadata=[q.id,q.origin,q.source,q.sourceIds,q.sourceUrls,q.sources,q.sourceUrl,q.contentSourceUrl,q.attribution,q.credit,q.image,q.previewImage,q.fallbackImage,q.localPhotoPin,q.translations];
  return !/(?:world-diary\.jica\.go\.jp|jica[\s_-]*(?:world[\s_-]*)?diary|JICA[\s「『・_-]*世界日記)/i.test(JSON.stringify(metadata));
