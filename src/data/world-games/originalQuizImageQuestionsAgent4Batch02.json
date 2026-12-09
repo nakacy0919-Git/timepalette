@@ -1,48 +1,5 @@
 [
   {
-    "id": "tp-original-image-agent4-20261210-dm-007",
-    "country": "dm",
-    "gradeBand": "high",
-    "domain": "thinkConnect",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dominica_boiling_lake.jpg",
-    "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/dm-1.jpg",
-      "sha256": "b08facb0ff8c1a660c0ba93c3787b0679cfd0519a0504e3391b35e8fd5c10b1e"
-    },
-    "prompt": "ボイリング・レイクの地熱活動を長期的に観測するとき、温度の変動と水量の関係を調べるために適切な観測方法は？",
-    "choices": [
-      "湖の写真の色だけを比較する",
-      "周辺の道路の長さを測る",
-      "一定の間隔で水温と水位を記録する",
-      "毎回異なる場所で水温だけを一度測る"
-    ],
-    "correctIndex": 2,
-    "explanation": "同じ条件で水温と水位を継続して測定すると、両者の時間変化を比較できます。",
-    "translations": {
-      "en": {
-        "prompt": "Which method best investigates the relationship between temperature fluctuations and water volume at Boiling Lake over time?",
-        "choices": [
-          "Compare only the color in photos",
-          "Measure the length of nearby roads",
-          "Record water temperature and level at regular intervals",
-          "Measure temperature once at a different site each time"
-        ],
-        "explanation": "Repeated measurements under comparable conditions allow the two variables to be compared over time."
-      }
-    },
-    "observationJa": "ボイリング・レイク",
-    "observationEn": "Boiling Lake",
-    "contentSourceUrl": "https://www.iana.org/time-zones",
-    "photoReview": {
-      "location": "Boiling Lake",
-      "author": "No machine-readable author provided. Pembo13 assumed (based on copyright claims).",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Dominica_boiling_lake.jpg",
-      "review": "existing-local-asset-metadata-matched",
-      "reviewDate": "2026-12-10"
-    }
-  },
-  {
     "id": "tp-original-image-agent4-20261210-bn-008",
     "country": "bn",
     "gradeBand": "middle",
