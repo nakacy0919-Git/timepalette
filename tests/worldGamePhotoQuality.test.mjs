@@ -5,7 +5,7 @@ import {isQualityPhotoQuestion,photoQuestionScreenReason} from '../src/utils/wor
 import {localizeQuestion} from '../src/utils/worldGameLanguage.js';
 test('screened game bank uses only pinned local photo questions and excludes inquiry prompts',()=>{
  const bank=buildOriginalImageQuestions(Object.keys(geo).map(iso=>({iso}))),allowed=bank.filter(isQualityPhotoQuestion);
- assert.equal(bank.length,803);assert.equal(allowed.length,570);assert.deepEqual(allowed.reduce((m,q)=>(m[q.gradeBand]=(m[q.gradeBand]||0)+1,m),{}),{"middle":267,"elementary":86,"high":217});
+ assert.equal(bank.length,867);assert.equal(allowed.length,634);assert.deepEqual(allowed.reduce((m,q)=>(m[q.gradeBand]=(m[q.gradeBand]||0)+1,m),{}),{"middle":317,"elementary":91,"high":226});
  assert.equal(new Set(allowed.map(q=>q.country)).size,197);
  for(const q of allowed){
   const b=readFileSync(new URL('../public'+q.image.url,import.meta.url));
@@ -37,3 +37,6 @@ test('wave 11 pins 22 fact-checked bilingual questions to inspected local photos
   assert.match(q.contentSourceUrl, /^https:\/\/whc\.unesco\.org\//);
  }
 });
+
+
+test('wave 12 adds 64 distinct bilingual photo questions with pinned assets and verified time answers',()=>{const bank=buildOriginalImageQuestions(Object.keys(geo).map(iso=>({iso}))),fresh=bank.filter(q=>q.id.startsWith('tp-original-image-v12-'));assert.equal(fresh.length,64);assert.deepEqual(fresh.reduce((m,q)=>(m[q.domain]=(m[q.domain]||0)+1,m),{}),{"lifeCulture":15,"place":12,"thinkConnect":1,"language":8,"japanConnection":8,"time":20});const older=bank.filter(q=>!q.id.startsWith('tp-original-image-v12-'));const priorJa=new Set(older.map(q=>q.prompt)),priorEn=new Set(older.map(q=>q.translations.en.prompt));for(const q of fresh){assert.ok(!priorJa.has(q.prompt)&&!priorEn.has(q.translations.en.prompt),q.id);assert.ok(isQualityPhotoQuestion(q),q.id);assert.ok(isQualityPhotoQuestion(localizeQuestion(q,'en')),q.id);assert.equal(q.image.url,q.localPhotoPin.deliveryUrl,q.id);if(q.timeZoneEvidence){const {zone,instant}=q.timeZoneEvidence;const a=new Intl.DateTimeFormat('en-GB',{timeZone:zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23',month:'2-digit',day:'2-digit'}).formatToParts(new Date(instant)).reduce((m,x)=>(m[x.type]=x.value,m),{});assert.equal(q.choices[q.correctIndex],Number(a.month)+'月'+Number(a.day)+'日 '+a.hour+':'+a.minute,q.id);assert.equal(q.translations.en.choices[q.correctIndex],'Jul '+Number(a.day)+', '+a.hour+':'+a.minute,q.id);}}});
