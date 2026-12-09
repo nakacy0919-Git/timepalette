@@ -3,6 +3,8 @@ import {getGeography197CountryCodes,getGeography197Profile} from '../../../src/u
 import {makeLocalGameBank} from '../../../src/utils/worldGameBank.js';
 import {questionPool} from '../../../src/utils/worldGameEngine.js';
 import {localizeQuestion} from '../../../src/utils/worldGameLanguage.js';
+import {JAPAN_PHOTO_QUESTIONS} from '../../../src/utils/japanPhotoQuestionBank.js';
+import {loadPrefecturePhotoQuestions} from '../../../src/utils/japanPrefecturePhotoQuestions.js';
 import {createRecord,roomRequest,validateConfig,roomCode,digest,validToken} from './roomService.js';
 
 const json=(data,status=200)=>Response.json(data,{status,headers:{'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
@@ -18,9 +20,19 @@ async function body(request){
  return JSON.parse(new TextDecoder().decode(bytes));
 }
 let bank;
-function serverQuestions(config){
+async function serverQuestions(config){
  bank??=makeLocalGameBank(getGeography197CountryCodes().map(iso=>({iso,nameJa:getGeography197Profile(iso).nameJa})));
- return questionPool(bank,config.countries,config.domains).map(q=>localizeQuestion(q,config.language)).filter(Boolean);
+ // The host sends only available IDs, never question text or answer keys.
+ // Independently resolve Commons license metadata on the authoritative server.
+ let catalog=bank.filter(q=>q.country!=='jp');
+ if(config.countries.includes('jp')&&config.japanQuestionIds?.length){
+  const allowed=new Set(config.japanQuestionIds);
+  const regional=await loadPrefecturePhotoQuestions().catch(()=>[]);
+  const japan=[...JAPAN_PHOTO_QUESTIONS,...regional].filter(q=>allowed.has(q.id)&&(!config.grade||q.gradeBand===config.grade)&&q.image?.url);
+  catalog=[...catalog,...japan];
+ }
+ if(config.photoOnly)catalog=catalog.filter(q=>q.photoQuestion===true&&q.image?.url);
+ return questionPool(catalog,config.countries,config.domains).map(q=>localizeQuestion(q,config.language)).filter(Boolean);
 }
 export class BattleRoom extends DurableObject{
  async fetch(request){
@@ -29,7 +41,7 @@ export class BattleRoom extends DurableObject{
   if(op==='create'){
    let config;try{config=validateConfig(await body(request));}catch{return error(400,'invalid_json');}
    if(!config)return error(400,'invalid_config');
-   const questions=serverQuestions(config);if(!questions.length)return error(400,'no_questions');
+   const questions=await serverQuestions(config);if(!questions.length)return error(400,'no_questions');
    const made=await createRecord(config,questions,now);
    return this.ctx.blockConcurrencyWhile(async()=>{
     const old=await this.ctx.storage.get('room');if(old&&old.expiresAt>now)return error(409,'collision');
