@@ -19,7 +19,7 @@
     "middle": 9,
     "elementary": 8
   },
-  "status": "staged only; cross-lane exact duplicate check pending; actual photo display and final editorial review pending",
+  "status": "staged only; exact ID and normalized bilingual prompts checked across specified snapshots; related topics inspected; photo rendering and final editorial review pending",
   "topics": [
     {
       "id": "tp-original-image-parallel-d-20261210-b06-mu-001",
@@ -237,5 +237,20 @@
       "answer": "16 minutes",
       "photo": "/geography/photos197/nz-1.jpg"
     }
-  ]
+  ],
+  "exactDuplicateCheck": {
+    "comparedRows": 4016,
+    "includesOverlappingBranchCopies": true,
+    "duplicateIdsOrNormalizedJaOrEnPrompts": 0,
+    "snapshots": [
+      "a4e67c48",
+      "3d009124",
+      "e78c2f13",
+      "501c40ac",
+      "a6dd2cf9",
+      "6ca6c3e4",
+      "parallel-d prior batches"
+    ],
+    "relatedTopicNotes": "Sukur iron smelting identification differs from environmental impact question; Pamukkale definition of precipitation differs from carbon dioxide mechanism question. Semantic uniqueness not certified."
+  }
 }
