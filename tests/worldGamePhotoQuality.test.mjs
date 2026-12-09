@@ -5,9 +5,15 @@ import {isQualityPhotoQuestion,photoQuestionScreenReason} from '../src/utils/wor
 import {localizeQuestion} from '../src/utils/worldGameLanguage.js';
 test('screened game bank uses only pinned local photo questions and excludes inquiry prompts',()=>{
  const bank=buildOriginalImageQuestions(Object.keys(geo).map(iso=>({iso}))),allowed=bank.filter(isQualityPhotoQuestion);
- assert.equal(bank.length,867);assert.equal(allowed.length,634);assert.deepEqual(allowed.reduce((m,q)=>(m[q.gradeBand]=(m[q.gradeBand]||0)+1,m),{}),{"middle":317,"elementary":91,"high":226});
+ assert.equal(bank.length,2100);assert.equal(allowed.length,1640);assert.deepEqual(allowed.reduce((m,q)=>(m[q.gradeBand]=(m[q.gradeBand]||0)+1,m),{}),{"middle":700,"elementary":449,"high":491});
  assert.equal(new Set(allowed.map(q=>q.country)).size,197);
+ const ids=new Set(),prompts={ja:new Set(),en:new Set()};
+ const normalize=value=>value.normalize("NFKC").toLowerCase().replace(/[\p{P}\p{Z}\s]/gu,"");
  for(const q of allowed){
+  assert.ok(!ids.has(q.id),q.id);ids.add(q.id);
+  for(const [language,value] of Object.entries({ja:q.prompt,en:q.translations.en.prompt})){
+   const key=normalize(value);assert.ok(!prompts[language].has(key),q.id);prompts[language].add(key);
+  }
   const b=readFileSync(new URL('../public'+q.image.url,import.meta.url));
   assert.ok(b.length>1000,q.id);assert.equal(createHash('sha256').update(b).digest('hex'),q.localPhotoPin.sha256,q.id);
   assert.ok(isQualityPhotoQuestion(localizeQuestion(q,'en')),q.id);

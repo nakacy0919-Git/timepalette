@@ -1,0 +1,733 @@
+[
+  {
+    "id": "tp-original-image-agent4-20261210-ca-135",
+    "country": "ca",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banff_National_Park_(AB,_Canada),_Lake_Louise_--_2022_--_2211.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ca-2.jpg",
+      "sha256": "da4e44a00f297ba5804ad044315e2c3fe2483cad319729f19ffc6d1facad4cd9"
+    },
+    "prompt": "カナダの レイク・ルイーズの ような みずうみで、あたたかい きせつに こおりが とけると、みずの ひょうめんは どうなる？",
+    "choices": [
+      "みずが みえる ように なる",
+      "すべて いわに かわる",
+      "いつも こおった まま",
+      "すなだけに なる"
+    ],
+    "correctIndex": 0,
+    "explanation": "こおりが とけると えきたいの みずに もどります。",
+    "translations": {
+      "en": {
+        "prompt": "What happens to the surface of a frozen lake such as Lake Louise when its ice melts in warmer weather?",
+        "choices": [
+          "Open water becomes visible",
+          "It all turns into rock",
+          "It stays frozen forever",
+          "It becomes only sand"
+        ],
+        "explanation": "Melting ice returns to liquid water."
+      }
+    },
+    "observationJa": "カナダの景観（Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211）",
+    "observationEn": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Banff_National_Park_(AB,_Canada),_Lake_Louise_--_2022_--_2211.jpg",
+    "photoReview": {
+      "location": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-mx-136",
+    "country": "mx",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_Mexico.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mx-1.jpg",
+      "sha256": "bb0eb633642d8c65cadd675878fbbb76829c9c5adccdeb2e0c7bfcd01ca24263"
+    },
+    "prompt": "メキシコの チチェン・イッツァの ピラミッドで、ひとが たかい ところへ のぼる ために つくられた ぶぶんは？",
+    "choices": [
+      "かべ",
+      "かいだん",
+      "まど",
+      "やね"
+    ],
+    "correctIndex": 1,
+    "explanation": "かいだんは だんを ひとつずつ のぼる ための ものです。",
+    "translations": {
+      "en": {
+        "prompt": "Which part of the pyramid at Chichén Itzá was built for people to climb to a higher level?",
+        "choices": [
+          "Wall",
+          "Stairway",
+          "Window",
+          "Roof"
+        ],
+        "explanation": "Stairways allow people to climb from one level to another."
+      }
+    },
+    "observationJa": "チチェン・イッツァ",
+    "observationEn": "Chichén Itzá",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_Mexico.jpg",
+    "photoReview": {
+      "location": "Chichén Itzá",
+      "author": "RachLWard",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-bo-137",
+    "country": "bo",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bo-2.jpg",
+      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+    },
+    "prompt": "ボリビアの ウユニの しおの やまを、あめで とけにくい ように ほかんするには どんな ばしょが よい？",
+    "choices": [
+      "あめが ふる そと",
+      "ぬれた どろの なか",
+      "あめの あたらない かわいた ばしょ",
+      "みずの なか"
+    ],
+    "correctIndex": 2,
+    "explanation": "しおは みずに とけるので、かわいた ばしょで ほかんします。",
+    "translations": {
+      "en": {
+        "prompt": "Where should harvested salt from Uyuni be stored to help prevent it from dissolving in rain?",
+        "choices": [
+          "Outside in the rain",
+          "In wet mud",
+          "A dry place protected from rain",
+          "Under water"
+        ],
+        "explanation": "Salt dissolves in water, so dry storage helps protect it."
+      }
+    },
+    "observationJa": "ボリビアの景観（Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a）",
+    "observationEn": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "photoReview": {
+      "location": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+      "author": "Luca Galuzzi (Lucag), edit by Trialsanderrors",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-cv-138",
+    "country": "cv",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Football_on_a_beach_in_Cidade_Velha,_Cabo_Verde.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cv-2.jpg",
+      "sha256": "a297b98cce9dcf06a61018c344aea62c8c8e015dc1e9e6933a08820eb02ca852"
+    },
+    "prompt": "カーボベルデの はまべで サッカーを した あと、つぎの ひとも きもちよく あそぶ ために する ことは？",
+    "choices": [
+      "ボールの ふくろを すてる",
+      "のみものの びんを すなに うめる",
+      "ごみを なみに ながす",
+      "じぶんたちの ごみを もちかえる"
+    ],
+    "correctIndex": 3,
+    "explanation": "あそんだ あとの ごみを もちかえると、はまべを きれいに たもてます。",
+    "translations": {
+      "en": {
+        "prompt": "After playing football on a beach in Cabo Verde, how can players leave it pleasant for others?",
+        "choices": [
+          "Leave the ball's packaging behind",
+          "Bury drink bottles in the sand",
+          "Let waves carry their rubbish away",
+          "Take their own rubbish away"
+        ],
+        "explanation": "Taking rubbish away helps keep beaches clean."
+      }
+    },
+    "observationJa": "カーボベルデの景観（Football on a beach in Cidade Velha, Cabo Verde）",
+    "observationEn": "Football on a beach in Cidade Velha, Cabo Verde",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Football_on_a_beach_in_Cidade_Velha,_Cabo_Verde.jpg",
+    "photoReview": {
+      "location": "Football on a beach in Cidade Velha, Cabo Verde",
+      "author": "Loulesanggg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-mk-139",
+    "country": "mk",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4_%D0%BD%D0%B0_%D0%9C%D0%BB%D0%B5%D1%87%D0%B5%D0%BD_%D0%9F%D0%B0%D1%82_%D1%81%D0%BE_%D0%9F%D0%B5%D1%80%D1%81%D0%B5%D0%B8%D0%B4%D0%B8_%D0%BE%D0%B4_%D0%9A%D0%BE%D0%BA%D0%B8%D0%BD%D0%BE.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mk-2.jpg",
+      "sha256": "8162729e8dece58faead69827c42068a33f0961e2ea84a9c0354cff21b83db84"
+    },
+    "prompt": "きたマケドニアの コキノの よぞらの ように、たくさんの ほしを みる ためには どんな ばしょが よい？",
+    "choices": [
+      "まちの あかりが すくない ばしょ",
+      "あかるい スタジアムの なか",
+      "ひるの まちの なか",
+      "てんじょうの ある へや"
+    ],
+    "correctIndex": 0,
+    "explanation": "まちの あかりが すくない ばしょでは、よぞらの ほしが みえやすく なります。",
+    "translations": {
+      "en": {
+        "prompt": "Which setting is best for seeing many stars like those in the night sky at Kokino?",
+        "choices": [
+          "A place with little artificial light",
+          "Inside a brightly lit stadium",
+          "A town in daylight",
+          "A room with a ceiling"
+        ],
+        "explanation": "Dark skies make stars easier to see."
+      }
+    },
+    "observationJa": "北マケドニアの景観（Поглед на Млечен Пат со Персеиди од Кокино）",
+    "observationEn": "Поглед на Млечен Пат со Персеиди од Кокино",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4_%D0%BD%D0%B0_%D0%9C%D0%BB%D0%B5%D1%87%D0%B5%D0%BD_%D0%9F%D0%B0%D1%82_%D1%81%D0%BE_%D0%9F%D0%B5%D1%80%D1%81%D0%B5%D0%B8%D0%B4%D0%B8_%D0%BE%D0%B4_%D0%9A%D0%BE%D0%BA%D0%B8%D0%BD%D0%BE.jpg",
+    "photoReview": {
+      "location": "Поглед на Млечен Пат со Персеиди од Кокино",
+      "author": "Petrovskyz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-kr-140",
+    "country": "kr",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huijeongdang_Hall_interior_through_open_doors_at_Changdeokgung_Palace_in_Seoul.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kr-2.jpg",
+      "sha256": "f3853fc598f7e4b6d7a26f82ebbb39bd03c097ad4c27ab3c726cbbbeb504a753"
+    },
+    "prompt": "かんこくの チャンドックンの へやの ように、となりの へやと へやを つなぐ あけしめ できる ぶぶんは？",
+    "choices": [
+      "はしら",
+      "とびら",
+      "ゆか",
+      "てんじょう"
+    ],
+    "correctIndex": 1,
+    "explanation": "とびらを あけると、となりの へやへ いどう できます。",
+    "translations": {
+      "en": {
+        "prompt": "What movable part connects rooms like the ones in Changdeokgung Palace in Korea?",
+        "choices": [
+          "A pillar",
+          "A door",
+          "A floor",
+          "A ceiling"
+        ],
+        "explanation": "Opening a door lets people move between rooms."
+      }
+    },
+    "observationJa": "韓国の景観（Huijeongdang Hall interior through open doors at Changdeokgung Palace in Seoul）",
+    "observationEn": "Huijeongdang Hall interior through open doors at Changdeokgung Palace in Seoul",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Huijeongdang_Hall_interior_through_open_doors_at_Changdeokgung_Palace_in_Seoul.jpg",
+    "photoReview": {
+      "location": "Huijeongdang Hall interior through open doors at Changdeokgung Palace in Seoul",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-us-141",
+    "country": "us",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_USA.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/us-1.jpg",
+      "sha256": "02fce71796ce64727da658cbddde85cf5c7d478251234332f16028dbef13e9b5"
+    },
+    "prompt": "グランドキャニオンのような深い谷を横断する地形図で、谷底の標高を確認するために読むべき情報は？",
+    "choices": [
+      "国境線の長さ",
+      "地図の印刷部数",
+      "谷底を通る等高線の標高値",
+      "地図の発行年だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "等高線の標高値から地形の高さを読み取れます。",
+    "translations": {
+      "en": {
+        "prompt": "What information on a topographic map helps determine the elevation of a valley floor such as the Grand Canyon's?",
+        "choices": [
+          "Length of national borders",
+          "Number of printed copies",
+          "Elevation values of contour lines crossing the valley floor",
+          "Only the publication year"
+        ],
+        "explanation": "Contour elevation values show the height of terrain."
+      }
+    },
+    "observationJa": "グランド・キャニオン国立公園",
+    "observationEn": "Grand Canyon National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_USA.jpg",
+    "photoReview": {
+      "location": "Grand Canyon National Park",
+      "author": "Yourusernamewillbepublic2",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-uy-142",
+    "country": "uy",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fray_Bentos_industrial_plant.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uy-2.jpg",
+      "sha256": "4eafc844f44c3c5c6d42ce7e8346910d456f03d5b24e24cff4dcd60ac1f4b44b"
+    },
+    "prompt": "フライ・ベントスの歴史的な食肉加工工場で、生産した食品を遠方に輸送するうえで、冷蔵技術が発達すると期待できる変化は？",
+    "choices": [
+      "すべての食品が乾燥する",
+      "輸送距離が必ず短くなる",
+      "食品の原料が不要になる",
+      "腐敗を抑えてより遠くへ運べる"
+    ],
+    "correctIndex": 3,
+    "explanation": "低温で保存すると微生物の増殖などが抑えられ、食品を長距離輸送しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "How could advances in refrigeration benefit food transport from a historic meat-processing center such as Fray Bentos?",
+        "choices": [
+          "Dry every food product",
+          "Always shorten shipping distances",
+          "Eliminate the need for ingredients",
+          "Reduce spoilage and allow transport farther away"
+        ],
+        "explanation": "Cooling can slow microbial growth and help foods travel longer distances."
+      }
+    },
+    "observationJa": "フライ・ベントスの産業景観",
+    "observationEn": "Fray Bentos Industrial Landscape",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Fray_Bentos_industrial_plant.jpg",
+    "photoReview": {
+      "location": "Fray Bentos Industrial Landscape",
+      "author": "Mx. Granger",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-gm-143",
+    "country": "gm",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JamesIsland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gm-1.jpg",
+      "sha256": "30c3d9a5d56362dbb6964a0de38432f1205aae00acf03f6d1cd2fab226fa9536"
+    },
+    "prompt": "クンタ・キンテ島の歴史を学ぶために、交易に関わった人々の視点を比較するとき、どんな資料を組み合わせるのが適切？",
+    "choices": [
+      "現地の口承史と当時の交易記録",
+      "現在の観光料金と天気予報",
+      "現代の国旗と料理写真",
+      "海水温と潮位だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "異なる立場の記録を照合することで、一つの資料に偏らず歴史を考察できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which sources would help compare the perspectives of people involved in the history of Kunta Kinteh Island?",
+        "choices": [
+          "Local oral histories and contemporary trade records",
+          "Current tour prices and forecasts",
+          "Modern flags and food photographs",
+          "Only water temperature and tides"
+        ],
+        "explanation": "Comparing sources from different perspectives supports a fuller historical understanding."
+      }
+    },
+    "observationJa": "クンタ・キンテ島",
+    "observationEn": "Kunta Kinteh Island",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:JamesIsland.jpg",
+    "photoReview": {
+      "location": "Kunta Kinteh Island",
+      "author": "Niels Elgaard Larsen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-mw-144",
+    "country": "mw",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mw-1.jpg",
+      "sha256": "6d9b7bb55aee3745d1cbe553bca871048f40f8264f798f11e30795a21690a63c"
+    },
+    "prompt": "マラウイのムランジェ山のような山地で、風上側に湿った空気が流れ込むと雨が降りやすくなることがある。その理由は？",
+    "choices": [
+      "山の周りでは風が完全に止まるから",
+      "斜面に沿って空気が上昇し冷えるから",
+      "山が海水を直接吸い上げるから",
+      "高度が上がるほど空気が必ず暖まるから"
+    ],
+    "correctIndex": 1,
+    "explanation": "湿った空気が山を越える際に上昇し冷却されると、雲や雨が生じることがあります。",
+    "translations": {
+      "en": {
+        "prompt": "Why can moist winds bring rainfall to the windward slopes of a mountain such as Mount Mulanje?",
+        "choices": [
+          "All wind stops around mountains",
+          "Air rises along the slope and cools",
+          "The mountain directly absorbs seawater",
+          "Air always warms with increasing height"
+        ],
+        "explanation": "Rising moist air cools and may form clouds and rain."
+      }
+    },
+    "observationJa": "ムランジェ山",
+    "observationEn": "Mount Mulanje",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
+    "photoReview": {
+      "location": "Mount Mulanje",
+      "author": "africankelli africankelli",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ge-146",
+    "country": "ge",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ushguli_towers_in_Svaneti,_Georgia.png",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ge-2.jpg",
+      "sha256": "1b141d7ab86aadff45689b3a693fddcc3dee09a51b2260ef7063654f425f6164"
+    },
+    "prompt": "上スヴァネティのように山地に残る伝統的な塔状の建物を調べる際、周囲の集落と合わせて見ることで理解しやすいことは？",
+    "choices": [
+      "地域全員の正確な年齢",
+      "山の地下資源の量",
+      "現在の全国の出生率",
+      "建物と集落の防御や暮らしの関係"
+    ],
+    "correctIndex": 3,
+    "explanation": "塔と住居の位置関係は、歴史的な集落の生活や防御を考える手がかりになります。",
+    "translations": {
+      "en": {
+        "prompt": "What can the relationship between traditional towers and surrounding settlements in Upper Svaneti help explain?",
+        "choices": [
+          "Everyone's exact age",
+          "The quantity of underground minerals",
+          "The current national birth rate",
+          "How buildings related to community life and defense"
+        ],
+        "explanation": "The position of towers and dwellings can reveal aspects of historic settlement life."
+      }
+    },
+    "observationJa": "上スヴァネティ",
+    "observationEn": "Upper Svaneti",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Ushguli_towers_in_Svaneti,_Georgia.png",
+    "photoReview": {
+      "location": "Upper Svaneti",
+      "author": "Dito1993",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-kg-147",
+    "country": "kg",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(42812885110).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kg-2.jpg",
+      "sha256": "e047fdd61a052ea6d648fc8edf07c0326aae5ca09ec140f435aca715eb82edda"
+    },
+    "prompt": "イシク・クル湖のような大きな湖が周辺の気温に影響する理由として、水の性質から考えられることは？",
+    "choices": [
+      "水は温まりにくく冷めにくい",
+      "水は空気より必ず温まりやすい",
+      "水は熱を一切蓄えない",
+      "水温は気温と常に同じである"
+    ],
+    "correctIndex": 0,
+    "explanation": "水の比熱が大きいため、大きな湖は周辺の気温変化を緩和する場合があります。",
+    "translations": {
+      "en": {
+        "prompt": "Which property of water helps explain how a large lake such as Issyk-Kul may influence nearby temperatures?",
+        "choices": [
+          "Water warms and cools relatively slowly",
+          "Water always warms faster than air",
+          "Water cannot store heat",
+          "Water temperature always equals air temperature"
+        ],
+        "explanation": "Water's high specific heat can moderate nearby temperature changes."
+      }
+    },
+    "observationJa": "イシク・クル湖",
+    "observationEn": "Lake Issyk-Kul",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(42812885110).jpg",
+    "photoReview": {
+      "location": "Lake Issyk-Kul",
+      "author": "Ninara from Helsinki, Finland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-cr-148",
+    "country": "cr",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cr-2.jpg",
+      "sha256": "6feb04f1cabb915b0064b1b509f7c69dd5855b7c810ffb6a29db7d014074eaea"
+    },
+    "prompt": "アレナル火山のような火山から放出された細かな火山灰の分布を予測する場合、粒子の大きさとともに重要な気象情報は？",
+    "choices": [
+      "海面の潮位",
+      "上空の風向と風速",
+      "地表の湿度だけ",
+      "一年間の平均日照時間だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "火山灰は風で運ばれるため、上空の風向と風速が分布の予測に重要です。",
+    "translations": {
+      "en": {
+        "prompt": "Which meteorological information, together with particle size, is important for predicting ash dispersal from a volcano such as Arenal?",
+        "choices": [
+          "Ocean tide level",
+          "Wind direction and speed aloft",
+          "Only surface humidity",
+          "Only annual mean sunshine hours"
+        ],
+        "explanation": "Wind transports ash, so its direction and speed affect dispersal."
+      }
+    },
+    "observationJa": "コスタリカの景観（Arenal volcano (70785p)）",
+    "observationEn": "Arenal volcano (70785p)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p).jpg",
+    "photoReview": {
+      "location": "Arenal volcano (70785p)",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-dz-150",
+    "country": "dz",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esprit_nomade.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dz-2.jpg",
+      "sha256": "29d76e7621ccda1c7b4b2062c638bf0ee32bd15f28e89fa01c442ff1d8efc428"
+    },
+    "prompt": "タドラルトの砂丘で、風によって運ばれる砂粒のうち大きな粒と小さな粒の移動距離が異なる理由は？",
+    "choices": [
+      "すべての砂粒は同じ重さだから",
+      "小さな砂粒には重力が働かないから",
+      "風は大きな粒だけに作用するから",
+      "粒径によって重力と空気の抵抗の影響が異なる"
+    ],
+    "correctIndex": 3,
+    "explanation": "粒径や密度によって粒子の運ばれ方が変わり、風による選別が起こります。",
+    "translations": {
+      "en": {
+        "prompt": "Why can large and small sand grains travel different distances in wind at the Tadrart dunes?",
+        "choices": [
+          "All grains have identical mass",
+          "Small grains experience no gravity",
+          "Wind acts only on large grains",
+          "Particle size affects the balance of gravity and aerodynamic forces"
+        ],
+        "explanation": "Grain size and density influence transport and wind sorting."
+      }
+    },
+    "observationJa": "アルジェリアの景観（Esprit nomade）",
+    "observationEn": "Esprit nomade",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Esprit_nomade.JPG",
+    "photoReview": {
+      "location": "Esprit nomade",
+      "author": "Hamdanmourad",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-eg-151",
+    "country": "eg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_Temple_Egypt.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/eg-2.jpg",
+      "sha256": "1f82eca9f71a8a55cbe74410d832532e267bab10b686dee7a3739573092f137a"
+    },
+    "prompt": "アブ・シンベル神殿の移設のような文化財保全事業を評価するとき、移設前後の外観だけでなく検討すべき事項は？",
+    "choices": [
+      "建造物の保存状態と元の場所との文化的関係",
+      "新しい観光パンフレットの色だけ",
+      "工事車両の車種だけ",
+      "現代の観光客の国籍だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "文化財の保存では、物理的な状態に加えて場所や歴史的文脈との関係も重要です。",
+    "translations": {
+      "en": {
+        "prompt": "When assessing a heritage relocation project such as Abu Simbel, what should be considered beyond before-and-after appearances?",
+        "choices": [
+          "Physical conservation and cultural connections with the original setting",
+          "Only colors of new tourist brochures",
+          "Only types of construction vehicles",
+          "Only nationalities of modern tourists"
+        ],
+        "explanation": "Heritage conservation concerns both physical condition and historical context."
+      }
+    },
+    "observationJa": "アブ・シンベル神殿",
+    "observationEn": "Abu Simbel Temples",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_Temple_Egypt.jpg",
+    "photoReview": {
+      "location": "Abu Simbel Temples",
+      "author": "Myousry6666",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-lc-153",
+    "country": "lc",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gros_and_Petit_Pitons_-_55375190535.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lc-2.jpg",
+      "sha256": "fe8c1e284f78513ba1eea3141074de0fe477230a71a8776ebee9d26445e86c8a"
+    },
+    "prompt": "セントルシアのピトンの急斜面で、雨の後に表層の土が滑りやすくなることがある。その理由として適切なのは？",
+    "choices": [
+      "土粒子がすべて岩盤に変化する",
+      "水が入ると斜面の傾きが必ずゼロになる",
+      "土中の水圧が増し、土粒子間の有効な力が弱まることがある",
+      "雨水が斜面の重力をなくす"
+    ],
+    "correctIndex": 2,
+    "explanation": "土壌が水で飽和すると、間隙水圧の上昇などによって斜面の安定性が低下する場合があります。",
+    "translations": {
+      "en": {
+        "prompt": "Why can surface soil on steep slopes such as Saint Lucia's Pitons become less stable after rain?",
+        "choices": [
+          "All soil turns into bedrock",
+          "Water always makes the slope flat",
+          "Increased pore-water pressure can reduce effective stress between soil particles",
+          "Rain eliminates gravity on the slope"
+        ],
+        "explanation": "Saturation can raise pore-water pressure and reduce slope stability."
+      }
+    },
+    "observationJa": "セントルシアの景観（Gros and Petit Pitons - 55375190535）",
+    "observationEn": "Gros and Petit Pitons - 55375190535",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Gros_and_Petit_Pitons_-_55375190535.jpg",
+    "photoReview": {
+      "location": "Gros and Petit Pitons - 55375190535",
+      "author": "xiquinhosilva",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-vc-154",
+    "country": "vc",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tobago_Cays.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vc-1.jpg",
+      "sha256": "7362ae33e7bc1c294811899e05a63a03ae77cdd8ca9e805da70e38f347eebe7b"
+    },
+    "prompt": "トバゴ・ケイズ海洋公園で観光船の利用が増えたとき、サンゴ礁の保全状況を調べるために船の数と合わせて記録するとよい指標は？",
+    "choices": [
+      "船の名前の文字数",
+      "乗客の服の色",
+      "遠くの都市の航空券代",
+      "サンゴの被覆率や損傷の頻度"
+    ],
+    "correctIndex": 3,
+    "explanation": "サンゴの被覆率や損傷の継続記録は、生息環境の状態を評価する手がかりになります。",
+    "translations": {
+      "en": {
+        "prompt": "Which indicators should be monitored alongside boat numbers to assess reef condition at Tobago Cays Marine Park?",
+        "choices": [
+          "Length of boat names",
+          "Colors of passengers' clothes",
+          "Airfares in a distant city",
+          "Coral cover and frequency of damage"
+        ],
+        "explanation": "Repeated measures of coral cover and damage help evaluate reef condition."
+      }
+    },
+    "observationJa": "トバゴ・ケイズ海洋公園",
+    "observationEn": "Tobago Cays Marine Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tobago_Cays.jpg",
+    "photoReview": {
+      "location": "Tobago Cays Marine Park",
+      "author": "Kevin Gabbert - User: (WT-shared) Kevin James at  wts wikivoyage",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]

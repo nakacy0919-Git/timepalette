@@ -1,0 +1,819 @@
+[
+  {
+    "id": "tp-original-image-agent3-20261210-b07-ee-001",
+    "country": "ee",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lahemaa_010.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ee-2.jpg",
+      "sha256": "8bee9dd4dc71f9575f1a1f0c87053eeee1701d21b50d6becd30e8968d0a342f4"
+    },
+    "prompt": "ラヘマー国立公園があるエストニアは日本と2026年4月に協力覚書を更新しました。両国が経験や知識を共有する分野は？",
+    "choices": [
+      "共同の宇宙基地建設",
+      "デジタル行政",
+      "海底油田の共同採掘",
+      "通貨の統一"
+    ],
+    "correctIndex": 1,
+    "explanation": "日本のデジタル庁とエストニアの司法・デジタル省がデジタル分野の協力覚書を更新しました。写真は同国の自然景観です。",
+    "translations": {
+      "en": {
+        "prompt": "Estonia, home to Lahemaa National Park, renewed a cooperation memorandum with Japan in April 2026. In which field do the countries share expertise?",
+        "choices": [
+          "Construction of a joint space station",
+          "Digital government",
+          "Joint offshore oil extraction",
+          "Currency unification"
+        ],
+        "explanation": "The renewed memorandum concerns cooperation in the digital field. The photograph shows Estonia's natural landscape."
+      }
+    },
+    "observationJa": "ラヘマー国立公園",
+    "observationEn": "Lahemaa National Park",
+    "contentSourceUrl": "https://www.digital.go.jp/en/news/1587abef-8522-46a5-a6fe-fb88b528e142",
+    "photoReview": {
+      "location": "Lahemaa National Park",
+      "author": "Dmitry G",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Lahemaa_010.JPG",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b07-bt-002",
+    "country": "bt",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bt-2.jpg",
+      "sha256": "c8e3389e15dc6a4da8f809626bdc44ca2911a7222cf757c991a151f1c7a48074"
+    },
+    "prompt": "山地の多いブータンで日本が農業機械の利用を支援してきた理由の一つは？",
+    "choices": [
+      "農村の労働力不足を補うため",
+      "農地をすべて観光施設に変えるため",
+      "農産物の国内生産を禁止するため",
+      "農業機械の使用をなくすため"
+    ],
+    "correctIndex": 0,
+    "explanation": "日本の農業機械化支援は農家の作業負担や労働力不足への対応、食料自給の向上を目指しました。写真はタクツァン僧院です。",
+    "translations": {
+      "en": {
+        "prompt": "Why has Japan supported access to farm machinery in mountainous Bhutan?",
+        "choices": [
+          "To address rural labour shortages",
+          "To turn all farmland into tourist facilities",
+          "To prohibit domestic food production",
+          "To eliminate the use of farm machinery"
+        ],
+        "explanation": "Mechanization helps address labour shortages and improve food self-sufficiency. The image shows Taktsang Monastery."
+      }
+    },
+    "observationJa": "ブータンの景観（Paro Taktsang, Bhutan (edited)）",
+    "observationEn": "Paro Taktsang, Bhutan (edited)",
+    "contentSourceUrl": "https://www.in.emb-japan.go.jp/jointad/bt/itpr_en/00_000133.html",
+    "photoReview": {
+      "location": "Paro Taktsang, Bhutan (edited)",
+      "author": "Original:  Nina R from Africa\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b07-sv-003",
+    "country": "sv",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Section_of_Santa_Ana_Volcano,_El_Salvador.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sv-2.jpg",
+      "sha256": "c5f7b06fd946e0bb0de88a12a217428f7b5387a3a0474a8e559e759b14414ca6"
+    },
+    "prompt": "火山のあるエルサルバドルで、日本とメキシコが協力したTAISHINプロジェクトの主な目的は？",
+    "choices": [
+      "火山の噴火そのものを止める",
+      "住宅の建築を全面禁止する",
+      "住宅をすべて高層化する",
+      "地震に強い住宅の建築技術を普及する"
+    ],
+    "correctIndex": 3,
+    "explanation": "2001年の地震後、住宅の耐震性を高める技術の普及が支援されました。写真はサンタアナ火山で、地震被害の写真ではありません。",
+    "translations": {
+      "en": {
+        "prompt": "What was the main goal of the TAISHIN project supported by Japan and Mexico in El Salvador, where this volcano is located?",
+        "choices": [
+          "Stop volcanic eruptions",
+          "Ban housing construction",
+          "Turn all housing into high-rise buildings",
+          "Spread earthquake-resistant housing construction techniques"
+        ],
+        "explanation": "The project helped disseminate earthquake-resistant construction after the 2001 earthquakes. The image shows Santa Ana Volcano, not earthquake damage."
+      }
+    },
+    "observationJa": "サンタ・アナ火山",
+    "observationEn": "Santa Ana Volcano",
+    "contentSourceUrl": "https://www.jica.go.jp/activities/schemes/ssc/case/04.html",
+    "photoReview": {
+      "location": "Santa Ana Volcano",
+      "author": "Bobjgalindo",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b07-ar-004",
+    "country": "ar",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:017_Iguazu_Falls_Argentina_side_-_Iguaz%C3%BA_National_Park_landscape.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ar-2.jpg",
+      "sha256": "fa10036ba92730ebceb72696447f8419617f419a52c1b629d7a7c8b6ef9c2871"
+    },
+    "prompt": "イグアスの滝があるアルゼンチンで、JICAと現地の産業技術機関が進めるカイゼン＋事業が中小企業の競争力向上に取り入れるものは？",
+    "choices": [
+      "製品の品質検査の廃止",
+      "輸送手段の全面的な禁止",
+      "デジタル化や環境配慮の手法",
+      "企業規模に関係なく一律の生産停止"
+    ],
+    "correctIndex": 2,
+    "explanation": "カイゼン＋は従来の改善手法にDX、グリーン経済、工業デザインの要素を取り入れています。写真は同国の滝です。",
+    "translations": {
+      "en": {
+        "prompt": "What does the Kaizen+ cooperation project in Argentina, home to Iguazú Falls, incorporate to improve small-business competitiveness?",
+        "choices": [
+          "Abolition of quality checks",
+          "A complete ban on transport",
+          "Digital transformation and environmentally conscious methods",
+          "A universal halt to production"
+        ],
+        "explanation": "Kaizen+ combines improvement methods with digital transformation, green economy and industrial design."
+      }
+    },
+    "observationJa": "アルゼンチンの景観（017 Iguazu Falls Argentina side - Iguazú National Park landscape）",
+    "observationEn": "017 Iguazu Falls Argentina side - Iguazú National Park landscape",
+    "contentSourceUrl": "https://www.argentina.gob.ar/inti/servicios-inti/proyecto-kt",
+    "photoReview": {
+      "location": "017 Iguazu Falls Argentina side - Iguazú National Park landscape",
+      "author": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b07-ee-005",
+    "country": "ee",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lahemaa_010.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ee-2.jpg",
+      "sha256": "8bee9dd4dc71f9575f1a1f0c87053eeee1701d21b50d6becd30e8968d0a342f4"
+    },
+    "prompt": "エストニアの もりの しゃしんを みて、きの みきが まっすぐ のびている ことを あらわす えいごは？",
+    "choices": [
+      "empty",
+      "straight",
+      "round",
+      "flat"
+    ],
+    "correctIndex": 1,
+    "explanation": "straight は まっすぐな ことを あらわします。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes the mostly upright, unbent tree trunks in this Estonia forest photo?",
+        "choices": [
+          "empty",
+          "straight",
+          "round",
+          "flat"
+        ],
+        "explanation": "Straight describes something extending without bending."
+      }
+    },
+    "observationJa": "ラヘマー国立公園",
+    "observationEn": "Lahemaa National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lahemaa_010.JPG",
+    "photoReview": {
+      "location": "Lahemaa National Park",
+      "author": "Dmitry G",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Lahemaa_010.JPG",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b07-se-006",
+    "country": "se",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholm_Sweden_Royal-Domain-of_Drottningholm-03.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/se-1.jpg",
+      "sha256": "7835a8bca3a1d440aaf3f74d01be092f18a9f37277a7051cd11fa35ab0ec64da"
+    },
+    "prompt": "スウェーデンの きゅうでんの まえに ある ちょうこくを えいごで なんと いう？",
+    "choices": [
+      "statue",
+      "ceiling",
+      "carpet",
+      "curtain"
+    ],
+    "correctIndex": 0,
+    "explanation": "statue は ひとや どうぶつなどの すがたを かたどった ぞうです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word names the sculpted figure in front of this Swedish palace?",
+        "choices": [
+          "statue",
+          "ceiling",
+          "carpet",
+          "curtain"
+        ],
+        "explanation": "A statue is a sculpted figure."
+      }
+    },
+    "observationJa": "スウェーデンの景観（Stockholm Sweden Royal-Domain-of Drottningholm-03）",
+    "observationEn": "Stockholm Sweden Royal-Domain-of Drottningholm-03",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholm_Sweden_Royal-Domain-of_Drottningholm-03.jpg",
+    "photoReview": {
+      "location": "Stockholm Sweden Royal-Domain-of Drottningholm-03",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b07-ie-007",
+    "country": "ie",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skellig_Michael.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ie-2.jpg",
+      "sha256": "85a714f6e86b8c52ee5f740fa4dcca619f1ccb7f4af87064f88dcfa4074ced32"
+    },
+    "prompt": "アイルランドのスケリッグ・マイケルの斜面を英語で steep slope と表現する。steep の意味として適切なのは？",
+    "choices": [
+      "表面が滑らかな",
+      "幅が広い",
+      "標高が低い",
+      "傾きが急な"
+    ],
+    "correctIndex": 3,
+    "explanation": "steep は坂や斜面の傾きが急であることを表します。",
+    "translations": {
+      "en": {
+        "prompt": "What does steep mean in the description steep slope for Skellig Michael?",
+        "choices": [
+          "Smooth-surfaced",
+          "Wide",
+          "Low in elevation",
+          "Sharply inclined"
+        ],
+        "explanation": "Steep describes a sharp incline."
+      }
+    },
+    "observationJa": "スケリッグ・マイケル",
+    "observationEn": "Skellig Michael",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Skellig_Michael.jpg",
+    "photoReview": {
+      "location": "Skellig Michael",
+      "author": "User:Gdr.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b07-es-008",
+    "country": "es",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alhambra_in_the_evening.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/es-2.jpg",
+      "sha256": "3c3663f57c6b6be428f7189fc8163d7fa170547937bfc8eea7e421ed80a8ebb8"
+    },
+    "prompt": "アルハンブラ宮殿の夕景を紹介するスペイン語の文で、cielo は写真のどの部分を指す？",
+    "choices": [
+      "手前の森",
+      "建物の窓",
+      "建物より上に広がる空",
+      "建物の壁"
+    ],
+    "correctIndex": 2,
+    "explanation": "スペイン語 cielo は空などを意味します。",
+    "translations": {
+      "en": {
+        "prompt": "In a Spanish description of this Alhambra photograph, which part does cielo refer to?",
+        "choices": [
+          "The foreground forest",
+          "The windows",
+          "The sky above the buildings",
+          "The building walls"
+        ],
+        "explanation": "Cielo means sky, among other meanings."
+      }
+    },
+    "observationJa": "スペインの景観（Alhambra in the evening）",
+    "observationEn": "Alhambra in the evening",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Alhambra_in_the_evening.jpg",
+    "photoReview": {
+      "location": "Alhambra in the evening",
+      "author": "Jebulon",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Alhambra_in_the_evening.jpg",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b07-na-009",
+    "country": "na",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei,_Namibia,_2018-08-06,_DD_040.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/na-2.jpg",
+      "sha256": "1f8487dabc8c1808eb45928830ac339df5c09b4264bd265c6acbe896d2648f0b"
+    },
+    "prompt": "ナミビアの すなの やまに できた くらい ぶぶんを えいごで なんと いう？",
+    "choices": [
+      "snow",
+      "shadow",
+      "cloud",
+      "rain"
+    ],
+    "correctIndex": 1,
+    "explanation": "shadow は ひかりが さえぎられて できる かげです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes the dark areas formed where the dunes block sunlight?",
+        "choices": [
+          "snow",
+          "shadow",
+          "cloud",
+          "rain"
+        ],
+        "explanation": "A shadow forms where light is blocked."
+      }
+    },
+    "observationJa": "ナミビアの景観（Sossusvlei, Namibia, 2018-08-06, DD 040）",
+    "observationEn": "Sossusvlei, Namibia, 2018-08-06, DD 040",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei,_Namibia,_2018-08-06,_DD_040.jpg",
+    "photoReview": {
+      "location": "Sossusvlei, Namibia, 2018-08-06, DD 040",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b07-ga-010",
+    "country": "ga",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:La-lop%C3%A9-gabon.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ga-2.jpg",
+      "sha256": "2165b685ccd47165946de79ea2facbc8f25cdffff542a421efb8d75bafde60d0"
+    },
+    "prompt": "ガボンのロペ国立公園の森林を紹介する配信を現地UTC+1の18:15から行う。日本UTC+9で翌日3:00までに終えるには最大何分間配信できる？",
+    "choices": [
+      "45分",
+      "30分",
+      "60分",
+      "75分"
+    ],
+    "correctIndex": 0,
+    "explanation": "現地18:15は日本翌日2:15。3:00までは45分あります。",
+    "translations": {
+      "en": {
+        "prompt": "A broadcast about Lopé National Park starts at 18:15 in Gabon (UTC+1). How long can it last if it must finish by 03:00 the next day in Japan (UTC+9)?",
+        "choices": [
+          "45 minutes",
+          "30 minutes",
+          "60 minutes",
+          "75 minutes"
+        ],
+        "explanation": "The start corresponds to 02:15 the next day in Japan, leaving 45 minutes."
+      }
+    },
+    "observationJa": "ロペ＝オカンダの生態系と文化的景観",
+    "observationEn": "Ecosystem and Relict Cultural Landscape of Lopé-Okanda",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Ecosystem and Relict Cultural Landscape of Lopé-Okanda",
+      "author": "Vincent.vaquin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b07-ie-011",
+    "country": "ie",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skellig_Michael.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ie-2.jpg",
+      "sha256": "85a714f6e86b8c52ee5f740fa4dcca619f1ccb7f4af87064f88dcfa4074ced32"
+    },
+    "prompt": "アイルランドの学校が現地15:30に島の調査を始めます。冬UTC+0、夏UTC+1とし、日本UTC+9で同じ日付のうちに開始を見られるのはどの季節？",
+    "choices": [
+      "冬だけ",
+      "両方",
+      "どちらも不可",
+      "夏だけ"
+    ],
+    "correctIndex": 3,
+    "explanation": "冬は日本翌日0:30、夏は当日23:30となります。",
+    "translations": {
+      "en": {
+        "prompt": "An Irish school begins an island study at 15:30 local time. Assume UTC+0 in winter and UTC+1 in summer. In which season is the start on the same calendar date in Japan (UTC+9)?",
+        "choices": [
+          "Winter only",
+          "Both",
+          "Neither",
+          "Summer only"
+        ],
+        "explanation": "In winter it is 00:30 the next day in Japan; in summer it is 23:30 the same day."
+      }
+    },
+    "observationJa": "スケリッグ・マイケル",
+    "observationEn": "Skellig Michael",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Skellig Michael",
+      "author": "User:Gdr.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b07-bt-012",
+    "country": "bt",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bt-2.jpg",
+      "sha256": "c8e3389e15dc6a4da8f809626bdc44ca2911a7222cf757c991a151f1c7a48074"
+    },
+    "prompt": "ブータンの現地時刻UTC+6の10:35に僧院の紹介動画の撮影が終わり、45分間の編集後すぐ日本UTC+9の学校に送ると、日本では何時？",
+    "choices": [
+      "14:05",
+      "15:20",
+      "14:20",
+      "13:35"
+    ],
+    "correctIndex": 2,
+    "explanation": "現地11:20に3時間を足すと日本14:20です。",
+    "translations": {
+      "en": {
+        "prompt": "Recording a video about the Bhutanese monastery finishes at 10:35 local time (UTC+6). After 45 minutes of editing it is immediately sent to Japan (UTC+9). What time is it in Japan?",
+        "choices": [
+          "14:05",
+          "15:20",
+          "14:20",
+          "13:35"
+        ],
+        "explanation": "The local finish is 11:20; add three hours."
+      }
+    },
+    "observationJa": "ブータンの景観（Paro Taktsang, Bhutan (edited)）",
+    "observationEn": "Paro Taktsang, Bhutan (edited)",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Paro Taktsang, Bhutan (edited)",
+      "author": "Original:  Nina R from Africa\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b07-se-013",
+    "country": "se",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholm_Sweden_Royal-Domain-of_Drottningholm-03.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/se-1.jpg",
+      "sha256": "7835a8bca3a1d440aaf3f74d01be092f18a9f37277a7051cd11fa35ab0ec64da"
+    },
+    "prompt": "スウェーデンの宮殿の庭を現地時刻11:50から見学し、昼食休憩40分を含めて2時間15分過ごします。現地の終了時刻は？",
+    "choices": [
+      "13:55",
+      "14:05",
+      "14:45",
+      "13:25"
+    ],
+    "correctIndex": 1,
+    "explanation": "11:50に2時間15分を加えると14:05です。休憩はすでに合計時間に含まれます。",
+    "translations": {
+      "en": {
+        "prompt": "A palace garden visit in Sweden begins at 11:50 and lasts 2 hours 15 minutes, including a 40-minute lunch break. When does it end locally?",
+        "choices": [
+          "13:55",
+          "14:05",
+          "14:45",
+          "13:25"
+        ],
+        "explanation": "Add 2 hours 15 minutes to 11:50; the break is already included."
+      }
+    },
+    "observationJa": "スウェーデンの景観（Stockholm Sweden Royal-Domain-of Drottningholm-03）",
+    "observationEn": "Stockholm Sweden Royal-Domain-of Drottningholm-03",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholm_Sweden_Royal-Domain-of_Drottningholm-03.jpg",
+    "photoReview": {
+      "location": "Stockholm Sweden Royal-Domain-of Drottningholm-03",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b07-ar-014",
+    "country": "ar",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:017_Iguazu_Falls_Argentina_side_-_Iguaz%C3%BA_National_Park_landscape.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ar-2.jpg",
+      "sha256": "fa10036ba92730ebceb72696447f8419617f419a52c1b629d7a7c8b6ef9c2871"
+    },
+    "prompt": "イグアスの たきの しゃしんで、たくさんの みずが おちる ところの まわりに みえる しろい ものは？",
+    "choices": [
+      "みずの しぶき",
+      "ゆき",
+      "しおの かたまり",
+      "しろい けいと"
+    ],
+    "correctIndex": 0,
+    "explanation": "たきの みずが ぶつかると、ちいさな みずの つぶが まいあがります。",
+    "translations": {
+      "en": {
+        "prompt": "What is the whitish spray around the falling water in this Iguazú photograph?",
+        "choices": [
+          "Tiny water droplets",
+          "Snow",
+          "Lumps of salt",
+          "White yarn"
+        ],
+        "explanation": "Falling water creates fine airborne droplets."
+      }
+    },
+    "observationJa": "アルゼンチンの景観（017 Iguazu Falls Argentina side - Iguazú National Park landscape）",
+    "observationEn": "017 Iguazu Falls Argentina side - Iguazú National Park landscape",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:017_Iguazu_Falls_Argentina_side_-_Iguaz%C3%BA_National_Park_landscape.jpg",
+    "photoReview": {
+      "location": "017 Iguazu Falls Argentina side - Iguazú National Park landscape",
+      "author": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b07-ga-015",
+    "country": "ga",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:La-lop%C3%A9-gabon.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ga-2.jpg",
+      "sha256": "2165b685ccd47165946de79ea2facbc8f25cdffff542a421efb8d75bafde60d0"
+    },
+    "prompt": "ガボンの しゃしんで、てまえの くさの はえた ばしょと おくの きの おおい ばしょを くらべると、きが たくさん みえるのは？",
+    "choices": [
+      "てまえの くさち",
+      "そら",
+      "どこにも ない",
+      "おくの もり"
+    ],
+    "correctIndex": 3,
+    "explanation": "しゃしんの おくには きが おおい もりが みえます。",
+    "translations": {
+      "en": {
+        "prompt": "Where are more trees visible in this Gabon landscape?",
+        "choices": [
+          "The grassy foreground",
+          "The sky",
+          "Nowhere",
+          "The forest in the background"
+        ],
+        "explanation": "A wooded area is visible in the background."
+      }
+    },
+    "observationJa": "ロペ＝オカンダの生態系と文化的景観",
+    "observationEn": "Ecosystem and Relict Cultural Landscape of Lopé-Okanda",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:La-lop%C3%A9-gabon.jpg",
+    "photoReview": {
+      "location": "Ecosystem and Relict Cultural Landscape of Lopé-Okanda",
+      "author": "Vincent.vaquin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b07-bt-016",
+    "country": "bt",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bt-2.jpg",
+      "sha256": "c8e3389e15dc6a4da8f809626bdc44ca2911a7222cf757c991a151f1c7a48074"
+    },
+    "prompt": "タクツァン僧院のような宗教施設を訪問する際、施設内の撮影が許可されているか分からない場合は？",
+    "choices": [
+      "見つからないよう撮影する",
+      "撮影禁止の表示を無視する",
+      "現地の案内や管理者に確認する",
+      "他の観光客が撮影すれば必ず許可されると考える"
+    ],
+    "correctIndex": 2,
+    "explanation": "宗教施設の規則は場所ごとに異なるため、管理者や案内表示で確認し、尊重します。",
+    "translations": {
+      "en": {
+        "prompt": "If you are unsure whether photography is allowed inside a religious site such as Taktsang, what should you do?",
+        "choices": [
+          "Take photos secretly",
+          "Ignore no-photography signs",
+          "Check local signs or ask the site staff",
+          "Assume other visitors' photography proves permission"
+        ],
+        "explanation": "Rules vary by site; check and respect local guidance."
+      }
+    },
+    "observationJa": "ブータンの景観（Paro Taktsang, Bhutan (edited)）",
+    "observationEn": "Paro Taktsang, Bhutan (edited)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+    "photoReview": {
+      "location": "Paro Taktsang, Bhutan (edited)",
+      "author": "Original:  Nina R from Africa\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b07-es-017",
+    "country": "es",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alhambra_in_the_evening.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/es-2.jpg",
+      "sha256": "3c3663f57c6b6be428f7189fc8163d7fa170547937bfc8eea7e421ed80a8ebb8"
+    },
+    "prompt": "アルハンブラ宮殿の保存活動で、夕方の写真と昼間の写真を比較すると建物の色が違って見えた。材料の変色か判断するために必要なことは？",
+    "choices": [
+      "撮影時刻を記録しない",
+      "同じ照明条件で記録した写真や材料調査を比較する",
+      "夕方の写真だけで劣化と判断する",
+      "写真の色を自由に加工して比較する"
+    ],
+    "correctIndex": 1,
+    "explanation": "照明や撮影条件でも色は変化します。条件をそろえた記録や材料調査が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "When evening and daytime photos of the Alhambra show different colors, how can conservators investigate whether the materials have actually changed color?",
+        "choices": [
+          "Do not record capture times",
+          "Compare images taken under consistent lighting and examine the materials",
+          "Infer deterioration from the evening photo alone",
+          "Freely edit the colors before comparing"
+        ],
+        "explanation": "Lighting affects appearance; consistent records and material examination help distinguish real change."
+      }
+    },
+    "observationJa": "スペインの景観（Alhambra in the evening）",
+    "observationEn": "Alhambra in the evening",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Alhambra_in_the_evening.jpg",
+    "photoReview": {
+      "location": "Alhambra in the evening",
+      "author": "Jebulon",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Alhambra_in_the_evening.jpg",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b07-na-018",
+    "country": "na",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei,_Namibia,_2018-08-06,_DD_040.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/na-2.jpg",
+      "sha256": "1f8487dabc8c1808eb45928830ac339df5c09b4264bd265c6acbe896d2648f0b"
+    },
+    "prompt": "ナミビアの砂丘の写真で、日が当たる斜面と日陰の斜面の表面温度を比較する実験を考えます。日射の影響を公平に調べるためにそろえるべき条件は？",
+    "choices": [
+      "砂の種類・測定時刻・測定深さ",
+      "両斜面の写真の明るさだけ",
+      "測定する人の身長だけ",
+      "温度計の表示色だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "砂の性質や測定時刻、深さも温度に影響します。これらをそろえると日射の影響を比較しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "To compare sand temperatures on sunlit and shaded dune slopes in Namibia, which conditions should be kept consistent to isolate the effect of sunlight?",
+        "choices": [
+          "Sand type, measurement time and measurement depth",
+          "Only image brightness",
+          "Only the observer's height",
+          "Only the thermometer display color"
+        ],
+        "explanation": "Sand properties, time and depth affect temperature. Keeping them comparable helps isolate sunlight's effect."
+      }
+    },
+    "observationJa": "ナミビアの景観（Sossusvlei, Namibia, 2018-08-06, DD 040）",
+    "observationEn": "Sossusvlei, Namibia, 2018-08-06, DD 040",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei,_Namibia,_2018-08-06,_DD_040.jpg",
+    "photoReview": {
+      "location": "Sossusvlei, Namibia, 2018-08-06, DD 040",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b07-sv-019",
+    "country": "sv",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Section_of_Santa_Ana_Volcano,_El_Salvador.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sv-2.jpg",
+      "sha256": "c5f7b06fd946e0bb0de88a12a217428f7b5387a3a0474a8e559e759b14414ca6"
+    },
+    "prompt": "サンタアナ火山の写真を使って火山地形の変化を調べる。噴火前後の地表の高さの違いを定量的に調べるには何を比較する？",
+    "choices": [
+      "写真のファイル名の文字数",
+      "撮影者の国籍",
+      "異なる縮尺の写真の見た目だけ",
+      "同じ座標系で作成した噴火前後の標高データ"
+    ],
+    "correctIndex": 3,
+    "explanation": "同じ座標系で位置をそろえた標高データの差から、地表の高さの変化を定量的に評価できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which data would quantify changes in surface elevation before and after a volcanic eruption at Santa Ana?",
+        "choices": [
+          "The number of characters in filenames",
+          "Photographers' nationalities",
+          "Only the appearance of photos at different scales",
+          "Pre- and post-eruption elevation data aligned to the same coordinate system"
+        ],
+        "explanation": "Aligned elevation data allow quantitative comparison of surface heights."
+      }
+    },
+    "observationJa": "サンタ・アナ火山",
+    "observationEn": "Santa Ana Volcano",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Section_of_Santa_Ana_Volcano,_El_Salvador.jpg",
+    "photoReview": {
+      "location": "Santa Ana Volcano",
+      "author": "Bobjgalindo",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]

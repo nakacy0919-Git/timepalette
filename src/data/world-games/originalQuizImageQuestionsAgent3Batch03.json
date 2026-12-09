@@ -1,0 +1,776 @@
+[
+  {
+    "id": "tp-original-image-agent3-20261210-b03-mw-001",
+    "country": "mw",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_malawi_national_park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mw-2.jpg",
+      "sha256": "59c5745c29a23870d91e7bcd0d1b597e8df93c0905855681c334496878427ce5"
+    },
+    "prompt": "マラウイ湖のほとりに住む人々の生活を守るため、日本のJICAが協力する国立公園の資源管理事業では、漁獲後の魚の損失を減らすことも課題です。これはどのような効果をもたらすと考えられる？",
+    "choices": [
+      "魚を保存する必要がなくなる",
+      "湖水の塩分が直接低下する",
+      "同じ漁獲量でも販売や食用に使える魚が増える",
+      "漁獲量を増やさなければ収入は必ず減る"
+    ],
+    "correctIndex": 2,
+    "explanation": "漁獲後の腐敗や廃棄を減らすと、漁獲量を増やさなくても利用可能な魚が増え、資源管理と生計改善を両立しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "JICA supports natural resource management around Lake Malawi, including reducing post-harvest fish losses. What is a likely benefit of reducing these losses?",
+        "choices": [
+          "Fish preservation becomes unnecessary",
+          "The lake's salinity directly decreases",
+          "More fish can be sold or eaten from the same catch",
+          "Income necessarily falls unless catches increase"
+        ],
+        "explanation": "Reducing spoilage and waste can improve livelihoods without requiring larger catches."
+      }
+    },
+    "observationJa": "マラウイの景観（Lake malawi national park）",
+    "observationEn": "Lake malawi national park",
+    "contentSourceUrl": "https://www.jica.go.jp/oda/project/201900799/",
+    "photoReview": {
+      "location": "Lake malawi national park",
+      "author": "Kevin Walsh from Oxford, England",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b03-mu-002",
+    "country": "mu",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Morne_Peninsula_in_Mauritius_(53697779236).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mu-1.jpg",
+      "sha256": "c1214fee7ed4882ffc325a75a08ac0a21931af1d1838417c8745afe816f49be3"
+    },
+    "prompt": "モーリシャスの海岸景観を守る取り組みとして、2020年の重油流出事故後に日本が協力した沿岸地域の生計改善事業があります。この事業が目指す漁業の方向性は？",
+    "choices": [
+      "すべての漁獲物を輸出に限定する",
+      "水産資源を持続的に利用し、地域の収入源を多様化する",
+      "漁獲量だけを短期的に最大化する",
+      "沿岸漁業をすべて観光業に置き換える"
+    ],
+    "correctIndex": 1,
+    "explanation": "JICAの事業は、事故の影響を受けた南東部の沿岸地域で、持続的な水産資源利用と生計改善の選択肢を示すことを目指します。写真は同国の別の海岸景観です。",
+    "translations": {
+      "en": {
+        "prompt": "After the 2020 oil spill in Mauritius, Japan supported a coastal livelihood project. What approach to fisheries does it promote?",
+        "choices": [
+          "Restricting all catches to exports",
+          "Sustainable use of fishery resources and diversification of livelihoods",
+          "Maximizing catches only in the short term",
+          "Replacing all coastal fishing with tourism"
+        ],
+        "explanation": "The project seeks sustainable resource use and livelihood options in affected southeastern communities. The photograph shows a different coast in Mauritius."
+      }
+    },
+    "observationJa": "モーリシャスの景観（Le Morne Peninsula in Mauritius (53697779236)）",
+    "observationEn": "Le Morne Peninsula in Mauritius (53697779236)",
+    "contentSourceUrl": "https://www.jica.go.jp/oda/project/202006294/",
+    "photoReview": {
+      "location": "Le Morne Peninsula in Mauritius (53697779236)",
+      "author": "\"dronepicr\"",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b03-mv-003",
+    "country": "mv",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baa_atoll_islands.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mv-2.jpg",
+      "sha256": "a9a1c6f02d72f51694c220bd21be2503eadbf6e6e4b789d3bedafbf47beb141a"
+    },
+    "prompt": "モルディブの写真には海に囲まれた低い島々が見えます。日本が協力する気候変動に強い島づくり事業で、長期的に観測する対象の組み合わせとして適切なのは？",
+    "choices": [
+      "波浪・砂浜・サンゴ礁・土地利用",
+      "気温・人口・観光客数・物価だけ",
+      "海水温・株価・通貨・学校数",
+      "降雪量・氷河面積・山の積雪深"
+    ],
+    "correctIndex": 0,
+    "explanation": "同事業は海岸の維持管理に必要な波浪、海浜、サンゴ礁、土地利用などのモニタリング体制づくりを支援します。",
+    "translations": {
+      "en": {
+        "prompt": "This Maldives photo shows low islands surrounded by sea. Which set of features is monitored in the Japan-supported project for climate-resilient islands?",
+        "choices": [
+          "Waves, beaches, coral reefs and land use",
+          "Only air temperature, population, visitor numbers and prices",
+          "Sea temperature, stock prices, currency and school numbers",
+          "Snowfall, glacier area and snow depth"
+        ],
+        "explanation": "Monitoring waves, beaches, reefs and land use supports long-term coastal management."
+      }
+    },
+    "observationJa": "モルディブの景観（Baa atoll islands）",
+    "observationEn": "Baa atoll islands",
+    "contentSourceUrl": "https://www.jica.go.jp/overseas/maldives/index.html",
+    "photoReview": {
+      "location": "Baa atoll islands",
+      "author": "Frédéric Ducarme",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b03-bd-004",
+    "country": "bd",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SUNDARBAN.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bd.jpg",
+      "sha256": "132164a5638fbf357def1566a95f91f203f1cd3461e5d222c599a1aef4b41e11"
+    },
+    "prompt": "シュンドルボンのあるバングラデシュの沿岸部ではサイクロンに備える必要があります。日本が支援した多目的サイクロンシェルターは、災害がない時にどのような施設としても使える設計でしたか？",
+    "choices": [
+      "気象観測所",
+      "漁港の倉庫",
+      "病院の手術室",
+      "小学校"
+    ],
+    "correctIndex": 3,
+    "explanation": "日本が支援したシドル被災地域の多目的シェルターは、小学校を兼ねる施設として整備されました。写真はバングラデシュの沿岸地域の自然です。",
+    "translations": {
+      "en": {
+        "prompt": "In coastal Bangladesh, Japan supported multipurpose cyclone shelters after Cyclone Sidr. What other function were the shelters designed to serve in ordinary times?",
+        "choices": [
+          "Weather stations",
+          "Fishing-port warehouses",
+          "Hospital operating rooms",
+          "Primary schools"
+        ],
+        "explanation": "The shelters were designed to double as primary schools."
+      }
+    },
+    "observationJa": "シュンドルボン",
+    "observationEn": "The Sundarbans",
+    "contentSourceUrl": "https://www.jica.go.jp/english/overseas/bangladesh/activities/activity14_01_01.html",
+    "photoReview": {
+      "location": "The Sundarbans",
+      "author": "Shahid BDWiki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b03-sg-005",
+    "country": "sg",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Branches_of_a_Ficus_kurzii_reflecting_in_the_water_at_Singapore_Botanic_Gardens.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sg-2.jpg",
+      "sha256": "c14920970eebe7e1af98c74a6d75e81bed405fb70764c18ff31ebec484b234ca"
+    },
+    "prompt": "シンガポールの しょくぶつえんの しゃしんで、きの えだから したに のびている ねを えいごで aerial roots と いいます。aerial は どこに ある ことを あらわす？",
+    "choices": [
+      "いわの なか",
+      "みずの そこ",
+      "くうきの なか",
+      "つちの なか"
+    ],
+    "correctIndex": 2,
+    "explanation": "aerial は くうきに かんけいする ことばで、aerial roots は くうきの なかに のびる ねです。",
+    "translations": {
+      "en": {
+        "prompt": "The roots hanging from branches in this Singapore garden are called aerial roots. What does aerial describe here?",
+        "choices": [
+          "Inside rock",
+          "At the bottom of water",
+          "In the air",
+          "In the soil"
+        ],
+        "explanation": "Aerial roots extend into the air rather than growing only underground."
+      }
+    },
+    "observationJa": "シンガポールの景観（Branches of a Ficus kurzii reflecting in the water at Singapore Botanic Gardens）",
+    "observationEn": "Branches of a Ficus kurzii reflecting in the water at Singapore Botanic Gardens",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Branches_of_a_Ficus_kurzii_reflecting_in_the_water_at_Singapore_Botanic_Gardens.jpg",
+    "photoReview": {
+      "location": "Branches of a Ficus kurzii reflecting in the water at Singapore Botanic Gardens",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b03-mn-006",
+    "country": "mn",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley_02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mn-1.jpg",
+      "sha256": "30b4efca9678c83450a35a5765d519d7a5231f4f42a5ab740d77738b17fcfb75"
+    },
+    "prompt": "モンゴルのオルホン渓谷の写真を説明する英文で、herders と herds の意味の組み合わせとして正しいのは？",
+    "choices": [
+      "牧草地・水飲み場",
+      "家畜の世話をする人々・家畜の群れ",
+      "家畜の群れ・家畜の世話をする人々",
+      "馬の鞍・馬の足跡"
+    ],
+    "correctIndex": 1,
+    "explanation": "herder は家畜を管理する人、herd は動物の群れを表す英語です。",
+    "translations": {
+      "en": {
+        "prompt": "Which pair correctly explains herders and herds in a description of this Orkhon Valley photo?",
+        "choices": [
+          "Pastures; watering places",
+          "People who tend livestock; groups of livestock",
+          "Groups of livestock; people who tend livestock",
+          "Horse saddles; horse tracks"
+        ],
+        "explanation": "Herders tend livestock, while herds are groups of animals."
+      }
+    },
+    "observationJa": "モンゴルの景観（Goats in Orkhon Valley 02）",
+    "observationEn": "Goats in Orkhon Valley 02",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley_02.jpg",
+    "photoReview": {
+      "location": "Goats in Orkhon Valley 02",
+      "author": "Bernard Gagnon",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b03-cg-007",
+    "country": "cg",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loxodonta_cyclotis,_Odzala-Kokoua_National_Park,_Republic_of_the_Congo_53146541.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cg-2.jpg",
+      "sha256": "400057ee27cab161b6086f58400c44990ab7fc46ee231bf1b2206c3b06703f91"
+    },
+    "prompt": "コンゴきょうわこくの もりの ゾウを しょうかいする えいごの trunk は、ゾウの どの ぶぶん？",
+    "choices": [
+      "ながい はな",
+      "おおきな みみ",
+      "みじかい しっぽ",
+      "ふとい あし"
+    ],
+    "correctIndex": 0,
+    "explanation": "ゾウの trunk は、ながい はなの ことです。",
+    "translations": {
+      "en": {
+        "prompt": "When describing an elephant, which body part does the English word trunk refer to?",
+        "choices": [
+          "Its long nose",
+          "Its large ears",
+          "Its short tail",
+          "Its thick legs"
+        ],
+        "explanation": "Trunk means an elephant's long nose."
+      }
+    },
+    "observationJa": "コンゴ共和国の景観（Loxodonta cyclotis, Odzala-Kokoua National Park, Republic of the Congo 53146541）",
+    "observationEn": "Loxodonta cyclotis, Odzala-Kokoua National Park, Republic of the Congo 53146541",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Loxodonta_cyclotis,_Odzala-Kokoua_National_Park,_Republic_of_the_Congo_53146541.jpg",
+    "photoReview": {
+      "location": "Loxodonta cyclotis, Odzala-Kokoua National Park, Republic of the Congo 53146541",
+      "author": "(c) John P Friel, some rights reserved (CC BY)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b03-my-008",
+    "country": "my",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Street_Melaka_2.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/my-2.jpg",
+      "sha256": "ebd6b93cdea1b43d8fab5cb36a788836473b045708e40d38d3ff71a3bf1cedbd"
+    },
+    "prompt": "マラッカの通りの写真には HOTEL という看板が見えます。マレー語では「空いている部屋はありますか」を Ada bilik kosong? と言えます。bilik は何を指す？",
+    "choices": [
+      "鍵",
+      "宿泊料金",
+      "荷物",
+      "部屋"
+    ],
+    "correctIndex": 3,
+    "explanation": "マレー語の bilik は部屋を表し、kosong は空いていることを表します。",
+    "translations": {
+      "en": {
+        "prompt": "A HOTEL sign is visible on this Melaka street. In a Malay hotel conversation, what does bilik refer to?",
+        "choices": [
+          "A key",
+          "A room rate",
+          "Luggage",
+          "A room"
+        ],
+        "explanation": "Bilik means room; kosong means empty or vacant."
+      }
+    },
+    "observationJa": "マレーシアの景観（Old Street Melaka 2）",
+    "observationEn": "Old Street Melaka 2",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Street_Melaka_2.jpg",
+    "photoReview": {
+      "location": "Old Street Melaka 2",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b03-mg-009",
+    "country": "mg",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha_Strict_Nature_Reserve.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mg-2.jpg",
+      "sha256": "1aa08f5019c9f33c713c4612d576536baf67b7783d025bedd3f29cf812ea3177"
+    },
+    "prompt": "マダガスカルのツィンギのこの写真は2003年10月17日撮影と記録されています。2026年10月16日には撮影から丸23年が経過していると言える？",
+    "choices": [
+      "はい、2026年1月1日に23周年を迎えた",
+      "いいえ、23周年は2027年10月17日",
+      "いいえ、23周年は翌日の10月17日",
+      "はい、10月1日に23周年を迎えた"
+    ],
+    "correctIndex": 2,
+    "explanation": "撮影日と同じ月日である2026年10月17日が23周年です。16日はその前日です。",
+    "translations": {
+      "en": {
+        "prompt": "This photo of Tsingy is dated October 17, 2003. Had 23 full calendar years elapsed by October 16, 2026?",
+        "choices": [
+          "Yes; the anniversary was January 1",
+          "No; the anniversary is October 17, 2027",
+          "No; the 23rd anniversary is the next day, October 17",
+          "Yes; the anniversary was October 1"
+        ],
+        "explanation": "The 23rd anniversary falls on October 17, 2026."
+      }
+    },
+    "observationJa": "マダガスカルの景観（Tsingy de Bemaraha Strict Nature Reserve）",
+    "observationEn": "Tsingy de Bemaraha Strict Nature Reserve",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha_Strict_Nature_Reserve.jpg",
+    "photoReview": {
+      "location": "Tsingy de Bemaraha Strict Nature Reserve",
+      "author": "ASMaloney at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha_Strict_Nature_Reserve.jpg",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b03-qa-010",
+    "country": "qa",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khor_Al_Adaid_Inland_Sea_and_desert_in_Katar.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/qa-2.jpg",
+      "sha256": "257106bc11254b8f976c5b47b76a9d12a297f7d022fb4f09a732d12bbec62ef5"
+    },
+    "prompt": "カタールの海と砂漠の風景を現地時刻17:10（UTC+3）から50分間、生中継します。日本（UTC+9）では中継が終わるのはいつ？",
+    "choices": [
+      "当日の18:00",
+      "翌日の0:00",
+      "当日の23:10",
+      "翌日の0:50"
+    ],
+    "correctIndex": 1,
+    "explanation": "現地17:10は日本23:10です。50分後は日付が変わる0:00です。",
+    "translations": {
+      "en": {
+        "prompt": "A 50-minute live broadcast from the Qatar coast starts at 17:10 local time (UTC+3). When does it finish in Japan (UTC+9)?",
+        "choices": [
+          "18:00 the same day",
+          "00:00 the next day",
+          "23:10 the same day",
+          "00:50 the next day"
+        ],
+        "explanation": "17:10 in Qatar is 23:10 in Japan; 50 minutes later is midnight."
+      }
+    },
+    "observationJa": "ホール・アル・ウデイド",
+    "observationEn": "Khor Al Adaid",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Khor Al Adaid",
+      "author": "FLASHPACKER TRAVELGUIDE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b03-mw-011",
+    "country": "mw",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_malawi_national_park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mw-2.jpg",
+      "sha256": "59c5745c29a23870d91e7bcd0d1b597e8df93c0905855681c334496878427ce5"
+    },
+    "prompt": "マラウイ湖畔の学校（UTC+2）と日本の学校（UTC+9）で、両校とも現地8:30〜17:00に収まる90分間の交流を設定する。次の日本時間の開始時刻のうち可能なのは？",
+    "choices": [
+      "15:30",
+      "14:30",
+      "16:00",
+      "17:00"
+    ],
+    "correctIndex": 0,
+    "explanation": "日本15:30はマラウイ8:30で、終了は日本17:00、マラウイ10:00です。他の選択肢はどちらかの学校の時間帯を外れます。",
+    "translations": {
+      "en": {
+        "prompt": "A school near Lake Malawi (UTC+2) and a Japanese school (UTC+9) need a 90-minute exchange entirely within 08:30–17:00 local time at both schools. Which start time in Japan is possible?",
+        "choices": [
+          "15:30",
+          "14:30",
+          "16:00",
+          "17:00"
+        ],
+        "explanation": "15:30 in Japan is 08:30 in Malawi. The meeting ends at 17:00 in Japan and 10:00 in Malawi."
+      }
+    },
+    "observationJa": "マラウイの景観（Lake malawi national park）",
+    "observationEn": "Lake malawi national park",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Lake malawi national park",
+      "author": "Kevin Walsh from Oxford, England",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b03-mn-012",
+    "country": "mn",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley_02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mn-1.jpg",
+      "sha256": "30b4efca9678c83450a35a5765d519d7a5231f4f42a5ab740d77738b17fcfb75"
+    },
+    "prompt": "オルホン渓谷を取材するチームが現地（UTC+8）で7:00から写真撮影を開始し、日本（UTC+9）の編集担当者が9:30までに受け取る必要がある。転送に20分かかる場合、現地で撮影を終える最も遅い時刻は？",
+    "choices": [
+      "8:30",
+      "9:10",
+      "7:50",
+      "8:10"
+    ],
+    "correctIndex": 3,
+    "explanation": "日本9:30は現地8:30です。転送時間20分を引くと8:10が締切です。",
+    "translations": {
+      "en": {
+        "prompt": "A photography team in the Orkhon Valley (UTC+8) starts at 07:00. Its editor in Japan (UTC+9) needs the photos by 09:30. If transfer takes 20 minutes, what is the latest local finish time?",
+        "choices": [
+          "08:30",
+          "09:10",
+          "07:50",
+          "08:10"
+        ],
+        "explanation": "09:30 in Japan is 08:30 locally. Subtract the 20-minute transfer time to get 08:10."
+      }
+    },
+    "observationJa": "モンゴルの景観（Goats in Orkhon Valley 02）",
+    "observationEn": "Goats in Orkhon Valley 02",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Goats in Orkhon Valley 02",
+      "author": "Bernard Gagnon",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b03-td-013",
+    "country": "td",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guelta_d%27Archei_Chad.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/td-1.jpg",
+      "sha256": "a83df7cc4be21ea8e794f543ca0a880aa32e19b47c8d323a85553a00fab96694"
+    },
+    "prompt": "チャドのゲルタ・ダルシェイの写真では、岩壁に囲まれた谷底に水が残っています。乾燥地のこの場所が動物にとって重要な理由は？",
+    "choices": [
+      "岩壁から海水が絶えず流れ込むため",
+      "乾燥地では動物が水を全く必要としないため",
+      "水を得られる場所が限られているため",
+      "谷底では一年中氷河が成長するため"
+    ],
+    "correctIndex": 2,
+    "explanation": "乾燥地の水場は動物が水を得るために重要です。写真にも水場に集まる動物が写っています。",
+    "translations": {
+      "en": {
+        "prompt": "In this photo of Guelta d'Archei, water remains at the bottom of a rocky canyon. Why is such a water source important to animals in an arid region?",
+        "choices": [
+          "Seawater constantly flows from the cliffs",
+          "Animals in arid regions do not need water",
+          "Places to obtain water are limited",
+          "Glaciers grow in the canyon throughout the year"
+        ],
+        "explanation": "Water sources are especially important where water is scarce."
+      }
+    },
+    "observationJa": "エネディ山地とゲルタ・ダルシェイ",
+    "observationEn": "Ennedi Massif and Guelta d'Archei",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Guelta_d%27Archei_Chad.jpg",
+    "photoReview": {
+      "location": "Ennedi Massif and Guelta d'Archei",
+      "author": "Sahararesearch",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b03-mv-014",
+    "country": "mv",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baa_atoll_islands.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mv-2.jpg",
+      "sha256": "a9a1c6f02d72f51694c220bd21be2503eadbf6e6e4b789d3bedafbf47beb141a"
+    },
+    "prompt": "モルディブの しゃしんで、しろっぽい すなが みえる しまの すぐ ちかくの うみと、はなれた こい あおの うみを くらべると、ふつう どちらが あさい と かんがえられる？",
+    "choices": [
+      "しゃしんに うみは うつっていない",
+      "しまの ちかくの うすい あおの うみ",
+      "しまから はなれた こい あおの うみ",
+      "どちらも かならず おなじ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ふつう、しろい すなや サンゴしょうの ある あさい うみは うすい あおに みえる ことが あります。いろだけで ふかさを きめる ことは できません。",
+    "translations": {
+      "en": {
+        "prompt": "In this Maldives aerial photo, which water is more likely to be shallow?",
+        "choices": [
+          "No sea is visible in the photo",
+          "The pale turquoise water near the islands",
+          "The dark blue water far from the islands",
+          "Both must have exactly the same depth"
+        ],
+        "explanation": "Shallow water over pale sand or reefs often appears light turquoise, although color alone cannot establish depth."
+      }
+    },
+    "observationJa": "モルディブの景観（Baa atoll islands）",
+    "observationEn": "Baa atoll islands",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Baa_atoll_islands.JPG",
+    "photoReview": {
+      "location": "Baa atoll islands",
+      "author": "Frédéric Ducarme",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b03-mn-015",
+    "country": "mn",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley_02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mn-1.jpg",
+      "sha256": "30b4efca9678c83450a35a5765d519d7a5231f4f42a5ab740d77738b17fcfb75"
+    },
+    "prompt": "写真のようにオルホン渓谷で家畜を群れとして管理する牧畜では、季節に応じて放牧地を移すことがある。移動する理由として適切なのは？",
+    "choices": [
+      "家畜が利用できる草や水の場所が季節によって変わるため",
+      "移動すると家畜に餌が不要になるため",
+      "同じ草地を常に利用した方が植生が必ず回復するため",
+      "冬になると家畜が全く水を飲まなくなるため"
+    ],
+    "correctIndex": 0,
+    "explanation": "季節ごとに利用できる草や水が変化するため、放牧地を変えることは家畜の生活を支える手段になります。",
+    "translations": {
+      "en": {
+        "prompt": "In pastoral livestock keeping like that shown in the Orkhon Valley, why may grazing areas change with the seasons?",
+        "choices": [
+          "The availability of grass and water changes seasonally",
+          "Moving eliminates the need to feed livestock",
+          "Using the same pasture always restores vegetation",
+          "Livestock stop drinking water entirely in winter"
+        ],
+        "explanation": "Seasonal movement can help livestock access available pasture and water."
+      }
+    },
+    "observationJa": "モンゴルの景観（Goats in Orkhon Valley 02）",
+    "observationEn": "Goats in Orkhon Valley 02",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley_02.jpg",
+    "photoReview": {
+      "location": "Goats in Orkhon Valley 02",
+      "author": "Bernard Gagnon",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b03-my-016",
+    "country": "my",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Street_Melaka_2.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/my-2.jpg",
+      "sha256": "ebd6b93cdea1b43d8fab5cb36a788836473b045708e40d38d3ff71a3bf1cedbd"
+    },
+    "prompt": "マラッカの通りの写真では、建物の入口や店が道路沿いに並んでいます。歴史的な商店街の暮らしを調査するとき、写真に加えて最も役立つ資料は？",
+    "choices": [
+      "遠く離れた山の標高データ",
+      "現代の世界の平均気温だけ",
+      "写真を撮った端末の仕様",
+      "住民や店主への聞き取りと過去の商店街の記録"
+    ],
+    "correctIndex": 3,
+    "explanation": "住民や店主の話と過去の記録を合わせると、商店の使われ方や暮らしの変化を知ることができます。",
+    "translations": {
+      "en": {
+        "prompt": "The Melaka photo shows shops and entrances along a street. Which additional evidence would best help study everyday life in the historic shopping district?",
+        "choices": [
+          "Elevation data from a distant mountain",
+          "Only the modern global average temperature",
+          "Specifications of the camera device",
+          "Interviews with residents and shopkeepers and historical records"
+        ],
+        "explanation": "Local interviews and records help reveal changes in shops and daily life."
+      }
+    },
+    "observationJa": "マレーシアの景観（Old Street Melaka 2）",
+    "observationEn": "Old Street Melaka 2",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Street_Melaka_2.jpg",
+    "photoReview": {
+      "location": "Old Street Melaka 2",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b03-sg-017",
+    "country": "sg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Branches_of_a_Ficus_kurzii_reflecting_in_the_water_at_Singapore_Botanic_Gardens.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sg-2.jpg",
+      "sha256": "c14920970eebe7e1af98c74a6d75e81bed405fb70764c18ff31ebec484b234ca"
+    },
+    "prompt": "シンガポールの植物園の写真では、水面に枝や根の像が見えます。同じ場所で風が強くなり、水面が波立つと、反射像にはどのような変化が起こると予想される？",
+    "choices": [
+      "光の進む速さが水面で無限大になる",
+      "枝の実際の位置が水面下に移動する",
+      "反射面の向きが変化し、像がゆがんで見えやすくなる",
+      "水面の反射が必ずすべて消える"
+    ],
+    "correctIndex": 2,
+    "explanation": "水面が波立つと反射する面の角度が場所ごとに変化し、反射像がゆがんだり分断されたりします。",
+    "translations": {
+      "en": {
+        "prompt": "Branches and roots are reflected in the water at Singapore Botanic Gardens. What would likely happen to the reflected image if wind made the water surface wavy?",
+        "choices": [
+          "The speed of light would become infinite at the surface",
+          "The actual branches would move below the water",
+          "It would appear distorted as the angles of the reflecting surface change",
+          "All reflection would necessarily disappear"
+        ],
+        "explanation": "Waves change the local angles of the reflecting surface, distorting the image."
+      }
+    },
+    "observationJa": "シンガポールの景観（Branches of a Ficus kurzii reflecting in the water at Singapore Botanic Gardens）",
+    "observationEn": "Branches of a Ficus kurzii reflecting in the water at Singapore Botanic Gardens",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Branches_of_a_Ficus_kurzii_reflecting_in_the_water_at_Singapore_Botanic_Gardens.jpg",
+    "photoReview": {
+      "location": "Branches of a Ficus kurzii reflecting in the water at Singapore Botanic Gardens",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b03-cg-018",
+    "country": "cg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loxodonta_cyclotis,_Odzala-Kokoua_National_Park,_Republic_of_the_Congo_53146541.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cg-2.jpg",
+      "sha256": "400057ee27cab161b6086f58400c44990ab7fc46ee231bf1b2206c3b06703f91"
+    },
+    "prompt": "コンゴ共和国のオザラ・コクア国立公園で撮影されたゾウの写真を用いて個体数の変化を研究する。異なる年の写真に写る頭数だけで結論を出さず、何をそろえて観察するのがよい？",
+    "choices": [
+      "写真の色の濃さだけ",
+      "観察地点・観察時間・季節・調査範囲",
+      "写真のファイル名と保存順だけ",
+      "撮影者の国籍だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "調査条件を統一すると、観察できた頭数の違いが個体数の変化か観察条件の違いかを検討しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "To study changes in elephant numbers at Odzala-Kokoua National Park, what should be standardized rather than relying only on the number seen in photos from different years?",
+        "choices": [
+          "Only photo color intensity",
+          "Observation sites, duration, season and survey area",
+          "Only file names and storage order",
+          "Only photographers' nationalities"
+        ],
+        "explanation": "Comparable survey conditions help distinguish population changes from differences in detectability."
+      }
+    },
+    "observationJa": "コンゴ共和国の景観（Loxodonta cyclotis, Odzala-Kokoua National Park, Republic of the Congo 53146541）",
+    "observationEn": "Loxodonta cyclotis, Odzala-Kokoua National Park, Republic of the Congo 53146541",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Loxodonta_cyclotis,_Odzala-Kokoua_National_Park,_Republic_of_the_Congo_53146541.jpg",
+    "photoReview": {
+      "location": "Loxodonta cyclotis, Odzala-Kokoua National Park, Republic of the Congo 53146541",
+      "author": "(c) John P Friel, some rights reserved (CC BY)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]
