@@ -138,25 +138,25 @@
       "deliveryUrl": "/geography/photos197/de-1.jpg",
       "sha256": "c87885270d8cd349896fda6d4db5fad81722a61b30a3f1f30a5b799c65ba6264"
     },
-    "prompt": "写真のケルン大聖堂がある都市と1963年に姉妹都市になり、サッカー交流も行っている日本の都市は？",
+    "prompt": "ケルン大聖堂があるドイツのケルン市と京都市の交流で、京都FAの指導者が現地を訪れました。京都市が紹介する交流の競技は？",
     "choices": [
-      "福岡市",
-      "仙台市",
-      "京都市",
-      "札幌市"
+      "サッカー",
+      "バスケットボール",
+      "バレーボール",
+      "野球"
     ],
-    "correctIndex": 2,
-    "explanation": "京都市とケルン市は1963年に姉妹都市提携し、文化やスポーツの交流を続けています。",
+    "correctIndex": 0,
+    "explanation": "京都市は姉妹都市ケルンとのサッカーを通じた交流を紹介しています。",
     "translations": {
       "en": {
-        "prompt": "Which Japanese city became a sister city of Cologne in 1963 and has also engaged in football exchanges with it?",
+        "prompt": "Kyoto FA coaches visited Cologne, the city of the cathedral shown here. Which sport is the focus of the exchange described by Kyoto City?",
         "choices": [
-          "Fukuoka",
-          "Sendai",
-          "Kyoto",
-          "Sapporo"
+          "Football (soccer)",
+          "Basketball",
+          "Volleyball",
+          "Baseball"
         ],
-        "explanation": "Kyoto and Cologne established their sister-city relationship in 1963."
+        "explanation": "Kyoto City describes football exchanges with its sister city Cologne."
       }
     },
     "observationJa": "ケルン大聖堂",
