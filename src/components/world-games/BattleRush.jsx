@@ -1,5 +1,6 @@
 import PhotoCredit from './PhotoCredit.jsx';
-import {useEffect,useMemo,useRef,useState} from 'react';
+import {useEffect,useLayoutEffect,useRef,useState} from 'react';
+import JourneyMascot,{mascotFor} from './JourneyMascot.jsx';
 import {makeBattle,battleAction,battleView,CHEST_LABELS} from '../../../lib/battle-rush-core.js';
 import {photoPriorityDeck} from '../../utils/worldGameEngine.js';
 import {quizPhotoForPhase} from '../../utils/worldOriginalQuizPhotos.js';
@@ -7,6 +8,7 @@ import {rubySegments} from '../../utils/schoolQuestionBank.js';
 import {playUiSound} from '../../utils/uiSound.js';
 import './battleRush.css';
 import './battlePremium.css';
+import './battleRoleDashboard.css';
 const clock=()=>Date.now();
 const configuredEndpoint=(import.meta.env.VITE_BATTLE_RUSH_API_URL||'').replace(/\/$/,'');
 const endpoint=/^https:\/\/[a-z0-9.-]+(?::\d+)?$/i.test(configuredEndpoint)?configuredEndpoint:'';
@@ -25,23 +27,54 @@ function deckFor(pool){
   return {id:q.id,country:q.country,prompt:q.prompt,choices:q.choices,correctIndex:q.correctIndex,explanation:q.explanation,language:q.language,gradeBand:q.gradeBand,readings:q.readings,photo,dataVisual:q.dataVisual};
  }).filter(q=>q.prompt.length<=2000&&q.choices.every(x=>x.length<=500));
 }
-function Timer({deadline,now}){const remaining=Math.max(0,Math.ceil((deadline-now)/1000));return <div className={'br-clock '+(remaining<=30?'br-urgent':'')}><small>TIME LEFT</small><strong>{Math.floor(remaining/60)}:{String(remaining%60).padStart(2,'0')}</strong></div>;}
-function Ranks({players,own}){const best=Math.max(1,...players.map(p=>p.score));return <div className="br-ranks">{players.map((p,i)=><div className={'br-rank br-rank-card '+(i===0?'br-first ':'')+(own===p.slot?'br-own':'')} key={p.slot}><b className="br-rank-medal">{i===0?'🏆':String(i+1).padStart(2,'0')}</b><div className="br-rank-info"><strong>{p.name}{own===p.slot&&<span className="br-you">YOU</span>}</strong><small>{p.correct}/{p.attempts} 正解</small></div><em>{p.score.toLocaleString()} <small>pts</small></em><div className="br-rank-track" aria-hidden="true"><i style={{width:Math.max(0,Math.min(100,p.score/best*100))+'%'}}/></div></div>)}</div>;}
+function Timer({deadline,now,pausedAt}){const remaining=Math.max(0,Math.ceil((deadline-(pausedAt??now))/1000));return <div className={'br-clock '+(remaining<=30?'br-urgent':'')+(pausedAt!=null?' br-clock-paused':'')}><small>⌛ {pausedAt!=null?'一時停止中':'大会の残り時間'}</small><strong>{String(Math.floor(remaining/60)).padStart(2,'0')}:{String(remaining%60).padStart(2,'0')}</strong></div>;}
+function BattleAvatar({slot}){return <span className="br-avatar"><JourneyMascot id={mascotFor(null,slot).id}/></span>;}
+function Ranks({players,own,large=false}){
+ const best=Math.max(1,...players.map(p=>p.score)),nodes=useRef(new Map()),previous=useRef(new Map()),oldRanks=useRef(new Map());
+ const order=players.map(p=>p.slot).join(',');
+ useLayoutEffect(()=>{
+  const next=new Map(),ranks=new Map(),reduce=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  players.forEach((p,i)=>{const node=nodes.current.get(p.slot);if(!node)return;const y=node.offsetTop;next.set(p.slot,y);ranks.set(p.slot,i);const old=previous.current.get(p.slot);if(old!=null&&old!==y&&!reduce){node.getAnimations?.().forEach(a=>a.cancel());node.animate?.([{transform:'translateY('+(old-y)+'px)',zIndex:3},{transform:'translateY(0)',zIndex:1}],{duration:420,easing:'cubic-bezier(.2,.8,.2,1)'});}});
+  previous.current=next;oldRanks.current=ranks;
+ },[order,large]);
+ return <div className={'br-ranks '+(large?'br-tournament-ranks':'')} style={large?{'--row-count':Math.min(8,players.length)}:undefined}>
+ {players.map((p,i)=><div ref={node=>{if(node)nodes.current.set(p.slot,node);else nodes.current.delete(p.slot);}} className={'br-rank br-rank-card br-place-'+(i+1)+' '+(i===0?'br-first ':'')+(own===p.slot?'br-own':'')} key={p.slot}>
+ <b className="br-rank-medal">{i+1}</b><div className="br-rank-info"><BattleAvatar slot={p.slot}/><div><strong>{p.name}{own===p.slot&&<span className="br-you">YOU</span>}</strong>{!large&&<small>{p.correct}/{p.attempts} 正解</small>}</div></div><em>{p.score.toLocaleString()} <small>pt</small></em><div className="br-rank-track" aria-hidden="true"><i style={{width:Math.max(0,Math.min(100,p.score/best*100))+'%'}}/></div>{large&&<span className="br-rank-accuracy">{p.correct} / {p.attempts}</span>}</div>)}</div>;
+}
+function TournamentTitle({role,players}){return <div className="br-tournament-heading"><span className="br-role-plaque">{role==='host'?'▣ ホスト画面（大会運営）':role==='single'?'🎮 1台で対戦':'🎮 プレイヤー画面'}</span><div><div className="br-trophy-title"><span>❦</span> 🏆 WORLD QUIZ BATTLE <span>❦</span></div><small>GLOBAL QUIZ TOURNAMENT</small></div><span className="br-participant-plaque">👥 {players} チーム</span></div>;}
+function HostDashboard({view,now,busy,act,network}){
+ const [notice,setNotice]=useState(null);
+ const event=view.event,sequence=event?.sequence??(event?event.name+'|'+event.label+'|'+event.target:null);
+ useEffect(()=>{if(sequence==null||!event?.label)return;setNotice(event);const t=setTimeout(()=>setNotice(null),8500);return()=>clearTimeout(t);},[sequence]);
+ const attempts=view.players.reduce((n,p)=>n+p.attempts,0),correct=view.players.reduce((n,p)=>n+p.correct,0),remaining=Math.max(0,Math.ceil((view.deadline-(view.pausedAt??now))/1000));
+ return <div className="br-host-dashboard"><TournamentTitle role="host" players={view.players.length}/>
+  <div className="br-host-dashboard-grid"><section className="br-panel br-host-rank-panel"><header className="br-host-rank-head"><h2>🏆 ライブランキング</h2><span className="br-live-tag"><i/> {network?'自動更新':'再接続中'}</span></header>
+  <div className="br-host-rank-labels" aria-hidden="true"><span>順位</span><span>チーム</span><span>獲得ポイント</span><span>正解数 / 回答数</span></div><Ranks players={view.players} large/>
+  {view.players.length>8&&<p className="br-rank-scroll-note">全{view.players.length}チーム · スクロールして全順位を表示</p>}</section>
+  <aside className="br-host-sidebar"><Timer deadline={view.deadline} now={now} pausedAt={view.pausedAt}/>
+  <section className="br-panel br-host-stats"><h2>⚑ 大会の状況</h2><div className="br-host-stat-grid"><div><small>参加チーム</small><b>{view.players.length}</b><span>チーム</span></div><div><small>総回答数</small><b>{attempts}</b><span>回</span></div><div><small>総正解数</small><b>{correct}</b><span>回</span></div></div></section>
+  <section className="br-panel br-host-command"><h2>⚙ 大会コントロール</h2><div className="br-host-command-grid"><button disabled={busy||!view.canPause} className="br-pause" onClick={()=>act(view.paused?'resume':'pause')}><b>{view.paused?'▶':'Ⅱ'}</b>{view.paused?'再開':'一時停止'}</button><button disabled={busy} onClick={()=>act('extend',{seconds:30})}><b>+30</b>30秒延長</button><button disabled={busy} onClick={()=>act('extend',{seconds:60})}><b>+60</b>1分延長</button><button disabled={busy} className="br-stop" onClick={()=>{if(window.confirm('全チームの対戦を終了しますか？'))act('finish');}}><b>■</b>大会終了</button></div>{!view.canPause&&<small>通信サーバーの更新後に一時停止が利用できます。</small>}<p>各チームは自分のペースで連続回答します。</p></section>
+  </aside></div>
+  <div className={'br-tournament-message '+(notice?'br-event-highlight':'')} role="status"><b>📣 大会メッセージ</b><span>{view.paused?'大会は一時停止中です。':notice?'🎁 '+notice.name+'：'+notice.label+(notice.target?' ↔ '+notice.target:''):remaining<=30?'残り30秒以内！ 最後までがんばろう！':'各チームが自分のペースで挑戦中！'}</span></div>
+ </div>;
+}
+
 function Question({view,act,busy,countryName,renderVisual}){
  const q=view.question,own=view.own;
  const [started,setStarted]=useState(!view.local),[media,setMedia]=useState(q.photo?.url?'loading':'ready'),[sent,setSent]=useState(false);
+ useEffect(()=>{if(view.paused&&!own.ready)setSent(false);},[view.paused,own.ready]);
  useEffect(()=>{if(!started||media!=='loading')return;const t=setTimeout(()=>setMedia(m=>m==='loading'?'error':m),6500);return()=>clearTimeout(t);},[started,media]);
- useEffect(()=>{if(!started||busy||sent||own.ready)return;if(media==='ready'||media==='error'){setSent(true);act(media==='error'?'skip':'ready');}},[started,media,busy,sent,own.ready,act]);
+ useEffect(()=>{if(!started||busy||sent||own.ready||view.paused)return;if(media==='ready'||media==='error'){setSent(true);act(media==='error'?'skip':'ready');}},[started,media,busy,sent,own.ready,act,view.paused]);
  const read=text=>q.language!=='en'&&q.gradeBand==='elementary'&&q.readings?rubySegments(text,q.readings).map((p,i)=>p.reading?<ruby key={i}>{p.text}<rt>{p.reading}</rt></ruby>:p.text):text;
  const src=q.photo?.url?.startsWith('/')?import.meta.env.BASE_URL+q.photo.url.replace(/^\/+/,''):q.photo?.url;
- if(!started)return <section className="br-question br-handoff"><h2>{own.name} の番！</h2><p>端末を次のチームに渡してください。</p><button className="br-primary" onClick={()=>setStarted(true)}>回答を始める →</button></section>;
+ if(!started)return <section className="br-question br-handoff"><h2>{own.name} の番！</h2><p>端末を次のチームに渡してください。</p><button className="br-primary" disabled={view.paused} onClick={()=>setStarted(true)}>回答を始める →</button></section>;
  return <section className={'br-question'+(q.photo?.url&&!q.dataVisual?' br-has-photo':'')} lang={q.language==='en'?'en':'ja'}>
   <header className="br-country"><img src={'https://flagcdn.com/w160/'+q.country+'.png'} alt="" onError={e=>{e.currentTarget.style.display='none';}}/><div><small>WORLD CHALLENGE · QUESTION {String(own.cursor+1).padStart(2,'0')}</small><h2>{countryName(q.country,q.language)}</h2></div><div className="br-question-score"><small>YOUR SCORE</small><strong>⚡ {own.score.toLocaleString()} <span>pts</span></strong></div></header>
   <h2 className="br-prompt">{read(q.prompt)}</h2>
   {q.dataVisual&&renderVisual(q.dataVisual,q.language==='en')}
   {q.photo?.url&&<figure className="br-photo"><img src={src} alt={q.language==='en'?'Question photo':'問題の写真'} referrerPolicy="no-referrer" onLoad={e=>{if(e.currentTarget.naturalWidth)setMedia(m=>m==='error'?m:'ready');}} onError={()=>setMedia('error')}/><figcaption><PhotoCredit photo={q.photo} english={q.language==='en'}/></figcaption></figure>}
   {media==='loading'&&<p role="status">写真を読み込み中…</p>}{media==='error'&&<p role="status">写真が表示できないため次の問題へ移動します。</p>}
-  <div className="br-options" aria-label="回答を選択">{q.choices.map((v,i)=><button key={i} disabled={busy||!own.ready||media!=='ready'} onClick={()=>act('answer',{index:i})}><b>{'ABCD'[i]}</b><span>{read(v)}</span><i>›</i></button>)}</div>
+  <div className="br-options" aria-label="回答を選択">{q.choices.map((v,i)=><button key={i} disabled={busy||view.paused||!own.ready||media!=='ready'} onClick={()=>act('answer',{index:i})}><b>{'ABCD'[i]}</b><span>{read(v)}</span><i>›</i></button>)}</div>
   {!own.ready&&sent&&!busy&&<button className="br-subtle" onClick={()=>setSent(false)}>準備・通信を再試行</button>}
  </section>;
 }
@@ -105,6 +138,7 @@ export default function BattleRush({pool,bankLoading,grade,setGrade,language,set
  const last=view?.local?view.event?.feedback:view?.own?.last;
  useEffect(()=>{const k=view?.local?String(view.event?.sequence||''):view?.own?view.own.slot+':'+view.own.cursor+':'+last?.kind+':'+last?.effect:'';if(last&&k!==lastSound.current){lastSound.current=k;playUiSound(last.kind==='answer'?(last.correct?'correct':'wrong'):last.kind==='chest'?'coin':'tap');}},[last,view?.own?.cursor,view?.own?.slot]);
  const end=!!view&&view.phase==='finished',host=view?.role==='host'||view?.local;
+ const isRemoteHost=view?.role==='host',gameNow=now+(local?0:offset);
  const showRules=<div className="br-rule-strip"><span>⚡ 正解 50〜100 pts</span><span>💡 不正解 +10 pts</span><span>🎁 3正解で宝箱</span></div>;
  return <main className={'br-arena'+(view?.phase==='playing'?' br-in-play':'')}><div className="br-bg" aria-hidden="true"/><div className="br-sparks" aria-hidden="true">{Array.from({length:12},(_,i)=><i key={i} style={{'--i':i}}/>)}</div><div className="br-wrap">
   <header className="br-top"><button onClick={back}>← ホーム</button><b>🏆 WORLD QUIZ BATTLE</b><button onClick={()=>document.fullscreenElement?document.exitFullscreen?.():document.documentElement.requestFullscreen?.()}>⛶</button></header>
@@ -125,15 +159,17 @@ export default function BattleRush({pool,bankLoading,grade,setGrade,language,set
    {screen!=='mode'&&<button className="br-subtle" onClick={()=>{setScreen(screen==='roles'?'mode':screen==='join'||role==='host'?'roles':'mode');setError('');}}>← 戻る</button>}
   </section>}
   {view?.phase==='lobby'&&<section className="br-panel"><h1>{view.local?'READY TO BATTLE':'BATTLE ROOM'}</h1>{session&&<div className="br-room-code">{session.code}</div>}<p>{view.local?'準備できたらスタート！':host?'参加者は6桁コードで入室してください。':'ホストの開始を待っています。'}</p><h2>{view.players.length} チーム</h2><div className="br-ranks">{view.players.map(p=><div className="br-rank" key={p.slot}><strong>{p.name}</strong>{host&&!view.local&&<button disabled={busy} onClick={()=>act('remove',{slot:p.slot})}>解除</button>}</div>)}</div>{host&&<button className="br-primary" disabled={busy||view.players.length<2} onClick={()=>act('start')}>🚀 バトル開始！</button>}{showRules}</section>}
-  {view?.phase==='playing'&&<><div className="br-hud"><div className="br-hud-team"><small>{session?'ROOM '+session.code:'SINGLE DEVICE'}</small><h2>{view.role==='host'?'HOST CONTROL':view.own?.name}</h2></div><Timer deadline={view.deadline} now={now+(local?0:offset)}/>{!host&&view.own&&<div className="br-hud-progress"><small>宝箱まで</small><div className="br-treasure-progress">{[1,2,3].map(n=><span key={n} className={view.own.chest||view.own.correct%3>=n?'lit':''}>✦</span>)}<b>🎁</b></div></div>}{host&&<div className="br-controls"><button disabled={busy} onClick={()=>act('extend',{seconds:30})}>+30秒</button><button disabled={busy} onClick={()=>act('extend',{seconds:60})}>+1分</button><button disabled={busy} onClick={()=>{if(window.confirm('対戦を終了しますか？'))act('finish');}}>終了</button></div>}</div>
-   <div className={'br-play-grid '+(view.role==='host'?'br-host':'')}>
-    <div>
-     {view.role==='host'?<section className="br-panel br-host-panel"><h1>⚔️ LIVE BATTLE</h1><p>チームはそれぞれの端末で連続回答中！</p><div className="br-live-stats"><b>{view.players.length}<small>チーム</small></b><b>{view.players.reduce((n,p)=>n+p.attempts,0)}<small>回答数</small></b><b>{view.players.reduce((n,p)=>n+p.correct,0)}<small>正解数</small></b></div>{view.event&&<p className="br-event">🎁 {view.event.name} · {view.event.label}{view.event.target?' ↔ '+view.event.target:''}</p>}</section>:<>
+  {view?.phase==='playing'&&isRemoteHost&&<HostDashboard view={view} now={gameNow} busy={busy} act={act} network={network}/>}
+  {view?.phase==='playing'&&!isRemoteHost&&<div className="br-player-dashboard"><TournamentTitle role={view.local?'single':'player'} players={view.players.length}/>
+   <div className="br-player-hud"><div className="br-player-identity"><BattleAvatar slot={view.own?.slot??0}/><div><small>{view.local?'SINGLE DEVICE':'PLAYER · '+(session?.code||'')}</small><h2>{view.own?.name}</h2></div></div><Timer deadline={view.deadline} now={gameNow} pausedAt={view.pausedAt}/><div className="br-player-score"><small>チームの得点</small><strong>⚡ {(view.own?.score??0).toLocaleString()} <span>pt</span></strong></div></div>
+   {view.local&&<div className="br-controls br-single-controls"><button disabled={busy} onClick={()=>act(view.paused?'resume':'pause')}>{view.paused?'▶ 再開':'Ⅱ 一時停止'}</button><button disabled={busy} onClick={()=>act('extend',{seconds:30})}>+30秒</button><button disabled={busy} onClick={()=>act('extend',{seconds:60})}>+1分</button><button disabled={busy} onClick={()=>{if(window.confirm('対戦を終了しますか？'))act('finish');}}>終了</button></div>}
+   <div className="br-play-grid br-player-grid"><div>
       {last&&<div className={'br-feedback '+(last.kind==='answer'?(last.correct?'br-correct':'br-incorrect'):'br-bonus')} role="status">{last.kind==='answer'?<>{last.correct?'✓ 正解！':'💡 正解：'+last.answer} · +{last.points} pts {!last.correct&&<small>{last.explanation}</small>}</>:last.kind==='chest'?<>🎁 {CHEST_LABELS[last.effect]} {last.target?' ↔ '+last.target:''}</>:'写真の読み込み失敗 · スキップ'}</div>}
-      {view.own?.chest?<section className="br-panel br-chest"><h2>🎁 TREASURE CHANCE!</h2><p>3回正解！好きな宝箱を1つ選ぼう。</p><div>{[0,1,2].map(i=><button key={i} disabled={busy} onClick={()=>act('chest',{index:i})}><span>🎁</span><b>{i+1}</b></button>)}</div><small>ポイント増減・2倍・半分・ランダム交換のチャンス</small></section>:view.question?<Question key={view.own.slot+':'+view.own.cursor+':'+view.question.id} view={view} act={act} busy={busy} countryName={countryName} renderVisual={renderVisual}/>:<section className="br-panel"><h2>全問題に挑戦しました！</h2><p>ランキングを確認しましょう。</p></section>}
-     </>}
-    </div><aside className="br-panel br-leader"><header className="br-leader-head"><div><small>COMPETITION BOARD</small><h2>🏆 LIVE RANKING</h2></div><span className="br-live-tag"><i/> LIVE</span></header><div className="br-leader-count">{view.players.length} チーム参加中</div><Ranks players={view.players} own={view.own?.slot}/></aside>
-   </div></>}
+      {view.own?.chest?<section className="br-panel br-chest"><h2>🎁 TREASURE CHANCE!</h2><p>3回正解！好きな宝箱を1つ選ぼう。</p><div>{[0,1,2].map(i=><button key={i} disabled={busy||view.paused} onClick={()=>act('chest',{index:i})}><span>🎁</span><b>{i+1}</b></button>)}</div><small>ポイント増減・2倍・半分・ランダム交換のチャンス</small></section>:view.question?<Question key={view.own.slot+':'+view.own.cursor+':'+view.question.id} view={view} act={act} busy={busy} countryName={countryName} renderVisual={renderVisual}/>:<section className="br-panel"><h2>全問題に挑戦しました！</h2><p>ランキングを確認しましょう。</p></section>}
+
+   </div><aside className="br-panel br-leader br-player-leader"><header className="br-leader-head"><div><small>COMPETITION BOARD</small><h2>🏆 ライブランキング</h2></div><span className="br-live-tag"><i/> LIVE</span></header><div className="br-leader-count">{view.players.length} チーム参加中</div><Ranks players={view.players} own={view.own?.slot}/><div className="br-rank-globe" aria-hidden="true"/></aside></div>
+   <div className="br-tournament-message br-player-message" role="status"><b>{view.paused?'Ⅱ 一時停止中':'🎮 '+(view.own?.exhausted?'全問題に挑戦しました！':'あなたのチームが回答中です')}</b>{!view.paused&&<span>宝箱まで {view.own?.chest?'GET!':3-(view.own?.correct??0)%3} 正解</span>}</div>
+  </div>}
   {end&&<section className="br-panel br-results"><small>FINAL RESULTS</small><h1>🏆 BATTLE COMPLETE!</h1><h2>{view.players[0]?.name} · {view.players[0]?.score.toLocaleString()} pts</h2><Ranks players={view.players} own={view.own?.slot}/><button className="br-primary" onClick={back}>ホームへ戻る</button></section>}
  </div></main>;
 }

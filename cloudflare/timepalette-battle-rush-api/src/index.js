@@ -27,7 +27,7 @@ export class RushRoom extends DurableObject{
  notify(s,a){
   // Ordinary answers update the host immediately; other teams refresh their
   // leaderboard periodically. Global controls and chests wake all clients.
-  const everyone=['start','extend','finish','close','chest','join','remove'].includes(a.type);
+  const everyone=['start','extend','pause','resume','finish','close','chest','join','remove'].includes(a.type);
   for(const ws of this.ctx.getWebSockets()){
    try{const actor=ws.deserializeAttachment()?.token;if(!actor||s.expires<=Date.now()||!battleView(s,actor)){ws.close(1008,'room unavailable');continue;}
     if(everyone||actor===s.hostToken)ws.send('changed');
