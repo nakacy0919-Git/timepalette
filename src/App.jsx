@@ -47,6 +47,7 @@ import {
   playUiSound,
 } from './utils/uiSound';
 
+const WorldExplorer3D = lazy(() => import('./components/world-learning/WorldExplorer3D.jsx'));
 const WorldGameHub = lazy(() => import('./components/world-games/WorldGameHub.jsx'));
 
 const Placeholder = ({
@@ -219,6 +220,9 @@ export default function App() {
             />
           );
 
+        case 'worldExplorer3D':
+          return <Suspense fallback={<div role="status" className="p-8 text-center">World Explorer 3Dを読み込み中…</div>}><WorldExplorer3D onBackHome={goHome}/></Suspense>;
+
         case 'worldGames':
           return <Suspense fallback={<div role="status" className="p-8 text-center">World Gamesを読み込み中…</div>}><WorldGameHub key={initialGameMode||'default'} initialMode={initialGameMode} onBackHome={goHome}/></Suspense>;
 
@@ -285,7 +289,7 @@ export default function App() {
     };
 
   const isFullWidth =
-    activeTab === 'home' || activeTab === 'worldGames' ||
+    activeTab === 'home' || activeTab === 'worldGames' || activeTab === 'worldExplorer3D' ||
     activeTab ===
       'explore';
 
