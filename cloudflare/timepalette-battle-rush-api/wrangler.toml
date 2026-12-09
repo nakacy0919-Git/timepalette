@@ -1,0 +1,37 @@
+name = "timepalette-battle-rush-api"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+workers_dev = true
+
+[vars]
+RUSH_ENABLED = "true"
+RUSH_ALLOWED_ORIGINS = "https://timepalette.vercel.app,https://timepalette.pic-speak-story.com"
+
+[[durable_objects.bindings]]
+name = "RUSH_ROOMS"
+class_name = "RushRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["RushRoom"]
+
+[[ratelimits]]
+name = "CREATE_LIMIT"
+namespace_id = "862701"
+  [ratelimits.simple]
+  limit = 8
+  period = 60
+
+[[ratelimits]]
+name = "ENTRY_LIMIT"
+namespace_id = "862702"
+  [ratelimits.simple]
+  limit = 180
+  period = 60
+
+[[ratelimits]]
+name = "ACTION_LIMIT"
+namespace_id = "862703"
+  [ratelimits.simple]
+  limit = 180
+  period = 60
