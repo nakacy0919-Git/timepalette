@@ -18988,30 +18988,30 @@
       "deliveryUrl": "/geography/photos197/zw-1.jpg",
       "sha256": "71115a473aedcc9ce0f693b6e0a5204e2c6ffc500a3938f32c549451bc49e7cf"
     },
-    "prompt": "写真の大ジンバブエの都市遺跡は主に何世紀に建設された？",
+    "prompt": "写真の大ジンバブエは11〜15世紀に栄えたどの人々の文明を伝える？",
     "choices": [
-      "1〜3世紀",
-      "5〜7世紀",
-      "18〜20世紀",
-      "11〜14世紀"
+      "マヤの人々",
+      "ローマ人",
+      "ヴァイキング",
+      "ショナの人々"
     ],
     "correctIndex": 3,
-    "explanation": "11〜14世紀です。",
+    "explanation": "大ジンバブエはショナの人々の文明を伝える石造遺跡です。",
     "translations": {
       "en": {
-        "prompt": "During which period was Great Zimbabwe mainly built?",
+        "prompt": "Which people's civilization is represented by Great Zimbabwe, which flourished between the 11th and 15th centuries?",
         "choices": [
-          "1st–3rd centuries",
-          "5th–7th centuries",
-          "18th–20th centuries",
-          "11th–14th centuries"
+          "Maya",
+          "Romans",
+          "Vikings",
+          "Shona"
         ],
-        "explanation": "Answer: 11th–14th centuries."
+        "explanation": "Great Zimbabwe preserves stone ruins of the Shona civilization."
       }
     },
     "observationJa": "大ジンバブエ遺跡",
     "observationEn": "Great Zimbabwe National Monument",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Zimbabwe_8.jpg"
+    "contentSourceUrl": "https://whc.unesco.org/en/list/364/"
   },
   {
     "id": "tp-original-image-v8-jp-009",
@@ -21999,39 +21999,39 @@
     "contentSourceUrl": "https://www.ot-montsaintmichel.com/en/discover/visit-the-mont-saint-michel/visit-the-mont-saint-michel/history/"
   },
   {
-    "id": "tp-original-image-v8-jp-092",
-    "country": "jp",
+    "id": "tp-original-image-v8-vn-092",
+    "country": "vn",
     "gradeBand": "high",
     "domain": "japanConnection",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190318_Itsukushima_Shrine.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoi_An_Ancient_town_(98823).jpg",
     "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/jp-2.jpg",
-      "sha256": "54e82d4185ca7681ddd936c3cd845780c2d41ba1b66903cfe9149a6e42149846"
+      "deliveryUrl": "/geography/photos197/vn-2.jpg",
+      "sha256": "a7a964686e3776f70482d95c2a5ffba3fb8edcde69f205cb71dd68023ac25548"
     },
-    "prompt": "写真の宮島と2009年に友好提携したフランスの名所は？",
+    "prompt": "写真のホイアンに17世紀ごろ日本の商人が渡航した貿易船は？",
     "choices": [
-      "エッフェル塔",
-      "ヴェルサイユ宮殿",
-      "シャンボール城",
-      "モン・サン・ミシェル"
+      "遣唐使船",
+      "黒船",
+      "南極観測船",
+      "朱印船"
     ],
     "correctIndex": 3,
-    "explanation": "モン・サン・ミシェルです。",
+    "explanation": "江戸幕府が海外貿易を許可した朱印船で、日本の商人がホイアンを訪れました。",
     "translations": {
       "en": {
-        "prompt": "Which French site formed a friendship partnership with Miyajima in 2009?",
+        "prompt": "What kind of trading ships carried Japanese merchants to Hoi An in the 17th century?",
         "choices": [
-          "Eiffel Tower",
-          "Versailles Palace",
-          "Château de Chambord",
-          "Mont-Saint-Michel"
+          "Tang envoy ships",
+          "Black Ships",
+          "Antarctic research vessels",
+          "Red-seal ships"
         ],
-        "explanation": "Answer: Mont-Saint-Michel."
+        "explanation": "Japanese merchants travelled to Hoi An on ships authorized by the shogunate for overseas trade."
       }
     },
-    "observationJa": "厳島神社",
-    "observationEn": "Itsukushima Shinto Shrine",
-    "contentSourceUrl": "https://visit-miyajima-japan.com/en/savoir-et-connaissances/town-twinning-with-mont-st-michel.html"
+    "observationJa": "ホイアン古都",
+    "observationEn": "Hoi An Ancient Town",
+    "contentSourceUrl": "https://whc.unesco.org/en/documents/6915"
   },
   {
     "id": "tp-original-image-v8-pa-093",
@@ -22043,25 +22043,25 @@
       "deliveryUrl": "/geography/photos197/pa-1.jpg",
       "sha256": "9d3b04a6eef2dbaccd3908f8ec9dbd29ed3c29ce62fc653b2aa91eb2fec37df0"
     },
-    "prompt": "日本も利用する写真のパナマ運河を通る船は、何を短縮できる？",
+    "prompt": "写真のパナマ運河の開通前の建設に協力したアジアの国の技術者は？",
     "choices": [
-      "大西洋と太平洋の間の航海距離",
-      "船の全長",
-      "積み荷の重量",
-      "港の水深"
+      "日本",
+      "ネパール",
+      "ブータン",
+      "モンゴル"
     ],
     "correctIndex": 0,
-    "explanation": "大西洋と太平洋の間の航海距離です。",
+    "explanation": "日本人技術者が運河の開通前の建設に協力しました。",
     "translations": {
       "en": {
-        "prompt": "What can Japanese vessels reduce by using the Panama Canal?",
+        "prompt": "An engineer from which Asian country assisted in building the Panama Canal before it opened?",
         "choices": [
-          "Voyage distance between the Atlantic and Pacific",
-          "Ship length",
-          "Cargo weight",
-          "Harbour depth"
+          "Japan",
+          "Nepal",
+          "Bhutan",
+          "Mongolia"
         ],
-        "explanation": "Answer: Voyage distance between the Atlantic and Pacific."
+        "explanation": "A Japanese engineer assisted in constructing the canal before its opening."
       }
     },
     "observationJa": "パナマ運河",
@@ -22176,39 +22176,39 @@
     "objectivePhotoReasoning": true
   },
   {
-    "id": "tp-original-image-v8-ph-097",
-    "country": "ph",
+    "id": "tp-original-image-v8-eg-097",
+    "country": "eg",
     "gradeBand": "high",
     "domain": "thinkConnect",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banaue_Rice_Terraces,_Philippines.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_Temple_Egypt.jpg",
     "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/ph-1.jpg",
-      "sha256": "b8d24cf6203211d486a7288a44ce26b6077c53cf1e3e57453e6499d50d749de8"
+      "deliveryUrl": "/geography/photos197/eg-2.jpg",
+      "sha256": "1f82eca9f71a8a55cbe74410d832532e267bab10b686dee7a3739573092f137a"
     },
-    "prompt": "棚田の平らな段は、急な斜面のままの田と比べて何を保持しやすい？",
+    "prompt": "アブ・シンベル神殿はダム建設で水没の危機に直面した。保存のために実際に行われたことは？",
     "choices": [
-      "水",
-      "海水の波",
-      "雪だけ",
-      "溶岩"
+      "高い場所への移設",
+      "砂の中への埋設",
+      "海底への移設",
+      "木造への建て替え"
     ],
     "correctIndex": 0,
-    "explanation": "水です。",
+    "explanation": "国際協力により神殿を分割し、水没を避けられる高い場所に移設しました。",
     "translations": {
       "en": {
-        "prompt": "Compared with a steep uninterrupted slope, what do level rice terraces help retain?",
+        "prompt": "Abu Simbel was threatened by flooding from a dam. What was actually done to preserve the temples?",
         "choices": [
-          "Water",
-          "Ocean waves",
-          "Only snow",
-          "Lava"
+          "Relocated to higher ground",
+          "Buried in sand",
+          "Moved to the seabed",
+          "Rebuilt in wood"
         ],
-        "explanation": "Answer: Water."
+        "explanation": "International cooperation made it possible to relocate the temples above the rising water."
       }
     },
-    "observationJa": "フィリピン・コルディリェーラの棚田群",
-    "observationEn": "Rice Terraces of the Philippine Cordilleras",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Banaue_Rice_Terraces,_Philippines.jpg",
+    "observationJa": "アブ・シンベル神殿",
+    "observationEn": "Abu Simbel Temples",
+    "contentSourceUrl": "https://whc.unesco.org/en/activities/1296/",
     "objectivePhotoReasoning": true
   },
   {
