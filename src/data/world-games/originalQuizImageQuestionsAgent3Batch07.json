@@ -310,7 +310,7 @@
       "deliveryUrl": "/geography/photos197/es-2.jpg",
       "sha256": "3c3663f57c6b6be428f7189fc8163d7fa170547937bfc8eea7e421ed80a8ebb8"
     },
-    "prompt": "アルハンブラ宮殿の夕景を紹介するスペイン語の文で、空を表す cielo はどの部分に当たる？",
+    "prompt": "アルハンブラ宮殿の夕景を紹介するスペイン語の文で、cielo は写真のどの部分を指す？",
     "choices": [
       "手前の森",
       "建物の窓",
@@ -482,7 +482,7 @@
       "deliveryUrl": "/geography/photos197/bt-2.jpg",
       "sha256": "c8e3389e15dc6a4da8f809626bdc44ca2911a7222cf757c991a151f1c7a48074"
     },
-    "prompt": "ブータンの現地時刻UTC+6の10:35に僧院の紹介を撮影し、45分間の編集後すぐ日本UTC+9の学校に送ると、日本では何時？",
+    "prompt": "ブータンの現地時刻UTC+6の10:35に僧院の紹介動画の撮影が終わり、45分間の編集後すぐ日本UTC+9の学校に送ると、日本では何時？",
     "choices": [
       "14:05",
       "15:20",
@@ -493,7 +493,7 @@
     "explanation": "現地11:20に3時間を足すと日本14:20です。",
     "translations": {
       "en": {
-        "prompt": "A video about the Bhutanese monastery is recorded at 10:35 local time (UTC+6), edited for 45 minutes and immediately sent to Japan (UTC+9). What time is it in Japan?",
+        "prompt": "Recording a video about the Bhutanese monastery finishes at 10:35 local time (UTC+6). After 45 minutes of editing it is immediately sent to Japan (UTC+9). What time is it in Japan?",
         "choices": [
           "14:05",
           "15:20",
@@ -740,25 +740,25 @@
       "deliveryUrl": "/geography/photos197/na-2.jpg",
       "sha256": "1f8487dabc8c1808eb45928830ac339df5c09b4264bd265c6acbe896d2648f0b"
     },
-    "prompt": "ナミビアの砂丘の影を使って高さを推定します。平らな地面に落ちる影の長さが20m、太陽高度45度と仮定すると、砂丘の頂点の地面からの高さは？",
+    "prompt": "ナミビアの砂丘の写真で、日が当たる斜面と日陰の斜面の表面温度を比較する実験を考えます。日射の影響を公平に調べるためにそろえるべき条件は？",
     "choices": [
-      "20m",
-      "10m",
-      "40m",
-      "約28m"
+      "砂の種類・測定時刻・測定深さ",
+      "両斜面の写真の明るさだけ",
+      "測定する人の身長だけ",
+      "温度計の表示色だけ"
     ],
     "correctIndex": 0,
-    "explanation": "高さ=影の長さ×tan45度なので20mです。実際の斜面や影の測定はさらに条件を考慮する必要があります。",
+    "explanation": "砂の性質や測定時刻、深さも温度に影響します。これらをそろえると日射の影響を比較しやすくなります。",
     "translations": {
       "en": {
-        "prompt": "Suppose a dune casts a 20 m shadow on level ground and the sun's elevation is 45°. What is the modeled height of the dune's peak?",
+        "prompt": "To compare sand temperatures on sunlit and shaded dune slopes in Namibia, which conditions should be kept consistent to isolate the effect of sunlight?",
         "choices": [
-          "20 m",
-          "10 m",
-          "40 m",
-          "About 28 m"
+          "Sand type, measurement time and measurement depth",
+          "Only image brightness",
+          "Only the observer's height",
+          "Only the thermometer display color"
         ],
-        "explanation": "Height equals shadow length times tan 45°, giving 20 m under the stated assumptions."
+        "explanation": "Sand properties, time and depth affect temperature. Keeping them comparable helps isolate sunlight's effect."
       }
     },
     "observationJa": "ナミビアの景観（Sossusvlei, Namibia, 2018-08-06, DD 040）",
