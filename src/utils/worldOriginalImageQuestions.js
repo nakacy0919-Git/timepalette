@@ -14,7 +14,7 @@ export function buildOriginalImageQuestions(countries){
    const pin=r.localPhotoPin;
    const p=(geographyPhotos[r.country]||[]).find(p=>p.sourceUrl===r.sourceUrl&&p.deliveryUrl===pin.deliveryUrl&&p.sha256===pin.sha256);
    const image=localPhoto(p,'place');if(!image)return [];
-   const q={...r,origin:'TimePalette local geography photo quiz',subcategory:'photo_observation',photoQuestion:true,reviewStatus:'draft',gradeReview:'provisional',originalDraft:true,practiceDraft:true,gameEligible:false,requiresReading:false,sources:[r.sourceUrl],image:{...image,stage:'question',auditStatus:'topic-metadata-reviewed',observationJa:r.observationJa,observationEn:r.observationEn}};
+   const q={...r,origin:'TimePalette local geography photo quiz',subcategory:'photo_observation',photoQuestion:true,reviewStatus:'draft',gradeReview:'provisional',originalDraft:true,practiceDraft:true,gameEligible:false,requiresReading:false,sources:[r.contentSourceUrl,r.sourceUrl].filter(Boolean),image:{...image,stage:'question',auditStatus:'topic-metadata-reviewed',observationJa:r.observationJa,observationEn:r.observationEn}};
    return validQuestion(q)&&hasEnglishQuestion(q)&&(q.gradeBand!=='elementary'||hasCompleteReadings(q))?[q]:[];
   }
   const source=audit.entries[r.parentId];
