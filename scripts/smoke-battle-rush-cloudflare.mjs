@@ -18,6 +18,10 @@ try{
  const created=await call({type:'create',token:host,deck,duration:60},201);code=created.code;assert.match(code,/^\d{6}$/);
  await Promise.all([call({type:'join',code,token:a,name:'QA A'}),call({type:'join',code,token:b,name:'QA B'})]);
  let v=(await call({type:'start',code,token:host})).view;assert.equal(v.phase,'playing');assert.equal(v.players.length,2);assert.equal(v.question,null);
+ await call({type:'pause',code,token:a},409);
+ v=(await call({type:'pause',code,token:host})).view;assert.equal(v.paused,true);
+ assert.equal((await call({type:'view',code,token:a})).view.paused,true);
+ v=(await call({type:'resume',code,token:host})).view;assert.equal(v.paused,false);
  const q=(await call({type:'view',code,token:a})).view.question;assert.equal(q.correctIndex,undefined);
  let ws;
  try{ws=execFileSync('curl',['--http1.1','--max-time','3','-sS','-D','-','-o','/dev/null','-H','Origin: '+origin,'-H','Connection: Upgrade','-H','Upgrade: websocket','-H','Sec-WebSocket-Version: 13','-H','Sec-WebSocket-Key: '+randomBytes(16).toString('base64'),'-H','Sec-WebSocket-Protocol: timepalette-v1, auth.'+a,endpoint+'/rooms/'+code+'/signal'],{encoding:'utf8',stdio:['ignore','pipe','pipe']});}catch(e){ws=e.stdout||'';}
