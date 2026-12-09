@@ -2665,5 +2665,1741 @@
     },
     "observationJa": "とりでの たてものが みえます。",
     "observationEn": "A fort is visible."
+  },
+  {
+    "id": "tp-original-image-v3-by",
+    "country": "by",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-by-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Potato_pancakes_with_meat_filling-1.jpg",
+    "prompt": "ドラニキの しゃしんに ある たべものは？",
+    "choices": [
+      "ジャガイモの パンケーキ",
+      "チョコレートケーキ",
+      "フルーツゼリー",
+      "おすし"
+    ],
+    "correctIndex": 0,
+    "explanation": "ドラニキは ジャガイモを つかった パンケーキです。 この しゃしんは にくいりの ものです。",
+    "translations": {
+      "en": {
+        "prompt": "What food is shown in this draniki photo?",
+        "choices": [
+          "Potato pancakes",
+          "Chocolate cake",
+          "Fruit jelly",
+          "Sushi"
+        ],
+        "explanation": "Draniki are potato pancakes. This photo shows a meat-filled version."
+      }
+    },
+    "observationJa": "ジャガイモの パンケーキの りょうりです。",
+    "observationEn": "The dish is a type of potato pancake."
+  },
+  {
+    "id": "tp-original-image-v3-sy",
+    "country": "sy",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-sy-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kibbeh.jpg",
+    "prompt": "シリアなどで親しまれるキッベの写真を見て、写真だけでは確かめられないことは？",
+    "choices": [
+      "見えている色",
+      "材料の正確な配合",
+      "料理の外見",
+      "盛り付けの形"
+    ],
+    "correctIndex": 1,
+    "explanation": "キッベは中東の料理の一つ。材料の配合や調理方法は、写真だけでなくレシピを調べる必要があります。",
+    "translations": {
+      "en": {
+        "prompt": "Looking at kibbeh, a dish associated with Syria and the wider region, what cannot be verified from the photo alone?",
+        "choices": [
+          "Visible colors",
+          "Exact ingredient proportions",
+          "Appearance",
+          "Shape of the presentation"
+        ],
+        "explanation": "Kibbeh is a Middle Eastern dish. Exact proportions and preparation require a recipe, not just a photograph."
+      }
+    },
+    "observationJa": "キッベという料理の外見が写っています。",
+    "observationEn": "The appearance of a dish called kibbeh is shown."
+  },
+  {
+    "id": "tp-original-image-v3-kz",
+    "country": "kz",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-kz-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kazakh_beshbarmak.jpg",
+    "prompt": "ベシュバルマクのこの写真に添えられた野菜は？",
+    "choices": [
+      "トマト",
+      "ブロッコリー",
+      "ジャガイモ",
+      "キュウリ"
+    ],
+    "correctIndex": 2,
+    "explanation": "このカザフスタン料理の写真にはジャガイモが添えられています。料理の組み合わせには地域や家庭による違いがあります。",
+    "translations": {
+      "en": {
+        "prompt": "Which vegetable accompanies the beshbarmak in this photo?",
+        "choices": [
+          "Tomato",
+          "Broccoli",
+          "Potato",
+          "Cucumber"
+        ],
+        "explanation": "Potatoes accompany the dish in this photograph. Recipes can vary by region and household."
+      }
+    },
+    "observationJa": "ジャガイモを添えたベシュバルマクです。",
+    "observationEn": "Beshbarmak is served with potatoes."
+  },
+  {
+    "id": "tp-original-image-v3-sk",
+    "country": "sk",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-sk-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BryndzoveHalusky.JPG",
+    "prompt": "ハルシュキの しゃしんは どんな りょうり？",
+    "choices": [
+      "くだものだけの りょうり",
+      "こおりの デザート",
+      "やさいジュース",
+      "チーズソースの りょうり"
+    ],
+    "correctIndex": 3,
+    "explanation": "スロバキアの ハルシュキには チーズソースを あわせる ものが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of dish is shown in the halusky photo?",
+        "choices": [
+          "A fruit-only dish",
+          "An ice dessert",
+          "Vegetable juice",
+          "A dish with cheese sauce"
+        ],
+        "explanation": "Slovak halusky can be served with cheese sauce."
+      }
+    },
+    "observationJa": "チーズソースを あわせた りょうりです。",
+    "observationEn": "A dish served with cheese sauce."
+  },
+  {
+    "id": "tp-original-image-v3-md",
+    "country": "md",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-md-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C4%83m%C4%83lig%C4%832020-02-12.jpg",
+    "prompt": "しゃしんの ひだり てまえに ある ママリガは なんいろ？",
+    "choices": [
+      "きいろ",
+      "あお",
+      "むらさき",
+      "ピンク"
+    ],
+    "correctIndex": 0,
+    "explanation": "この しゃしんの ママリガは きいろです。 モルドバで たべられる りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "What color is the mamaliga in the lower left of the photo?",
+        "choices": [
+          "Yellow",
+          "Blue",
+          "Purple",
+          "Pink"
+        ],
+        "explanation": "The mamaliga in this photo is yellow. It is a dish eaten in Moldova."
+      }
+    },
+    "observationJa": "ひだり てまえに きいろい りょうりが あります。",
+    "observationEn": "A yellow dish appears in the lower left."
+  },
+  {
+    "id": "tp-original-image-v3-mm",
+    "country": "mm",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "parentId": "tp-original-hand-v1-mm-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohinga_at_A_Nyar_Tar.jpg",
+    "prompt": "このモヒンガーの写真はオーストラリアのミャンマー料理店で撮影されました。何が分かる？",
+    "choices": [
+      "全ての家庭で同じ料理を食べる",
+      "食文化は国境を越えて広がることがある",
+      "撮影地は必ず料理の発祥地である",
+      "外国では伝統料理を作れない"
+    ],
+    "correctIndex": 1,
+    "explanation": "料理の文化的な背景と写真の撮影地は同じとは限りません。人の移動や交流を通じて食文化も広がります。",
+    "translations": {
+      "en": {
+        "prompt": "This mohinga photo was taken at a Burmese restaurant in Australia. What does it illustrate?",
+        "choices": [
+          "All households eat the same dishes",
+          "Food cultures can spread across borders",
+          "A photo location is always a dish's birthplace",
+          "Traditional food cannot be made abroad"
+        ],
+        "explanation": "A dish's cultural background and the location of its photograph need not be the same. Food traditions travel through migration and exchange."
+      }
+    },
+    "observationJa": "オーストラリアのミャンマー料理店で提供されたモヒンガーです。",
+    "observationEn": "Mohinga served in a Burmese restaurant in Australia."
+  },
+  {
+    "id": "tp-original-image-v3-mu",
+    "country": "mu",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "parentId": "tp-original-hand-v1-mu-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Unique_complete_Skeleton_of_the_Dodo%2C_Louis_Etienne_Thirioux%2C_1904.jpg",
+    "prompt": "はくぶつかんの しゃしんに ある ドードーは なに？",
+    "choices": [
+      "きの おもちゃ",
+      "とりの たまご",
+      "ほねの ひょうほん",
+      "いきている とり"
+    ],
+    "correctIndex": 2,
+    "explanation": "ドードーは モーリシャスに すんでいた とりです。 この しゃしんは ほねの ひょうほんです。",
+    "translations": {
+      "en": {
+        "prompt": "What is shown in the museum photo of a dodo?",
+        "choices": [
+          "A wooden toy",
+          "A bird egg",
+          "A skeleton specimen",
+          "A living bird"
+        ],
+        "explanation": "The dodo was a bird native to Mauritius. This photo shows a skeleton specimen."
+      }
+    },
+    "observationJa": "はくぶつかんに ほねの ひょうほんが あります。",
+    "observationEn": "A skeleton specimen is displayed in a museum."
+  },
+  {
+    "id": "tp-original-image-v3-py",
+    "country": "py",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-py-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terer%C3%A9.jpg",
+    "prompt": "テレレの しゃしんに みえる つめたい ものは？",
+    "choices": [
+      "あつい スープ",
+      "やきいも",
+      "ゆげ",
+      "こおり"
+    ],
+    "correctIndex": 3,
+    "explanation": "パラグアイの テレレは つめたい みずで いれる ことが ある のみものです。",
+    "translations": {
+      "en": {
+        "prompt": "What cold item is visible in the terere photo?",
+        "choices": [
+          "Hot soup",
+          "Roasted sweet potato",
+          "Steam",
+          "Ice"
+        ],
+        "explanation": "Terere is a drink commonly prepared with cold water in Paraguay."
+      }
+    },
+    "observationJa": "ようきに こおりが はいっています。",
+    "observationEn": "Ice is visible in the container."
+  },
+  {
+    "id": "tp-original-image-v3-pw",
+    "country": "pw",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-pw-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_bai_in_Palau.jpg",
+    "prompt": "バイの しゃしんは どんな もの？",
+    "choices": [
+      "でんとうの たてもの",
+      "うみの いきもの",
+      "おかし",
+      "がっき"
+    ],
+    "correctIndex": 0,
+    "explanation": "バイは パラオの でんとうてきな あつまりの ための たてものです。",
+    "translations": {
+      "en": {
+        "prompt": "What is the bai shown in the photo?",
+        "choices": [
+          "A traditional building",
+          "A sea animal",
+          "A sweet",
+          "A musical instrument"
+        ],
+        "explanation": "A bai is a traditional meeting house in Palau."
+      }
+    },
+    "observationJa": "かざりの ある でんとうの たてものです。",
+    "observationEn": "A decorated traditional building is shown."
+  },
+  {
+    "id": "tp-original-image-v3-ug",
+    "country": "ug",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ug-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_bitten_off_Ugandan_rolex.jpg",
+    "prompt": "ウガンダのロレックスの断面から読み取れる特徴は？",
+    "choices": [
+      "飲み物として提供されている",
+      "薄いパンで具を巻いている",
+      "具が全くない",
+      "固い殻で包んでいる"
+    ],
+    "correctIndex": 1,
+    "explanation": "ロレックスは卵などをチャパティで巻いた食べ物です。名前が同じでも腕時計とは別のものです。",
+    "translations": {
+      "en": {
+        "prompt": "What can you observe in the cross-section of a Ugandan rolex?",
+        "choices": [
+          "Served as a drink",
+          "Fillings wrapped in flatbread",
+          "No filling at all",
+          "A hard shell around the filling"
+        ],
+        "explanation": "A Ugandan rolex is a chapati wrapped around fillings such as eggs; it is not a watch."
+      }
+    },
+    "observationJa": "チャパティで卵などを巻いた断面です。",
+    "observationEn": "The cross-section shows chapati wrapped around fillings such as egg."
+  },
+  {
+    "id": "tp-original-image-v3-hu",
+    "country": "hu",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-hu-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guly%C3%A1s_soup.jpg",
+    "prompt": "グヤーシュの しゃしんでは、どんな どうぐで りょうりを していますか？",
+    "choices": [
+      "ガラスの コップ",
+      "おべんとうばこ",
+      "おおきな なべ",
+      "トースター"
+    ],
+    "correctIndex": 2,
+    "explanation": "この しゃしんでは ハンガリーの グヤーシュを おおきな なべで にています。",
+    "translations": {
+      "en": {
+        "prompt": "What cooking vessel is shown in the goulash photo?",
+        "choices": [
+          "A glass",
+          "A lunchbox",
+          "A large pot",
+          "A toaster"
+        ],
+        "explanation": "This Hungarian goulash is shown cooking in a large pot."
+      }
+    },
+    "observationJa": "おおきな なべに あかい りょうりが あります。",
+    "observationEn": "A red dish is shown in a large pot."
+  },
+  {
+    "id": "tp-original-image-v3-ro",
+    "country": "ro",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ro-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Romanian_Sarmale.jpg",
+    "prompt": "サルマーレは なにで ぐを つつんでいますか？",
+    "choices": [
+      "かみ",
+      "ガラス",
+      "きの いた",
+      "はっぱ"
+    ],
+    "correctIndex": 3,
+    "explanation": "サルマーレは はっぱで ぐを つつむ りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "What wraps the filling in the sarmale photo?",
+        "choices": [
+          "Paper",
+          "Glass",
+          "Wooden boards",
+          "Leaves"
+        ],
+        "explanation": "Sarmale are made by wrapping fillings in leaves."
+      }
+    },
+    "observationJa": "はっぱで つつんだ りょうりが みえます。",
+    "observationEn": "Leaf-wrapped food is visible."
+  },
+  {
+    "id": "tp-original-image-v3-sn",
+    "country": "sn",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-sn-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thieboudiene.jpg",
+    "prompt": "チェブジェンの しゃしんに ある くみあわせは？",
+    "choices": [
+      "さかなと おこめ",
+      "パンと ジャム",
+      "チーズと クラッカー",
+      "アイスと チョコ"
+    ],
+    "correctIndex": 0,
+    "explanation": "チェブジェンは セネガルの さかなと おこめを つかった りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "Which combination is shown in the thieboudienne photo?",
+        "choices": [
+          "Fish and rice",
+          "Bread and jam",
+          "Cheese and crackers",
+          "Ice cream and chocolate"
+        ],
+        "explanation": "Thieboudienne is a Senegalese fish and rice dish."
+      }
+    },
+    "observationJa": "さかなと おこめが もりつけられています。",
+    "observationEn": "Fish and rice are served together."
+  },
+  {
+    "id": "tp-original-image-v3-uz",
+    "country": "uz",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-uz-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uzbekistan_style_plov_in_Japan.jpg",
+    "prompt": "東京で撮影されたウズベキスタン風プロフの写真に入っている野菜は？",
+    "choices": [
+      "カボチャ",
+      "ニンジン",
+      "レタス",
+      "キュウリ"
+    ],
+    "correctIndex": 1,
+    "explanation": "このプロフにはニンジンが使われています。日本でも他の国の料理に出会うことができます。",
+    "translations": {
+      "en": {
+        "prompt": "Which vegetable is included in this Uzbek-style plov photographed in Tokyo?",
+        "choices": [
+          "Pumpkin",
+          "Carrot",
+          "Lettuce",
+          "Cucumber"
+        ],
+        "explanation": "Carrots are included in this plov. Foods associated with other countries can also be found in Japan."
+      }
+    },
+    "observationJa": "東京で提供されたニンジン入りのプロフです。",
+    "observationEn": "Plov with carrots served in Tokyo."
+  },
+  {
+    "id": "tp-original-image-v3-mv",
+    "country": "mv",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-mv-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mas_huni-roshi087.JPG",
+    "prompt": "モルディブ料理マスフニに添えられているロシとは、どんな食べ物？",
+    "choices": [
+      "飲み物",
+      "果物のジャム",
+      "薄いパン",
+      "氷菓子"
+    ],
+    "correctIndex": 2,
+    "explanation": "ロシは薄いパンの一種で、マスフニなどと一緒に食べられます。",
+    "translations": {
+      "en": {
+        "prompt": "What type of food is roshi, served alongside mas huni?",
+        "choices": [
+          "Drink",
+          "Fruit jam",
+          "Flatbread",
+          "Frozen dessert"
+        ],
+        "explanation": "Roshi is a type of flatbread eaten with dishes such as mas huni."
+      }
+    },
+    "observationJa": "マスフニとロシが一緒に盛り付けられています。",
+    "observationEn": "Mas huni and roshi are served together."
+  },
+  {
+    "id": "tp-original-image-v3-al",
+    "country": "al",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-al-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albanian_Meat_Pie_-_Mish_me_Byrek.jpg",
+    "prompt": "ブレクの写真から観察できる生地の特徴は？",
+    "choices": [
+      "液体のままである",
+      "厚い氷でできている",
+      "生地が全くない",
+      "薄い生地が層になっている"
+    ],
+    "correctIndex": 3,
+    "explanation": "ブレクは薄い生地を使った料理で、肉やチーズなどを包むことがあります。",
+    "translations": {
+      "en": {
+        "prompt": "What feature of the byrek pastry can be observed?",
+        "choices": [
+          "It remains a liquid",
+          "It is made of thick ice",
+          "There is no pastry",
+          "Thin layers of pastry"
+        ],
+        "explanation": "Byrek uses thin pastry and may contain meat, cheese or other fillings."
+      }
+    },
+    "observationJa": "薄い生地で肉を包んだブレクの写真です。",
+    "observationEn": "Meat byrek with flaky pastry layers is shown."
+  },
+  {
+    "id": "tp-original-image-v3-az",
+    "country": "az",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-az-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azerbaijani_plov.JPG",
+    "prompt": "プロフの しゃしんに ある しゅしょくは？",
+    "choices": [
+      "おこめ",
+      "うどん",
+      "パン",
+      "ジャガイモ"
+    ],
+    "correctIndex": 0,
+    "explanation": "プロフは アゼルバイジャンでも たべられる おこめの りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "Which staple food is shown in the plov photo?",
+        "choices": [
+          "Rice",
+          "Udon noodles",
+          "Bread",
+          "Potato"
+        ],
+        "explanation": "Plov is a rice dish also eaten in Azerbaijan."
+      }
+    },
+    "observationJa": "おこめの りょうりが みえます。",
+    "observationEn": "A rice dish is shown."
+  },
+  {
+    "id": "tp-original-image-v3-do",
+    "country": "do",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-do-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dominican_Mangu.jpg",
+    "prompt": "マングーは なにを つぶして つくる りょうり？",
+    "choices": [
+      "イチゴ",
+      "りょうりようの バナナ",
+      "リンゴ",
+      "ブドウ"
+    ],
+    "correctIndex": 1,
+    "explanation": "マングーは ドミニカきょうわこくの プランテンを つぶした りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "What is mashed to make mangu?",
+        "choices": [
+          "Strawberry",
+          "Cooking banana (plantain)",
+          "Apple",
+          "Grapes"
+        ],
+        "explanation": "Mangu is a Dominican dish made from mashed plantains."
+      }
+    },
+    "observationJa": "つぶした プランテンの りょうりです。",
+    "observationEn": "A mashed plantain dish is shown."
+  },
+  {
+    "id": "tp-original-image-v3-kp",
+    "country": "kp",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-kp-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyongyang_raengmyon_20150503.jpg",
+    "prompt": "ピョンヤンれいめんは どんな りょうり？",
+    "choices": [
+      "くだもの",
+      "チョコレート",
+      "めんの りょうり",
+      "クッキー"
+    ],
+    "correctIndex": 2,
+    "explanation": "ピョンヤンれいめんは めんの りょうりです。 この しゃしんは ピョンヤンで とられました。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of food is Pyongyang naengmyeon?",
+        "choices": [
+          "Fruit",
+          "Chocolate",
+          "A noodle dish",
+          "Cookies"
+        ],
+        "explanation": "Pyongyang naengmyeon is a noodle dish. This photograph was taken in Pyongyang."
+      }
+    },
+    "observationJa": "れいめんの りょうりです。",
+    "observationEn": "A cold noodle dish is shown."
+  },
+  {
+    "id": "tp-original-image-v3-ps",
+    "country": "ps",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ps-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%B7%D8%A8%D8%AE%D8%A9_%D8%A7%D9%84%D9%85%D9%82%D9%84%D9%88%D8%A8%D8%A9_Maqluba.jpg",
+    "prompt": "マクルーバの盛り付けから考えられる調理後の動作は？",
+    "choices": [
+      "材料を一粒ずつ並べる",
+      "料理を布に包む",
+      "鍋ごと冷凍する",
+      "鍋を逆さにして取り出す"
+    ],
+    "correctIndex": 3,
+    "explanation": "マクルーバは鍋をひっくり返して盛り付ける料理として知られています。写真にもその形が見られます。",
+    "translations": {
+      "en": {
+        "prompt": "What action after cooking is suggested by the presentation of maqluba?",
+        "choices": [
+          "Arrange every grain separately",
+          "Wrap the dish in cloth",
+          "Freeze the entire pot",
+          "Turn the pot upside down"
+        ],
+        "explanation": "Maqluba is known for being turned out of the pot upside down. The shape is visible in this photo."
+      }
+    },
+    "observationJa": "鍋を逆さにしたような形に盛り付けられています。",
+    "observationEn": "The dish is presented in an inverted pot shape."
+  },
+  {
+    "id": "tp-original-image-v3-tj",
+    "country": "tj",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-tj-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oshi_palov_tajik.jpg",
+    "prompt": "オシ・パラフの しゃしんで つかわれている しゅしょくは？",
+    "choices": [
+      "おこめ",
+      "パン",
+      "そば",
+      "とうふ"
+    ],
+    "correctIndex": 0,
+    "explanation": "オシ・パラフは タジキスタンの おこめの りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "What staple food is used in the oshi palav photo?",
+        "choices": [
+          "Rice",
+          "Bread",
+          "Soba",
+          "Tofu"
+        ],
+        "explanation": "Oshi palav is a rice dish from Tajikistan."
+      }
+    },
+    "observationJa": "おこめの りょうりです。",
+    "observationEn": "A rice dish is shown."
+  },
+  {
+    "id": "tp-original-image-v3-cv",
+    "country": "cv",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-cv-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:WiKi_CachupaEu.jpg",
+    "prompt": "欧州で作られたカーボベルデ料理カシューパの写真から分かる食文化の特徴は？",
+    "choices": [
+      "写真だけで調理した人の国籍が分かる",
+      "食文化は移住先でも受け継がれ得る",
+      "料理は発祥地以外で作れない",
+      "全ての料理は同じ材料で作る"
+    ],
+    "correctIndex": 1,
+    "explanation": "カシューパはトウモロコシや豆などを使う料理です。撮影地だけで料理の文化的背景や作り手の国籍は判断できません。",
+    "translations": {
+      "en": {
+        "prompt": "This Cape Verdean cachupa was prepared in Europe. What does it illustrate?",
+        "choices": [
+          "A photo proves the cook's nationality",
+          "Food traditions can be maintained after migration",
+          "Dishes cannot be made outside their place of origin",
+          "All dishes use identical ingredients"
+        ],
+        "explanation": "Cachupa uses ingredients such as corn and beans. A photo location alone cannot determine cultural origins or a cook's nationality."
+      }
+    },
+    "observationJa": "欧州で調理されたカシューパの写真です。",
+    "observationEn": "Cachupa prepared in Europe is shown."
+  },
+  {
+    "id": "tp-original-image-v3-bj",
+    "country": "bj",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-bj-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zangbeto_au_Benin.jpg",
+    "prompt": "ザンベトの しゃしんに みえる でんとうの ものは？",
+    "choices": [
+      "じてんしゃ",
+      "スポーツカー",
+      "おおきな いしょう",
+      "ピアノ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ザンベトは ベナンの でんとうぶんかの ひとつです。 しゃしんには せんいで できた いしょうが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What traditional item is shown in the Zangbeto photo?",
+        "choices": [
+          "Bicycle",
+          "Sports car",
+          "Large costumes",
+          "Piano"
+        ],
+        "explanation": "Zangbeto is a tradition in Benin. The photo shows costumes made from fibers."
+      }
+    },
+    "observationJa": "せんいで できた おおきな いしょうが あります。",
+    "observationEn": "Large fibrous costumes are shown."
+  },
+  {
+    "id": "tp-original-image-v3-ci",
+    "country": "ci",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "parentId": "tp-original-hand-v1-ci-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atti%C3%A9k%C3%A9.jpg",
+    "prompt": "アチェケが市場で販売されている写真から直接読み取れることは？",
+    "choices": [
+      "国民全員が毎日食べている",
+      "国内の生産量が世界一である",
+      "販売者全員の収入が同じである",
+      "市場で食品が販売されている"
+    ],
+    "correctIndex": 3,
+    "explanation": "アチェケはコートジボワールの料理です。写真から販売の様子は観察できますが、全国の消費や生産量は別の資料が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "What can be directly observed in this market photo of attieke?",
+        "choices": [
+          "Everyone in the country eats it daily",
+          "National production is the world's largest",
+          "All sellers earn the same income",
+          "Food is being sold at a market"
+        ],
+        "explanation": "Attieke is associated with Côte d'Ivoire. Market activity is observable, but national consumption and production require other evidence."
+      }
+    },
+    "observationJa": "アビジャンの市場でアチェケが販売されています。",
+    "observationEn": "Attieke is sold at a market in Abidjan."
+  },
+  {
+    "id": "tp-original-image-v3-cm",
+    "country": "cm",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-cm-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ndole.jpg",
+    "prompt": "ンドレの しゃしんに そえられた くだものは？",
+    "choices": [
+      "りょうりようの バナナ",
+      "スイカ",
+      "リンゴ",
+      "ナシ"
+    ],
+    "correctIndex": 0,
+    "explanation": "カメルーンの ンドレに あげた プランテンが そえられています。",
+    "translations": {
+      "en": {
+        "prompt": "Which fruit accompanies the ndole in the photo?",
+        "choices": [
+          "Plantain",
+          "Watermelon",
+          "Apple",
+          "Pear"
+        ],
+        "explanation": "Fried plantain accompanies Cameroonian ndole in this photograph."
+      }
+    },
+    "observationJa": "あげた プランテンが そえられています。",
+    "observationEn": "Fried plantain accompanies the dish."
+  },
+  {
+    "id": "tp-original-image-v3-ae",
+    "country": "ae",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ae-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dates_and_gahwa.jpg",
+    "prompt": "のみものと いっしょに ある デーツは どんな もの？",
+    "choices": [
+      "たまご",
+      "くだもの",
+      "さかな",
+      "チーズ"
+    ],
+    "correctIndex": 1,
+    "explanation": "デーツは ナツメヤシの みです。 もてなしで のみものと いっしょに だすことが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of food are the dates served with a drink?",
+        "choices": [
+          "Egg",
+          "Fruit",
+          "Fish",
+          "Cheese"
+        ],
+        "explanation": "Dates are the fruit of the date palm and may be served with drinks as a gesture of hospitality."
+      }
+    },
+    "observationJa": "のみものと デーツが もりつけられています。",
+    "observationEn": "Dates and a drink are served together."
+  },
+  {
+    "id": "tp-original-image-v3-lv",
+    "country": "lv",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-lv-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grey_peas_at_restaurant_Milda_in_Riga.jpg",
+    "prompt": "ラトビアの灰色エンドウ豆の料理に、この写真では何が添えられている？",
+    "choices": [
+      "生クリームのケーキ",
+      "ブドウ",
+      "ベーコン",
+      "アイスクリーム"
+    ],
+    "correctIndex": 2,
+    "explanation": "リガで撮影されたこの料理は灰色エンドウ豆とベーコンの組み合わせです。",
+    "translations": {
+      "en": {
+        "prompt": "What accompanies the grey peas in this Latvian food photo?",
+        "choices": [
+          "Cream cake",
+          "Grapes",
+          "Bacon",
+          "Ice cream"
+        ],
+        "explanation": "This dish photographed in Riga combines grey peas with bacon."
+      }
+    },
+    "observationJa": "灰色エンドウ豆とベーコンが提供されています。",
+    "observationEn": "Grey peas are served with bacon."
+  },
+  {
+    "id": "tp-original-image-v3-eh",
+    "country": "eh",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-eh-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:TeaSeremonyWS.jpg",
+    "prompt": "サハラウィの茶文化を写した写真では、どのような行為が見られる？",
+    "choices": [
+      "布を織る",
+      "魚を釣る",
+      "楽器を演奏する",
+      "茶を注ぐ"
+    ],
+    "correctIndex": 3,
+    "explanation": "この写真はティファリティで茶を注ぐ様子を記録したものです。茶はもてなしの一部にもなります。",
+    "translations": {
+      "en": {
+        "prompt": "What activity is shown in this photograph of Sahrawi tea culture?",
+        "choices": [
+          "Weaving cloth",
+          "Fishing",
+          "Playing an instrument",
+          "Pouring tea"
+        ],
+        "explanation": "This photo documents tea pouring in Tifariti. Tea can be part of hospitality."
+      }
+    },
+    "observationJa": "茶を注ぐ様子が写っています。",
+    "observationEn": "Tea is being poured."
+  },
+  {
+    "id": "tp-original-image-v3-er",
+    "country": "er",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "parentId": "tp-original-hand-v1-er-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coffee_ceremony_of_Ethiopia_and_Eritrea_3.jpg",
+    "prompt": "アディスアベバで撮影されたコーヒーの写真を、エリトリアとエチオピアの文化学習に使う理由は？",
+    "choices": [
+      "両地域に共通するコーヒー文化の例だから",
+      "撮影地がエリトリアにあるから",
+      "全ての国の習慣が同じだから",
+      "写真から国籍を特定できるから"
+    ],
+    "correctIndex": 0,
+    "explanation": "コーヒー豆の焙煎などには地域を越えて共有される文化があります。この写真の撮影地はエチオピアです。",
+    "translations": {
+      "en": {
+        "prompt": "Why can this coffee photograph taken in Addis Ababa be used to study both Eritrean and Ethiopian culture?",
+        "choices": [
+          "It illustrates a coffee tradition shared by both regions",
+          "The photo location is in Eritrea",
+          "All countries have identical customs",
+          "A person's nationality can be determined from a photo"
+        ],
+        "explanation": "Practices such as coffee roasting can be shared across regions. This photograph was taken in Ethiopia."
+      }
+    },
+    "observationJa": "共通するコーヒー文化の焙煎と香炉の写真です。",
+    "observationEn": "Coffee roasting and incense in a shared regional tradition are shown."
+  },
+  {
+    "id": "tp-original-image-v3-ir",
+    "country": "ir",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ir-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Persian_Carpet%2C_Ravar%2C_Kerman_Province_(27806393657).jpg",
+    "prompt": "じゅうたんを つくる しゃしんで つかっている ものは？",
+    "choices": [
+      "いしの ブロック",
+      "いろの ついた いと",
+      "こおり",
+      "ガラスの びん"
+    ],
+    "correctIndex": 1,
+    "explanation": "イランには いとを おって じゅうたんを つくる でんとうが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What material is visible in this carpet-weaving photo?",
+        "choices": [
+          "Stone blocks",
+          "Colored yarn",
+          "Ice",
+          "Glass bottles"
+        ],
+        "explanation": "Iran has a tradition of weaving carpets with yarn."
+      }
+    },
+    "observationJa": "じゅうたんを おる さぎょうと いろいとが みえます。",
+    "observationEn": "Carpet weaving and colored yarn are shown."
+  },
+  {
+    "id": "tp-original-image-v3-ee",
+    "country": "ee",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ee-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laulupidu_07072019.jpg",
+    "prompt": "2019年のエストニア歌の祭典の写真は、どのような文化活動を示している？",
+    "choices": [
+      "自動車の整備",
+      "魚の市場販売",
+      "大勢で歌う活動",
+      "個人の水泳競技"
+    ],
+    "correctIndex": 2,
+    "explanation": "エストニアには歌の祭典があり、大勢が集まる合唱の文化を伝えています。",
+    "translations": {
+      "en": {
+        "prompt": "What cultural activity does the 2019 Estonian Song Celebration photo illustrate?",
+        "choices": [
+          "Car maintenance",
+          "Fish selling at a market",
+          "Large-group singing",
+          "Individual swimming"
+        ],
+        "explanation": "Estonia's Song Celebration showcases a tradition of large-group choral singing."
+      }
+    },
+    "observationJa": "2019年の歌の祭典の合唱会場です。",
+    "observationEn": "The choral venue of the 2019 Song Celebration is shown."
+  },
+  {
+    "id": "tp-original-image-v3-li",
+    "country": "li",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-li-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%A4skn%C3%B6pfle.jpg",
+    "prompt": "ケーゼクネプフレの しゃしんの りょうりは？",
+    "choices": [
+      "くだものと アイス",
+      "さかなと のり",
+      "パンと ジャム",
+      "チーズと ちいさな めん"
+    ],
+    "correctIndex": 3,
+    "explanation": "リヒテンシュタインの ケーゼクネプフレは チーズと ちいさな めんの りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "What is shown in the Kasknopfle photo?",
+        "choices": [
+          "Fruit and ice cream",
+          "Fish and seaweed",
+          "Bread and jam",
+          "Cheese and small noodles"
+        ],
+        "explanation": "Kasknopfle is a Liechtenstein dish of small noodles and cheese."
+      }
+    },
+    "observationJa": "チーズと ちいさな めんの りょうりです。",
+    "observationEn": "A dish of cheese and small noodles is shown."
+  },
+  {
+    "id": "tp-original-image-v3-mc",
+    "country": "mc",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "parentId": "tp-original-hand-v1-mc-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Farandole_mon%C3%A9gasque_5.jpg",
+    "prompt": "モナコで提供されたバルバジュアンの写真だけで、正確には分からないことは？",
+    "choices": [
+      "中の材料それぞれの重量",
+      "料理の外見",
+      "皿の上の配置",
+      "写っている色"
+    ],
+    "correctIndex": 0,
+    "explanation": "料理の写真は外見の観察に役立ちますが、内部の材料の正確な重量にはレシピなどが必要です。",
+    "translations": {
+      "en": {
+        "prompt": "What cannot be determined exactly from a photo of barbajuan served in Monaco?",
+        "choices": [
+          "The weight of each filling ingredient",
+          "Appearance",
+          "Arrangement on the plate",
+          "Visible colors"
+        ],
+        "explanation": "A food photo helps us observe appearance; exact ingredient weights require a recipe or other evidence."
+      }
+    },
+    "observationJa": "モナコのレストランで提供されたバルバジュアンです。",
+    "observationEn": "Barbajuan served at a restaurant in Monaco is shown."
+  },
+  {
+    "id": "tp-original-image-v3-bs",
+    "country": "bs",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "parentId": "tp-original-hand-v1-bs-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Queen_conch_quary_and_shell_heap._Nassau_(38869939351).jpg",
+    "prompt": "ナッソーの みなとの しゃしんに ある ものは？",
+    "choices": [
+      "てつどうの レール",
+      "かいがら",
+      "ゆきだるま",
+      "ピアノ"
+    ],
+    "correctIndex": 1,
+    "explanation": "バハマの ナッソーの みなとで とられた コンクがいの しゃしんです。",
+    "translations": {
+      "en": {
+        "prompt": "What is visible in the Nassau harbor photo?",
+        "choices": [
+          "Railway tracks",
+          "Seashells",
+          "Snowmen",
+          "Pianos"
+        ],
+        "explanation": "This photo documents queen conch shells at Nassau harbor in the Bahamas."
+      }
+    },
+    "observationJa": "みなとに コンクがいの かいがらが あります。",
+    "observationEn": "Queen conch shells are visible at a harbor."
+  },
+  {
+    "id": "tp-original-image-v3-zm",
+    "country": "zm",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-zm-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lunch_Time_(79104).jpg",
+    "prompt": "しゃしんの ンシマは なんいろ？",
+    "choices": [
+      "むらさき",
+      "ピンク",
+      "しろ",
+      "あお"
+    ],
+    "correctIndex": 2,
+    "explanation": "この しゃしんには ザンビアの しろい ンシマと おかずが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What color is the nshima in this photo?",
+        "choices": [
+          "Purple",
+          "Pink",
+          "White",
+          "Blue"
+        ],
+        "explanation": "This photo shows white nshima with side dishes in Zambia."
+      }
+    },
+    "observationJa": "しろい ンシマが もりつけられています。",
+    "observationEn": "White nshima is served."
+  },
+  {
+    "id": "tp-original-image-v3-pg",
+    "country": "pg",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-pg-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Papua_New_Guinea_Sing_Sing._(48986244873).jpg",
+    "prompt": "シンシンの しゃしんで みえる ぶんかは？",
+    "choices": [
+      "てつどうの きっぷ",
+      "じどうしゃの タイヤ",
+      "がっこうの つくえ",
+      "でんとうの いしょう"
+    ],
+    "correctIndex": 3,
+    "explanation": "パプアニューギニアの シンシンでは さまざまな いしょうを みることが できます。",
+    "translations": {
+      "en": {
+        "prompt": "What cultural feature is shown in the sing-sing photograph?",
+        "choices": [
+          "Rail tickets",
+          "Car tires",
+          "School desks",
+          "Traditional attire"
+        ],
+        "explanation": "Traditional clothing can be seen at Papua New Guinea's sing-sing gatherings."
+      }
+    },
+    "observationJa": "でんとうの いしょうが みえます。",
+    "observationEn": "Traditional attire is shown."
+  },
+  {
+    "id": "tp-original-image-v3-nz",
+    "country": "nz",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-nz-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maori_dancers_performing_Haka.jpg",
+    "prompt": "マオリのハカを披露する人々の写真は、どのような文化表現の例？",
+    "choices": [
+      "身体を使った集団の表現",
+      "文字だけの通信",
+      "静物画の制作",
+      "機械だけの作業"
+    ],
+    "correctIndex": 0,
+    "explanation": "ハカはマオリの文化的なパフォーマンスで、身体の動きや声などで表現することがあります。",
+    "translations": {
+      "en": {
+        "prompt": "The photo of Maori performers presenting haka illustrates what type of expression?",
+        "choices": [
+          "Collective physical performance",
+          "Communication only through writing",
+          "Painting a still life",
+          "Machine-only work"
+        ],
+        "explanation": "Haka is a Maori cultural performance that can use body movement and voice."
+      }
+    },
+    "observationJa": "ハカを披露する踊り手が写っています。",
+    "observationEn": "Performers presenting haka are shown."
+  },
+  {
+    "id": "tp-original-image-v3-ne",
+    "country": "ne",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ne-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Zilveren_kruis_dient_als_talisman_TMnr_5485-18.jpg",
+    "prompt": "トゥアレグの装飾品の写真で、資料に記載されている素材は？",
+    "choices": [
+      "氷",
+      "銀合金",
+      "紙",
+      "木綿"
+    ],
+    "correctIndex": 1,
+    "explanation": "このニジェールの装飾品は銀合金製と資料に記載されています。写真の色だけで金属の成分を断定はできません。",
+    "translations": {
+      "en": {
+        "prompt": "What material does the source identify for this Tuareg ornament?",
+        "choices": [
+          "Ice",
+          "Silver alloy",
+          "Paper",
+          "Cotton"
+        ],
+        "explanation": "The source identifies this ornament from Niger as silver alloy. Its exact composition cannot be established by color alone."
+      }
+    },
+    "observationJa": "銀合金製のトゥアレグの装飾品です。",
+    "observationEn": "A silver-alloy Tuareg ornament is shown."
+  },
+  {
+    "id": "tp-original-image-v3-ni",
+    "country": "ni",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ni-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicaraguan_gallo_pinto.jpg",
+    "prompt": "ガジョ・ピントの しゃしんの くみあわせは？",
+    "choices": [
+      "さかなと チーズ",
+      "くだものと ヨーグルト",
+      "おこめと まめ",
+      "パンと ジャム"
+    ],
+    "correctIndex": 2,
+    "explanation": "ガジョ・ピントは ニカラグアで たべられる おこめと まめの りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "Which combination is shown in the gallo pinto photo?",
+        "choices": [
+          "Fish and cheese",
+          "Fruit and yogurt",
+          "Rice and beans",
+          "Bread and jam"
+        ],
+        "explanation": "Gallo pinto is a rice-and-beans dish eaten in Nicaragua."
+      }
+    },
+    "observationJa": "おこめと まめが みえます。",
+    "observationEn": "Rice and beans are shown."
+  },
+  {
+    "id": "tp-original-image-v3-mz",
+    "country": "mz",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-mz-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matapa.jpg",
+    "prompt": "マタパの となりに そえられている しゅしょくは？",
+    "choices": [
+      "うどん",
+      "パンケーキ",
+      "シリアル",
+      "ごはん"
+    ],
+    "correctIndex": 3,
+    "explanation": "モザンビークの マタパに この しゃしんでは ごはんが そえられています。",
+    "translations": {
+      "en": {
+        "prompt": "Which staple accompanies the matapa in the photo?",
+        "choices": [
+          "Udon noodles",
+          "Pancakes",
+          "Cereal",
+          "Rice"
+        ],
+        "explanation": "Rice accompanies Mozambican matapa in this photograph."
+      }
+    },
+    "observationJa": "マタパと ごはんが あります。",
+    "observationEn": "Matapa is served with rice."
+  },
+  {
+    "id": "tp-original-image-v3-mr",
+    "country": "mr",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-mr-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tea_ceremony%2C_Mauritania.jpg",
+    "prompt": "モーリタニアの しゃしんでは なにを していますか？",
+    "choices": [
+      "おちゃを そそぐ",
+      "えを かく",
+      "サッカーを する",
+      "パンを やく"
+    ],
+    "correctIndex": 0,
+    "explanation": "モーリタニアでは おちゃが もてなしの ひとつに なる ことが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What activity is shown in the Mauritania photo?",
+        "choices": [
+          "Pouring tea",
+          "Painting",
+          "Playing soccer",
+          "Baking bread"
+        ],
+        "explanation": "Tea can be part of hospitality in Mauritania."
+      }
+    },
+    "observationJa": "おちゃを そそいでいます。",
+    "observationEn": "Tea is being poured."
+  },
+  {
+    "id": "tp-original-image-v3-tv",
+    "country": "tv",
+    "gradeBand": "middle",
+    "domain": "place",
+    "parentId": "tp-original-hand-v1-tv-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pulaka_pit_(2570411598).jpg",
+    "prompt": "ツバルのプラカ栽培の写真には、どのような土地の工夫が見られる？",
+    "choices": [
+      "海に浮かぶ船",
+      "掘り下げた栽培用のくぼ地",
+      "高層ビルの屋上",
+      "雪の積もった斜面"
+    ],
+    "correctIndex": 1,
+    "explanation": "プラカの伝統的な栽培にはくぼ地を利用する方法があります。環境に合わせた農業の工夫の一例です。",
+    "translations": {
+      "en": {
+        "prompt": "What land-use feature is shown in the Tuvalu pulaka cultivation photograph?",
+        "choices": [
+          "A floating boat",
+          "A cultivation pit",
+          "A skyscraper rooftop",
+          "A snowy slope"
+        ],
+        "explanation": "Traditional pulaka cultivation can use pits. This is one example of adapting agriculture to local conditions."
+      }
+    },
+    "observationJa": "プラカを栽培するくぼ地です。",
+    "observationEn": "A traditional pulaka cultivation pit is shown."
+  },
+  {
+    "id": "tp-original-image-v3-sb",
+    "country": "sb",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-sb-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flute_de_pan_MHNT_ETH_AC_NH_31_Sav%C3%A8s.jpg",
+    "prompt": "ソロモンしょとうの はくぶつかんの しりょうに ある ものは？",
+    "choices": [
+      "ピアノ",
+      "ギター",
+      "ふえの なかま",
+      "たいこ"
+    ],
+    "correctIndex": 2,
+    "explanation": "しゃしんは 19せいきの ソロモンしょとうの パンパイプです。",
+    "translations": {
+      "en": {
+        "prompt": "What object is shown in this museum specimen from Solomon Islands?",
+        "choices": [
+          "Piano",
+          "Guitar",
+          "A type of flute",
+          "Drum"
+        ],
+        "explanation": "The photograph shows a 19th-century pan flute from Solomon Islands."
+      }
+    },
+    "observationJa": "パンパイプという ふえです。",
+    "observationEn": "A pan flute is shown."
+  },
+  {
+    "id": "tp-original-image-v3-ad",
+    "country": "ad",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ad-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Escudella_catalana_plato_de_cuchara_con_carne%2C_verduras_y_pasta_(Castellet_i_la_Gornal).jpg",
+    "prompt": "エスクデリャの写真に写る料理の組み合わせは？",
+    "choices": [
+      "果物・アイス・チョコ",
+      "パン・ジャム・バターだけ",
+      "飲み物だけ",
+      "肉・野菜・パスタ"
+    ],
+    "correctIndex": 3,
+    "explanation": "エスクデリャはアンドラ周辺でも親しまれる料理です。この写真は肉・野菜・パスタの入った例です。",
+    "translations": {
+      "en": {
+        "prompt": "Which combination is shown in this escudella photograph?",
+        "choices": [
+          "Fruit, ice cream and chocolate",
+          "Only bread, jam and butter",
+          "Only drinks",
+          "Meat, vegetables and pasta"
+        ],
+        "explanation": "Escudella is eaten in Andorra and neighboring areas. This photo shows a version with meat, vegetables and pasta."
+      }
+    },
+    "observationJa": "肉と野菜、パスタの入った料理です。",
+    "observationEn": "A dish with meat, vegetables and pasta is shown."
+  },
+  {
+    "id": "tp-original-image-v3-cg",
+    "country": "cg",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-cg-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saka-saka_-_pounded_and_cooked_cassava_leaves.jpg",
+    "prompt": "サカサカの写真は、どの部分を食材として利用する例？",
+    "choices": [
+      "キャッサバの葉",
+      "リンゴの種",
+      "サトウキビの根",
+      "トウモロコシの穂軸"
+    ],
+    "correctIndex": 0,
+    "explanation": "サカサカは調理したキャッサバの葉を使う料理の例です。食用には適切な加工と調理が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "Which plant part is used as food in this saka-saka photograph?",
+        "choices": [
+          "Cassava leaves",
+          "Apple seeds",
+          "Sugarcane roots",
+          "Corn cobs"
+        ],
+        "explanation": "Saka-saka is an example of a dish using cooked cassava leaves, which require appropriate processing and cooking."
+      }
+    },
+    "observationJa": "調理したキャッサバの葉です。",
+    "observationEn": "Cooked cassava leaves are shown."
+  },
+  {
+    "id": "tp-original-image-v3-mn",
+    "country": "mn",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "parentId": "tp-original-hand-v1-mn-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mongolian_Armed_Forces_share_culture_during_KQ14_140627-M-UY849-115.jpg",
+    "prompt": "モンゴルの祭典でホーミーが披露されている写真だけでは、何を確かめにくい？",
+    "choices": [
+      "画面に見える衣服",
+      "実際に聞こえる音の高さや響き",
+      "演者の外見",
+      "写っている会場の様子"
+    ],
+    "correctIndex": 1,
+    "explanation": "ホーミーは声を用いる音楽表現です。写真で演奏の様子は見られますが、音の特徴は音声を聞く必要があります。",
+    "translations": {
+      "en": {
+        "prompt": "From this photograph of a Mongolian throat-singing performance alone, what is difficult to verify?",
+        "choices": [
+          "The visible clothing",
+          "The actual pitch and sound",
+          "The performers' appearance",
+          "The visible venue"
+        ],
+        "explanation": "Throat singing is a vocal musical expression. The photo shows the performance, but audio is needed to hear its sound."
+      }
+    },
+    "observationJa": "祭典でホーミーが披露されています。",
+    "observationEn": "A throat-singing performance at a festival is shown."
+  },
+  {
+    "id": "tp-original-image-v3-sr",
+    "country": "sr",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "parentId": "tp-original-hand-v1-sr-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Street_sign_in_Paramaribo_II.JPG",
+    "prompt": "パラマリボの まちの しゃしんに ある ものは？",
+    "choices": [
+      "がっきの けんばん",
+      "りょうりの なべ",
+      "ちめいの あんない",
+      "どうぶつの えさ"
+    ],
+    "correctIndex": 2,
+    "explanation": "パラマリボは スリナムの まちです。 しゃしんには ちめいを あんないする ひょうしきが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What is shown in this Paramaribo street photo?",
+        "choices": [
+          "Instrument keys",
+          "Cooking pots",
+          "Place-name signs",
+          "Animal feed"
+        ],
+        "explanation": "Paramaribo is a city in Suriname. The photo shows place-name signs."
+      }
+    },
+    "observationJa": "ちめいの ひょうしきが あります。",
+    "observationEn": "Place-name signs are shown."
+  },
+  {
+    "id": "tp-original-image-v3-us",
+    "country": "us",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-us-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jean_Lafitte_National_Historical_Park_-_Jazz_Band_at_French_Market%2C_New_Orleans.jpg",
+    "prompt": "ニューオーリンズの しゃしんの ひとたちは なにを していますか？",
+    "choices": [
+      "スキーを する",
+      "えを かく",
+      "りょうりを する",
+      "ジャズを えんそうする"
+    ],
+    "correctIndex": 3,
+    "explanation": "ニューオーリンズは ジャズの ぶんかと ふかい つながりが ある まちです。",
+    "translations": {
+      "en": {
+        "prompt": "What are the people in the New Orleans photo doing?",
+        "choices": [
+          "Skiing",
+          "Painting",
+          "Cooking",
+          "Performing jazz"
+        ],
+        "explanation": "New Orleans has strong connections with jazz culture."
+      }
+    },
+    "observationJa": "ジャズバンドが えんそうしています。",
+    "observationEn": "A jazz band is performing."
+  },
+  {
+    "id": "tp-original-image-v3-bf",
+    "country": "bf",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-bf-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MossiMask.jpg",
+    "prompt": "はくぶつかんの モシの しゃしんは どんな もの？",
+    "choices": [
+      "かめん",
+      "くつ",
+      "コップ",
+      "とけい"
+    ],
+    "correctIndex": 0,
+    "explanation": "これは ブルキナファソの モシの ぎしきに つかわれる かめんの しりょうです。",
+    "translations": {
+      "en": {
+        "prompt": "What is shown in this Mossi museum photograph?",
+        "choices": [
+          "Mask",
+          "Shoes",
+          "Cup",
+          "Clock"
+        ],
+        "explanation": "This is a museum specimen of a ceremonial Mossi mask from Burkina Faso."
+      }
+    },
+    "observationJa": "ぎしきの かめんが みえます。",
+    "observationEn": "A ceremonial mask is shown."
+  },
+  {
+    "id": "tp-original-image-v3-ng",
+    "country": "ng",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ng-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_film_set_in_Nollywood_Awka.jpg",
+    "prompt": "ナイジェリアのアウカで撮影されたこの写真は、どんな産業の現場？",
+    "choices": [
+      "航空機整備",
+      "映画制作",
+      "造船",
+      "製鉄"
+    ],
+    "correctIndex": 1,
+    "explanation": "ナイジェリアの映画産業はノリウッドとも呼ばれます。この写真はアウカでの映画制作現場です。",
+    "translations": {
+      "en": {
+        "prompt": "What industry is shown in this photograph from Awka, Nigeria?",
+        "choices": [
+          "Aircraft maintenance",
+          "Film production",
+          "Shipbuilding",
+          "Steelmaking"
+        ],
+        "explanation": "Nigeria's film industry is also known as Nollywood. This photo shows a film set in Awka."
+      }
+    },
+    "observationJa": "アウカでの映画制作現場です。",
+    "observationEn": "Film production in Awka is shown."
+  },
+  {
+    "id": "tp-original-image-v3-ag",
+    "country": "ag",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "parentId": "tp-original-hand-v1-ag-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ANTIGUA-blackpine-1.jpg",
+    "prompt": "アンティグア・ブラックパイナップルの株と果実の写真だけでは何を確かめられない？",
+    "choices": [
+      "果実が株に付いている様子",
+      "写真で見える色",
+      "果肉の甘さ",
+      "植物の外見"
+    ],
+    "correctIndex": 2,
+    "explanation": "この写真は株と果実を写しており、果肉は写っていません。甘さには試食や糖度測定などが必要です。",
+    "translations": {
+      "en": {
+        "prompt": "What cannot be verified from this photo of Antigua Black pineapple plants and fruit?",
+        "choices": [
+          "Fruit growing on the plant",
+          "Visible colors",
+          "Sweetness of the flesh",
+          "Appearance of the plant"
+        ],
+        "explanation": "The photograph shows plants and fruit, not the flesh. Sweetness requires tasting or measurement."
+      }
+    },
+    "observationJa": "パイナップルの株と果実が写っています。",
+    "observationEn": "Pineapple plants and fruit are shown."
+  },
+  {
+    "id": "tp-original-image-v3-gy",
+    "country": "gy",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-gy-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mashramani-in-Guyana-2007-by-GuyaneseTavern.jpg",
+    "prompt": "2007年のガイアナのマシュラマニの写真は、どのような行事の記録？",
+    "choices": [
+      "個人の水泳大会",
+      "工場の組立作業",
+      "船の修理",
+      "パレード"
+    ],
+    "correctIndex": 3,
+    "explanation": "マシュラマニはガイアナの祝祭で、この写真は2007年のパレードを記録しています。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of event is documented in the 2007 Mashramani photo from Guyana?",
+        "choices": [
+          "Individual swimming race",
+          "Factory assembly",
+          "Boat repair",
+          "Parade"
+        ],
+        "explanation": "Mashramani is a festival in Guyana. This photograph documents its 2007 parade."
+      }
+    },
+    "observationJa": "2007年のパレードの様子です。",
+    "observationEn": "A 2007 parade is shown."
+  },
+  {
+    "id": "tp-original-image-v3-jm",
+    "country": "jm",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-jm-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zap_Pow.jpg",
+    "prompt": "1979年のスパニッシュ・タウンで撮影されたバンドの写真は、どの音楽文化に関係する？",
+    "choices": [
+      "レゲエ",
+      "日本の雅楽",
+      "ヨーロッパのオペラ",
+      "モンゴルのホーミー"
+    ],
+    "correctIndex": 0,
+    "explanation": "この写真にはジャマイカのレゲエバンドZap Powが写っています。音楽の実際の特徴は音源で確認できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which musical tradition is associated with the band photographed in Spanish Town in 1979?",
+        "choices": [
+          "Reggae",
+          "Japanese gagaku",
+          "European opera",
+          "Mongolian throat singing"
+        ],
+        "explanation": "The photo shows the Jamaican reggae band Zap Pow. Recordings are needed to hear its actual musical characteristics."
+      }
+    },
+    "observationJa": "1979年に演奏するレゲエバンドです。",
+    "observationEn": "A reggae band performing in 1979 is shown."
+  },
+  {
+    "id": "tp-original-image-v3-rw",
+    "country": "rw",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-rw-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Imigongo_traditional_patterns_(1).jpg",
+    "prompt": "イミゴンゴの しゃしんに みえる もようは？",
+    "choices": [
+      "すうじの 1",
+      "うずまき",
+      "ひらがなの あ",
+      "まっすぐな せん だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "イミゴンゴは ルワンダの でんとうてきな もようの げいじゅつです。",
+    "translations": {
+      "en": {
+        "prompt": "What pattern is shown in the Imigongo photo?",
+        "choices": [
+          "Number one",
+          "Spiral",
+          "Japanese letter a",
+          "Only straight lines"
+        ],
+        "explanation": "Imigongo is a traditional patterned art associated with Rwanda."
+      }
+    },
+    "observationJa": "うずまきの もようが てんじされています。",
+    "observationEn": "Spiral patterns are on display."
+  },
+  {
+    "id": "tp-original-image-v3-bo",
+    "country": "bo",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "parentId": "tp-original-photo-v2-bo",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reflection_Salar_de_Uyuni.jpg",
+    "prompt": "ウユニえんげんの しゃしんの みずに なにが うつっていますか？",
+    "choices": [
+      "サッカーボール",
+      "ピアノ",
+      "そらと くも",
+      "でんしゃ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ボリビアの ウユニえんげんでは うすく みずが たまると そらが うつることが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What is reflected in the shallow water at Salar de Uyuni?",
+        "choices": [
+          "Soccer balls",
+          "Pianos",
+          "Sky and clouds",
+          "Trains"
+        ],
+        "explanation": "At Bolivia's Salar de Uyuni, a shallow layer of water can reflect the sky."
+      }
+    },
+    "observationJa": "あさい みずに そらと くもが うつっています。",
+    "observationEn": "Sky and clouds are reflected in shallow water."
+  },
+  {
+    "id": "tp-original-image-v3-ca",
+    "country": "ca",
+    "gradeBand": "middle",
+    "domain": "language",
+    "parentId": "tp-editorial-v1-ca-languages",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bilingualstopsign.jpg",
+    "prompt": "オタワの一時停止標識の写真には、どの2言語が使われている？",
+    "choices": [
+      "日本語と韓国語",
+      "スペイン語とポルトガル語",
+      "ドイツ語とイタリア語",
+      "英語とフランス語"
+    ],
+    "correctIndex": 3,
+    "explanation": "カナダには英語とフランス語という公用語があります。この標識は両言語を併記した例です。",
+    "translations": {
+      "en": {
+        "prompt": "Which two languages appear on the stop sign in Ottawa?",
+        "choices": [
+          "Japanese and Korean",
+          "Spanish and Portuguese",
+          "German and Italian",
+          "English and French"
+        ],
+        "explanation": "Canada has English and French as official languages. This sign provides an example of both languages appearing together."
+      }
+    },
+    "observationJa": "オタワの英語・フランス語併記の標識です。",
+    "observationEn": "An English-French bilingual sign in Ottawa is shown."
   }
 ]
