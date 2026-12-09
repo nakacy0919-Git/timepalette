@@ -17174,5 +17174,1563 @@
     "contentSourceUrl": "https://whc.unesco.org/en/list/1343/",
     "sourceReviewStatus": "pending",
     "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-bn-water",
+    "country": "bn",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KAMPONG_AYER,_BRUNEI.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bn.jpg",
+      "sha256": "7e5f7eeb6005f8034e10b35ce04e10da183fd0602e6d3963b3e9bb936b47cca2"
+    },
+    "prompt": "カンポン・アイールの水上住宅の床を高くする主な理由は？",
+    "choices": [
+      "海水を淡水化する",
+      "水位変動に対応する",
+      "地熱を利用する",
+      "地下水を採取する"
+    ],
+    "correctIndex": 1,
+    "explanation": "杭で床を支え、水面より上に居住空間を確保する。",
+    "translations": {
+      "en": {
+        "prompt": "Why are Kampong Ayer homes raised above water?",
+        "choices": [
+          "To desalinate seawater",
+          "To accommodate changing water levels",
+          "To use geothermal heat",
+          "To extract groundwater"
+        ],
+        "explanation": "Stilts provide living space above changing water levels."
+      }
+    },
+    "observationJa": "カンポン・アイール",
+    "observationEn": "Kampong Ayer",
+    "contentSourceUrl": "https://www.britannica.com/place/Bandar-Seri-Begawan",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-br-basalt",
+    "country": "br",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:IG_-_Waterfall_trail_on_the_Brazilian_side_of_Iguazu_Falls,_2023.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/br.jpg",
+      "sha256": "444b4f91bf4652c3661b3f1a22c8cd429b6d32717ec2c4b5f51778c5e01666dd"
+    },
+    "prompt": "イグアスの滝の地質的背景は？",
+    "choices": [
+      "玄武岩の溶岩層と河川侵食",
+      "サンゴ礁の成長",
+      "氷河による堆積",
+      "石炭の形成"
+    ],
+    "correctIndex": 0,
+    "explanation": "玄武岩の地層を河川が侵食して滝が発達した。",
+    "translations": {
+      "en": {
+        "prompt": "What geological processes underlie Iguaçu Falls?",
+        "choices": [
+          "Basalt lava layers and river erosion",
+          "Coral reef growth",
+          "Glacial deposition",
+          "Coal formation"
+        ],
+        "explanation": "River erosion of basalt layers helped form the falls."
+      }
+    },
+    "observationJa": "ブラジル側イグアス国立公園の遊歩道",
+    "observationEn": "Viewpoint trail in Iguacu National Park, Brazil",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/355/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-bs-sand",
+    "country": "bs",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spiaggia_Exuma.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bs.jpg",
+      "sha256": "dc6b192c1a2ce520f78e8544500e62f66ac595337cf7db923f4c5cbc3634c36a"
+    },
+    "prompt": "バハマの浅海に多い白い砂の主成分は？",
+    "choices": [
+      "石炭",
+      "鉄鉱石",
+      "岩塩",
+      "炭酸カルシウム"
+    ],
+    "correctIndex": 3,
+    "explanation": "温暖な浅海では生物の殻などに由来する炭酸塩の砂が発達する。",
+    "translations": {
+      "en": {
+        "prompt": "What is a common main component of white sand in the Bahamas?",
+        "choices": [
+          "Coal",
+          "Iron ore",
+          "Rock salt",
+          "Calcium carbonate"
+        ],
+        "explanation": "Carbonate sand accumulates in warm shallow seas."
+      }
+    },
+    "observationJa": "エグズーマ諸島",
+    "observationEn": "Exuma Islands",
+    "contentSourceUrl": "https://www.britannica.com/place/The-Bahamas",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-cd-rift",
+    "country": "cd",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virunga_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cd-1.jpg",
+      "sha256": "86bc0e9e933d1337ca11271dc9b1ab4e3ff01019720ac4e03fc1121ea9d8c554"
+    },
+    "prompt": "ヴィルンガ周辺の火山活動に深く関係する地形は？",
+    "choices": [
+      "大西洋中央海嶺",
+      "ヒマラヤ山脈",
+      "東アフリカ地溝帯",
+      "アンデス山脈"
+    ],
+    "correctIndex": 2,
+    "explanation": "東アフリカ地溝帯の地殻変動が火山活動に関係する。",
+    "translations": {
+      "en": {
+        "prompt": "Which feature is associated with volcanism around Virunga?",
+        "choices": [
+          "Mid-Atlantic Ridge",
+          "Himalayas",
+          "East African Rift",
+          "Andes"
+        ],
+        "explanation": "Tectonic activity in the East African Rift is associated with volcanism."
+      }
+    },
+    "observationJa": "ヴィルンガ国立公園",
+    "observationEn": "Virunga National Park",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/63/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-cf-corridor",
+    "country": "cf",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dzanga.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cf-1.jpg",
+      "sha256": "11cd1fea1048e720d1ccc748cb06aa6c156786dd682c5423e043dd8c5e04f5a1"
+    },
+    "prompt": "ザンガ・サンガの動物の生息地の分断を減らす方法は？",
+    "choices": [
+      "国境沿いの森林を伐採する",
+      "河川を埋め立てる",
+      "保護区間の森林の連続性を維持する",
+      "各保護区を孤立させる"
+    ],
+    "correctIndex": 2,
+    "explanation": "連続した森林は野生動物の移動と個体群の交流を支える。",
+    "translations": {
+      "en": {
+        "prompt": "How can habitat fragmentation near Dzanga-Sangha be reduced?",
+        "choices": [
+          "Clear forests along borders",
+          "Fill in rivers",
+          "Maintain forest connectivity between reserves",
+          "Isolate each reserve"
+        ],
+        "explanation": "Connected forests support animal movement and population exchange."
+      }
+    },
+    "observationJa": "ザンガ・サンガ保護区",
+    "observationEn": "Dzanga-Sangha Protected Area",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1380/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-cg-seeds",
+    "country": "cg",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loxodonta_cyclotis,_Odzala-Kokoua_National_Park,_Republic_of_the_Congo_53146541.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cg-2.jpg",
+      "sha256": "400057ee27cab161b6086f58400c44990ab7fc46ee231bf1b2206c3b06703f91"
+    },
+    "prompt": "オザラ・コクアのマルミミゾウが森林の更新に果たす役割は？",
+    "choices": [
+      "土壌中の窒素を直接固定する",
+      "果実を食べ種子を散布する",
+      "岩石を分解して鉱石を作る",
+      "樹木の受粉をすべて担う"
+    ],
+    "correctIndex": 1,
+    "explanation": "ゾウは果実を食べ、移動先で種子を排出する。",
+    "translations": {
+      "en": {
+        "prompt": "How do forest elephants help forest regeneration?",
+        "choices": [
+          "Directly fix soil nitrogen",
+          "Eat fruit and disperse seeds",
+          "Break rocks into ore",
+          "Pollinate all trees"
+        ],
+        "explanation": "Elephants disperse seeds after consuming fruit."
+      }
+    },
+    "observationJa": "コンゴ共和国の景観（Loxodonta cyclotis, Odzala-Kokoua National Park, Republic of the Congo 53146541）",
+    "observationEn": "Loxodonta cyclotis, Odzala-Kokoua National Park, Republic of the Congo 53146541",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/692/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-cm-sahel",
+    "country": "cm",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_herd_of_Camels_off_the_Northern_part_of_the_Waza_National_Park_03.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cm-2.jpg",
+      "sha256": "7cd3f08bda24939fd7d085b17bd22b468c8e761411d815abe9c41201a4f02d59"
+    },
+    "prompt": "ワザ国立公園周辺の乾季の牧畜に特に重要な資源は？",
+    "choices": [
+      "水場と放牧地",
+      "海氷と氷河",
+      "サンゴ礁と潮汐",
+      "地熱と温泉"
+    ],
+    "correctIndex": 0,
+    "explanation": "乾季には水や飼料が不足しやすい。",
+    "translations": {
+      "en": {
+        "prompt": "Which resources matter most for dry-season pastoralism around Waza?",
+        "choices": [
+          "Water sources and pasture",
+          "Sea ice and glaciers",
+          "Coral reefs and tides",
+          "Geothermal heat and springs"
+        ],
+        "explanation": "Water and forage are often scarce during the dry season."
+      }
+    },
+    "observationJa": "カメルーンの景観（A herd of Camels off the Northern part of the Waza National Park 03）",
+    "observationEn": "A herd of Camels off the Northern part of the Waza National Park 03",
+    "contentSourceUrl": "https://www.britannica.com/place/Cameroon",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-dz-rockart",
+    "country": "dz",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_tassili_of_Algeria.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/dz.jpg",
+      "sha256": "4c428d9de9d93d20460f4bc01447e212ba8aae16f9c6334875520f8add0b5823"
+    },
+    "prompt": "タッシリ・ナジェールの岩絵に見られる家畜や動物は、サハラの過去について何を示唆するか？",
+    "choices": [
+      "常に現在と同じ乾燥状態だった",
+      "常に氷床に覆われていた",
+      "常に海底だった",
+      "より湿潤な時期があった"
+    ],
+    "correctIndex": 3,
+    "explanation": "岩絵は過去の動物相や牧畜を伝え、環境変化の手がかりとなる。",
+    "translations": {
+      "en": {
+        "prompt": "What do animal images in Tassili n'Ajjer rock art suggest about the Sahara?",
+        "choices": [
+          "It was always as dry as today",
+          "It was always ice-covered",
+          "It was always underwater",
+          "It had wetter periods"
+        ],
+        "explanation": "Rock art records past fauna and pastoral life."
+      }
+    },
+    "observationJa": "タッシリ・ナジェール",
+    "observationEn": "Tassili n'Ajjer",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/179/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-eh-upwelling",
+    "country": "eh",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dakhla,_Western_Sahara.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/eh-1.jpg",
+      "sha256": "1c728bb35ef3a5c6cdfc621a31fa826e9431ab70eebf63afa516d88ffde5f40d"
+    },
+    "prompt": "ダフラ沖を含む北西アフリカ沿岸の湧昇流が表層へ運ぶものは？",
+    "choices": [
+      "河川の土砂だけ",
+      "海底の溶岩",
+      "大陸氷河の氷",
+      "栄養塩に富む深層水"
+    ],
+    "correctIndex": 3,
+    "explanation": "湧昇流は栄養塩を供給し、植物プランクトンの生産を支える。",
+    "translations": {
+      "en": {
+        "prompt": "What does upwelling off northwestern Africa bring toward the surface?",
+        "choices": [
+          "Only river sediment",
+          "Seabed lava",
+          "Continental glacier ice",
+          "Nutrient-rich deep water"
+        ],
+        "explanation": "Upwelling supplies nutrients supporting phytoplankton production."
+      }
+    },
+    "observationJa": "ダフラ半島とラグーン",
+    "observationEn": "Dakhla Peninsula and Lagoon",
+    "contentSourceUrl": "https://oceanservice.noaa.gov/facts/upwelling.html",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-ga-mosaic",
+    "country": "ga",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:La-lop%C3%A9-gabon.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ga-2.jpg",
+      "sha256": "2165b685ccd47165946de79ea2facbc8f25cdffff542a421efb8d75bafde60d0"
+    },
+    "prompt": "ロペ＝オカンダの森林とサバンナが隣接する景観は何の研究に適しているか？",
+    "choices": [
+      "極地の氷床",
+      "海洋のサンゴ白化",
+      "植生と長期的な環境変化",
+      "海底の潮汐"
+    ],
+    "correctIndex": 2,
+    "explanation": "森林と草原の境界は気候や火、土地利用の影響を考える資料となる。",
+    "translations": {
+      "en": {
+        "prompt": "What can the forest–savanna mosaic at Lopé-Okanda help researchers study?",
+        "choices": [
+          "Polar ice sheets",
+          "Coral bleaching",
+          "Vegetation and long-term environmental change",
+          "Seabed tides"
+        ],
+        "explanation": "Vegetation boundaries help study climate, fire and land use."
+      }
+    },
+    "observationJa": "ロペ＝オカンダの生態系と文化的景観",
+    "observationEn": "Ecosystem and Relict Cultural Landscape of Lopé-Okanda",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1147/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-gd-coast",
+    "country": "gd",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Anse_beach,_Grenada.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gd-1.jpg",
+      "sha256": "33e41acb541f9074d6d4023ca6129014c5fa9934d130ef994ca73dca26054cf0"
+    },
+    "prompt": "グランド・アンスのような砂浜観光地で侵食への備えとなる土地利用策は？",
+    "choices": [
+      "海岸線に建物を密集させる",
+      "建物を海岸から後退させる",
+      "砂浜全体を舗装する",
+      "砂丘を取り除く"
+    ],
+    "correctIndex": 1,
+    "explanation": "海岸の変動に必要な空間を確保することで被害を軽減しやすくなる。",
+    "translations": {
+      "en": {
+        "prompt": "Which land-use measure reduces exposure to coastal erosion at beaches such as Grand Anse?",
+        "choices": [
+          "Build densely at the shoreline",
+          "Set buildings back from shore",
+          "Pave the whole beach",
+          "Remove dunes"
+        ],
+        "explanation": "Allowing space for shoreline change can reduce exposure."
+      }
+    },
+    "observationJa": "グランド・アンス・ビーチ",
+    "observationEn": "Grand Anse Beach",
+    "contentSourceUrl": "https://www.ipcc.ch/report/ar6/wg2/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-gn-watershed",
+    "country": "gn",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mont_Nimba_landscape.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gn-1.jpg",
+      "sha256": "5cdf759a6f0d4443b3d1a0b9247e511c710d2f892d7aa4168c3c303736a83c13"
+    },
+    "prompt": "ニンバ山のような山地の森林保全が下流にも重要なのはなぜか？",
+    "choices": [
+      "土砂流出や急激な流出を緩和しうる",
+      "降水を停止できる",
+      "海水を直接淡水に変える",
+      "地震を防止できる"
+    ],
+    "correctIndex": 0,
+    "explanation": "森林の植生や土壌は浸透を助け、条件によって侵食を抑える。",
+    "translations": {
+      "en": {
+        "prompt": "Why can mountain forest conservation benefit downstream rivers?",
+        "choices": [
+          "It can moderate erosion and rapid runoff",
+          "It stops rainfall",
+          "It directly desalinates seawater",
+          "It prevents earthquakes"
+        ],
+        "explanation": "Forest vegetation and soils support infiltration and can limit erosion."
+      }
+    },
+    "observationJa": "ニンバ山厳正自然保護区",
+    "observationEn": "Mount Nimba Strict Nature Reserve",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/155/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-gq-bioko",
+    "country": "gq",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pico_Basil%C3%A9.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gq-1.jpg",
+      "sha256": "21da2499347475ba95916b6f91965208cfac910d5a17a4a3c76060ba96e790df"
+    },
+    "prompt": "ピコ・バシレがあるビオコ島の形成に深く関係する作用は？",
+    "choices": [
+      "火山活動",
+      "河口の堆積",
+      "氷河の堆積",
+      "サンゴ礁の成長だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ビオコ島はカメルーン火山列に属する火山島である。",
+    "translations": {
+      "en": {
+        "prompt": "Which process formed Bioko, home to Pico Basilé?",
+        "choices": [
+          "Volcanism",
+          "River-mouth deposition",
+          "Glacial deposition",
+          "Coral growth alone"
+        ],
+        "explanation": "Bioko is a volcanic island in the Cameroon volcanic line."
+      }
+    },
+    "observationJa": "ピコ・バシレ",
+    "observationEn": "Pico Basilé",
+    "contentSourceUrl": "https://www.britannica.com/place/Bioko",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-gw-independence",
+    "country": "gw",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_building_independence_Guinea-Bissau_Madina_de_Bo%C3%A9.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gw-2.jpg",
+      "sha256": "8d29ed46061d40c061da196c4d3339ff5c3fc68ebbe6215b4fc12696a7261bb8"
+    },
+    "prompt": "1973年に独立を宣言したギニアビサウが独立を目指した相手国は？",
+    "choices": [
+      "ベルギー",
+      "ドイツ",
+      "イタリア",
+      "ポルトガル"
+    ],
+    "correctIndex": 3,
+    "explanation": "1973年に独立を宣言し、ポルトガルは1974年に承認した。",
+    "translations": {
+      "en": {
+        "prompt": "Which colonial power did Guinea-Bissau seek independence from in 1973?",
+        "choices": [
+          "Belgium",
+          "Germany",
+          "Italy",
+          "Portugal"
+        ],
+        "explanation": "Independence was declared in 1973 and recognized by Portugal in 1974."
+      }
+    },
+    "observationJa": "ギニアビサウ・マディナ・ド・ボエの建物",
+    "observationEn": "Bissau Guinea Bissau buildings",
+    "contentSourceUrl": "https://www.britannica.com/place/Guinea-Bissau",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-jm-maroons",
+    "country": "jm",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Mountains,_Jamaica.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jm-1.jpg",
+      "sha256": "d9c28624a95b2b1def2ef65af46049788bcd09bce5ab9529a64e871abd31a7d6"
+    },
+    "prompt": "ブルー・アンド・ジョン・クロウ山地は、植民地時代のどの集団の抵抗と関係するか？",
+    "choices": [
+      "ローマ軍団",
+      "ヴァイキング",
+      "マルーン",
+      "ハンザ商人"
+    ],
+    "correctIndex": 2,
+    "explanation": "奴隷制から逃れた人々を含むマルーンは山地で共同体を築き抵抗した。",
+    "translations": {
+      "en": {
+        "prompt": "Whose resistance is associated with Jamaica's Blue and John Crow Mountains?",
+        "choices": [
+          "Roman legions",
+          "Vikings",
+          "Maroons",
+          "Hanseatic merchants"
+        ],
+        "explanation": "Maroons, including people who escaped slavery, built mountain communities and resisted colonial rule."
+      }
+    },
+    "observationJa": "ブルー・アンド・ジョン・クロウ・マウンテンズ",
+    "observationEn": "Blue and John Crow Mountains",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1356/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-kg-osh",
+    "country": "kg",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osh_sulaiman_Too.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kg-1.jpg",
+      "sha256": "b30d0f5da582604ba559d3694e8ba7a32717a345c550903f73dd1e21f39c6e4f"
+    },
+    "prompt": "スライマン＝トー聖山があるオシュの歴史的発展を支えた交易網は？",
+    "choices": [
+      "パナマ運河",
+      "シルクロード",
+      "大西洋三角貿易",
+      "北極航路"
+    ],
+    "correctIndex": 1,
+    "explanation": "オシュは中央アジアの交易路に位置し、聖山には巡礼の伝統がある。",
+    "translations": {
+      "en": {
+        "prompt": "Which historic trade network supported Osh, home to Sulaiman-Too?",
+        "choices": [
+          "Panama Canal",
+          "Silk Roads",
+          "Atlantic triangular trade",
+          "Arctic routes"
+        ],
+        "explanation": "Osh lay on Central Asian trade routes and has a pilgrimage tradition."
+      }
+    },
+    "observationJa": "スライマン＝トー聖山",
+    "observationEn": "Sulaiman-Too Sacred Mountain",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1230/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-kw-failaka",
+    "country": "kw",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archeological_site_of_Failaka,Kuwait.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kw-1.jpg",
+      "sha256": "612edc1f3a51ecc8db1c2e7740ee0927d085d5f639075fac9909267e82d066f9"
+    },
+    "prompt": "ファイラカ島でギリシャ系と西アジア系の建築文化の交流が見られる時代は？",
+    "choices": [
+      "冷戦期",
+      "ヘレニズム時代",
+      "産業革命期",
+      "明治時代"
+    ],
+    "correctIndex": 1,
+    "explanation": "アレクサンドロス大王以後、ギリシャ系文化と西アジア文化が交流した。",
+    "translations": {
+      "en": {
+        "prompt": "Which period is represented by Greek and West Asian architectural interaction on Failaka?",
+        "choices": [
+          "Cold War",
+          "Hellenistic period",
+          "Industrial Revolution",
+          "Meiji period"
+        ],
+        "explanation": "Greek and West Asian traditions interacted after Alexander's conquests."
+      }
+    },
+    "observationJa": "ファイラカ島の考古遺跡",
+    "observationEn": "Archaeological Sites of Failaka Island",
+    "contentSourceUrl": "https://whc.unesco.org/en/tentativelists/6800/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-li-principality",
+    "country": "li",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liechtenstein_Schloss_Vaduz.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/li-1.jpg",
+      "sha256": "f30b80e4f538b20265a246f89cb7cb0624d3091a05fbefa172098297d01c64c1"
+    },
+    "prompt": "リヒテンシュタイン公国が1719年に成立した際、所属していた国家の枠組みは？",
+    "choices": [
+      "神聖ローマ帝国",
+      "オスマン帝国",
+      "ロシア帝国",
+      "フランス第一帝政"
+    ],
+    "correctIndex": 0,
+    "explanation": "1719年、神聖ローマ帝国内に公国が成立した。",
+    "translations": {
+      "en": {
+        "prompt": "Within which political entity was Liechtenstein established as a principality in 1719?",
+        "choices": [
+          "Holy Roman Empire",
+          "Ottoman Empire",
+          "Russian Empire",
+          "First French Empire"
+        ],
+        "explanation": "It was established within the Holy Roman Empire."
+      }
+    },
+    "observationJa": "ファドゥーツ城",
+    "observationEn": "Vaduz Castle",
+    "contentSourceUrl": "https://www.britannica.com/place/Liechtenstein",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-lr-settlement",
+    "country": "lr",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Providence_Island.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lr-2.jpg",
+      "sha256": "0bfea08bc96fbefee1e2e21320d2e691e7d2a84cdf274739031e8bcfe2e8b959"
+    },
+    "prompt": "プロビデンス島にゆかりのある19世紀初頭の入植事業は、1847年のどの国の独立につながったか？",
+    "choices": [
+      "ガーナ",
+      "セネガル",
+      "ケニア",
+      "リベリア"
+    ],
+    "correctIndex": 3,
+    "explanation": "米国からの自由黒人や解放奴隷などの移住がリベリアの成立につながった。",
+    "translations": {
+      "en": {
+        "prompt": "Which country's independence in 1847 followed early nineteenth-century settlement associated with Providence Island?",
+        "choices": [
+          "Ghana",
+          "Senegal",
+          "Kenya",
+          "Liberia"
+        ],
+        "explanation": "Settlement by free and formerly enslaved Black people from the United States contributed to Liberia's establishment."
+      }
+    },
+    "observationJa": "リベリアの景観（Providence Island）",
+    "observationEn": "Providence Island",
+    "contentSourceUrl": "https://www.britannica.com/place/Liberia",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-lu-fortress",
+    "country": "lu",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luxembourg_(LU),_Fort_Obergr%C3%BCnewald_--_2023_--_8127.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lu-2.jpg",
+      "sha256": "816a6cc23d27080e7dfc9d550e5cd401341032465f6d73b05f5a0f3537d67e76"
+    },
+    "prompt": "ルクセンブルク市の要塞が欧州史で重要だった理由は？",
+    "choices": [
+      "北米大陸横断鉄道",
+      "太平洋の捕鯨",
+      "大国間の戦略的な立地",
+      "インド洋の香辛料貿易"
+    ],
+    "correctIndex": 2,
+    "explanation": "欧州の諸勢力の間に位置する重要な要塞都市だった。",
+    "translations": {
+      "en": {
+        "prompt": "Why were Luxembourg City's fortifications historically important?",
+        "choices": [
+          "North American transcontinental railroads",
+          "Pacific whaling",
+          "Strategic location between European powers",
+          "Indian Ocean spice trade"
+        ],
+        "explanation": "Luxembourg was a major fortified city between competing European powers."
+      }
+    },
+    "observationJa": "ルクセンブルクの景観（Luxembourg (LU), Fort Obergrünewald -- 2023 -- 8127）",
+    "observationEn": "Luxembourg (LU), Fort Obergrünewald -- 2023 -- 8127",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/699/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-mc-dynasty",
+    "country": "mc",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prince%27s_Palace_of_Monaco.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mc-1.jpg",
+      "sha256": "a3806067f6e4382b1ea77a2126db4a5dc5f71940a1f33aa2400e4d76f2778dd7"
+    },
+    "prompt": "モナコ大公宮殿と長い歴史を持つ統治家系は？",
+    "choices": [
+      "テューダー家",
+      "メディチ家",
+      "グリマルディ家",
+      "ロマノフ家"
+    ],
+    "correctIndex": 2,
+    "explanation": "グリマルディ家は中世末からモナコの統治史と深く結び付いてきた。",
+    "translations": {
+      "en": {
+        "prompt": "Which ruling family has a long association with Monaco's Prince's Palace?",
+        "choices": [
+          "Tudor",
+          "Medici",
+          "Grimaldi",
+          "Romanov"
+        ],
+        "explanation": "The Grimaldi family has been associated with Monaco's rule since the late Middle Ages."
+      }
+    },
+    "observationJa": "モナコ大公宮殿",
+    "observationEn": "Prince's Palace of Monaco",
+    "contentSourceUrl": "https://www.britannica.com/place/Monaco",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-md-karst",
+    "country": "md",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_Orheiul_Vechi,_Orhei,_Moldavia,_2023-11-02,_DD_23.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/md-2.jpg",
+      "sha256": "d46ec97b1d6627a29fc9dd520f0b2b908c9d4449fde33a3145372dc6f553ad06"
+    },
+    "prompt": "オルヘイ・ヴェキ周辺の石灰岩の洞窟形成に関わる化学的作用は？",
+    "choices": [
+      "太陽光による花崗岩の合成",
+      "弱酸性の水による溶食",
+      "海水による石炭の生成",
+      "氷河による溶岩の噴出"
+    ],
+    "correctIndex": 1,
+    "explanation": "炭酸を含む水は石灰岩を溶かし、カルスト地形の形成に関わる。",
+    "translations": {
+      "en": {
+        "prompt": "Which chemical process contributes to limestone cave formation around Orheiul Vechi?",
+        "choices": [
+          "Granite synthesis by sunlight",
+          "Dissolution by weakly acidic water",
+          "Coal formation by seawater",
+          "Lava eruption by glaciers"
+        ],
+        "explanation": "Carbonic acid in water can dissolve limestone and produce karst features."
+      }
+    },
+    "observationJa": "モルドバの景観（Monasterio Orheiul Vechi, Orhei, Moldavia, 2023-11-02, DD 23）",
+    "observationEn": "Monasterio Orheiul Vechi, Orhei, Moldavia, 2023-11-02, DD 23",
+    "contentSourceUrl": "https://www.usgs.gov/special-topics/water-science-school/science/sinkholes",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-mn-pastoralism",
+    "country": "mn",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley_02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mn-1.jpg",
+      "sha256": "30b4efca9678c83450a35a5765d519d7a5231f4f42a5ab740d77738b17fcfb75"
+    },
+    "prompt": "オルホン渓谷で遊牧民が家畜と季節的に移動する主な目的は？",
+    "choices": [
+      "季節ごとの水と牧草の利用",
+      "同じ牧草の使い切り",
+      "海水の利用",
+      "農地の舗装"
+    ],
+    "correctIndex": 0,
+    "explanation": "移動は水と牧草の季節的な分布に対応する牧畜戦略である。",
+    "translations": {
+      "en": {
+        "prompt": "Why do pastoralists move livestock seasonally in the Orkhon Valley?",
+        "choices": [
+          "To use seasonal water and pasture",
+          "To exhaust the same pasture",
+          "To use seawater",
+          "To pave farmland"
+        ],
+        "explanation": "Mobility adapts livestock raising to seasonal water and forage availability."
+      }
+    },
+    "observationJa": "モンゴルの景観（Goats in Orkhon Valley 02）",
+    "observationEn": "Goats in Orkhon Valley 02",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1081/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-ne-dunes",
+    "country": "ne",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Today%C2%B4s_CBERS4_MUX_A%C3%AFr_and_T%C3%A9n%C3%A9r%C3%A9_Natural_Reserves_image._UNESCO_World_Heritage_Site_in_Northern_Niger.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ne-2.jpg",
+      "sha256": "af41dc5629bae186d64beba993f10f68968742dbbd5513206a826e98038e31ce"
+    },
+    "prompt": "アイール山地とテネレ砂漠の砂丘形成を主に担う作用は？",
+    "choices": [
+      "氷床による岩石の溶食",
+      "河川によるサンゴの成長",
+      "地震による淡水化",
+      "風による砂の運搬と堆積"
+    ],
+    "correctIndex": 3,
+    "explanation": "風が砂粒を運び、風速や地形に応じて堆積させる。",
+    "translations": {
+      "en": {
+        "prompt": "What chiefly forms dunes in the Aïr and Ténéré region?",
+        "choices": [
+          "Ice-sheet dissolution of rock",
+          "Coral growth by rivers",
+          "Earthquake-driven desalination",
+          "Wind transport and deposition of sand"
+        ],
+        "explanation": "Wind transports and deposits sand according to terrain and wind conditions."
+      }
+    },
+    "observationJa": "ニジェールの景観（Today´s CBERS4 MUX Aïr and Ténéré Natural Reserves image. UNESCO World Heritage Site in Northern Niger）",
+    "observationEn": "Today´s CBERS4 MUX Aïr and Ténéré Natural Reserves image. UNESCO World Heritage Site in Northern Niger",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/573/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-ni-leon",
+    "country": "ni",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le%C3%B3n_Cathedral,_Nicaragua_(181123419).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ni-2.jpg",
+      "sha256": "d88a7f5b0bdd9a29f7da2ef6e8dde139fe6092c55b93116451b67193104f6fc8"
+    },
+    "prompt": "レオン大聖堂が伝えるニカラグアの植民地時代の宗教文化は？",
+    "choices": [
+      "北欧のルター派",
+      "日本の神道",
+      "インドのジャイナ教",
+      "スペインから伝わったカトリック"
+    ],
+    "correctIndex": 3,
+    "explanation": "スペインの植民地支配を背景にカトリックが広まった。",
+    "translations": {
+      "en": {
+        "prompt": "Which colonial religious tradition is reflected in León Cathedral?",
+        "choices": [
+          "Northern European Lutheranism",
+          "Japanese Shinto",
+          "Indian Jainism",
+          "Catholicism introduced from Spain"
+        ],
+        "explanation": "Catholicism spread under Spanish colonial rule."
+      }
+    },
+    "observationJa": "ニカラグアの景観（León Cathedral, Nicaragua (181123419)）",
+    "observationEn": "León Cathedral, Nicaragua (181123419)",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1236/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-nr-limestone",
+    "country": "nr",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Living_on_a_Blue_Planet_-_Nauru.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nr-2.jpg",
+      "sha256": "91c2026a5508de3166608c5fdaf4b76a935cfd9ba5f3628b5eaa7a311a020dff"
+    },
+    "prompt": "ナウルのような隆起サンゴ礁の島に広く分布する岩石は？",
+    "choices": [
+      "粘板岩",
+      "片麻岩",
+      "石灰岩",
+      "花崗岩"
+    ],
+    "correctIndex": 2,
+    "explanation": "サンゴ礁由来の石灰岩が隆起して島を形づくる。",
+    "translations": {
+      "en": {
+        "prompt": "Which rock is widespread on raised coral islands such as Nauru?",
+        "choices": [
+          "Slate",
+          "Gneiss",
+          "Limestone",
+          "Granite"
+        ],
+        "explanation": "Uplifted reef limestone shapes the island."
+      }
+    },
+    "observationJa": "ナオエロ（旧称ナウル）の海岸",
+    "observationEn": "Anibare Bay Nauru",
+    "contentSourceUrl": "https://www.britannica.com/place/Nauru",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-ps-pilgrimage",
+    "country": "ps",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity,_Bethlehem,_Palestine.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ps-1.jpg",
+      "sha256": "46a0a4a1cbd06d44a8f7818af1c2f610e983e1dd2edc249cead9d789affd8c73"
+    },
+    "prompt": "ベツレヘムの降誕教会がキリスト教の巡礼地となった理由は？",
+    "choices": [
+      "教皇庁の所在地",
+      "イエスの誕生地とする伝承",
+      "ローマ元老院の所在地",
+      "宗教改革の発祥地"
+    ],
+    "correctIndex": 1,
+    "explanation": "キリスト教の伝承ではイエスが生まれた場所とされる。",
+    "translations": {
+      "en": {
+        "prompt": "Why did the Church of the Nativity become a Christian pilgrimage site?",
+        "choices": [
+          "It housed the papal government",
+          "Tradition identifies it as Jesus' birthplace",
+          "It housed the Roman Senate",
+          "The Reformation began there"
+        ],
+        "explanation": "Christian tradition identifies the site with the birth of Jesus."
+      }
+    },
+    "observationJa": "ベツレヘムの降誕教会",
+    "observationEn": "Church of the Nativity, Bethlehem",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1433/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-sb-atoll",
+    "country": "sb",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_Rennell-112649.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sb-1.jpg",
+      "sha256": "630ec7fdd96b67c813a649c91648a57f5f1f11f5be588abb10511b7704cb7a71"
+    },
+    "prompt": "東レンネルのような隆起環礁ができる過程は？",
+    "choices": [
+      "海中で形成されたサンゴ礁が隆起する",
+      "河口の泥が花崗岩になる",
+      "氷河がサンゴを形成する",
+      "風が海底の玄武岩を積む"
+    ],
+    "correctIndex": 0,
+    "explanation": "海中のサンゴ礁の地盤が隆起すると石灰岩の島となる。",
+    "translations": {
+      "en": {
+        "prompt": "How does a raised coral atoll such as East Rennell form?",
+        "choices": [
+          "A marine coral reef is uplifted",
+          "River mud becomes granite",
+          "Glaciers create coral",
+          "Wind piles up submarine basalt"
+        ],
+        "explanation": "Uplift of a marine reef exposes limestone above sea level."
+      }
+    },
+    "observationJa": "ソロモン諸島の景観（East Rennell-112649）",
+    "observationEn": "East Rennell-112649",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/854/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-sc-endemic",
+    "country": "sc",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_Mai_Nature_Reserve-109518.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sc-1.jpg",
+      "sha256": "6db4c4bf21c89ad1ef7acb2582ac88e656d6cb5f9f2d0e0c24979f4e50ba03a2"
+    },
+    "prompt": "ヴァレ・ド・メのような島の固有種の分布を考える際に重要な要因は？",
+    "choices": [
+      "長期的な地理的隔離",
+      "恒常的な大陸間陸橋",
+      "全種の自由な移動",
+      "一年中の永久凍土"
+    ],
+    "correctIndex": 0,
+    "explanation": "島の隔離は生物の移動を制限し、独自の生物相の維持に関わる。",
+    "translations": {
+      "en": {
+        "prompt": "Which factor helps explain endemic species in Vallée de Mai?",
+        "choices": [
+          "Long-term geographic isolation",
+          "Permanent continental land bridges",
+          "Unrestricted movement of all species",
+          "Year-round permafrost"
+        ],
+        "explanation": "Island isolation limits dispersal and helps distinctive biota persist."
+      }
+    },
+    "observationJa": "セーシェルの景観（Vallée de Mai Nature Reserve-109518）",
+    "observationEn": "Vallée de Mai Nature Reserve-109518",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/261/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-sg-rubber",
+    "country": "sg",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Singapore_Botanic_Gardens.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sg-1.jpg",
+      "sha256": "8e00e0461696bf36ed3eee455b53f2fb554fdf77b897a1e86b4c1bc54e04b835"
+    },
+    "prompt": "シンガポール植物園の研究が19世紀末以降の東南アジアの産業発展に貢献した作物は？",
+    "choices": [
+      "ライ麦",
+      "オリーブ",
+      "テンサイ",
+      "ゴムノキ"
+    ],
+    "correctIndex": 3,
+    "explanation": "植物園は天然ゴムの栽培や採取技術の発展に貢献した。",
+    "translations": {
+      "en": {
+        "prompt": "Which crop was central to Singapore Botanic Gardens' contribution to regional industry?",
+        "choices": [
+          "Rye",
+          "Olives",
+          "Sugar beet",
+          "Rubber trees"
+        ],
+        "explanation": "The gardens contributed to rubber cultivation and tapping techniques."
+      }
+    },
+    "observationJa": "シンガポール植物園",
+    "observationEn": "Singapore Botanic Gardens",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1483/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-sm-republic",
+    "country": "sm",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passo_delle_Streghe_-_Monte_Titano_-_San_Marino_-_GT_05_-_2024_04_30.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sm-1.jpg",
+      "sha256": "29d5764c79b69d0d24ab433c61288e591bb9d929e5c415f9694077c9860ffc66"
+    },
+    "prompt": "ティターノ山の城塞があるサンマリノの歴史的な政治の特徴は？",
+    "choices": [
+      "欧州を統一した絶対王政",
+      "地中海を征服した騎士団",
+      "小規模な独立共和国の伝統",
+      "広大な植民地帝国"
+    ],
+    "correctIndex": 2,
+    "explanation": "サンマリノは長い自治と共和政の伝統を持つ。",
+    "translations": {
+      "en": {
+        "prompt": "What historical political tradition is associated with San Marino?",
+        "choices": [
+          "An absolute monarchy unifying Europe",
+          "A knightly order conquering the Mediterranean",
+          "A small independent republic",
+          "A vast colonial empire"
+        ],
+        "explanation": "San Marino has a long tradition of self-government and republican institutions."
+      }
+    },
+    "observationJa": "サンマリノの景観（Passo delle Streghe - Monte Titano - San Marino - GT 05 - 2024 04 30）",
+    "observationEn": "Passo delle Streghe - Monte Titano - San Marino - GT 05 - 2024 04 30",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1245/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-so-rockart",
+    "country": "so",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Somaliland,_Las_Geel_Caves_(29558477986).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/so-1.jpg",
+      "sha256": "5b12bafa155b5e9ebfcdf99b4ee6fb2bed5d862aa6b96b020d9be21b57f1d734"
+    },
+    "prompt": "ラース・ゲールの岩絵に描かれた牛などは先史時代のどの活動を研究する資料か？",
+    "choices": [
+      "航空輸送",
+      "牧畜",
+      "蒸気機関製造",
+      "遠洋捕鯨"
+    ],
+    "correctIndex": 1,
+    "explanation": "家畜の描写は当時の牧畜や人と動物の関係を考える資料となる。",
+    "translations": {
+      "en": {
+        "prompt": "Depictions of cattle in Laas Geel rock art provide evidence for studying which prehistoric activity?",
+        "choices": [
+          "Air transport",
+          "Pastoralism",
+          "Steam-engine manufacturing",
+          "Ocean whaling"
+        ],
+        "explanation": "Livestock imagery provides evidence about pastoral life."
+      }
+    },
+    "observationJa": "ソマリアの景観（Somaliland, Las Geel Caves (29558477986)）",
+    "observationEn": "Somaliland, Las Geel Caves (29558477986)",
+    "contentSourceUrl": "https://www.britannica.com/place/Somaliland",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-st-volcanic",
+    "country": "st",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Tom%C3%A9_-_Pico_C%C3%A3o_Grande.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/st-1.jpg",
+      "sha256": "d05041e4431391cdade61db15f1d8ccfb583cbf980341b85c6d312f074f4ef50"
+    },
+    "prompt": "ピコ・カン・グランデのような火山岩の柱状地形が残る過程は？",
+    "choices": [
+      "サンゴが陸上で成長する",
+      "周囲の岩石が侵食され硬い火山岩が残る",
+      "河口に泥が堆積する",
+      "海水が永久に凍る"
+    ],
+    "correctIndex": 1,
+    "explanation": "火山の通路などで固まった硬い岩石が侵食後に突出することがある。",
+    "translations": {
+      "en": {
+        "prompt": "How can a volcanic rock tower such as Pico Cão Grande remain?",
+        "choices": [
+          "Coral grows on land",
+          "Surrounding rock erodes leaving resistant volcanic rock",
+          "Mud accumulates at a river mouth",
+          "Seawater freezes permanently"
+        ],
+        "explanation": "Resistant rock solidified in volcanic conduits can remain after erosion."
+      }
+    },
+    "observationJa": "サントメ・プリンシペの景観（São Tomé - Pico Cão Grande）",
+    "observationEn": "São Tomé - Pico Cão Grande",
+    "contentSourceUrl": "https://www.britannica.com/science/volcanic-neck",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-sz-granite",
+    "country": "sz",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Granite_monolith.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sz-2.jpg",
+      "sha256": "7825d692d70ccf2fad13e9799f430dc3d1909d7657ffb499815d796660f25b07"
+    },
+    "prompt": "シベベ・ロックの花崗岩はどのようにできるか？",
+    "choices": [
+      "地下でマグマがゆっくり冷却する",
+      "海底にサンゴの殻が堆積する",
+      "地表の植物が圧縮される",
+      "河口の泥が凍る"
+    ],
+    "correctIndex": 0,
+    "explanation": "花崗岩は地下でマグマが冷却して結晶化した深成岩である。",
+    "translations": {
+      "en": {
+        "prompt": "How does granite, the rock forming Sibebe Rock, originate?",
+        "choices": [
+          "Magma cools slowly underground",
+          "Coral skeletons accumulate",
+          "Surface plants are compressed",
+          "River-mouth mud freezes"
+        ],
+        "explanation": "Granite is an intrusive igneous rock formed by slow crystallization."
+      }
+    },
+    "observationJa": "シベベ・ロック",
+    "observationEn": "Sibebe Rock",
+    "contentSourceUrl": "https://www.britannica.com/science/granite",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-tg-housing",
+    "country": "tg",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Koutammakou,_pays_des_Batammariba_du_Togo.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tg-1.jpg",
+      "sha256": "3a457a229875fd5fee75464b9a3b5e3a728b3e3a7641131d395c1244c2fad484"
+    },
+    "prompt": "クタマクの土造塔状住宅を人文地理から学ぶ際の適切な観点は？",
+    "choices": [
+      "外観だけによる所得の確定",
+      "住民全員の職業の断定",
+      "住宅の色による国境の確定",
+      "建材と生活様式・社会文化の関係"
+    ],
+    "correctIndex": 3,
+    "explanation": "バタマリバの土造住宅は地域の資源や暮らし、文化と結び付く。",
+    "translations": {
+      "en": {
+        "prompt": "Which human-geographical perspective is appropriate for Koutammakou's earthen tower-houses?",
+        "choices": [
+          "Determining income from appearance",
+          "Assuming identical occupations",
+          "Determining borders by house color",
+          "Links between materials, livelihoods and social culture"
+        ],
+        "explanation": "Batammariba earthen houses connect local resources, daily life and culture."
+      }
+    },
+    "observationJa": "クタマク",
+    "observationEn": "Koutammakou",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1140/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-td-guelta",
+    "country": "td",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guelta_d%27Archei_Chad.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/td-1.jpg",
+      "sha256": "a83df7cc4be21ea8e794f543ca0a880aa32e19b47c8d323a85553a00fab96694"
+    },
+    "prompt": "エネディ山地のゲルタのような岩場の水たまりが乾燥地で重要な理由は？",
+    "choices": [
+      "潮汐を止める",
+      "大陸の気温を一定にする",
+      "乾燥期にも動物の水源になりうる",
+      "砂漠全体の雨量を均一にする"
+    ],
+    "correctIndex": 2,
+    "explanation": "局所的に残る水は乾燥地の野生動物や家畜を支える。",
+    "translations": {
+      "en": {
+        "prompt": "Why are rock pools such as Ennedi's gueltas important?",
+        "choices": [
+          "They stop tides",
+          "They stabilize continental temperatures",
+          "They can supply water during dry periods",
+          "They make desert rainfall uniform"
+        ],
+        "explanation": "Localized water sources sustain animals in arid regions."
+      }
+    },
+    "observationJa": "エネディ山地とゲルタ・ダルシェイ",
+    "observationEn": "Ennedi Massif and Guelta d'Archei",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1475/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-tj-snowmelt",
+    "country": "tj",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tajikistan._Iskander-Kul.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tj-1.jpg",
+      "sha256": "ad0bf0dc3f58f698b159ccf6d4a54c563fa37b070ba361bb1a74235198a99ccb"
+    },
+    "prompt": "イスカンデルクル湖周辺の山地で融雪が河川流量に影響する理由は？",
+    "choices": [
+      "融雪で地下水が必ず凍る",
+      "積雪量と流量は無関係である",
+      "冬の積雪が暖かい季節に水となる",
+      "融雪が河川水をすべて蒸発させる"
+    ],
+    "correctIndex": 2,
+    "explanation": "積雪は水を季節的に貯留し、融雪によって河川へ水を供給する。",
+    "translations": {
+      "en": {
+        "prompt": "Why does snowmelt affect streamflow around Iskanderkul?",
+        "choices": [
+          "Snowmelt always freezes groundwater",
+          "Snowfall is unrelated to flow",
+          "Winter snow releases water in warmer seasons",
+          "Snowmelt evaporates all river water"
+        ],
+        "explanation": "Snow stores water seasonally and releases it during melting."
+      }
+    },
+    "observationJa": "イスカンデルクル湖",
+    "observationEn": "Iskanderkul Lake",
+    "contentSourceUrl": "https://www.usgs.gov/special-topics/water-science-school",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-th-ayutthaya",
+    "country": "th",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%A8%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%83%E0%B8%99%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B9%82%E0%B8%9E%E0%B8%98%E0%B8%B4%E0%B9%8C.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/th-2.jpg",
+      "sha256": "b7f85892314dfe9c55acf0c2a2048a9226b18bf56c3fdaf94bcd16acfb9382b9"
+    },
+    "prompt": "アユタヤ王朝の都が1767年に陥落した際、攻め込んだ勢力は？",
+    "choices": [
+      "オスマン帝国",
+      "ビルマのコンバウン朝",
+      "ムガル帝国",
+      "清朝"
+    ],
+    "correctIndex": 1,
+    "explanation": "1767年にコンバウン朝の軍がアユタヤを攻略した。",
+    "translations": {
+      "en": {
+        "prompt": "Which power captured Ayutthaya in 1767?",
+        "choices": [
+          "Ottoman Empire",
+          "Konbaung dynasty of Burma",
+          "Mughal Empire",
+          "Qing dynasty"
+        ],
+        "explanation": "Konbaung forces captured Ayutthaya in 1767."
+      }
+    },
+    "observationJa": "タイの景観（เศียรพระพุทธรูปในรากโพธิ์）",
+    "observationEn": "เศียรพระพุทธรูปในรากโพธิ์",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/576/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-tl-catholic",
+    "country": "tl",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_history",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tl-1.jpg",
+      "sha256": "8e7cde3423d3f4a6c0d563ff666756f807e9db4258f95d2a178873090c302f3f"
+    },
+    "prompt": "ディリのクリスト・レイ像に表れるカトリック文化の歴史的背景は？",
+    "choices": [
+      "ポルトガルとの接触と植民地支配",
+      "北欧のハンザ同盟",
+      "ロシアのシベリア進出",
+      "オランダの宗教改革のみ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ポルトガルとの交流や植民地時代の宣教がカトリック文化の形成に関わった。",
+    "translations": {
+      "en": {
+        "prompt": "Which historical background helped shape Catholic culture reflected by Cristo Rei in Dili?",
+        "choices": [
+          "Portuguese contact and colonial rule",
+          "Northern European Hanseatic League",
+          "Russian expansion into Siberia",
+          "Only the Dutch Reformation"
+        ],
+        "explanation": "Portuguese contact and colonial-era missions contributed to Catholic culture."
+      }
+    },
+    "observationJa": "クリスト・レイ",
+    "observationEn": "Cristo Rei of Dili",
+    "contentSourceUrl": "https://www.britannica.com/place/East-Timor",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-tw-damper",
+    "country": "tw",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taipei_101.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tw-2.jpg",
+      "sha256": "8372c867a6f751bb823016c8ee0666b73c1cceebd56fca7aee3e0b85eb0b428e"
+    },
+    "prompt": "台北101で強風などによる建物の揺れを軽減する装置は？",
+    "choices": [
+      "太陽熱温水器",
+      "海水淡水化装置",
+      "地中熱ヒートポンプ",
+      "同調質量ダンパー"
+    ],
+    "correctIndex": 3,
+    "explanation": "大きな質量を持つ振り子状の装置が建物の揺れを抑える。",
+    "translations": {
+      "en": {
+        "prompt": "Which device helps reduce Taipei 101's motion during strong winds?",
+        "choices": [
+          "Solar water heater",
+          "Desalination system",
+          "Ground-source heat pump",
+          "Tuned mass damper"
+        ],
+        "explanation": "A large pendulum-like mass helps reduce building motion."
+      }
+    },
+    "observationJa": "台北101",
+    "observationEn": "Taipei 101",
+    "contentSourceUrl": "https://www.taipei-101.com.tw/",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-hs-v5-ws-lava",
+    "country": "ws",
+    "gradeBand": "high",
+    "domain": "place",
+    "topic": "world_geography",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:To_Sua_Ocean_Trench,_Upolu,_Samoa_-_August_2016.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ws-1.jpg",
+      "sha256": "fe3e7ce7e35a2a79815afc7275ec286cb192f4ea79762a5caabc635272e0f4d9"
+    },
+    "prompt": "ウポル島に見られる火山岩の地形の背景は？",
+    "choices": [
+      "大陸氷床の侵食",
+      "大河川のデルタ形成",
+      "大陸衝突",
+      "海洋プレート上の火山活動"
+    ],
+    "correctIndex": 3,
+    "explanation": "サモア諸島は太平洋の火山活動で形成された。",
+    "translations": {
+      "en": {
+        "prompt": "What geological process underlies volcanic rock landscapes on Upolu?",
+        "choices": [
+          "Continental ice erosion",
+          "Major river delta formation",
+          "Continental collision",
+          "Volcanism on an oceanic plate"
+        ],
+        "explanation": "The Samoan islands formed through Pacific volcanism."
+      }
+    },
+    "observationJa": "サモアの景観（To Sua Ocean Trench, Upolu, Samoa - August 2016）",
+    "observationEn": "To Sua Ocean Trench, Upolu, Samoa - August 2016",
+    "contentSourceUrl": "https://www.britannica.com/place/Samoa-island-nation-Pacific-Ocean",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
   }
 ]
