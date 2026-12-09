@@ -1,0 +1,243 @@
+{
+  "updatedDate": "2026-12-10",
+  "ownerLane": "parallel-d",
+  "agentNumber": 2,
+  "branch": "feat/photo-quiz-parallel-d-20261210",
+  "newFile": "src/data/world-games/originalQuizImageQuestionsParallelD08.json",
+  "batch": 8,
+  "newRows": 24,
+  "laneStagedTotal": 192,
+  "domains": {
+    "lifeCulture": 4,
+    "place": 4,
+    "japanConnection": 4,
+    "time": 4,
+    "language": 4,
+    "thinkConnect": 4
+  },
+  "gradeBands": {
+    "high": 9,
+    "middle": 8,
+    "elementary": 7
+  },
+  "officialSourceContextCount": 16,
+  "status": "staged only; duplicate audit pending; actual photo rendering and final editorial review pending",
+  "topics": [
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-pg-001",
+      "country": "pg",
+      "domain": "lifeCulture",
+      "prompt": "クック初期農業遺跡では約4000年前から湿地に溝を掘る技術が発達した。農業上の主な目的は？",
+      "enPrompt": "What was the main agricultural purpose of ditches dug at the Kuk site from about 4,000 years ago?",
+      "answer": "Drain excess water",
+      "photo": "/geography/photos197/pg-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-ae-002",
+      "country": "ae",
+      "domain": "lifeCulture",
+      "prompt": "アル・アインで鉄器時代に発達したファラジという水管理技術は、それ以前の井戸を使った小規模農業と比べて何を可能にした？",
+      "enPrompt": "Compared with earlier small-scale well irrigation at Al Ain, what did the Iron Age falaj system enable?",
+      "answer": "Water delivery from distant aquifers to larger farming areas",
+      "photo": "/geography/photos197/ae-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-tg-003",
+      "country": "tg",
+      "domain": "lifeCulture",
+      "prompt": "トーゴのクタマクで見られるバタマリバの伝統的な塔状住宅は、単数形で何と呼ばれる？",
+      "enPrompt": "What is the singular name for the traditional Batammariba earthen tower-house in Koutammakou?",
+      "answer": "Takienta",
+      "photo": "/geography/photos197/tg-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-om-004",
+      "country": "om",
+      "domain": "lifeCulture",
+      "prompt": "オマーンのバットなどの遺跡が栄えた紀元前3千年紀、メソポタミアの文書に記録されたマガンの主要な輸出資源は？",
+      "enPrompt": "Which resource was ancient Magan, associated with Oman and the Bat sites, recorded as exporting in the third millennium BCE?",
+      "answer": "Copper",
+      "photo": "/geography/photos197/om-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-ag-005",
+      "country": "ag",
+      "domain": "place",
+      "prompt": "アンティグアのイングリッシュ・ハーバーが歴史的な造船・修理拠点に適していた地形上の特徴は？",
+      "enPrompt": "Which geographical features made English Harbour in Antigua suitable as a historic naval dockyard?",
+      "answer": "Deep sheltered water, a narrow entrance and surrounding hills",
+      "photo": "/geography/photos/ag.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-mw-006",
+      "country": "mw",
+      "domain": "place",
+      "prompt": "マラウイこの みずうみには たくさんの さかなが います。うみの みずと ちがって、この みずうみは おもに どんな みず？",
+      "enPrompt": "Lake Malawi is home to many fish. Unlike seawater, what type of water mainly fills this lake?",
+      "answer": "Freshwater",
+      "photo": "/geography/photos197/mw-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-kg-007",
+      "country": "kg",
+      "domain": "place",
+      "prompt": "イシククル湖のように周囲の山地から水が流れ込む湖について、流域の範囲を地図上で区切る目印は？",
+      "enPrompt": "What feature marks the outer boundary of a lake catchment such as Issyk-Kul on a topographic map?",
+      "answer": "The surrounding drainage divide",
+      "photo": "/geography/photos197/kg-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-ve-008",
+      "country": "ve",
+      "domain": "place",
+      "prompt": "ベネズエラの カナイマには テプイと よばれる やまが あります。どんな かたちの やま？",
+      "enPrompt": "What shape characterizes the tepui mountains of Canaima in Venezuela?",
+      "answer": "Flat tops and steep sides",
+      "photo": "/geography/photos197/ve-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-fm-009",
+      "country": "fm",
+      "domain": "japanConnection",
+      "prompt": "ナン・マドール遺跡で日本政府と米国政府の支援を受けて完成した、来訪者が遺跡について学ぶための施設は？",
+      "enPrompt": "Which facility at Nan Madol was completed with support from Japan and the United States to help visitors learn about the site?",
+      "answer": "Visitor centre",
+      "photo": "/geography/photos197/fm-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-cl-010",
+      "country": "cl",
+      "domain": "japanConnection",
+      "prompt": "モアイ像で知られるチリと日本は太平洋沿岸の災害リスクを共有する。両国の協力によるKIZUNAプロジェクトが中南米で育成した人材の分野は？",
+      "enPrompt": "Chile, home to the moai, shares Pacific disaster risks with Japan. What field did their KIZUNA project train people in across Latin America?",
+      "answer": "Disaster risk reduction",
+      "photo": "/geography/photos197/cl-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-zm-011",
+      "country": "zm",
+      "domain": "japanConnection",
+      "prompt": "写真のビクトリア滝があるザンベジ川では、別の地点で日本がカズングラ橋の建設を支援した。橋が結ぶ二つの国は？",
+      "enPrompt": "On the Zambezi River, shown here at Victoria Falls, Japan supported a bridge at a different location, Kazungula. Which countries does it connect?",
+      "answer": "Zambia and Botswana",
+      "photo": "/geography/photos197/zm-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-br-012",
+      "country": "br",
+      "domain": "japanConnection",
+      "prompt": "ブラジルのイグアス国立公園と日本の自然公園で、遊歩道の整備が森林への人の立ち入りを抑える効果を比較するには？",
+      "enPrompt": "How could researchers compare whether trail improvements in Brazil's Iguaçu National Park and a Japanese nature park reduce off-trail entry?",
+      "answer": "Measure off-trail entry rates before and after improvements using the same method",
+      "photo": "/geography/photos/br.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-fj-013",
+      "country": "fj",
+      "domain": "time",
+      "prompt": "フィジーのレブカが英国に割譲された1874年は、何世紀の出来事？",
+      "enPrompt": "Levuka in Fiji became a British colonial capital following cession in 1874. Which century was this?",
+      "answer": "19th century",
+      "photo": "/geography/photos197/fj-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-ye-014",
+      "country": "ye",
+      "domain": "time",
+      "prompt": "シバームの塔状住宅群は16世紀の都市景観を伝える。16世紀に属する年を選ぶと？",
+      "enPrompt": "Shibam's tower-house city preserves a sixteenth-century urban landscape. Which year is in that century?",
+      "answer": "1550",
+      "photo": "/geography/photos197/ye-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-us-015",
+      "country": "us",
+      "domain": "time",
+      "prompt": "アメリカの じゆうの めがみは 1886ねん10がつ28にちに しきてんが ひらかれました。100ねんごは なんねん？",
+      "enPrompt": "The Statue of Liberty was dedicated on October 28, 1886. What year was 100 years later?",
+      "answer": "1986",
+      "photo": "/geography/photos197/us-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-tn-016",
+      "country": "tn",
+      "domain": "time",
+      "prompt": "カルタゴが紀元前146年にローマに破壊された。この年より50年前は何年？",
+      "enPrompt": "Carthage was destroyed by Rome in 146 BCE. What year was 50 years earlier?",
+      "answer": "196 BCE",
+      "photo": "/geography/photos197/tn-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-ma-017",
+      "country": "ma",
+      "domain": "language",
+      "prompt": "モロッコの アイトベンハッドゥの ような むかしの まちを しょうかいする narrow passage の narrow は どんな いみ？",
+      "enPrompt": "What does narrow mean in the phrase narrow passage when describing Ait Ben Haddou?",
+      "answer": "Not wide",
+      "photo": "/geography/photos197/ma-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-sk-018",
+      "country": "sk",
+      "domain": "language",
+      "prompt": "スロバキアの むかしの たてものを しょうかいする hilltop の hill は なに？",
+      "enPrompt": "What does hill mean in hilltop when describing a historic building in Slovakia?",
+      "answer": "Hill",
+      "photo": "/geography/photos197/sk-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-ua-019",
+      "country": "ua",
+      "domain": "language",
+      "prompt": "ウクライナの せいソフィアだいせいどうの まるい やねを しょうかいするとき、dome は どんな かたち？",
+      "enPrompt": "What shape does dome describe when talking about Saint Sophia Cathedral in Kyiv?",
+      "answer": "A rounded roof like an upside-down bowl",
+      "photo": "/geography/photos197/ua-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-kn-020",
+      "country": "kn",
+      "domain": "language",
+      "prompt": "セントクリストファー・ネービスの Brimstone Hill Fortress の fortress は どんな たてもの？",
+      "enPrompt": "What does fortress mean in Brimstone Hill Fortress?",
+      "answer": "A fortified defensive structure",
+      "photo": "/geography/photos197/kn-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-bh-021",
+      "country": "bh",
+      "domain": "thinkConnect",
+      "prompt": "バーレーンの遺跡周辺で出土した陶器がメソポタミアから運ばれたという仮説を検証するには？",
+      "enPrompt": "How could archaeologists test whether pottery excavated near Qal'at al-Bahrain originated in Mesopotamia?",
+      "answer": "Compare clay composition with candidate source clays",
+      "photo": "/geography/photos/bh.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-mx-022",
+      "country": "mx",
+      "domain": "thinkConnect",
+      "prompt": "テオティワカンの建造物の影の長さを季節によって比較する実験で、太陽高度の違いを調べるには、毎回どの条件をそろえる？",
+      "enPrompt": "To compare seasonal solar elevation using shadows at Teotihuacan, what conditions should be kept consistent?",
+      "answer": "Use the same structure and location at the same local solar time",
+      "photo": "/geography/photos197/mx-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-ru-023",
+      "country": "ru",
+      "domain": "thinkConnect",
+      "prompt": "バイカル湖の深い水の溶存酸素がどのように分布しているかを調べるには？",
+      "enPrompt": "How could scientists investigate the distribution of dissolved oxygen in deep Lake Baikal?",
+      "answer": "Measure dissolved oxygen at multiple depths",
+      "photo": "/geography/photos197/ru-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b08-tj-024",
+      "country": "tj",
+      "domain": "thinkConnect",
+      "prompt": "イスカンデルクル湖の水面の広さが変化しているかを衛星写真で比較するとき、季節による影響を減らすには？",
+      "enPrompt": "When comparing satellite images to detect changes in Iskanderkul's surface area, how can seasonal effects be reduced?",
+      "answer": "Compare images from the same season each year",
+      "photo": "/geography/photos197/tj-1.jpg"
+    }
+  ]
+}
