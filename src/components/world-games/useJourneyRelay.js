@@ -1,4 +1,5 @@
 import {useEffect,useRef,useState} from 'react';
+import {raceLane,setRaceRoll,applyRaceAction,finishRaceRoll,journeyStepMs} from '../../utils/independentJourney.js';
 import {connectRoomSignal} from '../../utils/roomSignalClient.js';
 const JOURNEY_ENDPOINT=(import.meta.env.VITE_WORLD_JOURNEY_API_URL||'').replace(/\/$/,'');
 import {rollJourney} from '../../utils/worldGameEngine.js';
@@ -18,16 +19,18 @@ async function request(op,session,extra={}){
 }
 export function useJourneyRoom({game,setGame,config,onGuestGame}){
  const [room,setRoom]=useState(null),[notice,setNotice]=useState(''),[roll,setRoll]=useState(null),[busy,setBusy]=useState(false);
+ const raceTimers=useRef(new Map());
+ const clearRaceTimers=()=>{for(const t of raceTimers.current.values())clearTimeout(t);raceTimers.current.clear();};
  const signalRef=useRef(null),pollRunning=useRef(false),pollAgain=useRef(false);
  const session=useRef(null),epoch=useRef(0),roomRef=useRef(null),gameRef=useRef(game),configRef=useRef(config),guestRef=useRef(onGuestGame),rollRef=useRef(null),timer=useRef(null),pollTimer=useRef(null),seq=useRef(0),guestSeq=useRef(-1),seen=useRef(new Set()),pending=useRef(null),publishing=useRef(false),acting=useRef(false),afterPublish=useRef(null),submitted=useRef(null),lastAction=useRef(null);
  gameRef.current=game;configRef.current=config;guestRef.current=onGuestGame;
  const update=value=>{roomRef.current=value;setRoom(value);};
  const reset=()=>{
-  epoch.current++;signalRef.current?.close();signalRef.current=null;pollRunning.current=false;pollAgain.current=false;clearTimeout(timer.current);clearTimeout(pollTimer.current);session.current=null;rollRef.current=null;pending.current=null;afterPublish.current=null;submitted.current=null;lastAction.current=null;publishing.current=false;acting.current=false;seen.current.clear();guestSeq.current=-1;seq.current=0;
+  epoch.current++;clearRaceTimers();signalRef.current?.close();signalRef.current=null;pollRunning.current=false;pollAgain.current=false;clearTimeout(timer.current);clearTimeout(pollTimer.current);session.current=null;rollRef.current=null;pending.current=null;afterPublish.current=null;submitted.current=null;lastAction.current=null;publishing.current=false;acting.current=false;seen.current.clear();guestSeq.current=-1;seq.current=0;
   setRoll(null);update(null);setNotice('');setBusy(false);
  };
  const close=()=>{const s=session.current,r=roomRef.current;if(s)request(r?.role==='host'?'close':'leave',s).catch(()=>{});reset();};
- useEffect(()=>()=>{const s=session.current,r=roomRef.current;if(s)request(r?.role==='host'?'close':'leave',s).catch(()=>{});epoch.current++;signalRef.current?.close();clearTimeout(timer.current);clearTimeout(pollTimer.current);},[]);
+ useEffect(()=>()=>{const s=session.current,r=roomRef.current;if(s)request(r?.role==='host'?'close':'leave',s).catch(()=>{});epoch.current++;clearRaceTimers();signalRef.current?.close();clearTimeout(timer.current);clearTimeout(pollTimer.current);},[]);
  const fail=message=>{setNotice(message);if(roomRef.current)update({...roomRef.current,status:'error'});};
  const applyView=data=>{
   if(!session.current)return;
@@ -54,7 +57,20 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
  const publish=()=>{if(roomRef.current?.role==='host'&&gameRef.current){pending.current=snapshot();void flush();}};
  useEffect(()=>{if(roomRef.current?.role==='host'&&game)publish();},[game]);
  const actHost=(action,team=null,id=null)=>{
-  const g=gameRef.current;if(rollRef.current||!acceptsJourneyAction(g,action,team))return;
+  const g=gameRef.current;
+  if(g?.race){
+   const lane=raceLane(g,team);if(!lane||lane.roll||lane.phase!==action.phase||lane.round!==action.round||lane.actionId===id)return;
+   const commit=next=>{if(next===gameRef.current)return;gameRef.current=next;setGame(next);publish();};
+   if(action.type==='roll'){
+    const travel=lane.travelEconomy?action.travel:'standard',ticket=TRAVEL_MODES[travel];if(!ticket||lane.teams[team].money<ticket.cost||lane.phase!=='select')return;
+    const values=Array.from({length:journeyDiceCount(lane)},()=>1+Math.floor(Math.random()*6));const proposed=rollJourney(lane,values,Math.random,travel);if(proposed===lane)return;
+    const plan={id:++seq.current,values,travel,round:lane.round,startAt:Date.now()+1500,steps:proposed.moveSteps??values.reduce((a,b)=>a+b,0)+ticket.extra};
+    commit(setRaceRoll(g,team,plan,id));const e=epoch.current;
+    raceTimers.current.set(team,setTimeout(()=>{raceTimers.current.delete(team);if(e===epoch.current)commit(finishRaceRoll(gameRef.current,team,plan));},Math.max(0,plan.startAt-Date.now())+4040+plan.steps*journeyStepMs(configRef.current.speed)+600));
+   }else commit(applyRaceAction(g,team,action,id));
+   return;
+  }
+  if(rollRef.current||!acceptsJourneyAction(g,action,team))return;
   if(action.type==='roll'){
    const travel=g.travelEconomy?action.travel:'standard',ticket=TRAVEL_MODES[travel];
    if(g.phase!=='select'||!Object.hasOwn(TRAVEL_MODES,travel)||!ticket||g.teams[g.turn].money<ticket.cost)return;
@@ -63,7 +79,7 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
    const plan={id:++seq.current,values,travel,round:g.round,startAt:Date.now()+1200,steps:next.moveSteps??values.reduce((a,b)=>a+b,0)+ticket.extra};
    lastAction.current=id;rollRef.current=plan;setRoll(plan);
    const steps=plan.steps;
-   afterPublish.current={id:plan.id,run:()=>{timer.current=setTimeout(()=>{rollRef.current=null;setRoll(null);gameRef.current=next;setGame(next);},Math.max(0,plan.startAt-Date.now())+2440+1600+steps*(configRef.current.speed==='fast'?230:850)+600);}};
+   afterPublish.current={id:plan.id,run:()=>{timer.current=setTimeout(()=>{rollRef.current=null;setRoll(null);gameRef.current=next;setGame(next);},Math.max(0,plan.startAt-Date.now())+2440+1600+steps*journeyStepMs(configRef.current.speed)+600);}};
    publish();
    return;
   }
