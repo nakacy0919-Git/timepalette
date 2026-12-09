@@ -801,30 +801,30 @@
       "deliveryUrl": "/geography/photos197/kh-2.jpg",
       "sha256": "2b804d9d02c8f7a259bcfa10f3db3ae3e34254aa81b0077b4634d086a7af62a2"
     },
-    "prompt": "アンコール・ワットを水面に映した写真で、風が強くなると像が乱れるのはなぜ？",
+    "prompt": "アンコール・ワットの砂岩の階段が来訪者の歩行で摩耗しているかを検証するには、どの比較が適切？",
     "choices": [
-      "水面の向きが細かく変化するため",
-      "石造建築が急に動くため",
-      "水が完全に蒸発するため",
-      "太陽光がなくなるため"
+      "通行量の異なる階段で表面形状の変化を測る",
+      "階段の名称の長さを比べる",
+      "観光客の国籍だけを比べる",
+      "撮影した写真の色数を比べる"
     ],
     "correctIndex": 0,
-    "explanation": "波によって水面の向きが変わると光の反射方向も変化します。",
+    "explanation": "通行量と摩耗の経時的な関係を調べると、歩行による影響を検討できます。ユネスコも階段の摩耗を保存上の課題として挙げています。",
     "translations": {
       "en": {
-        "prompt": "Why does Angkor Wat's reflection in water become distorted when the wind creates ripples?",
+        "prompt": "Which comparison would help test whether visitor foot traffic wears down Angkor Wat's sandstone steps?",
         "choices": [
-          "The orientation of the water surface keeps changing",
-          "The stone building moves suddenly",
-          "All the water evaporates",
-          "Sunlight disappears"
+          "Measure changes in step profiles at different levels of foot traffic",
+          "Compare the lengths of staircase names",
+          "Compare only visitors' nationalities",
+          "Compare the numbers of colours in photographs"
         ],
-        "explanation": "Ripples change the direction in which light is reflected."
+        "explanation": "Tracking step wear alongside foot traffic helps investigate its effects. UNESCO identifies wear on the steps as a conservation concern."
       }
     },
     "observationJa": "カンボジアの景観（Angkor Wat with its reflection (cropped)）",
     "observationEn": "Angkor Wat with its reflection (cropped)",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg",
+    "contentSourceUrl": "https://whc.unesco.org/en/news/1095/",
     "photoReview": {
       "location": "Angkor Wat with its reflection (cropped)",
       "author": "Satdeep Gill",
@@ -833,7 +833,7 @@
       "review": "existing-local-asset-metadata-matched; actual rendering pending",
       "reviewDate": "2026-12-10"
     },
-    "editorialReview": "contextual or stated hypothetical task; independent editorial review pending"
+    "editorialReview": "UNESCO source checked; revised after related-topic screening; final editorial review pending"
   },
   {
     "id": "tp-original-image-parallel-d-20261210-b05-vn-020",
