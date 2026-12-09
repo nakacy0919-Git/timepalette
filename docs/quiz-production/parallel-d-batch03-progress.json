@@ -1,0 +1,241 @@
+{
+  "updatedDate": "2026-12-10",
+  "ownerLane": "parallel-d",
+  "branch": "feat/photo-quiz-parallel-d-20261210",
+  "newFile": "src/data/world-games/originalQuizImageQuestionsParallelD03.json",
+  "batch": 3,
+  "newRows": 24,
+  "laneStagedTotal": 72,
+  "domains": {
+    "lifeCulture": 4,
+    "place": 4,
+    "thinkConnect": 4,
+    "japanConnection": 4,
+    "language": 4,
+    "time": 4
+  },
+  "gradeBands": {
+    "high": 7,
+    "middle": 10,
+    "elementary": 7
+  },
+  "status": "staged only; full cross-lane duplicate check pending; visual/browser and final editorial review pending",
+  "topics": [
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-gt-001",
+      "country": "gt",
+      "domain": "lifeCulture",
+      "prompt": "ティカルの石彫や壁画に刻まれた文字は、王朝の歴史を調べる資料となる。どの文明の文字か？",
+      "enPrompt": "Which writing system appears in Tikal's inscriptions that document dynastic history?",
+      "answer": "Maya script",
+      "photo": "/geography/photos197/gt-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-hn-002",
+      "country": "hn",
+      "domain": "lifeCulture",
+      "prompt": "コパンでヤシュ・クック・モが王朝を開いた427年は何世紀？",
+      "enPrompt": "Yax K'uk' Mo' founded a dynasty at Copán in 427 CE. In which century was that?",
+      "answer": "5th century",
+      "photo": "/geography/photos197/hn-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-do-003",
+      "country": "do",
+      "domain": "place",
+      "prompt": "サントドミンゴの旧市街が発達したのはオサマ川のどの部分？",
+      "enPrompt": "Which part of the Ozama River is Santo Domingo's colonial city located near?",
+      "answer": "River mouth",
+      "photo": "/geography/photos197/do-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-cu-004",
+      "country": "cu",
+      "domain": "lifeCulture",
+      "prompt": "1519年ごろに成立した旧ハバナの歴史的な街路計画が残っているかを検証するには、どんな資料を比較するとよい？",
+      "enPrompt": "Which evidence could test the survival of Old Havana's original street layout from the period around 1519?",
+      "answer": "Street maps from different dates",
+      "photo": "/geography/photos197/cu-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-bz-005",
+      "country": "bz",
+      "domain": "thinkConnect",
+      "prompt": "ベリーズのグレート・ブルー・ホール周辺の海底地形を断面図に表すために、最も必要な観測値は？",
+      "enPrompt": "Which measurement is most useful for drawing a cross-section of the seabed around Belize's Great Blue Hole?",
+      "answer": "Water depth at different positions",
+      "photo": "/geography/photos/bz.png"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-sv-006",
+      "country": "sv",
+      "domain": "japanConnection",
+      "prompt": "エルサルバドルのサンタアナ火山と日本の活火山について、火山活動を継続的に比較する際に適したデータは？",
+      "enPrompt": "Which data help compare ongoing activity at Santa Ana in El Salvador and active volcanoes in Japan?",
+      "answer": "Records of seismic activity and volcanic gases",
+      "photo": "/geography/photos197/sv-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-ni-007",
+      "country": "ni",
+      "domain": "language",
+      "prompt": "ニカラグアの León Cathedral の cathedral は どんな たてもの？",
+      "enPrompt": "What kind of building is a cathedral, as in León Cathedral?",
+      "answer": "A major church",
+      "photo": "/geography/photos197/ni-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-cr-008",
+      "country": "cr",
+      "domain": "thinkConnect",
+      "prompt": "コスタリカのアレナル火山の斜面で、同じ量の雨が降っても植生の有無で土の流出が変わるかを調べるには？",
+      "enPrompt": "How could researchers test whether vegetation affects soil loss on Arenal's slopes under equal rainfall?",
+      "answer": "Compare vegetated and bare plots with equal slopes",
+      "photo": "/geography/photos197/cr-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-pa-009",
+      "country": "pa",
+      "domain": "japanConnection",
+      "prompt": "パナマ運河を通る船で日本へ貨物を運ぶ場合、運河経由と別航路の燃料使用量を比較するために必要なデータは？",
+      "enPrompt": "To compare fuel use on a Panama Canal route to Japan and an alternative route, which data are needed?",
+      "answer": "Route distances and the ship's fuel consumption rate",
+      "photo": "/geography/photos197/pa-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-ht-010",
+      "country": "ht",
+      "domain": "lifeCulture",
+      "prompt": "ハイチのサン・スーシ宮殿を含む国立歴史公園は、19世紀初頭のどの歴史的な転換を伝える？",
+      "enPrompt": "Which historical transition is reflected by Haiti's Sans-Souci Palace and associated national history park?",
+      "answer": "The establishment of an independent state",
+      "photo": "/geography/photos197/ht-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-jm-011",
+      "country": "jm",
+      "domain": "language",
+      "prompt": "ジャマイカの Dunn's River Falls の falls は ここでは なにを いみする？",
+      "enPrompt": "What does falls mean in the name Dunn's River Falls?",
+      "answer": "Waterfall",
+      "photo": "/geography/photos197/jm-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-bs-012",
+      "country": "bs",
+      "domain": "time",
+      "prompt": "バハマの しまの しゃしんを みる じかんは 25ぷんです。10じ20ぷんに はじめると、なんじに おわる？",
+      "enPrompt": "A class looks at photos of Bahamian islands for 25 minutes from 10:20. When does it finish?",
+      "answer": "10:45",
+      "photo": "/geography/photos/bs.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-bb-013",
+      "country": "bb",
+      "domain": "language",
+      "prompt": "バルバドスの世界遺産 Historic Bridgetown and its Garrison の garrison は何を表す語？",
+      "enPrompt": "What does garrison mean in the heritage name Historic Bridgetown and its Garrison?",
+      "answer": "Troops stationed in a place or their base",
+      "photo": "/geography/photos197/bb-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-dm-014",
+      "country": "dm",
+      "domain": "thinkConnect",
+      "prompt": "ドミニカ国のトラファルガー滝で、水量の季節変化を調べるにはどの観測が適切？",
+      "enPrompt": "How could seasonal changes in discharge at Dominica's Trafalgar Falls be investigated?",
+      "answer": "Record discharge and rainfall at fixed sites throughout the year",
+      "photo": "/geography/photos197/dm-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-gd-015",
+      "country": "gd",
+      "domain": "japanConnection",
+      "prompt": "グレナダの海中彫刻公園と日本の海洋展示を題材に、海中の人工物に生物が付着する過程を比較する方法は？",
+      "enPrompt": "How could a class compare the colonization of underwater structures in Grenada and Japan?",
+      "answer": "Observe standardized surfaces at regular intervals",
+      "photo": "/geography/photos197/gd-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-lc-016",
+      "country": "lc",
+      "domain": "place",
+      "prompt": "セントルシアの ピトンの けしきの ように、やまの いちばん たかい ところを なんと よぶ？",
+      "enPrompt": "What is the highest point of a mountain like one of Saint Lucia's Pitons called?",
+      "answer": "Summit",
+      "photo": "/geography/photos197/lc-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-vc-017",
+      "country": "vc",
+      "domain": "place",
+      "prompt": "セントビンセントの うみの こうえんで、サンゴの ちかくを およぐ いきものは？",
+      "enPrompt": "Which animal can live in the water around coral in Saint Vincent's marine park?",
+      "answer": "Fish",
+      "photo": "/geography/photos197/vc-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-tt-018",
+      "country": "tt",
+      "domain": "language",
+      "prompt": "トリニダード・トバゴの Pitch Lake の pitch は、ここではどんな物質を指す？",
+      "enPrompt": "What does pitch refer to in the name Pitch Lake in Trinidad and Tobago?",
+      "answer": "Natural asphalt",
+      "photo": "/geography/photos197/tt-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-gy-019",
+      "country": "gy",
+      "domain": "time",
+      "prompt": "ガイアナのカイエトゥール滝の写真交流を現地UTC−4の18時20分から50分間実施する。日本UTC+9での終了時刻は？",
+      "enPrompt": "A 50-minute photo exchange about Kaieteur Falls begins at 18:20 in Guyana (UTC−4). When does it end in Japan (UTC+9)?",
+      "answer": "08:10 next day",
+      "photo": "/geography/photos197/gy-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-sr-020",
+      "country": "sr",
+      "domain": "time",
+      "prompt": "スリナムのパラマリボの写真を使う授業は現地UTC−3で9時、日本UTC+9では何時？",
+      "enPrompt": "A photo lesson about Paramaribo begins at 09:00 in Suriname (UTC−3). What time is it in Japan (UTC+9)?",
+      "answer": "21:00",
+      "photo": "/geography/photos197/sr-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-ec-021",
+      "country": "ec",
+      "domain": "time",
+      "prompt": "エクアドルの キトの まちを しょうかいする はっぴょうを、1グループ 5ぷんずつ 4グループが します。ぜんぶで なんぷん？",
+      "enPrompt": "Four groups each give a five-minute presentation on Quito. How long do they take altogether?",
+      "answer": "20 minutes",
+      "photo": "/geography/photos197/ec-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-bo-022",
+      "country": "bo",
+      "domain": "thinkConnect",
+      "prompt": "ボリビアのウユニ塩原で採取した塩の試料を、純粋な塩化ナトリウムと比較するには？",
+      "enPrompt": "How can a salt sample from Salar de Uyuni be compared with pure sodium chloride?",
+      "answer": "Analyze chemical composition and compare proportions",
+      "photo": "/geography/photos197/bo-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-py-023",
+      "country": "py",
+      "domain": "japanConnection",
+      "prompt": "パラグアイのマンデー滝と日本の滝の周囲で、水の流れが岩を削る働きを比較したい。何を観察する？",
+      "enPrompt": "To compare water erosion at Paraguay's Monday Falls and waterfalls in Japan, what should be observed?",
+      "answer": "Rock wear and changes in the riverbed",
+      "photo": "/geography/photos197/py-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b03-uy-024",
+      "country": "uy",
+      "domain": "place",
+      "prompt": "ウルグアイの フライベントスの むかしの こうじょうの ように、ものを つくる たてものを なんと よぶ？",
+      "enPrompt": "What is a building where goods are made or processed, like the historic industrial site at Fray Bentos?",
+      "answer": "Factory",
+      "photo": "/geography/photos197/uy-2.jpg"
+    }
+  ]
+}
