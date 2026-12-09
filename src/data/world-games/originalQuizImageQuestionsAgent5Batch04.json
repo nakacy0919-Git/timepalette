@@ -138,30 +138,30 @@
       "deliveryUrl": "/geography/photos197/lc-2.jpg",
       "sha256": "fe8c1e284f78513ba1eea3141074de0fe477230a71a8776ebee9d26445e86c8a"
     },
-    "prompt": "セントルシアの ふたつの やまの しゃしんです。やまの いちばん たかい ところを なんと いう？",
+    "prompt": "セントルシアの ピトンの ように、うみの ちかくに やまが あります。うみの みずが すいじょうきに なることを なんと いう？",
     "choices": [
-      "ふもと",
-      "かいがん",
-      "たに",
-      "さんちょう"
+      "こおること",
+      "じょうはつ",
+      "いわになること",
+      "すなになること"
     ],
-    "correctIndex": 3,
-    "explanation": "さんちょうは やまの いちばん たかい ところです。",
+    "correctIndex": 1,
+    "explanation": "うみの みずが じょうはつすると、すいじょうきに なります。",
     "translations": {
       "en": {
-        "prompt": "In this mountain scene from Saint Lucia, what is the highest point of a mountain called?",
+        "prompt": "In a coastal landscape like the Pitons, what is the process of seawater becoming water vapor called?",
         "choices": [
-          "Foot",
-          "Coast",
-          "Valley",
-          "Summit"
+          "Freezing",
+          "Evaporation",
+          "Turning into rock",
+          "Turning into sand"
         ],
-        "explanation": "A summit is the highest point of a mountain."
+        "explanation": "Evaporation changes liquid water into water vapor."
       }
     },
     "observationJa": "セントルシアの景観（Gros and Petit Pitons - 55375190535）",
     "observationEn": "Gros and Petit Pitons - 55375190535",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Gros_and_Petit_Pitons_-_55375190535.jpg",
+    "contentSourceUrl": "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
     "photoReview": {
       "location": "Gros and Petit Pitons - 55375190535",
       "author": "xiquinhosilva",
@@ -217,37 +217,37 @@
   {
     "id": "tp-original-image-agent5-b04-20261210-mg-001",
     "country": "mg",
-    "gradeBand": "middle",
+    "gradeBand": "elementary",
     "domain": "place",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha.jpg",
     "localPhotoPin": {
       "deliveryUrl": "/geography/photos197/mg-1.jpg",
       "sha256": "9428d47a73faed9d0cfcd04cdd59cc61dc8dd08953995c7d4c446d50520786a3"
     },
-    "prompt": "ツィンギの石灰岩の割れ目に雨水が入り、長い時間をかけて岩を溶かす作用は、風化のうち何に当たる？",
+    "prompt": "マダガスカルの ツィンギの とがった いわの けしきです。いわが おおい ばしょを あるくとき、あしを まもるために どんな くつが よい？",
     "choices": [
-      "火山噴出",
-      "化学的風化",
-      "物理的風化のみ",
-      "堆積"
+      "すべりにくい くつ",
+      "ぬげやすい くつ",
+      "はだし",
+      "かみの くつ"
     ],
-    "correctIndex": 1,
-    "explanation": "水に溶けた二酸化炭素などが石灰岩の溶解を促します。",
+    "correctIndex": 0,
+    "explanation": "すべりにくく あしを まもる くつが やくだちます。",
     "translations": {
       "en": {
-        "prompt": "Rainwater enters limestone cracks at Tsingy and gradually dissolves the rock. What type of weathering is this?",
+        "prompt": "In the rocky landscape of Tsingy, which footwear is most suitable for protecting your feet?",
         "choices": [
-          "Volcanic eruption",
-          "Chemical weathering",
-          "Only physical weathering",
-          "Deposition"
+          "Shoes with good grip",
+          "Shoes that easily fall off",
+          "Bare feet",
+          "Paper shoes"
         ],
-        "explanation": "Dissolved carbon dioxide in water helps dissolve limestone."
+        "explanation": "Grippy, protective footwear is useful on rocky ground."
       }
     },
     "observationJa": "ツィンギ・デ・ベマラ厳正自然保護区",
     "observationEn": "Tsingy de Bemaraha Strict Nature Reserve",
-    "contentSourceUrl": "https://whc.unesco.org/en/list/494/",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha.jpg",
     "photoReview": {
       "location": "Tsingy de Bemaraha Strict Nature Reserve",
       "author": "My father (who approves of its use)",
@@ -396,30 +396,30 @@
       "deliveryUrl": "/geography/photos197/mn-1.jpg",
       "sha256": "30b4efca9678c83450a35a5765d519d7a5231f4f42a5ab740d77738b17fcfb75"
     },
-    "prompt": "モンゴルの ほうぼくの しゃしんです。ヤギが たべる くさが へったら、ほうぼくを する ひとは どうすることが ある？",
+    "prompt": "モンゴルの ヤギの ような かちくが びょうきに なったとき、どうぶつの びょうきを みる せんもんかは だれ？",
     "choices": [
-      "ヤギを うみに いれる",
-      "くさの ある ばしょへ うつる",
-      "ヤギに いしを たべさせる",
-      "くさを すべて ぬく"
+      "りょうりにん",
+      "じゅういさん",
+      "うんてんし",
+      "だいくさん"
     ],
     "correctIndex": 1,
-    "explanation": "くさや みずを もとめて ばしょを うつることが あります。",
+    "explanation": "じゅういさんは どうぶつの びょうきを しらべたり なおしたりする せんもんかです。",
     "translations": {
       "en": {
-        "prompt": "When grass becomes scarce, what may herders of goats in Mongolia do?",
+        "prompt": "If livestock such as these Mongolian goats become ill, which professional can a herder consult?",
         "choices": [
-          "Put the goats in the sea",
-          "Move to a place with pasture",
-          "Feed the goats stones",
-          "Pull out all remaining grass"
+          "Cook",
+          "Veterinarian",
+          "Driver",
+          "Carpenter"
         ],
-        "explanation": "Herders may move to find pasture and water."
+        "explanation": "Veterinarians diagnose and treat animal illnesses."
       }
     },
     "observationJa": "モンゴルの景観（Goats in Orkhon Valley 02）",
     "observationEn": "Goats in Orkhon Valley 02",
-    "contentSourceUrl": "https://whc.unesco.org/en/list/1081/",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley_02.jpg",
     "photoReview": {
       "location": "Goats in Orkhon Valley 02",
       "author": "Bernard Gagnon",
