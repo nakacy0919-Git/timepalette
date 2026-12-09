@@ -27249,5 +27249,2165 @@
     "observationEn": "Old Walled City of Shibam",
     "sourceReviewStatus": "pending",
     "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-tt-h",
+    "country": "tt",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trinidad,_Pitch_Lake.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tt-1.jpg",
+      "sha256": "751d9213c38de75b5da96f1dd0af56720e5c2de1758686df79725136fca4b75b"
+    },
+    "prompt": "ピッチ湖のような天然資源に依存する地域が資源価格の下落に備える政策は？",
+    "choices": [
+      "単一資源への依存を強める",
+      "産業の多角化",
+      "輸出先を一つに限定する",
+      "価格変動を無視する"
+    ],
+    "correctIndex": 1,
+    "explanation": "産業を多角化すると特定資源の価格変動への依存を減らせます。",
+    "translations": {
+      "en": {
+        "prompt": "Which policy helps a resource-dependent region prepare for falling resource prices?",
+        "choices": [
+          "Increase dependence on one resource",
+          "Economic diversification",
+          "Limit exports to one market",
+          "Ignore price fluctuations"
+        ],
+        "explanation": "Diversification reduces exposure to price changes in a single resource."
+      }
+    },
+    "observationJa": "ピッチ湖",
+    "observationEn": "Pitch Lake",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-mg-h",
+    "country": "mg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha_Strict_Nature_Reserve.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mg-2.jpg",
+      "sha256": "1aa08f5019c9f33c713c4612d576536baf67b7783d025bedd3f29cf812ea3177"
+    },
+    "prompt": "ツィンギの複雑な岩場が生物の種分化を促す可能性がある理由は？",
+    "choices": [
+      "生息集団の移動が制限される",
+      "すべての集団が常に混ざる",
+      "すべての生息地の条件が同一になる",
+      "遺伝的変異が完全になくなる"
+    ],
+    "correctIndex": 0,
+    "explanation": "地理的隔離による遺伝子流動の低下は種分化の一因となり得ます。",
+    "translations": {
+      "en": {
+        "prompt": "Why might the complex Tsingy terrain promote speciation?",
+        "choices": [
+          "Movement between populations is restricted",
+          "All populations constantly mix",
+          "All habitats become identical",
+          "Genetic variation disappears entirely"
+        ],
+        "explanation": "Reduced gene flow through geographic isolation can contribute to speciation."
+      }
+    },
+    "observationJa": "マダガスカルの景観（Tsingy de Bemaraha Strict Nature Reserve）",
+    "observationEn": "Tsingy de Bemaraha Strict Nature Reserve",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-hn-h",
+    "country": "hn",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CopanRuins.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/hn-1.jpg",
+      "sha256": "af870c712c3bfd619d9ee69dfb7ac1a7cc9d46bd987c991ac1afb1e503206d60"
+    },
+    "prompt": "コパンの建造物を比較して都市の社会構造を考察するには？",
+    "choices": [
+      "建物の高さだけで身分を確定する",
+      "現代の人口から古代の身分を決める",
+      "全建物の用途を同じと仮定する",
+      "建物の用途や規模と出土品を比較する"
+    ],
+    "correctIndex": 3,
+    "explanation": "複数の考古学的証拠の組み合わせが社会構造の推定を支えます。",
+    "translations": {
+      "en": {
+        "prompt": "How could comparing buildings at Copán help investigate its social structure?",
+        "choices": [
+          "Determine status from height alone",
+          "Infer ancient status from modern population",
+          "Assume all buildings had the same use",
+          "Compare building uses, sizes and artifacts"
+        ],
+        "explanation": "Combining archaeological evidence supports interpretations of social structure."
+      }
+    },
+    "observationJa": "コパンのマヤ遺跡",
+    "observationEn": "Maya Site of Copán",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-uy-h",
+    "country": "uy",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fray_Bentos_industrial_plant.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uy-2.jpg",
+      "sha256": "4eafc844f44c3c5c6d42ce7e8346910d456f03d5b24e24cff4dcd60ac1f4b44b"
+    },
+    "prompt": "フライ・ベントスの食肉産業の発展を支えた国際輸送上の技術革新は？",
+    "choices": [
+      "帆船の廃止だけ",
+      "輸送距離の制限",
+      "冷蔵・冷凍輸送",
+      "鉄道輸送の禁止"
+    ],
+    "correctIndex": 2,
+    "explanation": "冷蔵・冷凍技術は腐敗しやすい食料の長距離輸送を可能にしました。",
+    "translations": {
+      "en": {
+        "prompt": "Which transport innovation supported the international growth of meat industries such as Fray Bentos?",
+        "choices": [
+          "Simply abolishing sailing ships",
+          "Limiting shipping distances",
+          "Refrigerated transport",
+          "Banning rail transport"
+        ],
+        "explanation": "Refrigeration enabled perishable foods to travel long distances."
+      }
+    },
+    "observationJa": "フライ・ベントスの産業景観",
+    "observationEn": "Fray Bentos Industrial Landscape",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-ps-h",
+    "country": "ps",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity,_Bethlehem,_Palestine.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ps-1.jpg",
+      "sha256": "46a0a4a1cbd06d44a8f7818af1c2f610e983e1dd2edc249cead9d789affd8c73"
+    },
+    "prompt": "聖誕教会のような宗教遺産が複数の共同体に大切にされている場合、適切な保全の進め方は？",
+    "choices": [
+      "観光事業者だけで決める",
+      "関係共同体と専門家が協議する",
+      "一つの共同体の意見だけで決める",
+      "歴史的資料を考慮しない"
+    ],
+    "correctIndex": 1,
+    "explanation": "文化的価値と保存上の課題を複数の関係者と検討することが重要です。",
+    "translations": {
+      "en": {
+        "prompt": "How should conservation proceed at religious heritage valued by multiple communities?",
+        "choices": [
+          "Let tourism companies decide alone",
+          "Consult communities and conservation experts",
+          "Consult only one community",
+          "Ignore historical evidence"
+        ],
+        "explanation": "Conservation benefits from considering cultural values and preservation needs with stakeholders."
+      }
+    },
+    "observationJa": "ベツレヘムの降誕教会",
+    "observationEn": "Church of the Nativity, Bethlehem",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-pg-h",
+    "country": "pg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kuk_New_Guinea_2002.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pg-1.jpg",
+      "sha256": "af5f73c5694c2a28a69fb2b690bdad7b0e6034e02ba701fdd9fd8ffb3fd738c1"
+    },
+    "prompt": "クック遺跡で植物の栽培を調べる際、直接的な証拠に近いものは？",
+    "choices": [
+      "年代の分かる植物遺存体や栽培跡",
+      "現代の農産物価格",
+      "現在の国境線",
+      "近隣都市の人口だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "植物遺存体や土地利用の痕跡から過去の農業を推定できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence most directly helps investigate plant cultivation at Kuk?",
+        "choices": [
+          "Dated plant remains and cultivation features",
+          "Modern crop prices",
+          "Present national borders",
+          "Nearby city populations alone"
+        ],
+        "explanation": "Plant remains and land-use traces help reconstruct past farming."
+      }
+    },
+    "observationJa": "クックの初期農耕遺跡",
+    "observationEn": "Kuk Early Agricultural Site",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-tv-h",
+    "country": "tv",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Funafuti_Atoll,_Tuvalu_(153047_-_funafuti_oli_20230928_lrg).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tv-1.jpg",
+      "sha256": "1d6b7934312a5a22589cb74de171734c7084c250755ad9c41ec76adebf8ee0f8"
+    },
+    "prompt": "低い環礁で淡水レンズを保全するために重要な対策は？",
+    "choices": [
+      "地下水を無制限にくみ上げる",
+      "海水を井戸に注ぐ",
+      "雨水利用を全面禁止する",
+      "地下水の過剰取水を抑える"
+    ],
+    "correctIndex": 3,
+    "explanation": "過剰取水は塩水の侵入を引き起こす可能性があります。",
+    "translations": {
+      "en": {
+        "prompt": "Which measure helps conserve freshwater lenses on low atolls?",
+        "choices": [
+          "Pump groundwater without limits",
+          "Pour seawater into wells",
+          "Ban rainwater collection",
+          "Limit excessive groundwater extraction"
+        ],
+        "explanation": "Excessive pumping can cause saltwater intrusion."
+      }
+    },
+    "observationJa": "フナフティ環礁",
+    "observationEn": "Funafuti Atoll",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-bh-h",
+    "country": "bh",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qal%27at_al-Bahrain_1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bh.jpg",
+      "sha256": "92b0f0604282aa9090799ec19211408b8526ff88e9f9e42773432ea8e98ca3e1"
+    },
+    "prompt": "バーレーン要塞の遺跡で異なる時代の居住を識別する基本的な方法は？",
+    "choices": [
+      "現在の建物の色だけを見る",
+      "すべての遺物を同時代とみなす",
+      "地層と出土品の年代を照合する",
+      "写真の解像度から年代を決める"
+    ],
+    "correctIndex": 2,
+    "explanation": "地層の重なりと遺物の年代を照合することで時代の変遷を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "How can archaeologists distinguish occupation periods at Bahrain Fort?",
+        "choices": [
+          "Look only at present building colors",
+          "Assume all artifacts are contemporary",
+          "Compare stratigraphy and artifact dates",
+          "Date remains by image resolution"
+        ],
+        "explanation": "Stratigraphy and artifact dates help reconstruct changes over time."
+      }
+    },
+    "observationJa": "カルアト・アル＝バーレーン",
+    "observationEn": "Qal'at al-Bahrain",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-bz-h",
+    "country": "bz",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bz-2.jpg",
+      "sha256": "da69592b9fefe8a3ebac33c1c244299c59097e7a88edcc454c2e19e5d9ba4174"
+    },
+    "prompt": "ブルーホール周辺のサンゴ礁を守るためダイビング観光で有効な方法は？",
+    "choices": [
+      "サンゴに直接いかりを下ろす",
+      "係留ブイを使いサンゴへの接触を避ける",
+      "採取を自由に認める",
+      "観光船の排水を管理しない"
+    ],
+    "correctIndex": 1,
+    "explanation": "係留設備や接触防止はサンゴ礁への物理的な損傷を減らします。",
+    "translations": {
+      "en": {
+        "prompt": "Which diving tourism practice helps protect reefs around a blue hole?",
+        "choices": [
+          "Anchor directly on corals",
+          "Use mooring buoys and avoid touching corals",
+          "Allow unrestricted collection",
+          "Leave boat wastewater unmanaged"
+        ],
+        "explanation": "Mooring systems and avoiding contact reduce physical reef damage."
+      }
+    },
+    "observationJa": "ベリーズの景観（Great Blue Hole）",
+    "observationEn": "Great Blue Hole",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-sl-h",
+    "country": "sl",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunce_Island_Beach.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sl-1.jpg",
+      "sha256": "a720673c71d1ab000b6281e8f09b2e3b944782e0ccd0febd2909ad0f8799a6c6"
+    },
+    "prompt": "バンス島の奴隷貿易を数量面から研究する際に重要な注意点は？",
+    "choices": [
+      "記録の欠落や作成者の偏りを考慮する",
+      "現存記録を完全な総数とみなす",
+      "一枚の写真から人数を算出する",
+      "異なる時代の記録を区別しない"
+    ],
+    "correctIndex": 0,
+    "explanation": "史料の限界を考慮して推定を行う必要があります。",
+    "translations": {
+      "en": {
+        "prompt": "What matters when studying Bunce Island's slave trade quantitatively?",
+        "choices": [
+          "Consider missing records and recorder bias",
+          "Treat surviving records as complete totals",
+          "Calculate totals from one photo",
+          "Ignore differences in recording periods"
+        ],
+        "explanation": "Estimates must account for the limitations of historical records."
+      }
+    },
+    "observationJa": "シエラレオネ・バンス島の海岸",
+    "observationEn": "Bunce Island Beach",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-vc-h",
+    "country": "vc",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wallibou,_Hot_ashes_falling_into_newly_eroded_ash_YORYM-TA0047.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vc-2.jpg",
+      "sha256": "6eeb21932464ec9b064a097b111e0d1813a3aceef9c67662b6b3bea215bf341b"
+    },
+    "prompt": "ラ・スフリエール周辺で火山災害リスクを評価する際に組み合わせるべき情報は？",
+    "choices": [
+      "火山の標高だけ",
+      "地震の回数だけ",
+      "観光地の写真だけ",
+      "火山災害の想定範囲と人口・避難経路"
+    ],
+    "correctIndex": 3,
+    "explanation": "災害リスクは危険現象に加え人や施設の曝露にも左右されます。",
+    "translations": {
+      "en": {
+        "prompt": "Which information should be combined when assessing volcanic disaster risk around La Soufrière?",
+        "choices": [
+          "Volcano height alone",
+          "Earthquake count alone",
+          "Tourism photos alone",
+          "Hazard zones, population and evacuation routes"
+        ],
+        "explanation": "Disaster risk depends on hazards and the exposure of people and infrastructure."
+      }
+    },
+    "observationJa": "セントビンセント島・ワリブーの1902年噴火後の景観",
+    "observationEn": "La Soufriere Saint Vincent landscape",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-ye-h",
+    "country": "ye",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City,_Sana%27a.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ye-1.jpg",
+      "sha256": "df3fe64bcbd5b67db091b5217380eeb856dc08768e40b6ccfb1e28204fab6949"
+    },
+    "prompt": "サナア旧市街の歴史的住宅を保全しながら住民の生活を支える方法は？",
+    "choices": [
+      "住民を全員立ち退かせる",
+      "伝統建築をすべて同型の新築にする",
+      "伝統工法と安全な生活設備を両立する",
+      "建物の安全性を調査しない"
+    ],
+    "correctIndex": 2,
+    "explanation": "居住を続けられる保全には建築価値と生活環境の両方への配慮が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "How can historic houses in Sana'a be conserved while supporting residents?",
+        "choices": [
+          "Remove all residents",
+          "Replace all buildings with identical new ones",
+          "Combine traditional methods with safe modern services",
+          "Avoid safety inspections"
+        ],
+        "explanation": "Living heritage requires attention to both architectural value and living conditions."
+      }
+    },
+    "observationJa": "サナア旧市街",
+    "observationEn": "Old City of Sana'a",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-de-h",
+    "country": "de",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_facade_of_Cologne_cathedral.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/de-1.jpg",
+      "sha256": "c87885270d8cd349896fda6d4db5fad81722a61b30a3f1f30a5b799c65ba6264"
+    },
+    "prompt": "ケルン大聖堂のような石造建築で酸性雨が劣化を促す理由は？",
+    "choices": [
+      "雨がすべての岩を金属に変える",
+      "酸が炭酸塩鉱物と反応する場合がある",
+      "酸が石材を常に強化する",
+      "雨が岩石の成分と反応しない"
+    ],
+    "correctIndex": 1,
+    "explanation": "炭酸塩を含む石材では酸による化学的風化が進むことがあります。",
+    "translations": {
+      "en": {
+        "prompt": "Why can acid rain accelerate decay in stone buildings such as Cologne Cathedral?",
+        "choices": [
+          "Rain turns all stone into metal",
+          "Acids can react with carbonate minerals",
+          "Acid always strengthens stone",
+          "Rain cannot react with stone"
+        ],
+        "explanation": "Carbonate-bearing stone can undergo chemical weathering by acids."
+      }
+    },
+    "observationJa": "ケルン大聖堂",
+    "observationEn": "Cologne Cathedral",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-tr-h",
+    "country": "tr",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cappadocia_in_Turkey.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tr-1.jpg",
+      "sha256": "23fb3aea820fa3c3c919b97731e5df061ec173d4ade446c3dee5492205382c8a"
+    },
+    "prompt": "カッパドキアの奇岩で硬い岩層の下に軟らかい岩層がある場合に起こり得る地形形成は？",
+    "choices": [
+      "差別侵食で柱状の岩が残る",
+      "全岩層が同じ速度で削れる",
+      "地層が必ず水平に成長する",
+      "サンゴが岩を覆い尽くす"
+    ],
+    "correctIndex": 0,
+    "explanation": "岩層の硬さの違いによる侵食速度の差が独特の地形をつくります。",
+    "translations": {
+      "en": {
+        "prompt": "What landform process can occur where resistant rock overlies softer rock in Cappadocia?",
+        "choices": [
+          "Differential erosion leaves rock pillars",
+          "All layers erode equally",
+          "Layers necessarily grow horizontally",
+          "Coral covers the rock"
+        ],
+        "explanation": "Different erosion rates in rock layers produce distinctive landforms."
+      }
+    },
+    "observationJa": "ギョレメ国立公園とカッパドキア",
+    "observationEn": "Göreme National Park and Cappadocia",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-sa-h",
+    "country": "sa",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qasr_al-Farid,_Hegra_(Madain_Salih),_1st_cent._CE,_Saudi_Arabia_(8).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sa-1.jpg",
+      "sha256": "d8b7e4ac517d053ba7421cbd8c3464eea2a36853a668e7b449a2626512543108"
+    },
+    "prompt": "ヘグラの墓の装飾に他地域との共通点が見られるとき最も慎重な解釈は？",
+    "choices": [
+      "共通点だけで同じ王国と断定する",
+      "すべての装飾を偶然とみなす",
+      "現代の国境を古代にも適用する",
+      "文化交流の可能性を他の史料で検証する"
+    ],
+    "correctIndex": 3,
+    "explanation": "類似点は交流の仮説を支えますが追加の証拠が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "What is a careful interpretation of shared decorative features between Hegra tombs and distant sites?",
+        "choices": [
+          "Declare them part of the same kingdom from similarity alone",
+          "Assume all similarities are coincidental",
+          "Apply modern borders to antiquity",
+          "Test possible cultural exchange using other evidence"
+        ],
+        "explanation": "Similarities support hypotheses of exchange but require corroboration."
+      }
+    },
+    "observationJa": "サウジアラビアの景観（Qasr al-Farid, Hegra (Madain Salih), 1st cent. CE, Saudi Arabia (8)）",
+    "observationEn": "Qasr al-Farid, Hegra (Madain Salih), 1st cent. CE, Saudi Arabia (8)",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-nl-h",
+    "country": "nl",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Singel_--_2015_--_7171.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nl-1.jpg",
+      "sha256": "03a7d51ef1a7410e5347dc60daaefcacb67ee353acbfb08e7cab0fe27f08b741"
+    },
+    "prompt": "アムステルダムの運河都市で洪水対策を考える際、重要なデータは？",
+    "choices": [
+      "運河の名称だけ",
+      "人口の国籍だけ",
+      "地盤高と水位と排水能力",
+      "建物の色だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "地盤と水位の関係や排水能力は浸水リスクの評価に重要です。",
+    "translations": {
+      "en": {
+        "prompt": "What data are important for flood planning in Amsterdam's canal landscape?",
+        "choices": [
+          "Canal names alone",
+          "Residents' nationalities alone",
+          "Ground elevation, water levels and drainage capacity",
+          "Building colors alone"
+        ],
+        "explanation": "Elevation, water levels and drainage capacity are important for assessing inundation risk."
+      }
+    },
+    "observationJa": "オランダの景観（Amsterdam (NL), Singel -- 2015 -- 7171）",
+    "observationEn": "Amsterdam (NL), Singel -- 2015 -- 7171",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-np-h",
+    "country": "np",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-2.jpg",
+      "sha256": "6b0050924b70e9bec0db39c7a8ce4f18839378e33e7519398b1e371f7ad98c88"
+    },
+    "prompt": "ヒマラヤの山岳集落ナムチェ・バザールで観光需要の季節性が経済に与える影響は？",
+    "choices": [
+      "全住民の収入が年間一定になる",
+      "雇用や収入が季節で変動する",
+      "輸送費が必ずゼロになる",
+      "観光以外の仕事が必ず消滅する"
+    ],
+    "correctIndex": 1,
+    "explanation": "観光需要の変化は関連する宿泊業や運輸業の収入に影響します。",
+    "translations": {
+      "en": {
+        "prompt": "How can seasonal trekking demand affect the economy of Namche Bazaar?",
+        "choices": [
+          "All incomes become constant year-round",
+          "Employment and income fluctuate seasonally",
+          "Transport costs necessarily fall to zero",
+          "All other jobs necessarily disappear"
+        ],
+        "explanation": "Changing tourist demand affects income in accommodation and transport."
+      }
+    },
+    "observationJa": "ネパール・ナムチェバザールの町と山々",
+    "observationEn": "Namche Bazaar facing Kongde Ri towards west",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-ke-h",
+    "country": "ke",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ke-2.jpg",
+      "sha256": "78409ac8264a4087a362bc9f6ace480b1c69558db38b87446575689863b527e6"
+    },
+    "prompt": "ラムのようなインド洋交易都市で季節風が航海に重要だった理由は？",
+    "choices": [
+      "風向の季節的変化が往復航海を支えた",
+      "風が一年中完全に止まった",
+      "全航路で風向が常に同じだった",
+      "海流が存在しなかった"
+    ],
+    "correctIndex": 0,
+    "explanation": "季節風の変化は帆船によるインド洋交易の航行計画に関係しました。",
+    "translations": {
+      "en": {
+        "prompt": "Why were monsoon winds important to historical sailing from ports such as Lamu?",
+        "choices": [
+          "Seasonal wind reversals supported round trips",
+          "Winds stopped completely all year",
+          "Winds were constant everywhere",
+          "Ocean currents did not exist"
+        ],
+        "explanation": "Seasonal monsoon shifts influenced sailing schedules across the Indian Ocean."
+      }
+    },
+    "observationJa": "ラム旧市街",
+    "observationEn": "Lamu Old Town",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-gm-h",
+    "country": "gm",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JamesIsland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gm-1.jpg",
+      "sha256": "30c3d9a5d56362dbb6964a0de38432f1205aae00acf03f6d1cd2fab226fa9536"
+    },
+    "prompt": "ガンビア川の島が歴史的な交易拠点として選ばれた地理的要因は？",
+    "choices": [
+      "高山の峠を支配できる",
+      "内陸湖の凍結を利用できる",
+      "海から完全に隔離される",
+      "河川交通と大西洋航路を結びやすい"
+    ],
+    "correctIndex": 3,
+    "explanation": "河川は内陸と海上航路を結ぶ交通路でした。",
+    "translations": {
+      "en": {
+        "prompt": "What geographical factor favored river islands as trading posts on the Gambia?",
+        "choices": [
+          "Control of alpine passes",
+          "Use of frozen inland lakes",
+          "Complete isolation from the sea",
+          "Access to river traffic and Atlantic routes"
+        ],
+        "explanation": "Rivers connected inland regions with maritime routes."
+      }
+    },
+    "observationJa": "クンタ・キンテ島",
+    "observationEn": "Kunta Kinteh Island",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-vu-h",
+    "country": "vu",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Yasur_2013-09-09_(9726114421).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vu-2.jpg",
+      "sha256": "ff5cb63bed1c2456b6554802443835d4fa716078895415b5881aa06343cd7e71"
+    },
+    "prompt": "火山灰が降った地域の農業への影響を評価する際に適切な考え方は？",
+    "choices": [
+      "必ず全作物が直ちに増産する",
+      "火山灰は常に無害とみなす",
+      "短期の作物被害と長期の土壌変化を区別する",
+      "灰の厚さを考慮しない"
+    ],
+    "correctIndex": 2,
+    "explanation": "影響は灰の量や性質、作物、経過時間によって変わります。",
+    "translations": {
+      "en": {
+        "prompt": "How should the agricultural impacts of volcanic ash be assessed?",
+        "choices": [
+          "All crops necessarily increase immediately",
+          "Assume ash is always harmless",
+          "Distinguish short-term crop damage from long-term soil changes",
+          "Ignore ash thickness"
+        ],
+        "explanation": "Effects depend on ash amount and properties, crops and elapsed time."
+      }
+    },
+    "observationJa": "ヤスール山",
+    "observationEn": "Mount Yasur",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-rs-h",
+    "country": "rs",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Studenica_monastery_(Manastir_Studenica)_-_by_Pudelek.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/rs-1.jpg",
+      "sha256": "6c406e765472ea7aa16911c1287476212ab243a757a95c6abf9eb6ca8a4dec95"
+    },
+    "prompt": "ストゥデニツァ修道院の壁画を他地域の壁画と比較する歴史的意義は？",
+    "choices": [
+      "絵の色だけで作者の国籍を確定できる",
+      "宗教美術の伝播と地域的な表現の違いを検討できる",
+      "すべての宗教画が同時代と証明できる",
+      "現代の国境をそのまま適用できる"
+    ],
+    "correctIndex": 1,
+    "explanation": "様式や図像の比較は文化交流の仮説を考える手がかりとなります。",
+    "translations": {
+      "en": {
+        "prompt": "What is the historical value of comparing Studenica's murals with those elsewhere?",
+        "choices": [
+          "Determine artists' nationalities from color alone",
+          "Investigate artistic transmission and regional variations",
+          "Prove all religious art is contemporary",
+          "Apply modern borders directly"
+        ],
+        "explanation": "Comparing styles and imagery helps formulate hypotheses about cultural exchange."
+      }
+    },
+    "observationJa": "セルビアの景観（Studenica monastery (Manastir Studenica) - by Pudelek）",
+    "observationEn": "Studenica monastery (Manastir Studenica) - by Pudelek",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-pa-h",
+    "country": "pa",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Panama_Canal.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pa-1.jpg",
+      "sha256": "9d3b04a6eef2dbaccd3908f8ec9dbd29ed3c29ce62fc653b2aa91eb2fec37df0"
+    },
+    "prompt": "パナマ運河の通航に淡水資源が重要な理由は？",
+    "choices": [
+      "閘門の運用に水が必要だから",
+      "船の燃料がすべて淡水だから",
+      "運河が海水だけを排除するから",
+      "閘門には水が不要だから"
+    ],
+    "correctIndex": 0,
+    "explanation": "閘門による船の上下移動には水の供給と管理が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "Why is freshwater important for navigation through the Panama Canal?",
+        "choices": [
+          "Locks require water to operate",
+          "All ships use freshwater as fuel",
+          "The canal removes only seawater",
+          "Locks require no water"
+        ],
+        "explanation": "Raising and lowering ships through locks requires water supply and management."
+      }
+    },
+    "observationJa": "パナマ運河",
+    "observationEn": "Panama Canal",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-ph-h",
+    "country": "ph",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PUERTO_PRINCESA_UNDERGROUND_RIVER.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ph-2.jpg",
+      "sha256": "b79e84066ca8b41f3aa06ec67ed4483eb60263d64cc74831b53aa93b40ab93bd"
+    },
+    "prompt": "地下河川を含むカルスト地域で地表の汚染対策が特に重要な理由は？",
+    "choices": [
+      "岩石が全汚染物質を完全に除去する",
+      "地下水が地表と一切つながらない",
+      "雨水が岩に浸透しない",
+      "割れ目を通じ汚染物質が地下水へ移動しやすい"
+    ],
+    "correctIndex": 3,
+    "explanation": "カルスト地形では水が割れ目や地下通路を通って移動します。",
+    "translations": {
+      "en": {
+        "prompt": "Why is controlling surface pollution important in karst areas with underground rivers?",
+        "choices": [
+          "Rock removes all pollutants completely",
+          "Groundwater has no surface connection",
+          "Rain cannot infiltrate rock",
+          "Pollutants can travel through fractures into groundwater"
+        ],
+        "explanation": "Water moves through fractures and underground conduits in karst terrain."
+      }
+    },
+    "observationJa": "プエルト・プリンセサ地下河川国立公園",
+    "observationEn": "Puerto-Princesa Subterranean River National Park",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-tm-h",
+    "country": "tm",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merv_(3891847139).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tm-1.jpg",
+      "sha256": "a9d43368a3f6c21ea99ae875a38124a2031b4148da4adcf0afe152ed899fa9e2"
+    },
+    "prompt": "メルブのような乾燥地域のオアシス都市の維持に不可欠だった仕組みは？",
+    "choices": [
+      "年間を通じた豪雪への依存",
+      "海上の捕鯨",
+      "灌漑による農業と水の管理",
+      "森林の無制限な伐採"
+    ],
+    "correctIndex": 2,
+    "explanation": "オアシスの農業と居住には限られた水資源の管理が重要でした。",
+    "translations": {
+      "en": {
+        "prompt": "What system was essential to maintaining oasis cities such as Merv?",
+        "choices": [
+          "Dependence on heavy snowfall year-round",
+          "Oceanic whaling",
+          "Irrigation and water management",
+          "Unlimited logging"
+        ],
+        "explanation": "Managing limited water resources sustained oasis farming and settlement."
+      }
+    },
+    "observationJa": "古代都市メルブ",
+    "observationEn": "Ancient Merv",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-ws-h",
+    "country": "ws",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:To_Sua_Ocean_Trench,_Upolu,_Samoa_-_August_2016.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ws-1.jpg",
+      "sha256": "fe3e7ce7e35a2a79815afc7275ec286cb192f4ea79762a5caabc635272e0f4d9"
+    },
+    "prompt": "海とつながるトスアの水環境で塩分の時間変化を分析するには？",
+    "choices": [
+      "晴天の写真だけを比較する",
+      "潮位や降雨と塩分を継続測定する",
+      "水温だけから塩分を確定する",
+      "一度の観測を年間値とみなす"
+    ],
+    "correctIndex": 1,
+    "explanation": "海水の流入や降雨によって塩分が変動する可能性があります。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers study salinity changes over time in To Sua's seawater pool?",
+        "choices": [
+          "Compare only sunny photographs",
+          "Monitor tides, rainfall and salinity together",
+          "Determine salinity from temperature alone",
+          "Treat one measurement as an annual value"
+        ],
+        "explanation": "Seawater exchange and rainfall can affect salinity."
+      }
+    },
+    "observationJa": "サモアの景観（To Sua Ocean Trench, Upolu, Samoa - August 2016）",
+    "observationEn": "To Sua Ocean Trench, Upolu, Samoa - August 2016",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-sc-h",
+    "country": "sc",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_Mai_Nature_Reserve-109518.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sc-1.jpg",
+      "sha256": "6db4c4bf21c89ad1ef7acb2582ac88e656d6cb5f9f2d0e0c24979f4e50ba03a2"
+    },
+    "prompt": "固有種の分布が狭い島の森林で生息地の分断が問題となる理由は？",
+    "choices": [
+      "小さな個体群の孤立を進める可能性がある",
+      "遺伝子流動が必ず増える",
+      "すべての種の生息域が広がる",
+      "外来種が必ず消える"
+    ],
+    "correctIndex": 0,
+    "explanation": "生息地の分断は個体群の移動や交流を妨げる場合があります。",
+    "translations": {
+      "en": {
+        "prompt": "Why is habitat fragmentation a concern for range-restricted island species?",
+        "choices": [
+          "It can isolate small populations",
+          "Gene flow necessarily increases",
+          "All species expand their ranges",
+          "Invasive species necessarily disappear"
+        ],
+        "explanation": "Fragmentation can restrict movement and exchange between populations."
+      }
+    },
+    "observationJa": "セーシェルの景観（Vallée de Mai Nature Reserve-109518）",
+    "observationEn": "Vallée de Mai Nature Reserve-109518",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-ua-h",
+    "country": "ua",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St.Sophia_Cathedral,_Kyiv,_Ukraine.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ua-1.jpg",
+      "sha256": "0d0e994cd1323b694ee6594de08eaa8cfac13b26d9ca28897b3b930fa6b8d2db"
+    },
+    "prompt": "聖ソフィア大聖堂の建築からビザンツ文化の影響を調べる際に有効なのは？",
+    "choices": [
+      "現在の行政区画だけを調べる",
+      "建物の高さだけで影響を断定する",
+      "現代の建築とだけ比較する",
+      "建築様式やモザイクを同時代の資料と比較する"
+    ],
+    "correctIndex": 3,
+    "explanation": "建築と美術の特徴を歴史資料と照合すると文化的なつながりを考察できます。",
+    "translations": {
+      "en": {
+        "prompt": "How can Byzantine cultural influence on Saint Sophia Cathedral be investigated?",
+        "choices": [
+          "Examine present administrative boundaries alone",
+          "Infer influence from height alone",
+          "Compare only modern architecture",
+          "Compare architecture and mosaics with contemporary evidence"
+        ],
+        "explanation": "Architectural and artistic features can be compared with historical evidence to investigate cultural connections."
+      }
+    },
+    "observationJa": "聖ソフィア大聖堂",
+    "observationEn": "Saint Sophia Cathedral, Kyiv",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-mt-h",
+    "country": "mt",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valletta_Malta.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mt-1.jpg",
+      "sha256": "54a545cc06d4271979c8bdc3281a0edc76aa19166bd081a6d82b17434dd92981"
+    },
+    "prompt": "地中海の港湾都市ヴァレッタの経済的価値を説明する概念は？",
+    "choices": [
+      "内陸の孤立した農村",
+      "永久凍土の分布",
+      "海上交通の結節点",
+      "極地の季節的白夜"
+    ],
+    "correctIndex": 2,
+    "explanation": "海上交通路の結節点は人や物資の移動を支えます。",
+    "translations": {
+      "en": {
+        "prompt": "Which concept helps explain the economic value of Valletta as a Mediterranean port?",
+        "choices": [
+          "Isolated inland village",
+          "Permafrost distribution",
+          "Maritime transport hub",
+          "Seasonal polar daylight"
+        ],
+        "explanation": "Maritime hubs facilitate the movement of people and goods."
+      }
+    },
+    "observationJa": "バレッタ市街",
+    "observationEn": "City of Valletta",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-tw-h",
+    "country": "tw",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taipei_101.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tw-2.jpg",
+      "sha256": "8372c867a6f751bb823016c8ee0666b73c1cceebd56fca7aee3e0b85eb0b428e"
+    },
+    "prompt": "台北101の制振用のおもりの仕組みを説明する概念は？",
+    "choices": [
+      "建物の重力を完全になくす",
+      "建物の振動に応答する質量の運動で揺れを抑える",
+      "地震波の発生自体を止める",
+      "風速をゼロにする"
+    ],
+    "correctIndex": 1,
+    "explanation": "同調した質量の運動によって建物の振動エネルギーを抑える仕組みです。",
+    "translations": {
+      "en": {
+        "prompt": "Which principle explains a tuned mass damper such as Taipei 101's?",
+        "choices": [
+          "Eliminate gravity from the building",
+          "Motion of a tuned mass counteracts structural vibration",
+          "Stop earthquakes at their source",
+          "Reduce wind speed to zero"
+        ],
+        "explanation": "A tuned moving mass helps dissipate and reduce structural vibrations."
+      }
+    },
+    "observationJa": "台北101",
+    "observationEn": "Taipei 101",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-th-h",
+    "country": "th",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doi_Inthanon,_Royal_Pagoda,_Thailand.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/th-1.jpg",
+      "sha256": "3e1440442f87fda147d0fde0e8a897e589198472ad86a686c53d90917659e6bb"
+    },
+    "prompt": "ドイ・インタノンで標高による植生の変化を調べる適切な調査は？",
+    "choices": [
+      "複数標高で同じ方法により植物種と気温を記録する",
+      "山頂一地点だけで調べる",
+      "標高ごとに調査方法を変える",
+      "異なる季節の記録だけを直接比較する"
+    ],
+    "correctIndex": 0,
+    "explanation": "調査条件を統一して標高ごとの環境と植生を比較します。",
+    "translations": {
+      "en": {
+        "prompt": "How should vegetation changes with elevation on Doi Inthanon be investigated?",
+        "choices": [
+          "Record plant species and temperature consistently at multiple elevations",
+          "Survey only the summit",
+          "Change methods at each elevation",
+          "Directly compare records from different seasons alone"
+        ],
+        "explanation": "Consistent methods allow comparison of vegetation and conditions across elevations."
+      }
+    },
+    "observationJa": "ドイ・インタノン",
+    "observationEn": "Doi Inthanon",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-pl-h",
+    "country": "pl",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wieliczka_salt_mine,_Krakow,_Poland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pl-1.jpg",
+      "sha256": "9ce11ec8cb1d07e71abbd8da2699e2fb3d980828276a6c7f039e92e30ec4115f"
+    },
+    "prompt": "岩塩の大規模な堆積が形成される典型的な地質過程は？",
+    "choices": [
+      "溶岩が急冷する",
+      "植物が石炭になる",
+      "氷河が岩を削るだけ",
+      "閉鎖的な水域で蒸発が進み塩が析出する"
+    ],
+    "correctIndex": 3,
+    "explanation": "蒸発によって塩類が濃縮され結晶として堆積する場合があります。",
+    "translations": {
+      "en": {
+        "prompt": "Which geological process typically produces large rock salt deposits?",
+        "choices": [
+          "Lava cools rapidly",
+          "Plants become coal",
+          "Glaciers only erode rock",
+          "Evaporation in restricted water bodies precipitates salt"
+        ],
+        "explanation": "Evaporation can concentrate dissolved salts until crystals accumulate."
+      }
+    },
+    "observationJa": "ヴィエリチカ岩塩坑",
+    "observationEn": "Wieliczka Salt Mine",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-il-h",
+    "country": "il",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masada_Israel.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/il-2.jpg",
+      "sha256": "13780d46eabf9fa3fddd23dc53e88b4ad5959969e13ee87d5b59415b88d8d48a"
+    },
+    "prompt": "マサダの古代の歴史を研究する際、文献と考古学的証拠が異なる場合の対応は？",
+    "choices": [
+      "文献を無条件で優先する",
+      "考古学的証拠を無条件に排除する",
+      "各証拠の成立事情を検討して解釈を比較する",
+      "現在の伝承だけで確定する"
+    ],
+    "correctIndex": 2,
+    "explanation": "異なる史料の限界を考慮して複数の解釈を検討する必要があります。",
+    "translations": {
+      "en": {
+        "prompt": "What should historians do when written accounts and archaeology of Masada differ?",
+        "choices": [
+          "Always prioritize written texts",
+          "Always discard archaeological evidence",
+          "Examine each source's context and compare interpretations",
+          "Decide solely from modern traditions"
+        ],
+        "explanation": "Historical interpretation requires weighing the limitations of different sources."
+      }
+    },
+    "observationJa": "マサダ",
+    "observationEn": "Masada",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-ie-h",
+    "country": "ie",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newgrange.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ie-1.jpg",
+      "sha256": "064523883f0579fcb1151c5412049665bd0651c59e2d990d8ca3cebca7270158"
+    },
+    "prompt": "ニューグレンジの建設と冬至の太陽光の関係を検討するため有効な調査は？",
+    "choices": [
+      "現代の国旗の色を調べる",
+      "入口の方位と冬至の太陽の位置を測定する",
+      "夏の正午だけ測定する",
+      "墓の外周だけで方位を推定する"
+    ],
+    "correctIndex": 1,
+    "explanation": "建築の方位と太陽の位置を比較することで天文との関係を検証できます。",
+    "translations": {
+      "en": {
+        "prompt": "What helps investigate Newgrange's alignment with the winter solstice?",
+        "choices": [
+          "Examine modern flag colors",
+          "Measure entrance orientation and the Sun's solstice position",
+          "Measure only summer noon",
+          "Infer alignment only from mound circumference"
+        ],
+        "explanation": "Comparing architectural orientation with solar position tests astronomical alignment."
+      }
+    },
+    "observationJa": "ニューグレンジ",
+    "observationEn": "Newgrange",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-tl-h",
+    "country": "tl",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tl-1.jpg",
+      "sha256": "8e7cde3423d3f4a6c0d563ff666756f807e9db4258f95d2a178873090c302f3f"
+    },
+    "prompt": "東ティモールのディリにあるキリスト像を歴史的な宗教文化と関連付ける背景は？",
+    "choices": [
+      "ポルトガル統治とカトリック文化の広がり",
+      "古代エジプトの統治",
+      "ヴァイキングによる植民",
+      "インカ帝国の支配"
+    ],
+    "correctIndex": 0,
+    "explanation": "東ティモールの宗教文化はポルトガル統治などの歴史と関係しています。",
+    "translations": {
+      "en": {
+        "prompt": "Which historical background helps contextualize Dili's Christian statue?",
+        "choices": [
+          "Portuguese rule and the spread of Catholic culture",
+          "Ancient Egyptian rule",
+          "Viking colonization",
+          "Inca imperial rule"
+        ],
+        "explanation": "Timor-Leste's religious culture is linked in part to its history of Portuguese rule."
+      }
+    },
+    "observationJa": "クリスト・レイ",
+    "observationEn": "Cristo Rei of Dili",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-sy-h",
+    "country": "sy",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Damascus,_Syria,_Street_in_the_Old_City_of_Damascus.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sy-1.jpg",
+      "sha256": "47f6919c229996372f7ca556d79203aea4d6b67ef3c38d234d1f2585203ae7da"
+    },
+    "prompt": "歴史都市ダマスカスの交易路の変化を研究するため有効な資料は？",
+    "choices": [
+      "現在の地図だけ",
+      "現代の人口だけ",
+      "一種類の商品価格だけ",
+      "時代別の地図と商業・旅行記録"
+    ],
+    "correctIndex": 3,
+    "explanation": "異なる時代の資料を組み合わせると交易網の変化を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which sources help study changes in trade routes around historic Damascus?",
+        "choices": [
+          "Only a modern map",
+          "Only current population",
+          "The price of one commodity alone",
+          "Historical maps and trade or travel records"
+        ],
+        "explanation": "Comparing sources across periods helps reconstruct changing trade networks."
+      }
+    },
+    "observationJa": "シリアの景観（Damascus, Syria, Street in the Old City of Damascus）",
+    "observationEn": "Damascus, Syria, Street in the Old City of Damascus",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-sk-h",
+    "country": "sk",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bansk%C3%A1_%C5%A0tiavnica_-_Nov%C3%BD_z%C3%A1mok1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sk-1.jpg",
+      "sha256": "0ee242893beb92113f77bd19cb8b7559836567eaf138c8864cb8669387099ba1"
+    },
+    "prompt": "鉱業が発達した都市で鉱山閉鎖後の地域振興策として考えられるものは？",
+    "choices": [
+      "雇用を鉱山だけに限定する",
+      "全ての遺構を無条件に破壊する",
+      "産業遺産を活用し新たな雇用を育てる",
+      "地域の人口変化を無視する"
+    ],
+    "correctIndex": 2,
+    "explanation": "産業遺産の活用や経済の多角化は地域振興の選択肢です。",
+    "translations": {
+      "en": {
+        "prompt": "Which redevelopment strategy can help historic mining towns after mine closure?",
+        "choices": [
+          "Restrict employment to mining alone",
+          "Destroy all remains unconditionally",
+          "Use industrial heritage and develop new employment",
+          "Ignore demographic changes"
+        ],
+        "explanation": "Heritage reuse and economic diversification are possible redevelopment strategies."
+      }
+    },
+    "observationJa": "スロバキアの景観（Banská Štiavnica - Nový zámok1）",
+    "observationEn": "Banská Štiavnica - Nový zámok1",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-md-h",
+    "country": "md",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orheiul_Vechi_Moldova.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/md-1.jpg",
+      "sha256": "f84f2043e38cd0a3c9cb5cccd62ffd31bcce601ad8957e9de4e279ee0e590a82"
+    },
+    "prompt": "河川の谷にあるオルヘイウ・ヴェキの集落史を理解するために重要な地理的視点は？",
+    "choices": [
+      "現代の国境だけ",
+      "水資源と耕作地と地形の関係",
+      "経度だけ",
+      "世界の平均気温だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "水や土地の利用可能性と地形は居住地の立地に影響します。",
+    "translations": {
+      "en": {
+        "prompt": "Which geographical perspective helps explain settlement history in the Orheiul Vechi river valley?",
+        "choices": [
+          "Modern borders alone",
+          "Relationships among water, farmland and terrain",
+          "Longitude alone",
+          "Global mean temperature alone"
+        ],
+        "explanation": "Water, land availability and terrain influence settlement location."
+      }
+    },
+    "observationJa": "オルヘイ・ヴェキ",
+    "observationEn": "Orheiul Vechi",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-mu-h",
+    "country": "mu",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Morne_Peninsula_in_Mauritius_(53697779236).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mu-1.jpg",
+      "sha256": "c1214fee7ed4882ffc325a75a08ac0a21931af1d1838417c8745afe816f49be3"
+    },
+    "prompt": "ル・モーンの歴史に関わる奴隷制から逃れた人々の生活を研究する際の課題は？",
+    "choices": [
+      "本人たちの記録が限られる場合がある",
+      "すべての日常生活が完全に記録されている",
+      "行政記録に偏りがないと保証できる",
+      "地形から個人名が必ず分かる"
+    ],
+    "correctIndex": 0,
+    "explanation": "記録が限られる場合には口承史や考古学なども重要になります。",
+    "translations": {
+      "en": {
+        "prompt": "What challenge arises when researching people who escaped slavery at Le Morne?",
+        "choices": [
+          "Their own written records may be scarce",
+          "All daily life is fully documented",
+          "Official records are guaranteed unbiased",
+          "Terrain always reveals individual names"
+        ],
+        "explanation": "Oral history and archaeology become especially important when written records are scarce."
+      }
+    },
+    "observationJa": "モーリシャスの景観（Le Morne Peninsula in Mauritius (53697779236)）",
+    "observationEn": "Le Morne Peninsula in Mauritius (53697779236)",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-py-h",
+    "country": "py",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PMa_000004_PY_Trinidad.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/py-1.jpg",
+      "sha256": "ea507920312c348cecfd07474a7bb1df9aeed046f285f904cf1c4ca64dc78db5"
+    },
+    "prompt": "イエズス会伝道所の歴史を先住民の視点も含めて学ぶために必要なのは？",
+    "choices": [
+      "宣教師の記録だけを唯一の真実とする",
+      "先住民の文化的な変化を無視する",
+      "現代の観光案内だけで判断する",
+      "複数の立場の資料や共同体の伝承を比較する"
+    ],
+    "correctIndex": 3,
+    "explanation": "複数の視点から資料を検討することが歴史理解を深めます。",
+    "translations": {
+      "en": {
+        "prompt": "How can the history of Jesuit missions include Indigenous perspectives?",
+        "choices": [
+          "Treat missionaries' accounts as the sole truth",
+          "Ignore Indigenous cultural changes",
+          "Rely solely on modern tourist guides",
+          "Compare sources from different perspectives and community traditions"
+        ],
+        "explanation": "Examining multiple perspectives deepens historical understanding."
+      }
+    },
+    "observationJa": "ラ・サンティシマ・トリニダ・デ・パラナ",
+    "observationEn": "Jesuit Mission of La Santísima Trinidad de Paraná",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-pw-h",
+    "country": "pw",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rock_Islands,_Palau.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pw-1.jpg",
+      "sha256": "bec4a76bb79dcfa41e9c1aa2433607862b2448b9a129c4a921cabf25517cc0e7"
+    },
+    "prompt": "ロックアイランド周辺の海洋保護区で漁業規制の効果を評価する適切な方法は？",
+    "choices": [
+      "規制後一度だけ魚を数える",
+      "規制と関係なく海の色だけ比較する",
+      "規制前後と比較対象海域の魚類データを調べる",
+      "漁獲量だけで全生態系を評価する"
+    ],
+    "correctIndex": 2,
+    "explanation": "対照となる海域と経時的データが規制の影響を評価する手がかりになります。",
+    "translations": {
+      "en": {
+        "prompt": "How can the effectiveness of fishing restrictions around the Rock Islands be evaluated?",
+        "choices": [
+          "Count fish once after restrictions",
+          "Compare water color alone",
+          "Compare fish data before and after restrictions with reference sites",
+          "Assess the whole ecosystem from catch alone"
+        ],
+        "explanation": "Reference sites and repeated measurements help evaluate regulatory impacts."
+      }
+    },
+    "observationJa": "ロックアイランド南ラグーン",
+    "observationEn": "Rock Islands Southern Lagoon",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-ug-h",
+    "country": "ug",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bwindi_Impenetrable_National_Park_20190924_080342.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ug-1.jpg",
+      "sha256": "29406b7e97b1b38aee6e80e36d069392900bfc280041f11802c2717592e41593"
+    },
+    "prompt": "ブウィンディでゴリラ観光を行う際、感染症リスクを下げる対策は？",
+    "choices": [
+      "体調不良でも接近する",
+      "体調確認と動物との距離を保つ",
+      "動物と食事を共有する",
+      "接触時間を無制限にする"
+    ],
+    "correctIndex": 1,
+    "explanation": "人と野生動物の接触を管理することは感染リスクの低減に役立ちます。",
+    "translations": {
+      "en": {
+        "prompt": "Which measure reduces disease risks during gorilla tourism at Bwindi?",
+        "choices": [
+          "Approach even when ill",
+          "Health screening and keeping distance from animals",
+          "Share food with animals",
+          "Allow unlimited contact time"
+        ],
+        "explanation": "Managing human-wildlife contact helps reduce disease transmission risks."
+      }
+    },
+    "observationJa": "ブウィンディ原生国立公園",
+    "observationEn": "Bwindi Impenetrable National Park",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-al-h",
+    "country": "al",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gjirokast%D1%91r_-_roofs.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/al-2.jpg",
+      "sha256": "1d482d3557270484a3dcba4d3aa85cca58e05f4d74ea1d11ec8c82581348ecaf"
+    },
+    "prompt": "ジロカストラのような歴史都市で保存と住民の生活の両立に必要な施策は？",
+    "choices": [
+      "住民参加と保存に適合する住宅改修支援",
+      "居住者の意見を排除する",
+      "全住宅を観光施設へ転換する",
+      "安全性の基準を廃止する"
+    ],
+    "correctIndex": 0,
+    "explanation": "住民が住み続けられる環境と文化遺産の保存を両立させる必要があります。",
+    "translations": {
+      "en": {
+        "prompt": "Which policy helps balance conservation and residents' needs in historic Gjirokastër?",
+        "choices": [
+          "Resident participation and compatible housing renovation support",
+          "Exclude residents' views",
+          "Convert every house into a tourist facility",
+          "Eliminate safety standards"
+        ],
+        "explanation": "Living heritage requires both conservation and conditions for residents to remain."
+      }
+    },
+    "observationJa": "アルバニア・ジロカストラの街並み",
+    "observationEn": "Gjirokaster Albania",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-tj-h",
+    "country": "tj",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tajikistan._Iskander-Kul.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tj-1.jpg",
+      "sha256": "ad0bf0dc3f58f698b159ccf6d4a54c563fa37b070ba361bb1a74235198a99ccb"
+    },
+    "prompt": "タジキスタンの山岳地域で雪や氷の融解が下流の水利用に関係する理由は？",
+    "choices": [
+      "山の雪は河川に一切流れない",
+      "河川流量は季節に関係しない",
+      "氷が融けると水が消滅する",
+      "融雪水が河川流量の季節変化を支える"
+    ],
+    "correctIndex": 3,
+    "explanation": "山岳の雪氷は水を蓄え融解期に流域へ供給します。",
+    "translations": {
+      "en": {
+        "prompt": "Why does melting mountain snow and ice matter for downstream water use in Tajikistan?",
+        "choices": [
+          "Mountain snow never reaches rivers",
+          "River flows are unrelated to seasons",
+          "Water vanishes when ice melts",
+          "Meltwater contributes to seasonal river flow"
+        ],
+        "explanation": "Mountain snow and ice store water and release it during melting periods."
+      }
+    },
+    "observationJa": "イスカンデルクル湖",
+    "observationEn": "Iskanderkul Lake",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-bj-h",
+    "country": "bj",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Palaces_of_Abomey-133466.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bj-2.jpg",
+      "sha256": "40ba6d2feabae1cec55480443978850c499f2a8ae43479392bd7ccaac7d30a41"
+    },
+    "prompt": "アボメイ王宮の歴史を地域の政治と国際交易に関連付けるために有効な資料は？",
+    "choices": [
+      "宮殿の写真だけ",
+      "現代の為替レートだけ",
+      "王国の記録と交易資料と口承史",
+      "気温の記録だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "異なる立場や種類の史料を比較すると王国の歴史を多面的に考察できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which sources help relate Abomey's royal history to regional politics and international trade?",
+        "choices": [
+          "Palace photos alone",
+          "Current exchange rates alone",
+          "Royal records, trade evidence and oral histories",
+          "Temperature records alone"
+        ],
+        "explanation": "Comparing evidence from different sources and perspectives supports a nuanced interpretation."
+      }
+    },
+    "observationJa": "ベナン・アボメーの王宮",
+    "observationEn": "Abomey royal palaces Benin",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-ci-h",
+    "country": "ci",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ville_historique_de_Grand-Bassam.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ci-1.jpg",
+      "sha256": "aa8a628450f7d6eecb49fc2dbb6080331724138033a3744ea5554bd1eb5ee9b8"
+    },
+    "prompt": "植民地期のグラン・バッサムの都市空間から社会的な格差を調べる方法は？",
+    "choices": [
+      "全地区の条件が同じと仮定する",
+      "地区ごとの土地利用と居住・行政記録を比較する",
+      "建物の色だけで格差を判断する",
+      "現代の観光客数から過去を断定する"
+    ],
+    "correctIndex": 1,
+    "explanation": "都市空間と社会制度の資料を照合することで居住や権力の関係を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "How could colonial-era urban space in Grand-Bassam be studied for social inequality?",
+        "choices": [
+          "Assume all districts were identical",
+          "Compare land use, residential and administrative records by district",
+          "Judge inequality by building colors alone",
+          "Infer the past solely from modern tourist counts"
+        ],
+        "explanation": "Comparing spatial and institutional evidence helps examine relationships between residence and power."
+      }
+    },
+    "observationJa": "歴史都市グラン・バッサム",
+    "observationEn": "Historic Town of Grand-Bassam",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-eh-h",
+    "country": "eh",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dakhla,_Western_Sahara.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/eh-1.jpg",
+      "sha256": "1c728bb35ef3a5c6cdfc621a31fa826e9431ab70eebf63afa516d88ffde5f40d"
+    },
+    "prompt": "ダフラのような乾燥地域の沿岸ラグーンで蒸発量が増え流入が同じ場合、一般に起こり得る変化は？",
+    "choices": [
+      "水の塩分濃度が上昇する",
+      "水が必ず淡水になる",
+      "水位が必ず上昇する",
+      "溶解塩類がすべて消える"
+    ],
+    "correctIndex": 0,
+    "explanation": "蒸発による水の減少は溶解している塩類を濃縮させることがあります。",
+    "translations": {
+      "en": {
+        "prompt": "What may occur in an arid coastal lagoon if evaporation increases while inflow stays constant?",
+        "choices": [
+          "Salinity increases",
+          "Water necessarily becomes fresh",
+          "Water level necessarily rises",
+          "All dissolved salts disappear"
+        ],
+        "explanation": "Evaporation can concentrate dissolved salts when water is lost."
+      }
+    },
+    "observationJa": "ダフラ半島とラグーン",
+    "observationEn": "Dakhla Peninsula and Lagoon",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-li-h",
+    "country": "li",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liechtenstein_Schloss_Vaduz.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/li-1.jpg",
+      "sha256": "f30b80e4f538b20265a246f89cb7cb0624d3091a05fbefa172098297d01c64c1"
+    },
+    "prompt": "リヒテンシュタインのような小規模な内陸国で国際交通の整備が重要な理由は？",
+    "choices": [
+      "海港を国内だけで必ず整備できる",
+      "貿易が一切不要になる",
+      "国境を越える輸送費が必ずゼロになる",
+      "周辺国経由で市場へのアクセスを確保できる"
+    ],
+    "correctIndex": 3,
+    "explanation": "内陸国の国際流通は隣国の交通網との連結性に左右されます。",
+    "translations": {
+      "en": {
+        "prompt": "Why is international transport infrastructure important for a small landlocked country such as Liechtenstein?",
+        "choices": [
+          "It guarantees a domestic seaport",
+          "It eliminates all need for trade",
+          "It necessarily eliminates cross-border transport costs",
+          "It secures access to markets through neighboring countries"
+        ],
+        "explanation": "Landlocked countries depend on links with neighboring transport networks."
+      }
+    },
+    "observationJa": "ファドゥーツ城",
+    "observationEn": "Vaduz Castle",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-zm-h",
+    "country": "zm",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victoria_falls,_zambia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zm-1.jpg",
+      "sha256": "e35af8f5ef70be8df5824bc5f2b8654c8eedbb8bd82400003b760d35a178eae2"
+    },
+    "prompt": "ヴィクトリアの滝の流量が季節により変化する背景は？",
+    "choices": [
+      "大洋の潮汐だけ",
+      "滝の位置が毎月変わる",
+      "流域の降水と河川流量の季節性",
+      "太陽の直径の変化"
+    ],
+    "correctIndex": 2,
+    "explanation": "流域の雨季と乾季はザンベジ川の流量に影響します。",
+    "translations": {
+      "en": {
+        "prompt": "What explains seasonal variation in the flow of Victoria Falls?",
+        "choices": [
+          "Ocean tides alone",
+          "The falls move monthly",
+          "Seasonal rainfall and river discharge in the basin",
+          "Changes in the Sun's diameter"
+        ],
+        "explanation": "Wet and dry seasons affect the discharge of the Zambezi."
+      }
+    },
+    "observationJa": "モシ・オ・トゥニャ／ヴィクトリアの滝",
+    "observationEn": "Mosi-oa-Tunya / Victoria Falls",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-nz-h",
+    "country": "nz",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_in_Tongariro_National_Park_08.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nz-1.jpg",
+      "sha256": "bb9a9c0c4c1fd455229398c44f7bf4f4446c7f3d3080b53bc31ed42f240a30cb"
+    },
+    "prompt": "トンガリロのように自然と先住民族の文化的価値が重なる遺産の保全に重要なことは？",
+    "choices": [
+      "自然だけを価値として扱う",
+      "先住民族と協働して自然・文化両面を尊重する",
+      "文化的な意義を外部者だけで決める",
+      "保全より観光収益を常に優先する"
+    ],
+    "correctIndex": 1,
+    "explanation": "自然と文化の価値を一体として理解し関係共同体と協働することが重要です。",
+    "translations": {
+      "en": {
+        "prompt": "What matters in managing heritage such as Tongariro with natural and Indigenous cultural values?",
+        "choices": [
+          "Recognize only natural values",
+          "Collaborate with Indigenous communities and respect both values",
+          "Let outsiders alone define cultural meaning",
+          "Always prioritize tourism revenue over conservation"
+        ],
+        "explanation": "Conservation benefits from recognizing connected natural and cultural values with local communities."
+      }
+    },
+    "observationJa": "ニュージーランドの景観（Landscape in Tongariro National Park 08）",
+    "observationEn": "Landscape in Tongariro National Park 08",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-ni-h",
+    "country": "ni",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le%C3%B3n_Cathedral,_Nicaragua_(181123419).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ni-2.jpg",
+      "sha256": "d88a7f5b0bdd9a29f7da2ef6e8dde139fe6092c55b93116451b67193104f6fc8"
+    },
+    "prompt": "レオン大聖堂を他の植民地期の大聖堂と比較するとき適切な視点は？",
+    "choices": [
+      "建築様式の伝播と地域の材料・技術の適応",
+      "全建築が完全に同じ設計と仮定する",
+      "写真の大きさだけを比較する",
+      "現在の国旗の色で様式を分類する"
+    ],
+    "correctIndex": 0,
+    "explanation": "建築様式の伝播と地域独自の工夫の双方を調べることができます。",
+    "translations": {
+      "en": {
+        "prompt": "What is a useful perspective for comparing León Cathedral with other colonial-era cathedrals?",
+        "choices": [
+          "Transmission of styles and adaptation to local materials and techniques",
+          "Assume every building had an identical design",
+          "Compare image dimensions alone",
+          "Classify styles by present flag colors"
+        ],
+        "explanation": "Comparisons can reveal both transmitted styles and local innovations."
+      }
+    },
+    "observationJa": "ニカラグアの景観（León Cathedral, Nicaragua (181123419)）",
+    "observationEn": "León Cathedral, Nicaragua (181123419)",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-sb-h",
+    "country": "sb",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_Rennell-112649.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sb-1.jpg",
+      "sha256": "630ec7fdd96b67c813a649c91648a57f5f1f11f5be588abb10511b7704cb7a71"
+    },
+    "prompt": "東レンネルの湖の水質を評価する際、一地点の測定だけでは不十分な理由は？",
+    "choices": [
+      "湖の全地点で必ず同じ値になる",
+      "湖水は時間によって変化しない",
+      "水質は湖の面積だけで決まる",
+      "湖内の場所や季節によって水質が異なる可能性がある"
+    ],
+    "correctIndex": 3,
+    "explanation": "複数地点と時期の観測により水質の変動を把握しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "Why is sampling one location insufficient for assessing water quality in East Rennell's lake?",
+        "choices": [
+          "All locations necessarily have identical values",
+          "Lake water never changes over time",
+          "Lake area alone determines water quality",
+          "Water quality may vary by location and season"
+        ],
+        "explanation": "Sampling across locations and times helps capture water quality variation."
+      }
+    },
+    "observationJa": "ソロモン諸島の景観（East Rennell-112649）",
+    "observationEn": "East Rennell-112649",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-ad-h",
+    "country": "ad",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vall_del_Madriu-Perafita-Claror_-_52.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ad-2.jpg",
+      "sha256": "a02b47c24c5f5732d3c596f41db3a655564c16b45151bdefedcabad1e9c5026c"
+    },
+    "prompt": "ピレネーの山岳渓谷で伝統的な牧畜と景観の関係を調べる方法は？",
+    "choices": [
+      "現在の国旗だけを調べる",
+      "すべての草地を自然のままと仮定する",
+      "放牧記録と過去の土地利用図を比較する",
+      "観光客数だけで過去を推定する"
+    ],
+    "correctIndex": 2,
+    "explanation": "牧畜活動の記録と土地利用の変化を照合すると人間と環境の関係を考察できます。",
+    "translations": {
+      "en": {
+        "prompt": "How can traditional pastoralism and landscape change in a Pyrenean valley be investigated?",
+        "choices": [
+          "Examine only current flags",
+          "Assume all grassland is untouched",
+          "Compare grazing records and historical land-use maps",
+          "Infer the past only from visitor numbers"
+        ],
+        "explanation": "Comparing pastoral and land-use records helps investigate human-environment relationships."
+      }
+    },
+    "observationJa": "アンドラの景観（Vall del Madriu-Perafita-Claror - 52）",
+    "observationEn": "Vall del Madriu-Perafita-Claror - 52",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-sr-h",
+    "country": "sr",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Inner_City_of_Paramaribo-113545.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sr-1.jpg",
+      "sha256": "1a95297cc028669eb2da14f2efebf0d9d71d028cfc41c5f7db9cfe776fdf6736"
+    },
+    "prompt": "パラマリボのような河川沿いの植民地都市が交易で発展した地理的理由は？",
+    "choices": [
+      "河川が物流を必ず遮断する",
+      "内陸から河口・海上輸送へ接続できる",
+      "内陸との交通が不要になる",
+      "海から離れるほど必ず輸出が増える"
+    ],
+    "correctIndex": 1,
+    "explanation": "河川沿いの都市は内陸と海の物流を結ぶ結節点となり得ます。",
+    "translations": {
+      "en": {
+        "prompt": "Why could colonial river cities such as Paramaribo develop through trade?",
+        "choices": [
+          "Rivers necessarily block transport",
+          "They connect inland transport with maritime routes",
+          "Inland connections become unnecessary",
+          "Exports always increase farther from the sea"
+        ],
+        "explanation": "River cities can act as hubs between inland and maritime transport."
+      }
+    },
+    "observationJa": "スリナムの景観（Historic Inner City of Paramaribo-113545）",
+    "observationEn": "Historic Inner City of Paramaribo-113545",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-ng-h",
+    "country": "ng",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sukur_Cultural_Landscape_(2).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ng-1.jpg",
+      "sha256": "ab1ed0bf8abbebe817e5e788203021f7925888317e32a160805b53e469168e2c"
+    },
+    "prompt": "スクルの伝統的製鉄が地域の環境に与えた影響を検討するため重要な資料は？",
+    "choices": [
+      "燃料の利用跡と植生変化の資料",
+      "現代の国旗だけ",
+      "一枚の現代写真だけ",
+      "製鉄の名称だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "燃料利用と植生の記録を組み合わせると過去の資源利用を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence helps assess environmental effects of traditional iron smelting at Sukur?",
+        "choices": [
+          "Evidence of fuel use and vegetation change",
+          "Modern flags alone",
+          "One modern photo alone",
+          "Names of smelting techniques alone"
+        ],
+        "explanation": "Fuel-use evidence and vegetation records help assess historical resource use."
+      }
+    },
+    "observationJa": "ナイジェリアの景観（Sukur Cultural Landscape (2)）",
+    "observationEn": "Sukur Cultural Landscape (2)",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-af-h",
+    "country": "af",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cultural_Landscape_and_Archaeological_Remains_of_the_Bamiyan_Valley-109157.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/af-2.jpg",
+      "sha256": "a0b45a45e90076b74af412c921984ed4aedf85a41c837aee130dceae0615d888"
+    },
+    "prompt": "バーミヤンのような岩窟遺跡で崩落の危険性を調べる際に必要な情報は？",
+    "choices": [
+      "観光客の国籍だけ",
+      "建物の名称だけ",
+      "空の色だけ",
+      "岩盤の亀裂や地質と風化の状態"
+    ],
+    "correctIndex": 3,
+    "explanation": "岩盤の状態や風化を調査すると構造的な危険性を評価できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which information is needed to assess collapse risks at rock-cut sites such as Bamiyan?",
+        "choices": [
+          "Visitors' nationalities alone",
+          "Site names alone",
+          "Sky color alone",
+          "Rock fractures, geology and weathering conditions"
+        ],
+        "explanation": "Examining rock conditions and weathering helps assess structural risks."
+      }
+    },
+    "observationJa": "アフガニスタンの景観（Cultural Landscape and Archaeological Remains of the Bamiyan Valley-109157）",
+    "observationEn": "Cultural Landscape and Archaeological Remains of the Bamiyan Valley-109157",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-ba-h",
+    "country": "ba",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mostar_BW_2024-10-01_11-42-02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ba-2.jpg",
+      "sha256": "0bba015816e7716f64c4ccdc1443ee521a3c694841d857a9067a85bb1d296086"
+    },
+    "prompt": "モスタルの古橋の再建で歴史的な真正性を検討するために重要なことは？",
+    "choices": [
+      "再建年だけで真正性を決める",
+      "新しい材料なら必ず真正とする",
+      "旧来の設計・材料・施工記録との照合",
+      "外観だけを見て全て同じと判断する"
+    ],
+    "correctIndex": 2,
+    "explanation": "設計や材料、工法の根拠を検討することが歴史的な再建の評価に役立ちます。",
+    "translations": {
+      "en": {
+        "prompt": "What helps assess historical authenticity in the reconstruction of Mostar's Old Bridge?",
+        "choices": [
+          "Determine authenticity from reconstruction date alone",
+          "Assume new materials always ensure authenticity",
+          "Comparison with original designs, materials and construction records",
+          "Assume complete equivalence from appearance alone"
+        ],
+        "explanation": "Evidence on design, materials and methods supports assessment of historic reconstruction."
+      }
+    },
+    "observationJa": "ボスニア・ヘルツェゴビナの景観（Mostar BW 2024-10-01 11-42-02）",
+    "observationEn": "Mostar BW 2024-10-01 11-42-02",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-bb-h",
+    "country": "bb",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Bridgetown_and_its_Garrison-115159.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bb-2.jpg",
+      "sha256": "cec9308d2fa75c180c9eb53b8474ccb8ced2251c720e995bb5d8bb5da39e4c8b"
+    },
+    "prompt": "ブリッジタウンの港の歴史を大西洋経済と関連付ける際に重要な背景は？",
+    "choices": [
+      "中世のシルクロードだけ",
+      "砂糖プランテーションと奴隷制を伴う交易",
+      "近代の宇宙開発",
+      "北極の石油掘削だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "カリブ海の砂糖生産と奴隷制は大西洋経済と密接に結びついていました。",
+    "translations": {
+      "en": {
+        "prompt": "Which background matters when relating Bridgetown's port history to the Atlantic economy?",
+        "choices": [
+          "Only the medieval Silk Roads",
+          "Sugar plantations and trade involving slavery",
+          "Modern space exploration",
+          "Only Arctic oil drilling"
+        ],
+        "explanation": "Caribbean sugar production and slavery were closely connected to the Atlantic economy."
+      }
+    },
+    "observationJa": "バルバドスの景観（Historic Bridgetown and its Garrison-115159）",
+    "observationEn": "Historic Bridgetown and its Garrison-115159",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-bn-h",
+    "country": "bn",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bn-2.jpg",
+      "sha256": "b7ed0d1b2506759e0d36029a4ca4b7b40eab8ff6df2bc660dcc2bad9f9261667"
+    },
+    "prompt": "水上集落で人口密度が高くなる場合、持続可能な生活環境に必要なインフラは？",
+    "choices": [
+      "適切な排水処理と安全な給水",
+      "排水の直接放流",
+      "飲料水の管理廃止",
+      "ごみの水面への投棄"
+    ],
+    "correctIndex": 0,
+    "explanation": "給排水管理は水質と住民の健康を守るために重要です。",
+    "translations": {
+      "en": {
+        "prompt": "Which infrastructure becomes important as population density increases in settlements over water?",
+        "choices": [
+          "Wastewater treatment and safe water supply",
+          "Direct discharge of untreated wastewater",
+          "Elimination of drinking-water management",
+          "Dumping waste into the water"
+        ],
+        "explanation": "Water and sanitation management protects water quality and public health."
+      }
+    },
+    "observationJa": "ブルネイの景観（Kampong Ayer, Brunei in January 2026 (DSCF1416)）",
+    "observationEn": "Kampong Ayer, Brunei in January 2026 (DSCF1416)",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-bt-h",
+    "country": "bt",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bt-2.jpg",
+      "sha256": "c8e3389e15dc6a4da8f809626bdc44ca2911a7222cf757c991a151f1c7a48074"
+    },
+    "prompt": "崖上の宗教施設パロ・タクツァンで来訪者数の管理が重要な理由は？",
+    "choices": [
+      "建物の歴史を変更するため",
+      "すべての文化的利用を禁止するため",
+      "地形の傾斜をなくすため",
+      "安全性と宗教活動と施設への負荷を調整するため"
+    ],
+    "correctIndex": 3,
+    "explanation": "訪問者の管理は施設の保全や安全、宗教的な利用との両立に役立ちます。",
+    "translations": {
+      "en": {
+        "prompt": "Why can managing visitor numbers at a cliffside religious site such as Paro Taktsang be important?",
+        "choices": [
+          "To alter the site's history",
+          "To prohibit all cultural use",
+          "To eliminate the slope",
+          "To balance safety, religious practice and pressure on the site"
+        ],
+        "explanation": "Visitor management can support conservation, safety and ongoing religious use."
+      }
+    },
+    "observationJa": "ブータンの景観（Paro Taktsang, Bhutan (edited)）",
+    "observationEn": "Paro Taktsang, Bhutan (edited)",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-v13-gh-h",
+    "country": "gh",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cape_Coast_castle.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gh-1.jpg",
+      "sha256": "ccd7d5588d1f0e831a970565d55309e43998cba2a418fc72819187de0902734b"
+    },
+    "prompt": "ケープコースト城の奴隷貿易の歴史を学ぶ際、欧州側の史料と合わせて重要な資料は？",
+    "choices": [
+      "現代の観光広告だけ",
+      "城の色彩だけ",
+      "アフリカ側の史料と被害を受けた人々の証言・伝承",
+      "現在の物価だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "多様な視点を取り入れることで交易の実態と人々への影響を理解できます。",
+    "translations": {
+      "en": {
+        "prompt": "What sources are important alongside European records when studying the slave trade at Cape Coast Castle?",
+        "choices": [
+          "Modern tourist advertisements alone",
+          "Castle colors alone",
+          "African sources and testimonies or traditions of affected people",
+          "Present prices alone"
+        ],
+        "explanation": "Multiple perspectives help illuminate the trade and its human consequences."
+      }
+    },
+    "observationJa": "ケープ・コースト城",
+    "observationEn": "Cape Coast Castle",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
   }
 ]
