@@ -13,3 +13,11 @@ Do not log Sec-WebSocket-Protocol or authorization headers. The current team lim
 5. After a successful preview and load test, promote to production. Roll back by restoring the previous Vercel deployment or removing the Journey variable and rebuilding. Keep the legacy API until existing rooms expire. Never silently switch a live room between backends.
 
 No Cloudflare credentials or live endpoint are supplied in this branch; no production routing is changed by committing it.
+
+## Independent CI and first staging deployment
+
+The Cloudflare game transport readiness workflow runs on pushes to the feature branch. It tests the room reducers, role views, signal URL/authentication and bundles both Workers with Wrangler dry-run without credentials. It does not override any failing full-site QA.
+
+To upload isolated staging Workers from an authenticated local shell, install dependencies with `npm ci`, then run `bash scripts/stage-cloudflare-games.sh` with CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN supplied securely in the environment. The script creates only the two named staging Workers, disabled by default; it does not modify the existing Worker names or production Vercel routing. A GitHub Actions manual deployment job is also available once its workflow is present on the default branch; configure the protected cloudflare-staging environment with these two secrets and run the workflow with stage enabled. Never paste the token into chat or commit it.
+
+After staging upload, set exact approved test origin(s), configure a separate strong Battle creation secret via the dashboard, confirm free-tier capacity and put abuse/rate controls in place before enabling. Complete live HTTP + WebSocket tests, then review full QA failures and only deploy the approved production configuration. The two staging URLs are not production endpoints.
