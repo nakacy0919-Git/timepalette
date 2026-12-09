@@ -138,25 +138,25 @@
       "deliveryUrl": "/geography/photos197/gh-2.jpg",
       "sha256": "0993609f46ab98bf186ab0bc4bf9f316f5521fc70450b668322682c79d3685db"
     },
-    "prompt": "ガーナの もりの しゃしんに みえる つりばしを えいごで suspension bridge と いいます。bridge は なに？",
+    "prompt": "ガーナの もりの しゃしんに あう えいごの ぶんは どれ？",
     "choices": [
-      "まど",
-      "やね",
-      "はし",
-      "かいだん"
+      "A boat is on the sea.",
+      "A car is on a snowy road.",
+      "A bridge is high among the trees.",
+      "A train is under the ground."
     ],
     "correctIndex": 2,
-    "explanation": "bridge は かわや たになどを わたる はしです。",
+    "explanation": "きの あいだの たかい ところに はしが みえます。",
     "translations": {
       "en": {
-        "prompt": "In the forest photo from Ghana, what does the English word bridge refer to?",
+        "prompt": "Which English sentence best describes this forest photograph from Ghana?",
         "choices": [
-          "A window",
-          "A roof",
-          "A structure for crossing a gap",
-          "A staircase"
+          "A boat is on the sea.",
+          "A car is on a snowy road.",
+          "A bridge is high among the trees.",
+          "A train is under the ground."
         ],
-        "explanation": "A bridge enables people to cross a gap or other obstacle."
+        "explanation": "A bridge is visible high among the trees."
       }
     },
     "observationJa": "カクム国立公園",
@@ -224,25 +224,25 @@
       "deliveryUrl": "/geography/photos197/id-2.jpg",
       "sha256": "aae0d8bbc7a087118d96eccd3cefebfc3bfc59c2a173c11423757e126aa13297"
     },
-    "prompt": "コモドおおとかげの しゃしんを みて、えいごの tail が あらわす からだの ぶぶんを えらぼう。",
+    "prompt": "コモドおおとかげの しゃしんで、どうぶつの うしろに のびている ぶぶんを えいごで なんと いう？",
     "choices": [
-      "しっぽ",
-      "した",
-      "あし",
-      "め"
+      "tail",
+      "tongue",
+      "foot",
+      "eye"
     ],
     "correctIndex": 0,
-    "explanation": "tail は しっぽです。",
+    "explanation": "tail は しっぽを あらわす えいごです。",
     "translations": {
       "en": {
-        "prompt": "Which body part of the Komodo dragon does the English word tail refer to?",
+        "prompt": "Which English word names the long body part extending behind the Komodo dragon in the photo?",
         "choices": [
-          "Its tail",
-          "Its tongue",
-          "Its foot",
-          "Its eye"
+          "tail",
+          "tongue",
+          "foot",
+          "eye"
         ],
-        "explanation": "Tail refers to the long rear appendage of the animal."
+        "explanation": "Tail is the word for the appendage extending behind the animal."
       }
     },
     "observationJa": "コモド国立公園",
