@@ -1,0 +1,239 @@
+{
+  "updatedDate": "2026-12-10",
+  "ownerLane": "parallel-a",
+  "branch": "feat/photo-quiz-next-1000-20261210",
+  "baseProduction": "e728a3228fc7d142f536db313e8194842adcd5c2",
+  "previousOwnHead": "fa4562805d775b5f66f4a750fa4b17572ba19e24",
+  "comparedOtherBranch": "feat/shuffle-photo-wave15-20261209",
+  "comparedOtherHead": "a6dd2cf95b30449acf4daccbecc33643c7f12bb9",
+  "otherRawRows": 1025,
+  "scope": "photo quiz candidates; not independently verified playable or deployed",
+  "newFile": "src/data/world-games/originalQuizImageQuestionsParallelA01.json",
+  "uniqueIdPrefix": "tp-original-image-parallel-a-20261210-",
+  "newRows": 21,
+  "removedCrossBranchDuplicates": [
+    {
+      "own": "tp-original-image-v14-ba-001",
+      "other": "tp-original-image-v10-ba-m"
+    },
+    {
+      "own": "tp-original-image-v18-cr-036",
+      "other": "tp-original-image-v12-cr-m"
+    }
+  ],
+  "ownStagedTotal": 377,
+  "domains": {
+    "place": 55,
+    "lifeCulture": 65,
+    "language": 64,
+    "time": 69,
+    "japanConnection": 59,
+    "thinkConnect": 65
+  },
+  "gradeBands": {
+    "middle": 151,
+    "high": 113,
+    "elementary": 113
+  },
+  "countries": 197,
+  "topics": [
+    {
+      "id": "tp-original-image-parallel-a-20261210-tg-001",
+      "country": "tg",
+      "domain": "lifeCulture",
+      "prompt": "クトマクの でんとうてきな いえには、こくもつを たくわえる ばしょも あります。そこに いれる ものは？",
+      "enPrompt": "Traditional houses in Koutammakou include granaries. What are granaries used to store?",
+      "answer": "Harvested grain",
+      "photo": "/geography/photos197/tg-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-tg-002",
+      "country": "tg",
+      "domain": "lifeCulture",
+      "prompt": "クトマクの伝統的な塔状住居では、地上階の一部を何のために使う？",
+      "enPrompt": "What is part of the ground floor of traditional Koutammakou tower-houses reserved for?",
+      "answer": "Domestic animals",
+      "photo": "/geography/photos197/tg-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-ph-003",
+      "country": "ph",
+      "domain": "lifeCulture",
+      "prompt": "フィリピンの棚田に点在する伝統建築のうち、イフガオの alang は何に使う建物？",
+      "enPrompt": "What is the function of the traditional Ifugao alang found among the Philippine rice terraces?",
+      "answer": "Grain storage",
+      "photo": "/geography/photos197/ph-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-fm-004",
+      "country": "fm",
+      "domain": "lifeCulture",
+      "prompt": "ナン・マドールの伝統的な所有と管理に関わるポンペイ島の首長制度は何と呼ばれる？",
+      "enPrompt": "Which traditional chiefly system is associated with the ownership and management of Nan Madol?",
+      "answer": "Nahnmwarki system",
+      "photo": "/geography/photos197/fm-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-fj-005",
+      "country": "fj",
+      "domain": "lifeCulture",
+      "prompt": "レブカの歴史的な産業の一つとして、貝殻を加工して作る衣服の部品は何だった？",
+      "enPrompt": "Which clothing component was historically manufactured from shells in Levuka?",
+      "answer": "Buttons",
+      "photo": "/geography/photos197/fj-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-fj-006",
+      "country": "fj",
+      "domain": "place",
+      "prompt": "レブカの歴史的港町が位置するフィジーの島は？",
+      "enPrompt": "On which Fijian island is the historical port town of Levuka situated?",
+      "answer": "Ovalau",
+      "photo": "/geography/photos197/fj-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-fi-007",
+      "country": "fi",
+      "domain": "lifeCulture",
+      "prompt": "旧ラウマの伝統的な住区では、道路沿いの住宅の背後にある狭い中庭の周りに、どのような建物が配置された？",
+      "enPrompt": "What kinds of outbuildings traditionally surrounded the narrow courtyards behind Old Rauma houses?",
+      "answer": "Granaries and animal sheds",
+      "photo": "/geography/photos197/fi-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-sr-008",
+      "country": "sr",
+      "domain": "lifeCulture",
+      "prompt": "パラマリボの歴史地区にあるローマ・カトリック大聖堂は、ゴシック復興様式でどの材料を主に使って造られた？",
+      "enPrompt": "Which main material was used to build the Gothic Revival Roman Catholic cathedral in historic Paramaribo?",
+      "answer": "Wood",
+      "photo": "/geography/photos197/sr-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-ye-009",
+      "country": "ye",
+      "domain": "lifeCulture",
+      "prompt": "シバームの伝統的な高層住宅は、ユネスコの解説によると最大でおよそ何階建て？",
+      "enPrompt": "According to UNESCO's description, approximately how many storeys did Shibam's historic tower houses reach?",
+      "answer": "Seven",
+      "photo": "/geography/photos197/ye-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-sk-010",
+      "country": "sk",
+      "domain": "lifeCulture",
+      "prompt": "バンスカー・シュティアヴニツァで1762年に設立された教育機関が育成した専門家の分野は？",
+      "enPrompt": "Which fields were taught at the academy established in Banská Štiavnica in 1762?",
+      "answer": "Mining and forestry",
+      "photo": "/geography/photos197/sk-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-sv-011",
+      "country": "sv",
+      "domain": "lifeCulture",
+      "prompt": "ホヤ・デ・セレンの むかしの はたけから、きいろい つぶを つける さくもつの あとも みつかりました。それは？",
+      "enPrompt": "Remains of which crop, known for its kernels, were found in ancient fields at Joya de Cerén?",
+      "answer": "Maize",
+      "photo": "/geography/photos197/sv-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-sv-012",
+      "country": "sv",
+      "domain": "lifeCulture",
+      "prompt": "ホヤ・デ・セレンでは普段は分解されやすい有機物も保存された。住民の睡眠に使われた生活用品として発見されたものは？",
+      "enPrompt": "Which item associated with sleep survived among the organic household remains at Joya de Cerén?",
+      "answer": "Sleeping mats",
+      "photo": "/geography/photos197/sv-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-vn-013",
+      "country": "vn",
+      "domain": "lifeCulture",
+      "prompt": "ホイアンの ふるい まちでは、きで くみたてた いえが おおく のこっています。いえの なかを ささえる きの ぶぶんは？",
+      "enPrompt": "What wooden structural components support many traditional buildings in Hoi An?",
+      "answer": "Posts and beams",
+      "photo": "/geography/photos197/vn-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-fm-014",
+      "country": "fm",
+      "domain": "thinkConnect",
+      "prompt": "ナン・マドールの人工島の石壁に木の根が入り込み太くなると、石の間にどんな変化が起きうる？",
+      "enPrompt": "As tree roots grow between stones in Nan Madol's walls, what can happen to the joints?",
+      "answer": "They can widen",
+      "photo": "/geography/photos197/fm-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-sr-015",
+      "country": "sr",
+      "domain": "thinkConnect",
+      "prompt": "パラマリボの木造歴史地区で延焼を抑えるため、防火区画を設ける目的は？",
+      "enPrompt": "What is the purpose of fire compartmentation in a historic timber district such as Paramaribo?",
+      "answer": "Limiting fire spread to adjacent areas",
+      "photo": "/geography/photos197/sr-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-af-016",
+      "country": "af",
+      "domain": "time",
+      "prompt": "2026ねん12がつ10にち、にほんで あさ10:30に でんわすると、しゃしんの ばしょ（バーミヤン）では いつ？",
+      "enPrompt": "A call is made at 10:30 a.m. in Japan on December 10, 2026. What is the local date and time in Bamiyan?",
+      "answer": "Dec 10, 06:00",
+      "photo": "/geography/photos/af.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-bf-017",
+      "country": "bf",
+      "domain": "time",
+      "prompt": "2026ねん12がつ10にち、にほんで あさ10:30に でんわすると、しゃしんの ばしょ（ロロペニ）では いつ？",
+      "enPrompt": "A call is made at 10:30 a.m. in Japan on December 10, 2026. What is the local date and time in Loropéni?",
+      "answer": "Dec 10, 01:30",
+      "photo": "/geography/photos/bf.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-cg-018",
+      "country": "cg",
+      "domain": "time",
+      "prompt": "2026ねん12がつ10にち、にほんで あさ10:30に でんわすると、しゃしんの ばしょ（オザラ・コクア）では いつ？",
+      "enPrompt": "A call is made at 10:30 a.m. in Japan on December 10, 2026. What is the local date and time in Odzala-Kokoua?",
+      "answer": "Dec 10, 02:30",
+      "photo": "/geography/photos197/cg-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-dz-019",
+      "country": "dz",
+      "domain": "time",
+      "prompt": "2026ねん12がつ10にち、にほんで あさ10:30に でんわすると、しゃしんの ばしょ（タドラルト）では いつ？",
+      "enPrompt": "A call is made at 10:30 a.m. in Japan on December 10, 2026. What is the local date and time in Tadrart?",
+      "answer": "Dec 10, 02:30",
+      "photo": "/geography/photos197/dz-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-fm-020",
+      "country": "fm",
+      "domain": "time",
+      "prompt": "2026ねん12がつ10にち、にほんで あさ10:30に でんわすると、しゃしんの ばしょ（ナン・マドール）では いつ？",
+      "enPrompt": "A call is made at 10:30 a.m. in Japan on December 10, 2026. What is the local date and time in Nan Madol?",
+      "answer": "Dec 10, 12:30",
+      "photo": "/geography/photos197/fm-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-a-20261210-gw-021",
+      "country": "gw",
+      "domain": "time",
+      "prompt": "2026ねん12がつ10にち、にほんで あさ10:30に でんわすると、しゃしんの ばしょ（マディナ・ド・ボエ）では いつ？",
+      "enPrompt": "A call is made at 10:30 a.m. in Japan on December 10, 2026. What is the local date and time in Madina de Boé?",
+      "answer": "Dec 10, 01:30",
+      "photo": "/geography/photos197/gw-2.jpg"
+    }
+  ],
+  "handoff": [
+    "Read latest production SHA and all active quiz branches before writing.",
+    "Use worker-specific filenames and IDs; never overwrite another lane.",
+    "Compare bilingual prompts, answer, subject, photo and meaning against active banks. Exact matches are not the only duplicates.",
+    "Commit with expected parent SHA; if branch changed, reread and reconcile.",
+    "Do not add JICA diary questions. Preserve source/license and locally served photo pin. JICA public cooperation facts are allowed.",
+    "Count unique screened questions across branches, not raw totals; merge and run shared tests plus photo display checks before production. Only one release coordinator should deploy at the agreed 1000-new-question threshold.",
+    "Other chats cannot be directly controlled from this conversation; read current repository heads and handoff logs each turn."
+  ]
+}
