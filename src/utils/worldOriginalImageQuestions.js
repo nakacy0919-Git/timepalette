@@ -4,6 +4,7 @@ import wave14Rows from '../data/world-games/originalQuizImageQuestionsWave14.jso
 import wave15Rows from '../data/world-games/originalQuizImageQuestionsWave15.json' with {type:'json'};
 import wave16Rows from '../data/world-games/originalQuizImageQuestionsWave16.json' with {type:'json'};
 import wave17Rows from '../data/world-games/originalQuizImageQuestionsWave17.json' with {type:'json'};
+import wave18Rows from '../data/world-games/originalQuizImageQuestionsWave18.json' with {type:'json'};
 import audit from '../data/world-games/originalQuizPhotoAudit.json' with {type:'json'};
 import wave10Photos from '../data/world-games/originalQuizPhotoWave10.json' with {type:'json'};
 import geographyPhotos from '../data/geography/photos197.json' with {type:'json'};
@@ -14,7 +15,7 @@ import {hasCompleteReadings} from './schoolQuestionBank.js';
 // Reuse only a pinned, previously visually reviewed asset; no country or filename inference.
 export function buildOriginalImageQuestions(countries){
  const codes=new Set(countries.map(c=>c.iso));
- return [...rows,...wave13Rows,...wave14Rows,...wave15Rows,...wave16Rows,...wave17Rows].flatMap(r=>{
+ return [...rows,...wave13Rows,...wave14Rows,...wave15Rows,...wave16Rows,...wave17Rows,...wave18Rows].flatMap(r=>{
   if(!codes.has(r.country))return [];
   if(r.localPhotoPin){
    const pin=r.localPhotoPin;
