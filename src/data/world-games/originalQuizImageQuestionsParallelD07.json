@@ -411,25 +411,25 @@
       "deliveryUrl": "/geography/photos197/ch-2.jpg",
       "sha256": "7456b76133a4572e0ff00a921802903ff29695113667298637791baa85f9de3a"
     },
-    "prompt": "スイスの ベルンでは アーレがわが まちの まわりを まがって ながれます。かわが おおきく まがる ことを なんと いう？",
+    "prompt": "スイスの ベルンの ように かわに かこまれた まちで、かわの むこうがわに わたる ための たてものは？",
     "choices": [
-      "だこう",
-      "じょうはつ",
-      "こうずい",
-      "しおの みちひき"
+      "はし",
+      "とう",
+      "いど",
+      "かべ"
     ],
     "correctIndex": 0,
-    "explanation": "かわが うねるように まがって ながれることを だこうと いいます。",
+    "explanation": "はしを つかうと かわの むこうがわに わたれます。",
     "translations": {
       "en": {
-        "prompt": "What is a large winding bend in a river such as the Aare around Bern called?",
+        "prompt": "In a city surrounded by a river like Bern, which structure lets people cross to the opposite bank?",
         "choices": [
-          "A meander",
-          "Evaporation",
-          "Flooding",
-          "A tide"
+          "A bridge",
+          "A tower",
+          "A well",
+          "A wall"
         ],
-        "explanation": "A meander is a winding bend in a river."
+        "explanation": "Bridges connect opposite riverbanks."
       }
     },
     "observationJa": "スイスの景観（Old City and the Aare river - Bern, Switzerland - panoramio）",
@@ -443,7 +443,7 @@
       "review": "existing-local-asset-metadata-matched; actual rendering pending",
       "reviewDate": "2026-12-10"
     },
-    "editorialReview": "Contextual task or source link candidate; independent editorial review pending"
+    "editorialReview": "Revised after related-topic comparison; contextual question; independent final editorial review pending"
   },
   {
     "id": "tp-original-image-parallel-d-20261210-b07-it-011",
@@ -499,25 +499,25 @@
       "deliveryUrl": "/geography/photos197/gr-2.jpg",
       "sha256": "4921c6c2a9a85d435148fa2add5846accce124332eb37ad74df962c83714e8e4"
     },
-    "prompt": "ギリシャの メテオラの ような たかい いわで、ほとんど まっすぐに きりたっている ところは？",
+    "prompt": "ギリシャの メテオラの いわの うえに ある たてものへ いくには、ふつう どちらへ すすむ？",
     "choices": [
-      "ひろい へいげん",
-      "かわの そこ",
-      "がけ",
-      "すなはま"
+      "うみへ もぐる",
+      "じめんの したを ほる",
+      "さかを のぼる",
+      "さかを くだる"
     ],
     "correctIndex": 2,
-    "explanation": "きりたった いわの めんを がけと よびます。",
+    "explanation": "いわの うえに ある たてものへ いくには たかい ほうへ のぼります。",
     "translations": {
       "en": {
-        "prompt": "What do we call a steep, nearly vertical rock face like those at Meteora?",
+        "prompt": "To reach a building on top of a Meteora rock formation, which direction must you generally travel?",
         "choices": [
-          "A broad plain",
-          "A riverbed",
-          "A cliff",
-          "A sandy beach"
+          "Under the sea",
+          "Underground",
+          "Uphill",
+          "Downhill"
         ],
-        "explanation": "A cliff is a steep rock face."
+        "explanation": "Reaching a building high on a rock requires gaining elevation."
       }
     },
     "observationJa": "メテオラ",
@@ -531,7 +531,7 @@
       "review": "existing-local-asset-metadata-matched; actual rendering pending",
       "reviewDate": "2026-12-10"
     },
-    "editorialReview": "Contextual task or source link candidate; independent editorial review pending"
+    "editorialReview": "Revised after related-topic comparison; contextual question; independent final editorial review pending"
   },
   {
     "id": "tp-original-image-parallel-d-20261210-b07-is-013",
@@ -631,25 +631,25 @@
       "deliveryUrl": "/geography/photos197/gb-1.jpg",
       "sha256": "b841b2bdb610051e55d8e94ed70be8c63e967874ab0cf33d5847009957f4568c"
     },
-    "prompt": "ストーンヘンジの石がどの地域から運ばれたかという仮説を検証するには、どんな資料が有効？",
+    "prompt": "ストーンヘンジの石柱が現在も少しずつ傾いているかを検証するには、どの測定方法が最適？",
     "choices": [
-      "石の影の長さだけ",
-      "近くの道路の交通量",
-      "現代の観光写真の枚数",
-      "石の鉱物や化学的特徴と候補地の岩石の比較"
+      "石柱の色の違いを一度記録する",
+      "遺跡周辺の気温を毎日測定する",
+      "石柱の写真を年代順に並べるだけ",
+      "安定した基準点から石柱の傾斜角を繰り返し測定する"
     ],
     "correctIndex": 3,
-    "explanation": "岩石の特徴を比較することで産地候補を検証できます。",
+    "explanation": "固定した基準点を使う精密測定なら、傾斜角の微小な経年変化を検出できます。",
     "translations": {
       "en": {
-        "prompt": "Which evidence could test a hypothesis about where Stonehenge's stones originated?",
+        "prompt": "Which method would best test whether the standing stones of Stonehenge are gradually tilting today?",
         "choices": [
-          "Only the length of stone shadows",
-          "Nearby road traffic",
-          "Number of modern tourist photos",
-          "Comparing mineral and chemical signatures with candidate rock sources"
+          "Record differences in stone colour once",
+          "Measure daily air temperature nearby",
+          "Merely arrange photographs by date",
+          "Repeat precise angle measurements from stable reference points"
         ],
-        "explanation": "Comparing rock signatures helps evaluate potential source areas."
+        "explanation": "Repeated precise measurements from stable references can detect small changes in inclination."
       }
     },
     "observationJa": "ストーンヘンジ",
@@ -663,7 +663,7 @@
       "review": "existing-local-asset-metadata-matched; actual rendering pending",
       "reviewDate": "2026-12-10"
     },
-    "editorialReview": "Contextual task or source link candidate; independent editorial review pending"
+    "editorialReview": "Revised after related-topic comparison; contextual question; independent final editorial review pending"
   },
   {
     "id": "tp-original-image-parallel-d-20261210-b07-pl-016",
@@ -807,25 +807,25 @@
       "deliveryUrl": "/geography/photos197/bg-2.jpg",
       "sha256": "169da50ab5b73b99e21ab37f0271c24ae656b6d56575a205d99259fb94dcb45d"
     },
-    "prompt": "リラ修道院の壁画を表す fresco は、どのような技法の名称？",
+    "prompt": "リラ修道院の壁画を説明する英語で pigment は、絵を構成する何を指す？",
     "choices": [
-      "木材を削って形を作る技法",
-      "布を糸で織る技法",
-      "溶けた金属を型に流す技法",
-      "湿ったしっくいに絵を描く技法"
+      "絵を飾る額縁",
+      "絵を照らす照明",
+      "絵を撮るカメラ",
+      "色を与える顔料"
     ],
     "correctIndex": 3,
-    "explanation": "本来のフレスコ技法では湿ったしっくいに顔料を定着させます。",
+    "explanation": "pigment は絵の具などに色を与える物質を指します。",
     "translations": {
       "en": {
-        "prompt": "What technique does fresco refer to in a description of Rila Monastery's wall paintings?",
+        "prompt": "In a description of wall paintings at Rila Monastery, what is a pigment?",
         "choices": [
-          "Carving wood into shapes",
-          "Weaving cloth from threads",
-          "Casting molten metal in a mould",
-          "Painting onto wet plaster"
+          "A frame for displaying a picture",
+          "A light for illuminating a picture",
+          "A camera for photographing a picture",
+          "A substance that gives colour"
         ],
-        "explanation": "Traditional true fresco fixes pigments into wet plaster."
+        "explanation": "A pigment is a substance used to give colour to materials such as paint."
       }
     },
     "observationJa": "ブルガリアの景観（Rila Monastery (Рилски манастир) - fresco 2）",
@@ -839,7 +839,7 @@
       "review": "existing-local-asset-metadata-matched; actual rendering pending",
       "reviewDate": "2026-12-10"
     },
-    "editorialReview": "Contextual task or source link candidate; independent editorial review pending"
+    "editorialReview": "Revised after related-topic comparison; contextual question; independent final editorial review pending"
   },
   {
     "id": "tp-original-image-parallel-d-20261210-b07-hu-020",
@@ -851,25 +851,25 @@
       "deliveryUrl": "/geography/photos197/hu-2.jpg",
       "sha256": "47907358a0bba950f18b15355ee1bee1497beb12b89c9997f5af4073c30dd787"
     },
-    "prompt": "ハンガリーの Hungarian Parliament Building の parliament は どんな ところ？",
+    "prompt": "ハンガリーの ぎかいの たてものを しょうかいする riverbank は どこ？",
     "choices": [
-      "ものを つくる こうじょう",
-      "うみを わたる ふね",
-      "くにの きまりなどを はなしあう ぎかい",
-      "どうぶつを そだてる ぼくじょう"
+      "やまの てっぺん",
+      "もりの まんなか",
+      "かわの きし",
+      "うみの そこ"
     ],
     "correctIndex": 2,
-    "explanation": "parliament は くにの きまりなどを はなしあう ぎかいを いみします。",
+    "explanation": "riverbank は かわの きしを いみします。",
     "translations": {
       "en": {
-        "prompt": "What is a parliament, as in the Hungarian Parliament Building?",
+        "prompt": "What does riverbank mean in a description of the Hungarian Parliament Building?",
         "choices": [
-          "A factory making goods",
-          "A ship crossing the sea",
-          "A body that debates and makes laws",
-          "A farm for animals"
+          "The top of a mountain",
+          "The middle of a forest",
+          "The land along a river's edge",
+          "The seabed"
         ],
-        "explanation": "A parliament is a legislative body."
+        "explanation": "A riverbank is the land along the edge of a river."
       }
     },
     "observationJa": "ハンガリー国会議事堂",
@@ -883,7 +883,7 @@
       "review": "existing-local-asset-metadata-matched; actual rendering pending",
       "reviewDate": "2026-12-10"
     },
-    "editorialReview": "Contextual task or source link candidate; independent editorial review pending"
+    "editorialReview": "Revised after related-topic comparison; contextual question; independent final editorial review pending"
   },
   {
     "id": "tp-original-image-parallel-d-20261210-b07-ie-021",
