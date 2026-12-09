@@ -43,92 +43,6 @@
     }
   },
   {
-    "id": "tp-original-image-agent4-20261210-so-111",
-    "country": "so",
-    "gradeBand": "elementary",
-    "domain": "lifeCulture",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Somaliland,_Las_Geel_Caves_(29558477986).jpg",
-    "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/so-1.jpg",
-      "sha256": "5b12bafa155b5e9ebfcdf99b4ee6fb2bed5d862aa6b96b020d9be21b57f1d734"
-    },
-    "prompt": "ラース・ゲールの いわえを のこす ために、みがく かわりに どうすると よい？",
-    "choices": [
-      "えに みずを かける",
-      "さわらず しゃしんに とる",
-      "えの うえに ペンで かく",
-      "いわを けずる"
-    ],
-    "correctIndex": 1,
-    "explanation": "いわえを きずつけない ように、きまりを まもって みたり きろくしたり します。",
-    "translations": {
-      "en": {
-        "prompt": "How can visitors record the rock art at Laas Geel without rubbing the surface?",
-        "choices": [
-          "Pour water on the painting",
-          "Photograph it without touching",
-          "Draw over it with a pen",
-          "Scrape the rock"
-        ],
-        "explanation": "Observe and document rock art without damaging it, following site rules."
-      }
-    },
-    "observationJa": "ソマリアの景観（Somaliland, Las Geel Caves (29558477986)）",
-    "observationEn": "Somaliland, Las Geel Caves (29558477986)",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Somaliland,_Las_Geel_Caves_(29558477986).jpg",
-    "photoReview": {
-      "location": "Somaliland, Las Geel Caves (29558477986)",
-      "author": "Clay Gilliland from Chandler, U.S.A.",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "review": "existing-local-asset-metadata-matched",
-      "reviewDate": "2026-12-10"
-    }
-  },
-  {
-    "id": "tp-original-image-agent4-20261210-bw-112",
-    "country": "bw",
-    "gradeBand": "elementary",
-    "domain": "place",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
-    "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/bw-2.jpg",
-      "sha256": "47a931090fa4657cf6eecfd6aa2f1fbb1b3b6de47ae73572a3b7b6033512ed14"
-    },
-    "prompt": "ボツワナの シマウマを よこから みると、からだには どんな もようが ある？",
-    "choices": [
-      "きいろい ほし",
-      "あおい しかく",
-      "しろと くろの しま",
-      "あかい まる"
-    ],
-    "correctIndex": 2,
-    "explanation": "シマウマの からだには しろと くろの しまもようが あります。",
-    "translations": {
-      "en": {
-        "prompt": "What pattern can you see on the bodies of zebras in Botswana?",
-        "choices": [
-          "Yellow stars",
-          "Blue squares",
-          "Black and white stripes",
-          "Red circles"
-        ],
-        "explanation": "Zebras have distinctive black and white stripes."
-      }
-    },
-    "observationJa": "ボツワナの景観（Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30）",
-    "observationEn": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
-    "photoReview": {
-      "location": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
-      "author": "Diego Delso",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "review": "existing-local-asset-metadata-matched",
-      "reviewDate": "2026-12-10"
-    }
-  },
-  {
     "id": "tp-original-image-agent4-20261210-st-114",
     "country": "st",
     "gradeBand": "elementary",
@@ -387,49 +301,6 @@
     }
   },
   {
-    "id": "tp-original-image-agent4-20261210-ag-123",
-    "country": "ag",
-    "gradeBand": "middle",
-    "domain": "lifeCulture",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson%27s_Dockyard_Antigua.jpg",
-    "localPhotoPin": {
-      "deliveryUrl": "/geography/photos/ag.jpg",
-      "sha256": "3c33e88892d5c22441a912966c5f6d82656d8a06e5b55663948ac78888b5c57c"
-    },
-    "prompt": "アンティグアの歴史的な造船所で、船を長期間使えるようにするために行われた重要な作業は？",
-    "choices": [
-      "船の積み荷を永久に固定すること",
-      "船体の点検や修理",
-      "船の名前を毎日変更すること",
-      "海水をすべて淡水に変えること"
-    ],
-    "correctIndex": 1,
-    "explanation": "造船所は船の建造や修理など、船舶の維持に関わる施設です。",
-    "translations": {
-      "en": {
-        "prompt": "What essential work at a historic dockyard such as Antigua's helped keep ships in service?",
-        "choices": [
-          "Permanently fixing cargo in place",
-          "Inspecting and repairing hulls",
-          "Changing ship names daily",
-          "Turning all seawater into fresh water"
-        ],
-        "explanation": "Dockyards support ship construction, maintenance and repairs."
-      }
-    },
-    "observationJa": "アンティグア海軍造船所",
-    "observationEn": "Antigua Naval Dockyard",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson%27s_Dockyard_Antigua.jpg",
-    "photoReview": {
-      "location": "Antigua Naval Dockyard",
-      "author": "Kognos",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "review": "existing-local-asset-metadata-matched",
-      "reviewDate": "2026-12-10"
-    }
-  },
-  {
     "id": "tp-original-image-agent4-20261210-bb-124",
     "country": "bb",
     "gradeBand": "middle",
@@ -638,49 +509,6 @@
     "photoReview": {
       "location": "The Sundarbans",
       "author": "Shahid BDWiki",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "review": "existing-local-asset-metadata-matched",
-      "reviewDate": "2026-12-10"
-    }
-  },
-  {
-    "id": "tp-original-image-agent4-20261210-in-129",
-    "country": "in",
-    "gradeBand": "high",
-    "domain": "thinkConnect",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra_India.jpg",
-    "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/in-1.jpg",
-      "sha256": "f51e90ba9e72a0dcba8ef4ba965c9e5bf18d4c25ab4c958b0f584a36898b49ac"
-    },
-    "prompt": "タージ・マハルの大理石表面の変色が大気汚染と関係するかを調べるとき、写真以外に有効な情報は？",
-    "choices": [
-      "観光客の国籍だけ",
-      "建物の窓の数",
-      "遠く離れた都市の海水温",
-      "大気中の汚染物質と石材表面の付着物の測定"
-    ],
-    "correctIndex": 3,
-    "explanation": "汚染物質と表面の成分を測定し、経時的に比較すると変色の原因を検討できます。",
-    "translations": {
-      "en": {
-        "prompt": "What information beyond photographs helps investigate whether air pollution contributes to discoloration of the Taj Mahal's marble?",
-        "choices": [
-          "Only visitor nationalities",
-          "Number of building windows",
-          "Sea temperatures far away",
-          "Measurements of air pollutants and deposits on stone surfaces"
-        ],
-        "explanation": "Pollutant and surface-deposit measurements can help investigate possible causes."
-      }
-    },
-    "observationJa": "タージ・マハル",
-    "observationEn": "Taj Mahal",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra_India.jpg",
-    "photoReview": {
-      "location": "Taj Mahal",
-      "author": "Krulock221B",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "review": "existing-local-asset-metadata-matched",
