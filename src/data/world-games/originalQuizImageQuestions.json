@@ -29915,7 +29915,7 @@
       "deliveryUrl": "/geography/photos197/mn-2.jpg",
       "sha256": "4dffb22df4a624f9543031e1e5cc43f843799234434603c0ac2fc669ab2e1639"
     },
-    "prompt": "しゃしんの ヤギから とれる、やわらかい せんいの なまえは？",
+    "prompt": "しゃしんのような ヤギの なかには、やわらかい けを とるために そだてられる ものが います。その けから つくる せんいは？",
     "choices": [
       "カシミヤ",
       "わた",
@@ -29926,7 +29926,7 @@
     "explanation": "カシミヤは ヤギの やわらかい けから つくられます。",
     "translations": {
       "en": {
-        "prompt": "What is the name of the fine fibre obtained from cashmere goats?",
+        "prompt": "Some goats like those pictured are raised for their fine undercoat. What fibre is made from that undercoat?",
         "choices": [
           "Cashmere",
           "Cotton",
@@ -30207,44 +30207,44 @@
     }
   },
   {
-    "id": "tp-original-image-v12-ie-044",
-    "country": "ie",
+    "id": "tp-original-image-v12-ni-044",
+    "country": "ni",
     "gradeBand": "middle",
     "domain": "language",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newgrange.JPG",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le%C3%B3n_Cathedral,_Nicaragua_(181123419).jpg",
     "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/ie-1.jpg",
-      "sha256": "064523883f0579fcb1151c5412049665bd0651c59e2d990d8ca3cebca7270158"
+      "deliveryUrl": "/geography/photos197/ni-2.jpg",
+      "sha256": "d88a7f5b0bdd9a29f7da2ef6e8dde139fe6092c55b93116451b67193104f6fc8"
     },
-    "prompt": "写真のニューグレンジで有名な冬至を英語で表すと？",
+    "prompt": "写真のレオン大聖堂のスペイン語名に含まれる Catedral の意味は？",
     "choices": [
-      "summer solstice",
-      "spring equinox",
-      "autumn equinox",
-      "winter solstice"
+      "市役所",
+      "図書館",
+      "博物館",
+      "大聖堂"
     ],
     "correctIndex": 3,
-    "explanation": "冬至は英語で winter solstice といいます。",
+    "explanation": "Catedral はスペイン語で大聖堂を意味します。",
     "translations": {
       "en": {
-        "prompt": "Which English term means the winter seasonal event associated with Newgrange?",
+        "prompt": "What does the Spanish word catedral in the name of León Cathedral mean?",
         "choices": [
-          "summer solstice",
-          "spring equinox",
-          "autumn equinox",
-          "winter solstice"
+          "Town hall",
+          "Library",
+          "Museum",
+          "Cathedral"
         ],
-        "explanation": "The English term is winter solstice."
+        "explanation": "Catedral means cathedral in Spanish."
       }
     },
-    "observationJa": "ニューグレンジ",
-    "observationEn": "Newgrange",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Newgrange.JPG",
+    "observationJa": "ニカラグアの景観（León Cathedral, Nicaragua (181123419)）",
+    "observationEn": "León Cathedral, Nicaragua (181123419)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Le%C3%B3n_Cathedral,_Nicaragua_(181123419).jpg",
     "photoReview": {
-      "location": "Newgrange",
-      "author": "Shira",
-      "license": "CC BY 2.5 pl",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/pl/deed.en",
+      "location": "León Cathedral, Nicaragua (181123419)",
+      "author": "Daniel Aufgang",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
     }
