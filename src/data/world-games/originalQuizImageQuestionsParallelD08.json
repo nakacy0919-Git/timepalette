@@ -185,25 +185,25 @@
       "deliveryUrl": "/geography/photos/ag.jpg",
       "sha256": "3c33e88892d5c22441a912966c5f6d82656d8a06e5b55663948ac78888b5c57c"
     },
-    "prompt": "アンティグアのイングリッシュ・ハーバーが歴史的な造船・修理拠点に適していた地形上の特徴は？",
+    "prompt": "アンティグアの歴史的な造船所に船が入れるかを調べる場合、海図に示された水深と比較すべき船の値は？",
     "choices": [
-      "海から離れた盆地",
-      "深い湾と狭い入口、周囲の丘",
-      "浅い外洋と広い砂州",
-      "内陸の高原と急流"
+      "マストの高さ",
+      "喫水（船底まで水に沈む深さ）",
+      "船の全長",
+      "甲板の幅"
     ],
     "correctIndex": 1,
-    "explanation": "湾の水深と地形的な遮蔽は港の利用に適していました。",
+    "explanation": "水深と喫水を比較することで、必要な余裕を含めた航行可能性を検討できます。",
     "translations": {
       "en": {
-        "prompt": "Which geographical features made English Harbour in Antigua suitable as a historic naval dockyard?",
+        "prompt": "When checking whether a ship can enter Antigua's historic naval harbour, which vessel measurement should be compared with charted water depth?",
         "choices": [
-          "A basin far from the sea",
-          "Deep sheltered water, a narrow entrance and surrounding hills",
-          "Shallow open sea and a wide sandbar",
-          "An inland plateau with rapids"
+          "Mast height",
+          "Draft (depth of the hull below water)",
+          "Overall length",
+          "Deck width"
         ],
-        "explanation": "The harbour's sheltered configuration and deep water supported its use."
+        "explanation": "Water depth and draft help assess whether the vessel has sufficient clearance."
       }
     },
     "observationJa": "アンティグア海軍造船所",
@@ -217,7 +217,7 @@
       "review": "existing-local-asset-metadata-matched; actual rendering pending",
       "reviewDate": "2026-12-10"
     },
-    "editorialReview": "Official source consulted for factual context; final review pending"
+    "editorialReview": "Revised after related-topic comparison; final editorial review pending"
   },
   {
     "id": "tp-original-image-parallel-d-20261210-b08-mw-006",
@@ -317,25 +317,25 @@
       "deliveryUrl": "/geography/photos197/ve-1.jpg",
       "sha256": "8a81fca219c1306bf0cca2450a9281fa5bfbbb93874dc833b9fa71727499afb4"
     },
-    "prompt": "ベネズエラの カナイマには テプイと よばれる やまが あります。どんな かたちの やま？",
+    "prompt": "ベネズエラの カナイマの たきでは、みずが いわの うえから ながれおちます。たきの したで みずが たまりやすい ところは？",
     "choices": [
-      "まるく くぼんだ みずうみ",
-      "なだらかな すなはま",
-      "てっぺんが たいらで まわりが けわしい",
-      "てっぺんが とがった こおりの やま"
+      "やまの てっぺん",
+      "くもの なか",
+      "じめんが くぼんだ ところ",
+      "いわの いちばん たかい ところ"
     ],
     "correctIndex": 2,
-    "explanation": "テプイは てっぺんが たいらな やまです。",
+    "explanation": "みずは ひくい ところへ ながれ、くぼみに たまることが あります。",
     "translations": {
       "en": {
-        "prompt": "What shape characterizes the tepui mountains of Canaima in Venezuela?",
+        "prompt": "Below a waterfall in Venezuela's Canaima, where is water most likely to collect?",
         "choices": [
-          "Round sunken lakes",
-          "Gently sloping beaches",
-          "Flat tops and steep sides",
-          "Pointed icy peaks"
+          "On a mountain summit",
+          "Inside a cloud",
+          "In a depression in the ground",
+          "On the highest point of the rock"
         ],
-        "explanation": "Tepuis are flat-topped table mountains."
+        "explanation": "Water flows downhill and can collect in low areas."
       }
     },
     "observationJa": "カナイマ国立公園とエンジェルフォール",
@@ -349,7 +349,7 @@
       "review": "existing-local-asset-metadata-matched; actual rendering pending",
       "reviewDate": "2026-12-10"
     },
-    "editorialReview": "Official source consulted for factual context; final review pending"
+    "editorialReview": "Revised after related-topic comparison; final editorial review pending"
   },
   {
     "id": "tp-original-image-parallel-d-20261210-b08-fm-009",
@@ -537,25 +537,25 @@
       "deliveryUrl": "/geography/photos197/fj-1.jpg",
       "sha256": "50d136ee4084eb665ddb2e0dab8f26d33624c4d36be107e703d06af004d5df0e"
     },
-    "prompt": "フィジーのレブカが英国に割譲された1874年は、何世紀の出来事？",
+    "prompt": "レブカは1874年に英国の植民地の首都となり、2013年に世界遺産に登録された。二つの出来事の間は何年？",
     "choices": [
-      "17世紀",
-      "19世紀",
-      "18世紀",
-      "20世紀"
+      "159年",
+      "139年",
+      "129年",
+      "149年"
     ],
     "correctIndex": 1,
-    "explanation": "1801年から1900年までが19世紀です。",
+    "explanation": "2013から1874を引くと139年です。",
     "translations": {
       "en": {
-        "prompt": "Levuka in Fiji became a British colonial capital following cession in 1874. Which century was this?",
+        "prompt": "Levuka became a British colonial capital in 1874 and was inscribed on the World Heritage List in 2013. How many years separate the events?",
         "choices": [
-          "17th century",
-          "19th century",
-          "18th century",
-          "20th century"
+          "159 years",
+          "139 years",
+          "129 years",
+          "149 years"
         ],
-        "explanation": "The nineteenth century spans 1801–1900."
+        "explanation": "Subtracting 1874 from 2013 gives 139 years."
       }
     },
     "observationJa": "レブカ歴史的港町",
@@ -569,7 +569,7 @@
       "review": "existing-local-asset-metadata-matched; actual rendering pending",
       "reviewDate": "2026-12-10"
     },
-    "editorialReview": "Official source consulted for factual context; final review pending"
+    "editorialReview": "Revised after related-topic comparison; final editorial review pending"
   },
   {
     "id": "tp-original-image-parallel-d-20261210-b08-ye-014",
@@ -669,25 +669,25 @@
       "deliveryUrl": "/geography/photos197/tn-2.jpg",
       "sha256": "dda8d10879b0ef2f403fc3d7f82767d94a6af365450dd01a9347f90e64989a3b"
     },
-    "prompt": "カルタゴが紀元前146年にローマに破壊された。この年より50年前は何年？",
+    "prompt": "カルタゴの遺跡にはフェニキア・ポエニ時代とローマ時代の遺構が残る。カルタゴがローマに破壊された紀元前146年と、紀元前9世紀の都市創建のうち、古い出来事は？",
     "choices": [
-      "紀元146年",
-      "紀元196年",
-      "紀元前196年",
-      "紀元前96年"
+      "どちらも同じ時期",
+      "どちらも紀元後",
+      "紀元前9世紀の都市創建",
+      "紀元前146年の破壊"
     ],
     "correctIndex": 2,
-    "explanation": "紀元前の年代は過去にさかのぼるほど数が大きくなります。",
+    "explanation": "紀元前9世紀は紀元前900〜801年で、紀元前146年より前です。",
     "translations": {
       "en": {
-        "prompt": "Carthage was destroyed by Rome in 146 BCE. What year was 50 years earlier?",
+        "prompt": "Carthage contains Phoenician-Punic and Roman remains. Which event occurred earlier: its founding in the ninth century BCE or its destruction by Rome in 146 BCE?",
         "choices": [
-          "146 CE",
-          "196 CE",
-          "196 BCE",
-          "96 BCE"
+          "They occurred at the same time",
+          "Both occurred after the BCE period",
+          "The founding in the ninth century BCE",
+          "The destruction in 146 BCE"
         ],
-        "explanation": "Earlier years in the BCE system have larger numbers."
+        "explanation": "The ninth century BCE spans 900–801 BCE, earlier than 146 BCE."
       }
     },
     "observationJa": "チュニジアの景観（Archaeological Site of Carthage-130237）",
@@ -701,7 +701,7 @@
       "review": "existing-local-asset-metadata-matched; actual rendering pending",
       "reviewDate": "2026-12-10"
     },
-    "editorialReview": "Official source consulted for factual context; final review pending"
+    "editorialReview": "Revised after related-topic comparison; final editorial review pending"
   },
   {
     "id": "tp-original-image-parallel-d-20261210-b08-ma-017",
@@ -845,25 +845,25 @@
       "deliveryUrl": "/geography/photos197/kn-1.jpg",
       "sha256": "a231c9b31cc53afa751887c58f4052d221cb14a676bf4702b72bbad8fc66326a"
     },
-    "prompt": "セントクリストファー・ネービスの Brimstone Hill Fortress の fortress は どんな たてもの？",
+    "prompt": "セントクリストファー・ネービスの とりでを しょうかいする stone walls の stone は なに？",
     "choices": [
-      "きの うえの いえ",
-      "りょうりの がっこう",
-      "まもりの ための とりで",
-      "うみの いちば"
+      "かみ",
+      "こおり",
+      "いし",
+      "ぬの"
     ],
     "correctIndex": 2,
-    "explanation": "fortress は まもりを かためた とりでを いみします。",
+    "explanation": "stone は いしを いみします。",
     "translations": {
       "en": {
-        "prompt": "What does fortress mean in Brimstone Hill Fortress?",
+        "prompt": "In the phrase stone walls describing Brimstone Hill Fortress, what does stone mean?",
         "choices": [
-          "A treehouse",
-          "A cooking school",
-          "A fortified defensive structure",
-          "A seaside market"
+          "Paper",
+          "Ice",
+          "Rock used as building material",
+          "Cloth"
         ],
-        "explanation": "A fortress is a strong defensive structure."
+        "explanation": "Stone refers to rock used as a building material."
       }
     },
     "observationJa": "ブリムストーン・ヒル要塞国立公園",
@@ -877,7 +877,7 @@
       "review": "existing-local-asset-metadata-matched; actual rendering pending",
       "reviewDate": "2026-12-10"
     },
-    "editorialReview": "Contextual task; independent editorial review pending"
+    "editorialReview": "Revised after related-topic comparison; final editorial review pending"
   },
   {
     "id": "tp-original-image-parallel-d-20261210-b08-bh-021",
