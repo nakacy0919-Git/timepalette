@@ -1,3 +1,4 @@
+import {loadPrefecturePhotoQuestions} from './japanPrefecturePhotoQuestions.js';
 // Japan-specific photo questions. All external thumbnails were viewed and source licenses checked.
 export const JAPAN_PHOTO_QUESTIONS = [
   {
@@ -1724,9 +1725,16 @@ export function replaceJapanGameQuestions(bank, available=JAPAN_PHOTO_QUESTIONS)
 }
 
 // Preload once per URL before including questions; no unrelated photo substitutions.
-export async function loadJapanPhotoQuestions(){
- if(typeof Image==='undefined')return JAPAN_PHOTO_QUESTIONS;
- const photos=[...new Map(JAPAN_PHOTO_QUESTIONS.map(q=>[q.image.url,q.image])).values()];
+let pendingJapanPhotos;
+export function loadJapanPhotoQuestions(){
+ if(typeof Image==='undefined')return Promise.resolve(JAPAN_PHOTO_QUESTIONS);
+ if(!pendingJapanPhotos)pendingJapanPhotos=loadAvailableJapanPhotos().catch(()=>{pendingJapanPhotos=null;return [];});
+ return pendingJapanPhotos;
+}
+async function loadAvailableJapanPhotos(){
+ const regional=await loadPrefecturePhotoQuestions().catch(()=>[]);
+ const candidates=[...JAPAN_PHOTO_QUESTIONS,...regional];
+ const photos=[...new Map(candidates.map(q=>[q.image.url,q.image])).values()];
  const checks=await Promise.all(photos.map(photo=>new Promise(resolve=>{
   const image=new Image(); let finished=false;
   const finish=ok=>{if(finished)return;finished=true;clearTimeout(timer);image.onload=null;image.onerror=null;resolve([photo.url,ok]);};
@@ -1735,5 +1743,5 @@ export async function loadJapanPhotoQuestions(){
   image.src=photo.localAsset?import.meta.env.BASE_URL+photo.url.slice(1):photo.url;
  })));
  const loaded=new Set(checks.filter(([,ok])=>ok).map(([url])=>url));
- return JAPAN_PHOTO_QUESTIONS.filter(q=>loaded.has(q.image.url));
+ return candidates.filter(q=>loaded.has(q.image.url));
 }
