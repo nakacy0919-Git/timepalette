@@ -1,0 +1,241 @@
+{
+  "updatedDate": "2026-12-10",
+  "ownerLane": "parallel-d",
+  "branch": "feat/photo-quiz-parallel-d-20261210",
+  "newFile": "src/data/world-games/originalQuizImageQuestionsParallelD06.json",
+  "batch": 6,
+  "newRows": 24,
+  "laneStagedTotal": 144,
+  "domains": {
+    "lifeCulture": 4,
+    "place": 4,
+    "thinkConnect": 4,
+    "japanConnection": 4,
+    "language": 4,
+    "time": 4
+  },
+  "gradeBands": {
+    "high": 7,
+    "middle": 9,
+    "elementary": 8
+  },
+  "status": "staged only; cross-lane exact duplicate check pending; actual photo display and final editorial review pending",
+  "topics": [
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-mu-001",
+      "country": "mu",
+      "domain": "lifeCulture",
+      "prompt": "モーリシャスのル・モルヌにまつわる逃亡奴隷の歴史を、地域社会の視点から学ぶために重要な無形の資料は？",
+      "enPrompt": "Which intangible source helps us understand the history of resistance to slavery at Le Morne from local communities' perspectives?",
+      "answer": "Oral traditions passed down through generations",
+      "photo": "/geography/photos197/mu-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-mz-002",
+      "country": "mz",
+      "domain": "lifeCulture",
+      "prompt": "モザンビーク島南部の伝統住宅のマクティ屋根には、主にどのような材料が使われる？",
+      "enPrompt": "What material is traditionally used for macuti roofs in the southern part of Mozambique Island?",
+      "answer": "Palm leaves",
+      "photo": "/geography/photos197/mz-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-ng-003",
+      "country": "ng",
+      "domain": "lifeCulture",
+      "prompt": "ナイジェリアのスクルの文化的景観に残る炉や製鉄の遺物は、どの産業の歴史を伝える？",
+      "enPrompt": "Which historic industry is documented by furnaces and metalworking remains in Sukur, Nigeria?",
+      "answer": "Iron smelting",
+      "photo": "/geography/photos197/ng-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-jo-004",
+      "country": "jo",
+      "domain": "lifeCulture",
+      "prompt": "ペトラでは季節的な雨を貯水槽に導く水路や分水ダムが造られた。この仕組みが示す都市の技術的な特徴は？",
+      "enPrompt": "What engineering achievement is demonstrated by Petra's channels, diversion dams and cisterns?",
+      "answer": "Managing runoff and storing seasonal rainfall",
+      "photo": "/geography/photos197/jo-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-na-005",
+      "country": "na",
+      "domain": "place",
+      "prompt": "ナミブ砂漠の砂丘のある海岸砂漠で、雨が少なくても水分を供給する気象現象として重要なのは？",
+      "enPrompt": "Which weather phenomenon supplies moisture in the coastal Namib desert despite scarce rainfall?",
+      "answer": "Fog",
+      "photo": "/geography/photos197/na-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-ne-006",
+      "country": "ne",
+      "domain": "place",
+      "prompt": "ニジェールの しぜんほごくの けしきを うちゅうから とる ために つかわれる ものは？",
+      "enPrompt": "What can capture a view of Niger's nature reserves from space?",
+      "answer": "Satellite",
+      "photo": "/geography/photos197/ne-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-ug-007",
+      "country": "ug",
+      "domain": "place",
+      "prompt": "ウガンダのルウェンゾリ山地で山頂付近の積雪が長期間残る理由として最も適切なものは？",
+      "enPrompt": "Why can snow persist near high summits in Uganda's Rwenzori Mountains?",
+      "answer": "High elevation results in low temperatures",
+      "photo": "/geography/photos197/ug-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-pe-008",
+      "country": "pe",
+      "domain": "place",
+      "prompt": "ペルーの マチュピチュの ような やまの ななめの じめんを なんと よぶ？",
+      "enPrompt": "What do we call sloping ground on a mountain like the setting of Machu Picchu?",
+      "answer": "Slope",
+      "photo": "/geography/photos197/pe-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-rw-009",
+      "country": "rw",
+      "domain": "thinkConnect",
+      "prompt": "ルワンダのニュングウェ国立公園で夜間に活動する動物と昼間に活動する動物を比較するには？",
+      "enPrompt": "How could researchers compare nocturnal and daytime wildlife activity in Nyungwe National Park?",
+      "answer": "Use equal observation periods by day and night at the same sites",
+      "photo": "/geography/photos197/rw-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-so-010",
+      "country": "so",
+      "domain": "thinkConnect",
+      "prompt": "ラース・ゲールの岩絵の色を保存する調査で、顔料の成分を傷つけずに分析するために適した方法は？",
+      "enPrompt": "Which method is suitable for analyzing pigments at Laas Geel without damaging the rock art?",
+      "answer": "Non-destructive spectroscopy",
+      "photo": "/geography/photos197/so-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-tr-011",
+      "country": "tr",
+      "domain": "thinkConnect",
+      "prompt": "パムッカレの白い石灰質の段丘を形成する水から、溶けている成分が固体として分離する現象を何という？",
+      "enPrompt": "What is the process called when dissolved minerals in water separate out as solids, as at Pamukkale?",
+      "answer": "Precipitation",
+      "photo": "/geography/photos197/tr-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-ar-012",
+      "country": "ar",
+      "domain": "thinkConnect",
+      "prompt": "イグアスの滝の写真に虹が見えると仮定する。虹をつくる水滴の中で光が色ごとに分かれる現象は？",
+      "enPrompt": "Suppose a rainbow appears in the spray at Iguazú Falls. What is the separation of light into colours in water droplets called?",
+      "answer": "Dispersion",
+      "photo": "/geography/photos197/ar-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-za-013",
+      "country": "za",
+      "domain": "japanConnection",
+      "prompt": "ロベン島と日本の歴史資料館を比較し、人権に関する展示の学習効果を調べるには？",
+      "enPrompt": "How could educators compare human-rights learning at Robben Island and a Japanese history museum?",
+      "answer": "Compare understanding before and after visits using shared learning objectives",
+      "photo": "/geography/photos197/za-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-ss-014",
+      "country": "ss",
+      "domain": "japanConnection",
+      "prompt": "南スーダンのスッド湿地と日本の湿地で、水鳥の生息環境を比較する際に役立つ情報は？",
+      "enPrompt": "Which information helps compare waterbird habitats in South Sudan's Sudd and wetlands in Japan?",
+      "answer": "Water depth and vegetation distribution",
+      "photo": "/geography/photos197/ss-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-tz-015",
+      "country": "tz",
+      "domain": "japanConnection",
+      "prompt": "キリマンジャロと富士山の異なる高さの地点で気温を比較する際、標高以外の条件をそろえるには？",
+      "enPrompt": "When comparing air temperature at different elevations on Kilimanjaro and Mount Fuji, how can other conditions be controlled?",
+      "answer": "Use comparable times of day and measurement methods",
+      "photo": "/geography/photos197/tz-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-au-016",
+      "country": "au",
+      "domain": "japanConnection",
+      "prompt": "オーストラリアと にほんの サンゴの うみを まもるため、うみで あそぶときに してはいけない ことは？",
+      "enPrompt": "What should you avoid when enjoying coral reef waters in Australia or Japan?",
+      "answer": "Stepping on coral",
+      "photo": "/geography/photos197/au-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-kw-017",
+      "country": "kw",
+      "domain": "language",
+      "prompt": "クウェートの ファイラカとうを しょうかいする island の いみは？",
+      "enPrompt": "What does island mean in the name Failaka Island?",
+      "answer": "Land surrounded by water",
+      "photo": "/geography/photos197/kw-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-lb-018",
+      "country": "lb",
+      "domain": "language",
+      "prompt": "レバノンのビブロスを紹介する ancient port の ancient は、どのような意味？",
+      "enPrompt": "What does ancient mean in the phrase ancient port, used to describe Byblos?",
+      "answer": "From the distant past",
+      "photo": "/geography/photos197/lb-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-sn-019",
+      "country": "sn",
+      "domain": "language",
+      "prompt": "セネガルのゴレ島の港を紹介するフランス語 le port の port は何を指す？",
+      "enPrompt": "What does the French word port mean in le port de Gorée?",
+      "answer": "Harbour",
+      "photo": "/geography/photos197/sn-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-ca-020",
+      "country": "ca",
+      "domain": "language",
+      "prompt": "カナダの レイクルイーズを しょうかいする lakeshore の shore は どの ぶぶん？",
+      "enPrompt": "What does shore mean in the word lakeshore at Lake Louise?",
+      "answer": "Land along the water's edge",
+      "photo": "/geography/photos197/ca-2.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-sy-021",
+      "country": "sy",
+      "domain": "time",
+      "prompt": "ダマスカスの まちなみの しゃしんを 3ぷんずつ 4まい みると、ぜんぶで なんぷん？",
+      "enPrompt": "If you look at four photographs of Damascus for three minutes each, how long does it take?",
+      "answer": "12 minutes",
+      "photo": "/geography/photos197/sy-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-ps-022",
+      "country": "ps",
+      "domain": "time",
+      "prompt": "ベツレヘムの きょうかいの しゃしんを みる じかんが 9じ50ぷんから 10じ10ぷんまでです。なんぷん？",
+      "enPrompt": "A class looks at photographs of the Church of the Nativity from 9:50 until 10:10. How long is that?",
+      "answer": "20 minutes",
+      "photo": "/geography/photos197/ps-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-co-023",
+      "country": "co",
+      "domain": "time",
+      "prompt": "カルタヘナの港の写真を共有する交流会が現地UTC−5の17時40分に始まる。日本UTC+9で45分間参加すると終了時刻は？",
+      "enPrompt": "A 45-minute exchange about Cartagena's harbour starts at 17:40 local time (UTC−5). When does it end in Japan (UTC+9)?",
+      "answer": "08:25 next day",
+      "photo": "/geography/photos197/co-1.jpg"
+    },
+    {
+      "id": "tp-original-image-parallel-d-20261210-b06-nz-024",
+      "country": "nz",
+      "domain": "time",
+      "prompt": "ニュージーランドの トンガリロの けしきについて、8ぷんの はっぴょうを 2かい すると、ぜんぶで なんぷん？",
+      "enPrompt": "Two presentations about Tongariro last eight minutes each. How long are they altogether?",
+      "answer": "16 minutes",
+      "photo": "/geography/photos197/nz-1.jpg"
+    }
+  ]
+}
