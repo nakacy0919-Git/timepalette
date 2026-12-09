@@ -344,128 +344,128 @@
     }
   },
   {
-    "id": "tp-original-image-agent5-b05-20261210-mr-001",
-    "country": "mr",
+    "id": "tp-original-image-agent5-b05-20261210-sa-001",
+    "country": "sa",
     "gradeBand": "middle",
     "domain": "lifeCulture",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photo_View_of_the_minaret_of_the_Chinguetti_mosque_1965_-_Touring_Club_Italiano_BBC_09.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qasr_al-Farid,_Hegra_(Madain_Salih),_1st_cent._CE,_Saudi_Arabia_(8).jpg",
     "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/mr-1.jpg",
-      "sha256": "467e722030abf8d40040afd62720a7ef6176176681d85cf63e7a64fbb8643bf8"
+      "deliveryUrl": "/geography/photos197/sa-1.jpg",
+      "sha256": "d8b7e4ac517d053ba7421cbd8c3464eea2a36853a668e7b449a2626512543108"
     },
-    "prompt": "シンゲッティなどのサハラの歴史都市が11～12世紀に発展したのは、砂漠を横断するどのような人々を支えるため？",
+    "prompt": "ヘグラの遺跡では複数の古代言語で刻まれた文字が確認されています。このような資料を研究する学問は？",
     "choices": [
-      "隊商",
-      "遠洋漁船の乗組員",
-      "極地探検隊",
-      "森林伐採隊"
+      "碑文学",
+      "気象学",
+      "海洋学",
+      "音響学"
     ],
     "correctIndex": 0,
-    "explanation": "隊商の往来を支えるために歴史都市が形成されました。",
+    "explanation": "碑文学は石などに刻まれた文字を研究する分野です。",
     "translations": {
       "en": {
-        "prompt": "Which travelers were served by historic Saharan towns such as Chinguetti, founded in the eleventh and twelfth centuries?",
+        "prompt": "At Hegra, inscriptions in several ancient languages have been found. Which field studies such inscriptions?",
         "choices": [
-          "Caravans",
-          "Ocean fishing crews",
-          "Polar expeditions",
-          "Logging teams"
+          "Epigraphy",
+          "Meteorology",
+          "Oceanography",
+          "Acoustics"
         ],
-        "explanation": "These towns developed to serve trans-Saharan caravan routes."
+        "explanation": "Epigraphy is the study of inscriptions."
       }
     },
-    "observationJa": "モーリタニア・シンゲッティのモスク",
-    "observationEn": "Chinguetti Mauritania mosque",
-    "contentSourceUrl": "https://whc.unesco.org/en/list/750",
+    "observationJa": "サウジアラビアの景観（Qasr al-Farid, Hegra (Madain Salih), 1st cent. CE, Saudi Arabia (8)）",
+    "observationEn": "Qasr al-Farid, Hegra (Madain Salih), 1st cent. CE, Saudi Arabia (8)",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1293",
     "photoReview": {
-      "location": "Chinguetti Mauritania mosque",
-      "author": "Unknown authorUnknown author",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "location": "Qasr al-Farid, Hegra (Madain Salih), 1st cent. CE, Saudi Arabia (8)",
+      "author": "Richard Mortel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
     }
   },
   {
-    "id": "tp-original-image-agent5-b05-20261210-bn-001",
-    "country": "bn",
+    "id": "tp-original-image-agent5-b05-20261210-to-001",
+    "country": "to",
     "gradeBand": "elementary",
     "domain": "lifeCulture",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KAMPONG_AYER,_BRUNEI.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ha%CA%BBamonga.jpg",
     "localPhotoPin": {
-      "deliveryUrl": "/geography/photos/bn.jpg",
-      "sha256": "7e5f7eeb6005f8034e10b35ce04e10da183fd0602e6d3963b3e9bb936b47cca2"
+      "deliveryUrl": "/geography/photos197/to-1.jpg",
+      "sha256": "7306fd8c2cbc421ed3d4d4f92e96e8062d63245adcc44b7da970725477539acc"
     },
-    "prompt": "ブルネイの みずの うえに たつ いえが ある まちで、いえの あいだを みずの うえから いどうする のりものは？",
+    "prompt": "トンガの ハアモンガ・ア・マウイは、おおきな いしを いくつ くみあわせた いせき？",
     "choices": [
-      "でんしゃ",
-      "ふね",
-      "じてんしゃ",
-      "バス"
+      "5つ",
+      "3つ",
+      "2つ",
+      "4つ"
     ],
     "correctIndex": 1,
-    "explanation": "ふねは みずの うえを すすんで ひとを はこびます。",
+    "explanation": "たてに 2つ、よこに 1つの いしを くみあわせています。",
     "translations": {
       "en": {
-        "prompt": "In Brunei's water village, which vehicle can carry people across the water between homes?",
+        "prompt": "How many large stone slabs form Tonga's Ha'amonga 'a Maui monument?",
         "choices": [
-          "Train",
-          "Boat",
-          "Bicycle",
-          "Bus"
+          "Five",
+          "Three",
+          "Two",
+          "Four"
         ],
-        "explanation": "Boats carry people across water."
+        "explanation": "Two upright slabs support one horizontal slab."
       }
     },
-    "observationJa": "カンポン・アイール",
-    "observationEn": "Kampong Ayer",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:KAMPONG_AYER,_BRUNEI.jpg",
+    "observationJa": "ハアモンガ・ア・マウイ",
+    "observationEn": "Haʻamonga ʻa Maui",
+    "contentSourceUrl": "https://whc.unesco.org/en/tentativelists/5167/",
     "photoReview": {
-      "location": "Kampong Ayer",
-      "author": "JERRYE AND ROY KLOTZ MD",
+      "location": "Haʻamonga ʻa Maui",
+      "author": "Tauʻolunga",
       "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
       "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
     }
   },
   {
-    "id": "tp-original-image-agent5-b05-20261210-cv-001",
-    "country": "cv",
+    "id": "tp-original-image-agent5-b05-20261210-sg-001",
+    "country": "sg",
     "gradeBand": "elementary",
     "domain": "lifeCulture",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Football_on_a_beach_in_Cidade_Velha,_Cabo_Verde.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Singapore_Botanic_Gardens.jpg",
     "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/cv-2.jpg",
-      "sha256": "a297b98cce9dcf06a61018c344aea62c8c8e015dc1e9e6933a08820eb02ca852"
+      "deliveryUrl": "/geography/photos197/sg-1.jpg",
+      "sha256": "8e00e0461696bf36ed3eee455b53f2fb554fdf77b897a1e86b4c1bc54e04b835"
     },
-    "prompt": "カーボベルデの はまべで ボールを つかって あそぶ とき、みんなが たのしめる ように するには？",
+    "prompt": "シンガポールの しょくぶつえんで、めずらしい しょくぶつの なまえを しるために、なにを さがす？",
     "choices": [
-      "ほかの ひとを おいだす",
-      "きまりを いつも かってに かえる",
-      "じゅんばんや きまりを きめる",
-      "ひとりで ボールを かくす"
+      "たべものの メニュー",
+      "くるまの ナンバー",
+      "しょくぶつの なふだ",
+      "バスの じこくひょう"
     ],
     "correctIndex": 2,
-    "explanation": "みんなで きまりを きめると いっしょに あそびやすく なります。",
+    "explanation": "しょくぶつの なふだには、なまえなどが かいてあります。",
     "translations": {
       "en": {
-        "prompt": "How can children playing with a ball on a beach in Cabo Verde help everyone enjoy the game?",
+        "prompt": "At a botanical garden such as Singapore Botanic Gardens, what can help you learn the name of a plant?",
         "choices": [
-          "Exclude others",
-          "Change rules without agreement",
-          "Agree on turns and rules",
-          "Hide the ball"
+          "A food menu",
+          "A vehicle license plate",
+          "A plant label",
+          "A bus timetable"
         ],
-        "explanation": "Shared rules and turns help everyone play together."
+        "explanation": "Plant labels help visitors identify plants."
       }
     },
-    "observationJa": "カーボベルデの景観（Football on a beach in Cidade Velha, Cabo Verde）",
-    "observationEn": "Football on a beach in Cidade Velha, Cabo Verde",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Football_on_a_beach_in_Cidade_Velha,_Cabo_Verde.jpg",
+    "observationJa": "シンガポール植物園",
+    "observationEn": "Singapore Botanic Gardens",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Singapore_Botanic_Gardens.jpg",
     "photoReview": {
-      "location": "Football on a beach in Cidade Velha, Cabo Verde",
-      "author": "Loulesanggg",
+      "location": "Singapore Botanic Gardens",
+      "author": "Songpyeon",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "review": "existing-local-asset-metadata-matched",
@@ -602,44 +602,44 @@
     }
   },
   {
-    "id": "tp-original-image-agent5-b05-20261210-az-001",
-    "country": "az",
+    "id": "tp-original-image-agent5-b05-20261210-cz-001",
+    "country": "cz",
     "gradeBand": "elementary",
     "domain": "language",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baku_Maiden_Tower.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prague-Castle-04.jpg",
     "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/az-2.jpg",
-      "sha256": "2ad9ffa704a101bcdf3209e28f21a1f4fe5c83c1568d6bc594080b427be30e8a"
+      "deliveryUrl": "/geography/photos197/cz-1.jpg",
+      "sha256": "1ff9bc9fa40fce6e4bb4696b9f9015656ea3cbd86b2b50d529ab76f7fa335abc"
     },
-    "prompt": "バクーの おとめの とうを tower と いいます。tower は なに？",
+    "prompt": "プラハじょうの あんないで courtyard と いう ことばが でてきました。どんな ばしょ？",
     "choices": [
-      "ながい ふね",
-      "ちいさな さら",
-      "たかい とう",
-      "ひくい いす"
+      "うみの そこ",
+      "ながい トンネル",
+      "たてものなどに かこまれた にわ",
+      "やまの てっぺん"
     ],
     "correctIndex": 2,
-    "explanation": "tower は たかい とうを いみします。",
+    "explanation": "courtyard は たてものなどに かこまれた にわです。",
     "translations": {
       "en": {
-        "prompt": "Baku's Maiden Tower is a tower. What is a tower?",
+        "prompt": "A guide to Prague Castle uses the word courtyard. What is a courtyard?",
         "choices": [
-          "A long boat",
-          "A small plate",
-          "A tall structure",
-          "A low chair"
+          "The seabed",
+          "A long tunnel",
+          "An open area enclosed by buildings or walls",
+          "A mountain peak"
         ],
-        "explanation": "A tower is a tall structure."
+        "explanation": "A courtyard is an open area enclosed by buildings or walls."
       }
     },
-    "observationJa": "アゼルバイジャンの景観（Baku Maiden Tower）",
-    "observationEn": "Baku Maiden Tower",
-    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/english/tower",
+    "observationJa": "プラハ歴史地区とプラハ城",
+    "observationEn": "Historic Prague and Prague Castle",
+    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/english/courtyard",
     "photoReview": {
-      "location": "Baku Maiden Tower",
-      "author": "Derek Jones, uploaded by Jacobolus 09:16, 17 Jan 2005 (UTC)",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "location": "Historic Prague and Prague Castle",
+      "author": "MartinThoma",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
     }
@@ -1075,44 +1075,44 @@
     }
   },
   {
-    "id": "tp-original-image-agent5-b05-20261210-bt-001",
-    "country": "bt",
+    "id": "tp-original-image-agent5-b05-20261210-ph-001",
+    "country": "ph",
     "gradeBand": "elementary",
     "domain": "japanConnection",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banaue_Rice_Terraces,_Philippines.jpg",
     "localPhotoPin": {
-      "deliveryUrl": "/geography/photos/bt.jpg",
-      "sha256": "a72cf4c32b649840710d208f9e64a2c7ff231fe35681a65e3622c1f2fd011736"
+      "deliveryUrl": "/geography/photos197/ph-1.jpg",
+      "sha256": "b8d24cf6203211d486a7288a44ce26b6077c53cf1e3e57453e6499d50d749de8"
     },
-    "prompt": "ブータンの そういんと にほんの おてらを おとずれる とき、そこで いのる ひとに あうことが あります。どんな こうどうが よい？",
+    "prompt": "フィリピンの たなだと にほんの たなだで、うえの たから したの たへ みずを おくる とき、つかえる ものは？",
     "choices": [
-      "かってに どうぐを さわる",
-      "しずかに して じゃまを しない",
-      "おおごえで さわぐ",
-      "いのっている ひとを おす"
+      "まどの カーテン",
+      "みずの とおりみち",
+      "けむりの でぐち",
+      "でんわの せん"
     ],
     "correctIndex": 1,
-    "explanation": "いのりの ばしょでは、ひとの きもちや きまりを たいせつに します。",
+    "explanation": "みずの とおりみちを つくると、たから たへ みずを おくれます。",
     "translations": {
       "en": {
-        "prompt": "What is respectful behavior near people praying at a Bhutanese monastery or a Japanese temple?",
+        "prompt": "What can carry water from an upper rice terrace to a lower one in both the Philippines and Japan?",
         "choices": [
-          "Touch objects without permission",
-          "Stay quiet and avoid disturbing them",
-          "Shout loudly",
-          "Push people who are praying"
+          "A window curtain",
+          "A water channel",
+          "A smoke outlet",
+          "A telephone wire"
         ],
-        "explanation": "Respect people and local rules at places of worship."
+        "explanation": "Water channels can carry water between terraces."
       }
     },
-    "observationJa": "タクツァン僧院",
-    "observationEn": "Paro Taktsang",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang.jpg",
+    "observationJa": "フィリピン・コルディリェーラの棚田群",
+    "observationEn": "Rice Terraces of the Philippine Cordilleras",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/722/",
     "photoReview": {
-      "location": "Paro Taktsang",
-      "author": "Goyaldevender",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "location": "Rice Terraces of the Philippine Cordilleras",
+      "author": "Andrewhaimerl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
     }
@@ -1376,44 +1376,44 @@
     }
   },
   {
-    "id": "tp-original-image-agent5-b05-20261210-bo-001",
-    "country": "bo",
+    "id": "tp-original-image-agent5-b05-20261210-pe-001",
+    "country": "pe",
     "gradeBand": "middle",
     "domain": "thinkConnect",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nazca-lineas-colibri-c01.jpg",
     "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/bo-2.jpg",
-      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+      "deliveryUrl": "/geography/photos197/pe-2.jpg",
+      "sha256": "60a511963b8d836d3dcb4cdb966f3ac9d1c0e59d1000b0c2dce2fabbbf456cb5"
     },
-    "prompt": "ウユニ塩原で採取した白い結晶が食塩と同じ物質かを調べるには、見た目だけでなく何を確認する？",
+    "prompt": "ナスカの地上絵の輪郭を記録する際、遺跡の地面に直接入らずに広い範囲を調査する方法は？",
     "choices": [
-      "結晶の化学組成",
-      "採取者の年齢",
-      "写真の明るさだけ",
-      "容器の色"
+      "許可された航空写真や衛星画像を利用する",
+      "輪郭の上を車で走る",
+      "地面に新しい線を描く",
+      "地表を掘り返す"
     ],
     "correctIndex": 0,
-    "explanation": "白い結晶は複数の物質であり得るので、組成を調べます。",
+    "explanation": "遠隔からの画像記録は地表を直接傷めずに形を調査できます。",
     "translations": {
       "en": {
-        "prompt": "How can researchers determine whether white crystals collected at Uyuni are the same substance as table salt?",
+        "prompt": "How can researchers document the outline of the Nazca Lines over a wide area without walking on the archaeological surface?",
         "choices": [
-          "Test their chemical composition",
-          "Record the collector's age",
-          "Compare only photo brightness",
-          "Check the container color"
+          "Use authorized aerial or satellite imagery",
+          "Drive over the outlines",
+          "Draw new lines on the ground",
+          "Dig up the surface"
         ],
-        "explanation": "Different substances can form white crystals, so chemical composition matters."
+        "explanation": "Remote imagery can document shapes without directly disturbing the ground."
       }
     },
-    "observationJa": "ボリビアの景観（Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a）",
-    "observationEn": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "observationJa": "ナスカとパルパの地上絵",
+    "observationEn": "Nazca and Palpa Lines and Geoglyphs",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/700/",
     "photoReview": {
-      "location": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
-      "author": "Luca Galuzzi (Lucag), edit by Trialsanderrors",
-      "license": "CC BY-SA 2.5",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "location": "Nazca and Palpa Lines and Geoglyphs",
+      "author": "Wikimedia Commons",
+      "license": "CC BY-SA 2.5 es",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/es/deed.en",
       "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
     }
