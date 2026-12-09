@@ -61,13 +61,13 @@ function makeMatcher(choices,readings){
 export function parseVoiceVotes(transcript,choices=[],readings={},allowFuzzy=true){
  const counts=zero(),{direct,segment,fuzzy}=makeMatcher(choices,readings);
  const count=seq=>{for(const i of seq)counts[i]++;};
- const exactOrSequence=value=>{const i=direct(value);if(i!==null)return [i];const seq=segment(value);if(seq)return seq;
+ const exactOrSequence=value=>{const i=direct(value);if(i!==null)return [i];const explicit=String(value??'').trim().match(/^([^\s]+)\s+(.+)$/u);if(explicit&&letterIndex(normalize(explicit[1]))>=0&&letterIndex(normalize(explicit[2]))<0&&choices.some(label=>normalize(label)===normalize(explicit[2])||normalize(rubySegments(label,readings).map(p=>p.reading||p.text).join(''))===normalize(explicit[2])))return null;const seq=segment(value);if(seq)return seq;
   const tokens=String(value??'').trim().split(/\s+/u);
   if(tokens.length>1){const matched=tokens.map(token=>{const hit=direct(token);return hit!==null?[hit]:segment(token);});if(matched.every(Boolean)){if(tokens.length===2&&letterIndex(normalize(tokens[0]))>=0&&letterIndex(normalize(tokens[1]))<0&&matched[1].length===1&&direct(tokens[1])!==null)return null;return matched.flat();}}
   return null;};
  const full=direct(transcript);if(full!==null){count([full]);return counts;}
  const parts=String(transcript??'').split(/[、。！？!?;,\n]+/u);
- for(const part of parts){const seq=exactOrSequence(part);if(seq){count(seq);continue;}if(allowFuzzy){const i=fuzzy(part);if(i!==null)count([i]);}}
+ for(const part of parts){const seq=exactOrSequence(part);if(seq){count(seq);continue;}if(allowFuzzy){if(/^\s*(?:[a-dａ-ｄ]|[エえ][ーイい]|[ビび][ーイい]|[シし][ーイい]|[デで][ィぃ][ー]?)\s+/iu.test(part))continue;const i=fuzzy(part);if(i!==null)count([i]);}}
  return counts;
 }
 // Prefer the first exact interpretation. If it fails, accept only lower-ranked
