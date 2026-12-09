@@ -45,7 +45,7 @@
     "hr",
     "mn"
   ],
-  "status": "staged only; manually compared topics in other lanes; full exact duplicate check pending; visual/browser and final editorial review pending",
+  "status": "staged only; exact normalized bilingual prompts/IDs checked across listed branches; manual topic comparison, not certified semantic deduplication; visual/browser and final editorial review pending",
   "topics": [
     {
       "id": "tp-original-image-parallel-d-20261210-b02-al-001",
@@ -263,5 +263,17 @@
       "answer": "Survey multiple areas while avoiding double-counting",
       "photo": "/geography/photos197/mn-2.jpg"
     }
-  ]
+  ],
+  "exactDuplicateCheck": {
+    "comparedRows": 2595,
+    "includesOverlappingBranchCopies": true,
+    "duplicateIdsOrNormalizedJaOrEnPrompts": 0,
+    "scope": [
+      "agent3 current branch",
+      "balanced-chat-a current branch",
+      "shuffle-photo-wave15",
+      "main",
+      "parallel-d batch01"
+    ]
+  }
 }
