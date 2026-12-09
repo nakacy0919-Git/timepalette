@@ -1,0 +1,3 @@
+# Wave 8 — 100 bilingual photo questions
+
+New questions reuse previously pinned licensed local photographs, not newly downloaded photographs. Country coverage rises from 189 to 197 in the screened bank. Domains: {"place":43,"lifeCulture":17,"time":20,"language":10,"japanConnection":4,"thinkConnect":6}. Time questions use a fixed date with IANA timezone identifiers. Objective photo-related reasoning is allowed via an explicit flag; generic inquiry remains excluded. The 1,948 AIA review candidates remain unpublished. Metadata and file hashes are checked; individual photo visual review and all factual sources have not been independently re-reviewed in this batch.
