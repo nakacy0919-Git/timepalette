@@ -39,7 +39,7 @@ export function commonsPhotoFromPage(page,expectedFile){
  const info=page.imageinfo?.[0],m=info?.extmetadata||{};
  if(!info||!/^image\/(?:jpeg|png|webp)$/.test(info.mime||'')||rejectFile.test(expectedFile))return null;
  const url=info.thumburl||info.url;
- if(!/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\//.test(url||''))return null;
+ if(!/^https:\/\/(?:upload\.wikimedia\.org\/wikipedia\/commons\/|thumb\.wikimedia\.org\/wikipedia\/commons\/thumb\/)/.test(url||''))return null;
  const sourceUrl=info.descriptionurl;
  if(!/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/i.test(sourceUrl||''))return null;
  const license=cleanHtml(m.LicenseShortName?.value);
@@ -62,7 +62,7 @@ export function commonsPhotoFromPage(page,expectedFile){
 export async function resolvePrefecturePhotos(fetcher=fetch){
  const groups=chunks(JAPAN_PREFECTURE_TOPICS);
  const entries=(await Promise.all(groups.map(async group=>{
-  const q=await request(WIKI,{prop:'pageimages',piprop:'name',pilicense:'free',redirects:'1',titles:group.map(r=>r[8]).join('|')},fetcher);
+  const q=await request(WIKI,{prop:'pageimages',piprop:'name',pilicense:'free',pilimit:'10',redirects:'1',titles:group.map(r=>r[8]).join('|')},fetcher);
   if(!q)return [];
   return group.flatMap(r=>{
    const page=q.pages?.find(p=>key(p.title)===mappedTitle(r[8],q));
