@@ -1,0 +1,17 @@
+name = "timepalette-journey-api"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[vars]
+JOURNEY_ENABLED = "false"
+JOURNEY_ALLOWED_ORIGINS = ""
+
+[[durable_objects.bindings]]
+name = "JOURNEY_ROOMS"
+class_name = "JourneyRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["JourneyRoom"]
