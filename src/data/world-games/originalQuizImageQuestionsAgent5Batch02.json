@@ -219,40 +219,40 @@
     "country": "sl",
     "gradeBand": "elementary",
     "domain": "time",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cotton_Tree_(Sierra_Leone).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunce_Island_Beach.jpg",
     "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/sl-2.jpg",
-      "sha256": "ba7eed29dac402132380b832567602b2ef458c59e7bfc9c2d0456533c1055335"
+      "deliveryUrl": "/geography/photos197/sl-1.jpg",
+      "sha256": "a720673c71d1ab000b6281e8f09b2e3b944782e0ccd0febd2909ad0f8799a6c6"
     },
-    "prompt": "フリータウンの きの しゃしんを みながら ねんぴょうを つくります。かりに 2000ねんと 2010ねんの しゃしんが あれば、なんねん ちがう？",
+    "prompt": "バンスとうへの ふねの じこくひょうに 14:00 と あります。これは ごご なんじ？",
     "choices": [
-      "20ねん",
-      "10ねん",
-      "5ねん",
-      "15ねん"
+      "ごご3じ",
+      "ごご2じ",
+      "ごご4じ",
+      "ごご1じ"
     ],
     "correctIndex": 1,
-    "explanation": "2010から2000を ひくと10ねんです。",
+    "explanation": "24じかんで あらわした 14じは、ごご2じです。これは れんしゅうの じこくです。",
     "translations": {
       "en": {
-        "prompt": "Imagine making a timeline with tree photographs from Freetown. How many years separate hypothetical photos from 2000 and 2010?",
+        "prompt": "Imagine a boat timetable to Bunce Island showing 14:00. What time is this in the afternoon?",
         "choices": [
-          "20 years",
-          "10 years",
-          "5 years",
-          "15 years"
+          "3:00 p.m.",
+          "2:00 p.m.",
+          "4:00 p.m.",
+          "1:00 p.m."
         ],
-        "explanation": "2010 minus 2000 equals 10 years."
+        "explanation": "14:00 is 2:00 p.m. This is a practice timetable."
       }
     },
-    "observationJa": "シエラレオネ・フリータウン",
-    "observationEn": "Freetown Sierra Leone Cotton tree",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Cotton_Tree_(Sierra_Leone).jpg",
+    "observationJa": "シエラレオネ・バンス島の海岸",
+    "observationEn": "Bunce Island Beach",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bunce_Island_Beach.jpg",
     "photoReview": {
-      "location": "Freetown Sierra Leone Cotton tree",
-      "author": "Christian Trede",
-      "license": "CC BY-SA 2.0 de",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "location": "Bunce Island Beach",
+      "author": "Pierre Chrzanowski",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
     }
