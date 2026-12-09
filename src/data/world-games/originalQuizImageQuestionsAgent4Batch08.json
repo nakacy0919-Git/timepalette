@@ -430,49 +430,6 @@
     }
   },
   {
-    "id": "tp-original-image-agent4-20261210-is-145",
-    "country": "is",
-    "gradeBand": "middle",
-    "domain": "place",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thingvellir,_Iceland_landscape.jpg",
-    "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/is-1.jpg",
-      "sha256": "79e5158bdeaac98423bf2f1501dd4fb28d530b795b995cf662f6393cb7761ab2"
-    },
-    "prompt": "シンクヴェトリルのあるアイスランドでは、ユーラシアプレートと北米プレートが離れる境界が見られる。このような境界で起きる主な地殻の動きは？",
-    "choices": [
-      "地殻の移動が完全に停止する",
-      "二つのプレートが必ず一枚に融合する",
-      "地殻が引き伸ばされる",
-      "地殻が一方向に押し縮められる"
-    ],
-    "correctIndex": 2,
-    "explanation": "プレートが離れる境界では、地殻が引き伸ばされ、割れ目などが形成されます。",
-    "translations": {
-      "en": {
-        "prompt": "At the divergent plate boundary in Iceland near Þingvellir, what happens to the crust?",
-        "choices": [
-          "Its movement completely stops",
-          "The two plates necessarily fuse into one",
-          "It is stretched apart",
-          "It is compressed in one direction"
-        ],
-        "explanation": "Divergent motion stretches the crust and can form fissures."
-      }
-    },
-    "observationJa": "シンクヴェトリル国立公園",
-    "observationEn": "Þingvellir National Park",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Thingvellir,_Iceland_landscape.jpg",
-    "photoReview": {
-      "location": "Þingvellir National Park",
-      "author": "Someone35",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "review": "existing-local-asset-metadata-matched",
-      "reviewDate": "2026-12-10"
-    }
-  },
-  {
     "id": "tp-original-image-agent4-20261210-ge-146",
     "country": "ge",
     "gradeBand": "middle",
@@ -602,49 +559,6 @@
     }
   },
   {
-    "id": "tp-original-image-agent4-20261210-sv-149",
-    "country": "sv",
-    "gradeBand": "high",
-    "domain": "lifeCulture",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ES_Joya_Ceren_05_2012_Estructura_3_Area_3_1470.jpg",
-    "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/sv-1.jpg",
-      "sha256": "8392e589043ebe1cc13247dca46a5330cf78582915c90f35e5c86ca969dfd579"
-    },
-    "prompt": "ホヤ・デ・セレンのような古代集落で、複数の住居の内部に残された道具の種類や配置を比較することで、どのような研究ができる？",
-    "choices": [
-      "火山の次の噴火日時を予測する",
-      "土器だけから当時の人口を正確に求める",
-      "世帯ごとの生活活動や作業空間の違いを考察する",
-      "集落の全住民の名前を特定する"
-    ],
-    "correctIndex": 2,
-    "explanation": "道具の種類と出土位置は、調理や貯蔵などの生活活動が行われた場所を考える資料になります。",
-    "translations": {
-      "en": {
-        "prompt": "What can comparing the types and positions of tools in several dwellings at a site like Joya de Cerén help investigate?",
-        "choices": [
-          "The exact time of the next eruption",
-          "The precise population from pottery alone",
-          "Differences in household activities and working spaces",
-          "The names of all inhabitants"
-        ],
-        "explanation": "Artifact types and locations help reconstruct domestic activities such as cooking and storage."
-      }
-    },
-    "observationJa": "ホヤ・デ・セレン遺跡",
-    "observationEn": "Joya de Cerén Archaeological Site",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:ES_Joya_Ceren_05_2012_Estructura_3_Area_3_1470.jpg",
-    "photoReview": {
-      "location": "Joya de Cerén Archaeological Site",
-      "author": "Mariordo (Mario Roberto Durán Ortiz)",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "review": "existing-local-asset-metadata-matched",
-      "reviewDate": "2026-12-10"
-    }
-  },
-  {
     "id": "tp-original-image-agent4-20261210-dz-150",
     "country": "dz",
     "gradeBand": "high",
@@ -726,49 +640,6 @@
       "author": "Myousry6666",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "review": "existing-local-asset-metadata-matched",
-      "reviewDate": "2026-12-10"
-    }
-  },
-  {
-    "id": "tp-original-image-agent4-20261210-km-152",
-    "country": "km",
-    "gradeBand": "high",
-    "domain": "thinkConnect",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Karthala_(11000398163).jpg",
-    "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/km-1.jpg",
-      "sha256": "811858aff36fcee65ab86e3327da07391b2adcf57c89d9168552b6912fe1ef7e"
-    },
-    "prompt": "カルタラ火山の周辺で火山災害に備える地図を作成する際、噴火の可能性がある場所だけでなく考慮すべきものは？",
-    "choices": [
-      "遠方の国の人口密度だけ",
-      "地形に沿った溶岩流の想定範囲と居住地域",
-      "学校の校章の色",
-      "火山名の文字数"
-    ],
-    "correctIndex": 1,
-    "explanation": "地形と災害の想定範囲、住民の分布を重ねることで避難計画の検討に役立ちます。",
-    "translations": {
-      "en": {
-        "prompt": "What should a volcanic hazard map for Mount Karthala include beyond potential eruption locations?",
-        "choices": [
-          "Only distant countries' population densities",
-          "Potential lava-flow paths based on terrain and populated areas",
-          "Colors of school emblems",
-          "Number of letters in the volcano's name"
-        ],
-        "explanation": "Combining potential hazard zones with population distribution helps evacuation planning."
-      }
-    },
-    "observationJa": "カルタラ山",
-    "observationEn": "Mount Karthala",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Karthala_(11000398163).jpg",
-    "photoReview": {
-      "location": "Mount Karthala",
-      "author": "David Stanley from Nanaimo, Canada",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
     }
