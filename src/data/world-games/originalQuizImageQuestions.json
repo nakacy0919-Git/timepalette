@@ -11235,5 +11235,1637 @@
     },
     "observationJa": "モンテ・アレン国立公園",
     "observationEn": "Monte Alén National Park"
+  },
+  {
+    "id": "tp-original-image-v8-ag-m",
+    "country": "ag",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson_Dockyard_-_55378739294.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ag-2.jpg",
+      "sha256": "bd606f3c22c776d8d453768ae4b9ccc940340aacead3752f4b41f2b83e6a4055"
+    },
+    "prompt": "ネルソンズ・ドックヤードの写真は、かつてどんな活動に使われた施設を紹介している？",
+    "choices": [
+      "海軍の船の整備",
+      "鉄道車両の製造",
+      "山地の鉱石採掘",
+      "農作物の栽培"
+    ],
+    "correctIndex": 0,
+    "explanation": "ここはアンティグアの歴史的な海軍造船・修理施設です。",
+    "translations": {
+      "en": {
+        "prompt": "What historical activity is associated with Nelson's Dockyard?",
+        "choices": [
+          "Naval ship maintenance",
+          "Railway vehicle manufacturing",
+          "Mountain mining",
+          "Crop cultivation"
+        ],
+        "explanation": "The dockyard is a historic naval facility in Antigua."
+      }
+    },
+    "observationJa": "アンティグア・バーブーダの景観（Nelson Dockyard - 55378739294）",
+    "observationEn": "Nelson Dockyard - 55378739294"
+  },
+  {
+    "id": "tp-original-image-v8-ag-h",
+    "country": "ag",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson_Dockyard_-_55378739294.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ag-2.jpg",
+      "sha256": "bd606f3c22c776d8d453768ae4b9ccc940340aacead3752f4b41f2b83e6a4055"
+    },
+    "prompt": "歴史的な造船施設と港の関係を考えるために、どんな資料が最も役立つ？",
+    "choices": [
+      "観光客の写真枚数",
+      "水深を示す海図と船の整備記録",
+      "現在のホテル料金",
+      "建物の外壁の色"
+    ],
+    "correctIndex": 1,
+    "explanation": "海図と施設の利用記録から、船の出入りや港の機能を考察できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence would best explain the relationship between the historic dockyard and its harbor?",
+        "choices": [
+          "Number of visitor photographs",
+          "Nautical charts showing depth and ship maintenance records",
+          "Current hotel prices",
+          "Exterior wall colors"
+        ],
+        "explanation": "Charts and facility records help explain ship access and harbor functions."
+      }
+    },
+    "observationJa": "アンティグア・バーブーダの景観（Nelson Dockyard - 55378739294）",
+    "observationEn": "Nelson Dockyard - 55378739294"
+  },
+  {
+    "id": "tp-original-image-v8-be-e",
+    "country": "be",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_184-186_HDR.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/be-2.jpg",
+      "sha256": "7b78dc4513da52f667d1363c1ddeff425780390ee9d31586bedc012add84564c"
+    },
+    "prompt": "グラン・プラスの たてものの しゃしんは いつの けしき？",
+    "choices": [
+      "まひる",
+      "ひるすぎ",
+      "よる",
+      "あさの にっしゅつ"
+    ],
+    "correctIndex": 2,
+    "explanation": "この しゃしんは ベルギーの ひろばの よるの けしきです。",
+    "translations": {
+      "en": {
+        "prompt": "When was this view of Grand-Place photographed?",
+        "choices": [
+          "Noon",
+          "Afternoon",
+          "Night",
+          "Sunrise"
+        ],
+        "explanation": "This is a night view of the square in Belgium."
+      }
+    },
+    "observationJa": "ベルギーの景観（Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR）",
+    "observationEn": "Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR"
+  },
+  {
+    "id": "tp-original-image-v8-be-h",
+    "country": "be",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_184-186_HDR.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/be-2.jpg",
+      "sha256": "7b78dc4513da52f667d1363c1ddeff425780390ee9d31586bedc012add84564c"
+    },
+    "prompt": "歴史的な広場の夜間照明を改善する際、文化遺産の保全と利用者の安全を両立する指標は？",
+    "choices": [
+      "観光写真の投稿数だけ",
+      "照明器具の数だけ",
+      "広場の名称の長さ",
+      "照明の明るさ・建材への影響・歩行者の安全"
+    ],
+    "correctIndex": 3,
+    "explanation": "照明計画には見え方だけでなく、文化財への影響や安全面の評価も必要です。",
+    "translations": {
+      "en": {
+        "prompt": "Which indicators could guide improvements to night lighting while balancing heritage conservation and safety?",
+        "choices": [
+          "Number of tourist posts alone",
+          "Number of lamps alone",
+          "Length of the square's name",
+          "Light levels, effects on materials and pedestrian safety"
+        ],
+        "explanation": "Lighting plans should account for heritage impacts and safety as well as appearance."
+      }
+    },
+    "observationJa": "ベルギーの景観（Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR）",
+    "observationEn": "Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR"
+  },
+  {
+    "id": "tp-original-image-v8-br-m",
+    "country": "br",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:IG_-_Waterfall_trail_on_the_Brazilian_side_of_Iguazu_Falls,_2023.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/br.jpg",
+      "sha256": "444b4f91bf4652c3661b3f1a22c8cd429b6d32717ec2c4b5f51778c5e01666dd"
+    },
+    "prompt": "イグアス国立公園の写真が紹介する展望用の歩道は、主に何のために設けられている？",
+    "choices": [
+      "農作物を保管する",
+      "景観を観察できるようにする",
+      "航空機を着陸させる",
+      "貨物列車を走らせる"
+    ],
+    "correctIndex": 1,
+    "explanation": "ブラジル側のイグアス国立公園には景観を楽しむための展望歩道があります。",
+    "translations": {
+      "en": {
+        "prompt": "What is the main purpose of the viewpoint trail shown in Iguaçu National Park?",
+        "choices": [
+          "Store crops",
+          "Allow visitors to observe the landscape",
+          "Land aircraft",
+          "Run freight trains"
+        ],
+        "explanation": "The Brazilian side of Iguaçu National Park has trails for viewing the landscape."
+      }
+    },
+    "observationJa": "ブラジル側イグアス国立公園の遊歩道",
+    "observationEn": "Viewpoint trail in Iguacu National Park, Brazil"
+  },
+  {
+    "id": "tp-original-image-v8-br-h",
+    "country": "br",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:IG_-_Waterfall_trail_on_the_Brazilian_side_of_Iguazu_Falls,_2023.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/br.jpg",
+      "sha256": "444b4f91bf4652c3661b3f1a22c8cd429b6d32717ec2c4b5f51778c5e01666dd"
+    },
+    "prompt": "展望歩道の設置によって自然への影響を抑えられているか調べるには？",
+    "choices": [
+      "歩道の名称だけを調べる",
+      "写真の容量を比較する",
+      "歩道周辺と立入制限区域の植生や侵食を比較する",
+      "来訪者の国籍だけを調べる"
+    ],
+    "correctIndex": 2,
+    "explanation": "人の移動による影響を評価するには環境条件の異なる場所を比較します。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers test whether the viewpoint trail reduces visitor impacts on nature?",
+        "choices": [
+          "Research only trail names",
+          "Compare photo file sizes",
+          "Compare vegetation and erosion near the trail and restricted areas",
+          "Study only visitors' nationalities"
+        ],
+        "explanation": "Comparing sites with different access conditions helps assess visitor impacts."
+      }
+    },
+    "observationJa": "ブラジル側イグアス国立公園の遊歩道",
+    "observationEn": "Viewpoint trail in Iguacu National Park, Brazil"
+  },
+  {
+    "id": "tp-original-image-v8-cl-m",
+    "country": "cl",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chile-03027_-_Rapa_Nui_National_Park_(49072873766).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cl-2.jpg",
+      "sha256": "8f184b6ef2988532d10722ab97857a9a154be05358ce0a8c932d98a7751d75fe"
+    },
+    "prompt": "ラノ・ララクの写真に写る未完成のモアイは、何を学ぶ手がかりになる？",
+    "choices": [
+      "紙の製造工程",
+      "近代の造船技術",
+      "金属製楽器の演奏法",
+      "石像の制作工程"
+    ],
+    "correctIndex": 3,
+    "explanation": "ラノ・ララクはモアイの制作に関係する場所で、未完成の石像も残っています。",
+    "translations": {
+      "en": {
+        "prompt": "What can the unfinished moai at Rano Raraku help us study?",
+        "choices": [
+          "Paper manufacturing",
+          "Modern shipbuilding",
+          "Playing metal instruments",
+          "Stone sculpture production"
+        ],
+        "explanation": "Rano Raraku is associated with moai production and preserves unfinished figures."
+      }
+    },
+    "observationJa": "チリの景観（Chile-03027 - Rapa Nui National Park (49072873766)）",
+    "observationEn": "Chile-03027 - Rapa Nui National Park (49072873766)"
+  },
+  {
+    "id": "tp-original-image-v8-cl-h",
+    "country": "cl",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chile-03027_-_Rapa_Nui_National_Park_(49072873766).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cl-2.jpg",
+      "sha256": "8f184b6ef2988532d10722ab97857a9a154be05358ce0a8c932d98a7751d75fe"
+    },
+    "prompt": "未完成のモアイと島内の完成したモアイを比較すると、どの問いを検討できる？",
+    "choices": [
+      "制作場所から設置場所までの工程はどうだったか",
+      "現代の観光客は何人か",
+      "島の現在の物価はいくらか",
+      "撮影機材は何か"
+    ],
+    "correctIndex": 0,
+    "explanation": "制作途中の遺物と設置された石像は、制作や移動の過程を考える手がかりです。",
+    "translations": {
+      "en": {
+        "prompt": "Which question could be explored by comparing unfinished moai with completed ones across the island?",
+        "choices": [
+          "What were the stages from production to installation?",
+          "How many tourists visit today?",
+          "What are present-day prices?",
+          "What camera was used?"
+        ],
+        "explanation": "Unfinished and installed figures offer evidence for investigating production and transport."
+      }
+    },
+    "observationJa": "チリの景観（Chile-03027 - Rapa Nui National Park (49072873766)）",
+    "observationEn": "Chile-03027 - Rapa Nui National Park (49072873766)"
+  },
+  {
+    "id": "tp-original-image-v8-dj-m",
+    "country": "dj",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lac_Abbe.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dj-2.jpg",
+      "sha256": "6f8f1f0aecb96ad53227b88d9fe964dd3a02360ab2dd679d88fce6ddef3b0510"
+    },
+    "prompt": "アッベ湖のこの写真は、湖のどのような部分を記録している？",
+    "choices": [
+      "海底に沈んだ部分",
+      "人工の水槽",
+      "干上がった部分",
+      "氷で覆われた部分"
+    ],
+    "correctIndex": 2,
+    "explanation": "写真の説明にはアッベ湖の干上がった部分と記されています。",
+    "translations": {
+      "en": {
+        "prompt": "What part of Lake Abbé is documented in this photograph?",
+        "choices": [
+          "A section submerged under the sea",
+          "An artificial tank",
+          "A dried-out section",
+          "An ice-covered section"
+        ],
+        "explanation": "The source describes a dried-out section of Lake Abbé."
+      }
+    },
+    "observationJa": "アッベ湖",
+    "observationEn": "Lake Abbé"
+  },
+  {
+    "id": "tp-original-image-v8-dj-h",
+    "country": "dj",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lac_Abbe.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dj-2.jpg",
+      "sha256": "6f8f1f0aecb96ad53227b88d9fe964dd3a02360ab2dd679d88fce6ddef3b0510"
+    },
+    "prompt": "湖の干上がった範囲が長期的に変化しているか調べるには？",
+    "choices": [
+      "一枚の写真だけで変化を断定する",
+      "観光客数だけを比べる",
+      "撮影者の年齢を調べる",
+      "同じ季節の衛星画像と水位記録を年代別に比較する"
+    ],
+    "correctIndex": 3,
+    "explanation": "季節による変動と長期的な変化を区別するため、時期をそろえた比較が役立ちます。",
+    "translations": {
+      "en": {
+        "prompt": "How could we test for long-term changes in the lake's dried-out area?",
+        "choices": [
+          "Infer change from one photo",
+          "Compare only tourist numbers",
+          "Research the photographer's age",
+          "Compare satellite images from the same season and water-level records across years"
+        ],
+        "explanation": "Seasonally matched observations help distinguish seasonal variation from long-term trends."
+      }
+    },
+    "observationJa": "アッベ湖",
+    "observationEn": "Lake Abbé"
+  },
+  {
+    "id": "tp-original-image-v8-dk-m",
+    "country": "dk",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roskilde_Cathedral_dk.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dk-2.jpg",
+      "sha256": "7f65bdfe13a22d3091e6f90707265481a3953ea66f5b5055f9ecd62f2706c961"
+    },
+    "prompt": "ロスキレ大聖堂の写真はどのような文化施設を紹介している？",
+    "choices": [
+      "キリスト教の礼拝施設",
+      "国際貨物ターミナル",
+      "近代的な工場",
+      "海洋研究施設"
+    ],
+    "correctIndex": 0,
+    "explanation": "ロスキレ大聖堂はデンマークの歴史的な宗教建築です。",
+    "translations": {
+      "en": {
+        "prompt": "What type of cultural site is Roskilde Cathedral?",
+        "choices": [
+          "A Christian place of worship",
+          "An international cargo terminal",
+          "A modern factory",
+          "An ocean research facility"
+        ],
+        "explanation": "Roskilde Cathedral is a historic religious building in Denmark."
+      }
+    },
+    "observationJa": "ロスキレ大聖堂",
+    "observationEn": "Roskilde Cathedral"
+  },
+  {
+    "id": "tp-original-image-v8-dk-h",
+    "country": "dk",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roskilde_Cathedral_dk.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dk-2.jpg",
+      "sha256": "7f65bdfe13a22d3091e6f90707265481a3953ea66f5b5055f9ecd62f2706c961"
+    },
+    "prompt": "大聖堂を通じて地域の建築技術の変化を調べるには？",
+    "choices": [
+      "現在の観光案内の文字数を数える",
+      "建設年代の異なる部分の材料と構造を比較する",
+      "現在の入場料を比較する",
+      "写真の明るさを測る"
+    ],
+    "correctIndex": 1,
+    "explanation": "建築の年代と材料・構造を関連付けると技術の変化を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "How could we investigate changes in regional building techniques through this cathedral?",
+        "choices": [
+          "Count words in current brochures",
+          "Compare materials and structures from different construction periods",
+          "Compare current ticket prices",
+          "Measure image brightness"
+        ],
+        "explanation": "Relating construction dates to materials and structures helps trace technological change."
+      }
+    },
+    "observationJa": "ロスキレ大聖堂",
+    "observationEn": "Roskilde Cathedral"
+  },
+  {
+    "id": "tp-original-image-v8-er-e",
+    "country": "er",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Massawa_Eritrea.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/er-2.jpg",
+      "sha256": "fc111d5065ecfe4864cdd801f9997fd1f40da5ab5eafd2d88ada7e6ea8796d49"
+    },
+    "prompt": "マッサワの しゃしんに ある うみべは いつごろの けしき？",
+    "choices": [
+      "あさの にっしゅつ",
+      "まひる",
+      "まよなか",
+      "ゆうがた"
+    ],
+    "correctIndex": 3,
+    "explanation": "この しゃしんは こうかいの うみべの ゆうがたです。",
+    "translations": {
+      "en": {
+        "prompt": "What time of day is shown at the beach in Massawa?",
+        "choices": [
+          "Sunrise",
+          "Noon",
+          "Midnight",
+          "Evening"
+        ],
+        "explanation": "The photo records an evening on the Red Sea coast."
+      }
+    },
+    "observationJa": "マッサワ旧市街",
+    "observationEn": "Historic Massawa"
+  },
+  {
+    "id": "tp-original-image-v8-er-h",
+    "country": "er",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Massawa_Eritrea.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/er-2.jpg",
+      "sha256": "fc111d5065ecfe4864cdd801f9997fd1f40da5ab5eafd2d88ada7e6ea8796d49"
+    },
+    "prompt": "紅海沿岸の港町と周辺地域の交流を歴史的に調べる資料は？",
+    "choices": [
+      "航路図・交易記録・港の歴史資料",
+      "夕日の色だけ",
+      "現在の海水温だけ",
+      "画像の撮影機種"
+    ],
+    "correctIndex": 0,
+    "explanation": "海を介した交流は航路や物資の移動の記録から考察できます。",
+    "translations": {
+      "en": {
+        "prompt": "What sources help investigate historic exchanges between Red Sea ports and nearby regions?",
+        "choices": [
+          "Shipping routes, trade records and port histories",
+          "Sunset colors alone",
+          "Current seawater temperature alone",
+          "The camera model"
+        ],
+        "explanation": "Shipping and goods-movement records help investigate maritime exchange."
+      }
+    },
+    "observationJa": "マッサワ旧市街",
+    "observationEn": "Historic Massawa"
+  },
+  {
+    "id": "tp-original-image-v8-in-m",
+    "country": "in",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Lotus_Mahal.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/in-2.jpg",
+      "sha256": "38dbfa8bd96a0652a3b0ce78c5fabd8759b862c8183aa0a1bd8282dd31b94f70"
+    },
+    "prompt": "ハンピの写真が紹介する歴史的な建物は何に関係する？",
+    "choices": [
+      "近代的な競技場",
+      "古い寺院",
+      "現代の鉄道駅",
+      "空港の管制塔"
+    ],
+    "correctIndex": 1,
+    "explanation": "ハンピにはヴィジャヤナガル王国時代の寺院などが残っています。",
+    "translations": {
+      "en": {
+        "prompt": "What historic buildings are introduced in this Hampi photograph?",
+        "choices": [
+          "A modern stadium",
+          "Ancient temples",
+          "A modern railway station",
+          "An airport control tower"
+        ],
+        "explanation": "Hampi preserves temples associated with the Vijayanagara Empire."
+      }
+    },
+    "observationJa": "ハンピの建造物群",
+    "observationEn": "Group of Monuments at Hampi"
+  },
+  {
+    "id": "tp-original-image-v8-in-h",
+    "country": "in",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Lotus_Mahal.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/in-2.jpg",
+      "sha256": "38dbfa8bd96a0652a3b0ce78c5fabd8759b862c8183aa0a1bd8282dd31b94f70"
+    },
+    "prompt": "ハンピの寺院群と当時の都市の関係を理解するために役立つ資料は？",
+    "choices": [
+      "現代の入場者数だけ",
+      "写真の画素数",
+      "遺跡の配置図と居住・交易の考古学資料",
+      "現在の天気だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "宗教施設と居住地・交易の位置関係から、都市の機能を考察できます。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence helps explain the relationship between Hampi's temples and the historical city?",
+        "choices": [
+          "Modern visitor counts alone",
+          "Image pixel count",
+          "Site plans and archaeological evidence of settlement and trade",
+          "Current weather alone"
+        ],
+        "explanation": "Spatial relationships between religious, residential and trade sites can help explain urban functions."
+      }
+    },
+    "observationJa": "ハンピの建造物群",
+    "observationEn": "Group of Monuments at Hampi"
+  },
+  {
+    "id": "tp-original-image-v8-is-e",
+    "country": "is",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vatnaj%C3%B6kull_Iceland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/is-2.jpg",
+      "sha256": "7438ac9ce12f75a35f86cdedbddd68ef112fb34e994b049d111bf517f9f49fec"
+    },
+    "prompt": "ヴァトナヨークトルの しゃしんが しょうかいする しぜんの ものは？",
+    "choices": [
+      "ひょうが",
+      "さきゅう",
+      "サンゴしょう",
+      "たきつぼ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ヴァトナヨークトルは アイスランドの おおきな ひょうがです。",
+    "translations": {
+      "en": {
+        "prompt": "What natural feature is associated with Vatnajökull?",
+        "choices": [
+          "A glacier",
+          "A sand dune",
+          "A coral reef",
+          "A plunge pool"
+        ],
+        "explanation": "Vatnajökull is a large glacier in Iceland."
+      }
+    },
+    "observationJa": "ヴァトナヨークトル国立公園",
+    "observationEn": "Vatnajökull National Park"
+  },
+  {
+    "id": "tp-original-image-v8-is-h",
+    "country": "is",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vatnaj%C3%B6kull_Iceland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/is-2.jpg",
+      "sha256": "7438ac9ce12f75a35f86cdedbddd68ef112fb34e994b049d111bf517f9f49fec"
+    },
+    "prompt": "氷河の縮小や拡大を検証する際、どんなデータの比較が適切？",
+    "choices": [
+      "周辺の道路名",
+      "年代別の氷河の境界と氷の厚さ",
+      "一日の気温だけ",
+      "写真の色だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "氷河の長期的な変化には面積だけでなく厚さなどの継続観測も役立ちます。",
+    "translations": {
+      "en": {
+        "prompt": "Which data would help verify glacier retreat or expansion?",
+        "choices": [
+          "Nearby road names",
+          "Glacier boundaries and ice thickness over time",
+          "One day's temperature alone",
+          "Photo colors alone"
+        ],
+        "explanation": "Repeated measurements of area and thickness help evaluate long-term glacier change."
+      }
+    },
+    "observationJa": "ヴァトナヨークトル国立公園",
+    "observationEn": "Vatnajökull National Park"
+  },
+  {
+    "id": "tp-original-image-v8-jm-e",
+    "country": "jm",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dunn%27s_River_Falls,_Ocho_Rios,_Jamaica.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jm-2.jpg",
+      "sha256": "1455215d3b1370b32cb32a0d4b0a5fc4502ba3207998ac380ffec3428bc6eea4"
+    },
+    "prompt": "ダンズ・リバーの しゃしんの みずは どんな しぜんの けしき？",
+    "choices": [
+      "ゆき",
+      "みずうみ",
+      "たき",
+      "うみの なみ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ジャマイカには ダンズ・リバーの たきが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What water feature is shown at Dunn's River?",
+        "choices": [
+          "Snow",
+          "A lake",
+          "A waterfall",
+          "Ocean waves"
+        ],
+        "explanation": "Dunn's River Falls is in Jamaica."
+      }
+    },
+    "observationJa": "ダンズ・リバー・フォールズ",
+    "observationEn": "Dunn's River Falls"
+  },
+  {
+    "id": "tp-original-image-v8-jm-h",
+    "country": "jm",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dunn%27s_River_Falls,_Ocho_Rios,_Jamaica.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jm-2.jpg",
+      "sha256": "1455215d3b1370b32cb32a0d4b0a5fc4502ba3207998ac380ffec3428bc6eea4"
+    },
+    "prompt": "滝の観光利用による河川環境への影響を評価するために適切な調査は？",
+    "choices": [
+      "観光客の服の色を調べる",
+      "滝の名称だけを調べる",
+      "写真の明るさを比べる",
+      "利用の多い場所と少ない場所の水質や生物を比較する"
+    ],
+    "correctIndex": 3,
+    "explanation": "利用状況と環境の測定結果を照合して影響を考察します。",
+    "translations": {
+      "en": {
+        "prompt": "Which investigation helps evaluate tourism impacts on a waterfall ecosystem?",
+        "choices": [
+          "Study visitors' clothing colors",
+          "Research only the waterfall name",
+          "Compare image brightness",
+          "Compare water quality and organisms in heavily and lightly visited areas"
+        ],
+        "explanation": "Compare visitor activity with environmental measurements."
+      }
+    },
+    "observationJa": "ダンズ・リバー・フォールズ",
+    "observationEn": "Dunn's River Falls"
+  },
+  {
+    "id": "tp-original-image-v8-it-e",
+    "country": "it",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venezia_Venice_Italy_-_Creative_Commons_by_gnuckx.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/it-2.jpg",
+      "sha256": "fc84391f764746fe31179e50d3cebf95fd277f423b0f4f95b1bb434ea5f73bee"
+    },
+    "prompt": "ヴェネツィアの みずの とおりを いどうする のりものは？",
+    "choices": [
+      "ひこうき",
+      "ふね",
+      "バス",
+      "でんしゃ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ヴェネツィアの うんがでは ゴンドラなどの ふねが つかわれます。",
+    "translations": {
+      "en": {
+        "prompt": "What vehicle travels along Venice's water streets?",
+        "choices": [
+          "Airplanes",
+          "Boats",
+          "Buses",
+          "Trains"
+        ],
+        "explanation": "Gondolas and other boats travel along Venice's canals."
+      }
+    },
+    "observationJa": "ヴェネツィアと潟",
+    "observationEn": "Venice and Its Lagoon"
+  },
+  {
+    "id": "tp-original-image-v8-it-h",
+    "country": "it",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venezia_Venice_Italy_-_Creative_Commons_by_gnuckx.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/it-2.jpg",
+      "sha256": "fc84391f764746fe31179e50d3cebf95fd277f423b0f4f95b1bb434ea5f73bee"
+    },
+    "prompt": "運河を使った移動と陸上交通を比較する際、どんな指標が役立つ？",
+    "choices": [
+      "橋の名前だけ",
+      "写真の大きさ",
+      "移動時間・輸送人数・利用できる経路",
+      "船の色だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "交通手段の特徴は移動効率や経路など複数の観点で比較できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which indicators help compare canal transport and land transport?",
+        "choices": [
+          "Bridge names alone",
+          "Photo size",
+          "Travel time, passenger capacity and accessible routes",
+          "Boat colors alone"
+        ],
+        "explanation": "Transport systems can be compared through efficiency, capacity and route access."
+      }
+    },
+    "observationJa": "ヴェネツィアと潟",
+    "observationEn": "Venice and Its Lagoon"
+  },
+  {
+    "id": "tp-original-image-v8-jo-e",
+    "country": "jo",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_in_Jordan.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jo-2.jpg",
+      "sha256": "624e0f9dae5cabe15f17f769958a3696c8e54ef2f7f64e4d5260658a4f2041f5"
+    },
+    "prompt": "ワディ・ラムの しゃしんは いつごろ とられた けしき？",
+    "choices": [
+      "まよなか",
+      "ゆうがた",
+      "まひる",
+      "あさ はやく"
+    ],
+    "correctIndex": 3,
+    "explanation": "しゃしんの しりょうは あさ はやくの ワディ・ラムを しょうかいしています。",
+    "translations": {
+      "en": {
+        "prompt": "When was this Wadi Rum photograph taken?",
+        "choices": [
+          "Midnight",
+          "Evening",
+          "Noon",
+          "Early morning"
+        ],
+        "explanation": "The source describes Wadi Rum early in the morning."
+      }
+    },
+    "observationJa": "ワディ・ラム保護区",
+    "observationEn": "Wadi Rum Protected Area"
+  },
+  {
+    "id": "tp-original-image-v8-jo-h",
+    "country": "jo",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_in_Jordan.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jo-2.jpg",
+      "sha256": "624e0f9dae5cabe15f17f769958a3696c8e54ef2f7f64e4d5260658a4f2041f5"
+    },
+    "prompt": "乾燥したワディ・ラムで昼夜の気温差を検証するには？",
+    "choices": [
+      "同じ地点で昼夜の気温を継続測定する",
+      "朝の写真だけを見る",
+      "岩の色だけを測る",
+      "一日の観光客数を数える"
+    ],
+    "correctIndex": 0,
+    "explanation": "気温差は写真だけではなく時刻ごとの測定値で検証します。",
+    "translations": {
+      "en": {
+        "prompt": "How could we test temperature differences between day and night in arid Wadi Rum?",
+        "choices": [
+          "Repeatedly measure day and night temperatures at the same site",
+          "Use only a morning photo",
+          "Measure only rock colors",
+          "Count one day's visitors"
+        ],
+        "explanation": "Temperature differences require measurements at different times, not just photographs."
+      }
+    },
+    "observationJa": "ワディ・ラム保護区",
+    "observationEn": "Wadi Rum Protected Area"
+  },
+  {
+    "id": "tp-original-image-v8-kh-e",
+    "country": "kh",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kh-2.jpg",
+      "sha256": "2b804d9d02c8f7a259bcfa10f3db3ae3e34254aa81b0077b4634d086a7af62a2"
+    },
+    "prompt": "アンコール・ワットの しゃしんでは たてものが どこに うつっていますか？",
+    "choices": [
+      "すな",
+      "くも",
+      "みず",
+      "そら"
+    ],
+    "correctIndex": 2,
+    "explanation": "たてものの すがたが みずに うつっています。",
+    "translations": {
+      "en": {
+        "prompt": "Where is Angkor Wat reflected in this photograph?",
+        "choices": [
+          "Sand",
+          "Clouds",
+          "Water",
+          "Sky"
+        ],
+        "explanation": "The temple is reflected in water."
+      }
+    },
+    "observationJa": "カンボジアの景観（Angkor Wat with its reflection (cropped)）",
+    "observationEn": "Angkor Wat with its reflection (cropped)"
+  },
+  {
+    "id": "tp-original-image-v8-kh-h",
+    "country": "kh",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kh-2.jpg",
+      "sha256": "2b804d9d02c8f7a259bcfa10f3db3ae3e34254aa81b0077b4634d086a7af62a2"
+    },
+    "prompt": "水面に建物の反射がはっきり映る条件を調べるなら、何を比較する？",
+    "choices": [
+      "建物の名称の長さ",
+      "写真の撮影国の数",
+      "観光客の年齢",
+      "水面の波立ちと反射像の鮮明さ"
+    ],
+    "correctIndex": 3,
+    "explanation": "水面が穏やかなほど反射像がはっきりする傾向を観察できます。",
+    "translations": {
+      "en": {
+        "prompt": "What could be compared to investigate conditions for a clear reflection of the temple?",
+        "choices": [
+          "Length of the building name",
+          "Number of countries photographed",
+          "Visitor ages",
+          "Surface ripples and reflection clarity"
+        ],
+        "explanation": "Calmer water tends to produce a clearer reflected image."
+      }
+    },
+    "observationJa": "カンボジアの景観（Angkor Wat with its reflection (cropped)）",
+    "observationEn": "Angkor Wat with its reflection (cropped)"
+  },
+  {
+    "id": "tp-original-image-v8-km-m",
+    "country": "km",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Karthala_banner.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/km-2.jpg",
+      "sha256": "bec391e2f1947871484531b90b601e87743ecc6de7fd9222e11386330d03baaf"
+    },
+    "prompt": "カルタラ山の写真資料は火山のどの部分を紹介している？",
+    "choices": [
+      "火口",
+      "海底の谷",
+      "川の河口",
+      "氷河の末端"
+    ],
+    "correctIndex": 0,
+    "explanation": "資料はカルタラ山の火口を写したものと説明しています。",
+    "translations": {
+      "en": {
+        "prompt": "Which part of Mount Karthala does this image introduce?",
+        "choices": [
+          "The crater",
+          "A submarine valley",
+          "A river mouth",
+          "The end of a glacier"
+        ],
+        "explanation": "The source identifies this as an image of Mount Karthala's crater."
+      }
+    },
+    "observationJa": "コモロの景観（Mount Karthala banner）",
+    "observationEn": "Mount Karthala banner"
+  },
+  {
+    "id": "tp-original-image-v8-km-h",
+    "country": "km",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Karthala_banner.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/km-2.jpg",
+      "sha256": "bec391e2f1947871484531b90b601e87743ecc6de7fd9222e11386330d03baaf"
+    },
+    "prompt": "火口の形が噴火前後でどう変わったかを調べるには？",
+    "choices": [
+      "写真の容量だけを見る",
+      "時期の異なる標高データと画像を照合する",
+      "現在の入場者数だけを調べる",
+      "国旗の色を比べる"
+    ],
+    "correctIndex": 1,
+    "explanation": "同じ範囲の地形データを比較すると火口の変化を分析できます。",
+    "translations": {
+      "en": {
+        "prompt": "How could we study changes in crater shape before and after an eruption?",
+        "choices": [
+          "Check only photo size",
+          "Compare elevation data and images from different dates",
+          "Study only current visitor counts",
+          "Compare flag colors"
+        ],
+        "explanation": "Matching terrain datasets can reveal changes in crater shape."
+      }
+    },
+    "observationJa": "コモロの景観（Mount Karthala banner）",
+    "observationEn": "Mount Karthala banner"
+  },
+  {
+    "id": "tp-original-image-v8-la-m",
+    "country": "la",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-11-15_Vat_Phou_15.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/la-2.jpg",
+      "sha256": "087680ae7a6b7a6e5c7dab66abafa7afc520455d03a508828424554c22e47cf7"
+    },
+    "prompt": "ワット・プーの写真が紹介する文化遺産は何に関係する？",
+    "choices": [
+      "現代の航空工場",
+      "海洋水族館",
+      "地下鉄の車両基地",
+      "歴史的な寺院とその文化的景観"
+    ],
+    "correctIndex": 3,
+    "explanation": "ワット・プーはラオスの歴史的な寺院遺跡です。",
+    "translations": {
+      "en": {
+        "prompt": "What type of heritage is associated with Vat Phou?",
+        "choices": [
+          "A modern aircraft factory",
+          "A marine aquarium",
+          "A subway depot",
+          "A historic temple and its cultural landscape"
+        ],
+        "explanation": "Vat Phou is a historic temple site in Laos."
+      }
+    },
+    "observationJa": "ワット・プーと周辺の文化的景観",
+    "observationEn": "Vat Phou and Associated Cultural Landscape"
+  },
+  {
+    "id": "tp-original-image-v8-la-h",
+    "country": "la",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-11-15_Vat_Phou_15.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/la-2.jpg",
+      "sha256": "087680ae7a6b7a6e5c7dab66abafa7afc520455d03a508828424554c22e47cf7"
+    },
+    "prompt": "寺院と周囲の文化的景観の関係を理解するにはどのような資料が有効？",
+    "choices": [
+      "地形図・遺構の配置・歴史資料",
+      "寺院の名前の長さ",
+      "現在の入場料",
+      "画像の横幅"
+    ],
+    "correctIndex": 0,
+    "explanation": "建物単体ではなく地形や周囲の遺構との関係を検討することが重要です。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence helps explain the relationship between the temple and its surrounding cultural landscape?",
+        "choices": [
+          "Terrain maps, site layouts and historical records",
+          "Length of the temple name",
+          "Current entrance fees",
+          "Image width"
+        ],
+        "explanation": "The site's setting and spatial relationships matter as well as individual structures."
+      }
+    },
+    "observationJa": "ワット・プーと周辺の文化的景観",
+    "observationEn": "Vat Phou and Associated Cultural Landscape"
+  },
+  {
+    "id": "tp-original-image-v8-mk-e",
+    "country": "mk",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4_%D0%BD%D0%B0_%D0%9C%D0%BB%D0%B5%D1%87%D0%B5%D0%BD_%D0%9F%D0%B0%D1%82_%D1%81%D0%BE_%D0%9F%D0%B5%D1%80%D1%81%D0%B5%D0%B8%D0%B4%D0%B8_%D0%BE%D0%B4_%D0%9A%D0%BE%D0%BA%D0%B8%D0%BD%D0%BE.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mk-2.jpg",
+      "sha256": "8162729e8dece58faead69827c42068a33f0961e2ea84a9c0354cff21b83db84"
+    },
+    "prompt": "コキノの しゃしんに うつっている よぞらの ひかりの おびは？",
+    "choices": [
+      "うみの なみ",
+      "あまのがわ",
+      "にじ",
+      "たいよう"
+    ],
+    "correctIndex": 1,
+    "explanation": "この しゃしんは コキノから みた あまのがわです。",
+    "translations": {
+      "en": {
+        "prompt": "What bright band is shown in the night sky at Kokino?",
+        "choices": [
+          "Ocean waves",
+          "The Milky Way",
+          "A rainbow",
+          "The Sun"
+        ],
+        "explanation": "The photograph shows the Milky Way from Kokino."
+      }
+    },
+    "observationJa": "北マケドニアの景観（Поглед на Млечен Пат со Персеиди од Кокино）",
+    "observationEn": "Поглед на Млечен Пат со Персеиди од Кокино"
+  },
+  {
+    "id": "tp-original-image-v8-mk-h",
+    "country": "mk",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4_%D0%BD%D0%B0_%D0%9C%D0%BB%D0%B5%D1%87%D0%B5%D0%BD_%D0%9F%D0%B0%D1%82_%D1%81%D0%BE_%D0%9F%D0%B5%D1%80%D1%81%D0%B5%D0%B8%D0%B4%D0%B8_%D0%BE%D0%B4_%D0%9A%D0%BE%D0%BA%D0%B8%D0%BD%D0%BE.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mk-2.jpg",
+      "sha256": "8162729e8dece58faead69827c42068a33f0961e2ea84a9c0354cff21b83db84"
+    },
+    "prompt": "同じ場所で天の川の見えやすさを比較する際に記録すべき条件は？",
+    "choices": [
+      "国の人口だけ",
+      "地名の文字数",
+      "月の明るさ・雲量・人工照明",
+      "観測者の服の色"
+    ],
+    "correctIndex": 2,
+    "explanation": "夜空の見え方は自然光や人工光、天候などに影響されます。",
+    "translations": {
+      "en": {
+        "prompt": "What conditions should be recorded when comparing Milky Way visibility at the same site?",
+        "choices": [
+          "National population alone",
+          "Length of the place name",
+          "Moonlight, cloud cover and artificial lighting",
+          "Observers' clothing colors"
+        ],
+        "explanation": "Night-sky visibility depends on natural light, artificial light and weather."
+      }
+    },
+    "observationJa": "北マケドニアの景観（Поглед на Млечен Пат со Персеиди од Кокино）",
+    "observationEn": "Поглед на Млечен Пат со Персеиди од Кокино"
+  },
+  {
+    "id": "tp-original-image-v8-mm-m",
+    "country": "mm",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bagan,_Myanmar,_Htilominlo_Temple_and_other_Buddhist_stupas_in_Bagan_plain.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mm-2.jpg",
+      "sha256": "270b5d13a36c46ede607ed0988be25a0ba87eb90d5f1f0469ad23c0202d293ff"
+    },
+    "prompt": "バガン平原の写真に記録されている宗教建築は？",
+    "choices": [
+      "仏教寺院と仏塔",
+      "近代の競技場",
+      "鉄道の車庫",
+      "海上の灯台"
+    ],
+    "correctIndex": 0,
+    "explanation": "バガンには数多くの仏教建築が残されています。",
+    "translations": {
+      "en": {
+        "prompt": "What religious architecture is documented in this Bagan photograph?",
+        "choices": [
+          "Buddhist temples and stupas",
+          "Modern stadiums",
+          "Railway depots",
+          "Offshore lighthouses"
+        ],
+        "explanation": "Bagan preserves numerous Buddhist monuments."
+      }
+    },
+    "observationJa": "ミャンマーの景観（Bagan, Myanmar, Htilominlo Temple and other Buddhist stupas in Bagan plain）",
+    "observationEn": "Bagan, Myanmar, Htilominlo Temple and other Buddhist stupas in Bagan plain"
+  },
+  {
+    "id": "tp-original-image-v8-mm-h",
+    "country": "mm",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bagan,_Myanmar,_Htilominlo_Temple_and_other_Buddhist_stupas_in_Bagan_plain.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mm-2.jpg",
+      "sha256": "270b5d13a36c46ede607ed0988be25a0ba87eb90d5f1f0469ad23c0202d293ff"
+    },
+    "prompt": "広い平原に分布する仏教建築を保全するため、優先度を判断する資料は？",
+    "choices": [
+      "入場料だけ",
+      "各建物の損傷状態と立地・危険要因",
+      "建物の名前の長さ",
+      "写真の人気順だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "保全の優先度は損傷や危険性などに基づいて検討します。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence helps prioritize conservation of monuments scattered across the Bagan plain?",
+        "choices": [
+          "Admission prices alone",
+          "Condition, location and hazards for each monument",
+          "Length of building names",
+          "Photo popularity alone"
+        ],
+        "explanation": "Conservation priorities should consider condition and risk."
+      }
+    },
+    "observationJa": "ミャンマーの景観（Bagan, Myanmar, Htilominlo Temple and other Buddhist stupas in Bagan plain）",
+    "observationEn": "Bagan, Myanmar, Htilominlo Temple and other Buddhist stupas in Bagan plain"
+  },
+  {
+    "id": "tp-original-image-v8-mn-e",
+    "country": "mn",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley_02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mn-1.jpg",
+      "sha256": "30b4efca9678c83450a35a5765d519d7a5231f4f42a5ab740d77738b17fcfb75"
+    },
+    "prompt": "オルホンけいこくの しゃしんで ひとびとと いっしょに いる どうぶつは？",
+    "choices": [
+      "ペンギン",
+      "イルカ",
+      "ヤギ",
+      "パンダ"
+    ],
+    "correctIndex": 2,
+    "explanation": "モンゴルの オルホンけいこくの ヤギと ひとびとの しゃしんです。",
+    "translations": {
+      "en": {
+        "prompt": "Which animals are shown with people in the Orkhon Valley photo?",
+        "choices": [
+          "Penguins",
+          "Dolphins",
+          "Goats",
+          "Pandas"
+        ],
+        "explanation": "The photo shows people with goats in Mongolia's Orkhon Valley."
+      }
+    },
+    "observationJa": "モンゴルの景観（Goats in Orkhon Valley 02）",
+    "observationEn": "Goats in Orkhon Valley 02"
+  },
+  {
+    "id": "tp-original-image-v8-mn-h",
+    "country": "mn",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley_02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mn-1.jpg",
+      "sha256": "30b4efca9678c83450a35a5765d519d7a5231f4f42a5ab740d77738b17fcfb75"
+    },
+    "prompt": "遊牧における家畜の移動と草地の季節変化の関係を調べるには？",
+    "choices": [
+      "一日の家畜数だけを調べる",
+      "家畜の毛色だけを比べる",
+      "写真の枚数を数える",
+      "移動経路と季節ごとの植生の記録を照合する"
+    ],
+    "correctIndex": 3,
+    "explanation": "季節ごとの資源の利用と移動の関係は継続的な観察で理解できます。",
+    "translations": {
+      "en": {
+        "prompt": "How could we investigate seasonal links between livestock movement and grassland conditions?",
+        "choices": [
+          "Study only one day's livestock count",
+          "Compare only coat colors",
+          "Count photographs",
+          "Compare movement routes with seasonal vegetation records"
+        ],
+        "explanation": "Repeated observations help explain seasonal movement and resource use."
+      }
+    },
+    "observationJa": "モンゴルの景観（Goats in Orkhon Valley 02）",
+    "observationEn": "Goats in Orkhon Valley 02"
+  },
+  {
+    "id": "tp-original-image-v8-mr-m",
+    "country": "mr",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photo_View_of_the_minaret_of_the_Chinguetti_mosque_1965_-_Touring_Club_Italiano_BBC_09.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mr-1.jpg",
+      "sha256": "467e722030abf8d40040afd62720a7ef6176176681d85cf63e7a64fbb8643bf8"
+    },
+    "prompt": "シンゲッティのモスクの写真は、どの建築部分を紹介している？",
+    "choices": [
+      "空港の滑走路",
+      "ミナレットと呼ばれる塔",
+      "鉄道のホーム",
+      "劇場の舞台"
+    ],
+    "correctIndex": 1,
+    "explanation": "資料はシンゲッティのモスクのミナレットを紹介しています。",
+    "translations": {
+      "en": {
+        "prompt": "Which architectural feature is documented in the Chinguetti mosque photo?",
+        "choices": [
+          "An airport runway",
+          "A tower called a minaret",
+          "A railway platform",
+          "A theater stage"
+        ],
+        "explanation": "The source identifies the minaret of the Chinguetti mosque."
+      }
+    },
+    "observationJa": "モーリタニア・シンゲッティのモスク",
+    "observationEn": "Chinguetti Mauritania mosque"
+  },
+  {
+    "id": "tp-original-image-v8-mr-h",
+    "country": "mr",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photo_View_of_the_minaret_of_the_Chinguetti_mosque_1965_-_Touring_Club_Italiano_BBC_09.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mr-1.jpg",
+      "sha256": "467e722030abf8d40040afd62720a7ef6176176681d85cf63e7a64fbb8643bf8"
+    },
+    "prompt": "乾燥地域の歴史的建造物に風や砂が及ぼす影響を評価するには？",
+    "choices": [
+      "現在の人口だけを調べる",
+      "写真の解像度だけを比べる",
+      "表面の劣化記録と風・砂の観測を比較する",
+      "建物の名前だけを調べる"
+    ],
+    "correctIndex": 2,
+    "explanation": "劣化の変化と周囲の環境条件を照合すると影響を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "How could we assess effects of wind and sand on a historic building in an arid region?",
+        "choices": [
+          "Study only current population",
+          "Compare image resolution alone",
+          "Compare surface deterioration records with wind and sand observations",
+          "Study only the building name"
+        ],
+        "explanation": "Comparing deterioration with environmental conditions helps investigate causes."
+      }
+    },
+    "observationJa": "モーリタニア・シンゲッティのモスク",
+    "observationEn": "Chinguetti Mauritania mosque"
+  },
+  {
+    "id": "tp-original-image-v8-mv-e",
+    "country": "mv",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baa_atoll_islands.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mv-2.jpg",
+      "sha256": "a9a1c6f02d72f51694c220bd21be2503eadbf6e6e4b789d3bedafbf47beb141a"
+    },
+    "prompt": "モルディブの しゃしんは しまを どこから みた もの？",
+    "choices": [
+      "うみの そこ",
+      "ちかの トンネル",
+      "いえの なか",
+      "そらの うえ"
+    ],
+    "correctIndex": 3,
+    "explanation": "これは バアかんしょうの しまを うえから うつした しゃしんです。",
+    "translations": {
+      "en": {
+        "prompt": "From where was this Maldives island photo taken?",
+        "choices": [
+          "Under the sea",
+          "An underground tunnel",
+          "Inside a house",
+          "From above"
+        ],
+        "explanation": "This is an aerial view of an island in Baa Atoll."
+      }
+    },
+    "observationJa": "モルディブの景観（Baa atoll islands）",
+    "observationEn": "Baa atoll islands"
+  },
+  {
+    "id": "tp-original-image-v8-mv-h",
+    "country": "mv",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baa_atoll_islands.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mv-2.jpg",
+      "sha256": "a9a1c6f02d72f51694c220bd21be2503eadbf6e6e4b789d3bedafbf47beb141a"
+    },
+    "prompt": "環礁の島の面積変化と居住地の安全を考える際、どの資料を組み合わせる？",
+    "choices": [
+      "時系列の海岸線・標高・浸水記録",
+      "一枚の空撮写真だけ",
+      "観光施設名だけ",
+      "現在の航空運賃"
+    ],
+    "correctIndex": 0,
+    "explanation": "島の面積変化と浸水リスクは区別し、地形や水位の記録を合わせて考えます。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence helps assess island-area changes and settlement safety on an atoll?",
+        "choices": [
+          "Historical shorelines, elevations and flood records",
+          "One aerial photograph alone",
+          "Tourist facility names alone",
+          "Current airfares"
+        ],
+        "explanation": "Area change and flood risk are distinct and require terrain and water-level evidence."
+      }
+    },
+    "observationJa": "モルディブの景観（Baa atoll islands）",
+    "observationEn": "Baa atoll islands"
+  },
+  {
+    "id": "tp-original-image-v8-mw-e",
+    "country": "mw",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_malawi_national_park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mw-2.jpg",
+      "sha256": "59c5745c29a23870d91e7bcd0d1b597e8df93c0905855681c334496878427ce5"
+    },
+    "prompt": "マラウイこの しゃしんで こどもたちは どこで あそんでいますか？",
+    "choices": [
+      "さばくの まんなか",
+      "くうこう",
+      "みずうみの そば",
+      "ゆきやま"
+    ],
+    "correctIndex": 2,
+    "explanation": "この しゃしんは マラウイこの そばで あそぶ こどもたちです。",
+    "translations": {
+      "en": {
+        "prompt": "Where are the children playing in the Lake Malawi photo?",
+        "choices": [
+          "In the middle of a desert",
+          "At an airport",
+          "At the lakeside",
+          "On a snowy mountain"
+        ],
+        "explanation": "The photo shows children playing beside Lake Malawi."
+      }
+    },
+    "observationJa": "マラウイの景観（Lake malawi national park）",
+    "observationEn": "Lake malawi national park"
+  },
+  {
+    "id": "tp-original-image-v8-mw-h",
+    "country": "mw",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_malawi_national_park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mw-2.jpg",
+      "sha256": "59c5745c29a23870d91e7bcd0d1b597e8df93c0905855681c334496878427ce5"
+    },
+    "prompt": "湖が地域の人々の暮らしに果たす役割を写真からさらに調べるには？",
+    "choices": [
+      "一枚の写真で全住民の生活を断定する",
+      "湖の名前だけを調べる",
+      "撮影者の旅行日数を数える",
+      "住民の話と水利用・漁業・遊びの資料を集める"
+    ],
+    "correctIndex": 3,
+    "explanation": "湖の多様な利用を理解するには生活の実態や地域の人々の視点を調べます。",
+    "translations": {
+      "en": {
+        "prompt": "How could we investigate the lake's role in local daily life beyond this photograph?",
+        "choices": [
+          "Generalize all residents' lives from one photo",
+          "Research only the lake name",
+          "Count the photographer's travel days",
+          "Gather residents' accounts and evidence of water use, fishing and recreation"
+        ],
+        "explanation": "Understanding diverse lake uses requires evidence about daily life and residents' perspectives."
+      }
+    },
+    "observationJa": "マラウイの景観（Lake malawi national park）",
+    "observationEn": "Lake malawi national park"
+  },
+  {
+    "id": "tp-original-image-v8-mz-e",
+    "country": "mz",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mozambique_-_traditional_sailboat.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mz-2.jpg",
+      "sha256": "5a2ddeb9882025443bb8b299721c2dd2b5d137b06e016e31d8741bf37e3466ee"
+    },
+    "prompt": "モザンビークの うみの しゃしんに ある でんとうの のりものは？",
+    "choices": [
+      "ほの ある ふね",
+      "じてんしゃ",
+      "でんしゃ",
+      "ひこうき"
+    ],
+    "correctIndex": 0,
+    "explanation": "しゃしんは モザンビークの でんとうてきな ほの ある ふねを しょうかいしています。",
+    "translations": {
+      "en": {
+        "prompt": "Which traditional vehicle is introduced in this Mozambique coastal photograph?",
+        "choices": [
+          "A sailboat",
+          "A bicycle",
+          "A train",
+          "An airplane"
+        ],
+        "explanation": "The photograph introduces a traditional sailboat in Mozambique."
+      }
+    },
+    "observationJa": "モザンビークの景観（Mozambique - traditional sailboat）",
+    "observationEn": "Mozambique - traditional sailboat"
+  },
+  {
+    "id": "tp-original-image-v8-mz-h",
+    "country": "mz",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mozambique_-_traditional_sailboat.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mz-2.jpg",
+      "sha256": "5a2ddeb9882025443bb8b299721c2dd2b5d137b06e016e31d8741bf37e3466ee"
+    },
+    "prompt": "帆船を使う漁業で航行条件を調べる際に重要な自然の情報は？",
+    "choices": [
+      "写真の縦横比",
+      "風向・風速と潮の流れ",
+      "近隣の都市名だけ",
+      "国旗の色だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "帆船は風を利用して進み、水の流れも移動に関係します。",
+    "translations": {
+      "en": {
+        "prompt": "Which natural conditions are important when studying navigation for sail-powered fishing boats?",
+        "choices": [
+          "Photo aspect ratio",
+          "Wind direction, wind speed and currents",
+          "Nearby city names alone",
+          "Flag colors alone"
+        ],
+        "explanation": "Sailboats use wind for propulsion, and currents also affect movement."
+      }
+    },
+    "observationJa": "モザンビークの景観（Mozambique - traditional sailboat）",
+    "observationEn": "Mozambique - traditional sailboat"
+  },
+  {
+    "id": "tp-original-image-v8-ne-m",
+    "country": "ne",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Today%C2%B4s_CBERS4_MUX_A%C3%AFr_and_T%C3%A9n%C3%A9r%C3%A9_Natural_Reserves_image._UNESCO_World_Heritage_Site_in_Northern_Niger.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ne-2.jpg",
+      "sha256": "af41dc5629bae186d64beba993f10f68968742dbbd5513206a826e98038e31ce"
+    },
+    "prompt": "アイル・テネレ自然保護区を紹介する写真資料はどのような方法で得られたもの？",
+    "choices": [
+      "海底カメラによる撮影",
+      "顕微鏡による観察",
+      "地上の記念撮影",
+      "人工衛星による観測"
+    ],
+    "correctIndex": 3,
+    "explanation": "資料は人工衛星CBERS-4の観測画像と説明しています。",
+    "translations": {
+      "en": {
+        "prompt": "How was this image of the Aïr and Ténéré reserves obtained?",
+        "choices": [
+          "Underwater photography",
+          "Microscopic observation",
+          "A ground-level souvenir photograph",
+          "Satellite observation"
+        ],
+        "explanation": "The source identifies this as a CBERS-4 satellite image."
+      }
+    },
+    "observationJa": "ニジェールの景観（Today´s CBERS4 MUX Aïr and Ténéré Natural Reserves image. UNESCO World Heritage Site in Northern Niger）",
+    "observationEn": "Today´s CBERS4 MUX Aïr and Ténéré Natural Reserves image. UNESCO World Heritage Site in Northern Niger"
+  },
+  {
+    "id": "tp-original-image-v8-ne-h",
+    "country": "ne",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Today%C2%B4s_CBERS4_MUX_A%C3%AFr_and_T%C3%A9n%C3%A9r%C3%A9_Natural_Reserves_image._UNESCO_World_Heritage_Site_in_Northern_Niger.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ne-2.jpg",
+      "sha256": "af41dc5629bae186d64beba993f10f68968742dbbd5513206a826e98038e31ce"
+    },
+    "prompt": "衛星画像で砂漠の植生が変化したかを分析する際に注意すべき点は？",
+    "choices": [
+      "季節と観測条件をそろえ植生指標を比較する",
+      "色の違う画像を無条件に比較する",
+      "ファイルの容量だけを比較する",
+      "撮影国の名前を調べる"
+    ],
+    "correctIndex": 0,
+    "explanation": "衛星画像の色は観測条件によっても変わるため、比較条件をそろえます。",
+    "translations": {
+      "en": {
+        "prompt": "What matters when analyzing vegetation changes in desert satellite images?",
+        "choices": [
+          "Match seasons and observation conditions and compare vegetation indices",
+          "Compare differing image colors without adjustment",
+          "Compare only file size",
+          "Research the name of the imaging country"
+        ],
+        "explanation": "Satellite colors depend on observation conditions, so comparisons require consistent conditions."
+      }
+    },
+    "observationJa": "ニジェールの景観（Today´s CBERS4 MUX Aïr and Ténéré Natural Reserves image. UNESCO World Heritage Site in Northern Niger）",
+    "observationEn": "Today´s CBERS4 MUX Aïr and Ténéré Natural Reserves image. UNESCO World Heritage Site in Northern Niger"
+  },
+  {
+    "id": "tp-original-image-v8-me-m",
+    "country": "me",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Durmitor_Montenegro.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/me-2.jpg",
+      "sha256": "6afe970391262fd64d5917ec8e6f76b9ada346a7f5188a9130beb560bbd7920c"
+    },
+    "prompt": "ドゥルミトルの写真が紹介する場所は？",
+    "choices": [
+      "大規模工場",
+      "国立公園",
+      "国際空港",
+      "海底トンネル"
+    ],
+    "correctIndex": 1,
+    "explanation": "ドゥルミトルはモンテネグロの国立公園です。",
+    "translations": {
+      "en": {
+        "prompt": "What type of place is introduced by this Durmitor photo?",
+        "choices": [
+          "A large factory",
+          "A national park",
+          "An international airport",
+          "An underwater tunnel"
+        ],
+        "explanation": "Durmitor is a national park in Montenegro."
+      }
+    },
+    "observationJa": "ドゥルミトル国立公園",
+    "observationEn": "Durmitor National Park"
+  },
+  {
+    "id": "tp-original-image-v8-me-h",
+    "country": "me",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Durmitor_Montenegro.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/me-2.jpg",
+      "sha256": "6afe970391262fd64d5917ec8e6f76b9ada346a7f5188a9130beb560bbd7920c"
+    },
+    "prompt": "国立公園内の自然景観と観光利用の関係を調べるには？",
+    "choices": [
+      "国旗の色を比較する",
+      "画像の容量だけを調べる",
+      "登山道の利用状況と周辺環境の変化を継続観察する",
+      "観光案内の文字数だけを数える"
+    ],
+    "correctIndex": 2,
+    "explanation": "利用が集中する場所と環境の変化を合わせて調べると保全策を考えられます。",
+    "translations": {
+      "en": {
+        "prompt": "How could we investigate the relationship between natural landscapes and tourism in this national park?",
+        "choices": [
+          "Compare flag colors",
+          "Check image file sizes alone",
+          "Monitor trail use and environmental changes over time",
+          "Count brochure words alone"
+        ],
+        "explanation": "Studying visitor concentration and environmental change supports conservation planning."
+      }
+    },
+    "observationJa": "ドゥルミトル国立公園",
+    "observationEn": "Durmitor National Park"
   }
 ]
