@@ -5,7 +5,7 @@ import {isQualityPhotoQuestion,photoQuestionScreenReason} from '../src/utils/wor
 import {localizeQuestion} from '../src/utils/worldGameLanguage.js';
 test('screened game bank uses only pinned local photo questions and excludes inquiry prompts',()=>{
  const bank=buildOriginalImageQuestions(Object.keys(geo).map(iso=>({iso}))),allowed=bank.filter(isQualityPhotoQuestion);
- assert.equal(bank.length,781);assert.equal(allowed.length,548);assert.deepEqual(allowed.reduce((m,q)=>(m[q.gradeBand]=(m[q.gradeBand]||0)+1,m),{}),{"middle":258,"elementary":81,"high":209});
+ assert.equal(bank.length,803);assert.equal(allowed.length,570);assert.deepEqual(allowed.reduce((m,q)=>(m[q.gradeBand]=(m[q.gradeBand]||0)+1,m),{}),{"middle":267,"elementary":86,"high":217});
  assert.equal(new Set(allowed.map(q=>q.country)).size,197);
  for(const q of allowed){
   const b=readFileSync(new URL('../public'+q.image.url,import.meta.url));
@@ -20,3 +20,20 @@ test('screened game bank uses only pinned local photo questions and excludes inq
  console.log('Screened photo bank: '+allowed.length+'; countries 197');
 });
 test('all three requested game modes use the same screened bank and Battle counts only screened photos',()=>{const hub=readFileSync(new URL('../src/components/world-games/WorldGameHub.jsx',import.meta.url),'utf8'),battle=readFileSync(new URL('../src/components/world-games/BattleRush.jsx',import.meta.url),'utf8');assert.ok(hub.includes("['shuffle','journey','battle'].includes(mode)"));assert.ok(hub.includes('strictPhoto?originalImageBank.filter(isQualityPhotoQuestion)'));assert.ok(battle.includes('const available=pool.filter(q=>isQualityPhotoQuestion(q)'));assert.ok(battle.includes('pool.filter(q=>isQualityPhotoQuestion(q)&&quizPhotoForPhase(q,false)?.url&&q.prompt.length'));});
+
+
+test('wave 11 pins 22 fact-checked bilingual questions to inspected local photos', () => {
+ const bank = buildOriginalImageQuestions(Object.keys(geo).map(iso => ({iso})));
+ const wave = bank.filter(q => q.id.startsWith('tp-original-image-v11-'));
+ assert.equal(wave.length, 22);
+ assert.equal(new Set(wave.map(q => q.image.url)).size, wave.length);
+ assert.equal(new Set(wave.map(q => q.correctIndex)).size, 4);
+ for(const q of wave){
+  assert.ok(isQualityPhotoQuestion(q), q.id);
+  assert.ok(isQualityPhotoQuestion(localizeQuestion(q, 'en')), q.id);
+  assert.equal(q.photoReview.review, 'actual-image-viewed', q.id);
+  assert.ok(q.photoReview.location && q.photoReview.author && q.photoReview.licenseUrl, q.id);
+  assert.match(q.photoReview.originalUrl, /^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\//);
+  assert.match(q.contentSourceUrl, /^https:\/\/whc\.unesco\.org\//);
+ }
+});
