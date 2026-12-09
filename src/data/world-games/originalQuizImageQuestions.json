@@ -32176,5 +32176,693 @@
       "reviewDate": "2026-12-10"
     },
     "editorialNote": "Photo is place context; question is self-contained educational application, not a claim that the behavior or evidence is visible in the photo."
+  },
+  {
+    "id": "tp-original-image-agent02-20261210-sb-001",
+    "country": "sb",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_Rennell-112649.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sb-1.jpg",
+      "sha256": "630ec7fdd96b67c813a649c91648a57f5f1f11f5be588abb10511b7704cb7a71"
+    },
+    "prompt": "東レンネルの森林保全計画では、土地が伝統的な共同体の所有であることを考慮して、どの方法が適切か？",
+    "choices": [
+      "土地所有者と管理方針を協議する",
+      "国外の研究者だけで利用規則を決める",
+      "観光会社に管理権を一任する",
+      "住民への説明を計画確定後に行う"
+    ],
+    "correctIndex": 0,
+    "explanation": "地域の権利と生態系の保全を両立するには、伝統的な土地所有者の参加が重要です。",
+    "translations": {
+      "en": {
+        "prompt": "Given customary land ownership in East Rennell, which conservation approach is appropriate?",
+        "choices": [
+          "Consult local landowners on management policies",
+          "Let foreign researchers alone set access rules",
+          "Give tour companies sole management authority",
+          "Inform residents only after finalizing the plan"
+        ],
+        "explanation": "Participation by customary landowners helps reconcile community rights and conservation."
+      }
+    },
+    "observationJa": "ソロモン諸島の景観（East Rennell-112649）",
+    "observationEn": "East Rennell-112649",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/854/",
+    "photoReview": {
+      "location": "East Rennell-112649",
+      "author": "S. A. Tabbasum",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02-20261210-sb-002",
+    "country": "sb",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_Rennell-112633.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sb-2.jpg",
+      "sha256": "7f4f9d0056a5afe3648bc58433a185a21c4aaf29830927bfaf9f73d6630221d1"
+    },
+    "prompt": "東レンネルで森林と湖の資源を長期的に利用するには、何を比較する必要があるか？",
+    "choices": [
+      "漁船の大きさと燃料価格だけ",
+      "資源の回復量と利用量",
+      "資源の販売価格と輸送費だけ",
+      "観光収入と宿泊料金だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "利用量が資源の回復量を超えると、将来の生活を支えられなくなる可能性があります。",
+    "translations": {
+      "en": {
+        "prompt": "What should be compared to sustain the use of forest and lake resources in East Rennell?",
+        "choices": [
+          "Only boat sizes and fuel prices",
+          "Resource renewal and consumption",
+          "Only sale prices and transport costs",
+          "Only tourism revenue and room rates"
+        ],
+        "explanation": "Consumption exceeding renewal may undermine future livelihoods."
+      }
+    },
+    "observationJa": "ソロモン諸島の景観（East Rennell-112633）",
+    "observationEn": "East Rennell-112633",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/854/",
+    "photoReview": {
+      "location": "East Rennell-112633",
+      "author": "S. A. Tabbasum",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02-20261210-mh-003",
+    "country": "mh",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bikini_Atoll_Nuclear_Test_Site-115017.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mh-1.jpg",
+      "sha256": "66e89c93a119f6b57fc581578d45a8563f45b738be7f2a4441ab4fabcddb35ff"
+    },
+    "prompt": "ビキニ環礁の歴史を学ぶ展示で、当時の政策が住民に与えた影響を調べるには、どの資料の組合せが適切か？",
+    "choices": [
+      "現在の観光統計と地形図",
+      "国外の新聞記事と現在の人口だけ",
+      "公文書と移住した住民の証言",
+      "政策担当者の記録と当時の予算だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "政策記録と住民の証言を照合することで、決定の背景と人々の経験を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which sources best help investigate how historical policies affected residents of Bikini Atoll?",
+        "choices": [
+          "Current tourism statistics and topographic maps",
+          "Only foreign newspaper reports and current population",
+          "Official records and testimony from displaced residents",
+          "Only officials' records and historical budgets"
+        ],
+        "explanation": "Combining policy records with residents' testimony connects decisions with lived experiences."
+      }
+    },
+    "observationJa": "マーシャル諸島の景観（Bikini Atoll Nuclear Test Site-115017）",
+    "observationEn": "Bikini Atoll Nuclear Test Site-115017",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1339/",
+    "photoReview": {
+      "location": "Bikini Atoll Nuclear Test Site-115017",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02-20261210-mu-004",
+    "country": "mu",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Morne_Brabant_Mauritius_with_Car_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mu-2.jpg",
+      "sha256": "ab64f4f51a4047eec012c820539a3c75c6628387be692f3fa55827c088f67acf"
+    },
+    "prompt": "ル・モーンの歴史を、奴隷制から逃れた人々の視点で理解するには、どの方法が適切か？",
+    "choices": [
+      "植民地行政の文書だけを読む",
+      "現代の観光案内だけを分析する",
+      "山の地形だけで生活を推定する",
+      "口承・考古資料・歴史記録を照合する"
+    ],
+    "correctIndex": 3,
+    "explanation": "異なる種類の史料を照合すれば、単一の史料では捉えにくい経験も検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which method best helps us understand Le Morne from the perspective of people escaping slavery?",
+        "choices": [
+          "Read only colonial administration records",
+          "Analyze only modern tourist guides",
+          "Infer daily life solely from the terrain",
+          "Compare oral histories, archaeology and historical records"
+        ],
+        "explanation": "Cross-checking sources helps illuminate experiences that one source may miss."
+      }
+    },
+    "observationJa": "モーリシャスの景観（Le Morne Brabant Mauritius with Car Park）",
+    "observationEn": "Le Morne Brabant Mauritius with Car Park",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1259/",
+    "photoReview": {
+      "location": "Le Morne Brabant Mauritius with Car Park",
+      "author": "AmyAbroad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02-20261210-mt-005",
+    "country": "mt",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valletta_Malta.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mt-1.jpg",
+      "sha256": "54a545cc06d4271979c8bdc3281a0edc76aa19166bd081a6d82b17434dd92981"
+    },
+    "prompt": "ヴァレッタの歴史的な建物を公共施設として活用するとき、文化財の保存と利用を両立する方法は？",
+    "choices": [
+      "重要な構造を保ち必要な設備を加える",
+      "外観だけを残して内部をすべて撤去する",
+      "建築の価値を調べず用途を変更する",
+      "新しい建物に同じ名称を付ける"
+    ],
+    "correctIndex": 0,
+    "explanation": "歴史的価値を保ちながら、安全性や利用しやすさに配慮することができます。",
+    "translations": {
+      "en": {
+        "prompt": "How can a historic building in Valletta be adapted for public use while preserving its heritage?",
+        "choices": [
+          "Retain significant features and add necessary facilities",
+          "Keep only the exterior and remove the whole interior",
+          "Change its use without assessing heritage value",
+          "Give a new building the same name"
+        ],
+        "explanation": "Careful adaptation can preserve heritage while improving safety and accessibility."
+      }
+    },
+    "observationJa": "バレッタ市街",
+    "observationEn": "City of Valletta",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/131/",
+    "photoReview": {
+      "location": "City of Valletta",
+      "author": "Alexyves13",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02-20261210-vu-006",
+    "country": "vu",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lelepa_cliffs,_Vanuatu,_2006_-_Flickr_-_PhillipC.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vu-1.jpg",
+      "sha256": "79f1cdb246ddd1e753de80d9fa0771588b830fed34c51757df7d7c7a3ee46eeb"
+    },
+    "prompt": "ロイ・マタ首長にまつわる場所を紹介する際、地域社会の文化的権利を尊重するために最初に行うことは？",
+    "choices": [
+      "公開後に地域の意見を募集する",
+      "伝承の管理者に公開範囲を相談する",
+      "観光客に最も人気のある物語を選ぶ",
+      "研究者だけで公開する内容を決める"
+    ],
+    "correctIndex": 1,
+    "explanation": "伝承には公開の制約がある場合があり、事前に地域の人々と協議することが重要です。",
+    "translations": {
+      "en": {
+        "prompt": "What should be done first to respect community cultural rights when presenting places associated with Chief Roi Mata?",
+        "choices": [
+          "Seek community feedback only after publication",
+          "Consult tradition holders about what may be shared",
+          "Choose the story most popular with tourists",
+          "Let researchers alone decide what to disclose"
+        ],
+        "explanation": "Some traditional knowledge may have restrictions on public sharing, so prior consultation matters."
+      }
+    },
+    "observationJa": "ロイ・マタ首長の領地",
+    "observationEn": "Chief Roi Mata's Domain",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1280/",
+    "photoReview": {
+      "location": "Chief Roi Mata's Domain",
+      "author": "Phillip Capper from Wellington, New Zealand",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02-20261210-ly-007",
+    "country": "ly",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leptis_Magna,_Libya.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ly-1.jpg",
+      "sha256": "9b8b308e580b5de94ecfcbfb1ea1af08f2c715fdfb7e5aaccf42b34a1929f324"
+    },
+    "prompt": "レプティス・マグナの遺跡で、古代の人々が公共空間をどう利用したかを調べるには、どの資料が役立つか？",
+    "choices": [
+      "都市全体の面積だけ",
+      "遺跡発掘の予算だけ",
+      "広場・道路・公共建築の配置",
+      "皇帝の在位年の一覧だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "建築や街路の配置は、人々の集まりや移動の手がかりになります。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence helps investigate how people used public space in ancient Leptis Magna?",
+        "choices": [
+          "Only the total area of the city",
+          "Only the excavation budget",
+          "The layout of squares, streets and public buildings",
+          "Only a list of emperors' reigns"
+        ],
+        "explanation": "Building and street layouts provide clues to gathering places and movement."
+      }
+    },
+    "observationJa": "レプティス・マグナ",
+    "observationEn": "Leptis Magna",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/183/",
+    "photoReview": {
+      "location": "Leptis Magna",
+      "author": "AbdAlrhman Abdulrasol",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02-20261210-sr-008",
+    "country": "sr",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Inner_City_of_Paramaribo-113555.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sr-2.jpg",
+      "sha256": "cd78993aebc8838ace598fa29a3cc23a112ca75d80483a61a0ea4320d030fdce"
+    },
+    "prompt": "パラマリボ旧市街の建築に異なる文化の影響が見られるかを調べる方法は？",
+    "choices": [
+      "現在の建物価格だけで様式を分類する",
+      "建物の高さだけで文化の起源を決める",
+      "現代の行政区画だけで分類する",
+      "建築様式と材料を歴史資料と比較する"
+    ],
+    "correctIndex": 3,
+    "explanation": "様式・材料・歴史的背景を比較することで、文化交流の痕跡を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers investigate cultural influences on buildings in historic Paramaribo?",
+        "choices": [
+          "Classify styles solely by present building prices",
+          "Infer cultural origins solely from building heights",
+          "Classify only by modern administrative districts",
+          "Compare styles and materials with historical records"
+        ],
+        "explanation": "Comparing styles, materials and historical context helps identify cultural exchange."
+      }
+    },
+    "observationJa": "スリナムの景観（Historic Inner City of Paramaribo-113555）",
+    "observationEn": "Historic Inner City of Paramaribo-113555",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/940/",
+    "photoReview": {
+      "location": "Historic Inner City of Paramaribo-113555",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02-20261210-mg-009",
+    "country": "mg",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mg-1.jpg",
+      "sha256": "9428d47a73faed9d0cfcd04cdd59cc61dc8dd08953995c7d4c446d50520786a3"
+    },
+    "prompt": "ツィンギの保護区で人の立入りによる植生への影響を調べるには、どの調査が適切か？",
+    "choices": [
+      "環境条件が似た遊歩道周辺と立入制限区域を比較する",
+      "異なる標高の区域を一度だけ比較する",
+      "観光客数だけを毎年記録する",
+      "植物の種類を調べず道の幅だけ測る"
+    ],
+    "correctIndex": 0,
+    "explanation": "条件の似た区域を比較すると、人の立入りの影響を検討しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers investigate the effects of visitor access on vegetation in the Tsingy reserve?",
+        "choices": [
+          "Compare similar areas near trails and in restricted zones",
+          "Compare areas at different elevations just once",
+          "Record only annual visitor numbers",
+          "Measure only path widths without studying plants"
+        ],
+        "explanation": "Comparing similar areas with different access helps assess visitor effects."
+      }
+    },
+    "observationJa": "ツィンギ・デ・ベマラ厳正自然保護区",
+    "observationEn": "Tsingy de Bemaraha Strict Nature Reserve",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/494/",
+    "photoReview": {
+      "location": "Tsingy de Bemaraha Strict Nature Reserve",
+      "author": "My father (who approves of its use)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02-20261210-sc-010",
+    "country": "sc",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_Mai_Nature_Reserve,_Praslin_(38960447954).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sc-2.jpg",
+      "sha256": "d1ab73ed6602ec8e34c92475059c40d7f869e720a4c7977f66d1bb88a9ac5eb9"
+    },
+    "prompt": "ヴァレ・ド・メで外来植物の影響を調べるため、許可を得て比較実験をする場合、どの方法が適切か？",
+    "choices": [
+      "除去と同時に土壌や水分条件も変更する",
+      "外来植物を除去した区画と除去しない類似区画を比べる",
+      "外来植物のある区画だけを一度観察する",
+      "外来植物の量が違う別の島を一度比較する"
+    ],
+    "correctIndex": 1,
+    "explanation": "他の条件をなるべくそろえると、外来植物の影響を検討しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "With permission, which experimental comparison best investigates invasive plants in Vallée de Mai?",
+        "choices": [
+          "Change soil and water conditions during removal",
+          "Compare similar plots with and without invasive-plant removal",
+          "Observe only one invaded plot once",
+          "Compare different islands once"
+        ],
+        "explanation": "Keeping other conditions comparable helps isolate invasive-plant effects."
+      }
+    },
+    "observationJa": "セーシェルの景観（Vallée de Mai Nature Reserve, Praslin (38960447954)）",
+    "observationEn": "Vallée de Mai Nature Reserve, Praslin (38960447954)",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/261/",
+    "photoReview": {
+      "location": "Vallée de Mai Nature Reserve, Praslin (38960447954)",
+      "author": "dronepicr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02-20261210-tv-011",
+    "country": "tv",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Funafuti_Atoll_from_the_Airplane.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tv-2.jpg",
+      "sha256": "20a5173af8b75d6d25ff81ef5eed77f1d3789f5ff307ac5bbceaa2f2918a7285"
+    },
+    "prompt": "フナフティのような低い環礁で井戸水への海水の侵入を継続的に調べるには、何を測定するとよいか？",
+    "choices": [
+      "水の温度と透明度だけ",
+      "海岸からの距離と標高だけ",
+      "井戸水の電気伝導度と降水量",
+      "井戸の深さと直径だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "塩分が増えると一般に電気伝導度は上がります。降水量も記録すると淡水の変化を考察できます。",
+    "translations": {
+      "en": {
+        "prompt": "What should be monitored to investigate seawater intrusion into wells on a low atoll such as Funafuti?",
+        "choices": [
+          "Only water temperature and clarity",
+          "Only coastal distance and elevation",
+          "Well-water conductivity and rainfall",
+          "Only well depth and diameter"
+        ],
+        "explanation": "Conductivity generally rises with dissolved salts; rainfall helps interpret freshwater changes."
+      }
+    },
+    "observationJa": "ツバルの景観（Tuvalu Funafuti Atoll from the Airplane）",
+    "observationEn": "Tuvalu Funafuti Atoll from the Airplane",
+    "contentSourceUrl": "https://www.ipcc.ch/report/ar6/wg2/",
+    "photoReview": {
+      "location": "Tuvalu Funafuti Atoll from the Airplane",
+      "author": "Rosodo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02-20261210-ba-012",
+    "country": "ba",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mostar_BW_2024-10-01_11-42-02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ba-2.jpg",
+      "sha256": "0bba015816e7716f64c4ccdc1443ee521a3c694841d857a9067a85bb1d296086"
+    },
+    "prompt": "モスタルの旧橋を将来の世代に伝えるため、修復工事の前後に残すと役立つ資料は？",
+    "choices": [
+      "工事の総費用だけ",
+      "修復後の観光客数だけ",
+      "完成後の遠景写真だけ",
+      "寸法・材料・工事過程の記録"
+    ],
+    "correctIndex": 3,
+    "explanation": "構造や材料、施工の記録は将来の点検や修復に役立ちます。",
+    "translations": {
+      "en": {
+        "prompt": "What should be documented before and after restoration to help preserve Mostar's Old Bridge?",
+        "choices": [
+          "Only total construction costs",
+          "Only visitor numbers after restoration",
+          "Only distant photographs of the completed bridge",
+          "Dimensions, materials and restoration procedures"
+        ],
+        "explanation": "Structural, material and work records provide evidence for future repairs."
+      }
+    },
+    "observationJa": "ボスニア・ヘルツェゴビナの景観（Mostar BW 2024-10-01 11-42-02）",
+    "observationEn": "Mostar BW 2024-10-01 11-42-02",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/946/",
+    "photoReview": {
+      "location": "Mostar BW 2024-10-01 11-42-02",
+      "author": "Berthold Werner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02-20261210-vc-013",
+    "country": "vc",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tobago_Cays.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vc-1.jpg",
+      "sha256": "7362ae33e7bc1c294811899e05a63a03ae77cdd8ca9e805da70e38f347eebe7b"
+    },
+    "prompt": "トバゴ・ケイズで海洋観光を楽しむ際、いかりによるサンゴ礁への損傷を減らす方法は？",
+    "choices": [
+      "指定された係留設備を使う",
+      "軽いいかりをサンゴの上に落とす",
+      "短時間だけサンゴにいかりを掛ける",
+      "浅いサンゴ礁に船を乗り上げる"
+    ],
+    "correctIndex": 0,
+    "explanation": "指定の係留設備を使うと、いかりが直接サンゴに触れる危険を減らせます。",
+    "translations": {
+      "en": {
+        "prompt": "Which action reduces anchor damage to coral reefs during marine tourism in Tobago Cays?",
+        "choices": [
+          "Use designated mooring facilities",
+          "Drop a light anchor onto coral",
+          "Anchor briefly to coral",
+          "Run the boat onto shallow reefs"
+        ],
+        "explanation": "Designated moorings reduce the risk of anchors contacting coral."
+      }
+    },
+    "observationJa": "トバゴ・ケイズ海洋公園",
+    "observationEn": "Tobago Cays Marine Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tobago_Cays.jpg",
+    "photoReview": {
+      "location": "Tobago Cays Marine Park",
+      "author": "Kevin Gabbert - User: (WT-shared) Kevin James at  wts wikivoyage",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02-20261210-tt-014",
+    "country": "tt",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trinidad,_Pitch_Lake.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tt-1.jpg",
+      "sha256": "751d9213c38de75b5da96f1dd0af56720e5c2de1758686df79725136fca4b75b"
+    },
+    "prompt": "ピッチ湖の天然アスファルトを道路舗装に利用する際、主な役割は？",
+    "choices": [
+      "地盤を深く掘る掘削材",
+      "骨材を結びつける結合材",
+      "路面の排水を行う金属管",
+      "道路の位置を示す標識"
+    ],
+    "correctIndex": 1,
+    "explanation": "アスファルトは舗装に使う砂や砕石などの骨材を結びつける役割を果たします。",
+    "translations": {
+      "en": {
+        "prompt": "What is the main role of natural asphalt from Pitch Lake in road surfacing?",
+        "choices": [
+          "A material for deep excavation",
+          "A binder for mineral aggregates",
+          "A metal pipe for road drainage",
+          "A sign marking the road location"
+        ],
+        "explanation": "Asphalt binds mineral aggregates such as sand and crushed stone in paving."
+      }
+    },
+    "observationJa": "ピッチ湖",
+    "observationEn": "Pitch Lake",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Trinidad,_Pitch_Lake.jpg",
+    "photoReview": {
+      "location": "Pitch Lake",
+      "author": "Wikimedia Commons",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02-20261210-tl-015",
+    "country": "tl",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tl-1.jpg",
+      "sha256": "8e7cde3423d3f4a6c0d563ff666756f807e9db4258f95d2a178873090c302f3f"
+    },
+    "prompt": "ディリのクリスト・レイ像を見学する場面を想像しよう。ポルトガル語で「入口」を表す案内表示はどれ？",
+    "choices": [
+      "escada",
+      "miradouro",
+      "entrada",
+      "saída"
+    ],
+    "correctIndex": 2,
+    "explanation": "entrada は入口、saída は出口、escada は階段、miradouro は展望所を意味します。",
+    "translations": {
+      "en": {
+        "prompt": "Imagine visiting Cristo Rei in Dili. Which Portuguese sign means 'entrance'?",
+        "choices": [
+          "escada",
+          "miradouro",
+          "entrada",
+          "saída"
+        ],
+        "explanation": "Entrada means entrance, saída means exit, escada means stairs, and miradouro means viewpoint."
+      }
+    },
+    "observationJa": "クリスト・レイ",
+    "observationEn": "Cristo Rei of Dili",
+    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/portuguese-english/entrada",
+    "photoReview": {
+      "location": "Cristo Rei of Dili",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02-20261210-km-016",
+    "country": "km",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Karthala_(11000398163).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/km-1.jpg",
+      "sha256": "811858aff36fcee65ab86e3327da07391b2adcf57c89d9168552b6912fe1ef7e"
+    },
+    "prompt": "カルタラ火山の活動変化を監視するとき、地下のマグマの動きを検討するために役立つ組合せは？",
+    "choices": [
+      "風速・降水量・日照時間",
+      "河川流量・海水温・潮位",
+      "地表の植生・土壌の種類・標高",
+      "地震活動・地面の変形・火山ガス"
+    ],
+    "correctIndex": 3,
+    "explanation": "地下の動きは地震、地面の変形、火山ガスの変化に現れることがあり、複数の観測を組み合わせます。",
+    "translations": {
+      "en": {
+        "prompt": "Which combination helps scientists monitor underground magma movement at Karthala volcano?",
+        "choices": [
+          "Wind speed, rainfall and sunshine",
+          "River discharge, sea temperature and tides",
+          "Vegetation, soil types and elevation",
+          "Seismic activity, ground deformation and volcanic gases"
+        ],
+        "explanation": "Seismicity, deformation and gases can reflect underground processes; scientists combine observations."
+      }
+    },
+    "observationJa": "カルタラ山",
+    "observationEn": "Mount Karthala",
+    "contentSourceUrl": "https://volcano.si.edu/",
+    "photoReview": {
+      "location": "Mount Karthala",
+      "author": "David Stanley from Nanaimo, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
   }
 ]
