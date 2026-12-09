@@ -7,10 +7,13 @@ import {rubySegments} from '../../utils/schoolQuestionBank.js';
 import {playUiSound} from '../../utils/uiSound.js';
 import './battleRush.css';
 const clock=()=>Date.now();
+const configuredEndpoint=(import.meta.env.VITE_BATTLE_RUSH_API_URL||'').replace(/\/$/,'');
+const endpoint=/^https:\/\/[a-z0-9.-]+(?::\d+)?$/i.test(configuredEndpoint)?configuredEndpoint:'';
+
 const token=()=>Array.from(crypto.getRandomValues(new Uint8Array(32)),x=>x.toString(16).padStart(2,'0')).join('');
 const messages={invalid_questions:'出題データを確認してください。',room_unavailable:'ルームが見つからないか終了しました。',action_rejected:'最新の状態を確認してください。',busy:'通信が混雑しています。再試行してください。',forbidden:'このルームには参加できません。'};
 async function request(body,signal){
- const response=await fetch('/api/battle-rush',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),cache:'no-store',signal});
+ const response=await fetch(endpoint?endpoint+'/room':'/api/battle-rush',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),cache:'no-store',signal});
  const data=await response.json();if(!response.ok){const e=Error(messages[data.error]||'通信できません。接続を確認してください。');e.status=response.status;e.view=data.view;throw e;}return data;
 }
 function deckFor(pool){
@@ -50,13 +53,32 @@ export default function BattleRush({pool,bankLoading,grade,setGrade,language,set
  const view=local?battleView(local,'local-host',now):remote;
  const accept=v=>{if(!v)return;setRemote(old=>!old||v.revision>=old.revision?v:old);setOffset(v.serverTime-clock());setNetwork(true);};
  useEffect(()=>{
-  if(!session)return;let stopped=false,timer,abort;
-  const poll=async()=>{if(stopped)return;if(busyRef.current){timer=setTimeout(poll,900);return;}abort=new AbortController();const timeout=setTimeout(()=>abort.abort(),9000);
+  if(!session)return;let stopped=false,timer,abort,socket,reconnect,connected=false,polling=false,queued=false,lastPoll=0;
+  const schedule=ms=>{clearTimeout(timer);if(!stopped)timer=setTimeout(poll,ms);};
+  const wake=()=>{if(stopped)return;if(polling){queued=true;return;}schedule(Math.max(0,800-(clock()-lastPoll)));};
+  const poll=async()=>{
+   if(stopped||polling)return;if(busyRef.current){schedule(600);return;}
+   polling=true;lastPoll=clock();abort=new AbortController();const timeout=setTimeout(()=>abort.abort(),9000);
+   let ended=false;
    try{const data=await request({type:'view',...session},abort.signal);if(!stopped)accept(data.view);}
-   catch(e){if(!stopped){setNetwork(false);if(e.status===404||e.status===403){setError(e.message);return;}}}
-   finally{clearTimeout(timeout);}
-   if(!stopped)timer=setTimeout(poll,document.hidden?6000:2500);
-  };timer=setTimeout(poll,2500);return()=>{stopped=true;clearTimeout(timer);abort?.abort();};
+   catch(e){if(!stopped){setNetwork(false);if(e.status===404||e.status===403){setError(e.message);ended=true;}}}
+   finally{clearTimeout(timeout);polling=false;}
+   if(stopped||ended)return;
+   const immediate=queued;queued=false;schedule(immediate?800:document.hidden?15000:connected?10000:2500);
+  };
+  const connect=()=>{
+   if(stopped||!endpoint||typeof WebSocket==='undefined')return;
+   try{
+    const current=new WebSocket(endpoint.replace(/^https:/,'wss:')+'/rooms/'+session.code+'/signal',['timepalette-v1','auth.'+session.token]);socket=current;
+    current.onopen=()=>{if(stopped||socket!==current)return;connected=true;wake();};
+    current.onmessage=e=>{if(!stopped&&socket===current&&e.data==='changed')wake();};
+    current.onerror=()=>{try{current.close();}catch{}};
+    current.onclose=()=>{if(stopped||socket!==current)return;connected=false;wake();reconnect=setTimeout(connect,3000+Math.random()*2000);};
+   }catch{reconnect=setTimeout(connect,5000);}
+  };
+  schedule(1000);connect();
+  return()=>{stopped=true;clearTimeout(timer);clearTimeout(reconnect);abort?.abort();try{socket?.close();}catch{}};
+
  },[session]);
  const run=async(body,done)=>{
   if(busyRef.current)return;busyRef.current=true;setBusy(true);setError('');
