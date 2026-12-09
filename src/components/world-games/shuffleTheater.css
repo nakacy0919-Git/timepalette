@@ -98,3 +98,19 @@
 @keyframes wstPreOrbit{to{transform:rotate(360deg)}}@keyframes wstPreStar{50%{opacity:.25}}@keyframes wstPreSweep{from{transform:translateX(-110%)}to{transform:translateX(305%)}}@keyframes wstPreArrival{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
 @media(max-height:500px) and (orientation:landscape){.wst-preshow{min-height:300px;gap:5px;padding:10px}.wst-preshow-planet{width:90px}.wst-preshow-country img{height:30px}}
 @media(prefers-reduced-motion:reduce){.wst-preshow *,.wst-preshow::before,.wst-preshow::after,.wst-tv .wst-stage-ready>*{animation:none!important;transition:none!important}}
+
+/* Original broadcast celebration: finite bursts, no flashing or layout shifts. */
+.wst-reveal-shell{position:relative;isolation:isolate;overflow:hidden}
+.wst-celebration{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
+.wst-celebration-halo{position:absolute;left:50%;top:22%;width:min(85vw,720px);aspect-ratio:1;border-radius:50%;background:repeating-conic-gradient(from 4deg,#ffe9a019 0deg 5deg,transparent 5deg 20deg);mask-image:radial-gradient(circle,transparent 10%,#000 25%,transparent 68%);animation:wstVictoryHalo 1.4s ease-out both}
+.wst-celebration i{position:absolute;left:50%;top:24%;width:9px;height:17px;border-radius:2px;background:hsl(var(--hue) 90% 73%);box-shadow:0 0 8px hsl(var(--hue) 100% 75% / .5);animation:wstVictoryParticle 1.15s var(--delay) cubic-bezier(.13,.7,.3,1) both}
+.wst-celebration i:nth-child(3n){width:10px;height:10px;border-radius:50%}
+.is-correct .wst-reveal-medal{background:radial-gradient(circle at 40% 20%,#e0ffb8,#248864 65%,#073d37);border:3px solid #d9ffb1;box-shadow:0 0 18px #6bffbd,0 0 40px #39e8a577,inset 0 0 12px #ffffff70;animation:wstVictoryMedal .65s cubic-bezier(.15,.85,.2,1.2) both}
+.wst-reveal-medal svg{width:86%;height:86%;fill:none;stroke:#f0ffdf;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 2px 5px #004c39)}.wst-reveal-medal svg circle{stroke-width:2;opacity:.45}.wst-reveal-medal svg path{stroke-dasharray:80;stroke-dashoffset:80;animation:wstVictoryCheck .42s .19s ease-out forwards}
+.is-correct .wst-reveal-heading h2{color:#eaffc0;text-shadow:0 0 12px #6bffbd80,0 0 30px #6bffbd44}
+.is-incorrect .wst-reveal-medal{background:radial-gradient(circle,#745322,#142d44 78%);border-color:#ffdf87;animation:wstMedalIn .5s ease-out both}
+.wst-celebration-streak{display:block;color:#ffe08b;font-size:clamp(12px,1.3vw,18px);margin-top:4px;letter-spacing:.03em}
+@keyframes wstVictoryParticle{0%{opacity:0;transform:rotate(var(--angle)) translateY(0) rotate(0)}12%{opacity:1}75%{opacity:.85}100%{opacity:0;transform:rotate(var(--angle)) translateY(var(--distance)) rotate(var(--spin))}}
+@keyframes wstVictoryHalo{from{opacity:0;transform:translate(-50%,-50%) scale(.4) rotate(-15deg)}35%{opacity:1}to{opacity:0;transform:translate(-50%,-50%) scale(1.4) rotate(20deg)}}
+@keyframes wstVictoryMedal{from{opacity:0;transform:scale(.35) rotate(-18deg)}to{opacity:1;transform:none}}@keyframes wstVictoryCheck{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.wst-celebration{display:none}.wst-reveal-medal svg path{stroke-dashoffset:0;animation:none!important}}

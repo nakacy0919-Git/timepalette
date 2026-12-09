@@ -248,6 +248,16 @@ function scheduleSound(
       break;
 
 
+    case 'shuffleCorrect':
+      // Original, gentle major-add9 bell flourish with a warm resolution.
+      [523.25,659.25,783.99,1046.5].forEach((frequency,i)=>{createTone(context,{frequency,start:i*.085,duration:.5,gain:.027,attack:.016});createTone(context,{frequency:frequency*2,start:i*.085,duration:.21,gain:.006,attack:.01});});
+      [392,523.25,659.25,783.99,1174.66].forEach(frequency=>createTone(context,{frequency,start:.34,duration:.65,gain:.012,attack:.055}));
+      break;
+    case 'shuffleTryAgain':
+      // Soft descending bells resolve to a consonant open fifth, not a buzzer.
+      [440,392,329.63].forEach((frequency,i)=>createTone(context,{frequency,start:i*.12,duration:.32,gain:.024,attack:.035}));
+      createTone(context,{frequency:261.63,start:.32,duration:.46,gain:.012,attack:.045});
+      break;
     case 'wrong':
       createTone(context,{frequency:349.23,endFrequency:329.63,duration:0.2,gain:0.018,type:'sine'});
       createTone(context,{frequency:293.66,endFrequency:293.66,start:0.14,duration:0.24,gain:0.014,type:'sine'});

@@ -1,1925 +1,2669 @@
 [
- {
-  "id": "tp-original-image-v1-am-1",
-  "country": "am",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-am-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lavash_arm%C3%A9nien.jpg",
-  "prompt": "しゃしんの ような うすい パンは どれ？",
-  "choices": [
-   "ラヴァシュ",
-   "ベーグル",
-   "クロワッサン",
-   "バゲット"
-  ],
-  "correctIndex": 0,
-  "explanation": "ラヴァシュは アルメニアの うすく たいらな パンです。",
-  "translations": {
-   "en": {
-    "prompt": "Which flatbread is shown in the photo?",
+  {
+    "id": "tp-original-image-v1-am-1",
+    "country": "am",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-am-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lavash_arm%C3%A9nien.jpg",
+    "prompt": "しゃしんの ような うすい パンは どれ？",
     "choices": [
-     "Lavash",
-     "Bagel",
-     "Croissant",
-     "Baguette"
+      "ラヴァシュ",
+      "ベーグル",
+      "クロワッサン",
+      "バゲット"
     ],
-    "explanation": "Lavash is a thin, flat bread associated with Armenia."
-   }
+    "correctIndex": 0,
+    "explanation": "ラヴァシュは アルメニアの うすく たいらな パンです。",
+    "translations": {
+      "en": {
+        "prompt": "Which flatbread is shown in the photo?",
+        "choices": [
+          "Lavash",
+          "Bagel",
+          "Croissant",
+          "Baguette"
+        ],
+        "explanation": "Lavash is a thin, flat bread associated with Armenia."
+      }
+    },
+    "observationJa": "うすく たいらに のばした パンが あります。",
+    "observationEn": "Thin, flat sheets of bread are shown."
   },
-  "observationJa": "うすく たいらに のばした パンが あります。",
-  "observationEn": "Thin, flat sheets of bread are shown."
- },
- {
-  "id": "tp-original-image-v1-ch-2",
-  "country": "ch",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-ch-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swiss_cheese_fondue.JPG",
-  "prompt": "しゃしんの なべを かこんで たべる りょうりは どれ？",
-  "choices": [
-   "ポテトサラダ",
-   "チーズフォンデュ",
-   "チョコレートケーキ",
-   "ミートパイ"
-  ],
-  "correctIndex": 1,
-  "explanation": "チーズフォンデュは あたたかい チーズに パンなどを つけて たべます。",
-  "translations": {
-   "en": {
-    "prompt": "Which dish is served in the pot shown?",
+  {
+    "id": "tp-original-image-v1-ch-2",
+    "country": "ch",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ch-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swiss_cheese_fondue.JPG",
+    "prompt": "しゃしんの なべを かこんで たべる りょうりは どれ？",
     "choices": [
-     "Potato salad",
-     "Cheese fondue",
-     "Chocolate cake",
-     "Meat pie"
+      "ポテトサラダ",
+      "チーズフォンデュ",
+      "チョコレートケーキ",
+      "ミートパイ"
     ],
-    "explanation": "Cheese fondue is eaten by dipping bread or other foods into warm melted cheese."
-   }
+    "correctIndex": 1,
+    "explanation": "チーズフォンデュは あたたかい チーズに パンなどを つけて たべます。",
+    "translations": {
+      "en": {
+        "prompt": "Which dish is served in the pot shown?",
+        "choices": [
+          "Potato salad",
+          "Cheese fondue",
+          "Chocolate cake",
+          "Meat pie"
+        ],
+        "explanation": "Cheese fondue is eaten by dipping bread or other foods into warm melted cheese."
+      }
+    },
+    "observationJa": "なべに とろりとした たべものが あり、パンが そえられています。",
+    "observationEn": "A pot of a melted food is shown with bread."
   },
-  "observationJa": "なべに とろりとした たべものが あり、パンが そえられています。",
-  "observationEn": "A pot of a melted food is shown with bread."
- },
- {
-  "id": "tp-original-image-v1-fr-3",
-  "country": "fr",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-fr-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macarons.jpg",
-  "prompt": "しゃしんの おかしの なまえは？",
-  "choices": [
-   "フィナンシェ",
-   "カヌレ",
-   "マカロン",
-   "クレープ"
-  ],
-  "correctIndex": 2,
-  "explanation": "マカロンは まるい きじで クリームなどを はさんだ おかしです。",
-  "translations": {
-   "en": {
-    "prompt": "What are the sweets in the photo called?",
+  {
+    "id": "tp-original-image-v1-fr-3",
+    "country": "fr",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-fr-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macarons.jpg",
+    "prompt": "しゃしんの おかしの なまえは？",
     "choices": [
-     "Financiers",
-     "Canelés",
-     "Macarons",
-     "Crêpes"
+      "フィナンシェ",
+      "カヌレ",
+      "マカロン",
+      "クレープ"
     ],
-    "explanation": "Macarons have two round shells with a filling between them."
-   }
+    "correctIndex": 2,
+    "explanation": "マカロンは まるい きじで クリームなどを はさんだ おかしです。",
+    "translations": {
+      "en": {
+        "prompt": "What are the sweets in the photo called?",
+        "choices": [
+          "Financiers",
+          "Canelés",
+          "Macarons",
+          "Crêpes"
+        ],
+        "explanation": "Macarons have two round shells with a filling between them."
+      }
+    },
+    "observationJa": "まるい きじを ふたつ あわせた いろの ある おかしです。",
+    "observationEn": "Small, round, colored sweets have two shells joined by a filling."
   },
-  "observationJa": "まるい きじを ふたつ あわせた いろの ある おかしです。",
-  "observationEn": "Small, round, colored sweets have two shells joined by a filling."
- },
- {
-  "id": "tp-original-image-v1-de-4",
-  "country": "de",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-de-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pretzel_01-14.jpg",
-  "prompt": "しゃしんの パンの なまえは？",
-  "choices": [
-   "フォカッチャ",
-   "ピタ",
-   "バゲット",
-   "プレッツェル"
-  ],
-  "correctIndex": 3,
-  "explanation": "プレッツェルは ひも のような きじを むすんで やく パンです。",
-  "translations": {
-   "en": {
-    "prompt": "What is the bread shown called?",
+  {
+    "id": "tp-original-image-v1-de-4",
+    "country": "de",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-de-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pretzel_01-14.jpg",
+    "prompt": "しゃしんの パンの なまえは？",
     "choices": [
-     "Focaccia",
-     "Pita",
-     "Baguette",
-     "Pretzel"
+      "フォカッチャ",
+      "ピタ",
+      "バゲット",
+      "プレッツェル"
     ],
-    "explanation": "A pretzel is made by twisting dough into a knot-like shape before baking."
-   }
+    "correctIndex": 3,
+    "explanation": "プレッツェルは ひも のような きじを むすんで やく パンです。",
+    "translations": {
+      "en": {
+        "prompt": "What is the bread shown called?",
+        "choices": [
+          "Focaccia",
+          "Pita",
+          "Baguette",
+          "Pretzel"
+        ],
+        "explanation": "A pretzel is made by twisting dough into a knot-like shape before baking."
+      }
+    },
+    "observationJa": "パンが わを つくる ように まがっています。",
+    "observationEn": "The bread is twisted into a looped, knot-like shape."
   },
-  "observationJa": "パンが わを つくる ように まがっています。",
-  "observationEn": "The bread is twisted into a looped, knot-like shape."
- },
- {
-  "id": "tp-original-image-v1-ma-5",
-  "country": "ma",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-ma-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tagine.jpg",
-  "prompt": "しゃしんの どうぐは なんに つかう？",
-  "choices": [
-   "りょうりを にこむ",
-   "おちゃを のむ",
-   "こむぎを ひく",
-   "パンを きる"
-  ],
-  "correctIndex": 0,
-  "explanation": "タジンは ふたを して たべものを むしにする りょうりにも つかわれます。",
-  "translations": {
-   "en": {
-    "prompt": "What is the pictured utensil used for?",
+  {
+    "id": "tp-original-image-v1-ma-5",
+    "country": "ma",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ma-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tagine.jpg",
+    "prompt": "しゃしんの どうぐは なんに つかう？",
     "choices": [
-     "Slow-cooking food",
-     "Drinking tea",
-     "Grinding wheat",
-     "Slicing bread"
+      "りょうりを にこむ",
+      "おちゃを のむ",
+      "こむぎを ひく",
+      "パンを きる"
     ],
-    "explanation": "A tagine is a covered vessel used for slow-cooking food."
-   }
+    "correctIndex": 0,
+    "explanation": "タジンは ふたを して たべものを むしにする りょうりにも つかわれます。",
+    "translations": {
+      "en": {
+        "prompt": "What is the pictured utensil used for?",
+        "choices": [
+          "Slow-cooking food",
+          "Drinking tea",
+          "Grinding wheat",
+          "Slicing bread"
+        ],
+        "explanation": "A tagine is a covered vessel used for slow-cooking food."
+      }
+    },
+    "observationJa": "ひらたい そこに とがった ふたが ついています。",
+    "observationEn": "A shallow base is covered by a tall conical lid."
   },
-  "observationJa": "ひらたい そこに とがった ふたが ついています。",
-  "observationEn": "A shallow base is covered by a tall conical lid."
- },
- {
-  "id": "tp-original-image-v1-pt-6",
-  "country": "pt",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-pt-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pastel_De_Nata.jpg",
-  "prompt": "しゃしんの こがたの タルトは どれ？",
-  "choices": [
-   "ブラウニー",
-   "パステル・デ・ナタ",
-   "マカロン",
-   "チュロス"
-  ],
-  "correctIndex": 1,
-  "explanation": "パステル・デ・ナタは ポルトガルの カスタードタルトです。",
-  "translations": {
-   "en": {
-    "prompt": "Which small tart is shown?",
+  {
+    "id": "tp-original-image-v1-pt-6",
+    "country": "pt",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-pt-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pastel_De_Nata.jpg",
+    "prompt": "しゃしんの こがたの タルトは どれ？",
     "choices": [
-     "Brownie",
-     "Pastel de nata",
-     "Macaron",
-     "Churro"
+      "ブラウニー",
+      "パステル・デ・ナタ",
+      "マカロン",
+      "チュロス"
     ],
-    "explanation": "Pastel de nata is a Portuguese custard tart."
-   }
+    "correctIndex": 1,
+    "explanation": "パステル・デ・ナタは ポルトガルの カスタードタルトです。",
+    "translations": {
+      "en": {
+        "prompt": "Which small tart is shown?",
+        "choices": [
+          "Brownie",
+          "Pastel de nata",
+          "Macaron",
+          "Churro"
+        ],
+        "explanation": "Pastel de nata is a Portuguese custard tart."
+      }
+    },
+    "observationJa": "まるい パイの きじに やきいろの ついた なかみが はいっています。",
+    "observationEn": "Small round pastry shells contain a baked, browned filling."
   },
-  "observationJa": "まるい パイの きじに やきいろの ついた なかみが はいっています。",
-  "observationEn": "Small round pastry shells contain a baked, browned filling."
- },
- {
-  "id": "tp-original-image-v1-ar-7",
-  "country": "ar",
-  "gradeBand": "middle",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-ar-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asado_(argentine_meat)_2019.jpg",
-  "prompt": "写真の調理法では、肉の下にある熱源から主にどのように熱が伝わる？",
-  "choices": [
-   "氷からの熱伝導",
-   "冷たい空気だけ",
-   "放射と熱い空気",
-   "水の対流だけ"
-  ],
-  "correctIndex": 2,
-  "explanation": "アサードでは炭火などからの放射熱と熱い空気で肉を加熱する。",
-  "translations": {
-   "en": {
-    "prompt": "In the cooking method shown, how is heat transferred mainly from the heat source beneath the meat?",
+  {
+    "id": "tp-original-image-v1-ar-7",
+    "country": "ar",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ar-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asado_(argentine_meat)_2019.jpg",
+    "prompt": "写真の調理法では、肉の下にある熱源から主にどのように熱が伝わる？",
     "choices": [
-     "Conduction from ice",
-     "Cold air only",
-     "Radiation and hot air",
-     "Convection in water only"
+      "氷からの熱伝導",
+      "冷たい空気だけ",
+      "放射と熱い空気",
+      "水の対流だけ"
     ],
-    "explanation": "In asado, radiation and hot air from the fire or coals heat the meat."
-   }
+    "correctIndex": 2,
+    "explanation": "アサードでは炭火などからの放射熱と熱い空気で肉を加熱する。",
+    "translations": {
+      "en": {
+        "prompt": "In the cooking method shown, how is heat transferred mainly from the heat source beneath the meat?",
+        "choices": [
+          "Conduction from ice",
+          "Cold air only",
+          "Radiation and hot air",
+          "Convection in water only"
+        ],
+        "explanation": "In asado, radiation and hot air from the fire or coals heat the meat."
+      }
+    },
+    "observationJa": "肉が火の上の焼き網に置かれている。",
+    "observationEn": "Meat is arranged on a grill above a fire."
   },
-  "observationJa": "肉が火の上の焼き網に置かれている。",
-  "observationEn": "Meat is arranged on a grill above a fire."
- },
- {
-  "id": "tp-original-image-v1-dk-8",
-  "country": "dk",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-dk-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smorrebrod.jpg",
-  "prompt": "しゃしんの サンドイッチの とくちょうは？",
-  "choices": [
-   "パンが まるい ドーナツがた",
-   "ぐが スープに はいっている",
-   "パンが ふたの ない カップがた",
-   "パンの うえの ぐが みえる"
-  ],
-  "correctIndex": 3,
-  "explanation": "スモーブローは パンの うえに ぐを のせる オープンサンドです。",
-  "translations": {
-   "en": {
-    "prompt": "What is distinctive about these sandwiches?",
+  {
+    "id": "tp-original-image-v1-dk-8",
+    "country": "dk",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-dk-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smorrebrod.jpg",
+    "prompt": "しゃしんの サンドイッチの とくちょうは？",
     "choices": [
-     "The bread is doughnut-shaped",
-     "The filling is in soup",
-     "The bread forms an open cup",
-     "The toppings are visible on the bread"
+      "パンが まるい ドーナツがた",
+      "ぐが スープに はいっている",
+      "パンが ふたの ない カップがた",
+      "パンの うえの ぐが みえる"
     ],
-    "explanation": "Smørrebrød is an open sandwich with toppings on a slice of bread."
-   }
+    "correctIndex": 3,
+    "explanation": "スモーブローは パンの うえに ぐを のせる オープンサンドです。",
+    "translations": {
+      "en": {
+        "prompt": "What is distinctive about these sandwiches?",
+        "choices": [
+          "The bread is doughnut-shaped",
+          "The filling is in soup",
+          "The bread forms an open cup",
+          "The toppings are visible on the bread"
+        ],
+        "explanation": "Smørrebrød is an open sandwich with toppings on a slice of bread."
+      }
+    },
+    "observationJa": "パンの うえに いろいろな ぐが のっています。",
+    "observationEn": "Various toppings are arranged on slices of bread."
   },
-  "observationJa": "パンの うえに いろいろな ぐが のっています。",
-  "observationEn": "Various toppings are arranged on slices of bread."
- },
- {
-  "id": "tp-original-image-v1-ec-9",
-  "country": "ec",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-ec-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panama_hat.jpg",
-  "prompt": "しゃしんの ぼうしを かぶると なにを さえぎれる？",
-  "choices": [
-   "ひざし",
-   "おとの ひびき",
-   "じめんの ゆれ",
-   "みずの ながれ"
-  ],
-  "correctIndex": 0,
-  "explanation": "つばの ある パナマぼうは かおへの ひざしを やわらげます。",
-  "translations": {
-   "en": {
-    "prompt": "What can wearing the pictured hat help block?",
+  {
+    "id": "tp-original-image-v1-ec-9",
+    "country": "ec",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ec-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panama_hat.jpg",
+    "prompt": "しゃしんの ぼうしを かぶると なにを さえぎれる？",
     "choices": [
-     "Sunlight",
-     "Echoes",
-     "Ground shaking",
-     "Water currents"
+      "ひざし",
+      "おとの ひびき",
+      "じめんの ゆれ",
+      "みずの ながれ"
     ],
-    "explanation": "The brim of a Panama hat helps shade the face from sunlight."
-   }
+    "correctIndex": 0,
+    "explanation": "つばの ある パナマぼうは かおへの ひざしを やわらげます。",
+    "translations": {
+      "en": {
+        "prompt": "What can wearing the pictured hat help block?",
+        "choices": [
+          "Sunlight",
+          "Echoes",
+          "Ground shaking",
+          "Water currents"
+        ],
+        "explanation": "The brim of a Panama hat helps shade the face from sunlight."
+      }
+    },
+    "observationJa": "ひろい つばが ある あみものの ぼうしです。",
+    "observationEn": "A woven hat with a wide brim is shown."
   },
-  "observationJa": "ひろい つばが ある あみものの ぼうしです。",
-  "observationEn": "A woven hat with a wide brim is shown."
- },
- {
-  "id": "tp-original-image-v1-tt-10",
-  "country": "tt",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-tt-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steelpan.jpeg",
-  "prompt": "しゃしんの がっきの なまえは？",
-  "choices": [
-   "アコーディオン",
-   "スティールパン",
-   "マラカス",
-   "トランペット"
-  ],
-  "correctIndex": 1,
-  "explanation": "スティールパンは トリニダード・トバゴで うまれた きんぞくの がっきです。",
-  "translations": {
-   "en": {
-    "prompt": "What is the instrument shown?",
+  {
+    "id": "tp-original-image-v1-tt-10",
+    "country": "tt",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-tt-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steelpan.jpeg",
+    "prompt": "しゃしんの がっきの なまえは？",
     "choices": [
-     "Accordion",
-     "Steelpan",
-     "Maracas",
-     "Trumpet"
+      "アコーディオン",
+      "スティールパン",
+      "マラカス",
+      "トランペット"
     ],
-    "explanation": "The steelpan is a metal instrument developed in Trinidad and Tobago."
-   }
+    "correctIndex": 1,
+    "explanation": "スティールパンは トリニダード・トバゴで うまれた きんぞくの がっきです。",
+    "translations": {
+      "en": {
+        "prompt": "What is the instrument shown?",
+        "choices": [
+          "Accordion",
+          "Steelpan",
+          "Maracas",
+          "Trumpet"
+        ],
+        "explanation": "The steelpan is a metal instrument developed in Trinidad and Tobago."
+      }
+    },
+    "observationJa": "まるい きんぞくの めんに おとの ちがう くぼみが あります。",
+    "observationEn": "A round metal playing surface has separate indented note areas."
   },
-  "observationJa": "まるい きんぞくの めんに おとの ちがう くぼみが あります。",
-  "observationEn": "A round metal playing surface has separate indented note areas."
- },
- {
-  "id": "tp-original-image-v1-zw-11",
-  "country": "zw",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-zw-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mbira_dzavadzimu.jpg",
-  "prompt": "しゃしんの がっきの なまえは？",
-  "choices": [
-   "フルート",
-   "タンバリン",
-   "ムビラ",
-   "カスタネット"
-  ],
-  "correctIndex": 2,
-  "explanation": "ムビラは ゆびで きんぞくの いたを はじいて おとを だす がっきです。",
-  "translations": {
-   "en": {
-    "prompt": "What is the instrument in the photo called?",
+  {
+    "id": "tp-original-image-v1-zw-11",
+    "country": "zw",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-zw-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mbira_dzavadzimu.jpg",
+    "prompt": "しゃしんの がっきの なまえは？",
     "choices": [
-     "Flute",
-     "Tambourine",
-     "Mbira",
-     "Castanets"
+      "フルート",
+      "タンバリン",
+      "ムビラ",
+      "カスタネット"
     ],
-    "explanation": "A mbira produces sound when its metal tines are plucked."
-   }
+    "correctIndex": 2,
+    "explanation": "ムビラは ゆびで きんぞくの いたを はじいて おとを だす がっきです。",
+    "translations": {
+      "en": {
+        "prompt": "What is the instrument in the photo called?",
+        "choices": [
+          "Flute",
+          "Tambourine",
+          "Mbira",
+          "Castanets"
+        ],
+        "explanation": "A mbira produces sound when its metal tines are plucked."
+      }
+    },
+    "observationJa": "いたの うえに ほそい きんぞくの いたが ならんでいます。",
+    "observationEn": "Narrow metal tines are arranged on a board."
   },
-  "observationJa": "いたの うえに ほそい きんぞくの いたが ならんでいます。",
-  "observationEn": "Narrow metal tines are arranged on a board."
- },
- {
-  "id": "tp-original-image-v1-gn-12",
-  "country": "gn",
-  "gradeBand": "middle",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-gn-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beating_a_Djemb%C3%A9.jpg",
-  "prompt": "写真のようなジャンベは、楽器の分類では何に当たる？",
-  "choices": [
-   "弦楽器",
-   "木管楽器",
-   "金管楽器",
-   "打楽器"
-  ],
-  "correctIndex": 3,
-  "explanation": "ジャンベは皮を張った面を打って音を出す打楽器である。写真はコートジボワールで撮影された演奏例。",
-  "translations": {
-   "en": {
-    "prompt": "What type of instrument is the djembe shown?",
+  {
+    "id": "tp-original-image-v1-gn-12",
+    "country": "gn",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-gn-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beating_a_Djemb%C3%A9.jpg",
+    "prompt": "写真のようなジャンベは、楽器の分類では何に当たる？",
     "choices": [
-     "String instrument",
-     "Woodwind instrument",
-     "Brass instrument",
-     "Percussion instrument"
+      "弦楽器",
+      "木管楽器",
+      "金管楽器",
+      "打楽器"
     ],
-    "explanation": "A djembe is a percussion instrument with a drumhead that is struck. The photo shows a performance in Côte d'Ivoire."
-   }
+    "correctIndex": 3,
+    "explanation": "ジャンベは皮を張った面を打って音を出す打楽器である。写真はコートジボワールで撮影された演奏例。",
+    "translations": {
+      "en": {
+        "prompt": "What type of instrument is the djembe shown?",
+        "choices": [
+          "String instrument",
+          "Woodwind instrument",
+          "Brass instrument",
+          "Percussion instrument"
+        ],
+        "explanation": "A djembe is a percussion instrument with a drumhead that is struck. The photo shows a performance in Côte d'Ivoire."
+      }
+    },
+    "observationJa": "手で太鼓の張られた面を打っている。",
+    "observationEn": "Hands strike the stretched head of a drum."
   },
-  "observationJa": "手で太鼓の張られた面を打っている。",
-  "observationEn": "Hands strike the stretched head of a drum."
- },
- {
-  "id": "tp-original-image-v1-kg-13",
-  "country": "kg",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-kg-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traditional_Kyrgyz_nomadic_Yurt.jpg",
-  "prompt": "しゃしんの まるい すまいは どれ？",
-  "choices": [
-   "ユルタ",
-   "ログハウス",
-   "たかゆかの いえ",
-   "れんがの いえ"
-  ],
-  "correctIndex": 0,
-  "explanation": "ユルタは キルギスなどで みられる いどうできる すまいです。",
-  "translations": {
-   "en": {
-    "prompt": "Which dwelling is shown?",
+  {
+    "id": "tp-original-image-v1-kg-13",
+    "country": "kg",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-kg-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traditional_Kyrgyz_nomadic_Yurt.jpg",
+    "prompt": "しゃしんの まるい すまいは どれ？",
     "choices": [
-     "Yurt",
-     "Log cabin",
-     "Stilt house",
-     "Brick house"
+      "ユルタ",
+      "ログハウス",
+      "たかゆかの いえ",
+      "れんがの いえ"
     ],
-    "explanation": "A yurt is a portable dwelling found in Kyrgyzstan and elsewhere."
-   }
+    "correctIndex": 0,
+    "explanation": "ユルタは キルギスなどで みられる いどうできる すまいです。",
+    "translations": {
+      "en": {
+        "prompt": "Which dwelling is shown?",
+        "choices": [
+          "Yurt",
+          "Log cabin",
+          "Stilt house",
+          "Brick house"
+        ],
+        "explanation": "A yurt is a portable dwelling found in Kyrgyzstan and elsewhere."
+      }
+    },
+    "observationJa": "まるい かべと まるく もりあがった やねの すまいです。",
+    "observationEn": "A dwelling has round walls and a rounded roof."
   },
-  "observationJa": "まるい かべと まるく もりあがった やねの すまいです。",
-  "observationEn": "A dwelling has round walls and a rounded roof."
- },
- {
-  "id": "tp-original-image-v1-ws-14",
-  "country": "ws",
-  "gradeBand": "middle",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-ws-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samoan_fale%2C_Lelepa_village%2C_Savaii%2C_Samoa_2009.JPG",
-  "prompt": "写真のサモアのファレで、日差しを防ぎながら外の風を通す部分はどれ？",
-  "choices": [
-   "閉じた金属製の外壁",
-   "屋根と開放的な側面",
-   "密閉した地下室",
-   "分厚い窓ガラス"
-  ],
-  "correctIndex": 1,
-  "explanation": "屋根が日差しを遮り、開放的な側面から空気が通る。",
-  "translations": {
-   "en": {
-    "prompt": "Which feature of the Samoan fale in the photo combines shade with ventilation?",
+  {
+    "id": "tp-original-image-v1-ws-14",
+    "country": "ws",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ws-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samoan_fale%2C_Lelepa_village%2C_Savaii%2C_Samoa_2009.JPG",
+    "prompt": "写真のサモアのファレで、日差しを防ぎながら外の風を通す部分はどれ？",
     "choices": [
-     "Closed metal exterior walls",
-     "Roof and open sides",
-     "Sealed basement",
-     "Thick window glass"
+      "閉じた金属製の外壁",
+      "屋根と開放的な側面",
+      "密閉した地下室",
+      "分厚い窓ガラス"
     ],
-    "explanation": "The roof provides shade while open sides allow air to circulate."
-   }
+    "correctIndex": 1,
+    "explanation": "屋根が日差しを遮り、開放的な側面から空気が通る。",
+    "translations": {
+      "en": {
+        "prompt": "Which feature of the Samoan fale in the photo combines shade with ventilation?",
+        "choices": [
+          "Closed metal exterior walls",
+          "Roof and open sides",
+          "Sealed basement",
+          "Thick window glass"
+        ],
+        "explanation": "The roof provides shade while open sides allow air to circulate."
+      }
+    },
+    "observationJa": "屋根を柱が支え、側面は開放されている。",
+    "observationEn": "Posts support a roof, and the sides are open."
   },
-  "observationJa": "屋根を柱が支え、側面は開放されている。",
-  "observationEn": "Posts support a roof, and the sides are open."
- },
- {
-  "id": "tp-original-image-v1-mg-15",
-  "country": "mg",
-  "gradeBand": "elementary",
-  "domain": "place",
-  "parentId": "tp-original-hand-v1-mg-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ring_Tailed_Lemur_in_Lemur%27s_Park.jpg",
-  "prompt": "しゃしんの どうぶつの とくちょうは どれ？",
-  "choices": [
-   "ながい つのが ある",
-   "つばさが ある",
-   "しっぽに しまが ある",
-   "せなかに こうらが ある"
-  ],
-  "correctIndex": 2,
-  "explanation": "ワオキツネザルには しろと くろの しまもようの しっぽが あります。",
-  "translations": {
-   "en": {
-    "prompt": "Which feature is visible on the animal?",
+  {
+    "id": "tp-original-image-v1-mg-15",
+    "country": "mg",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "parentId": "tp-original-hand-v1-mg-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ring_Tailed_Lemur_in_Lemur%27s_Park.jpg",
+    "prompt": "しゃしんの どうぶつの とくちょうは どれ？",
     "choices": [
-     "Long horns",
-     "Wings",
-     "A striped tail",
-     "A shell on its back"
+      "ながい つのが ある",
+      "つばさが ある",
+      "しっぽに しまが ある",
+      "せなかに こうらが ある"
     ],
-    "explanation": "Ring-tailed lemurs have a black-and-white striped tail."
-   }
+    "correctIndex": 2,
+    "explanation": "ワオキツネザルには しろと くろの しまもようの しっぽが あります。",
+    "translations": {
+      "en": {
+        "prompt": "Which feature is visible on the animal?",
+        "choices": [
+          "Long horns",
+          "Wings",
+          "A striped tail",
+          "A shell on its back"
+        ],
+        "explanation": "Ring-tailed lemurs have a black-and-white striped tail."
+      }
+    },
+    "observationJa": "ながい しっぽに しろと くろの もようが あります。",
+    "observationEn": "A long tail has alternating black and white markings."
   },
-  "observationJa": "ながい しっぽに しろと くろの もようが あります。",
-  "observationEn": "A long tail has alternating black and white markings."
- },
- {
-  "id": "tp-original-image-v1-st-16",
-  "country": "st",
-  "gradeBand": "elementary",
-  "domain": "place",
-  "parentId": "tp-original-hand-v1-st-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabosse_de_cacao_%C3%A0_S%C3%A3o_Tom%C3%A9_%2810%29.jpg",
-  "prompt": "しゃしんの みは きの どこに ついている？",
-  "choices": [
-   "きの はの さき",
-   "つちの なか",
-   "きの ねの さき",
-   "みきの ちかく"
-  ],
-  "correctIndex": 3,
-  "explanation": "カカオの みは みきや ふとい えだに つくことが あります。",
-  "translations": {
-   "en": {
-    "prompt": "Where on the tree are the fruits shown growing?",
+  {
+    "id": "tp-original-image-v1-st-16",
+    "country": "st",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "parentId": "tp-original-hand-v1-st-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabosse_de_cacao_%C3%A0_S%C3%A3o_Tom%C3%A9_%2810%29.jpg",
+    "prompt": "しゃしんの みは きの どこに ついている？",
     "choices": [
-     "At leaf tips",
-     "Underground",
-     "At the ends of roots",
-     "Near the trunk"
+      "きの はの さき",
+      "つちの なか",
+      "きの ねの さき",
+      "みきの ちかく"
     ],
-    "explanation": "Cacao pods can grow directly from the trunk and large branches."
-   }
+    "correctIndex": 3,
+    "explanation": "カカオの みは みきや ふとい えだに つくことが あります。",
+    "translations": {
+      "en": {
+        "prompt": "Where on the tree are the fruits shown growing?",
+        "choices": [
+          "At leaf tips",
+          "Underground",
+          "At the ends of roots",
+          "Near the trunk"
+        ],
+        "explanation": "Cacao pods can grow directly from the trunk and large branches."
+      }
+    },
+    "observationJa": "おおきな みが きの ふとい ぶぶんに ついています。",
+    "observationEn": "Large pods grow close to a thick part of the tree."
   },
-  "observationJa": "おおきな みが きの ふとい ぶぶんに ついています。",
-  "observationEn": "Large pods grow close to a thick part of the tree."
- },
- {
-  "id": "tp-original-image-v1-bd-17",
-  "country": "bd",
-  "gradeBand": "middle",
-  "domain": "place",
-  "parentId": "tp-original-hand-v1-bd-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mangrove_forests.jpg",
-  "prompt": "写真のマングローブ林のように、潮の満ち引きがある場所で暮らす植物に必要な性質は？",
-  "choices": [
-   "塩分や冠水への耐性",
-   "永久凍土だけに適応する性質",
-   "完全な乾燥を必要とする性質",
-   "淡水にしか耐えない性質"
-  ],
-  "correctIndex": 0,
-  "explanation": "マングローブは潮間帯の塩分や水に浸る環境に適応している。",
-  "translations": {
-   "en": {
-    "prompt": "What adaptation is especially important for plants living in tidal mangrove forests like this one?",
+  {
+    "id": "tp-original-image-v1-bd-17",
+    "country": "bd",
+    "gradeBand": "middle",
+    "domain": "place",
+    "parentId": "tp-original-hand-v1-bd-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mangrove_forests.jpg",
+    "prompt": "写真のマングローブ林のように、潮の満ち引きがある場所で暮らす植物に必要な性質は？",
     "choices": [
-     "Tolerance of salt and inundation",
-     "Adaptation only to permafrost",
-     "A need for complete dryness",
-     "Tolerance of freshwater only"
+      "塩分や冠水への耐性",
+      "永久凍土だけに適応する性質",
+      "完全な乾燥を必要とする性質",
+      "淡水にしか耐えない性質"
     ],
-    "explanation": "Mangroves are adapted to salty conditions and periodic flooding in tidal areas."
-   }
+    "correctIndex": 0,
+    "explanation": "マングローブは潮間帯の塩分や水に浸る環境に適応している。",
+    "translations": {
+      "en": {
+        "prompt": "What adaptation is especially important for plants living in tidal mangrove forests like this one?",
+        "choices": [
+          "Tolerance of salt and inundation",
+          "Adaptation only to permafrost",
+          "A need for complete dryness",
+          "Tolerance of freshwater only"
+        ],
+        "explanation": "Mangroves are adapted to salty conditions and periodic flooding in tidal areas."
+      }
+    },
+    "observationJa": "水辺に樹木が生えている森林の景観。",
+    "observationEn": "A forest of trees growing beside water."
   },
-  "observationJa": "水辺に樹木が生えている森林の景観。",
-  "observationEn": "A forest of trees growing beside water."
- },
- {
-  "id": "tp-original-image-v1-cd-18",
-  "country": "cd",
-  "gradeBand": "middle",
-  "domain": "place",
-  "parentId": "tp-original-hand-v1-cd-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virunga_National_Park_Gorilla.jpg",
-  "prompt": "写真のマウンテンゴリラを観察するとき、保護のために適切な行動はどれ？",
-  "choices": [
-   "体に触れる",
-   "定められた距離を保つ",
-   "食べ物を直接与える",
-   "大声で呼び寄せる"
-  ],
-  "correctIndex": 1,
-  "explanation": "距離を保つことは感染やストレスのリスクを抑える。現地のガイドの指示に従う。",
-  "translations": {
-   "en": {
-    "prompt": "When observing mountain gorillas like the one shown, which behavior helps protect them?",
+  {
+    "id": "tp-original-image-v1-cd-18",
+    "country": "cd",
+    "gradeBand": "middle",
+    "domain": "place",
+    "parentId": "tp-original-hand-v1-cd-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virunga_National_Park_Gorilla.jpg",
+    "prompt": "写真のマウンテンゴリラを観察するとき、保護のために適切な行動はどれ？",
     "choices": [
-     "Touch them",
-     "Keep the required distance",
-     "Feed them directly",
-     "Call them over loudly"
+      "体に触れる",
+      "定められた距離を保つ",
+      "食べ物を直接与える",
+      "大声で呼び寄せる"
     ],
-    "explanation": "Keeping the required distance helps reduce infection and stress risks. Follow the guide's instructions."
-   }
+    "correctIndex": 1,
+    "explanation": "距離を保つことは感染やストレスのリスクを抑える。現地のガイドの指示に従う。",
+    "translations": {
+      "en": {
+        "prompt": "When observing mountain gorillas like the one shown, which behavior helps protect them?",
+        "choices": [
+          "Touch them",
+          "Keep the required distance",
+          "Feed them directly",
+          "Call them over loudly"
+        ],
+        "explanation": "Keeping the required distance helps reduce infection and stress risks. Follow the guide's instructions."
+      }
+    },
+    "observationJa": "森林にいる大型の霊長類。",
+    "observationEn": "A large primate is shown in a forest habitat."
   },
-  "observationJa": "森林にいる大型の霊長類。",
-  "observationEn": "A large primate is shown in a forest habitat."
- },
- {
-  "id": "tp-original-image-v1-sc-19",
-  "country": "sc",
-  "gradeBand": "elementary",
-  "domain": "place",
-  "parentId": "tp-original-hand-v1-sc-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coco_de_M%C3%A8r_710-1353.jpg",
-  "prompt": "しゃしんは ヤシの どの ぶぶん？",
-  "choices": [
-   "はな",
-   "ねっこ",
-   "たね",
-   "はっぱ"
-  ],
-  "correctIndex": 2,
-  "explanation": "ココ・デ・メールは とても おおきな たねを つくる ヤシです。",
-  "translations": {
-   "en": {
-    "prompt": "Which part of a palm is pictured?",
+  {
+    "id": "tp-original-image-v1-sc-19",
+    "country": "sc",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "parentId": "tp-original-hand-v1-sc-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coco_de_M%C3%A8r_710-1353.jpg",
+    "prompt": "しゃしんは ヤシの どの ぶぶん？",
     "choices": [
-     "Flower",
-     "Root",
-     "Seed",
-     "Leaf"
+      "はな",
+      "ねっこ",
+      "たね",
+      "はっぱ"
     ],
-    "explanation": "Coco de mer is a palm that produces exceptionally large seeds."
-   }
+    "correctIndex": 2,
+    "explanation": "ココ・デ・メールは とても おおきな たねを つくる ヤシです。",
+    "translations": {
+      "en": {
+        "prompt": "Which part of a palm is pictured?",
+        "choices": [
+          "Flower",
+          "Root",
+          "Seed",
+          "Leaf"
+        ],
+        "explanation": "Coco de mer is a palm that produces exceptionally large seeds."
+      }
+    },
+    "observationJa": "おおきく ふたつに ふくらんだ かたい かたちの ものです。",
+    "observationEn": "A large, hard-looking object has two rounded lobes."
   },
-  "observationJa": "おおきく ふたつに ふくらんだ かたい かたちの ものです。",
-  "observationEn": "A large, hard-looking object has two rounded lobes."
- },
- {
-  "id": "tp-original-image-v1-gd-20",
-  "country": "gd",
-  "gradeBand": "middle",
-  "domain": "place",
-  "parentId": "tp-original-hand-v1-gd-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nutmeg_01.jpg",
-  "prompt": "写真のナツメグの種を包む赤い網状の部分から作る香辛料は？",
-  "choices": [
-   "シナモン",
-   "クローブ",
-   "カルダモン",
-   "メース"
-  ],
-  "correctIndex": 3,
-  "explanation": "メースはナツメグの種を包む仮種皮から作る。種から作る香辛料はナツメグである。",
-  "translations": {
-   "en": {
-    "prompt": "Which spice is made from the red, net-like covering around the nutmeg seed in the photo?",
+  {
+    "id": "tp-original-image-v1-gd-20",
+    "country": "gd",
+    "gradeBand": "middle",
+    "domain": "place",
+    "parentId": "tp-original-hand-v1-gd-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nutmeg_01.jpg",
+    "prompt": "写真のナツメグの種を包む赤い網状の部分から作る香辛料は？",
     "choices": [
-     "Cinnamon",
-     "Clove",
-     "Cardamom",
-     "Mace"
+      "シナモン",
+      "クローブ",
+      "カルダモン",
+      "メース"
     ],
-    "explanation": "Mace is made from the aril around the nutmeg seed; the seed itself yields nutmeg."
-   }
+    "correctIndex": 3,
+    "explanation": "メースはナツメグの種を包む仮種皮から作る。種から作る香辛料はナツメグである。",
+    "translations": {
+      "en": {
+        "prompt": "Which spice is made from the red, net-like covering around the nutmeg seed in the photo?",
+        "choices": [
+          "Cinnamon",
+          "Clove",
+          "Cardamom",
+          "Mace"
+        ],
+        "explanation": "Mace is made from the aril around the nutmeg seed; the seed itself yields nutmeg."
+      }
+    },
+    "observationJa": "開いた果実の中に、赤い網状の部分が見える。",
+    "observationEn": "An opened fruit shows a red, net-like covering."
   },
-  "observationJa": "開いた果実の中に、赤い網状の部分が見える。",
-  "observationEn": "An opened fruit shows a red, net-like covering."
- },
- {
-  "id": "tp-original-image-v1-au-21",
-  "country": "au",
-  "gradeBand": "high",
-  "domain": "thinkConnect",
-  "parentId": "tp-original-hand-v1-au-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coral_community_at_Norman_Reef.jpg",
-  "prompt": "写真のサンゴ群集を調査する際、白化の進行を判断するのに最も有効な方法は？",
-  "choices": [
-   "同じ地点を定期撮影し白化した面積の割合を比較する",
-   "一枚の写真だけから年間の変化を決める",
-   "別の海域の写真だけで判断する",
-   "魚の種類だけを数え白化率とする"
-  ],
-  "correctIndex": 0,
-  "explanation": "同じ条件で繰り返し観察すると、白化の変化を比較できる。一枚の写真だけでは時間変化を測れない。",
-  "translations": {
-   "en": {
-    "prompt": "Which method would best determine whether bleaching is progressing in the coral community shown?",
+  {
+    "id": "tp-original-image-v1-au-21",
+    "country": "au",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "parentId": "tp-original-hand-v1-au-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coral_community_at_Norman_Reef.jpg",
+    "prompt": "写真のサンゴ群集を調査する際、白化の進行を判断するのに最も有効な方法は？",
     "choices": [
-     "Repeatedly photograph the same site and compare the proportion bleached",
-     "Infer annual change from one photo",
-     "Use photos only from another reef",
-     "Count fish species and treat that as the bleaching rate"
+      "同じ地点を定期撮影し白化した面積の割合を比較する",
+      "一枚の写真だけから年間の変化を決める",
+      "別の海域の写真だけで判断する",
+      "魚の種類だけを数え白化率とする"
     ],
-    "explanation": "Repeated observations under comparable conditions can reveal change. A single image cannot measure a trend."
-   }
+    "correctIndex": 0,
+    "explanation": "同じ条件で繰り返し観察すると、白化の変化を比較できる。一枚の写真だけでは時間変化を測れない。",
+    "translations": {
+      "en": {
+        "prompt": "Which method would best determine whether bleaching is progressing in the coral community shown?",
+        "choices": [
+          "Repeatedly photograph the same site and compare the proportion bleached",
+          "Infer annual change from one photo",
+          "Use photos only from another reef",
+          "Count fish species and treat that as the bleaching rate"
+        ],
+        "explanation": "Repeated observations under comparable conditions can reveal change. A single image cannot measure a trend."
+      }
+    },
+    "observationJa": "海中のサンゴ群集が写っている。",
+    "observationEn": "An underwater coral community is shown."
   },
-  "observationJa": "海中のサンゴ群集が写っている。",
-  "observationEn": "An underwater coral community is shown."
- },
- {
-  "id": "tp-original-image-v1-dz-22",
-  "country": "dz",
-  "gradeBand": "high",
-  "domain": "thinkConnect",
-  "parentId": "tp-original-hand-v1-dz-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eheren2.jpg",
-  "prompt": "写真の岩絵から古代の環境を調べるとき、最も科学的な進め方は？",
-  "choices": [
-   "絵の大きさだけで年間降水量を推定する",
-   "描かれた動物と年代・堆積物などの証拠を照合する",
-   "描かれた動物だけで当時の個体数を確定する",
-   "現在の気温だけで制作年代を決める"
-  ],
-  "correctIndex": 1,
-  "explanation": "岩絵は古環境の手がかりだが、年代や他の証拠と組み合わせて検証する必要がある。",
-  "translations": {
-   "en": {
-    "prompt": "Which approach is most scientifically sound when studying the ancient environment using the rock art shown?",
+  {
+    "id": "tp-original-image-v1-dz-22",
+    "country": "dz",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "parentId": "tp-original-hand-v1-dz-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eheren2.jpg",
+    "prompt": "写真の岩絵から古代の環境を調べるとき、最も科学的な進め方は？",
     "choices": [
-     "Estimate annual rainfall from the size of the artwork alone",
-     "Compare depicted animals with dating and sediment evidence",
-     "Determine animal population sizes from the artwork alone",
-     "Date the artwork using only today's temperature"
+      "絵の大きさだけで年間降水量を推定する",
+      "描かれた動物と年代・堆積物などの証拠を照合する",
+      "描かれた動物だけで当時の個体数を確定する",
+      "現在の気温だけで制作年代を決める"
     ],
-    "explanation": "Rock art can provide clues about past environments, but should be evaluated alongside dating and other evidence."
-   }
+    "correctIndex": 1,
+    "explanation": "岩絵は古環境の手がかりだが、年代や他の証拠と組み合わせて検証する必要がある。",
+    "translations": {
+      "en": {
+        "prompt": "Which approach is most scientifically sound when studying the ancient environment using the rock art shown?",
+        "choices": [
+          "Estimate annual rainfall from the size of the artwork alone",
+          "Compare depicted animals with dating and sediment evidence",
+          "Determine animal population sizes from the artwork alone",
+          "Date the artwork using only today's temperature"
+        ],
+        "explanation": "Rock art can provide clues about past environments, but should be evaluated alongside dating and other evidence."
+      }
+    },
+    "observationJa": "岩の表面に動物のような形が描かれている。",
+    "observationEn": "Animal-like figures appear on a rock surface."
   },
-  "observationJa": "岩の表面に動物のような形が描かれている。",
-  "observationEn": "Animal-like figures appear on a rock surface."
- },
- {
-  "id": "tp-original-image-v1-sg-23",
-  "country": "sg",
-  "gradeBand": "high",
-  "domain": "thinkConnect",
-  "parentId": "tp-original-hand-v1-sg-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hawker_Center%2C_Singapore.jpg",
-  "prompt": "写真のホーカーセンターについて、この一枚の写真だけから確かめられることはどれ？",
-  "choices": [
-   "全店舗の原価率が同じである",
-   "国民全員が毎日ここを利用する",
-   "複数の人が共用の食事空間を利用している",
-   "年間の売上が増加している"
-  ],
-  "correctIndex": 2,
-  "explanation": "写真からは食事空間の利用状況の一部が分かる。売上や利用頻度には別の統計が必要である。",
-  "translations": {
-   "en": {
-    "prompt": "Which conclusion about the hawker centre can be supported by this photo alone?",
+  {
+    "id": "tp-original-image-v1-sg-23",
+    "country": "sg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "parentId": "tp-original-hand-v1-sg-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hawker_Center%2C_Singapore.jpg",
+    "prompt": "写真のホーカーセンターについて、この一枚の写真だけから確かめられることはどれ？",
     "choices": [
-     "All stalls have the same cost ratio",
-     "Every resident eats here daily",
-     "Several people use a shared dining area",
-     "Annual sales are increasing"
+      "全店舗の原価率が同じである",
+      "国民全員が毎日ここを利用する",
+      "複数の人が共用の食事空間を利用している",
+      "年間の売上が増加している"
     ],
-    "explanation": "The photograph shows part of how a shared dining space is used. Sales and frequency require other data."
-   }
+    "correctIndex": 2,
+    "explanation": "写真からは食事空間の利用状況の一部が分かる。売上や利用頻度には別の統計が必要である。",
+    "translations": {
+      "en": {
+        "prompt": "Which conclusion about the hawker centre can be supported by this photo alone?",
+        "choices": [
+          "All stalls have the same cost ratio",
+          "Every resident eats here daily",
+          "Several people use a shared dining area",
+          "Annual sales are increasing"
+        ],
+        "explanation": "The photograph shows part of how a shared dining space is used. Sales and frequency require other data."
+      }
+    },
+    "observationJa": "テーブルやいすが並ぶ食事空間を複数の人が使っている。",
+    "observationEn": "Several people use a dining area with tables and chairs."
   },
-  "observationJa": "テーブルやいすが並ぶ食事空間を複数の人が使っている。",
-  "observationEn": "Several people use a dining area with tables and chairs."
- },
- {
-  "id": "tp-original-image-v1-in-24",
-  "country": "in",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-in-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holi_colorpowder01.jpg",
-  "prompt": "しゃしんの ような いろの ついた こなを つかう おまつりは？",
-  "choices": [
-   "ディワリ",
-   "オンナム",
-   "ポンガル",
-   "ホーリー"
-  ],
-  "correctIndex": 3,
-  "explanation": "ホーリーは インドなどで いろの こなを つかって たのしむ おまつりです。",
-  "translations": {
-   "en": {
-    "prompt": "Which festival uses colored powder like that shown?",
+  {
+    "id": "tp-original-image-v1-in-24",
+    "country": "in",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-in-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holi_colorpowder01.jpg",
+    "prompt": "しゃしんの ような いろの ついた こなを つかう おまつりは？",
     "choices": [
-     "Diwali",
-     "Onam",
-     "Pongal",
-     "Holi"
+      "ディワリ",
+      "オンナム",
+      "ポンガル",
+      "ホーリー"
     ],
-    "explanation": "Holi is a festival celebrated with colored powder in India and elsewhere."
-   }
+    "correctIndex": 3,
+    "explanation": "ホーリーは インドなどで いろの こなを つかって たのしむ おまつりです。",
+    "translations": {
+      "en": {
+        "prompt": "Which festival uses colored powder like that shown?",
+        "choices": [
+          "Diwali",
+          "Onam",
+          "Pongal",
+          "Holi"
+        ],
+        "explanation": "Holi is a festival celebrated with colored powder in India and elsewhere."
+      }
+    },
+    "observationJa": "あざやかな いろの こなが ならんでいます。",
+    "observationEn": "Piles of brightly colored powders are shown."
   },
-  "observationJa": "あざやかな いろの こなが ならんでいます。",
-  "observationEn": "Piles of brightly colored powders are shown."
- },
- {
-  "id": "tp-original-image-v1-es-25",
-  "country": "es",
-  "gradeBand": "middle",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-es-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paella_(0690).jpg",
-  "prompt": "写真のようなパエリア鍋が浅く広いことには、どのような調理上の利点がある？",
-  "choices": [
-   "米を薄く広げて水分を蒸発させやすい",
-   "米を水中に深く沈めやすい",
-   "水分の蒸発を完全に止める",
-   "鍋の中央だけに熱を集中できる"
-  ],
-  "correctIndex": 0,
-  "explanation": "広い面積に米を薄く広げる形は、加熱や水分の蒸発を助ける。",
-  "translations": {
-   "en": {
-    "prompt": "What cooking advantage does a wide, shallow paella pan like this offer?",
+  {
+    "id": "tp-original-image-v1-es-25",
+    "country": "es",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-es-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paella_(0690).jpg",
+    "prompt": "写真のようなパエリア鍋が浅く広いことには、どのような調理上の利点がある？",
     "choices": [
-     "Spread rice in a shallow layer and encourage evaporation",
-     "Submerge rice deeply in water",
-     "Completely stop evaporation",
-     "Concentrate heat only at the center"
+      "米を薄く広げて水分を蒸発させやすい",
+      "米を水中に深く沈めやすい",
+      "水分の蒸発を完全に止める",
+      "鍋の中央だけに熱を集中できる"
     ],
-    "explanation": "A broad surface lets rice spread in a thin layer and encourages evaporation during cooking."
-   }
+    "correctIndex": 0,
+    "explanation": "広い面積に米を薄く広げる形は、加熱や水分の蒸発を助ける。",
+    "translations": {
+      "en": {
+        "prompt": "What cooking advantage does a wide, shallow paella pan like this offer?",
+        "choices": [
+          "Spread rice in a shallow layer and encourage evaporation",
+          "Submerge rice deeply in water",
+          "Completely stop evaporation",
+          "Concentrate heat only at the center"
+        ],
+        "explanation": "A broad surface lets rice spread in a thin layer and encourages evaporation during cooking."
+      }
+    },
+    "observationJa": "丸く広く、浅い鍋に料理が入っている。",
+    "observationEn": "Food is shown in a broad, round, shallow pan."
   },
-  "observationJa": "丸く広く、浅い鍋に料理が入っている。",
-  "observationEn": "Food is shown in a broad, round, shallow pan."
- },
- {
-  "id": "tp-original-image-v1-mw-26",
-  "country": "mw",
-  "gradeBand": "high",
-  "domain": "thinkConnect",
-  "parentId": "tp-original-hand-v1-mw-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Malawi_Cichlid_blue.JPG",
-  "prompt": "写真のマラウイ湖原産シクリッドについて、撮影場所が水族館である場合、この写真だけでは判断できないのは？",
-  "choices": [
-   "写真で見える体色",
-   "野生のマラウイ湖での個体数の推移",
-   "写っている個体の見た目",
-   "写っている個体のひれの形"
-  ],
-  "correctIndex": 1,
-  "explanation": "水族館の一個体の写真だけでは、野生の個体数やその変化は分からない。",
-  "translations": {
-   "en": {
-    "prompt": "The Lake Malawi cichlid was photographed in an aquarium. What cannot be determined from this photo alone?",
+  {
+    "id": "tp-original-image-v1-mw-26",
+    "country": "mw",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "parentId": "tp-original-hand-v1-mw-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Malawi_Cichlid_blue.JPG",
+    "prompt": "写真のマラウイ湖原産シクリッドについて、撮影場所が水族館である場合、この写真だけでは判断できないのは？",
     "choices": [
-     "The body color shown in the image",
-     "The population trend in the wild in Lake Malawi",
-     "The pictured fish's appearance",
-     "The visible shape of its fins"
+      "写真で見える体色",
+      "野生のマラウイ湖での個体数の推移",
+      "写っている個体の見た目",
+      "写っている個体のひれの形"
     ],
-    "explanation": "An aquarium photo of one fish cannot establish wild population trends."
-   }
+    "correctIndex": 1,
+    "explanation": "水族館の一個体の写真だけでは、野生の個体数やその変化は分からない。",
+    "translations": {
+      "en": {
+        "prompt": "The Lake Malawi cichlid was photographed in an aquarium. What cannot be determined from this photo alone?",
+        "choices": [
+          "The body color shown in the image",
+          "The population trend in the wild in Lake Malawi",
+          "The pictured fish's appearance",
+          "The visible shape of its fins"
+        ],
+        "explanation": "An aquarium photo of one fish cannot establish wild population trends."
+      }
+    },
+    "observationJa": "青い体色の魚が写っている。撮影場所は米国の水族館。",
+    "observationEn": "A blue fish is shown; the photo was taken in a US aquarium."
   },
-  "observationJa": "青い体色の魚が写っている。撮影場所は米国の水族館。",
-  "observationEn": "A blue fish is shown; the photo was taken in a US aquarium."
- },
- {
-  "id": "tp-original-image-v1-fi-27",
-  "country": "fi",
-  "gradeBand": "middle",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-fi-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sauna_stones_on_heater.jpg",
-  "prompt": "写真のサウナヒーターで石が使われる理由として適切なのは？",
-  "choices": [
-   "室内の酸素を取り除くため",
-   "室内を低温に保つため",
-   "熱を蓄えて水をかけると蒸気を生じさせるため",
-   "石自体を燃料として燃やすため"
-  ],
-  "correctIndex": 2,
-  "explanation": "加熱した石は熱を蓄え、水をかけると蒸気を生じさせる。",
-  "translations": {
-   "en": {
-    "prompt": "Why are stones used on a sauna heater like the one shown?",
+  {
+    "id": "tp-original-image-v1-fi-27",
+    "country": "fi",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-fi-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sauna_stones_on_heater.jpg",
+    "prompt": "写真のサウナヒーターで石が使われる理由として適切なのは？",
     "choices": [
-     "To remove oxygen from the room",
-     "To keep the room cold",
-     "To store heat and produce steam when water is added",
-     "To burn the stones as fuel"
+      "室内の酸素を取り除くため",
+      "室内を低温に保つため",
+      "熱を蓄えて水をかけると蒸気を生じさせるため",
+      "石自体を燃料として燃やすため"
     ],
-    "explanation": "Heated stones store thermal energy and produce steam when water is poured onto them."
-   }
+    "correctIndex": 2,
+    "explanation": "加熱した石は熱を蓄え、水をかけると蒸気を生じさせる。",
+    "translations": {
+      "en": {
+        "prompt": "Why are stones used on a sauna heater like the one shown?",
+        "choices": [
+          "To remove oxygen from the room",
+          "To keep the room cold",
+          "To store heat and produce steam when water is added",
+          "To burn the stones as fuel"
+        ],
+        "explanation": "Heated stones store thermal energy and produce steam when water is poured onto them."
+      }
+    },
+    "observationJa": "ヒーターの上に石が積まれている。",
+    "observationEn": "Stones are piled on top of a heater."
   },
-  "observationJa": "ヒーターの上に石が積まれている。",
-  "observationEn": "Stones are piled on top of a heater."
- },
- {
-  "id": "tp-original-image-v1-gb-28",
-  "country": "gb",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-gb-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scones_and_tea.jpg",
-  "prompt": "しゃしんの スコーンと いっしょに のむ ものは どれ？",
-  "choices": [
-   "トマトジュース",
-   "ココア",
-   "みそしる",
-   "こうちゃ"
-  ],
-  "correctIndex": 3,
-  "explanation": "スコーンは こうちゃと いっしょに たのしむことが あります。",
-  "translations": {
-   "en": {
-    "prompt": "Which drink is served with the scones in this photo?",
+  {
+    "id": "tp-original-image-v1-gb-28",
+    "country": "gb",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-gb-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scones_and_tea.jpg",
+    "prompt": "しゃしんの スコーンと いっしょに のむ ものは どれ？",
     "choices": [
-     "Tomato juice",
-     "Cocoa",
-     "Miso soup",
-     "Tea"
+      "トマトジュース",
+      "ココア",
+      "みそしる",
+      "こうちゃ"
     ],
-    "explanation": "Scones are often enjoyed with tea."
-   }
+    "correctIndex": 3,
+    "explanation": "スコーンは こうちゃと いっしょに たのしむことが あります。",
+    "translations": {
+      "en": {
+        "prompt": "Which drink is served with the scones in this photo?",
+        "choices": [
+          "Tomato juice",
+          "Cocoa",
+          "Miso soup",
+          "Tea"
+        ],
+        "explanation": "Scones are often enjoyed with tea."
+      }
+    },
+    "observationJa": "やいた おかしの そばに カップが あり、こうちゃの ような いろの のみものが はいっています。",
+    "observationEn": "Baked goods are accompanied by a cup containing an amber-colored drink."
   },
-  "observationJa": "やいた おかしの そばに カップが あり、こうちゃの ような いろの のみものが はいっています。",
-  "observationEn": "Baked goods are accompanied by a cup containing an amber-colored drink."
- },
- {
-  "id": "tp-original-image-v1-vn-29",
-  "country": "vn",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-vn-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%B4_ph%E1%BB%9F_b%C3%B2_t%C3%A1i_%E1%BB%9F_Q1_(Ph%E1%BB%9F_24)_ng25th9n2023_(4).jpg",
-  "prompt": "しゃしんの どんぶりの りょうりは どれ？",
-  "choices": [
-   "フォー",
-   "パッタイ",
-   "ビビンバ",
-   "ナシレマ"
-  ],
-  "correctIndex": 0,
-  "explanation": "フォーは ベトナムの こめの めんを つかった りょうりです。",
-  "translations": {
-   "en": {
-    "prompt": "Which dish is shown in the bowl?",
+  {
+    "id": "tp-original-image-v1-vn-29",
+    "country": "vn",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-vn-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%B4_ph%E1%BB%9F_b%C3%B2_t%C3%A1i_%E1%BB%9F_Q1_(Ph%E1%BB%9F_24)_ng25th9n2023_(4).jpg",
+    "prompt": "しゃしんの どんぶりの りょうりは どれ？",
     "choices": [
-     "Pho",
-     "Pad Thai",
-     "Bibimbap",
-     "Nasi lemak"
+      "フォー",
+      "パッタイ",
+      "ビビンバ",
+      "ナシレマ"
     ],
-    "explanation": "Pho is a Vietnamese dish made with rice noodles."
-   }
+    "correctIndex": 0,
+    "explanation": "フォーは ベトナムの こめの めんを つかった りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "Which dish is shown in the bowl?",
+        "choices": [
+          "Pho",
+          "Pad Thai",
+          "Bibimbap",
+          "Nasi lemak"
+        ],
+        "explanation": "Pho is a Vietnamese dish made with rice noodles."
+      }
+    },
+    "observationJa": "どんぶりに スープと めん、にくが はいっています。",
+    "observationEn": "A bowl contains broth, noodles and meat."
   },
-  "observationJa": "どんぶりに スープと めん、にくが はいっています。",
-  "observationEn": "A bowl contains broth, noodles and meat."
- },
- {
-  "id": "tp-original-image-v1-at-30",
-  "country": "at",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-at-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Original_sacher_torte.jpg",
-  "prompt": "しゃしんの チョコレートケーキは どれ？",
-  "choices": [
-   "フルーツタルト",
-   "ザッハトルテ",
-   "アップルパイ",
-   "チーズケーキ"
-  ],
-  "correctIndex": 1,
-  "explanation": "ザッハトルテは オーストリアの チョコレートケーキです。",
-  "translations": {
-   "en": {
-    "prompt": "Which chocolate cake is shown?",
+  {
+    "id": "tp-original-image-v1-at-30",
+    "country": "at",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-at-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Original_sacher_torte.jpg",
+    "prompt": "しゃしんの チョコレートケーキは どれ？",
     "choices": [
-     "Fruit tart",
-     "Sachertorte",
-     "Apple pie",
-     "Cheesecake"
+      "フルーツタルト",
+      "ザッハトルテ",
+      "アップルパイ",
+      "チーズケーキ"
     ],
-    "explanation": "Sachertorte is an Austrian chocolate cake."
-   }
+    "correctIndex": 1,
+    "explanation": "ザッハトルテは オーストリアの チョコレートケーキです。",
+    "translations": {
+      "en": {
+        "prompt": "Which chocolate cake is shown?",
+        "choices": [
+          "Fruit tart",
+          "Sachertorte",
+          "Apple pie",
+          "Cheesecake"
+        ],
+        "explanation": "Sachertorte is an Austrian chocolate cake."
+      }
+    },
+    "observationJa": "チョコレートで おおわれた ケーキが あります。",
+    "observationEn": "A cake is covered with chocolate."
   },
-  "observationJa": "チョコレートで おおわれた ケーキが あります。",
-  "observationEn": "A cake is covered with chocolate."
- },
- {
-  "id": "tp-original-image-v1-fr-31",
-  "country": "fr",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-editorial-v1-fr-baguette",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baguettes.jpg",
-  "prompt": "しゃしんの ながい パンは どれ？",
-  "choices": [
-   "バゲット",
-   "ベーグル",
-   "クロワッサン",
-   "ピタ"
-  ],
-  "correctIndex": 0,
-  "explanation": "バゲットは ほそながい フランスの パンです。",
-  "translations": {
-   "en": {
-    "prompt": "Which long loaf of bread is shown?",
+  {
+    "id": "tp-original-image-v1-fr-31",
+    "country": "fr",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-editorial-v1-fr-baguette",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baguettes.jpg",
+    "prompt": "しゃしんの ながい パンは どれ？",
     "choices": [
-     "Baguette",
-     "Bagel",
-     "Croissant",
-     "Pita"
+      "バゲット",
+      "ベーグル",
+      "クロワッサン",
+      "ピタ"
     ],
-    "explanation": "A baguette is a long, narrow French loaf."
-   }
+    "correctIndex": 0,
+    "explanation": "バゲットは ほそながい フランスの パンです。",
+    "translations": {
+      "en": {
+        "prompt": "Which long loaf of bread is shown?",
+        "choices": [
+          "Baguette",
+          "Bagel",
+          "Croissant",
+          "Pita"
+        ],
+        "explanation": "A baguette is a long, narrow French loaf."
+      }
+    },
+    "observationJa": "ほそながい パンが ならんでいます。",
+    "observationEn": "Long, narrow loaves of bread are shown."
   },
-  "observationJa": "ほそながい パンが ならんでいます。",
-  "observationEn": "Long, narrow loaves of bread are shown."
- },
- {
-  "id": "tp-original-image-v1-tr-32",
-  "country": "tr",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-tr-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baklava.jpg",
-  "prompt": "しゃしんの おかしは どれ？",
-  "choices": [
-   "マカロン",
-   "バクラヴァ",
-   "プリン",
-   "ドーナツ"
-  ],
-  "correctIndex": 1,
-  "explanation": "バクラヴァは うすい きじを かさねて つくる おかしです。",
-  "translations": {
-   "en": {
-    "prompt": "Which sweet is shown in the photograph?",
+  {
+    "id": "tp-original-image-v1-tr-32",
+    "country": "tr",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-tr-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baklava.jpg",
+    "prompt": "しゃしんの おかしは どれ？",
     "choices": [
-     "Macaron",
-     "Baklava",
-     "Custard pudding",
-     "Doughnut"
+      "マカロン",
+      "バクラヴァ",
+      "プリン",
+      "ドーナツ"
     ],
-    "explanation": "Baklava is a pastry made with layers of thin dough."
-   }
+    "correctIndex": 1,
+    "explanation": "バクラヴァは うすい きじを かさねて つくる おかしです。",
+    "translations": {
+      "en": {
+        "prompt": "Which sweet is shown in the photograph?",
+        "choices": [
+          "Macaron",
+          "Baklava",
+          "Custard pudding",
+          "Doughnut"
+        ],
+        "explanation": "Baklava is a pastry made with layers of thin dough."
+      }
+    },
+    "observationJa": "うすい きじが かさなった おかしです。",
+    "observationEn": "The pastry has layers of thin dough."
   },
-  "observationJa": "うすい きじが かさなった おかしです。",
-  "observationEn": "The pastry has layers of thin dough."
- },
- {
-  "id": "tp-original-image-v1-cn-33",
-  "country": "cn",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-cn-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_dumplings_(Jiaozi)_(2195217717).jpg",
-  "prompt": "しゃしんの りょうりは どれ？",
-  "choices": [
-   "シュウマイ",
-   "ラーメン",
-   "ギョウザ",
-   "チャーハン"
-  ],
-  "correctIndex": 2,
-  "explanation": "ギョウザは ぐを うすい かわで つつむ りょうりです。",
-  "translations": {
-   "en": {
-    "prompt": "Which Chinese dish is shown?",
+  {
+    "id": "tp-original-image-v1-cn-33",
+    "country": "cn",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-cn-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_dumplings_(Jiaozi)_(2195217717).jpg",
+    "prompt": "しゃしんの りょうりは どれ？",
     "choices": [
-     "Shumai",
-     "Ramen",
-     "Jiaozi dumplings",
-     "Fried rice"
+      "シュウマイ",
+      "ラーメン",
+      "ギョウザ",
+      "チャーハン"
     ],
-    "explanation": "Jiaozi are dumplings with filling enclosed in a wrapper."
-   }
+    "correctIndex": 2,
+    "explanation": "ギョウザは ぐを うすい かわで つつむ りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "Which Chinese dish is shown?",
+        "choices": [
+          "Shumai",
+          "Ramen",
+          "Jiaozi dumplings",
+          "Fried rice"
+        ],
+        "explanation": "Jiaozi are dumplings with filling enclosed in a wrapper."
+      }
+    },
+    "observationJa": "ちょうりする まえの ギョウザです。",
+    "observationEn": "The photograph shows uncooked jiaozi."
   },
-  "observationJa": "ちょうりする まえの ギョウザです。",
-  "observationEn": "The photograph shows uncooked jiaozi."
- },
- {
-  "id": "tp-original-image-v1-ua-34",
-  "country": "ua",
-  "gradeBand": "middle",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-ua-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ukrainian_borscht.jpg",
-  "prompt": "写真のボルシチについて、この写真だけでは確かめられない情報はどれ？",
-  "choices": [
-   "料理のおおまかな色",
-   "器に入った料理の外観",
-   "料理の盛り付け",
-   "スープに含まれる塩の正確な量"
-  ],
-  "correctIndex": 3,
-  "explanation": "写真で色や盛り付けは観察できるが、塩の正確な量は材料やレシピなどを調べなければ分からない。",
-  "translations": {
-   "en": {
-    "prompt": "Which fact about the borscht cannot be established from this photo alone?",
+  {
+    "id": "tp-original-image-v1-ua-34",
+    "country": "ua",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ua-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ukrainian_borscht.jpg",
+    "prompt": "写真のボルシチについて、この写真だけでは確かめられない情報はどれ？",
     "choices": [
-     "Its general colour",
-     "Its appearance in the dish",
-     "How it is presented",
-     "The exact amount of salt in the soup"
+      "料理のおおまかな色",
+      "器に入った料理の外観",
+      "料理の盛り付け",
+      "スープに含まれる塩の正確な量"
     ],
-    "explanation": "The photo shows appearance and presentation, not the exact amount of salt. A recipe or ingredient measurement is needed."
-   }
+    "correctIndex": 3,
+    "explanation": "写真で色や盛り付けは観察できるが、塩の正確な量は材料やレシピなどを調べなければ分からない。",
+    "translations": {
+      "en": {
+        "prompt": "Which fact about the borscht cannot be established from this photo alone?",
+        "choices": [
+          "Its general colour",
+          "Its appearance in the dish",
+          "How it is presented",
+          "The exact amount of salt in the soup"
+        ],
+        "explanation": "The photo shows appearance and presentation, not the exact amount of salt. A recipe or ingredient measurement is needed."
+      }
+    },
+    "observationJa": "ウクライナのボルシチの外観が写っている。",
+    "observationEn": "The photograph shows the appearance of Ukrainian borscht."
   },
-  "observationJa": "ウクライナのボルシチの外観が写っている。",
-  "observationEn": "The photograph shows the appearance of Ukrainian borscht."
- },
- {
-  "id": "tp-original-image-v1-lb-35",
-  "country": "lb",
-  "gradeBand": "middle",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-lb-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tabbouleh_before_adding_bulgur.jpg",
-  "prompt": "写真はブルグルを加える前のタッブーレである。この料理の説明として適切なのはどれ？",
-  "choices": [
-   "刻んだ野菜やハーブを合わせるサラダ",
-   "米を炒めて作る料理",
-   "パン生地を焼いて作る料理",
-   "魚を揚げて作る料理"
-  ],
-  "correctIndex": 0,
-  "explanation": "タッブーレはハーブや野菜などを細かく刻んで合わせるサラダ。写真はブルグルを加える前の状態である。",
-  "translations": {
-   "en": {
-    "prompt": "The photo shows tabbouleh before bulgur is added. Which description fits this dish?",
+  {
+    "id": "tp-original-image-v1-lb-35",
+    "country": "lb",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-lb-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tabbouleh_before_adding_bulgur.jpg",
+    "prompt": "写真はブルグルを加える前のタッブーレである。この料理の説明として適切なのはどれ？",
     "choices": [
-     "A salad of chopped herbs and vegetables",
-     "A dish of fried rice",
-     "A dish made by baking bread dough",
-     "A dish of fried fish"
+      "刻んだ野菜やハーブを合わせるサラダ",
+      "米を炒めて作る料理",
+      "パン生地を焼いて作る料理",
+      "魚を揚げて作る料理"
     ],
-    "explanation": "Tabbouleh is a salad made with finely chopped herbs and vegetables, among other ingredients. The photo shows it before bulgur is added."
-   }
+    "correctIndex": 0,
+    "explanation": "タッブーレはハーブや野菜などを細かく刻んで合わせるサラダ。写真はブルグルを加える前の状態である。",
+    "translations": {
+      "en": {
+        "prompt": "The photo shows tabbouleh before bulgur is added. Which description fits this dish?",
+        "choices": [
+          "A salad of chopped herbs and vegetables",
+          "A dish of fried rice",
+          "A dish made by baking bread dough",
+          "A dish of fried fish"
+        ],
+        "explanation": "Tabbouleh is a salad made with finely chopped herbs and vegetables, among other ingredients. The photo shows it before bulgur is added."
+      }
+    },
+    "observationJa": "ブルグルを加える前のタッブーレが写っている。",
+    "observationEn": "The photo shows tabbouleh before bulgur is added."
   },
-  "observationJa": "ブルグルを加える前のタッブーレが写っている。",
-  "observationEn": "The photo shows tabbouleh before bulgur is added."
- },
- {
-  "id": "tp-original-image-v1-mt-36",
-  "country": "mt",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-mt-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traditional_Maltese_pastry_-_pastizzi.jpg",
-  "prompt": "しゃしんの マルタの パイの ような たべものは どれ？",
-  "choices": [
-   "クロワッサン",
-   "パスティッツィ",
-   "プレッツェル",
-   "ベーグル"
-  ],
-  "correctIndex": 1,
-  "explanation": "パスティッツィは マルタの ぐが はいった パイの ような たべものです。",
-  "translations": {
-   "en": {
-    "prompt": "Which Maltese baked pastry is shown?",
+  {
+    "id": "tp-original-image-v1-mt-36",
+    "country": "mt",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-mt-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traditional_Maltese_pastry_-_pastizzi.jpg",
+    "prompt": "しゃしんの マルタの パイの ような たべものは どれ？",
     "choices": [
-     "Croissant",
-     "Pastizzi",
-     "Pretzel",
-     "Bagel"
+      "クロワッサン",
+      "パスティッツィ",
+      "プレッツェル",
+      "ベーグル"
     ],
-    "explanation": "Pastizzi are traditional Maltese filled pastries."
-   }
+    "correctIndex": 1,
+    "explanation": "パスティッツィは マルタの ぐが はいった パイの ような たべものです。",
+    "translations": {
+      "en": {
+        "prompt": "Which Maltese baked pastry is shown?",
+        "choices": [
+          "Croissant",
+          "Pastizzi",
+          "Pretzel",
+          "Bagel"
+        ],
+        "explanation": "Pastizzi are traditional Maltese filled pastries."
+      }
+    },
+    "observationJa": "やきあげた パスティッツィです。",
+    "observationEn": "The photograph shows baked pastizzi."
   },
-  "observationJa": "やきあげた パスティッツィです。",
-  "observationEn": "The photograph shows baked pastizzi."
- },
- {
-  "id": "tp-original-image-v1-lt-37",
-  "country": "lt",
-  "gradeBand": "middle",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-lt-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cepelinai_1%2C_Vilnius%2C_Lithuania_-_Diliff.jpg",
-  "prompt": "写真のツェペリナイのような具入りの料理について、中身を確かめるために最も適切な方法は？",
-  "choices": [
-   "外側の色だけで判断する",
-   "皿の形から判断する",
-   "切った断面や材料表示を確認する",
-   "料理名の長さで判断する"
-  ],
-  "correctIndex": 2,
-  "explanation": "外見だけでは包まれた具の種類を断定できない。断面や材料表示、レシピを確かめるとよい。",
-  "translations": {
-   "en": {
-    "prompt": "What is the best way to identify the filling of a dish such as the cepelinai shown?",
+  {
+    "id": "tp-original-image-v1-lt-37",
+    "country": "lt",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-lt-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cepelinai_1%2C_Vilnius%2C_Lithuania_-_Diliff.jpg",
+    "prompt": "写真のツェペリナイのような具入りの料理について、中身を確かめるために最も適切な方法は？",
     "choices": [
-     "Judge only from its outer colour",
-     "Judge from the shape of the plate",
-     "Inspect a cut section or an ingredient list",
-     "Judge from the length of its name"
+      "外側の色だけで判断する",
+      "皿の形から判断する",
+      "切った断面や材料表示を確認する",
+      "料理名の長さで判断する"
     ],
-    "explanation": "The exterior alone cannot establish the filling. A cut section, ingredient list or recipe provides better evidence."
-   }
+    "correctIndex": 2,
+    "explanation": "外見だけでは包まれた具の種類を断定できない。断面や材料表示、レシピを確かめるとよい。",
+    "translations": {
+      "en": {
+        "prompt": "What is the best way to identify the filling of a dish such as the cepelinai shown?",
+        "choices": [
+          "Judge only from its outer colour",
+          "Judge from the shape of the plate",
+          "Inspect a cut section or an ingredient list",
+          "Judge from the length of its name"
+        ],
+        "explanation": "The exterior alone cannot establish the filling. A cut section, ingredient list or recipe provides better evidence."
+      }
+    },
+    "observationJa": "ビリニュスで提供されたツェペリナイが写っている。",
+    "observationEn": "The photograph shows cepelinai served in Vilnius."
   },
-  "observationJa": "ビリニュスで提供されたツェペリナイが写っている。",
-  "observationEn": "The photograph shows cepelinai served in Vilnius."
- },
- {
-  "id": "tp-original-image-v1-sa-38",
-  "country": "sa",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-sa-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kabsa_1.JPG",
-  "prompt": "しゃしんの カブサは どんな りょうり？",
-  "choices": [
-   "くだものの サラダ",
-   "パンの サンドイッチ",
-   "めんの スープ",
-   "にくと ごはんの りょうり"
-  ],
-  "correctIndex": 3,
-  "explanation": "カブサは スパイスで あじを つけた ごはんと にくなどを あわせる りょうりです。",
-  "translations": {
-   "en": {
-    "prompt": "What kind of dish is the kabsa shown?",
+  {
+    "id": "tp-original-image-v1-sa-38",
+    "country": "sa",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-sa-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kabsa_1.JPG",
+    "prompt": "しゃしんの カブサは どんな りょうり？",
     "choices": [
-     "A fruit salad",
-     "A bread sandwich",
-     "A noodle soup",
-     "A meat and rice dish"
+      "くだものの サラダ",
+      "パンの サンドイッチ",
+      "めんの スープ",
+      "にくと ごはんの りょうり"
     ],
-    "explanation": "Kabsa combines spiced rice with meat or other ingredients."
-   }
+    "correctIndex": 3,
+    "explanation": "カブサは スパイスで あじを つけた ごはんと にくなどを あわせる りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of dish is the kabsa shown?",
+        "choices": [
+          "A fruit salad",
+          "A bread sandwich",
+          "A noodle soup",
+          "A meat and rice dish"
+        ],
+        "explanation": "Kabsa combines spiced rice with meat or other ingredients."
+      }
+    },
+    "observationJa": "にくと ごはんの カブサです。",
+    "observationEn": "The photo shows kabsa with meat and rice."
   },
-  "observationJa": "にくと ごはんの カブサです。",
-  "observationEn": "The photo shows kabsa with meat and rice."
- },
- {
-  "id": "tp-original-image-v1-tw-39",
-  "country": "tw",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-tw-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taiwanese_Beef_Noodle_Soup.jpg",
-  "prompt": "しゃしんの りょうりには、なにが はいっている？",
-  "choices": [
-   "めんと にく",
-   "パンと ジャム",
-   "ごはんと のり",
-   "ポテトと チーズ"
-  ],
-  "correctIndex": 0,
-  "explanation": "たいわんの ニュウロウミェンは、ぎゅうにくと めんを スープで たべる りょうりです。",
-  "translations": {
-   "en": {
-    "prompt": "What is in the dish shown?",
+  {
+    "id": "tp-original-image-v1-tw-39",
+    "country": "tw",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-tw-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taiwanese_Beef_Noodle_Soup.jpg",
+    "prompt": "しゃしんの りょうりには、なにが はいっている？",
     "choices": [
-     "Noodles and meat",
-     "Bread and jam",
-     "Rice and seaweed",
-     "Potatoes and cheese"
+      "めんと にく",
+      "パンと ジャム",
+      "ごはんと のり",
+      "ポテトと チーズ"
     ],
-    "explanation": "Taiwanese beef noodle soup contains beef and noodles in broth."
-   }
+    "correctIndex": 0,
+    "explanation": "たいわんの ニュウロウミェンは、ぎゅうにくと めんを スープで たべる りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "What is in the dish shown?",
+        "choices": [
+          "Noodles and meat",
+          "Bread and jam",
+          "Rice and seaweed",
+          "Potatoes and cheese"
+        ],
+        "explanation": "Taiwanese beef noodle soup contains beef and noodles in broth."
+      }
+    },
+    "observationJa": "スープに めんと おおきな にくが はいっています。",
+    "observationEn": "Noodles and large pieces of meat are visible in the soup."
   },
-  "observationJa": "スープに めんと おおきな にくが はいっています。",
-  "observationEn": "Noodles and large pieces of meat are visible in the soup."
- },
- {
-  "id": "tp-original-image-v1-cz-40",
-  "country": "cz",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-cz-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sv%C3%AD%C4%8Dkov%C3%A1.jpg",
-  "prompt": "しゃしんの チェコの りょうりには、なにが そえられている？",
-  "choices": [
-   "ほそい めん",
-   "まるく きった クネドリーキ",
-   "フライドポテト",
-   "サラダの は"
-  ],
-  "correctIndex": 1,
-  "explanation": "スヴィーチコヴァーには、パンの ような クネドリーキを そえる ことが おおいです。",
-  "translations": {
-   "en": {
-    "prompt": "What is served beside the meat in this Czech dish?",
+  {
+    "id": "tp-original-image-v1-cz-40",
+    "country": "cz",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-cz-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sv%C3%AD%C4%8Dkov%C3%A1.jpg",
+    "prompt": "しゃしんの チェコの りょうりには、なにが そえられている？",
     "choices": [
-     "Thin noodles",
-     "Round slices of dumplings",
-     "French fries",
-     "Salad leaves"
+      "ほそい めん",
+      "まるく きった クネドリーキ",
+      "フライドポテト",
+      "サラダの は"
     ],
-    "explanation": "Svíčková is often served with sliced bread dumplings."
-   }
+    "correctIndex": 1,
+    "explanation": "スヴィーチコヴァーには、パンの ような クネドリーキを そえる ことが おおいです。",
+    "translations": {
+      "en": {
+        "prompt": "What is served beside the meat in this Czech dish?",
+        "choices": [
+          "Thin noodles",
+          "Round slices of dumplings",
+          "French fries",
+          "Salad leaves"
+        ],
+        "explanation": "Svíčková is often served with sliced bread dumplings."
+      }
+    },
+    "observationJa": "にくと ソースの となりに まるく きった クネドリーキが あります。",
+    "observationEn": "Round slices of dumplings sit beside the meat and sauce."
   },
-  "observationJa": "にくと ソースの となりに まるく きった クネドリーキが あります。",
-  "observationEn": "Round slices of dumplings sit beside the meat and sauce."
- },
- {
-  "id": "tp-original-image-v1-nl-41",
-  "country": "nl",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-nl-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stroopwafels.jpg",
-  "prompt": "しゃしんの オランダの ワッフルは どれ？",
-  "choices": [
-   "ベルギーワッフル",
-   "パンケーキ",
-   "ストロープワッフル",
-   "クレープ"
-  ],
-  "correctIndex": 2,
-  "explanation": "ストロープワッフルは うすい ワッフルで シロップを はさんだ おかしです。",
-  "translations": {
-   "en": {
-    "prompt": "Which Dutch waffle is shown?",
+  {
+    "id": "tp-original-image-v1-nl-41",
+    "country": "nl",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-nl-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stroopwafels.jpg",
+    "prompt": "しゃしんの オランダの ワッフルは どれ？",
     "choices": [
-     "Belgian waffle",
-     "Pancake",
-     "Stroopwafel",
-     "Crêpe"
+      "ベルギーワッフル",
+      "パンケーキ",
+      "ストロープワッフル",
+      "クレープ"
     ],
-    "explanation": "Stroopwafels consist of thin waffles with syrup between them."
-   }
+    "correctIndex": 2,
+    "explanation": "ストロープワッフルは うすい ワッフルで シロップを はさんだ おかしです。",
+    "translations": {
+      "en": {
+        "prompt": "Which Dutch waffle is shown?",
+        "choices": [
+          "Belgian waffle",
+          "Pancake",
+          "Stroopwafel",
+          "Crêpe"
+        ],
+        "explanation": "Stroopwafels consist of thin waffles with syrup between them."
+      }
+    },
+    "observationJa": "うすい ストロープワッフルです。",
+    "observationEn": "The photo shows thin stroopwafels."
   },
-  "observationJa": "うすい ストロープワッフルです。",
-  "observationEn": "The photo shows thin stroopwafels."
- },
- {
-  "id": "tp-original-image-v1-et-42",
-  "country": "et",
-  "gradeBand": "middle",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-et-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Injera.jpg",
-  "prompt": "写真のエチオピアのインジェラを、付け合わせと一緒に食べる方法として伝統的なのはどれ？",
-  "choices": [
-   "丸ごと飲み込む",
-   "パンを細かく削って飲み物にする",
-   "先にすべて焼き直す",
-   "パンをちぎって付け合わせをすくう"
-  ],
-  "correctIndex": 3,
-  "explanation": "インジェラはちぎって料理を包んだりすくったりして食べることが多い。",
-  "translations": {
-   "en": {
-    "prompt": "How is injera traditionally eaten with the dishes served alongside it?",
+  {
+    "id": "tp-original-image-v1-et-42",
+    "country": "et",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-et-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Injera.jpg",
+    "prompt": "写真のエチオピアのインジェラを、付け合わせと一緒に食べる方法として伝統的なのはどれ？",
     "choices": [
-     "Swallow the whole flatbread",
-     "Grate it into a drink",
-     "Bake it all again before eating",
-     "Tear off pieces to scoop up food"
+      "丸ごと飲み込む",
+      "パンを細かく削って飲み物にする",
+      "先にすべて焼き直す",
+      "パンをちぎって付け合わせをすくう"
     ],
-    "explanation": "Pieces of injera are commonly used to scoop up accompanying dishes."
-   }
+    "correctIndex": 3,
+    "explanation": "インジェラはちぎって料理を包んだりすくったりして食べることが多い。",
+    "translations": {
+      "en": {
+        "prompt": "How is injera traditionally eaten with the dishes served alongside it?",
+        "choices": [
+          "Swallow the whole flatbread",
+          "Grate it into a drink",
+          "Bake it all again before eating",
+          "Tear off pieces to scoop up food"
+        ],
+        "explanation": "Pieces of injera are commonly used to scoop up accompanying dishes."
+      }
+    },
+    "observationJa": "インジェラと付け合わせの料理が写っている。",
+    "observationEn": "Injera is shown with accompanying dishes."
   },
-  "observationJa": "インジェラと付け合わせの料理が写っている。",
-  "observationEn": "Injera is shown with accompanying dishes."
- },
- {
-  "id": "tp-original-image-v1-cr-43",
-  "country": "cr",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-cr-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallo_pinto_cr.jpg",
-  "prompt": "しゃしんの まんなかの ガジョ・ピントは、どんな りょうり？",
-  "choices": [
-   "ごはんと まめを あわせた りょうり",
-   "パンと チーズの りょうり",
-   "めんと たまごの りょうり",
-   "くだものと ヨーグルトの りょうり"
-  ],
-  "correctIndex": 0,
-  "explanation": "ガジョ・ピントは ごはんと まめを あわせた りょうりで、コスタリカの あさごはんにも よく でます。",
-  "translations": {
-   "en": {
-    "prompt": "What is the gallo pinto in the centre of the photo?",
+  {
+    "id": "tp-original-image-v1-cr-43",
+    "country": "cr",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-cr-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallo_pinto_cr.jpg",
+    "prompt": "しゃしんの まんなかの ガジョ・ピントは、どんな りょうり？",
     "choices": [
-     "A dish of rice and beans",
-     "A dish of bread and cheese",
-     "A dish of noodles and eggs",
-     "A dish of fruit and yogurt"
+      "ごはんと まめを あわせた りょうり",
+      "パンと チーズの りょうり",
+      "めんと たまごの りょうり",
+      "くだものと ヨーグルトの りょうり"
     ],
-    "explanation": "Gallo pinto combines rice and beans and is a common Costa Rican breakfast dish."
-   }
+    "correctIndex": 0,
+    "explanation": "ガジョ・ピントは ごはんと まめを あわせた りょうりで、コスタリカの あさごはんにも よく でます。",
+    "translations": {
+      "en": {
+        "prompt": "What is the gallo pinto in the centre of the photo?",
+        "choices": [
+          "A dish of rice and beans",
+          "A dish of bread and cheese",
+          "A dish of noodles and eggs",
+          "A dish of fruit and yogurt"
+        ],
+        "explanation": "Gallo pinto combines rice and beans and is a common Costa Rican breakfast dish."
+      }
+    },
+    "observationJa": "あさごはんの まんなかに ごはんと まめが あります。",
+    "observationEn": "Rice and beans are visible in the centre of the breakfast plate."
   },
-  "observationJa": "あさごはんの まんなかに ごはんと まめが あります。",
-  "observationEn": "Rice and beans are visible in the centre of the breakfast plate."
- },
- {
-  "id": "tp-original-image-v1-co-44",
-  "country": "co",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-co-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arepas_2.jpg",
-  "prompt": "しゃしんの コロンビアの たべものは どれ？",
-  "choices": [
-   "バゲット",
-   "アレパ",
-   "クロワッサン",
-   "ベーグル"
-  ],
-  "correctIndex": 1,
-  "explanation": "アレパは とうもろこしの きじで つくる たいらな たべものです。",
-  "translations": {
-   "en": {
-    "prompt": "Which Colombian food is shown?",
+  {
+    "id": "tp-original-image-v1-co-44",
+    "country": "co",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-co-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arepas_2.jpg",
+    "prompt": "しゃしんの コロンビアの たべものは どれ？",
     "choices": [
-     "Baguette",
-     "Arepa",
-     "Croissant",
-     "Bagel"
+      "バゲット",
+      "アレパ",
+      "クロワッサン",
+      "ベーグル"
     ],
-    "explanation": "Arepas are flat corn cakes."
-   }
+    "correctIndex": 1,
+    "explanation": "アレパは とうもろこしの きじで つくる たいらな たべものです。",
+    "translations": {
+      "en": {
+        "prompt": "Which Colombian food is shown?",
+        "choices": [
+          "Baguette",
+          "Arepa",
+          "Croissant",
+          "Bagel"
+        ],
+        "explanation": "Arepas are flat corn cakes."
+      }
+    },
+    "observationJa": "コロンビアで うられている アレパです。",
+    "observationEn": "Arepas are shown for sale in Colombia."
   },
-  "observationJa": "コロンビアで うられている アレパです。",
-  "observationEn": "Arepas are shown for sale in Colombia."
- },
- {
-  "id": "tp-original-image-v1-th-45",
-  "country": "th",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-th-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pad_Thai_in_Thailand.jpg",
-  "prompt": "しゃしんの パッタイは、どんな りょうり？",
-  "choices": [
-   "ごはんの スープ",
-   "パンの サンドイッチ",
-   "めんを いためた りょうり",
-   "くだものの サラダ"
-  ],
-  "correctIndex": 2,
-  "explanation": "パッタイは タイの めんを いためた りょうりです。",
-  "translations": {
-   "en": {
-    "prompt": "What kind of dish is pad Thai, shown here?",
+  {
+    "id": "tp-original-image-v1-th-45",
+    "country": "th",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-th-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pad_Thai_in_Thailand.jpg",
+    "prompt": "しゃしんの パッタイは、どんな りょうり？",
     "choices": [
-     "Rice soup",
-     "A bread sandwich",
-     "A stir-fried noodle dish",
-     "A fruit salad"
+      "ごはんの スープ",
+      "パンの サンドイッチ",
+      "めんを いためた りょうり",
+      "くだものの サラダ"
     ],
-    "explanation": "Pad Thai is a Thai stir-fried noodle dish."
-   }
+    "correctIndex": 2,
+    "explanation": "パッタイは タイの めんを いためた りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of dish is pad Thai, shown here?",
+        "choices": [
+          "Rice soup",
+          "A bread sandwich",
+          "A stir-fried noodle dish",
+          "A fruit salad"
+        ],
+        "explanation": "Pad Thai is a Thai stir-fried noodle dish."
+      }
+    },
+    "observationJa": "タイの パッタイが うつっています。",
+    "observationEn": "The photo shows pad Thai in Thailand."
   },
-  "observationJa": "タイの パッタイが うつっています。",
-  "observationEn": "The photo shows pad Thai in Thailand."
- },
- {
-  "id": "tp-original-image-v1-cu-46",
-  "country": "cu",
-  "gradeBand": "middle",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-cu-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cubanfood.jpg",
-  "prompt": "写真左側のロパ・ビエハでは、肉はどのような形になっている？",
-  "choices": [
-   "大きな球形",
-   "薄い円盤状",
-   "四角いブロック状",
-   "細く裂かれた形"
-  ],
-  "correctIndex": 3,
-  "explanation": "ロパ・ビエハは肉を細く裂いて煮込む料理。写真左側にその形状が見える。",
-  "translations": {
-   "en": {
-    "prompt": "What shape is the meat in the ropa vieja on the left of the photograph?",
+  {
+    "id": "tp-original-image-v1-cu-46",
+    "country": "cu",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-cu-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cubanfood.jpg",
+    "prompt": "写真左側のロパ・ビエハでは、肉はどのような形になっている？",
     "choices": [
-     "Large balls",
-     "Thin discs",
-     "Square blocks",
-     "Shredded strands"
+      "大きな球形",
+      "薄い円盤状",
+      "四角いブロック状",
+      "細く裂かれた形"
     ],
-    "explanation": "Ropa vieja uses shredded meat; the strands are visible on the left."
-   }
+    "correctIndex": 3,
+    "explanation": "ロパ・ビエハは肉を細く裂いて煮込む料理。写真左側にその形状が見える。",
+    "translations": {
+      "en": {
+        "prompt": "What shape is the meat in the ropa vieja on the left of the photograph?",
+        "choices": [
+          "Large balls",
+          "Thin discs",
+          "Square blocks",
+          "Shredded strands"
+        ],
+        "explanation": "Ropa vieja uses shredded meat; the strands are visible on the left."
+      }
+    },
+    "observationJa": "左側に細く裂いた肉の料理が見える。",
+    "observationEn": "A dish of shredded meat appears on the left."
   },
-  "observationJa": "左側に細く裂いた肉の料理が見える。",
-  "observationEn": "A dish of shredded meat appears on the left."
- },
- {
-  "id": "tp-original-image-v1-pe-47",
-  "country": "pe",
-  "gradeBand": "middle",
-  "domain": "lifeCulture",
-  "parentId": "tp-editorial-v1-pe-ceviche",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceviche_at_Peru.jpg",
-  "prompt": "写真のセビーチェについて、魚が生の状態からどのような処理を受けたか確認するには、何が必要？",
-  "choices": [
-   "調理手順や材料を確認する",
-   "皿の模様を確認する",
-   "撮影時刻だけを確認する",
-   "写真の横幅を測る"
-  ],
-  "correctIndex": 0,
-  "explanation": "セビーチェは一般に魚を柑橘果汁などでマリネするが、写真だけでは実際の調理手順を断定できない。",
-  "translations": {
-   "en": {
-    "prompt": "How can you establish how the fish in the pictured ceviche was prepared?",
+  {
+    "id": "tp-original-image-v1-pe-47",
+    "country": "pe",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-editorial-v1-pe-ceviche",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceviche_at_Peru.jpg",
+    "prompt": "写真のセビーチェについて、魚が生の状態からどのような処理を受けたか確認するには、何が必要？",
     "choices": [
-     "Check the recipe or preparation steps",
-     "Check the pattern on the plate",
-     "Check only the time of the photo",
-     "Measure the width of the image"
+      "調理手順や材料を確認する",
+      "皿の模様を確認する",
+      "撮影時刻だけを確認する",
+      "写真の横幅を測る"
     ],
-    "explanation": "Ceviche is typically marinated in citrus juice, but a photograph alone cannot establish its actual preparation steps."
-   }
+    "correctIndex": 0,
+    "explanation": "セビーチェは一般に魚を柑橘果汁などでマリネするが、写真だけでは実際の調理手順を断定できない。",
+    "translations": {
+      "en": {
+        "prompt": "How can you establish how the fish in the pictured ceviche was prepared?",
+        "choices": [
+          "Check the recipe or preparation steps",
+          "Check the pattern on the plate",
+          "Check only the time of the photo",
+          "Measure the width of the image"
+        ],
+        "explanation": "Ceviche is typically marinated in citrus juice, but a photograph alone cannot establish its actual preparation steps."
+      }
+    },
+    "observationJa": "ペルーのリマで提供されたセビーチェが写っている。",
+    "observationEn": "The image shows ceviche served in Lima, Peru."
   },
-  "observationJa": "ペルーのリマで提供されたセビーチェが写っている。",
-  "observationEn": "The image shows ceviche served in Lima, Peru."
- },
- {
-  "id": "tp-original-image-v1-pl-48",
-  "country": "pl",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-pl-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pierogi_07-01.JPG",
-  "prompt": "しゃしんの ポーランドの つつんだ りょうりは どれ？",
-  "choices": [
-   "ラザニア",
-   "ピエロギ",
-   "ピザ",
-   "リゾット"
-  ],
-  "correctIndex": 1,
-  "explanation": "ピエロギは かわで ぐを つつんだ りょうりです。ゆでて たべる ことが おおいです。",
-  "translations": {
-   "en": {
-    "prompt": "Which Polish filled dumplings are shown?",
+  {
+    "id": "tp-original-image-v1-pl-48",
+    "country": "pl",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-pl-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pierogi_07-01.JPG",
+    "prompt": "しゃしんの ポーランドの つつんだ りょうりは どれ？",
     "choices": [
-     "Lasagna",
-     "Pierogi",
-     "Pizza",
-     "Risotto"
+      "ラザニア",
+      "ピエロギ",
+      "ピザ",
+      "リゾット"
     ],
-    "explanation": "Pierogi are filled dumplings that are often boiled."
-   }
+    "correctIndex": 1,
+    "explanation": "ピエロギは かわで ぐを つつんだ りょうりです。ゆでて たべる ことが おおいです。",
+    "translations": {
+      "en": {
+        "prompt": "Which Polish filled dumplings are shown?",
+        "choices": [
+          "Lasagna",
+          "Pierogi",
+          "Pizza",
+          "Risotto"
+        ],
+        "explanation": "Pierogi are filled dumplings that are often boiled."
+      }
+    },
+    "observationJa": "ゆでた ピエロギが うつっています。",
+    "observationEn": "The photo shows boiled pierogi."
   },
-  "observationJa": "ゆでた ピエロギが うつっています。",
-  "observationEn": "The photo shows boiled pierogi."
- },
- {
-  "id": "tp-original-image-v1-mk-49",
-  "country": "mk",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-mk-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grav%C4%8De_na_tav%C4%8De.jpg",
-  "prompt": "しゃしんの みぎがわの うつわに はいった りょうりは、なにを つかった もの？",
-  "choices": [
-   "めん",
-   "パン",
-   "まめ",
-   "くだもの"
-  ],
-  "correctIndex": 2,
-  "explanation": "タフチェ・グラフチェは まめを つかう きたマケドニアの りょうりです。",
-  "translations": {
-   "en": {
-    "prompt": "What is the main ingredient of the dish in the earthenware bowl on the right?",
+  {
+    "id": "tp-original-image-v1-mk-49",
+    "country": "mk",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-mk-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grav%C4%8De_na_tav%C4%8De.jpg",
+    "prompt": "しゃしんの みぎがわの うつわに はいった りょうりは、なにを つかった もの？",
     "choices": [
-     "Noodles",
-     "Bread",
-     "Beans",
-     "Fruit"
+      "めん",
+      "パン",
+      "まめ",
+      "くだもの"
     ],
-    "explanation": "Tavče gravče is a North Macedonian bean dish."
-   }
+    "correctIndex": 2,
+    "explanation": "タフチェ・グラフチェは まめを つかう きたマケドニアの りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "What is the main ingredient of the dish in the earthenware bowl on the right?",
+        "choices": [
+          "Noodles",
+          "Bread",
+          "Beans",
+          "Fruit"
+        ],
+        "explanation": "Tavče gravče is a North Macedonian bean dish."
+      }
+    },
+    "observationJa": "みぎがわの うつわに まめの りょうりが あります。",
+    "observationEn": "A bean dish is visible in the earthenware bowl on the right."
   },
-  "observationJa": "みぎがわの うつわに まめの りょうりが あります。",
-  "observationEn": "A bean dish is visible in the earthenware bowl on the right."
- },
- {
-  "id": "tp-original-image-v1-bg-50",
-  "country": "bg",
-  "gradeBand": "middle",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-bg-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banitsa_and_yogurt.jpg",
-  "prompt": "写真のブルガリアのバニツァについて、層状の生地に具を入れて焼く調理法に最も近いものはどれ？",
-  "choices": [
-   "米を蒸して成形する",
-   "野菜を煮て裏ごしする",
-   "豆を水に浸して発芽させる",
-   "薄い生地を重ねて焼く"
-  ],
-  "correctIndex": 3,
-  "explanation": "バニツァは薄い生地にチーズなどを合わせて焼く伝統的な料理である。",
-  "translations": {
-   "en": {
-    "prompt": "Which preparation method best matches Bulgarian banitsa in the photograph?",
+  {
+    "id": "tp-original-image-v1-bg-50",
+    "country": "bg",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-bg-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banitsa_and_yogurt.jpg",
+    "prompt": "写真のブルガリアのバニツァについて、層状の生地に具を入れて焼く調理法に最も近いものはどれ？",
     "choices": [
-     "Steam and shape rice",
-     "Boil and purée vegetables",
-     "Soak beans until they sprout",
-     "Layer and bake thin sheets of dough"
+      "米を蒸して成形する",
+      "野菜を煮て裏ごしする",
+      "豆を水に浸して発芽させる",
+      "薄い生地を重ねて焼く"
     ],
-    "explanation": "Banitsa is traditionally made by baking thin dough with fillings such as cheese."
-   }
+    "correctIndex": 3,
+    "explanation": "バニツァは薄い生地にチーズなどを合わせて焼く伝統的な料理である。",
+    "translations": {
+      "en": {
+        "prompt": "Which preparation method best matches Bulgarian banitsa in the photograph?",
+        "choices": [
+          "Steam and shape rice",
+          "Boil and purée vegetables",
+          "Soak beans until they sprout",
+          "Layer and bake thin sheets of dough"
+        ],
+        "explanation": "Banitsa is traditionally made by baking thin dough with fillings such as cheese."
+      }
+    },
+    "observationJa": "バニツァとヨーグルト飲料が写っている。",
+    "observationEn": "The image shows banitsa and a yogurt drink."
   },
-  "observationJa": "バニツァとヨーグルト飲料が写っている。",
-  "observationEn": "The image shows banitsa and a yogurt drink."
- },
- {
-  "id": "tp-original-image-v1-ls-51",
-  "country": "ls",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-ls-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mokorotlo.jpg",
-  "prompt": "しゃしんの レソトの ぼうしは、どんな かたちを している？",
-  "choices": [
-   "つつの かたち",
-   "うえが ほそくなる かたち",
-   "たいらな しかく",
-   "まるい ボールの かたち"
-  ],
-  "correctIndex": 1,
-  "explanation": "モコロトロは くさなどを あんで つくる、うえが ほそくなる かたちの ぼうしです。",
-  "translations": {
-   "en": {
-    "prompt": "What is the shape of the traditional Lesotho hat in the photo?",
+  {
+    "id": "tp-original-image-v1-ls-51",
+    "country": "ls",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ls-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mokorotlo.jpg",
+    "prompt": "しゃしんの レソトの ぼうしは、どんな かたちを している？",
     "choices": [
-     "A cylinder",
-     "A cone that narrows towards the top",
-     "A flat square",
-     "A sphere"
+      "つつの かたち",
+      "うえが ほそくなる かたち",
+      "たいらな しかく",
+      "まるい ボールの かたち"
     ],
-    "explanation": "The mokorotlo is a woven hat with a conical shape."
-   }
+    "correctIndex": 1,
+    "explanation": "モコロトロは くさなどを あんで つくる、うえが ほそくなる かたちの ぼうしです。",
+    "translations": {
+      "en": {
+        "prompt": "What is the shape of the traditional Lesotho hat in the photo?",
+        "choices": [
+          "A cylinder",
+          "A cone that narrows towards the top",
+          "A flat square",
+          "A sphere"
+        ],
+        "explanation": "The mokorotlo is a woven hat with a conical shape."
+      }
+    },
+    "observationJa": "うえが ほそく、したが ひろい あみものの ぼうしです。",
+    "observationEn": "The woven hat has a wide base and a narrow top."
   },
-  "observationJa": "うえが ほそく、したが ひろい あみものの ぼうしです。",
-  "observationEn": "The woven hat has a wide base and a narrow top."
- },
- {
-  "id": "tp-original-image-v1-gt-52",
-  "country": "gt",
-  "gradeBand": "middle",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-gt-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marimba_MET_MUS805A.jpg",
-  "prompt": "写真のマリンバで、上に並ぶ木の音板の下にある共鳴器にはどのような役割がある？",
-  "choices": [
-   "音板を冷やす",
-   "楽器の色を変える",
-   "音板の響きを豊かにする",
-   "音板を回転させる"
-  ],
-  "correctIndex": 2,
-  "explanation": "共鳴器は音板の振動による音を響かせる。写真はメトロポリタン美術館所蔵の、グアテマラ製と推定されるマリンバ。",
-  "translations": {
-   "en": {
-    "prompt": "What is the function of the resonators below the wooden bars in the pictured marimba?",
+  {
+    "id": "tp-original-image-v1-gt-52",
+    "country": "gt",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-gt-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marimba_MET_MUS805A.jpg",
+    "prompt": "写真のマリンバで、上に並ぶ木の音板の下にある共鳴器にはどのような役割がある？",
     "choices": [
-     "Cool the bars",
-     "Change the instrument's colour",
-     "Enhance the resonance of the bars",
-     "Rotate the bars"
+      "音板を冷やす",
+      "楽器の色を変える",
+      "音板の響きを豊かにする",
+      "音板を回転させる"
     ],
-    "explanation": "Resonators reinforce the sound of the vibrating bars. This museum instrument is identified as possibly Guatemalan."
-   }
+    "correctIndex": 2,
+    "explanation": "共鳴器は音板の振動による音を響かせる。写真はメトロポリタン美術館所蔵の、グアテマラ製と推定されるマリンバ。",
+    "translations": {
+      "en": {
+        "prompt": "What is the function of the resonators below the wooden bars in the pictured marimba?",
+        "choices": [
+          "Cool the bars",
+          "Change the instrument's colour",
+          "Enhance the resonance of the bars",
+          "Rotate the bars"
+        ],
+        "explanation": "Resonators reinforce the sound of the vibrating bars. This museum instrument is identified as possibly Guatemalan."
+      }
+    },
+    "observationJa": "木の音板の下に長さの異なる共鳴器が並ぶ。",
+    "observationEn": "Resonators of different lengths sit below the wooden bars."
   },
-  "observationJa": "木の音板の下に長さの異なる共鳴器が並ぶ。",
-  "observationEn": "Resonators of different lengths sit below the wooden bars."
- },
- {
-  "id": "tp-original-image-v1-br-53",
-  "country": "br",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-br-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feijoada.JPG",
-  "prompt": "しゃしんの ブラジルの フェイジョアーダは、どんな りょうり？",
-  "choices": [
-   "くだものの ケーキ",
-   "さかなの すし",
-   "たまごの サンドイッチ",
-   "まめと にくの にこみ"
-  ],
-  "correctIndex": 3,
-  "explanation": "フェイジョアーダは まめと にくを にこんだ ブラジルの りょうりです。",
-  "translations": {
-   "en": {
-    "prompt": "What kind of dish is the Brazilian feijoada shown?",
+  {
+    "id": "tp-original-image-v1-br-53",
+    "country": "br",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-br-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feijoada.JPG",
+    "prompt": "しゃしんの ブラジルの フェイジョアーダは、どんな りょうり？",
     "choices": [
-     "A fruit cake",
-     "Fish sushi",
-     "An egg sandwich",
-     "A bean and meat stew"
+      "くだものの ケーキ",
+      "さかなの すし",
+      "たまごの サンドイッチ",
+      "まめと にくの にこみ"
     ],
-    "explanation": "Feijoada is a Brazilian stew of beans and meat."
-   }
+    "correctIndex": 3,
+    "explanation": "フェイジョアーダは まめと にくを にこんだ ブラジルの りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of dish is the Brazilian feijoada shown?",
+        "choices": [
+          "A fruit cake",
+          "Fish sushi",
+          "An egg sandwich",
+          "A bean and meat stew"
+        ],
+        "explanation": "Feijoada is a Brazilian stew of beans and meat."
+      }
+    },
+    "observationJa": "まめと にくの にこみりょうりが うつっています。",
+    "observationEn": "The photo shows a stew of beans and meat."
   },
-  "observationJa": "まめと にくの にこみりょうりが うつっています。",
-  "observationEn": "The photo shows a stew of beans and meat."
- },
- {
-  "id": "tp-original-image-v1-cy-54",
-  "country": "cy",
-  "gradeBand": "middle",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-cy-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halloumi.jpg",
-  "prompt": "写真のハルーミは加熱前のチーズである。加熱したときに形を保ちやすいか調べる方法として最も適切なのは？",
-  "choices": [
-   "同じ条件で別のチーズと加熱し、形の変化を比べる",
-   "包装の色だけを比べる",
-   "冷蔵庫に入れたまま重さを比べる",
-   "産地の名前の長さを比べる"
-  ],
-  "correctIndex": 0,
-  "explanation": "同じ温度と時間で加熱し、形の変化を比較すると、加熱時の性質を調べられる。",
-  "translations": {
-   "en": {
-    "prompt": "The halloumi shown is uncooked. How could you test whether it holds its shape when heated?",
+  {
+    "id": "tp-original-image-v1-cy-54",
+    "country": "cy",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-cy-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halloumi.jpg",
+    "prompt": "写真のハルーミは加熱前のチーズである。加熱したときに形を保ちやすいか調べる方法として最も適切なのは？",
     "choices": [
-     "Heat it and another cheese under equal conditions and compare their shapes",
-     "Compare only the packaging colours",
-     "Compare their weights while refrigerated",
-     "Compare the lengths of their place names"
+      "同じ条件で別のチーズと加熱し、形の変化を比べる",
+      "包装の色だけを比べる",
+      "冷蔵庫に入れたまま重さを比べる",
+      "産地の名前の長さを比べる"
     ],
-    "explanation": "Heating both cheeses at the same temperature for the same time makes their changes in shape comparable."
-   }
+    "correctIndex": 0,
+    "explanation": "同じ温度と時間で加熱し、形の変化を比較すると、加熱時の性質を調べられる。",
+    "translations": {
+      "en": {
+        "prompt": "The halloumi shown is uncooked. How could you test whether it holds its shape when heated?",
+        "choices": [
+          "Heat it and another cheese under equal conditions and compare their shapes",
+          "Compare only the packaging colours",
+          "Compare their weights while refrigerated",
+          "Compare the lengths of their place names"
+        ],
+        "explanation": "Heating both cheeses at the same temperature for the same time makes their changes in shape comparable."
+      }
+    },
+    "observationJa": "加熱前のハルーミが写っている。",
+    "observationEn": "The photo shows uncooked halloumi."
   },
-  "observationJa": "加熱前のハルーミが写っている。",
-  "observationEn": "The photo shows uncooked halloumi."
- },
- {
-  "id": "tp-original-image-v1-ge-55",
-  "country": "ge",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-ge-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khachapuri.jpg",
-  "prompt": "しゃしんの ジョージアの パンりょうりの なまえは？",
-  "choices": [
-   "ピエロギ",
-   "ハチャプリ",
-   "モモ",
-   "バゲット"
-  ],
-  "correctIndex": 1,
-  "explanation": "ハチャプリは チーズを つかった ジョージアの パンりょうりです。",
-  "translations": {
-   "en": {
-    "prompt": "Which Georgian bread dish is shown?",
+  {
+    "id": "tp-original-image-v1-ge-55",
+    "country": "ge",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ge-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khachapuri.jpg",
+    "prompt": "しゃしんの ジョージアの パンりょうりの なまえは？",
     "choices": [
-     "Pierogi",
-     "Khachapuri",
-     "Momo",
-     "Baguette"
+      "ピエロギ",
+      "ハチャプリ",
+      "モモ",
+      "バゲット"
     ],
-    "explanation": "Khachapuri is a Georgian bread dish made with cheese."
-   }
+    "correctIndex": 1,
+    "explanation": "ハチャプリは チーズを つかった ジョージアの パンりょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "Which Georgian bread dish is shown?",
+        "choices": [
+          "Pierogi",
+          "Khachapuri",
+          "Momo",
+          "Baguette"
+        ],
+        "explanation": "Khachapuri is a Georgian bread dish made with cheese."
+      }
+    },
+    "observationJa": "イメレティふうの ハチャプリです。",
+    "observationEn": "The image shows Imeretian-style khachapuri."
   },
-  "observationJa": "イメレティふうの ハチャプリです。",
-  "observationEn": "The image shows Imeretian-style khachapuri."
- },
- {
-  "id": "tp-original-image-v1-il-56",
-  "country": "il",
-  "gradeBand": "middle",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-il-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hummus.jpg",
-  "prompt": "写真のフムスのように豆をなめらかなペースト状にするには、どのような調理操作が適している？",
-  "choices": [
-   "豆を丸ごと乾燥させる",
-   "豆を凍らせるだけ",
-   "柔らかくした豆をすりつぶす",
-   "豆を水に浮かべるだけ"
-  ],
-  "correctIndex": 2,
-  "explanation": "フムスは柔らかくしたひよこ豆をすりつぶし、タヒニなどと合わせて作る。",
-  "translations": {
-   "en": {
-    "prompt": "Which technique is suitable for turning beans into a smooth paste like the hummus shown?",
+  {
+    "id": "tp-original-image-v1-il-56",
+    "country": "il",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-il-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hummus.jpg",
+    "prompt": "写真のフムスのように豆をなめらかなペースト状にするには、どのような調理操作が適している？",
     "choices": [
-     "Dry the beans whole",
-     "Only freeze the beans",
-     "Purée the softened beans",
-     "Only float the beans in water"
+      "豆を丸ごと乾燥させる",
+      "豆を凍らせるだけ",
+      "柔らかくした豆をすりつぶす",
+      "豆を水に浮かべるだけ"
     ],
-    "explanation": "Hummus is made by puréeing softened chickpeas and combining them with ingredients such as tahini."
-   }
+    "correctIndex": 2,
+    "explanation": "フムスは柔らかくしたひよこ豆をすりつぶし、タヒニなどと合わせて作る。",
+    "translations": {
+      "en": {
+        "prompt": "Which technique is suitable for turning beans into a smooth paste like the hummus shown?",
+        "choices": [
+          "Dry the beans whole",
+          "Only freeze the beans",
+          "Purée the softened beans",
+          "Only float the beans in water"
+        ],
+        "explanation": "Hummus is made by puréeing softened chickpeas and combining them with ingredients such as tahini."
+      }
+    },
+    "observationJa": "フムスのペーストが写っている。",
+    "observationEn": "The photograph shows hummus paste."
   },
-  "observationJa": "フムスのペーストが写っている。",
-  "observationEn": "The photograph shows hummus paste."
- },
- {
-  "id": "tp-original-image-v1-ma-57",
-  "country": "ma",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-editorial-v1-ma-couscous",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Couscous.jpg",
-  "prompt": "しゃしんの クスクスの ちいさな つぶと いっしょに もりつけている ものは？",
-  "choices": [
-   "チョコレート",
-   "アイスクリーム",
-   "パンケーキ",
-   "やさい"
-  ],
-  "correctIndex": 3,
-  "explanation": "クスクスは ちいさな つぶを むして、やさいや にくなどと たべる ことが あります。",
-  "translations": {
-   "en": {
-    "prompt": "What is served with the small grains of couscous in this photograph?",
+  {
+    "id": "tp-original-image-v1-ma-57",
+    "country": "ma",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-editorial-v1-ma-couscous",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Couscous.jpg",
+    "prompt": "しゃしんの クスクスの ちいさな つぶと いっしょに もりつけている ものは？",
     "choices": [
-     "Chocolate",
-     "Ice cream",
-     "Pancakes",
-     "Vegetables"
+      "チョコレート",
+      "アイスクリーム",
+      "パンケーキ",
+      "やさい"
     ],
-    "explanation": "Couscous consists of small grains that are steamed and may be served with vegetables or meat."
-   }
+    "correctIndex": 3,
+    "explanation": "クスクスは ちいさな つぶを むして、やさいや にくなどと たべる ことが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What is served with the small grains of couscous in this photograph?",
+        "choices": [
+          "Chocolate",
+          "Ice cream",
+          "Pancakes",
+          "Vegetables"
+        ],
+        "explanation": "Couscous consists of small grains that are steamed and may be served with vegetables or meat."
+      }
+    },
+    "observationJa": "つぶの ちいさな クスクスと やさいが あります。",
+    "observationEn": "Small grains of couscous are served with vegetables."
   },
-  "observationJa": "つぶの ちいさな クスクスと やさいが あります。",
-  "observationEn": "Small grains of couscous are served with vegetables."
- },
- {
-  "id": "tp-original-image-v1-eg-58",
-  "country": "eg",
-  "gradeBand": "middle",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-eg-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20221211_135722_Original.jpg",
-  "prompt": "写真のコシャリについて、料理がどの程度栄養を含むかを調べるのに必要な情報は？",
-  "choices": [
-   "材料の種類とそれぞれの量",
-   "皿の直径だけ",
-   "写真の撮影時刻だけ",
-   "料理名の文字数"
-  ],
-  "correctIndex": 0,
-  "explanation": "栄養量は材料の種類と分量に左右される。料理の写真だけから正確な栄養量は判断できない。",
-  "translations": {
-   "en": {
-    "prompt": "What information is needed to estimate the nutritional content of the koshari shown?",
+  {
+    "id": "tp-original-image-v1-eg-58",
+    "country": "eg",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-eg-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20221211_135722_Original.jpg",
+    "prompt": "写真のコシャリについて、料理がどの程度栄養を含むかを調べるのに必要な情報は？",
     "choices": [
-     "The types and amounts of its ingredients",
-     "Only the plate diameter",
-     "Only the time of photography",
-     "The number of letters in the dish's name"
+      "材料の種類とそれぞれの量",
+      "皿の直径だけ",
+      "写真の撮影時刻だけ",
+      "料理名の文字数"
     ],
-    "explanation": "Nutritional content depends on ingredients and quantities, which cannot be precisely determined from the photograph alone."
-   }
+    "correctIndex": 0,
+    "explanation": "栄養量は材料の種類と分量に左右される。料理の写真だけから正確な栄養量は判断できない。",
+    "translations": {
+      "en": {
+        "prompt": "What information is needed to estimate the nutritional content of the koshari shown?",
+        "choices": [
+          "The types and amounts of its ingredients",
+          "Only the plate diameter",
+          "Only the time of photography",
+          "The number of letters in the dish's name"
+        ],
+        "explanation": "Nutritional content depends on ingredients and quantities, which cannot be precisely determined from the photograph alone."
+      }
+    },
+    "observationJa": "エジプトのコシャリが写っている。",
+    "observationEn": "The photograph shows Egyptian koshari."
   },
-  "observationJa": "エジプトのコシャリが写っている。",
-  "observationEn": "The photograph shows Egyptian koshari."
- },
- {
-  "id": "tp-original-image-v1-gr-59",
-  "country": "gr",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-gr-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mousakas.jpg",
-  "prompt": "しゃしんの ギリシャの ムサカは どんな りょうり？",
-  "choices": [
-   "くだものの ジュース",
-   "やさいや にくを かさねて やく りょうり",
-   "こおらせた おかし",
-   "パンに ジャムを ぬる りょうり"
-  ],
-  "correctIndex": 1,
-  "explanation": "ギリシャの ムサカは ナスや ひきにくなどを かさねて やく ことが おおいです。",
-  "translations": {
-   "en": {
-    "prompt": "What kind of dish is Greek moussaka, shown here?",
+  {
+    "id": "tp-original-image-v1-gr-59",
+    "country": "gr",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-gr-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mousakas.jpg",
+    "prompt": "しゃしんの ギリシャの ムサカは どんな りょうり？",
     "choices": [
-     "Fruit juice",
-     "A baked dish with layers of vegetables and meat",
-     "A frozen dessert",
-     "Bread spread with jam"
+      "くだものの ジュース",
+      "やさいや にくを かさねて やく りょうり",
+      "こおらせた おかし",
+      "パンに ジャムを ぬる りょうり"
     ],
-    "explanation": "Greek moussaka is often baked with layers of aubergine and minced meat."
-   }
+    "correctIndex": 1,
+    "explanation": "ギリシャの ムサカは ナスや ひきにくなどを かさねて やく ことが おおいです。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of dish is Greek moussaka, shown here?",
+        "choices": [
+          "Fruit juice",
+          "A baked dish with layers of vegetables and meat",
+          "A frozen dessert",
+          "Bread spread with jam"
+        ],
+        "explanation": "Greek moussaka is often baked with layers of aubergine and minced meat."
+      }
+    },
+    "observationJa": "ナスを つかった ムサカです。",
+    "observationEn": "The photo shows moussaka made with aubergine."
   },
-  "observationJa": "ナスを つかった ムサカです。",
-  "observationEn": "The photo shows moussaka made with aubergine."
- },
- {
-  "id": "tp-original-image-v1-ie-60",
-  "country": "ie",
-  "gradeBand": "middle",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-ie-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Irish_brown_soda_bread.JPG",
-  "prompt": "写真のアイルランドのソーダブレッドを膨らませる反応で、重曹と酸性の材料が反応すると主に何が発生する？",
-  "choices": [
-   "酸素",
-   "窒素",
-   "二酸化炭素",
-   "水素"
-  ],
-  "correctIndex": 2,
-  "explanation": "重曹と酸性の材料が反応すると二酸化炭素が発生し、生地の中に気泡ができる。",
-  "translations": {
-   "en": {
-    "prompt": "Which gas is mainly released when baking soda reacts with an acidic ingredient to raise soda bread like the one shown?",
+  {
+    "id": "tp-original-image-v1-ie-60",
+    "country": "ie",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ie-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Irish_brown_soda_bread.JPG",
+    "prompt": "写真のアイルランドのソーダブレッドを膨らませる反応で、重曹と酸性の材料が反応すると主に何が発生する？",
     "choices": [
-     "Oxygen",
-     "Nitrogen",
-     "Carbon dioxide",
-     "Hydrogen"
+      "酸素",
+      "窒素",
+      "二酸化炭素",
+      "水素"
     ],
-    "explanation": "Baking soda reacts with an acid to release carbon dioxide, forming bubbles in the dough."
-   }
+    "correctIndex": 2,
+    "explanation": "重曹と酸性の材料が反応すると二酸化炭素が発生し、生地の中に気泡ができる。",
+    "translations": {
+      "en": {
+        "prompt": "Which gas is mainly released when baking soda reacts with an acidic ingredient to raise soda bread like the one shown?",
+        "choices": [
+          "Oxygen",
+          "Nitrogen",
+          "Carbon dioxide",
+          "Hydrogen"
+        ],
+        "explanation": "Baking soda reacts with an acid to release carbon dioxide, forming bubbles in the dough."
+      }
+    },
+    "observationJa": "アイルランドのブラウンソーダブレッドが写っている。",
+    "observationEn": "The photo shows Irish brown soda bread."
   },
-  "observationJa": "アイルランドのブラウンソーダブレッドが写っている。",
-  "observationEn": "The photo shows Irish brown soda bread."
- },
- {
-  "id": "tp-original-image-v1-np-61",
-  "country": "np",
-  "gradeBand": "elementary",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-np-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Momo_2.jpg",
-  "prompt": "しゃしんの ネパールの つつんだ りょうりは どれ？",
-  "choices": [
-   "クスクス",
-   "パエリア",
-   "バクラヴァ",
-   "モモ"
-  ],
-  "correctIndex": 3,
-  "explanation": "モモは かわで ぐを つつんで つくる りょうりです。",
-  "translations": {
-   "en": {
-    "prompt": "Which Nepalese dumplings are shown?",
+  {
+    "id": "tp-original-image-v1-np-61",
+    "country": "np",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-np-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Momo_2.jpg",
+    "prompt": "しゃしんの ネパールの つつんだ りょうりは どれ？",
     "choices": [
-     "Couscous",
-     "Paella",
-     "Baklava",
-     "Momo"
+      "クスクス",
+      "パエリア",
+      "バクラヴァ",
+      "モモ"
     ],
-    "explanation": "Momo are dumplings made by wrapping a filling in dough."
-   }
+    "correctIndex": 3,
+    "explanation": "モモは かわで ぐを つつんで つくる りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "Which Nepalese dumplings are shown?",
+        "choices": [
+          "Couscous",
+          "Paella",
+          "Baklava",
+          "Momo"
+        ],
+        "explanation": "Momo are dumplings made by wrapping a filling in dough."
+      }
+    },
+    "observationJa": "ネパールの モモが うつっています。",
+    "observationEn": "The photo shows Nepalese momo."
   },
-  "observationJa": "ネパールの モモが うつっています。",
-  "observationEn": "The photo shows Nepalese momo."
- },
- {
-  "id": "tp-original-image-v1-ht-62",
-  "country": "ht",
-  "gradeBand": "middle",
-  "domain": "lifeCulture",
-  "parentId": "tp-original-hand-v1-ht-primary",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soup_Joumou.jpg",
-  "prompt": "写真のスープ・ジュムはハイチの食文化を伝える料理である。ユネスコが登録した無形文化遺産について正しい説明はどれ？",
-  "choices": [
-   "料理を作り分かち合う知識や習慣も受け継ぐ対象となる",
-   "写真の皿だけが保護の対象となる",
-   "料理を食べる人の人数を制限する制度である",
-   "レシピを世界中で一つに統一する制度である"
-  ],
-  "correctIndex": 0,
-  "explanation": "無形文化遺産は知識、技能、習慣などを受け継ぐことを重視する。スープ・ジュムは2021年にユネスコの代表一覧表に登録された。",
-  "translations": {
-   "en": {
-    "prompt": "Joumou soup represents Haitian food culture. Which statement about UNESCO's intangible cultural heritage is correct?",
+  {
+    "id": "tp-original-image-v1-ht-62",
+    "country": "ht",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ht-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soup_Joumou.jpg",
+    "prompt": "写真のスープ・ジュムはハイチの食文化を伝える料理である。ユネスコが登録した無形文化遺産について正しい説明はどれ？",
     "choices": [
-     "Knowledge and customs of preparing and sharing food can be safeguarded",
-     "Only the plate in the photo is protected",
-     "The system limits the number of people who eat the dish",
-     "The system standardizes recipes worldwide"
+      "料理を作り分かち合う知識や習慣も受け継ぐ対象となる",
+      "写真の皿だけが保護の対象となる",
+      "料理を食べる人の人数を制限する制度である",
+      "レシピを世界中で一つに統一する制度である"
     ],
-    "explanation": "Intangible cultural heritage safeguarding includes transmitting knowledge, skills and practices. Joumou soup was inscribed on UNESCO's Representative List in 2021."
-   }
+    "correctIndex": 0,
+    "explanation": "無形文化遺産は知識、技能、習慣などを受け継ぐことを重視する。スープ・ジュムは2021年にユネスコの代表一覧表に登録された。",
+    "translations": {
+      "en": {
+        "prompt": "Joumou soup represents Haitian food culture. Which statement about UNESCO's intangible cultural heritage is correct?",
+        "choices": [
+          "Knowledge and customs of preparing and sharing food can be safeguarded",
+          "Only the plate in the photo is protected",
+          "The system limits the number of people who eat the dish",
+          "The system standardizes recipes worldwide"
+        ],
+        "explanation": "Intangible cultural heritage safeguarding includes transmitting knowledge, skills and practices. Joumou soup was inscribed on UNESCO's Representative List in 2021."
+      }
+    },
+    "observationJa": "ハイチのスープ・ジュムが写っている。",
+    "observationEn": "The photo shows Haitian joumou soup.",
+    "factSourceUrl": "https://ich.unesco.org/en/RL/joumou-soup-01853"
   },
-  "observationJa": "ハイチのスープ・ジュムが写っている。",
-  "observationEn": "The photo shows Haitian joumou soup.",
-  "factSourceUrl": "https://ich.unesco.org/en/RL/joumou-soup-01853"
- }
+  {
+    "id": "tp-original-image-v2-my",
+    "country": "my",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-my-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASI_LEMAK.jpg",
+    "prompt": "ナシレマの しゃしんは、どんな もの？",
+    "choices": [
+      "マレーシアの りょうり",
+      "でんとうの がっき",
+      "まちの たてもの",
+      "まつりの いしょう"
+    ],
+    "correctIndex": 0,
+    "explanation": "ナシレマは マレーシアの おこめを つかった りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "What does the photo of nasi lemak show?",
+        "choices": [
+          "Malaysian food",
+          "Traditional instrument",
+          "City building",
+          "Festival costume"
+        ],
+        "explanation": "Nasi lemak is a Malaysian rice dish."
+      }
+    },
+    "observationJa": "りょうりが もりつけられています。",
+    "observationEn": "A prepared dish is shown."
+  },
+  {
+    "id": "tp-original-image-v2-ke",
+    "country": "ke",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ke-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ugali_Posho.jpg",
+    "prompt": "しゃしんの ウガリは、どんな もの？",
+    "choices": [
+      "のみもの",
+      "しゅしょく",
+      "がっき",
+      "かざり"
+    ],
+    "correctIndex": 1,
+    "explanation": "ウガリは とうもろこしの こな などを ねって つくる しゅしょくです。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of item is ugali in the photo?",
+        "choices": [
+          "A drink",
+          "A staple food",
+          "An instrument",
+          "A decoration"
+        ],
+        "explanation": "Ugali is a staple made by cooking flour such as maize flour."
+      }
+    },
+    "observationJa": "ウガリと よばれる たべものが あります。",
+    "observationEn": "The food called ugali is shown."
+  },
+  {
+    "id": "tp-original-image-v2-sv",
+    "country": "sv",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-sv-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dos_Pupusas_en_El_Salvador.jpg",
+    "prompt": "しゃしんには ププサが いくつ ありますか？",
+    "choices": [
+      "1つ",
+      "3つ",
+      "2つ",
+      "4つ"
+    ],
+    "correctIndex": 2,
+    "explanation": "この しゃしんには エルサルバドルの ププサが 2つ あります。",
+    "translations": {
+      "en": {
+        "prompt": "How many pupusas are shown?",
+        "choices": [
+          "One",
+          "Three",
+          "Two",
+          "Four"
+        ],
+        "explanation": "Two pupusas are shown in this photograph from El Salvador."
+      }
+    },
+    "observationJa": "ププサが 2つ ならんでいます。",
+    "observationEn": "Two pupusas are shown."
+  },
+  {
+    "id": "tp-original-image-v2-la",
+    "country": "la",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "parentId": "tp-original-hand-v1-la-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20191213_Luang_Prabang_Mekong_River-5.jpg",
+    "prompt": "しゃしんの メコンがわは、どんな ところ？",
+    "choices": [
+      "さばく",
+      "ひょうが",
+      "うみ",
+      "おおきな かわ"
+    ],
+    "correctIndex": 3,
+    "explanation": "メコンがわは ラオスなどを ながれる おおきな かわです。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of feature is the Mekong in the photograph?",
+        "choices": [
+          "Desert",
+          "Glacier",
+          "Sea",
+          "Large river"
+        ],
+        "explanation": "The Mekong is a major river flowing through countries including Laos."
+      }
+    },
+    "observationJa": "ルアンパバーンから おおきな かわが みえます。",
+    "observationEn": "A large river is visible from Luang Prabang."
+  },
+  {
+    "id": "tp-original-image-v2-id",
+    "country": "id",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-id-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shadow_puppets.jpg",
+    "prompt": "ワヤン・クリの しゃしんで みえているのは？",
+    "choices": [
+      "にんぎょうの かげ",
+      "はなび",
+      "いしの ぞう",
+      "かみの ふうせん"
+    ],
+    "correctIndex": 0,
+    "explanation": "ワヤン・クリは にんぎょうの かげを スクリーンに うつす げいのうです。",
+    "translations": {
+      "en": {
+        "prompt": "What is visible in this wayang kulit photo?",
+        "choices": [
+          "Shadows of puppets",
+          "Fireworks",
+          "Stone statues",
+          "Paper balloons"
+        ],
+        "explanation": "Wayang kulit projects puppet shadows onto a screen."
+      }
+    },
+    "observationJa": "スクリーンに にんぎょうの かげが うつっています。",
+    "observationEn": "Puppet shadows appear on a screen."
+  },
+  {
+    "id": "tp-original-image-v2-iq",
+    "country": "iq",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-iq-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masgouf_(30364994954).jpg",
+    "prompt": "しゃしんでは なにを ひで やいていますか？",
+    "choices": [
+      "パン",
+      "さかな",
+      "くだもの",
+      "おもち"
+    ],
+    "correctIndex": 1,
+    "explanation": "マスグーフは イラクで たべられる さかなの りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "What is being grilled by the fire?",
+        "choices": [
+          "Bread",
+          "Fish",
+          "Fruit",
+          "Rice cakes"
+        ],
+        "explanation": "Masgouf is a fish dish eaten in Iraq."
+      }
+    },
+    "observationJa": "ひの まわりに さかなが ならんでいます。",
+    "observationEn": "Fish are arranged around a fire."
+  },
+  {
+    "id": "tp-original-image-v2-ki",
+    "country": "ki",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ki-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maneaba_in_South_Tarawa%2C_Kiribati.jpg",
+    "prompt": "マネアバの しゃしんで とくに おおきく みえるのは？",
+    "choices": [
+      "まど",
+      "えんとつ",
+      "やね",
+      "かいだん"
+    ],
+    "correctIndex": 2,
+    "explanation": "マネアバは おおきな やねの ある キリバスの あつまりの ばしょです。",
+    "translations": {
+      "en": {
+        "prompt": "What is especially large in this maneaba photo?",
+        "choices": [
+          "Windows",
+          "Chimney",
+          "Roof",
+          "Stairs"
+        ],
+        "explanation": "A maneaba is a meeting place in Kiribati with a large roof."
+      }
+    },
+    "observationJa": "おおきな やねが みえます。",
+    "observationEn": "A large roof is visible."
+  },
+  {
+    "id": "tp-original-image-v2-lk",
+    "country": "lk",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-lk-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egg_hoppers_sri_Lanka.jpg",
+    "prompt": "ホッパーは どんな かたちに みえますか？",
+    "choices": [
+      "ながい ぼう",
+      "しかくい はこ",
+      "まるい ボール",
+      "おわん"
+    ],
+    "correctIndex": 3,
+    "explanation": "スリランカの ホッパーは おわんの ような かたちを しています。",
+    "translations": {
+      "en": {
+        "prompt": "What shape do the hoppers resemble?",
+        "choices": [
+          "Long stick",
+          "Square box",
+          "Round ball",
+          "Bowl"
+        ],
+        "explanation": "Sri Lankan hoppers have a bowl-like shape."
+      }
+    },
+    "observationJa": "おわんの ような かたちの りょうりが あります。",
+    "observationEn": "The food has a bowl-like shape."
+  },
+  {
+    "id": "tp-original-image-v2-hn",
+    "country": "hn",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-hn-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cross-section_of_baleada_with_beef%2C_beans%2C_queso%2C_and_crema.jpg",
+    "prompt": "バレアダの しゃしんでは、なにが わかりますか？",
+    "choices": [
+      "きじの なかに ぐが ある",
+      "なかが からっぽ",
+      "ぜんぶ こおっている",
+      "すべて えきたい"
+    ],
+    "correctIndex": 0,
+    "explanation": "バレアダは うすい パンに ぐを はさむ りょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "What can you see in the baleada cross-section?",
+        "choices": [
+          "Filling inside the flatbread",
+          "An empty interior",
+          "Everything is frozen",
+          "Everything is liquid"
+        ],
+        "explanation": "A baleada is a flatbread with fillings."
+      }
+    },
+    "observationJa": "きじの だんめんに ぐが みえます。",
+    "observationEn": "Fillings are visible inside the flatbread."
+  },
+  {
+    "id": "tp-original-image-v2-tl",
+    "country": "tl",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-tl-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tais.jpg",
+    "prompt": "タイスの しゃしんに あるのは？",
+    "choices": [
+      "きの いす",
+      "もようの ある ぬの",
+      "ガラスの コップ",
+      "てつの なべ"
+    ],
+    "correctIndex": 1,
+    "explanation": "タイスは ひがしティモールの でんとうてきな おりものです。",
+    "translations": {
+      "en": {
+        "prompt": "What is shown in the photo of tais?",
+        "choices": [
+          "Wooden chairs",
+          "Patterned textiles",
+          "Glass cups",
+          "Iron pots"
+        ],
+        "explanation": "Tais is a traditional woven textile of Timor-Leste."
+      }
+    },
+    "observationJa": "でんとうてきな ぬのが かざられています。",
+    "observationEn": "Traditional textiles are displayed."
+  },
+  {
+    "id": "tp-original-image-v2-is",
+    "country": "is",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-is-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Islandpullover_004.jpg",
+    "prompt": "セーターの もようは とくに どこに ありますか？",
+    "choices": [
+      "すそ だけ",
+      "そでの さき だけ",
+      "くびの まわり",
+      "ポケット だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "アイスランドの セーターには くびの まわりに もようが ある ものが あります。",
+    "translations": {
+      "en": {
+        "prompt": "Where is the characteristic pattern on this sweater?",
+        "choices": [
+          "Only the hem",
+          "Only the cuffs",
+          "Around the neck",
+          "Only the pockets"
+        ],
+        "explanation": "This Icelandic sweater has a patterned circular yoke around the neck."
+      }
+    },
+    "observationJa": "くびの まわりに もようが あります。",
+    "observationEn": "A pattern surrounds the neck."
+  },
+  {
+    "id": "tp-original-image-v2-it",
+    "country": "it",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-it-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pizza-oven.jpg",
+    "prompt": "しゃしんの ピザは どこで やいていますか？",
+    "choices": [
+      "れいぞうこ",
+      "すいはんき",
+      "なべ",
+      "ひの ある かま"
+    ],
+    "correctIndex": 3,
+    "explanation": "ナポリの ピザは でんとうてきに かまで やきます。",
+    "translations": {
+      "en": {
+        "prompt": "Where is the pizza being cooked?",
+        "choices": [
+          "Refrigerator",
+          "Rice cooker",
+          "Saucepan",
+          "Oven with a fire"
+        ],
+        "explanation": "Neapolitan pizza is traditionally baked in an oven."
+      }
+    },
+    "observationJa": "ひが みえる かまで ピザを やいています。",
+    "observationEn": "Pizza is baking in an oven with visible flames."
+  },
+  {
+    "id": "tp-original-image-v2-ru",
+    "country": "ru",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ru-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russian_blini.jpg",
+    "prompt": "ブリヌイの となりに ある あかい くだものは？",
+    "choices": [
+      "イチゴ",
+      "バナナ",
+      "メロン",
+      "ブドウ"
+    ],
+    "correctIndex": 0,
+    "explanation": "この しゃしんの ブリヌイには イチゴが そえられています。",
+    "translations": {
+      "en": {
+        "prompt": "What red fruit is served with the blini?",
+        "choices": [
+          "Strawberries",
+          "Bananas",
+          "Melon",
+          "Grapes"
+        ],
+        "explanation": "Strawberries are served with the blini in this photo."
+      }
+    },
+    "observationJa": "イチゴが そえられています。",
+    "observationEn": "Strawberries accompany the blini."
+  },
+  {
+    "id": "tp-original-image-v2-gm",
+    "country": "gm",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-gm-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kora_(African_lute_instrument).jpg",
+    "prompt": "コラの しゃしんで みえる おとを だす ための ものは？",
+    "choices": [
+      "けんばん",
+      "いと",
+      "たいこの かわ",
+      "ふえの あな"
+    ],
+    "correctIndex": 1,
+    "explanation": "コラは にしアフリカの げんがっきで、いとを はじいて えんそうします。",
+    "translations": {
+      "en": {
+        "prompt": "What sound-producing feature is visible on the kora?",
+        "choices": [
+          "Keyboard",
+          "Strings",
+          "Drum skin",
+          "Flute holes"
+        ],
+        "explanation": "The kora is a West African string instrument played by plucking its strings."
+      }
+    },
+    "observationJa": "がっきに いとが はられています。",
+    "observationEn": "Strings are stretched across the instrument."
+  },
+  {
+    "id": "tp-original-image-v2-tz",
+    "country": "tz",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "parentId": "tp-original-hand-v1-tz-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wildebeest_Migration_in_Serengeti_National_Park%2C_Tanzania.jpg",
+    "prompt": "セレンゲティの しゃしんで みえる どうぶつの ようすは？",
+    "choices": [
+      "1とう だけ",
+      "すべて みずの なか",
+      "たくさんの ヌーの むれ",
+      "とりが そらを とぶ"
+    ],
+    "correctIndex": 2,
+    "explanation": "セレンゲティでは たくさんの ヌーが むれで いどうします。",
+    "translations": {
+      "en": {
+        "prompt": "What does the Serengeti photo show?",
+        "choices": [
+          "One animal alone",
+          "All animals underwater",
+          "A large herd of wildebeest",
+          "Birds flying overhead"
+        ],
+        "explanation": "Large herds of wildebeest migrate across the Serengeti."
+      }
+    },
+    "observationJa": "たくさんの ヌーが みえます。",
+    "observationEn": "Many wildebeest are visible."
+  },
+  {
+    "id": "tp-original-image-v2-ml",
+    "country": "ml",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ml-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bogolan_cloth_in_market_of_End%C3%A9%2C_Mali.JPG",
+    "prompt": "ボゴランの しゃしんで みえるのは？",
+    "choices": [
+      "きの ふね",
+      "いしの いえ",
+      "てつの がっき",
+      "もようの ある ぬの"
+    ],
+    "correctIndex": 3,
+    "explanation": "ボゴランは マリの でんとうてきな ぬのです。",
+    "translations": {
+      "en": {
+        "prompt": "What is shown in the bogolan photo?",
+        "choices": [
+          "Wooden boats",
+          "Stone houses",
+          "Metal instruments",
+          "Patterned cloth"
+        ],
+        "explanation": "Bogolan is a traditional textile from Mali."
+      }
+    },
+    "observationJa": "いちばに ぬのが ならんでいます。",
+    "observationEn": "Textiles are displayed at a market."
+  },
+  {
+    "id": "tp-original-image-v2-kh",
+    "country": "kh",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-kh-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fish_amok_amok_trei_Khmer_Cambodian_food.jpg",
+    "prompt": "フィッシュ・アモックは なにで できた うつわに はいっていますか？",
+    "choices": [
+      "はっぱ",
+      "ガラス",
+      "てつ",
+      "いし"
+    ],
+    "correctIndex": 0,
+    "explanation": "この りょうりは バナナの はで つくった うつわに もられています。",
+    "translations": {
+      "en": {
+        "prompt": "What material forms the cups holding fish amok?",
+        "choices": [
+          "Leaves",
+          "Glass",
+          "Iron",
+          "Stone"
+        ],
+        "explanation": "This dish is served in cups made from banana leaves."
+      }
+    },
+    "observationJa": "はっぱの うつわが みえます。",
+    "observationEn": "Leaf cups are visible."
+  },
+  {
+    "id": "tp-original-image-v2-uy",
+    "country": "uy",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-uy-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mate_y_bombilla_uruguayos.jpg",
+    "prompt": "マテちゃの しゃしんで みえる どうぐは？",
+    "choices": [
+      "はし",
+      "きんぞくの ストロー",
+      "フォーク",
+      "おおきな おたま"
+    ],
+    "correctIndex": 1,
+    "explanation": "ボンビージャは マテちゃを のむ ための どうぐです。",
+    "translations": {
+      "en": {
+        "prompt": "What drinking tool is visible beside the mate vessel?",
+        "choices": [
+          "Chopsticks",
+          "Metal drinking straw",
+          "Fork",
+          "Large ladle"
+        ],
+        "explanation": "A bombilla is a filtered straw used for drinking mate."
+      }
+    },
+    "observationJa": "きんぞくの ほそい のみぐちが あります。",
+    "observationEn": "A thin metal drinking tube is shown."
+  },
+  {
+    "id": "tp-original-image-v2-bi",
+    "country": "bi",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-bi-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drummers_from_Burundi.jpg",
+    "prompt": "ブルンジの しゃしんの ひとたちは なにを えんそうしていますか？",
+    "choices": [
+      "ピアノ",
+      "バイオリン",
+      "たいこ",
+      "フルート"
+    ],
+    "correctIndex": 2,
+    "explanation": "ブルンジには たいこの えんそうの でんとうが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What are the people in the Burundi photo playing?",
+        "choices": [
+          "Piano",
+          "Violin",
+          "Drums",
+          "Flute"
+        ],
+        "explanation": "Burundi has a tradition of drum performance."
+      }
+    },
+    "observationJa": "たいこを えんそうしています。",
+    "observationEn": "People are playing drums."
+  },
+  {
+    "id": "tp-original-image-v2-mx",
+    "country": "mx",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-mx-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altardediademuertos.jpg",
+    "prompt": "メキシコの ししゃの ひの かざりに みえるのは？",
+    "choices": [
+      "スキーいた",
+      "じてんしゃ",
+      "テニスラケット",
+      "はなと ろうそく"
+    ],
+    "correctIndex": 3,
+    "explanation": "ししゃの ひには はなや ろうそくで さいだんを かざる ことが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What decorations are visible on this Day of the Dead altar?",
+        "choices": [
+          "Skis",
+          "Bicycles",
+          "Tennis rackets",
+          "Flowers and candles"
+        ],
+        "explanation": "Day of the Dead altars may be decorated with flowers and candles."
+      }
+    },
+    "observationJa": "はなと ろうそくが かざられています。",
+    "observationEn": "Flowers and candles decorate the altar."
+  },
+  {
+    "id": "tp-original-image-v2-za",
+    "country": "za",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-za-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_African_Braai.jpg",
+    "prompt": "ブラーイの しゃしんで していることは？",
+    "choices": [
+      "にくを やく",
+      "ぬのを おる",
+      "えを かく",
+      "さかなを つる"
+    ],
+    "correctIndex": 0,
+    "explanation": "ブラーイは みなみアフリカで たのしまれる バーベキューの ぶんかです。",
+    "translations": {
+      "en": {
+        "prompt": "What activity is shown in this braai photo?",
+        "choices": [
+          "Grilling meat",
+          "Weaving cloth",
+          "Painting a picture",
+          "Fishing"
+        ],
+        "explanation": "Braai is a barbecue tradition enjoyed in South Africa."
+      }
+    },
+    "observationJa": "にくを やいている ようすが みえます。",
+    "observationEn": "Meat is being grilled."
+  },
+  {
+    "id": "tp-original-image-v2-vu",
+    "country": "vu",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-vu-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sand_drawing%2C_Vanuatu.jpg",
+    "prompt": "バヌアツの すなえは なにに かかれていますか？",
+    "choices": [
+      "ガラス",
+      "すな",
+      "ぬの",
+      "きんぞく"
+    ],
+    "correctIndex": 1,
+    "explanation": "バヌアツの すなえは すなの うえに せんを かいて つくります。",
+    "translations": {
+      "en": {
+        "prompt": "What surface is used for this Vanuatu sand drawing?",
+        "choices": [
+          "Glass",
+          "Sand",
+          "Cloth",
+          "Metal"
+        ],
+        "explanation": "Vanuatu sand drawings are made by tracing lines on sand."
+      }
+    },
+    "observationJa": "すなの うえに もようが あります。",
+    "observationEn": "A pattern is traced in sand."
+  },
+  {
+    "id": "tp-original-image-v2-rs",
+    "country": "rs",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-rs-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serbian_Slava_Candle_and_Bread.jpg",
+    "prompt": "スラヴァの しゃしんに ある ものは？",
+    "choices": [
+      "くつと ぼうし",
+      "ペンと ノート",
+      "パンと ろうそく",
+      "ボールと ラケット"
+    ],
+    "correctIndex": 2,
+    "explanation": "セルビアの スラヴァでは ぎしきの パンや ろうそくが つかわれます。",
+    "translations": {
+      "en": {
+        "prompt": "What items are shown in this Slava photograph?",
+        "choices": [
+          "Shoes and hats",
+          "Pens and notebooks",
+          "Bread and a candle",
+          "Ball and racket"
+        ],
+        "explanation": "Slava in Serbia uses ritual bread and candles."
+      }
+    },
+    "observationJa": "パンと ろうそくが みえます。",
+    "observationEn": "Bread and a candle are visible."
+  },
+  {
+    "id": "tp-original-image-v2-qa",
+    "country": "qa",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "parentId": "tp-original-hand-v1-qa-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:3.Al_Zubarah_Fort_qatar.jpg",
+    "prompt": "アル・ズバラの しゃしんに うつっているのは？",
+    "choices": [
+      "えき",
+      "はし",
+      "ふね",
+      "とりで"
+    ],
+    "correctIndex": 3,
+    "explanation": "アル・ズバラには カタールの れきしを つたえる とりでが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What structure is shown at Al Zubarah?",
+        "choices": [
+          "Railway station",
+          "Bridge",
+          "Ship",
+          "Fort"
+        ],
+        "explanation": "Al Zubarah has a fort associated with Qatar's history."
+      }
+    },
+    "observationJa": "とりでの たてものが みえます。",
+    "observationEn": "A fort is visible."
+  }
 ]

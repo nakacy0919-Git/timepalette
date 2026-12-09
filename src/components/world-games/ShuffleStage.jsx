@@ -4,7 +4,7 @@ import {photoAssetUrl,warmShufflePhoto,skipUnavailableShuffleQuestion,settlePhot
 import {useShuffleVoice} from './useShuffleVoice.js';
 import {voteSummary} from '../../utils/shuffleVoiceVotes.js';
 import {answerGame,advanceGame} from '../../utils/worldGameEngine.js';
-import {playUiSound} from '../../utils/uiSound.js';
+import {playUiSound,prepareUiSound,getUiSoundEnabled,setUiSoundEnabled} from '../../utils/uiSound.js';
 import {rubySegments} from '../../utils/schoolQuestionBank.js';
 import './shuffleTheater.css';
 
@@ -20,14 +20,15 @@ export default function ShuffleStage({game,setGame,teacher,timer,voiceMode,setVo
  useEffect(()=>{const min=setTimeout(()=>setIntroElapsed(true),hasPhoto?1200:850);const max=hasPhoto?setTimeout(()=>setPhotoState(p=>settlePhotoState(p,'error')),6500):null;return()=>{clearTimeout(min);clearTimeout(max);};},[hasPhoto]);
  useEffect(()=>{if(photoState==='pending')return;const current=quizPhotoForPhase(q,true);const next=game.round+1<game.limit?game.deck?.[game.round+1]:null;const upcoming=next&&!next.dataVisual?quizPhotoForPhase(next,false):null;const currentUrl=photoAssetUrl(questionPhoto,import.meta.env.BASE_URL);const urls=new Set([photoAssetUrl(current,import.meta.env.BASE_URL),upcoming?.stage==='question'?photoAssetUrl(upcoming,import.meta.env.BASE_URL):null]);for(const url of urls)if(url&&url!==currentUrl)warmShufflePhoto(url);},[photoState,q,game.round,game.limit,game.deck,questionPhoto]);
  const [choice,setChoice]=useState(null),[remaining,setRemaining]=useState(timer*1000),[paused,setPaused]=useState(false),[closed,setClosed]=useState(false);
- const remainingRef=useRef(timer*1000),dialogRef=useRef(null),nextRef=useRef(null);
+ const remainingRef=useRef(timer*1000),dialogRef=useRef(null),nextRef=useRef(null),playedReveal=useRef(false);
+ const [soundOn,setSoundOn]=useState(getUiSoundEnabled);
  const seconds=Math.ceil(remaining/1000),fraction=timer>0?Math.max(0,Math.min(1,remaining/(timer*1000))):0;
  const timerTone=seconds<=5?'urgent':fraction<=.35?'warning':'normal';
  const voice=useShuffleVoice(stageReady&&voiceMode&&!review&&!closed,q.language,q.choices,q.readings),summary=voteSummary(voice.counts);
  const [dictation,setDictation]=useState(''),[dictationOpen,setDictationOpen]=useState(false);
  const manual=teacher||voiceMode,canChoose=stageReady&&!review&&(!voiceMode||closed);
  const read=value=>!english&&q.gradeBand==='elementary'&&q.readings?rubySegments(value,q.readings).map((part,i)=>part.reading?<ruby key={i}>{part.text}<rt>{part.reading}</rt></ruby>:part.text):value;
- const answer=i=>{voice.stop();setGame(g=>g.phase==='question'&&g.question?.id===q.id?answerGame(g,i):g);};
+ const answer=i=>{prepareUiSound();voice.stop();setGame(g=>g.phase==='question'&&g.question?.id===q.id?answerGame(g,i):g);};
  const endVote=()=>{voice.stop();setClosed(true);setChoice(summary.leaders.length===1?summary.leaders[0]:null);};
  const choose=i=>{if(!canChoose)return;playUiSound('tap');if(manual)setChoice(i);else answer(i);};
  const toggleVoice=()=>{voice.reset();setClosed(false);setChoice(null);setVoiceMode(!voiceMode);};
@@ -44,14 +45,14 @@ export default function ShuffleStage({game,setGame,teacher,timer,voiceMode,setVo
   if(voiceMode){if(!closed)endVote();}
   else if(!teacher)answer(-1);
  },[seconds,review,stageReady,timer,voiceMode,closed,teacher]);
- useEffect(()=>{if(review)playUiSound(game.last?.correct?'correct':'wrong');},[review]);
+ useEffect(()=>{if(review&&!playedReveal.current){playedReveal.current=true;playUiSound(game.last?.correct?'shuffleCorrect':'shuffleTryAgain');}},[review,game.last?.correct]);
  const selected=review?game.answers[game.turn]:choice;
  const media=hasPhoto&&photoState==='error'?(clue?<div className="wst-photo-fallback" role="status"><strong>{tr('写真の代わりに観察の手がかり','Observation clue instead of photo')}</strong><p>{read(clue)}</p></div>:null):hasPhoto&&questionMedia?cloneElement(questionMedia,{onPhotoReady:()=>setPhotoState(p=>settlePhotoState(p,'ready')),onPhotoError:()=>setPhotoState(p=>settlePhotoState(p,'error'))}):questionMedia;
  const answerMedia=reviewMedia||media;
  const correct=!!game.last?.correct;
  const skipped=review&&selected===-1;
  return <section className={'wst-stage wst-tv'+(review?' wst-review':'')+(voiceMode?' wst-voice':'')+(media?' wst-has-media':'')+(!english&&q.gradeBand==='elementary'?' wg-furigana-question':'')} aria-label={tr('大型クイズ画面','Quiz stage')} lang={english?'en':'ja'}>
- <header className="wst-head"><button className="wst-utility" onClick={onExit}>‹ {tr('終了','Exit')}</button><div className="wst-brand"><span>TIMEPALETTE PRESENTS</span><strong>WORLD <i>SHUFFLE</i></strong></div><div className="wst-utilities">{!review&&!showIntro&&<button className="wst-utility" aria-pressed={voiceMode} onClick={toggleVoice}>🎙 {voiceMode?'VOICE ON':'VOICE OFF'}</button>}<button className="wst-utility" onClick={onFullscreen}>{full?tr('全画面解除','Exit fullscreen'):'⛶ '+tr('全画面','Fullscreen')}</button></div></header>
+ <header className="wst-head"><button className="wst-utility" onClick={onExit}>‹ {tr('終了','Exit')}</button><div className="wst-brand"><span>TIMEPALETTE PRESENTS</span><strong>WORLD <i>SHUFFLE</i></strong></div><div className="wst-utilities"><button className="wst-utility wst-sound-toggle" aria-label={tr(soundOn?'効果音をオフにする':'効果音をオンにする',soundOn?'Mute effects':'Enable effects')} aria-pressed={soundOn} onClick={()=>{setUiSoundEnabled(!soundOn);setSoundOn(!soundOn);if(!soundOn){prepareUiSound();playUiSound('tap');}}}>{soundOn?'🔊':'🔇'}</button>{!review&&!showIntro&&<button className="wst-utility" aria-pressed={voiceMode} onClick={toggleVoice}>🎙 {voiceMode?'VOICE ON':'VOICE OFF'}</button>}<button className="wst-utility" onClick={onFullscreen}>{full?tr('全画面解除','Exit fullscreen'):'⛶ '+tr('全画面','Fullscreen')}</button></div></header>
  <div className="wst-progress" role="progressbar" aria-valuemin={0} aria-valuemax={game.limit} aria-valuenow={game.round+1} aria-label={tr('進捗','Progress')}><i style={{width:100*(game.round+1)/game.limit+'%'}}/></div>
  {showIntro&&<div className="wst-preshow" role="status" aria-live="polite">
   <div className="wst-preshow-stars" aria-hidden="true">{Array.from({length:20},(_,i)=><i key={i} style={{'--x':(i*73+13)%100+'%','--y':(i*37+9)%100+'%','--d':(i%7)*-.35+'s'}}/>)}</div>
@@ -75,11 +76,11 @@ export default function ShuffleStage({game,setGame,teacher,timer,voiceMode,setVo
  :teacher?<div className="wst-actions"><button className="wst-utility" onClick={()=>answer(-1)}>{tr('パス','Pass')}</button><button className="wst-gold" disabled={choice===null} onClick={()=>answer(choice)}>{tr('正解発表','Reveal answer')} ✨</button></div>:<div className="wst-footnote">SELECT YOUR ANSWER · {tr('正解だと思う選択肢を選ぼう！','Choose your answer!')}</div>}
  </div>
  {review&&<dialog ref={dialogRef} className={'wst-reveal-dialog '+(correct?'is-correct':'is-incorrect')} aria-labelledby="wst-reveal-title" onCancel={e=>e.preventDefault()}>
-  <div className="wst-reveal-shell">
+  <div className="wst-reveal-shell">{correct&&<div className="wst-celebration" aria-hidden="true"><div className="wst-celebration-halo"/>{Array.from({length:36},(_,i)=><i key={i} style={{'--angle':i*137.508+'deg','--distance':(90+i%7*35)+'px','--delay':(i%9)*.024+'s','--hue':[45,155,190,285][i%4],'--spin':(i%2?220:-220)+'deg'}}/>)}</div>}
    <div className="wst-reveal-banner"><div className="wst-reveal-country"><img src={countryFlag} alt=""/><div><small>{tr('今回の国','NOW EXPLORING')}</small><strong>{english?countryEn:countryJa}</strong></div></div><span>QUESTION {String(game.round+1).padStart(2,'0')} / {game.limit}</span></div>
-   <div className="wst-reveal-heading"><span className="wst-reveal-medal" aria-hidden="true">{correct?'✓':'!'}</span><div><small>{correct?'CORRECT ANSWER':skipped?'ANSWER REVEAL':'LET’S LEARN'}</small><h2 id="wst-reveal-title">{correct?tr('正解！','CORRECT!'):skipped?tr('正解を確認しよう','ANSWER REVEAL'):tr('不正解 · 次につなげよう！','NOT QUITE — KEEP LEARNING!')}</h2></div></div>
+   <div className="wst-reveal-heading"><span className="wst-reveal-medal" aria-hidden="true">{correct?<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="43"/><path d="M27 51 43 67 75 34"/></svg>:'💡'}</span><div><small>{correct?'CORRECT ANSWER':skipped?'ANSWER REVEAL':'LET’S LEARN'}</small><h2 id="wst-reveal-title">{correct?tr('正解！','CORRECT!'):skipped?tr('正解を確認しよう','ANSWER REVEAL'):tr('不正解 · 次につなげよう！','NOT QUITE — KEEP LEARNING!')}</h2></div></div>
    <div className={'wst-reveal-content'+(answerMedia?' has-media':'')}><div className="wst-reveal-copy"><div className="wst-reveal-answer"><b>{'ABCD'[q.correctIndex]}</b><div><small>{tr('正解','CORRECT ANSWER')}</small><strong>{read(q.choices[q.correctIndex])}</strong></div></div>{!correct&&Number.isInteger(selected)&&selected>=0&&<p className="wst-your-answer">{tr('あなたの回答：','Your answer: ')}{'ABCD'[selected]} · {read(q.choices[selected])}</p>}<div className="wst-explanation"><h3>💡 {tr('解説','EXPLANATION')}</h3><p>{read(q.explanation)}</p></div><small className="wst-reveal-sources">{q.origin||'TimePalette'} {q.sources?.filter(s=>typeof s==='string'&&s.startsWith('https://')).slice(0,2).map((s,i)=><a key={s} href={s} target="_blank" rel="noreferrer"> · {tr('出典','Source')} {i+1}</a>)}</small></div>{answerMedia&&<div className="wst-media wst-reveal-media">{answerMedia}</div>}</div>
-   <footer className="wst-reveal-footer"><span>★ SCORE <b>{game.teams[0]?.score||0}</b></span><button ref={nextRef} className="wst-gold" onClick={()=>setGame(advanceGame)}>{game.round+1===game.limit?tr('結果を見る','Results'):tr('次の問題','Next question')} →</button></footer>
+   <footer className="wst-reveal-footer"><span>★ SCORE <b>{game.teams[0]?.score||0}</b>{correct&&game.teams[0]?.streak>1&&<small className="wst-celebration-streak">🔥 {game.teams[0].streak} {tr('連続正解！','IN A ROW!')}</small>}</span><button ref={nextRef} className="wst-gold" onClick={()=>setGame(advanceGame)}>{game.round+1===game.limit?tr('結果を見る','Results'):tr('次の問題','Next question')} →</button></footer>
   </div>
  </dialog>}
  </section>;

@@ -27,3 +27,5 @@ test('muting is respected and a closed audio context is recreated',async()=>{
  f=await fixture();f.sound.prepareUiSound();f.records.contexts[0].state='closed';f.sound.playUiSound('correct');assert.equal(f.records.contexts.length,2);assert.equal(f.records.notes.length,2);
  delete globalThis.window;
 });
+
+test('Shuffle uses distinct original reward and gentle retry sequences, and respects mute',async()=>{const{records,sound}=await fixture();sound.playUiSound('shuffleCorrect');assert.equal(records.notes.length,13);sound.playUiSound('shuffleTryAgain');assert.equal(records.notes.length,17);assert.ok(records.notes.every(n=>n.stop>n.start));const muted=await fixture('running',false);muted.sound.playUiSound('shuffleCorrect');muted.sound.playUiSound('shuffleTryAgain');assert.equal(muted.records.notes.length,0);delete globalThis.window;});
