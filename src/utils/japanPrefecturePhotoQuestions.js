@@ -1,9 +1,55 @@
 import {JAPAN_PREFECTURE_TOPICS} from '../data/world-games/japanPrefectureTopics.js';
 
-// Only use the exact free lead image of the named article, then verify its
-// file record independently against Wikimedia Commons. Never use a generic
-// prefecture photo or search-result thumbnail as a substitute.
-const WIKI='https://en.wikipedia.org/w/api.php';
+// Individually selected Commons file pages. Never substitute a generic or unrelated photo.
+export const PREFECTURE_PHOTO_FILES = {
+  "10": "Kusatsu Yubatake, Gunma 01.jpg",
+  "11": "Kawagoe castle-Honmaru-2006-02-12.jpg",
+  "12": "Mt.Nokogiri from Mt.Iyogatake 01.jpg",
+  "13": "Tokyo Tower 2018.jpg",
+  "14": "The Great Buddha of Kamakura (Daibutsu).jpg",
+  "15": "Sadokinzan-doyunowareto 01.JPG",
+  "16": "Kurobe Dam from Mount Tate.jpg",
+  "17": "Kenrokuen Garden, Kanazawa (53621201294).jpg",
+  "18": "Fukui Prefectural Dinosaur Museum.jpg",
+  "19": "Lake Kawaguchi (Kawaguchi-ko).jpg",
+  "20": "Matsumoto castle.JPG",
+  "21": "Gifu Castle (2019-01-13).jpg",
+  "22": "Miho no Matsubara and Mount Fuji.JPG",
+  "23": "Nagoya castle.jpg",
+  "24": "Ise-Shrine Naiku-Ujibashi-Torii.jpg",
+  "25": "Lake Biwa from Mount Shizu.jpg",
+  "26": "Kinkaku-ji, Kyōto.jpg",
+  "27": "Osaka Castle - Japan.jpg",
+  "28": "Akashi-Kaikyo Bridge.jpg",
+  "29": "Todai-ji.jpg",
+  "30": "Nachi Falls 2025-10-13.jpg",
+  "31": "Tottori Sand Dunes.jpg",
+  "32": "IzumoTaisha.JPG",
+  "33": "Okayama Korakuen 09.jpg",
+  "34": "20190318 Itsukushima Shrine.jpg",
+  "35": "Kintai bridge.jpg",
+  "36": "The whirling current in Naruto.JPG",
+  "37": "Ritsurin park04s3200.jpg",
+  "38": "Dogo-onsen Honkan.jpg",
+  "39": "Kochi Castle.jpg",
+  "40": "Dazaifu Tenmagu shrine.JPG",
+  "41": "Yoshinogari.jpg",
+  "42": "Former Glover House and garden, Glover Garden, Nagasaki, July 2017.jpg",
+  "43": "Kumamoto castle and ginkgo.jpg",
+  "44": "Umi jigoku01.jpg",
+  "45": "Takachiho Gorge - 01.jpg",
+  "46": "Sakurajima Volcano (桜島), Kagoshima Prefecture, Kyushu, Japan (32282129347).jpg",
+  "47": "Naha Okinawa Japan Shuri-Castle-01.jpg",
+  "01": "140828 Otoko-no-namida Shiretoko Peninsula Hokkaido Japan01s5.jpg",
+  "02": "Hirosaki castle.jpg",
+  "03": "Chuson-ji1.jpg",
+  "04": "Matsushima Bay by beemartins in Miyagi.jpg",
+  "05": "Namahage the Japanese demonlike being 01.jpg",
+  "06": "Risshakuji Temple.jpg",
+  "07": "Ouchi-juku, Fukushima; September 2009 (24).jpg",
+  "08": "Kairakuen Mito.jpg",
+  "09": "Nikko Toshogu Yomeimon Gate 2024.jpg"
+};
 const COMMONS='https://commons.wikimedia.org/w/api.php';
 const chunks=(values,size=10)=>Array.from({length:Math.ceil(values.length/size)},(_,i)=>values.slice(i*size,(i+1)*size));
 const key=s=>String(s||'').normalize('NFC').replaceAll('_',' ').trim();
@@ -23,16 +69,6 @@ async function request(endpoint,params,fetcher){
   return result?.query||null;
  }catch{return null;}finally{clearTimeout(timer);}
 }
-function mappedTitle(title,query){
- let t=key(title);
- const links=[...(query.normalized||[]),...(query.redirects||[])];
- for(let i=0;i<=links.length;i++){
-  const next=links.find(link=>key(link.from)===t);
-  if(!next||key(next.to)===t)break;
-  t=key(next.to);
- }
- return t;
-}
 const rejectFile=/(?:^|[ _-])(?:map|flag|logo|emblem|diagram|coat of arms|locator|location map|route map|illustration|drawing)(?:[ _.-]|$)/i;
 export function commonsPhotoFromPage(page,expectedFile){
  if(!page||key(page.title)!==key('File:'+expectedFile))return null;
@@ -44,7 +80,7 @@ export function commonsPhotoFromPage(page,expectedFile){
  if(!/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/i.test(sourceUrl||''))return null;
  const license=cleanHtml(m.LicenseShortName?.value);
  const licenseUrl=cleanHtml(m.LicenseUrl?.value);
- const author=cleanHtml(m.Artist?.value);
+ const author=cleanHtml(m.Attribution?.value)||cleanHtml(m.Artist?.value);
  if(!author||cleanHtml(m.Restrictions?.value))return null;
  let normalizedLicense=license,normalizedUrl=licenseUrl.replace(/^http:/,'https:');
  if(/^CC0(?: 1\.0)?$/i.test(license)){
@@ -52,27 +88,18 @@ export function commonsPhotoFromPage(page,expectedFile){
  }else if(/^Public domain$/i.test(license)){
   normalizedUrl='https://creativecommons.org/publicdomain/mark/1.0/';
  }else{
-  const match=/^CC BY(-SA)? ([234]\.0)(?: [A-Za-z]+)?$/i.exec(license);
-  if(!match||!/^https:\/\/creativecommons\.org\/licenses\/by(?:-sa)?\/[234]\.0(?:\/|$)/i.test(normalizedUrl))return null;
+  const match=/^CC BY(-SA)? ((?:[234]\.0|2\.5))(?: [A-Za-z]+)?$/i.exec(license);
+  if(!match||!/^https:\/\/creativecommons\.org\/licenses\/by(?:-sa)?\/(?:[234]\.0|2\.5)(?:\/|$)/i.test(normalizedUrl))return null;
   const expected='https://creativecommons.org/licenses/by'+(match[1]?'-sa':'')+'/'+match[2]+'/';
   if(!normalizedUrl.startsWith(expected)&&normalizedUrl!==expected.slice(0,-1))return null;
  }
- return {url,sourceUrl,title:expectedFile,author,license:normalizedLicense,licenseUrl:normalizedUrl,stage:'question',kind:'subject',localAsset:false,changes:'Resized, uncropped',photoReview:'Commons metadata checked; visual review pending'};
+ return {url,sourceUrl,title:expectedFile,author,license:normalizedLicense,licenseUrl:normalizedUrl,stage:'question',kind:'subject',localAsset:false,changes:'Resized, uncropped',photoReview:'Named Commons file; license metadata checked at load; visual review pending'};
 }
 export async function resolvePrefecturePhotos(fetcher=fetch){
- const groups=chunks(JAPAN_PREFECTURE_TOPICS);
- const entries=(await Promise.all(groups.map(async group=>{
-  const q=await request(WIKI,{prop:'pageimages',piprop:'name',pilicense:'free',pilimit:'10',redirects:'1',titles:group.map(r=>r[8]).join('|')},fetcher);
-  if(!q)return [];
-  return group.flatMap(r=>{
-   const page=q.pages?.find(p=>key(p.title)===mappedTitle(r[8],q));
-   const file=page?.pageimage;
-   return typeof file==='string'&&file&&!rejectFile.test(file)?[[r[0],file]]:[];
-  });
- }))).flat();
- const files=[...new Set(entries.map(e=>e[1]))];
+ const entries=Object.entries(PREFECTURE_PHOTO_FILES);
+ const files=entries.map(e=>e[1]);
  const photos=(await Promise.all(chunks(files).map(async group=>{
-  const q=await request(COMMONS,{prop:'imageinfo',iiprop:'url|mime|extmetadata',iiurlwidth:'640',iiextmetadatafilter:'Artist|LicenseShortName|LicenseUrl|Restrictions',titles:group.map(file=>'File:'+file).join('|')},fetcher);
+  const q=await request(COMMONS,{prop:'imageinfo',iiprop:'url|mime|extmetadata',iiurlwidth:'640',iiextmetadatafilter:'Artist|Attribution|LicenseShortName|LicenseUrl|Restrictions',titles:group.map(file=>'File:'+file).join('|')},fetcher);
   if(!q)return [];
   return group.flatMap(file=>{
    const page=q.pages?.find(p=>key(p.title)===key('File:'+file));
