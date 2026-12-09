@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "tp-original-image-agent3-20261210-b09-cl-001",
+    "country": "cl",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chile-03027_-_Rapa_Nui_National_Park_(49072873766).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cl-2.jpg",
+      "sha256": "8f184b6ef2988532d10722ab97857a9a154be05358ce0a8c932d98a7751d75fe"
+    },
+    "prompt": "イースターとうの モアイを ふっこうさせた 日本の きぎょうが、島に おくった おもい ものを つりあげる きかいは？",
+    "choices": [
+      "ミシン",
+      "クレーン",
+      "トラクター",
+      "せんたくき"
+    ],
+    "correctIndex": 1,
+    "explanation": "日本のタダノは モアイの しゅうふくを たすける ため クレーンを おくりました。しゃしんは 島の べつの モアイです。",
+    "translations": {
+      "en": {
+        "prompt": "Which machine did a Japanese company donate to Easter Island to help raise fallen moai?",
+        "choices": [
+          "A sewing machine",
+          "A crane",
+          "A tractor",
+          "A washing machine"
+        ],
+        "explanation": "Tadano donated a crane for moai restoration. The photo shows moai elsewhere on the island."
+      }
+    },
+    "observationJa": "チリの景観（Chile-03027 - Rapa Nui National Park (49072873766)）",
+    "observationEn": "Chile-03027 - Rapa Nui National Park (49072873766)",
+    "contentSourceUrl": "https://www.mofa.go.jp/mofaj/gaiko/local/pagew_000001_02072.html",
+    "photoReview": {
+      "location": "Chile-03027 - Rapa Nui National Park (49072873766)",
+      "author": "Dennis G. Jarvis",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-mz-002",
+    "country": "mz",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mozambique_-_traditional_sailboat.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mz-2.jpg",
+      "sha256": "5a2ddeb9882025443bb8b299721c2dd2b5d137b06e016e31d8741bf37e3466ee"
+    },
+    "prompt": "モザンビークの写真のような小規模な漁業を支える日本の協力事業で、水産バリューチェーンを改善するとは、どのような範囲を対象にすること？",
+    "choices": [
+      "漁獲から保存・流通・販売まで",
+      "漁船の塗装だけ",
+      "漁港の観光案内だけ",
+      "魚の名前の翻訳だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "JICAは持続的な資源管理などを含む零細漁業の振興を支援しています。バリューチェーンは生産から販売までの価値を生む過程です。",
+    "translations": {
+      "en": {
+        "prompt": "In Japan's support for small-scale fisheries in Mozambique, what does improving the fishery value chain cover?",
+        "choices": [
+          "Catching, preserving, distributing and selling fish",
+          "Only painting fishing boats",
+          "Only tourist information at ports",
+          "Only translating fish names"
+        ],
+        "explanation": "JICA supports small-scale fisheries development; a value chain covers the stages from production to sale."
+      }
+    },
+    "observationJa": "モザンビークの景観（Mozambique - traditional sailboat）",
+    "observationEn": "Mozambique - traditional sailboat",
+    "contentSourceUrl": "https://www.jica.go.jp/oda/project/202108531/",
+    "photoReview": {
+      "location": "Mozambique - traditional sailboat",
+      "author": "Steve Evans from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-pg-003",
+    "country": "pg",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Wilhelm.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pg-2.jpg",
+      "sha256": "f29c5214f3aa77a6c6ce199005eba62f1de33bd418626d28334daa5a92034e9b"
+    },
+    "prompt": "ウィルヘルム山の写真のように険しい地形が多いパプアニューギニアで、日本の道路維持管理支援が農家の生活に役立つ理由は？",
+    "choices": [
+      "農作物の成長に水が不要になる",
+      "道路の傾斜が全国で同じになる",
+      "農産物の価格が必ず一定になる",
+      "農産物を市場まで運びやすくなる"
+    ],
+    "correctIndex": 3,
+    "explanation": "道路の通行条件が改善すると、農産物の輸送や公共サービスへのアクセスが改善することが期待されます。",
+    "translations": {
+      "en": {
+        "prompt": "Why can Japan-supported road maintenance in mountainous Papua New Guinea benefit farmers?",
+        "choices": [
+          "Crops no longer need water",
+          "All roads acquire the same slope",
+          "Crop prices necessarily become constant",
+          "It can improve access to markets for farm produce"
+        ],
+        "explanation": "Better road access can support transport of produce and access to public services."
+      }
+    },
+    "observationJa": "ウィルヘルム山",
+    "observationEn": "Mount Wilhelm",
+    "contentSourceUrl": "https://www.jica.go.jp/oda/project/1900298/",
+    "photoReview": {
+      "location": "Mount Wilhelm",
+      "author": "Nomadtales (talk · contribs)",
+      "license": "CC BY-SA 2.1 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/au/deed.en",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-fi-004",
+    "country": "fi",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wanhaa_Raumaa_Old_Rauma.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fi-2.jpg",
+      "sha256": "1de0dd78ada553af79c56f81af9090ee66a27fd91e38fb1e38c18cb6713214ad"
+    },
+    "prompt": "ラウマのあるフィンランドと日本は1919年に外交関係を樹立しました。2019年に迎えたのは外交関係樹立何周年？",
+    "choices": [
+      "110周年",
+      "120周年",
+      "100周年",
+      "90周年"
+    ],
+    "correctIndex": 2,
+    "explanation": "2019−1919＝100です。2019年には記念行事も行われました。",
+    "translations": {
+      "en": {
+        "prompt": "Finland, home to Rauma, established diplomatic relations with Japan in 1919. Which anniversary was celebrated in 2019?",
+        "choices": [
+          "110th",
+          "120th",
+          "100th",
+          "90th"
+        ],
+        "explanation": "2019 minus 1919 equals 100."
+      }
+    },
+    "observationJa": "ラウマ旧市街",
+    "observationEn": "Old Rauma",
+    "contentSourceUrl": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/2020/html/chapter2_04_02.html",
+    "photoReview": {
+      "location": "Old Rauma",
+      "author": "Pöllö",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-am-005",
+    "country": "am",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery_exterior_with_cliffs_in_snow_2026.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/am.jpg",
+      "sha256": "fa914e62ea72445c75a13a2f7da0c0b431ab8e56ea79bea3cb6c94e28af27e1e"
+    },
+    "prompt": "アルメニアと日本には地震への備えという共通課題があります。JICAが2010〜2013年にアルメニアで支援した計画の対象は？",
+    "choices": [
+      "通貨制度の統一",
+      "地震リスクの評価と防災計画",
+      "雪の観光施設の建設",
+      "海洋漁業の拡大"
+    ],
+    "correctIndex": 1,
+    "explanation": "JICAは地震による危険性の評価と防災計画づくりを支援しました。写真はゲガルド修道院周辺で、地震被害の写真ではありません。",
+    "translations": {
+      "en": {
+        "prompt": "Armenia and Japan share the challenge of earthquake preparedness. What did JICA's 2010–2013 project in Armenia address?",
+        "choices": [
+          "Unifying currencies",
+          "Seismic risk assessment and disaster management planning",
+          "Building snow resorts",
+          "Expanding ocean fisheries"
+        ],
+        "explanation": "The project supported seismic risk assessment and risk management planning. The photograph does not show earthquake damage."
+      }
+    },
+    "observationJa": "アルメニア、ゲガルド修道院周辺",
+    "observationEn": "Cliffs near Geghard Monastery, Armenia",
+    "contentSourceUrl": "https://www.jica.go.jp/english/overseas/armenia/activities/index.html",
+    "photoReview": {
+      "location": "Cliffs near Geghard Monastery, Armenia",
+      "author": "Furkan Akkurt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-ad-006",
+    "country": "ad",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vall_del_Madriu-Perafita-Claror_-_52.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ad-2.jpg",
+      "sha256": "a02b47c24c5f5732d3c596f41db3a655564c16b45151bdefedcabad1e9c5026c"
+    },
+    "prompt": "アンドラの しゃしんで、じめんに ころがっている いしを えいごで なんと いう？",
+    "choices": [
+      "rocks",
+      "clouds",
+      "leaves",
+      "waves"
+    ],
+    "correctIndex": 0,
+    "explanation": "rocks は いしや いわです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word names the stones scattered across the ground in this Andorran photo?",
+        "choices": [
+          "rocks",
+          "clouds",
+          "leaves",
+          "waves"
+        ],
+        "explanation": "Rocks are visible across the foreground."
+      }
+    },
+    "observationJa": "アンドラの景観（Vall del Madriu-Perafita-Claror - 52）",
+    "observationEn": "Vall del Madriu-Perafita-Claror - 52",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Vall_del_Madriu-Perafita-Claror_-_52.jpg",
+    "photoReview": {
+      "location": "Vall del Madriu-Perafita-Claror - 52",
+      "author": "Ferran Llorens",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-am-007",
+    "country": "am",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery_exterior_with_cliffs_in_snow_2026.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/am.jpg",
+      "sha256": "fa914e62ea72445c75a13a2f7da0c0b431ab8e56ea79bea3cb6c94e28af27e1e"
+    },
+    "prompt": "アルメニアの しゃしんで、すわっている ひとの そばに ある ながい いすを えいごで なんと いう？",
+    "choices": [
+      "ladder",
+      "fence",
+      "shelf",
+      "bench"
+    ],
+    "correctIndex": 3,
+    "explanation": "bench は ながい いすを あらわします。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word names the long seat visible in this Armenian photo?",
+        "choices": [
+          "ladder",
+          "fence",
+          "shelf",
+          "bench"
+        ],
+        "explanation": "A bench is a long seat."
+      }
+    },
+    "observationJa": "アルメニア、ゲガルド修道院周辺",
+    "observationEn": "Cliffs near Geghard Monastery, Armenia",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery_exterior_with_cliffs_in_snow_2026.jpg",
+    "photoReview": {
+      "location": "Cliffs near Geghard Monastery, Armenia",
+      "author": "Furkan Akkurt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-ge-008",
+    "country": "ge",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ushguli_towers_in_Svaneti,_Georgia.png",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ge-2.jpg",
+      "sha256": "1b141d7ab86aadff45689b3a693fddcc3dee09a51b2260ef7063654f425f6164"
+    },
+    "prompt": "ジョージアの 山あいの むらの しゃしんで、たかく のびる しかくい たてものを あらわす えいごは？",
+    "choices": [
+      "boats",
+      "bridges",
+      "towers",
+      "tunnels"
+    ],
+    "correctIndex": 2,
+    "explanation": "towers は たかく そびえる とうです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes the tall stone structures rising above the houses in this Georgian village?",
+        "choices": [
+          "boats",
+          "bridges",
+          "towers",
+          "tunnels"
+        ],
+        "explanation": "Towers are tall structures."
+      }
+    },
+    "observationJa": "上スヴァネティ",
+    "observationEn": "Upper Svaneti",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Ushguli_towers_in_Svaneti,_Georgia.png",
+    "photoReview": {
+      "location": "Upper Svaneti",
+      "author": "Dito1993",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-mz-009",
+    "country": "mz",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mozambique_-_traditional_sailboat.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mz-2.jpg",
+      "sha256": "5a2ddeb9882025443bb8b299721c2dd2b5d137b06e016e31d8741bf37e3466ee"
+    },
+    "prompt": "モザンビークの ふねに ついている かぜを うける おおきな ぬのを えいごで なんと いう？",
+    "choices": [
+      "deck",
+      "sail",
+      "wheel",
+      "anchor"
+    ],
+    "correctIndex": 1,
+    "explanation": "sail は かぜを うける ほです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word names the large piece of fabric catching the wind on the boat?",
+        "choices": [
+          "deck",
+          "sail",
+          "wheel",
+          "anchor"
+        ],
+        "explanation": "A sail catches wind to help move a boat."
+      }
+    },
+    "observationJa": "モザンビークの景観（Mozambique - traditional sailboat）",
+    "observationEn": "Mozambique - traditional sailboat",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mozambique_-_traditional_sailboat.jpg",
+    "photoReview": {
+      "location": "Mozambique - traditional sailboat",
+      "author": "Steve Evans from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-tt-010",
+    "country": "tt",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pigeon_Point,_Tobago,_West_Indies.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tt-2.jpg",
+      "sha256": "f5eaa0b68b37311894c9a7f22fd051c53a952c474fd7f6426a853c93b2c6a18e"
+    },
+    "prompt": "トバゴ島の入口の写真の赤い標識 NO ENTRY は、道路利用者に何を伝える？",
+    "choices": [
+      "進入禁止",
+      "一時停止後に進入可能",
+      "駐車可能",
+      "出口専用の駐車場"
+    ],
+    "correctIndex": 0,
+    "explanation": "NO ENTRY はその方向への進入を禁止する表示です。",
+    "translations": {
+      "en": {
+        "prompt": "What does the red NO ENTRY sign in the Tobago entrance photograph tell road users?",
+        "choices": [
+          "Do not enter",
+          "Enter after stopping briefly",
+          "Parking is permitted",
+          "A parking area for exiting vehicles"
+        ],
+        "explanation": "NO ENTRY prohibits entering from that direction."
+      }
+    },
+    "observationJa": "ピジョン・ポイント",
+    "observationEn": "Pigeon Point",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Pigeon_Point,_Tobago,_West_Indies.jpg",
+    "photoReview": {
+      "location": "Pigeon Point",
+      "author": "Kalamazadkhan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-br-011",
+    "country": "br",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:IG_-_Waterfall_trail_on_the_Brazilian_side_of_Iguazu_Falls,_2023.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/br.jpg",
+      "sha256": "444b4f91bf4652c3661b3f1a22c8cd429b6d32717ec2c4b5f51778c5e01666dd"
+    },
+    "prompt": "ブラジルの遊歩道の写真を紹介するポルトガル語で、caminho は何を意味する？",
+    "choices": [
+      "雨",
+      "森の動物",
+      "手すり",
+      "道"
+    ],
+    "correctIndex": 3,
+    "explanation": "caminho は道や進路などを意味します。",
+    "translations": {
+      "en": {
+        "prompt": "What does the Portuguese word caminho mean in a description of this Brazilian walking trail?",
+        "choices": [
+          "Rain",
+          "Forest animal",
+          "Railing",
+          "Path"
+        ],
+        "explanation": "Caminho means a path or way."
+      }
+    },
+    "observationJa": "ブラジル側イグアス国立公園の遊歩道",
+    "observationEn": "Viewpoint trail in Iguacu National Park, Brazil",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:IG_-_Waterfall_trail_on_the_Brazilian_side_of_Iguazu_Falls,_2023.jpg",
+    "photoReview": {
+      "location": "Viewpoint trail in Iguacu National Park, Brazil",
+      "author": "Josep M. Gracia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-ba-012",
+    "country": "ba",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bridge_of_mostar.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ba.jpg",
+      "sha256": "d632fb96b6333c7beb1c82c6f2d5cf726d815d2d51e16e622cd7aaa2ff18165b"
+    },
+    "prompt": "モスタルで橋を紹介する動画の撮影が現地時刻11:40に終わり、25分の編集と15分の送信を行います。現地の送信完了時刻は？",
+    "choices": [
+      "12:15",
+      "12:30",
+      "12:20",
+      "12:05"
+    ],
+    "correctIndex": 2,
+    "explanation": "11:40に25分と15分を足すと12:20です。",
+    "translations": {
+      "en": {
+        "prompt": "Filming the bridge at Mostar finishes at 11:40 local time. Editing takes 25 minutes and transfer takes 15 minutes. When is transfer complete locally?",
+        "choices": [
+          "12:15",
+          "12:30",
+          "12:20",
+          "12:05"
+        ],
+        "explanation": "Adding 40 minutes to 11:40 gives 12:20."
+      }
+    },
+    "observationJa": "モスタル旧市街と古橋",
+    "observationEn": "Old Bridge Area of Mostar",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bridge_of_mostar.JPG",
+    "photoReview": {
+      "location": "Old Bridge Area of Mostar",
+      "author": "Vikiçizer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-pg-013",
+    "country": "pg",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Wilhelm.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pg-2.jpg",
+      "sha256": "f29c5214f3aa77a6c6ce199005eba62f1de33bd418626d28334daa5a92034e9b"
+    },
+    "prompt": "ウィルヘルム山のある地域をUTC+10、日本をUTC+9とする。現地の12月11日0:20に撮影した写真は、日本ではいつの時刻に当たる？",
+    "choices": [
+      "12月10日22:20",
+      "12月10日23:20",
+      "12月11日1:20",
+      "12月11日23:20"
+    ],
+    "correctIndex": 1,
+    "explanation": "現地は日本より1時間進むため、1時間引くと前日23:20です。",
+    "translations": {
+      "en": {
+        "prompt": "Assume the Mount Wilhelm region is UTC+10 and Japan UTC+9. What Japanese date and time corresponds to December 11 at 00:20 locally?",
+        "choices": [
+          "December 10, 22:20",
+          "December 10, 23:20",
+          "December 11, 01:20",
+          "December 11, 23:20"
+        ],
+        "explanation": "Subtract one hour from the local time, crossing into the previous day."
+      }
+    },
+    "observationJa": "ウィルヘルム山",
+    "observationEn": "Mount Wilhelm",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Mount Wilhelm",
+      "author": "Nomadtales (talk · contribs)",
+      "license": "CC BY-SA 2.1 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/au/deed.en",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-tt-014",
+    "country": "tt",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pigeon_Point,_Tobago,_West_Indies.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tt-2.jpg",
+      "sha256": "f5eaa0b68b37311894c9a7f22fd051c53a952c474fd7f6426a853c93b2c6a18e"
+    },
+    "prompt": "トバゴ島をUTC−4、日本をUTC+9とする。現地の学校が7:30から30分の交流を行う場合、日本では何時に終わる？",
+    "choices": [
+      "21:00",
+      "20:00",
+      "20:30",
+      "21:30"
+    ],
+    "correctIndex": 0,
+    "explanation": "現地8:00に13時間を足すと21:00です。",
+    "translations": {
+      "en": {
+        "prompt": "A school in Tobago (UTC−4) holds a 30-minute exchange from 07:30. When does it end in Japan (UTC+9)?",
+        "choices": [
+          "21:00",
+          "20:00",
+          "20:30",
+          "21:30"
+        ],
+        "explanation": "The local finish is 08:00; Japan is 13 hours ahead."
+      }
+    },
+    "observationJa": "ピジョン・ポイント",
+    "observationEn": "Pigeon Point",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Pigeon Point",
+      "author": "Kalamazadkhan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-ht-015",
+    "country": "ht",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citadelle_La_Ferri%C3%A8re_Haiti_(8070539824).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ht-1.jpg",
+      "sha256": "d4278a14f6363b7f8c4eb398f58899eaa26e5c375b6f5ecf6ff7036e437d8914"
+    },
+    "prompt": "ハイチの現地時刻を冬UTC−5、夏UTC−4、日本をUTC+9とする。日本時間の朝8時に要塞を紹介する配信を現地で開始する場合、現地の日付と時刻の組み合わせは？",
+    "choices": [
+      "冬は前日19時、夏は前日18時",
+      "冬は当日18時、夏は当日19時",
+      "冬は前日17時、夏は前日18時",
+      "冬は前日18時、夏は前日19時"
+    ],
+    "correctIndex": 3,
+    "explanation": "日本との時差は冬14時間、夏13時間と仮定します。朝8時からそれぞれ引きます。",
+    "translations": {
+      "en": {
+        "prompt": "Assume Haiti is UTC−5 in winter and UTC−4 in summer, and Japan UTC+9. What local times correspond to 08:00 in Japan for a fortress broadcast?",
+        "choices": [
+          "19:00 previous day in winter; 18:00 previous day in summer",
+          "18:00 same day in winter; 19:00 same day in summer",
+          "17:00 previous day in winter; 18:00 previous day in summer",
+          "18:00 previous day in winter; 19:00 previous day in summer"
+        ],
+        "explanation": "Subtract 14 hours in winter and 13 hours in summer from 08:00 in Japan."
+      }
+    },
+    "observationJa": "シタデル・ラフェリエール",
+    "observationEn": "Citadelle Laferrière",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Citadelle Laferrière",
+      "author": "Stefan Krasowski from New York, NY, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-tw-016",
+    "country": "tw",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sun-Moon-Lake_Taiwan_Lake-seen-from-Wen-Wu-Temple-01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tw-1.jpg",
+      "sha256": "bebf1f5724fb268201dc9b68c1895edfc44c1636e2629ebc6c187d659ddf1a8b"
+    },
+    "prompt": "にちげつたんの しゃしんを しょうかいする どうがは、1ぷん30びょう です。おなじ ながさの どうがを 2ほん つづけて みると なんぷん？",
+    "choices": [
+      "2ぷん30びょう",
+      "4ぷん",
+      "3ぷん",
+      "2ぷん"
+    ],
+    "correctIndex": 2,
+    "explanation": "1ぷん30びょうは90びょう。2ほんで180びょう、3ぷんです。",
+    "translations": {
+      "en": {
+        "prompt": "A video about Sun Moon Lake is 1 minute 30 seconds long. How long are two such videos played back to back?",
+        "choices": [
+          "2 minutes 30 seconds",
+          "4 minutes",
+          "3 minutes",
+          "2 minutes"
+        ],
+        "explanation": "90 seconds times two is 180 seconds, or three minutes."
+      }
+    },
+    "observationJa": "日月潭",
+    "observationEn": "Sun Moon Lake",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sun-Moon-Lake_Taiwan_Lake-seen-from-Wen-Wu-Temple-01.jpg",
+    "photoReview": {
+      "location": "Sun Moon Lake",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-ad-017",
+    "country": "ad",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vall_del_Madriu-Perafita-Claror_-_52.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ad-2.jpg",
+      "sha256": "a02b47c24c5f5732d3c596f41db3a655564c16b45151bdefedcabad1e9c5026c"
+    },
+    "prompt": "アンドラの しゃしんで、やまと やまの あいだの ひくい ところを なんと いう？",
+    "choices": [
+      "みさき",
+      "たに",
+      "さきゅう",
+      "しま"
+    ],
+    "correctIndex": 1,
+    "explanation": "やまの あいだの ひくい ところを たにと いいます。",
+    "translations": {
+      "en": {
+        "prompt": "What is the low area between the mountain slopes in this Andorran landscape called?",
+        "choices": [
+          "A cape",
+          "A valley",
+          "A sand dune",
+          "An island"
+        ],
+        "explanation": "A valley is a low area between higher land."
+      }
+    },
+    "observationJa": "アンドラの景観（Vall del Madriu-Perafita-Claror - 52）",
+    "observationEn": "Vall del Madriu-Perafita-Claror - 52",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Vall_del_Madriu-Perafita-Claror_-_52.jpg",
+    "photoReview": {
+      "location": "Vall del Madriu-Perafita-Claror - 52",
+      "author": "Ferran Llorens",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-tw-018",
+    "country": "tw",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sun-Moon-Lake_Taiwan_Lake-seen-from-Wen-Wu-Temple-01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tw-1.jpg",
+      "sha256": "bebf1f5724fb268201dc9b68c1895edfc44c1636e2629ebc6c187d659ddf1a8b"
+    },
+    "prompt": "にちげつたんの しゃしんで、みずが たまっている ひろい ばしょは、うみでは ありません。なんと いう？",
+    "choices": [
+      "みずうみ",
+      "かわ",
+      "たき",
+      "ひょうが"
+    ],
+    "correctIndex": 0,
+    "explanation": "にちげつたんは みずうみです。",
+    "translations": {
+      "en": {
+        "prompt": "The large body of water in this Sun Moon Lake photo is not the sea. What kind of geographical feature is it?",
+        "choices": [
+          "A lake",
+          "A river",
+          "A waterfall",
+          "A glacier"
+        ],
+        "explanation": "Sun Moon Lake is a lake."
+      }
+    },
+    "observationJa": "日月潭",
+    "observationEn": "Sun Moon Lake",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sun-Moon-Lake_Taiwan_Lake-seen-from-Wen-Wu-Temple-01.jpg",
+    "photoReview": {
+      "location": "Sun Moon Lake",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-br-019",
+    "country": "br",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:IG_-_Waterfall_trail_on_the_Brazilian_side_of_Iguazu_Falls,_2023.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/br.jpg",
+      "sha256": "444b4f91bf4652c3661b3f1a22c8cd429b6d32717ec2c4b5f51778c5e01666dd"
+    },
+    "prompt": "ブラジルの もりの ゆうほどうで、しょくぶつを ふまない ように あるくには どうする？",
+    "choices": [
+      "みちの そとの くさを ふむ",
+      "きを おって みちを つくる",
+      "さくを のりこえる",
+      "きめられた みちを あるく"
+    ],
+    "correctIndex": 3,
+    "explanation": "きめられた みちを つかうと、まわりの しょくぶつを まもりやすく なります。",
+    "translations": {
+      "en": {
+        "prompt": "How can visitors use the forest trail in this Brazilian photo without trampling plants?",
+        "choices": [
+          "Walk on plants outside the trail",
+          "Break trees to make a new path",
+          "Climb over the railing",
+          "Stay on the designated trail"
+        ],
+        "explanation": "Staying on the trail helps protect surrounding vegetation."
+      }
+    },
+    "observationJa": "ブラジル側イグアス国立公園の遊歩道",
+    "observationEn": "Viewpoint trail in Iguacu National Park, Brazil",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:IG_-_Waterfall_trail_on_the_Brazilian_side_of_Iguazu_Falls,_2023.jpg",
+    "photoReview": {
+      "location": "Viewpoint trail in Iguacu National Park, Brazil",
+      "author": "Josep M. Gracia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-ge-020",
+    "country": "ge",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ushguli_towers_in_Svaneti,_Georgia.png",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ge-2.jpg",
+      "sha256": "1b141d7ab86aadff45689b3a693fddcc3dee09a51b2260ef7063654f425f6164"
+    },
+    "prompt": "上スヴァネティの石造の塔や家屋が今も残る村について、住民が建物をどう利用しているかを調べる際、最も直接的な資料は？",
+    "choices": [
+      "国外のホテル料金",
+      "写真のファイル容量",
+      "住民への聞き取りと利用状況の記録",
+      "山の標高だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "住民の話や建物の利用記録から、伝統建築と現在の暮らしの関係を学べます。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence best explains how residents use the traditional stone buildings in an Upper Svaneti village today?",
+        "choices": [
+          "Hotel prices abroad",
+          "Photo file size",
+          "Resident interviews and records of building use",
+          "Only mountain elevation"
+        ],
+        "explanation": "Local accounts and use records reveal links between architecture and everyday life."
+      }
+    },
+    "observationJa": "上スヴァネティ",
+    "observationEn": "Upper Svaneti",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Ushguli_towers_in_Svaneti,_Georgia.png",
+    "photoReview": {
+      "location": "Upper Svaneti",
+      "author": "Dito1993",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-ba-021",
+    "country": "ba",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bridge_of_mostar.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ba.jpg",
+      "sha256": "d632fb96b6333c7beb1c82c6f2d5cf726d815d2d51e16e622cd7aaa2ff18165b"
+    },
+    "prompt": "モスタルの石造アーチ橋を模型で再現するとき、アーチを構成する石材に主に働く力は？",
+    "choices": [
+      "引っ張る力だけ",
+      "圧縮力",
+      "磁力",
+      "浮力"
+    ],
+    "correctIndex": 1,
+    "explanation": "石造アーチは主に圧縮力を通して荷重を両側の支持部へ伝える構造です。",
+    "translations": {
+      "en": {
+        "prompt": "In a model of Mostar's masonry arch bridge, what force is primarily transmitted through the arch stones?",
+        "choices": [
+          "Tension alone",
+          "Compression",
+          "Magnetic force",
+          "Buoyancy"
+        ],
+        "explanation": "Masonry arches mainly transfer loads through compression to their supports."
+      }
+    },
+    "observationJa": "モスタル旧市街と古橋",
+    "observationEn": "Old Bridge Area of Mostar",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bridge_of_mostar.JPG",
+    "photoReview": {
+      "location": "Old Bridge Area of Mostar",
+      "author": "Vikiçizer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-fi-022",
+    "country": "fi",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wanhaa_Raumaa_Old_Rauma.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fi-2.jpg",
+      "sha256": "1de0dd78ada553af79c56f81af9090ee66a27fd91e38fb1e38c18cb6713214ad"
+    },
+    "prompt": "ラウマの写真の雨どいが雨水を集める仕組みを模型で調べます。屋根の水平投影面積が20平方メートルで降水量が10mmのとき、損失を無視した雨水量は？",
+    "choices": [
+      "200リットル",
+      "20リットル",
+      "2リットル",
+      "2000リットル"
+    ],
+    "correctIndex": 0,
+    "explanation": "10mmは0.01m。20×0.01＝0.2立方メートル、200リットルです。",
+    "translations": {
+      "en": {
+        "prompt": "A model of roof drainage inspired by Old Rauma has a horizontal roof area of 20 square meters. With 10 mm of rain and no losses, how much water is collected?",
+        "choices": [
+          "200 liters",
+          "20 liters",
+          "2 liters",
+          "2000 liters"
+        ],
+        "explanation": "20 × 0.01 equals 0.2 cubic meters, or 200 liters."
+      }
+    },
+    "observationJa": "ラウマ旧市街",
+    "observationEn": "Old Rauma",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Wanhaa_Raumaa_Old_Rauma.JPG",
+    "photoReview": {
+      "location": "Old Rauma",
+      "author": "Pöllö",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-ht-023",
+    "country": "ht",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citadelle_La_Ferri%C3%A8re_Haiti_(8070539824).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ht-1.jpg",
+      "sha256": "d4278a14f6363b7f8c4eb398f58899eaa26e5c375b6f5ecf6ff7036e437d8914"
+    },
+    "prompt": "ハイチのシタデル要塞の石壁を長期的に記録するため、毎年写真を撮るときにひび割れの変化を比べやすくする工夫は？",
+    "choices": [
+      "毎年別の壁を撮影する",
+      "写真の色を自由に変える",
+      "日付を記録しない",
+      "同じ位置と縮尺で撮影する"
+    ],
+    "correctIndex": 3,
+    "explanation": "同じ位置と縮尺で記録し、撮影日を残すことで変化を比較しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "How can annual photographs of the Citadelle's stone walls help track changes in cracks?",
+        "choices": [
+          "Photograph a different wall each year",
+          "Freely change image colors",
+          "Omit capture dates",
+          "Photograph from the same position with a consistent scale"
+        ],
+        "explanation": "Consistent viewpoint, scale and dates support comparison over time."
+      }
+    },
+    "observationJa": "シタデル・ラフェリエール",
+    "observationEn": "Citadelle Laferrière",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Citadelle_La_Ferri%C3%A8re_Haiti_(8070539824).jpg",
+    "photoReview": {
+      "location": "Citadelle Laferrière",
+      "author": "Stefan Krasowski from New York, NY, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-20261210-b09-cl-024",
+    "country": "cl",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chile-03027_-_Rapa_Nui_National_Park_(49072873766).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cl-2.jpg",
+      "sha256": "8f184b6ef2988532d10722ab97857a9a154be05358ce0a8c932d98a7751d75fe"
+    },
+    "prompt": "ラパ・ヌイの岩の斜面に残るモアイの調査で、石像の位置と標高を同時に記録して分布を分析するには、どの方法が適切？",
+    "choices": [
+      "すべての像を同じ場所に移動する",
+      "観光客の印象だけを集める",
+      "座標と標高を地理情報システム上で整理する",
+      "像の名前の文字数だけを数える"
+    ],
+    "correctIndex": 2,
+    "explanation": "位置情報と標高をGISで整理すれば、地形と石像の分布の関係を調べられます。",
+    "translations": {
+      "en": {
+        "prompt": "Which method helps analyze how the positions of moai on Rapa Nui relate to elevation?",
+        "choices": [
+          "Move every statue to one place",
+          "Collect only visitor impressions",
+          "Organize coordinates and elevation in a geographic information system",
+          "Count letters in statue names only"
+        ],
+        "explanation": "GIS can relate statue locations to topography."
+      }
+    },
+    "observationJa": "チリの景観（Chile-03027 - Rapa Nui National Park (49072873766)）",
+    "observationEn": "Chile-03027 - Rapa Nui National Park (49072873766)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Chile-03027_-_Rapa_Nui_National_Park_(49072873766).jpg",
+    "photoReview": {
+      "location": "Chile-03027 - Rapa Nui National Park (49072873766)",
+      "author": "Dennis G. Jarvis",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-actually-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]
