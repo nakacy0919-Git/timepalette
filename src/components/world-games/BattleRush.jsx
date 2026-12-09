@@ -1,3 +1,4 @@
+import PhotoCredit from './PhotoCredit.jsx';
 import {useEffect,useMemo,useRef,useState} from 'react';
 import {makeBattle,battleAction,battleView,CHEST_LABELS} from '../../../lib/battle-rush-core.js';
 import {photoPriorityDeck} from '../../utils/worldGameEngine.js';
@@ -34,7 +35,7 @@ function Question({view,act,busy,countryName,renderVisual}){
   <header className="br-country"><img src={'https://flagcdn.com/w160/'+q.country+'.png'} alt="" onError={e=>{e.currentTarget.style.display='none';}}/><div><small>WORLD QUIZ BATTLE · Q{own.cursor+1}</small><h2>{countryName(q.country,q.language)}</h2></div><strong>⚡ {own.score.toLocaleString()} pts</strong></header>
   <h2 className="br-prompt">{read(q.prompt)}</h2>
   {q.dataVisual&&renderVisual(q.dataVisual,q.language==='en')}
-  {q.photo?.url&&<figure className="br-photo"><img src={src} alt={q.language==='en'?'Question photo':'問題の写真'} referrerPolicy="no-referrer" onLoad={e=>{if(e.currentTarget.naturalWidth)setMedia(m=>m==='error'?m:'ready');}} onError={()=>setMedia('error')}/><figcaption>{q.photo.author} {q.photo.licenseUrl&&<a href={q.photo.licenseUrl} target="_blank" rel="noreferrer">{q.photo.license}</a>} {q.photo.sourceUrl&&<a href={q.photo.sourceUrl} target="_blank" rel="noreferrer">出典</a>}</figcaption></figure>}
+  {q.photo?.url&&<figure className="br-photo"><img src={src} alt={q.language==='en'?'Question photo':'問題の写真'} referrerPolicy="no-referrer" onLoad={e=>{if(e.currentTarget.naturalWidth)setMedia(m=>m==='error'?m:'ready');}} onError={()=>setMedia('error')}/><figcaption><PhotoCredit photo={q.photo} english={q.language==='en'}/></figcaption></figure>}
   {media==='loading'&&<p role="status">写真を読み込み中…</p>}{media==='error'&&<p role="status">写真が表示できないため次の問題へ移動します。</p>}
   <div className="br-options">{q.choices.map((v,i)=><button key={i} disabled={busy||!own.ready||media!=='ready'} onClick={()=>act('answer',{index:i})}><b>{'ABCD'[i]}</b><span>{read(v)}</span><i>›</i></button>)}</div>
   {!own.ready&&sent&&!busy&&<button className="br-subtle" onClick={()=>setSent(false)}>準備・通信を再試行</button>}
