@@ -1,0 +1,114 @@
+import {useEffect,useMemo,useRef,useState} from 'react';
+import {makeBattle,battleAction,battleView,CHEST_LABELS} from '../../../lib/battle-rush-core.js';
+import {photoPriorityDeck} from '../../utils/worldGameEngine.js';
+import {quizPhotoForPhase} from '../../utils/worldOriginalQuizPhotos.js';
+import {rubySegments} from '../../utils/schoolQuestionBank.js';
+import {playUiSound} from '../../utils/uiSound.js';
+import './battleRush.css';
+const clock=()=>Date.now();
+const token=()=>Array.from(crypto.getRandomValues(new Uint8Array(32)),x=>x.toString(16).padStart(2,'0')).join('');
+const messages={invalid_questions:'出題データを確認してください。',room_unavailable:'ルームが見つからないか終了しました。',action_rejected:'最新の状態を確認してください。',busy:'通信が混雑しています。再試行してください。',forbidden:'このルームには参加できません。'};
+async function request(body,signal){
+ const response=await fetch('/api/battle-rush',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),cache:'no-store',signal});
+ const data=await response.json();if(!response.ok){const e=Error(messages[data.error]||'通信できません。接続を確認してください。');e.status=response.status;e.view=data.view;throw e;}return data;
+}
+function deckFor(pool){
+ return photoPriorityDeck(pool,Math.min(120,pool.length)).map(q=>{
+  const p=quizPhotoForPhase(q,false);
+  const photo=p?.url?{url:p.url,author:p.author,license:p.license,licenseUrl:p.licenseUrl,sourceUrl:p.sourceUrl}:null;
+  return {id:q.id,country:q.country,prompt:q.prompt,choices:q.choices,correctIndex:q.correctIndex,explanation:q.explanation,language:q.language,gradeBand:q.gradeBand,readings:q.readings,photo,dataVisual:q.dataVisual};
+ }).filter(q=>q.prompt.length<=2000&&q.choices.every(x=>x.length<=500));
+}
+function Timer({deadline,now}){const remaining=Math.max(0,Math.ceil((deadline-now)/1000));return <div className={'br-clock '+(remaining<=30?'br-urgent':'')}><small>TIME LEFT</small><strong>{Math.floor(remaining/60)}:{String(remaining%60).padStart(2,'0')}</strong></div>;}
+function Ranks({players,own}){return <div className="br-ranks">{players.map((p,i)=><div className={'br-rank '+(own===p.slot?'br-own':'')} key={p.slot}><b>{i===0?'🏆':String(i+1).padStart(2,'0')}</b><strong>{p.name}</strong><small>{p.correct}/{p.attempts} 正解</small><em>{p.score.toLocaleString()} pts</em></div>)}</div>;}
+function Question({view,act,busy,countryName,renderVisual}){
+ const q=view.question,own=view.own;
+ const [started,setStarted]=useState(!view.local),[media,setMedia]=useState(q.photo?.url?'loading':'ready'),[sent,setSent]=useState(false);
+ useEffect(()=>{if(!started||media!=='loading')return;const t=setTimeout(()=>setMedia(m=>m==='loading'?'error':m),6500);return()=>clearTimeout(t);},[started,media]);
+ useEffect(()=>{if(!started||busy||sent||own.ready)return;if(media==='ready'||media==='error'){setSent(true);act(media==='error'?'skip':'ready');}},[started,media,busy,sent,own.ready,act]);
+ const read=text=>q.language!=='en'&&q.gradeBand==='elementary'&&q.readings?rubySegments(text,q.readings).map((p,i)=>p.reading?<ruby key={i}>{p.text}<rt>{p.reading}</rt></ruby>:p.text):text;
+ const src=q.photo?.url?.startsWith('/')?import.meta.env.BASE_URL+q.photo.url.replace(/^\/+/,''):q.photo?.url;
+ if(!started)return <section className="br-question br-handoff"><h2>{own.name} の番！</h2><p>端末を次のチームに渡してください。</p><button className="br-primary" onClick={()=>setStarted(true)}>回答を始める →</button></section>;
+ return <section className="br-question" lang={q.language==='en'?'en':'ja'}>
+  <header className="br-country"><img src={'https://flagcdn.com/w160/'+q.country+'.png'} alt="" onError={e=>{e.currentTarget.style.display='none';}}/><div><small>WORLD QUIZ BATTLE · Q{own.cursor+1}</small><h2>{countryName(q.country,q.language)}</h2></div><strong>⚡ {own.score.toLocaleString()} pts</strong></header>
+  <h2 className="br-prompt">{read(q.prompt)}</h2>
+  {q.dataVisual&&renderVisual(q.dataVisual,q.language==='en')}
+  {q.photo?.url&&<figure className="br-photo"><img src={src} alt={q.language==='en'?'Question photo':'問題の写真'} referrerPolicy="no-referrer" onLoad={e=>{if(e.currentTarget.naturalWidth)setMedia(m=>m==='error'?m:'ready');}} onError={()=>setMedia('error')}/><figcaption>{q.photo.author} {q.photo.licenseUrl&&<a href={q.photo.licenseUrl} target="_blank" rel="noreferrer">{q.photo.license}</a>} {q.photo.sourceUrl&&<a href={q.photo.sourceUrl} target="_blank" rel="noreferrer">出典</a>}</figcaption></figure>}
+  {media==='loading'&&<p role="status">写真を読み込み中…</p>}{media==='error'&&<p role="status">写真が表示できないため次の問題へ移動します。</p>}
+  <div className="br-options">{q.choices.map((v,i)=><button key={i} disabled={busy||!own.ready||media!=='ready'} onClick={()=>act('answer',{index:i})}><b>{'ABCD'[i]}</b><span>{read(v)}</span><i>›</i></button>)}</div>
+  {!own.ready&&sent&&!busy&&<button className="br-subtle" onClick={()=>setSent(false)}>準備・通信を再試行</button>}
+ </section>;
+}
+export default function BattleRush({pool,bankLoading,grade,setGrade,language,setLanguage,selected,setSelected,regions,domains,setDomains,domainOptions,countries,regionLabels,photoOnly,setPhotoOnly,countryName,renderVisual,onBack}){
+ const [role,setRole]=useState(null),[screen,setScreen]=useState('mode'),[duration,setDuration]=useState(180),[names,setNames]=useState(['TEAM 1','TEAM 2']),[code,setCode]=useState(''),[team,setTeam]=useState(''),[session,setSession]=useState(null);
+ const [local,setLocal]=useState(null),[remote,setRemote]=useState(null),[offset,setOffset]=useState(0),[now,setNow]=useState(clock),[busy,setBusy]=useState(false),[error,setError]=useState(''),[network,setNetwork]=useState(true);
+ const busyRef=useRef(false),alive=useRef(true),controller=useRef(null),sessionRef=useRef(null),lastSound=useRef('');
+ useEffect(()=>{alive.current=true;return()=>{alive.current=false;controller.current?.abort();};},[]);
+ useEffect(()=>{const t=setInterval(()=>setNow(clock()),250);return()=>clearInterval(t);},[]);
+ const view=local?battleView(local,'local-host',now):remote;
+ const accept=v=>{if(!v)return;setRemote(old=>!old||v.revision>=old.revision?v:old);setOffset(v.serverTime-clock());setNetwork(true);};
+ useEffect(()=>{
+  if(!session)return;let stopped=false,timer,abort;
+  const poll=async()=>{if(stopped)return;if(busyRef.current){timer=setTimeout(poll,900);return;}abort=new AbortController();const timeout=setTimeout(()=>abort.abort(),9000);
+   try{const data=await request({type:'view',...session},abort.signal);if(!stopped)accept(data.view);}
+   catch(e){if(!stopped){setNetwork(false);if(e.status===404||e.status===403){setError(e.message);return;}}}
+   finally{clearTimeout(timeout);}
+   if(!stopped)timer=setTimeout(poll,document.hidden?6000:2500);
+  };timer=setTimeout(poll,2500);return()=>{stopped=true;clearTimeout(timer);abort?.abort();};
+ },[session]);
+ const run=async(body,done)=>{
+  if(busyRef.current)return;busyRef.current=true;setBusy(true);setError('');
+  const abort=new AbortController();controller.current=abort;const timeout=setTimeout(()=>abort.abort(),15000);
+  try{const data=await request(body,abort.signal);if(alive.current){accept(data.view);done?.(data);}}
+  catch(e){if(alive.current){accept(e.view);setError(e.message||'通信に失敗しました。');}}
+  finally{clearTimeout(timeout);busyRef.current=false;if(alive.current)setBusy(false);}
+ };
+ const act=(type,extra={})=>{
+  const action={type,...(view?.own?{cursor:view.own.cursor,questionId:view.question?.id}:{}),...extra};
+  if(local){const result=battleAction(local,'local-host',action,clock());if(result.error){setError(messages[result.error]);return;}setError('');setLocal(result.state);setNow(clock());}
+  else if(session)void run({...session,...action});
+ };
+ const enter=async()=>{
+  if(bankLoading||!pool.length||busyRef.current)return;
+  const deck=deckFor(pool);if(!deck.length){setError('利用できる問題がありません。');return;}
+  if(role==='single'){try{setLocal(makeBattle({deck,duration,hostToken:'local-host',localNames:names}));setScreen('room');}catch(e){setError('設定を確認してください。');}return;}
+  const secret=token();await run({type:'create',token:secret,deck,duration},data=>{const s={code:data.code,token:secret};setSession(s);sessionRef.current=s;setScreen('room');});
+ };
+ const join=()=>{if(!/^\d{6}$/.test(code)||!team.trim())return;const secret=token();void run({type:'join',code,token:secret,name:team},data=>{const s={code:data.code,token:secret};setSession(s);sessionRef.current=s;setScreen('room');});};
+ const back=()=>{if(view?.phase==='playing'&&!window.confirm('ゲームから退出しますか？'))return;if(session&&view?.role==='host')request({...session,type:'close'}).catch(()=>{});onBack();};
+ const choose=r=>{setRole(r);setScreen(r==='join'?'join':'settings');setError('');};
+ const last=view?.own?.last;
+ useEffect(()=>{const k=view?.own?view.own.slot+':'+view.own.cursor+':'+last?.kind+':'+last?.effect:'';if(last&&k!==lastSound.current){lastSound.current=k;playUiSound(last.kind==='answer'?(last.correct?'correct':'wrong'):last.kind==='chest'?'coin':'tap');}},[last,view?.own?.cursor,view?.own?.slot]);
+ const end=!!view&&view.phase==='finished',host=view?.role==='host'||view?.local;
+ const showRules=<div className="br-rule-strip"><span>⚡ 正解 50〜100 pts</span><span>💡 不正解 +10 pts</span><span>🎁 3正解で宝箱</span></div>;
+ return <main className="br-arena"><div className="br-bg" aria-hidden="true"/><div className="br-sparks" aria-hidden="true">{Array.from({length:12},(_,i)=><i key={i} style={{'--i':i}}/>)}</div><div className="br-wrap">
+  <header className="br-top"><button onClick={back}>← ホーム</button><b>🏆 WORLD QUIZ BATTLE</b><button onClick={()=>document.fullscreenElement?document.exitFullscreen?.():document.documentElement.requestFullscreen?.()}>⛶</button></header>
+  {error&&<div className="br-error" role="alert">{error}</div>}{session&&!network&&<div className="br-error" role="status">接続が不安定です。再接続中…</div>}
+  {!view&&<section className="br-panel br-setup"><small>THINK FAST · PLAY SMART</small><h1>WORLD QUIZ BATTLE</h1>{showRules}
+   {screen==='mode'&&<><h2>どんな遊び方にする？</h2><div className="br-mode-grid"><button onClick={()=>choose('single')}><span>🎮</span><b>1台で遊ぶ</b><small>端末を順番に渡して対戦</small></button><button onClick={()=>setScreen('roles')}><span>🌐</span><b>複数端末で遊ぶ</b><small>最大40チームが同時回答</small></button></div></>}
+   {screen==='roles'&&<><h2>役割を選ぼう</h2><div className="br-mode-grid"><button onClick={()=>choose('host')}><span>👑</span><b>ホストになる</b><small>ルーム作成・投影・時間管理</small></button><button onClick={()=>choose('join')}><span>🔑</span><b>参加者になる</b><small>6桁コードで参加</small></button></div></>}
+   {screen==='join'&&<form onSubmit={e=>{e.preventDefault();join();}}><h2>ルームに参加</h2><label>ルームコード<input value={code} onChange={e=>setCode(e.target.value.replace(/[０-９]/g,c=>String(c.charCodeAt(0)-65296)).replace(/\D/g,'').slice(0,6))} inputMode="numeric" maxLength={6} placeholder="000000"/></label><label>チーム名<input value={team} onChange={e=>setTeam(e.target.value)} maxLength={24} placeholder="TEAM A"/></label><button className="br-primary" disabled={busy||code.length!==6||!team.trim()}>参加する →</button></form>}
+   {screen==='settings'&&<><h2>{role==='single'?'1台で遊ぶ':'ホストの設定'}</h2><div className="br-settings-grid">
+    <label>学年<select value={grade} onChange={e=>setGrade(e.target.value)}><option value="elementary">小学校</option><option value="middle">中学校</option><option value="high">高校</option></select></label>
+    <label>言語<select value={language} onChange={e=>setLanguage(e.target.value)}><option value="ja">日本語</option><option value="en">English</option></select></label>
+    <label>制限時間<select value={duration} onChange={e=>setDuration(Number(e.target.value))}>{[60,120,180,300,600,900].map(n=><option key={n} value={n}>{n/60}分</option>)}</select></label>
+    <label>出題形式<select value={photoOnly?'photo':'all'} onChange={e=>setPhotoOnly(e.target.value==='photo')}><option value="all">すべて（写真優先）</option><option value="photo">写真クイズのみ</option></select></label>
+   </div><h3>地域 · {selected.length}か国</h3><div className="br-pills"><button onClick={()=>setSelected(countries.map(c=>c.iso))}>全世界</button><button onClick={()=>setSelected([])}>解除</button>{regions.map(r=>{const ids=countries.filter(c=>c.region===r).map(c=>c.iso),active=ids.every(x=>selected.includes(x));return <button key={r} aria-pressed={active} onClick={()=>setSelected(old=>active?old.filter(x=>!ids.includes(x)):[...new Set([...old,...ids])])}>{regionLabels[r]||r}</button>;})}</div>
+   <h3>カテゴリー</h3><div className="br-pills">{domainOptions.map(([id,label])=><button key={id} aria-pressed={domains.includes(id)} onClick={()=>setDomains(old=>old.includes(id)?old.filter(x=>x!==id):[...old,id])}>{label}</button>)}</div>
+   {role==='single'&&<><label>チーム数<select value={names.length} onChange={e=>setNames(old=>Array.from({length:Number(e.target.value)},(_,i)=>old[i]||'TEAM '+(i+1)))}>{[2,3,4,5,6,7,8].map(n=><option key={n}>{n}</option>)}</select></label><div className="br-settings-grid">{names.map((n,i)=><label key={i}>チーム {i+1}<input value={n} maxLength={24} onChange={e=>setNames(old=>old.map((x,j)=>i===j?e.target.value:x))}/></label>)}</div></>}
+   <p role="status">{bankLoading?'問題を読み込み中…':pool.length.toLocaleString()+'問から最大120問を準備'}</p><button className="br-primary" disabled={busy||bankLoading||!pool.length} onClick={enter}>{busy?'準備中…':role==='single'?'対戦準備 →':'ルーム作成 →'}</button></>}
+   {screen!=='mode'&&<button className="br-subtle" onClick={()=>{setScreen(screen==='roles'?'mode':screen==='join'||role==='host'?'roles':'mode');setError('');}}>← 戻る</button>}
+  </section>}
+  {view?.phase==='lobby'&&<section className="br-panel"><h1>{view.local?'READY TO BATTLE':'BATTLE ROOM'}</h1>{session&&<div className="br-room-code">{session.code}</div>}<p>{view.local?'準備できたらスタート！':host?'参加者は6桁コードで入室してください。':'ホストの開始を待っています。'}</p><h2>{view.players.length} チーム</h2><div className="br-ranks">{view.players.map(p=><div className="br-rank" key={p.slot}><strong>{p.name}</strong>{host&&!view.local&&<button disabled={busy} onClick={()=>act('remove',{slot:p.slot})}>解除</button>}</div>)}</div>{host&&<button className="br-primary" disabled={busy||view.players.length<2} onClick={()=>act('start')}>🚀 バトル開始！</button>}{showRules}</section>}
+  {view?.phase==='playing'&&<><div className="br-hud"><div><small>{session?'ROOM '+session.code:'SINGLE DEVICE'}</small><h2>{view.role==='host'?'HOST CONTROL':view.own?.name}</h2></div><Timer deadline={view.deadline} now={now+(local?0:offset)}/>{host&&<div className="br-controls"><button disabled={busy} onClick={()=>act('extend',{seconds:30})}>+30秒</button><button disabled={busy} onClick={()=>act('extend',{seconds:60})}>+1分</button><button disabled={busy} onClick={()=>{if(window.confirm('対戦を終了しますか？'))act('finish');}}>終了</button></div>}</div>
+   <div className={'br-play-grid '+(view.role==='host'?'br-host':'')}>
+    <div>
+     {view.role==='host'?<section className="br-panel br-host-panel"><h1>⚔️ LIVE BATTLE</h1><p>チームはそれぞれの端末で連続回答中！</p><div className="br-live-stats"><b>{view.players.length}<small>チーム</small></b><b>{view.players.reduce((n,p)=>n+p.attempts,0)}<small>回答数</small></b><b>{view.players.reduce((n,p)=>n+p.correct,0)}<small>正解数</small></b></div>{view.event&&<p className="br-event">🎁 {view.event.name} · {view.event.label}{view.event.target?' ↔ '+view.event.target:''}</p>}</section>:<>
+      {last&&<div className="br-feedback" role="status">{last.kind==='answer'?<>{last.correct?'✓ 正解！':'💡 正解：'+last.answer} · +{last.points} pts {!last.correct&&<small>{last.explanation}</small>}</>:last.kind==='chest'?<>🎁 {CHEST_LABELS[last.effect]} {last.target?' ↔ '+last.target:''}</>:'写真の読み込み失敗 · スキップ'}</div>}
+      {view.own?.chest?<section className="br-panel br-chest"><h2>🎁 TREASURE CHANCE!</h2><p>3回正解！好きな宝箱を1つ選ぼう。</p><div>{[0,1,2].map(i=><button key={i} disabled={busy} onClick={()=>act('chest',{index:i})}><span>🎁</span><b>{i+1}</b></button>)}</div><small>ポイント増減・2倍・半分・ランダム交換のチャンス</small></section>:view.question?<Question key={view.own.slot+':'+view.own.cursor+':'+view.question.id} view={view} act={act} busy={busy} countryName={countryName} renderVisual={renderVisual}/>:<section className="br-panel"><h2>全問題に挑戦しました！</h2><p>ランキングを確認しましょう。</p></section>}
+     </>}
+    </div><aside className="br-panel br-leader"><h2>🏆 LIVE RANKING</h2><Ranks players={view.players} own={view.own?.slot}/></aside>
+   </div></>}
+  {end&&<section className="br-panel br-results"><small>FINAL RESULTS</small><h1>🏆 BATTLE COMPLETE!</h1><h2>{view.players[0]?.name} · {view.players[0]?.score.toLocaleString()} pts</h2><Ranks players={view.players} own={view.own?.slot}/><button className="br-primary" onClick={back}>ホームへ戻る</button></section>}
+ </div></main>;
+}
