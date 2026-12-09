@@ -568,25 +568,25 @@
       "deliveryUrl": "/geography/photos197/bo-2.jpg",
       "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
     },
-    "prompt": "ウユニの白い塩の山のような試料を調べます。本当に食塩か外見だけで決めず、どの方法で確かめる？",
+    "prompt": "ウユニの塩の山を円すいとみなし、底面の半径を変えず高さだけを2倍にすると、体積は何倍になる？",
     "choices": [
-      "既知の食塩と性質を比較し、必要に応じ成分分析する",
-      "白ければ食塩と判断する",
-      "写真の明るさだけで純度を決める",
-      "未知の試料を口に入れる"
+      "2倍",
+      "4倍",
+      "8倍",
+      "変わらない"
     ],
     "correctIndex": 0,
-    "explanation": "白い物質は食塩以外にもあるため、安全な方法で性質や成分を比較します。未知の試料は口に入れません。",
+    "explanation": "円すいの体積は底面積×高さ÷3です。底面積が一定なら体積は高さに比例します。",
     "translations": {
       "en": {
-        "prompt": "How should a white sample resembling the salt piles at Uyuni be tested to determine whether it is sodium chloride?",
+        "prompt": "Model one of the salt piles in Uyuni as a cone. If its height doubles while its base radius stays the same, what happens to its volume?",
         "choices": [
-          "Compare properties with known sodium chloride and analyze composition if needed",
-          "Assume all white substances are salt",
-          "Determine purity from image brightness alone",
-          "Taste the unknown sample"
+          "It doubles",
+          "It quadruples",
+          "It increases eightfold",
+          "It stays the same"
         ],
-        "explanation": "Compare properties and composition safely; never taste unknown samples."
+        "explanation": "A cone's volume is its base area times its height divided by three. With a fixed base area, volume is proportional to height."
       }
     },
     "observationJa": "ボリビアの景観（Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a）",
