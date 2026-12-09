@@ -559,49 +559,6 @@
     }
   },
   {
-    "id": "tp-original-image-agent4-20261210-hn-104",
-    "country": "hn",
-    "gradeBand": "high",
-    "domain": "thinkConnect",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Pl%C3%A1tano_Biosphere_Reserve-109063.jpg",
-    "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/hn-2.jpg",
-      "sha256": "b196f585e278d71df5b8e8c83441fc566e2e76d4dbef4dc2a1ccac09ca2f79fe"
-    },
-    "prompt": "リオ・プラタノ生物圏保護区の森林保全策の効果を、森林面積の変化だけでなく生物多様性からも評価する場合、どんな調査が必要？",
-    "choices": [
-      "植物の名前の長さだけを比較する",
-      "同じ調査方法で複数年の種数や個体数を記録する",
-      "一枚の写真から全生物の数を推定する",
-      "毎年調査対象を別の生物群に変える"
-    ],
-    "correctIndex": 1,
-    "explanation": "同じ方法で種数や個体数を継続観測すると、生物多様性の変化を比較しやすくなります。",
-    "translations": {
-      "en": {
-        "prompt": "How can biodiversity be monitored alongside forest area when assessing conservation at Río Plátano?",
-        "choices": [
-          "Compare only the lengths of plant names",
-          "Record species richness and abundance over multiple years using consistent methods",
-          "Estimate every organism from one photograph",
-          "Change the target organism group completely each year"
-        ],
-        "explanation": "Consistent surveys allow biodiversity changes to be compared over time."
-      }
-    },
-    "observationJa": "リオ・プラタノ生物圏保護区",
-    "observationEn": "Río Plátano Biosphere Reserve",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Pl%C3%A1tano_Biosphere_Reserve-109063.jpg",
-    "photoReview": {
-      "location": "Río Plátano Biosphere Reserve",
-      "author": "Marc Patry",
-      "license": "CC BY-SA 3.0 igo",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
-      "review": "existing-local-asset-metadata-matched",
-      "reviewDate": "2026-12-10"
-    }
-  },
-  {
     "id": "tp-original-image-agent4-20261210-do-105",
     "country": "do",
     "gradeBand": "high",
