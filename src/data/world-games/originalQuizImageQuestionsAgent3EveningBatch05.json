@@ -1,0 +1,1550 @@
+[
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bi-073",
+    "country": "bi",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_tanganyika.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bi-2.jpg",
+      "sha256": "814439646ed5fd2e4be2feda766e32c300d85da23d819409c9e6bfd7c79bdee2"
+    },
+    "prompt": "ブルンジの ちかくを うつした この しゃしんで、まんなかの こい あおの ほそながい ばしょは？",
+    "choices": [
+      "みずうみ",
+      "まちの どうろ",
+      "ゆきの やま",
+      "さばくの すなおか"
+    ],
+    "correctIndex": 0,
+    "explanation": "陸地に囲まれた大きな水域が見えます。",
+    "translations": {
+      "en": {
+        "prompt": "What is the long dark-blue feature in the center of this image of the area near Burundi?",
+        "choices": [
+          "A lake",
+          "A city road",
+          "A snowy mountain",
+          "A desert dune"
+        ],
+        "explanation": "A large body of water surrounded by land is visible."
+      }
+    },
+    "observationJa": "宇宙から見た地表に細長い湖と雲が見える。",
+    "observationEn": "An elongated lake and clouds are visible from space.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_tanganyika.jpg",
+    "photoReview": {
+      "location": "Lake Tanganyika",
+      "author": "NASA",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bi-074",
+    "country": "bi",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_tanganyika.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bi-2.jpg",
+      "sha256": "814439646ed5fd2e4be2feda766e32c300d85da23d819409c9e6bfd7c79bdee2"
+    },
+    "prompt": "この宇宙写真のように斜めから見た画像で湖の長さを測る際、単純に画面上の長さを使うと問題になる理由は？",
+    "choices": [
+      "写真の縦横比だけで実際の距離が決まるから",
+      "遠近や撮影角度によって画像上の縮尺が変わるため",
+      "湖の色は常に一定だから",
+      "雲が白いから"
+    ],
+    "correctIndex": 1,
+    "explanation": "斜めの画像では縮尺が一様とは限らないため、位置情報や補正された地図が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "Why is it problematic to use raw image length to measure the lake in this oblique space photograph?",
+        "choices": [
+          "Image aspect ratio alone determines real distance",
+          "Image scale varies with perspective and viewing angle",
+          "Lake color is always constant",
+          "Clouds are white"
+        ],
+        "explanation": "Oblique images may have variable scale, so georeferenced or corrected maps are needed."
+      }
+    },
+    "observationJa": "宇宙から見た地表に細長い湖と雲が見える。",
+    "observationEn": "An elongated lake and clouds are visible from space.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_tanganyika.jpg",
+    "photoReview": {
+      "location": "Lake Tanganyika",
+      "author": "NASA",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bn-075",
+    "country": "bn",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bn-2.jpg",
+      "sha256": "b7ed0d1b2506759e0d36029a4ca4b7b40eab8ff6df2bc660dcc2bad9f9261667"
+    },
+    "prompt": "ブルネイの水辺に浮かぶ小舟の屋根は、乗る人にどのような利点をもたらす？",
+    "choices": [
+      "水深を自動的に測れる",
+      "船の重さがゼロになる",
+      "日差しや雨をある程度避けられる",
+      "船のエンジンを使わずに必ず進める"
+    ],
+    "correctIndex": 2,
+    "explanation": "屋根は日差しや雨を直接受けにくくします。",
+    "translations": {
+      "en": {
+        "prompt": "What benefit do the roofs of the small boats in this Brunei photo offer passengers?",
+        "choices": [
+          "Automatic measurement of water depth",
+          "The boat becomes weightless",
+          "Some protection from sunlight and rain",
+          "Guaranteed movement without an engine"
+        ],
+        "explanation": "A roof offers some shelter from direct sunlight and rain."
+      }
+    },
+    "observationJa": "水面に屋根付きの小舟が浮かび、対岸に建物と桟橋がある。",
+    "observationEn": "Roofed small boats float near buildings and walkways.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "photoReview": {
+      "location": "Kampong Ayer, Brunei in January 2026 (DSCF1416)",
+      "author": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bn-076",
+    "country": "bn",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bn-2.jpg",
+      "sha256": "b7ed0d1b2506759e0d36029a4ca4b7b40eab8ff6df2bc660dcc2bad9f9261667"
+    },
+    "prompt": "ブルネイの しゃしんに あう えいごの ぶんは？",
+    "choices": [
+      "The boats have wings.",
+      "The boats are on a road.",
+      "The boats are under the ground.",
+      "The boats have roofs."
+    ],
+    "correctIndex": 3,
+    "explanation": "ふねの うえに やねが あります。",
+    "translations": {
+      "en": {
+        "prompt": "Which English sentence matches this Brunei photo?",
+        "choices": [
+          "The boats have wings.",
+          "The boats are on a road.",
+          "The boats are under the ground.",
+          "The boats have roofs."
+        ],
+        "explanation": "The boats have roofs above their seats."
+      }
+    },
+    "observationJa": "水面に屋根付きの小舟が浮かび、対岸に建物と桟橋がある。",
+    "observationEn": "Roofed small boats float near buildings and walkways.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "photoReview": {
+      "location": "Kampong Ayer, Brunei in January 2026 (DSCF1416)",
+      "author": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bo-077",
+    "country": "bo",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bo-2.jpg",
+      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+    },
+    "prompt": "ボリビアの塩の山を雨の後に乾燥させる実験で、乾燥が進む速さを知るために何を記録する？",
+    "choices": [
+      "一定間隔の試料の質量と経過時間",
+      "試料の色を初めに一度だけ",
+      "周囲の山の数",
+      "容器の名前だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "水分の蒸発に伴う質量の変化を時間とともに記録すると、乾燥速度を推定できます。",
+    "translations": {
+      "en": {
+        "prompt": "In a drying experiment using salt piles like these after rain in Bolivia, what should be recorded to estimate drying rate?",
+        "choices": [
+          "Sample mass at regular intervals and elapsed time",
+          "Sample color only at the beginning",
+          "The number of surrounding mountains",
+          "Only the container name"
+        ],
+        "explanation": "Recording mass changes over time as moisture evaporates helps estimate drying rate."
+      }
+    },
+    "observationJa": "白い塩の山が浅い水面に並び、一部が反射している。",
+    "observationEn": "Piles of white salt stand in shallow water, with reflections.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "photoReview": {
+      "location": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+      "author": "Luca Galuzzi (Lucag), edit by Trialsanderrors",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bo-078",
+    "country": "bo",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bo-2.jpg",
+      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+    },
+    "prompt": "ボリビアの塩の山と日本の海水を利用した製塩を比べる。水に溶けた塩を得る両方に関わる物理的な過程は？",
+    "choices": [
+      "水を加えて塩を分解すること",
+      "水分の蒸発に伴う塩の結晶化",
+      "塩を磁石で引き寄せること",
+      "塩を燃やして気体にすること"
+    ],
+    "correctIndex": 1,
+    "explanation": "水が蒸発すると溶液が濃くなり、条件が整うと塩の結晶が生じます。",
+    "translations": {
+      "en": {
+        "prompt": "Comparing these salt piles in Bolivia with Japanese salt production from seawater, what physical process can help recover dissolved salt in both settings?",
+        "choices": [
+          "Breaking salt down by adding water",
+          "Salt crystallization as water evaporates",
+          "Attracting salt with a magnet",
+          "Burning salt into a gas"
+        ],
+        "explanation": "Evaporation concentrates a solution, allowing salt crystals to form under suitable conditions."
+      }
+    },
+    "observationJa": "白い塩の山が浅い水面に並び、一部が反射している。",
+    "observationEn": "Piles of white salt stand in shallow water, with reflections.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "photoReview": {
+      "location": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+      "author": "Luca Galuzzi (Lucag), edit by Trialsanderrors",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-br-079",
+    "country": "br",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iguazu_Falls.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/br-2.jpg",
+      "sha256": "be2622af23a72de7145a1333993ea5f0647e5c966148a240164cc2987c4cdbd9"
+    },
+    "prompt": "ブラジルの この しゃしんで、たきの したに つづいている ものは？",
+    "choices": [
+      "すなはま",
+      "くうこう",
+      "かわ",
+      "てつどう"
+    ],
+    "correctIndex": 2,
+    "explanation": "たきから おちた みずは かわに なって ながれます。",
+    "translations": {
+      "en": {
+        "prompt": "What continues below the waterfalls in this Brazilian photo?",
+        "choices": [
+          "A beach",
+          "An airport",
+          "A river",
+          "A railway"
+        ],
+        "explanation": "Water from the falls continues downstream in a river."
+      }
+    },
+    "observationJa": "森林に囲まれた川が複数の滝を形成し下流へ流れる。",
+    "observationEn": "A forest-lined river forms multiple waterfalls and continues downstream.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Iguazu_Falls.jpg",
+    "photoReview": {
+      "location": "Iguaçu National Park",
+      "author": "Emesbe at Dutch Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-br-080",
+    "country": "br",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iguazu_Falls.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/br-2.jpg",
+      "sha256": "be2622af23a72de7145a1333993ea5f0647e5c966148a240164cc2987c4cdbd9"
+    },
+    "prompt": "この滝の下流で水の流量を推定する場合、川幅だけでなく必要な測定値は？",
+    "choices": [
+      "森林の樹木の高さだけ",
+      "滝の写真の枚数",
+      "水面の色だけ",
+      "水深の分布と流速"
+    ],
+    "correctIndex": 3,
+    "explanation": "流量は断面積と流速から推定できるので、水深と流速の測定が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "To estimate river discharge downstream of these waterfalls, what measurements are needed in addition to river width?",
+        "choices": [
+          "Only tree heights in the forest",
+          "The number of waterfall photos",
+          "Only the color of the water",
+          "Water depth distribution and flow velocity"
+        ],
+        "explanation": "Discharge can be estimated from cross-sectional area and velocity, requiring depth and flow measurements."
+      }
+    },
+    "observationJa": "森林に囲まれた川が複数の滝を形成し下流へ流れる。",
+    "observationEn": "A forest-lined river forms multiple waterfalls and continues downstream.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Iguazu_Falls.jpg",
+    "photoReview": {
+      "location": "Iguaçu National Park",
+      "author": "Emesbe at Dutch Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bs-081",
+    "country": "bs",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_woman_in_bikini_at_a_tropical_beach_at_Great_Exuma_Island,_the_Bahamas.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bs-2.jpg",
+      "sha256": "3abe5b5fd2f3a7ac6809408837264887e73d143b919836347c59a8566bed2e88"
+    },
+    "prompt": "バハマの浅瀬の散策を9:40に始め、10:05に終える計画です。散策時間は？",
+    "choices": [
+      "25分",
+      "15分",
+      "35分",
+      "45分"
+    ],
+    "correctIndex": 0,
+    "explanation": "10時まで20分、そこから5分なので合計25分です。",
+    "translations": {
+      "en": {
+        "prompt": "A planned walk through these Bahamian shallows starts at 9:40 and ends at 10:05. How long is it?",
+        "choices": [
+          "25 minutes",
+          "15 minutes",
+          "35 minutes",
+          "45 minutes"
+        ],
+        "explanation": "It is 20 minutes to 10:00 and another 5 minutes, totaling 25 minutes."
+      }
+    },
+    "observationJa": "明るい砂地の浅瀬に波が入り、遠方に島がある。",
+    "observationEn": "Waves reach a bright sandy shallows, with an island in the distance.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:A_woman_in_bikini_at_a_tropical_beach_at_Great_Exuma_Island,_the_Bahamas.jpg",
+    "photoReview": {
+      "location": "A woman in bikini at a tropical beach at Great Exuma Island, the Bahamas",
+      "author": "Jakob Owens jakobowens1",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bs-082",
+    "country": "bs",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_woman_in_bikini_at_a_tropical_beach_at_Great_Exuma_Island,_the_Bahamas.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bs-2.jpg",
+      "sha256": "3abe5b5fd2f3a7ac6809408837264887e73d143b919836347c59a8566bed2e88"
+    },
+    "prompt": "バハマの しゃしんの あさく みえる うみを せつめいする えいごは？",
+    "choices": [
+      "A frozen pond",
+      "Shallow water",
+      "A deep tunnel",
+      "Dry grass"
+    ],
+    "correctIndex": 1,
+    "explanation": "shallow は「あさい」という いみです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English phrase describes the visibly shallow water in this Bahamas photo?",
+        "choices": [
+          "A frozen pond",
+          "Shallow water",
+          "A deep tunnel",
+          "Dry grass"
+        ],
+        "explanation": "Shallow means not deep."
+      }
+    },
+    "observationJa": "明るい砂地の浅瀬に波が入り、遠方に島がある。",
+    "observationEn": "Waves reach a bright sandy shallows, with an island in the distance.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:A_woman_in_bikini_at_a_tropical_beach_at_Great_Exuma_Island,_the_Bahamas.jpg",
+    "photoReview": {
+      "location": "A woman in bikini at a tropical beach at Great Exuma Island, the Bahamas",
+      "author": "Jakob Owens jakobowens1",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-by-083",
+    "country": "by",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9C%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BC%D0%BA%D0%B0.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/by-2.jpg",
+      "sha256": "4c34d3e2d105559b92a374c8542542ce7ae7576fc3d32ed2d3e7171871604757"
+    },
+    "prompt": "ベラルーシの城の写真にある傾斜の大きい屋根には、平らな屋根と比べてどのような特徴がある？",
+    "choices": [
+      "どんな強風でも損傷しない",
+      "建物の中に光を一切入れない",
+      "雨水が斜面を流れ落ちやすい",
+      "雨水が必ず屋根の中央にたまる"
+    ],
+    "correctIndex": 2,
+    "explanation": "傾斜のある面では重力によって雨水が下方へ流れやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "Compared with a flat roof, what characteristic do the steep roofs in this Belarusian castle photo have?",
+        "choices": [
+          "They cannot be damaged by any wind",
+          "They block all light from entering the building",
+          "Rainwater can run down the slopes more easily",
+          "Rainwater always collects at the center"
+        ],
+        "explanation": "Gravity helps rainwater run down sloped surfaces."
+      }
+    },
+    "observationJa": "とがった赤い屋根の塔と緑の敷地が見える。",
+    "observationEn": "Towers with pointed red roofs stand beside green grounds.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9C%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BC%D0%BA%D0%B0.JPG",
+    "photoReview": {
+      "location": "Комплекс Мирского замка",
+      "author": "Вадзім Новикаў",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-by-084",
+    "country": "by",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9C%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BC%D0%BA%D0%B0.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/by-2.jpg",
+      "sha256": "4c34d3e2d105559b92a374c8542542ce7ae7576fc3d32ed2d3e7171871604757"
+    },
+    "prompt": "ベラルーシの城の赤い屋根と日本の城の瓦屋根を比較する授業で、屋根の違いを確かめるのに有用な資料は？",
+    "choices": [
+      "城の名前の文字数",
+      "国旗の色",
+      "見学者の人数だけ",
+      "屋根材の断面・施工方法・修復記録"
+    ],
+    "correctIndex": 3,
+    "explanation": "外見だけで材料や工法を断定せず、建築資料を比較します。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing these red castle roofs in Belarus with tiled roofs on Japanese castles, which evidence would help establish their differences?",
+        "choices": [
+          "The lengths of the castle names",
+          "National flag colors",
+          "Only visitor counts",
+          "Roof material cross-sections, construction methods and restoration records"
+        ],
+        "explanation": "Compare architectural records instead of assuming materials or techniques from appearance alone."
+      }
+    },
+    "observationJa": "とがった赤い屋根の塔と緑の敷地が見える。",
+    "observationEn": "Towers with pointed red roofs stand beside green grounds.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9C%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BC%D0%BA%D0%B0.JPG",
+    "photoReview": {
+      "location": "Комплекс Мирского замка",
+      "author": "Вадзім Новикаў",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bz-085",
+    "country": "bz",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bz-2.jpg",
+      "sha256": "da69592b9fefe8a3ebac33c1c244299c59097e7a88edcc454c2e19e5d9ba4174"
+    },
+    "prompt": "ベリーズの うみの しゃしんで、まんなかの こい あおの ばしょの かたちは？",
+    "choices": [
+      "まるに ちかい",
+      "さんかく",
+      "ほそながい しかく",
+      "ほしの かたち"
+    ],
+    "correctIndex": 0,
+    "explanation": "まわりの あかるい みずに かこまれた まるい けしきが みえます。",
+    "translations": {
+      "en": {
+        "prompt": "What is the general shape of the dark-blue area in the center of this Belize marine photo?",
+        "choices": [
+          "Nearly circular",
+          "Triangular",
+          "A long rectangle",
+          "Star-shaped"
+        ],
+        "explanation": "The dark area is approximately round and surrounded by lighter water."
+      }
+    },
+    "observationJa": "海中に円形の暗い水域があり、船の航跡が見える。",
+    "observationEn": "A dark circular marine feature and boat wakes are visible.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg",
+    "photoReview": {
+      "location": "Great Blue Hole",
+      "author": "U.S. Geological Survey (USGS)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bz-086",
+    "country": "bz",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bz-2.jpg",
+      "sha256": "da69592b9fefe8a3ebac33c1c244299c59097e7a88edcc454c2e19e5d9ba4174"
+    },
+    "prompt": "ベリーズの海中地形の写真で、船の白い航跡から船の正確な速度を求めるために不足する情報は？",
+    "choices": [
+      "船の写真のファイル名",
+      "一定時間に船が移動した実際の距離",
+      "航跡が白いという事実",
+      "海の色の名称"
+    ],
+    "correctIndex": 1,
+    "explanation": "速度は移動距離を時間で割って求めるため、既知の時間と距離が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "What information is missing if you want to calculate the exact boat speed from the white wake in this Belize photo?",
+        "choices": [
+          "The photo filename",
+          "The real distance traveled during a known time interval",
+          "The fact that the wake is white",
+          "The name of the water color"
+        ],
+        "explanation": "Speed requires a known travel distance divided by elapsed time."
+      }
+    },
+    "observationJa": "海中に円形の暗い水域があり、船の航跡が見える。",
+    "observationEn": "A dark circular marine feature and boat wakes are visible.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg",
+    "photoReview": {
+      "location": "Great Blue Hole",
+      "author": "U.S. Geological Survey (USGS)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-ca-087",
+    "country": "ca",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banff_National_Park_(AB,_Canada),_Lake_Louise_--_2022_--_2211.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ca-2.jpg",
+      "sha256": "da4e44a00f297ba5804ad044315e2c3fe2483cad319729f19ffc6d1facad4cd9"
+    },
+    "prompt": "カナダの湖で写真のようなカヌーを楽しむ際に、乗る前に確認することとして最も適切なのは？",
+    "choices": [
+      "周辺の木の名前だけ",
+      "湖の写真の人気度",
+      "救命胴衣の着用と風・水面の状況",
+      "カヌーの色と服の色が同じか"
+    ],
+    "correctIndex": 2,
+    "explanation": "水上活動では適切な救命胴衣と水面・天候の確認が大切です。",
+    "translations": {
+      "en": {
+        "prompt": "Before using a canoe like those in this Canadian lake photo, what should visitors check?",
+        "choices": [
+          "Only the names of nearby trees",
+          "The popularity of the lake photo",
+          "Life jacket fit and wind and water conditions",
+          "Whether the canoe matches their clothing"
+        ],
+        "explanation": "Suitable life jackets and water and weather checks are important for boating."
+      }
+    },
+    "observationJa": "湖のそばに木造の小屋と赤いカヌーが並び、背後に森林がある。",
+    "observationEn": "A wooden cabin and red canoes line a lake backed by forest.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Banff_National_Park_(AB,_Canada),_Lake_Louise_--_2022_--_2211.jpg",
+    "photoReview": {
+      "location": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-ca-088",
+    "country": "ca",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banff_National_Park_(AB,_Canada),_Lake_Louise_--_2022_--_2211.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ca-2.jpg",
+      "sha256": "da4e44a00f297ba5804ad044315e2c3fe2483cad319729f19ffc6d1facad4cd9"
+    },
+    "prompt": "カナダの しゃしんで、あかい ふねが みずべに ならんでいます。あう えいごは？",
+    "choices": [
+      "The red boats are on the roof.",
+      "The red boats are inside the forest.",
+      "The red boats are above the clouds.",
+      "The red boats are beside the lake."
+    ],
+    "correctIndex": 3,
+    "explanation": "beside は「〜の そばに」。ふねは みずうみの そばに あります。",
+    "translations": {
+      "en": {
+        "prompt": "Which English sentence matches the red boats in this Canadian photograph?",
+        "choices": [
+          "The red boats are on the roof.",
+          "The red boats are inside the forest.",
+          "The red boats are above the clouds.",
+          "The red boats are beside the lake."
+        ],
+        "explanation": "Beside means next to; the boats are beside the lake."
+      }
+    },
+    "observationJa": "湖のそばに木造の小屋と赤いカヌーが並び、背後に森林がある。",
+    "observationEn": "A wooden cabin and red canoes line a lake backed by forest.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Banff_National_Park_(AB,_Canada),_Lake_Louise_--_2022_--_2211.jpg",
+    "photoReview": {
+      "location": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-cd-089",
+    "country": "cd",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kahuzi-Biega_National_Park_(39423247252).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cd-2.jpg",
+      "sha256": "12611a287a69cf0f50f2656f32e52c5937e90b2ffda81038cb39915f461aadc5"
+    },
+    "prompt": "コンゴ民主共和国の滝で、雨が降ってから流量が増えるまでの時間を調べるには？",
+    "choices": [
+      "降雨量と下流の流量を同じ時間間隔で記録する",
+      "滝の高さを一回だけ測る",
+      "年ごとの観光客数だけを比べる",
+      "撮影時間を記録せず滝の写真を集める"
+    ],
+    "correctIndex": 0,
+    "explanation": "同時刻の時系列データを比べることで、降雨と流量増加の時間差を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers measure the delay between rainfall and increased water flow at this waterfall in the Democratic Republic of the Congo?",
+        "choices": [
+          "Record rainfall and downstream discharge at matching time intervals",
+          "Measure waterfall height once",
+          "Compare only annual visitor totals",
+          "Collect waterfall images without timestamps"
+        ],
+        "explanation": "Matched time series help estimate the lag between rainfall and increased flow."
+      }
+    },
+    "observationJa": "森林の谷に滝が落ち、その下に水の流れが見える。",
+    "observationEn": "A waterfall descends into a forested valley, with a stream below.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kahuzi-Biega_National_Park_(39423247252).jpg",
+    "photoReview": {
+      "location": "Kahuzi-Biega National Park",
+      "author": "Forest Service, USDA",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-cd-090",
+    "country": "cd",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kahuzi-Biega_National_Park_(39423247252).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cd-2.jpg",
+      "sha256": "12611a287a69cf0f50f2656f32e52c5937e90b2ffda81038cb39915f461aadc5"
+    },
+    "prompt": "コンゴ民主共和国の森林の滝と日本の森林の滝について、森林が水の濁りに与える影響を共同で調べるとき、そろえるべき条件は？",
+    "choices": [
+      "滝の名称だけ",
+      "降雨の前後の時期と採水方法",
+      "写真の枠の色",
+      "国名の長さ"
+    ],
+    "correctIndex": 1,
+    "explanation": "濁りは雨などで変わるので、採水時期と方法をそろえると比較しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "For a joint study of how forest cover affects water turbidity at waterfalls in the DRC and Japan, which comparison conditions matter?",
+        "choices": [
+          "Only the names of the waterfalls",
+          "Sampling method and timing relative to rainfall",
+          "Photo frame colors",
+          "Lengths of country names"
+        ],
+        "explanation": "Turbidity changes with rainfall, so comparable sampling timing and methods are important."
+      }
+    },
+    "observationJa": "森林の谷に滝が落ち、その下に水の流れが見える。",
+    "observationEn": "A waterfall descends into a forested valley, with a stream below.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kahuzi-Biega_National_Park_(39423247252).jpg",
+    "photoReview": {
+      "location": "Kahuzi-Biega National Park",
+      "author": "Forest Service, USDA",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-cf-091",
+    "country": "cf",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tri-National_de_Dzanga-Ndoki_visitor_parking_sign.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cf-2.jpg",
+      "sha256": "19236e9d26a7ed0649e53b9554b4dd21658379fe9d78b067f5d1942113ac8abe"
+    },
+    "prompt": "中央アフリカの かんばんに ある どうぶつを えいごで いうと？",
+    "choices": [
+      "lion",
+      "crocodile",
+      "elephant",
+      "giraffe"
+    ],
+    "correctIndex": 2,
+    "explanation": "ながい はなと おおきな みみの ゾウが えがかれています。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word names the animal pictured on this sign in the Central African Republic?",
+        "choices": [
+          "lion",
+          "crocodile",
+          "elephant",
+          "giraffe"
+        ],
+        "explanation": "The sign shows an elephant with a long trunk and large ears."
+      }
+    },
+    "observationJa": "森の案内板にゾウの図とフランス語の文字がある。",
+    "observationEn": "A forest sign has an elephant image and French lettering.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tri-National_de_Dzanga-Ndoki_visitor_parking_sign.jpg",
+    "photoReview": {
+      "location": "Tri-National de Dzanga-Ndoki visitor parking sign",
+      "author": "JosepMGracia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-cf-092",
+    "country": "cf",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tri-National_de_Dzanga-Ndoki_visitor_parking_sign.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cf-2.jpg",
+      "sha256": "19236e9d26a7ed0649e53b9554b4dd21658379fe9d78b067f5d1942113ac8abe"
+    },
+    "prompt": "この森林の案内板には文字と動物の絵がある。文字を読めない訪問者にも案内を伝えるために役立つ工夫は？",
+    "choices": [
+      "文字だけをさらに小さくする",
+      "全ての案内をなくす",
+      "読めない言葉だけを増やす",
+      "意味が明確な絵記号や矢印を加える"
+    ],
+    "correctIndex": 3,
+    "explanation": "分かりやすい記号や矢印は、言語が異なる訪問者にも案内を伝えられます。",
+    "translations": {
+      "en": {
+        "prompt": "This forest sign uses writing and an animal image. What could help communicate directions to visitors who cannot read the text?",
+        "choices": [
+          "Make all text smaller",
+          "Remove all signs",
+          "Add more words in unfamiliar languages only",
+          "Add clear pictograms and arrows"
+        ],
+        "explanation": "Clear pictograms and arrows can communicate directions across language barriers."
+      }
+    },
+    "observationJa": "森の案内板にゾウの図とフランス語の文字がある。",
+    "observationEn": "A forest sign has an elephant image and French lettering.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tri-National_de_Dzanga-Ndoki_visitor_parking_sign.jpg",
+    "photoReview": {
+      "location": "Tri-National de Dzanga-Ndoki visitor parking sign",
+      "author": "JosepMGracia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-cg-093",
+    "country": "cg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loxodonta_cyclotis,_Odzala-Kokoua_National_Park,_Republic_of_the_Congo_53146541.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cg-2.jpg",
+      "sha256": "400057ee27cab161b6086f58400c44990ab7fc46ee231bf1b2206c3b06703f91"
+    },
+    "prompt": "コンゴ共和国の写真では草に隠れたゾウもいる。個体数調査で見落としを減らすために有用なのは？",
+    "choices": [
+      "複数の視点や観測を用いて重複を確認する",
+      "最初に見えた個体だけを数える",
+      "草の高さを個体数として扱う",
+      "同じ写真の全ての影を動物とみなす"
+    ],
+    "correctIndex": 0,
+    "explanation": "遮蔽物で見落とす可能性があるため、複数の観測と重複の管理が役立ちます。",
+    "translations": {
+      "en": {
+        "prompt": "Some elephants are partly hidden by grass in this Republic of the Congo photo. What would help reduce missed animals in a population survey?",
+        "choices": [
+          "Use multiple viewpoints or observations and check for duplicate counts",
+          "Count only the animals seen first",
+          "Treat grass height as animal abundance",
+          "Count every shadow in the same photo as an animal"
+        ],
+        "explanation": "Obstructions can hide animals, so multiple observations and duplicate-count checks help."
+      }
+    },
+    "observationJa": "草地と森林の境界付近に複数のゾウがいる。",
+    "observationEn": "Several elephants stand near the boundary between grass and forest.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Loxodonta_cyclotis,_Odzala-Kokoua_National_Park,_Republic_of_the_Congo_53146541.jpg",
+    "photoReview": {
+      "location": "Loxodonta cyclotis, Odzala-Kokoua National Park, Republic of the Congo 53146541",
+      "author": "(c) John P Friel, some rights reserved (CC BY)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-cg-094",
+    "country": "cg",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loxodonta_cyclotis,_Odzala-Kokoua_National_Park,_Republic_of_the_Congo_53146541.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cg-2.jpg",
+      "sha256": "400057ee27cab161b6086f58400c44990ab7fc46ee231bf1b2206c3b06703f91"
+    },
+    "prompt": "コンゴきょうわこくの この しゃしんで、ゾウの まえと うしろには どんな しょくぶつが ある？",
+    "choices": [
+      "まえに うみ、うしろに さんご",
+      "まえに くさ、うしろに き",
+      "まえに き、うしろに ゆき",
+      "まえに さばく、うしろに こおり"
+    ],
+    "correctIndex": 1,
+    "explanation": "ゾウの まえには せの たかい くさが、うしろには きが みえます。",
+    "translations": {
+      "en": {
+        "prompt": "What vegetation is visible in front of and behind the elephants in this Republic of the Congo photograph?",
+        "choices": [
+          "Sea in front and coral behind",
+          "Grass in front and trees behind",
+          "Trees in front and snow behind",
+          "Desert in front and ice behind"
+        ],
+        "explanation": "Tall grass appears in front of the elephants, and trees are behind them."
+      }
+    },
+    "observationJa": "草地と森林の境界付近に複数のゾウがいる。",
+    "observationEn": "Several elephants stand near the boundary between grass and forest.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Loxodonta_cyclotis,_Odzala-Kokoua_National_Park,_Republic_of_the_Congo_53146541.jpg",
+    "photoReview": {
+      "location": "Loxodonta cyclotis, Odzala-Kokoua National Park, Republic of the Congo 53146541",
+      "author": "(c) John P Friel, some rights reserved (CC BY)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-ch-095",
+    "country": "ch",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City_and_the_Aare_river_-_Bern,_Switzerland_-_panoramio.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ch-2.jpg",
+      "sha256": "7456b76133a4572e0ff00a921802903ff29695113667298637791baa85f9de3a"
+    },
+    "prompt": "スイスの川沿いの街と日本の川沿いの街を比べ、増水時に建物への影響を検討するために必要な共通資料は？",
+    "choices": [
+      "屋根の色だけ",
+      "観光パンフレットのページ数",
+      "川の水位記録と建物の地盤の高さ",
+      "橋の名前の文字数"
+    ],
+    "correctIndex": 2,
+    "explanation": "水位と建物の高さの関係を調べると浸水の可能性を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing riverside towns in Switzerland and Japan for potential impacts of high water, which shared evidence is most useful?",
+        "choices": [
+          "Only roof colors",
+          "Tourist brochure page counts",
+          "River-level records and building-ground elevations",
+          "The length of bridge names"
+        ],
+        "explanation": "Comparing water levels with building elevations helps assess potential flooding."
+      }
+    },
+    "observationJa": "川沿いに建物が並び、アーチのある橋が川を渡る。",
+    "observationEn": "Buildings line a river crossed by an arched bridge.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City_and_the_Aare_river_-_Bern,_Switzerland_-_panoramio.jpg",
+    "photoReview": {
+      "location": "Old City and the Aare river - Bern, Switzerland - panoramio",
+      "author": "Sergey Ashmarin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-ch-096",
+    "country": "ch",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City_and_the_Aare_river_-_Bern,_Switzerland_-_panoramio.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ch-2.jpg",
+      "sha256": "7456b76133a4572e0ff00a921802903ff29695113667298637791baa85f9de3a"
+    },
+    "prompt": "このスイスの川沿いで洪水による水位上昇の速さを比較する場合、最も有用な記録は？",
+    "choices": [
+      "異なる地点の年平均水温だけ",
+      "橋の写真一枚",
+      "建物の窓の数",
+      "同じ観測地点で測った時刻ごとの水位"
+    ],
+    "correctIndex": 3,
+    "explanation": "水位の変化を経過時間で割ると上昇速度を比較できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which record best allows comparison of how quickly river levels rise during floods along this Swiss riverside?",
+        "choices": [
+          "Only annual average water temperatures at different sites",
+          "One bridge photograph",
+          "The number of windows in buildings",
+          "Time-stamped water levels at the same monitoring site"
+        ],
+        "explanation": "Changes in water level divided by elapsed time allow rates of rise to be compared."
+      }
+    },
+    "observationJa": "川沿いに建物が並び、アーチのある橋が川を渡る。",
+    "observationEn": "Buildings line a river crossed by an arched bridge.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City_and_the_Aare_river_-_Bern,_Switzerland_-_panoramio.jpg",
+    "photoReview": {
+      "location": "Old City and the Aare river - Bern, Switzerland - panoramio",
+      "author": "Sergey Ashmarin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-ci-097",
+    "country": "ci",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Restaurant_in_Yamoussoukro_C%C3%B4te_d%27Ivoire_(5).JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ci-2.jpg",
+      "sha256": "c17f2cbcddce57706a7efa1e59333079bd617ab64f3a4f2ab4d53ceaeeaa50d5"
+    },
+    "prompt": "コートジボワールの この おみせで、おきゃくさんが ものを うけとる ばしょは どこ？",
+    "choices": [
+      "おみせの カウンター",
+      "そらの アンテナ",
+      "どうろの まんなか",
+      "おみせの やねの うえ"
+    ],
+    "correctIndex": 0,
+    "explanation": "おみせの まえの カウンターは、ものを わたす ばしょに なります。",
+    "translations": {
+      "en": {
+        "prompt": "Where could customers receive items in this Côte d’Ivoire shop photo?",
+        "choices": [
+          "At the shop counter",
+          "At the antenna in the sky",
+          "In the middle of the road",
+          "On the roof of the shop"
+        ],
+        "explanation": "A counter at the front of a shop can be used to hand items to customers."
+      }
+    },
+    "observationJa": "屋根付きの小さな商店に人が集まり、カウンターが見える。",
+    "observationEn": "People gather at a small covered shop with a counter.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Restaurant_in_Yamoussoukro_C%C3%B4te_d%27Ivoire_(5).JPG",
+    "photoReview": {
+      "location": "Restaurant in Yamoussoukro Côte d'Ivoire (5)",
+      "author": "Hanay",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-ci-098",
+    "country": "ci",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Restaurant_in_Yamoussoukro_C%C3%B4te_d%27Ivoire_(5).JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ci-2.jpg",
+      "sha256": "c17f2cbcddce57706a7efa1e59333079bd617ab64f3a4f2ab4d53ceaeeaa50d5"
+    },
+    "prompt": "この店の日よけにある CAFE EXPRESS のような看板を英語で案内する際、『屋外の日よけ』を表す語は？",
+    "choices": [
+      "basement",
+      "awning",
+      "chimney",
+      "staircase"
+    ],
+    "correctIndex": 1,
+    "explanation": "awning は建物から張り出す日よけや雨よけを表します。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word can describe the outdoor shade structure above this shop's counter?",
+        "choices": [
+          "basement",
+          "awning",
+          "chimney",
+          "staircase"
+        ],
+        "explanation": "An awning is a projecting cover that provides shade or shelter."
+      }
+    },
+    "observationJa": "屋根付きの小さな商店に人が集まり、カウンターが見える。",
+    "observationEn": "People gather at a small covered shop with a counter.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Restaurant_in_Yamoussoukro_C%C3%B4te_d%27Ivoire_(5).JPG",
+    "photoReview": {
+      "location": "Restaurant in Yamoussoukro Côte d'Ivoire (5)",
+      "author": "Hanay",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-cl-099",
+    "country": "cl",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chile-03027_-_Rapa_Nui_National_Park_(49072873766).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cl-2.jpg",
+      "sha256": "8f184b6ef2988532d10722ab97857a9a154be05358ce0a8c932d98a7751d75fe"
+    },
+    "prompt": "チリ領ラパ・ヌイの石像の分布をこの斜面で調べるとき、位置を正確に比較する方法は？",
+    "choices": [
+      "写真の色から位置を推測する",
+      "像の高さを記録せず距離とみなす",
+      "石像の位置を座標付き地図に記録する",
+      "写真の手前から順に好きな番号だけ付ける"
+    ],
+    "correctIndex": 2,
+    "explanation": "座標付きの地図は、像の位置や間隔を実際の地形と対応させられます。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers accurately compare the locations of stone statues scattered across this slope on Rapa Nui, Chile?",
+        "choices": [
+          "Infer positions from photo colors",
+          "Treat unrecorded statue heights as distances",
+          "Record statue locations on a georeferenced map",
+          "Assign arbitrary numbers from the foreground"
+        ],
+        "explanation": "A georeferenced map connects statue positions and spacing with actual terrain."
+      }
+    },
+    "observationJa": "草の斜面に複数の石像が点在している。",
+    "observationEn": "Stone statues are scattered across a grassy slope.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Chile-03027_-_Rapa_Nui_National_Park_(49072873766).jpg",
+    "photoReview": {
+      "location": "Chile-03027 - Rapa Nui National Park (49072873766)",
+      "author": "Dennis G. Jarvis",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-cl-100",
+    "country": "cl",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chile-03027_-_Rapa_Nui_National_Park_(49072873766).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cl-2.jpg",
+      "sha256": "8f184b6ef2988532d10722ab97857a9a154be05358ce0a8c932d98a7751d75fe"
+    },
+    "prompt": "チリの この いしの ぞうと、にほんの ふるい いしの ぞうを みる とき、どちらでも たいせつな ことは？",
+    "choices": [
+      "ぞうに なまえを ほる",
+      "ぞうの かけらを もちかえる",
+      "ぞうに のぼって あそぶ",
+      "ぞうを きずつけず きまりを まもる"
+    ],
+    "correctIndex": 3,
+    "explanation": "いしの ぞうは たいせつな ぶんかの しりょうです。きずつけずに みましょう。",
+    "translations": {
+      "en": {
+        "prompt": "When visiting these stone statues in Chile and historic stone statues in Japan, what is important in both places?",
+        "choices": [
+          "Carve your name into statues",
+          "Take fragments home",
+          "Climb on statues for fun",
+          "Follow site rules and avoid damaging statues"
+        ],
+        "explanation": "Historic stone statues are valuable cultural evidence. Observe them without damage."
+      }
+    },
+    "observationJa": "草の斜面に複数の石像が点在している。",
+    "observationEn": "Stone statues are scattered across a grassy slope.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Chile-03027_-_Rapa_Nui_National_Park_(49072873766).jpg",
+    "photoReview": {
+      "location": "Chile-03027 - Rapa Nui National Park (49072873766)",
+      "author": "Dennis G. Jarvis",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-cm-101",
+    "country": "cm",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_herd_of_Camels_off_the_Northern_part_of_the_Waza_National_Park_03.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cm-2.jpg",
+      "sha256": "7cd3f08bda24939fd7d085b17bd22b468c8e761411d815abe9c41201a4f02d59"
+    },
+    "prompt": "カメルーンの草地に集まる動物の群れを観察し、放牧と生活の関係を学ぶために現地の人に尋ねるとよい質問は？",
+    "choices": [
+      "季節によって群れを移動させることがありますか",
+      "写真だけであなたの仕事を全て判断してよいですか",
+      "動物の色だけで収入が分かりますか",
+      "この地域では全員が同じ仕事ですか"
+    ],
+    "correctIndex": 0,
+    "explanation": "季節と移動の関係を尋ねると、草地の利用と暮らしのつながりを具体的に学べます。",
+    "translations": {
+      "en": {
+        "prompt": "Which question for local people would help students understand how grazing relates to livelihoods in this Cameroon scene?",
+        "choices": [
+          "Do you move herds between locations in different seasons?",
+          "May we judge your entire job from this photo alone?",
+          "Does animal color reveal income?",
+          "Does everyone here have the same job?"
+        ],
+        "explanation": "Asking about seasonal movement helps connect grassland use with livelihoods."
+      }
+    },
+    "observationJa": "開けた草地に多数の家畜らしい動物が集まる。",
+    "observationEn": "Many animals resembling livestock gather on open grassland.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:A_herd_of_Camels_off_the_Northern_part_of_the_Waza_National_Park_03.jpg",
+    "photoReview": {
+      "location": "A herd of Camels off the Northern part of the Waza National Park 03",
+      "author": "Adesolive",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-cm-102",
+    "country": "cm",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_herd_of_Camels_off_the_Northern_part_of_the_Waza_National_Park_03.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cm-2.jpg",
+      "sha256": "7cd3f08bda24939fd7d085b17bd22b468c8e761411d815abe9c41201a4f02d59"
+    },
+    "prompt": "この草地で放牧された群れの移動の周期を調べるには、どの記録が適切？",
+    "choices": [
+      "群れがいない場所の名前だけを集める",
+      "日付ごとの群れの位置と移動経路を長期間記録する",
+      "群れの写真一枚だけを保存する",
+      "動物の体の色だけを数える"
+    ],
+    "correctIndex": 1,
+    "explanation": "位置を時間と結びつけて記録することで、繰り返す移動を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which record would help establish the movement cycle of a grazing herd in this grassland?",
+        "choices": [
+          "Collect only names of places without herds",
+          "Record dated herd locations and routes over an extended period",
+          "Save a single herd photograph",
+          "Count only animal coat colors"
+        ],
+        "explanation": "Time-linked location records help identify repeated patterns of movement."
+      }
+    },
+    "observationJa": "開けた草地に多数の家畜らしい動物が集まる。",
+    "observationEn": "Many animals resembling livestock gather on open grassland.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:A_herd_of_Camels_off_the_Northern_part_of_the_Waza_National_Park_03.jpg",
+    "photoReview": {
+      "location": "A herd of Camels off the Northern part of the Waza National Park 03",
+      "author": "Adesolive",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-cn-103",
+    "country": "cn",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badaling_China_Great-Wall-of-China-01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cn-2.jpg",
+      "sha256": "a5353941b4a2b356feeafd8d5e8b3fa4eaac16498de24936e4cc8bbcbfcb17c4"
+    },
+    "prompt": "ちゅうごくの この ながい かべは、しゃしんの どんな ところに そって のびていますか？",
+    "choices": [
+      "ひろい たんぼの まんなか",
+      "まちの ちかてつ",
+      "やまの おねや しゃめん",
+      "うみの そこ"
+    ],
+    "correctIndex": 2,
+    "explanation": "やまの たかい ところや しゃめんに そって かべが のびています。",
+    "translations": {
+      "en": {
+        "prompt": "What landscape feature does the long wall in this Chinese photo follow?",
+        "choices": [
+          "The middle of a rice field",
+          "A city subway",
+          "Mountain ridges and slopes",
+          "The seabed"
+        ],
+        "explanation": "The wall follows high ridges and mountain slopes."
+      }
+    },
+    "observationJa": "緑の山の尾根や斜面に沿って長い城壁が続く。",
+    "observationEn": "A long wall follows green mountain ridges and slopes.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Badaling_China_Great-Wall-of-China-01.jpg",
+    "photoReview": {
+      "location": "Badaling China Great-Wall-of-China-01",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-cn-104",
+    "country": "cn",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badaling_China_Great-Wall-of-China-01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cn-2.jpg",
+      "sha256": "a5353941b4a2b356feeafd8d5e8b3fa4eaac16498de24936e4cc8bbcbfcb17c4"
+    },
+    "prompt": "中国の長城と日本の山城跡を比較して、地形を活用した歴史的な建築配置を調べるには何が役立つ？",
+    "choices": [
+      "それぞれの国の人口だけ",
+      "現代の建築材料の価格だけ",
+      "観光地の入場券の色",
+      "等高線地図と遺構の位置を重ねた資料"
+    ],
+    "correctIndex": 3,
+    "explanation": "等高線と遺構の位置を照合すると、尾根や斜面と建築配置の関係を調べられます。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing the Great Wall in China with Japanese mountain castle ruins, which evidence helps study how historical construction used terrain?",
+        "choices": [
+          "Only each country's population",
+          "Only prices of modern building materials",
+          "Ticket colors",
+          "Contour maps overlaid with the locations of historic structures"
+        ],
+        "explanation": "Combining contour maps and structure locations helps study their relationship to ridges and slopes."
+      }
+    },
+    "observationJa": "緑の山の尾根や斜面に沿って長い城壁が続く。",
+    "observationEn": "A long wall follows green mountain ridges and slopes.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Badaling_China_Great-Wall-of-China-01.jpg",
+    "photoReview": {
+      "location": "Badaling China Great-Wall-of-China-01",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-co-105",
+    "country": "co",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitalio_National_de_Colombia,_Bogot%C3%A1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/co-2.jpg",
+      "sha256": "7df456b07306490f4729310a6a3ae215ff830950c9d445acb595ee091e8801a0"
+    },
+    "prompt": "コロンビアの広場で、鳥の数が午前と午後で違うか調べたい。公平な観測方法は？",
+    "choices": [
+      "同じ範囲を同じ時間の長さで複数日観測する",
+      "午前は広場全体、午後は一角だけを観測する",
+      "午前の写真だけを集める",
+      "観測時刻を残さず鳥を数える"
+    ],
+    "correctIndex": 0,
+    "explanation": "範囲と時間をそろえ、繰り返すことで時間帯の影響を比較できます。",
+    "translations": {
+      "en": {
+        "prompt": "How could you fairly test whether the number of birds in this Colombian square differs between morning and afternoon?",
+        "choices": [
+          "Observe the same area for equal durations on multiple days",
+          "Observe the entire square in the morning and only a corner in the afternoon",
+          "Collect morning photos only",
+          "Count birds without recording times"
+        ],
+        "explanation": "Equal area and duration with repeated observations allow time-of-day comparisons."
+      }
+    },
+    "observationJa": "広場に人々と多数の鳥がいて、奥に柱のある建物が立つ。",
+    "observationEn": "People and many birds occupy a square in front of a columned building.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Capitalio_National_de_Colombia,_Bogot%C3%A1.jpg",
+    "photoReview": {
+      "location": "Capitalio National de Colombia, Bogotá",
+      "author": "Bernard Gagnon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-co-106",
+    "country": "co",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitalio_National_de_Colombia,_Bogot%C3%A1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/co-2.jpg",
+      "sha256": "7df456b07306490f4729310a6a3ae215ff830950c9d445acb595ee091e8801a0"
+    },
+    "prompt": "コロンビアの ひろばの しゃしんに あう えいごの ぶんは？",
+    "choices": [
+      "Many boats are in the street.",
+      "Many birds are on the ground.",
+      "Many fish are in the square.",
+      "Many cows are on the roof."
+    ],
+    "correctIndex": 1,
+    "explanation": "ひろばの じめんに たくさんの とりが います。",
+    "translations": {
+      "en": {
+        "prompt": "Which English sentence matches this Colombian square?",
+        "choices": [
+          "Many boats are in the street.",
+          "Many birds are on the ground.",
+          "Many fish are in the square.",
+          "Many cows are on the roof."
+        ],
+        "explanation": "Many birds are on the ground in the square."
+      }
+    },
+    "observationJa": "広場に人々と多数の鳥がいて、奥に柱のある建物が立つ。",
+    "observationEn": "People and many birds occupy a square in front of a columned building.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Capitalio_National_de_Colombia,_Bogot%C3%A1.jpg",
+    "photoReview": {
+      "location": "Capitalio National de Colombia, Bogotá",
+      "author": "Bernard Gagnon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-cr-107",
+    "country": "cr",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cr-2.jpg",
+      "sha256": "6feb04f1cabb915b0064b1b509f7c69dd5855b7c810ffb6a29db7d014074eaea"
+    },
+    "prompt": "コスタリカの火山の写真と日本の火山の写真を比較するとき、円錐形の外見だけで噴火の危険度を決められない理由は？",
+    "choices": [
+      "森林がある火山は絶対に噴火しないから",
+      "空の色が危険度を完全に決めるから",
+      "活動履歴や観測データ、地形などの情報も必要だから",
+      "円錐形なら必ず同じ危険度だから"
+    ],
+    "correctIndex": 2,
+    "explanation": "火山の危険度は外見だけでなく、観測や過去の活動などに基づいて評価されます。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing this Costa Rican volcano with Japanese volcanoes, why can eruption hazard not be determined from cone shape alone?",
+        "choices": [
+          "Volcanoes with forest can never erupt",
+          "Sky color completely determines hazard",
+          "Activity history, monitoring data and terrain information are also necessary",
+          "All cone-shaped volcanoes have identical hazard levels"
+        ],
+        "explanation": "Volcanic hazards are assessed using monitoring and past activity as well as other evidence, not appearance alone."
+      }
+    },
+    "observationJa": "森林の向こうに円錐状の山がそびえる。",
+    "observationEn": "A cone-shaped mountain rises beyond forest.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p).jpg",
+    "photoReview": {
+      "location": "Arenal volcano (70785p)",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-cr-108",
+    "country": "cr",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cr-2.jpg",
+      "sha256": "6feb04f1cabb915b0064b1b509f7c69dd5855b7c810ffb6a29db7d014074eaea"
+    },
+    "prompt": "コスタリカの火山周辺の自然景観を訪れる観光客に、現地の案内所が伝えるべき情報は？",
+    "choices": [
+      "写真の色を変更する方法だけ",
+      "どの場所も自由に入れるという説明",
+      "火山の活動情報を無視するよう勧めること",
+      "利用できる歩道、立入制限、現地ガイドの案内"
+    ],
+    "correctIndex": 3,
+    "explanation": "自然景観の保全と安全のため、現地の通行情報や規則を確認することが大切です。",
+    "translations": {
+      "en": {
+        "prompt": "What should a local visitor center communicate to tourists exploring this volcanic landscape in Costa Rica?",
+        "choices": [
+          "Only how to change photo colors",
+          "An assurance that every area is freely accessible",
+          "Advice to ignore volcanic activity information",
+          "Available trails, access restrictions and local guide information"
+        ],
+        "explanation": "Local access information and rules help protect visitors and the landscape."
+      }
+    },
+    "observationJa": "森林の向こうに円錐状の山がそびえる。",
+    "observationEn": "A cone-shaped mountain rises beyond forest.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p).jpg",
+    "photoReview": {
+      "location": "Arenal volcano (70785p)",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  }
+]
