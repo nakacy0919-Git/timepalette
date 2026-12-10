@@ -11,3 +11,31 @@ test('photo unavailable skip has no score; local device rotates',()=>{const g=se
 
 test('only the host can pause, frozen time and answer speed survive resume',()=>{const g=setup();g.act('a',input(g.get(),'a','ready'),2000);assert.equal(g.act('a',{type:'pause'},3000).error,'action_rejected');g.act('host',{type:'pause'},3000);const frozen=battleView(g.get(),'a',65000);assert.equal(frozen.phase,'playing');assert.equal(frozen.pausedAt,3000);assert.equal(g.act('a',{type:'answer',cursor:0,questionId:'q0',index:0},65000).error,'action_rejected');g.act('host',{type:'resume'},65000);assert.equal(g.get().deadline,123000);g.act('a',input(g.get(),'a','answer',{index:0}),67000);assert.equal(battleView(g.get(),'a',67000).own.score,90);});
 test('swap updates both points and sorted ranks with a public event sequence',()=>{const g=setup();for(let i=0;i<3;i++){g.act('a',input(g.get(),'a','ready'),2000+i*1000);g.act('a',input(g.get(),'a','answer',{index:0}),2000+i*1000,()=>.99);}g.act('a',input(g.get(),'a','chest',{index:0}),6000);const v=battleView(g.get(),'host',6000);assert.equal(v.players[0].name,'B');assert.equal(v.players[0].score,300);assert.equal(v.event.effect,'swap');assert.equal(v.event.target,'B');assert.ok(v.event.sequence);});
+
+test('host groups participants, balances late joins, and ranks by average without dropping zero scores',()=>{
+ let s=makeBattle({deck,duration:60,hostToken:'host'},1000);
+ const act=(t,a,now=1000)=>{const out=battleAction(s,t,a,now,()=>0);s=out.state;return out;};
+ act('a',{type:'join',name:'A'});act('b',{type:'join',name:'B'});
+ assert.equal(act('a',{type:'configure_groups',count:2}).error,'action_rejected');
+ act('host',{type:'configure_groups',count:2});act('c',{type:'join',name:'C'});
+ assert.equal(battleView(s,'c',1000).own.group,0);
+ assert.equal(act('a',{type:'assign_group',slot:0,group:1}).error,'action_rejected');
+ act('host',{type:'assign_group',slot:1,group:0});
+ assert.equal(act('host',{type:'start'}).error,'action_rejected');
+ act('host',{type:'assign_group',slot:1,group:1});
+ act('host',{type:'start'});
+ assert.equal(act('host',{type:'assign_group',slot:1,group:0}).error,'action_rejected');
+ for(const t of ['a','b']){act(t,input(s,t,'ready'),2000);act(t,input(s,t,'answer',{index:0}),2000);}
+ const v=battleView(s,'host',3000);
+ assert.deepEqual(v.groups.map(g=>[g.name,g.members,g.score,g.rank]),[['TEAM B',1,100,1],['TEAM A',2,50,2]]);
+ assert.equal(v.players.length,3);assert.equal(v.players.find(p=>p.name==='C').attempts,0);
+ act('host',{type:'finish'},3000);
+ assert.deepEqual(battleView(s,'c',3000).groups,v.groups);
+});
+test('equal team average shares first place; individual and legacy rooms remain compatible',()=>{
+ const g=setup(),s=g.get();assert.deepEqual(battleView(s,'host',1000).groups,[]);
+ let room=makeBattle({deck,duration:60,hostToken:'host'},1000);
+ for(const t of ['a','b'])room=battleAction(room,t,{type:'join',name:t},1000).state;
+ room=battleAction(room,'host',{type:'configure_groups',count:2},1000).state;
+ assert.deepEqual(battleView(room,'host',1000).groups.map(x=>x.rank),[1,1]);
+});
