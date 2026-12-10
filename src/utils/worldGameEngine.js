@@ -55,7 +55,7 @@ export function playableLimit(mode,requested,available,teams){
  const max=Math.max(0,Math.min(requested,available));
  return ['territory','journey'].includes(mode)?Math.floor(max/teams)*teams:max;
 }
-export function createGame({mode,pool,limit,teamCount=2,teamNames=[],teamMascots=[],geo={},strategy=false,travelEconomy=false,diceCount=1,journeyHeading='auto',journeyStartId='',journeyGoalId='',random=Math.random,preferPhotos=false}){
+export function createGame({mode,pool,limit,teamCount=2,teamNames=[],teamMascots=[],geo={},strategy=false,travelEconomy=false,diceCount=1,journeyHeading='auto',journeyStartId='',journeyGoalId='',journeyGoalRule='exact',random=Math.random,preferPhotos=false}){
  pool=pool.filter(isWorldGameQuestion);
  if(!GAME_MODES.includes(mode)||!Number.isInteger(limit)||limit<1||!pool.length)throw Error('出題可能な問題がありません。');
  const teamMode=mode!=='shuffle';
@@ -72,7 +72,7 @@ export function createGame({mode,pool,limit,teamCount=2,teamNames=[],teamMascots
  const chosenGoal=stops?.findIndex(s=>s.id===journeyGoalId)??-1;
  const goalIndex=stops?(chosenGoal>=0&&chosenGoal!==startIndex?chosenGoal:(startIndex+chooseJourneyGoal(stops,actualLimit,n,diceCount,random))%stops.length):null;
  if(stops)for(const team of teams)team.position=startIndex;
- return {mode,teams,route,preferPhotos,journeyHeading,diceCount:[1,2,3].includes(diceCount)?diceCount:1,journeyStops:stops,startIndex,goalIndex,goalExplicit:chosenGoal>=0&&chosenGoal!==startIndex,arrivals:[],deck,pool,geo,strategy,travelEconomy,travel:null,limit:actualLimit,round:0,turn:0,used:[],history:[],owners:{},answers:{},phase:['territory','journey'].includes(mode)?'select':'question',question:['territory','journey'].includes(mode)?null:deck[0],target:null,dice:null,last:null};
+ return {mode,teams,route,preferPhotos,journeyHeading,diceCount:[1,2,3].includes(diceCount)?diceCount:1,journeyStops:stops,startIndex,goalIndex,journeyGoalRule:journeyGoalRule==='pass'?'pass':'exact',goalExplicit:chosenGoal>=0&&chosenGoal!==startIndex,arrivals:[],deck,pool,geo,strategy,travelEconomy,travel:null,limit:actualLimit,round:0,turn:0,used:[],history:[],owners:{},answers:{},phase:['territory','journey'].includes(mode)?'select':'question',question:['territory','journey'].includes(mode)?null:deck[0],target:null,dice:null,last:null};
 }
 export function availableTerritories(game){
  return territoryChoices(game).countries;
