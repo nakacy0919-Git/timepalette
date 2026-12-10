@@ -36899,5 +36899,973 @@
       "reviewDate": "2026-12-10"
     },
     "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-si-d1",
+    "country": "si",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Bled_Slovenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/si-1.jpg",
+      "sha256": "cf1df0422066388b15eda30589bd14eff18d6a8b68fa3cabdab53c9e30985f28"
+    },
+    "prompt": "ブレッドこに ある しまは、なにに かこまれて いますか？",
+    "choices": [
+      "みず",
+      "すな",
+      "ゆき",
+      "もり"
+    ],
+    "correctIndex": 0,
+    "explanation": "しまは まわりを みずに かこまれた りくちです。",
+    "translations": {
+      "en": {
+        "prompt": "What surrounds the island in Lake Bled?",
+        "choices": [
+          "Water",
+          "Sand",
+          "Snow",
+          "Forest"
+        ],
+        "explanation": "An island is land surrounded by water."
+      }
+    },
+    "observationJa": "ブレッド湖",
+    "observationEn": "Lake Bled",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Bled_Slovenia.jpg",
+    "photoReview": {
+      "location": "Lake Bled",
+      "author": "Booyabazooka",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-sl-d2",
+    "country": "sl",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cotton_Tree_(Sierra_Leone).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sl-2.jpg",
+      "sha256": "ba7eed29dac402132380b832567602b2ef458c59e7bfc9c2d0456533c1055335"
+    },
+    "prompt": "フリータウンの コットン・ツリーの なまえに ある tree は、なにを あらわしますか？",
+    "choices": [
+      "くさ",
+      "き",
+      "はな",
+      "たね"
+    ],
+    "correctIndex": 1,
+    "explanation": "tree は き という いみです。",
+    "translations": {
+      "en": {
+        "prompt": "What does tree mean in the name Cotton Tree in Freetown?",
+        "choices": [
+          "Grass",
+          "A tree",
+          "A flower",
+          "A seed"
+        ],
+        "explanation": "A tree is a tall woody plant."
+      }
+    },
+    "observationJa": "シエラレオネ・フリータウン",
+    "observationEn": "Freetown Sierra Leone Cotton tree",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Cotton_Tree_(Sierra_Leone).jpg",
+    "photoReview": {
+      "location": "Freetown Sierra Leone Cotton tree",
+      "author": "Christian Trede",
+      "license": "CC BY-SA 2.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-dj-d3",
+    "country": "dj",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lac_Abbe.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dj-2.jpg",
+      "sha256": "6f8f1f0aecb96ad53227b88d9fe964dd3a02360ab2dd679d88fce6ddef3b0510"
+    },
+    "prompt": "アッベ湖の干上がった部分の写真がある。湖の水面が長期的に縮小しているかを判断するために有効なのは？",
+    "choices": [
+      "周辺の山の標高だけを比較する",
+      "写真の明るさだけで水量を推定する",
+      "同じ季節の複数年の衛星画像で水面積を測る",
+      "異なる季節の写真を1枚ずつ比較し長期傾向とする"
+    ],
+    "correctIndex": 2,
+    "explanation": "季節変化と長期変化を区別するには、同じ季節の複数年の面積測定が役立つ。",
+    "translations": {
+      "en": {
+        "prompt": "How can we investigate whether Lake Abbé has been shrinking over the long term?",
+        "choices": [
+          "Compare only nearby mountain elevations",
+          "Estimate water volume only from photo brightness",
+          "Measure water surface area from satellite images taken in the same season across years",
+          "Use one image from each of two different seasons as a long-term trend"
+        ],
+        "explanation": "Multi-year measurements from the same season help distinguish seasonal from long-term change."
+      }
+    },
+    "observationJa": "アッベ湖",
+    "observationEn": "Lake Abbé",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lac_Abbe.JPG",
+    "photoReview": {
+      "location": "Lake Abbé",
+      "author": "Cjulien21",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-cd-d4",
+    "country": "cd",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virunga_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cd-1.jpg",
+      "sha256": "86bc0e9e933d1337ca11271dc9b1ab4e3ff01019720ac4e03fc1121ea9d8c554"
+    },
+    "prompt": "ヴィルンガこくりつこうえんの たきでは、みずは どちらへ ながれますか？",
+    "choices": [
+      "ひくい ところから たかい ところへ",
+      "そらから たいようへ",
+      "じめんから くもへ",
+      "たかい ところから ひくい ところへ"
+    ],
+    "correctIndex": 3,
+    "explanation": "みずは ふつう、じゅうりょくで たかい ところから ひくい ところへ ながれます。",
+    "translations": {
+      "en": {
+        "prompt": "In the waterfall at Virunga National Park, which way does the water flow?",
+        "choices": [
+          "From lower ground to higher ground",
+          "From the sky toward the sun",
+          "From the ground toward clouds",
+          "From higher ground to lower ground"
+        ],
+        "explanation": "Gravity normally makes water flow downhill."
+      }
+    },
+    "observationJa": "ヴィルンガ国立公園",
+    "observationEn": "Virunga National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Virunga_01.jpg",
+    "photoReview": {
+      "location": "Virunga National Park",
+      "author": "Ad Meskens",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-gd-d5",
+    "country": "gd",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Anse_beach,_Grenada.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gd-1.jpg",
+      "sha256": "33e41acb541f9074d6d4023ca6129014c5fa9934d130ef994ca73dca26054cf0"
+    },
+    "prompt": "グレナダの グランド・アンスの しゃしんは ひが しずむ ころです。『ゆうひ』に あたる えいごは？",
+    "choices": [
+      "sunset",
+      "sunrise",
+      "moonlight",
+      "rainbow"
+    ],
+    "correctIndex": 0,
+    "explanation": "sunset は たいようが しずむ ころや その けしきを あらわします。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes the sun going down at Grand Anse Beach?",
+        "choices": [
+          "Sunset",
+          "Sunrise",
+          "Moonlight",
+          "Rainbow"
+        ],
+        "explanation": "Sunset is when the sun goes below the horizon."
+      }
+    },
+    "observationJa": "グランド・アンス・ビーチ",
+    "observationEn": "Grand Anse Beach",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Anse_beach,_Grenada.jpg",
+    "photoReview": {
+      "location": "Grand Anse Beach",
+      "author": "Rein Ketelaars",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-tr-d6",
+    "country": "tr",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkey.Pamukkale025.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tr-2.jpg",
+      "sha256": "2576dbc403330bff45d2d962c703f50031f72a703584529245614213897bc876"
+    },
+    "prompt": "トルコの パムッカレには あたたかい みずが わきでる ばしょが あります。にほんにも ある この ような みずの わきでる ばしょは？",
+    "choices": [
+      "しおの やま",
+      "おんせん",
+      "こおりの かわ",
+      "すなはま"
+    ],
+    "correctIndex": 1,
+    "explanation": "おんせんは じめんから あたたかい みずが わきでる ばしょです。",
+    "translations": {
+      "en": {
+        "prompt": "Pamukkale in Türkiye has naturally warm water springs. What are similar features in Japan called?",
+        "choices": [
+          "Salt mountains",
+          "Hot springs",
+          "Glaciers",
+          "Sandy beaches"
+        ],
+        "explanation": "Hot springs are places where naturally heated water reaches the surface."
+      }
+    },
+    "observationJa": "ヒエラポリス＝パムッカレ",
+    "observationEn": "Hierapolis-Pamukkale",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/485",
+    "photoReview": {
+      "location": "Hierapolis-Pamukkale",
+      "author": "Georges Jansoone (JoJan)",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-pe-d7",
+    "country": "pe",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_1605_Machu_Picchu_-_Peru.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pe-1.jpg",
+      "sha256": "34a99bd86bc667f20ef72c538e64b26a05032b89bc7a9622a8f64b99604b6732"
+    },
+    "prompt": "マチュ・ピチュでは、やまの しゃめんに だんだんの ひらたい とちが つくられました。はたけに するときの よい ところは？",
+    "choices": [
+      "くさや きが まったく はえなくなる",
+      "みずが いつでも うえに ながれる",
+      "ななめの とちでも ひらたい はたけを つくれる",
+      "やまを すべて うみに できる"
+    ],
+    "correctIndex": 2,
+    "explanation": "だんだんに することで、やまの しゃめんでも ひらたい とちを つかえます。",
+    "translations": {
+      "en": {
+        "prompt": "At Machu Picchu, people built flat steps into the mountain. How can these help farming?",
+        "choices": [
+          "They stop all plants from growing",
+          "They make water always flow uphill",
+          "They create flat plots on slopes",
+          "They turn mountains into oceans"
+        ],
+        "explanation": "Terraces create usable flat surfaces on hillsides."
+      }
+    },
+    "observationJa": "マチュ・ピチュ",
+    "observationEn": "Machu Picchu",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/274/",
+    "photoReview": {
+      "location": "Machu Picchu",
+      "author": "W. Bulach",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-la-d8",
+    "country": "la",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luang_Prabang,_Laos.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/la-1.jpg",
+      "sha256": "a4ce45ec1e169ab3420b96e50fe3715a1e7b5f0cd64fb38a4bce6271ca77eb9f"
+    },
+    "prompt": "ルアンパバーンの歴史的な街並みにラオスの伝統建築とヨーロッパ風の建築がともに残ることは、何を示す？",
+    "choices": [
+      "すべての建物が同じ年に建てられたこと",
+      "昔から建物の材料が一種類だけだったこと",
+      "二つの地域が同じ気候だったこと",
+      "異なる建築文化が歴史の中で融合したこと"
+    ],
+    "correctIndex": 3,
+    "explanation": "ユネスコはラオスの伝統建築と植民地時代の建築の融合を評価している。",
+    "translations": {
+      "en": {
+        "prompt": "What does the combination of traditional Lao and European-style buildings in Luang Prabang illustrate?",
+        "choices": [
+          "That every building dates from the same year",
+          "That only one building material was ever used",
+          "That the two regions had identical climates",
+          "A historical blending of architectural traditions"
+        ],
+        "explanation": "UNESCO recognizes the blending of local and colonial-era architectural traditions."
+      }
+    },
+    "observationJa": "ルアンパバーンの町",
+    "observationEn": "Town of Luang Prabang",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/479/",
+    "photoReview": {
+      "location": "Town of Luang Prabang",
+      "author": "David Perez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-tz-d9",
+    "country": "tz",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serengeti_National.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tz-1.jpg",
+      "sha256": "3ea30a77abf5150838e4d32ef0eca2d1f5ef1d930e88a0a1f3be246e5a6de684"
+    },
+    "prompt": "セレンゲティでは ヌーなどの どうぶつが きせつに あわせて いどうします。いどうする おもな りゆうは？",
+    "choices": [
+      "くさや みずを さがすため",
+      "すの いろを かえるため",
+      "からだの もようを かえるため",
+      "しっぽを ながく するため"
+    ],
+    "correctIndex": 0,
+    "explanation": "くさを たべる どうぶつは、あめや くさの ある ばしょを もとめて いどうします。",
+    "translations": {
+      "en": {
+        "prompt": "Why do wildebeest in the Serengeti move seasonally?",
+        "choices": [
+          "To find grass and water",
+          "To change nest colors",
+          "To change their coat patterns",
+          "To make their tails longer"
+        ],
+        "explanation": "Grazing animals move in search of available food and water."
+      }
+    },
+    "observationJa": "セレンゲティ国立公園",
+    "observationEn": "Serengeti National Park",
+    "contentSourceUrl": "https://whc.unesco.org/pg.cfm?cid=31&id_site=156",
+    "photoReview": {
+      "location": "Serengeti National Park",
+      "author": "Mclenny17",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-nz-d10",
+    "country": "nz",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_in_Tongariro_National_Park_08.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nz-1.jpg",
+      "sha256": "bb9a9c0c4c1fd455229398c44f7bf4f4446c7f3d3080b53bc31ed42f240a30cb"
+    },
+    "prompt": "ニュージーランドのトンガリロの山々はマオリの人々にとって神聖な場所である。日本の富士山との共通点として適切なのは？",
+    "choices": [
+      "二つの山は同じ国立公園に含まれる",
+      "自然の景観に加え、信仰との結び付きが文化的価値を持つ",
+      "二つの山は同じ民族の信仰の対象である",
+      "二つの山は同じ時期に形成された"
+    ],
+    "correctIndex": 1,
+    "explanation": "トンガリロの山々も富士山も、人々の信仰と自然との関係を考える文化学習の対象となる。",
+    "translations": {
+      "en": {
+        "prompt": "Tongariro's mountains are sacred to Māori communities. What is a meaningful similarity with Mount Fuji in Japan?",
+        "choices": [
+          "Both are in the same national park",
+          "Spiritual associations add cultural value to the natural landscape",
+          "Both belong to the same ethnic religious tradition",
+          "Both formed during the same period"
+        ],
+        "explanation": "Both landscapes illustrate relationships between nature and spiritual traditions."
+      }
+    },
+    "observationJa": "ニュージーランドの景観（Landscape in Tongariro National Park 08）",
+    "observationEn": "Landscape in Tongariro National Park 08",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/421/",
+    "photoReview": {
+      "location": "Landscape in Tongariro National Park 08",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-pw-d11",
+    "country": "pw",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rock_Islands,_Palau.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pw-1.jpg",
+      "sha256": "bec4a76bb79dcfa41e9c1aa2433607862b2448b9a129c4a921cabf25517cc0e7"
+    },
+    "prompt": "パラオの ロックアイランドの ように、しまが たくさん ある ばしょを、そらから みると しまの あいだに なにが ありますか？",
+    "choices": [
+      "ひょうが",
+      "まちの どうろ",
+      "うみ",
+      "さばく"
+    ],
+    "correctIndex": 2,
+    "explanation": "うみで へだてられた しまが たくさん あつまっています。",
+    "translations": {
+      "en": {
+        "prompt": "In Palau's Rock Islands, what separates the islands from one another?",
+        "choices": [
+          "Glaciers",
+          "City roads",
+          "Sea water",
+          "Desert"
+        ],
+        "explanation": "The islands are separated by seawater."
+      }
+    },
+    "observationJa": "ロックアイランド南ラグーン",
+    "observationEn": "Rock Islands Southern Lagoon",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1386",
+    "photoReview": {
+      "location": "Rock Islands Southern Lagoon",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-mz-d12",
+    "country": "mz",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mozambique_-_traditional_sailboat.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mz-2.jpg",
+      "sha256": "5a2ddeb9882025443bb8b299721c2dd2b5d137b06e016e31d8741bf37e3466ee"
+    },
+    "prompt": "モザンビークの ほの ある ふねを えいごで しょうかいします。sail は ふねの どの ぶぶん？",
+    "choices": [
+      "ふねを とめる いかり",
+      "ふねを こぐ オール",
+      "ふねを むすぶ ロープ",
+      "かぜを うける ぬの"
+    ],
+    "correctIndex": 3,
+    "explanation": "sail は かぜを うける ほの ことです。",
+    "translations": {
+      "en": {
+        "prompt": "Which part of a traditional Mozambican sailing boat is its sail?",
+        "choices": [
+          "The anchor that holds the boat",
+          "An oar for rowing",
+          "A rope for tying the boat",
+          "The cloth that catches the wind"
+        ],
+        "explanation": "A sail catches the wind to help move a boat."
+      }
+    },
+    "observationJa": "モザンビークの景観（Mozambique - traditional sailboat）",
+    "observationEn": "Mozambique - traditional sailboat",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mozambique_-_traditional_sailboat.jpg",
+    "photoReview": {
+      "location": "Mozambique - traditional sailboat",
+      "author": "Steve Evans from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-kp-d13",
+    "country": "kp",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stone_Sheep_at_King_Kongmin%27s_Mausoleum.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kp-2.jpg",
+      "sha256": "c5cfb002aa6e8cc7ba13bfb75880b252fad6db5a686d7e65a076a2d025ead42c"
+    },
+    "prompt": "かいじょうの おうの おはかには いしの ヒツジが あります。ほんものの ヒツジと いしの ヒツジを くらべると、ほんものだけに ある とくちょうは？",
+    "choices": [
+      "いきを する",
+      "かたちが ある",
+      "あかるい ところで かげが できる",
+      "おもさが ある"
+    ],
+    "correctIndex": 0,
+    "explanation": "ほんものの ヒツジは いきものなので いきを します。",
+    "translations": {
+      "en": {
+        "prompt": "Which feature belongs to a living sheep but not the stone sheep at a royal tomb in Kaesong?",
+        "choices": [
+          "It breathes",
+          "It has a shape",
+          "It casts a shadow in light",
+          "It has weight"
+        ],
+        "explanation": "A living sheep breathes; a stone sculpture does not."
+      }
+    },
+    "observationJa": "北朝鮮の景観（Stone Sheep at King Kongmin's Mausoleum）",
+    "observationEn": "Stone Sheep at King Kongmin's Mausoleum",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Stone_Sheep_at_King_Kongmin%27s_Mausoleum.jpg",
+    "photoReview": {
+      "location": "Stone Sheep at King Kongmin's Mausoleum",
+      "author": "John Pavelka from Austin, TX, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-tj-d14",
+    "country": "tj",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tajikistan._Iskander-Kul.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tj-1.jpg",
+      "sha256": "ad0bf0dc3f58f698b159ccf6d4a54c563fa37b070ba361bb1a74235198a99ccb"
+    },
+    "prompt": "イスカンデルクルこの おくの やまには ゆきが のこる ことが あります。ゆきが とけると なにに なりますか？",
+    "choices": [
+      "しお",
+      "みず",
+      "すな",
+      "いし"
+    ],
+    "correctIndex": 1,
+    "explanation": "ゆきは こおった みずなので、とけると みずに なります。",
+    "translations": {
+      "en": {
+        "prompt": "Snow can remain on the mountains beyond Iskanderkul. What does snow become when it melts?",
+        "choices": [
+          "Salt",
+          "Water",
+          "Sand",
+          "Stone"
+        ],
+        "explanation": "Snow is frozen water and melts into liquid water."
+      }
+    },
+    "observationJa": "イスカンデルクル湖",
+    "observationEn": "Iskanderkul Lake",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tajikistan._Iskander-Kul.jpg",
+    "photoReview": {
+      "location": "Iskanderkul Lake",
+      "author": "Dan Lundberg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-cm-d15",
+    "country": "cm",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_herd_of_Camels_off_the_Northern_part_of_the_Waza_National_Park_03.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cm-2.jpg",
+      "sha256": "7cd3f08bda24939fd7d085b17bd22b468c8e761411d815abe9c41201a4f02d59"
+    },
+    "prompt": "カメルーンの ラクダの しゃしんです。ラクダの こぶには おもに なにが たくわえられて いますか？",
+    "choices": [
+      "すな",
+      "しお",
+      "しぼう",
+      "みず"
+    ],
+    "correctIndex": 2,
+    "explanation": "ラクダの こぶには しぼうが たくわえられ、エネルギーの もとに なります。",
+    "translations": {
+      "en": {
+        "prompt": "What is mainly stored in the humps of camels like those in Cameroon?",
+        "choices": [
+          "Sand",
+          "Salt",
+          "Fat",
+          "Water"
+        ],
+        "explanation": "Camel humps store fat as an energy reserve."
+      }
+    },
+    "observationJa": "カメルーンの景観（A herd of Camels off the Northern part of the Waza National Park 03）",
+    "observationEn": "A herd of Camels off the Northern part of the Waza National Park 03",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:A_herd_of_Camels_off_the_Northern_part_of_the_Waza_National_Park_03.jpg",
+    "photoReview": {
+      "location": "A herd of Camels off the Northern part of the Waza National Park 03",
+      "author": "Adesolive",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-eh-d16",
+    "country": "eh",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dakhla,_Western_Sahara.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/eh-1.jpg",
+      "sha256": "1c728bb35ef3a5c6cdfc621a31fa826e9431ab70eebf63afa516d88ffde5f40d"
+    },
+    "prompt": "ダフラの ラグーンは うみの みずが はいった ばしょです。『うみ』を あらわす えいごは？",
+    "choices": [
+      "hill",
+      "road",
+      "field",
+      "sea"
+    ],
+    "correctIndex": 3,
+    "explanation": "sea は うみを あらわす えいごです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes the salt water connected to Dakhla's lagoon?",
+        "choices": [
+          "Hill",
+          "Road",
+          "Field",
+          "Sea"
+        ],
+        "explanation": "Sea means a large body of salt water."
+      }
+    },
+    "observationJa": "ダフラ半島とラグーン",
+    "observationEn": "Dakhla Peninsula and Lagoon",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Dakhla,_Western_Sahara.jpg",
+    "photoReview": {
+      "location": "Dakhla Peninsula and Lagoon",
+      "author": "YoTuT from United States",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-li-d17",
+    "country": "li",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gutenberg_Castle,_Balzers,_Liechtenstein.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/li-2.jpg",
+      "sha256": "967d71ec7a3099ae6a63bb5b8e88ad4193c8e722dc5a84a8bccb5a7084cefcdb"
+    },
+    "prompt": "グーテンベルクじょうの けんがくを ひるの 1じに はじめ、30ぷん みて まわります。おわるのは？",
+    "choices": [
+      "ひるの 1じ30ぷん",
+      "ひるの 12じ30ぷん",
+      "ひるの 2じ",
+      "ひるの 2じ30ぷん"
+    ],
+    "correctIndex": 0,
+    "explanation": "ひるの 1じに 30ぷんを たすと 1じ30ぷんです。",
+    "translations": {
+      "en": {
+        "prompt": "A visit to Gutenberg Castle starts at 1 p.m. and lasts 30 minutes. When does it finish?",
+        "choices": [
+          "1:30 p.m.",
+          "12:30 p.m.",
+          "2:00 p.m.",
+          "2:30 p.m."
+        ],
+        "explanation": "Adding 30 minutes to 1 p.m. gives 1:30 p.m."
+      }
+    },
+    "observationJa": "グーテンベルク城",
+    "observationEn": "Gutenberg Castle",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Gutenberg_Castle,_Balzers,_Liechtenstein.jpg",
+    "photoReview": {
+      "location": "Gutenberg Castle",
+      "author": "Guilherme Levandoski",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-pg-d18",
+    "country": "pg",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Wilhelm.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pg-2.jpg",
+      "sha256": "f29c5214f3aa77a6c6ce199005eba62f1de33bd418626d28334daa5a92034e9b"
+    },
+    "prompt": "パプアニューギニアの ウィルヘルムさんを しょうかいするとき、mountain は なにを あらわす ことば？",
+    "choices": [
+      "うみ",
+      "やま",
+      "かわ",
+      "しま"
+    ],
+    "correctIndex": 1,
+    "explanation": "mountain は やまを あらわす えいごです。",
+    "translations": {
+      "en": {
+        "prompt": "What does mountain mean in the name Mount Wilhelm?",
+        "choices": [
+          "The sea",
+          "A mountain",
+          "A river",
+          "An island"
+        ],
+        "explanation": "Mountain means a high natural landform."
+      }
+    },
+    "observationJa": "ウィルヘルム山",
+    "observationEn": "Mount Wilhelm",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Wilhelm.jpg",
+    "photoReview": {
+      "location": "Mount Wilhelm",
+      "author": "Nomadtales (talk · contribs)",
+      "license": "CC BY-SA 2.1 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/au/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-mr-d19",
+    "country": "mr",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photo_View_of_the_minaret_of_the_Chinguetti_mosque_1965_-_Touring_Club_Italiano_BBC_09.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mr-1.jpg",
+      "sha256": "467e722030abf8d40040afd62720a7ef6176176681d85cf63e7a64fbb8643bf8"
+    },
+    "prompt": "シンゲッティのモスクの塔を紹介する英語の minaret は何を指す？",
+    "choices": [
+      "宗教文書を収める書棚",
+      "モスクの中庭にある水盤",
+      "モスクに付属する礼拝の呼びかけなどのための塔",
+      "礼拝のために敷くじゅうたん"
+    ],
+    "correctIndex": 2,
+    "explanation": "minaret はモスクの塔を指し、伝統的に礼拝の呼びかけと関係する。",
+    "translations": {
+      "en": {
+        "prompt": "What is a minaret, such as the tower at Chinguetti's mosque?",
+        "choices": [
+          "A bookshelf for religious manuscripts",
+          "A basin in a mosque courtyard",
+          "A mosque tower traditionally associated with calls to prayer",
+          "A prayer rug"
+        ],
+        "explanation": "A minaret is a tower associated with a mosque and the call to prayer."
+      }
+    },
+    "observationJa": "モーリタニア・シンゲッティのモスク",
+    "observationEn": "Chinguetti Mauritania mosque",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Photo_View_of_the_minaret_of_the_Chinguetti_mosque_1965_-_Touring_Club_Italiano_BBC_09.jpg",
+    "photoReview": {
+      "location": "Chinguetti Mauritania mosque",
+      "author": "Unknown authorUnknown author",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-dz-d20",
+    "country": "dz",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esprit_nomade.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dz-2.jpg",
+      "sha256": "29d76e7621ccda1c7b4b2062c638bf0ee32bd15f28e89fa01c442ff1d8efc428"
+    },
+    "prompt": "アルジェリアの さばくを あるく とき、つよい ひざしから あたまを まもるために つかえる ものは？",
+    "choices": [
+      "あしに はく くつした",
+      "てに つける ゆびわ",
+      "こしに つける ベルト",
+      "あたまを おおう ぬの"
+    ],
+    "correctIndex": 3,
+    "explanation": "あたまを おおう ぬのは、ひざしから あたまを まもる ために つかえます。",
+    "translations": {
+      "en": {
+        "prompt": "What can protect your head from strong sunlight in the Algerian desert?",
+        "choices": [
+          "Socks on the feet",
+          "A ring on a finger",
+          "A belt around the waist",
+          "A cloth covering the head"
+        ],
+        "explanation": "A head covering can provide shade from direct sunlight."
+      }
+    },
+    "observationJa": "アルジェリアの景観（Esprit nomade）",
+    "observationEn": "Esprit nomade",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Esprit_nomade.JPG",
+    "photoReview": {
+      "location": "Esprit nomade",
+      "author": "Hamdanmourad",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-uy-d21",
+    "country": "uy",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fray_Bentos_industrial_plant.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uy-2.jpg",
+      "sha256": "4eafc844f44c3c5c6d42ce7e8346910d456f03d5b24e24cff4dcd60ac1f4b44b"
+    },
+    "prompt": "フライ・ベントスの産業遺産を紹介する見学会は10時15分開始、見学50分、休憩15分、説明25分の予定である。終了時刻は？",
+    "choices": [
+      "11時45分",
+      "11時30分",
+      "12時00分",
+      "12時15分"
+    ],
+    "correctIndex": 0,
+    "explanation": "合計は90分。10時15分に90分を足すと11時45分になる。",
+    "translations": {
+      "en": {
+        "prompt": "A Fray Bentos heritage tour starts at 10:15: 50 minutes visiting, 15 minutes resting and 25 minutes of explanation. When does it end?",
+        "choices": [
+          "11:45",
+          "11:30",
+          "12:00",
+          "12:15"
+        ],
+        "explanation": "The total is 90 minutes, ending at 11:45."
+      }
+    },
+    "observationJa": "フライ・ベントスの産業景観",
+    "observationEn": "Fray Bentos Industrial Landscape",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Fray_Bentos_industrial_plant.jpg",
+    "photoReview": {
+      "location": "Fray Bentos Industrial Landscape",
+      "author": "Mx. Granger",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ne-d22",
+    "country": "ne",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Today%C2%B4s_CBERS4_MUX_A%C3%AFr_and_T%C3%A9n%C3%A9r%C3%A9_Natural_Reserves_image._UNESCO_World_Heritage_Site_in_Northern_Niger.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ne-2.jpg",
+      "sha256": "af41dc5629bae186d64beba993f10f68968742dbbd5513206a826e98038e31ce"
+    },
+    "prompt": "ニジェールの さばくを うえから とった しゃしんです。とても ひろい さばくの かたちを しらべるとき、どんな しゃしんが やくに たちますか？",
+    "choices": [
+      "ての ひらを とった しゃしん",
+      "うちゅうから とった しゃしん",
+      "すなの つぶを ちかくで とった しゃしん",
+      "くつの うらを とった しゃしん"
+    ],
+    "correctIndex": 1,
+    "explanation": "うちゅうからの しゃしんは、ひろい ばしょの かたちや ひろがりを しらべるのに やくだちます。",
+    "translations": {
+      "en": {
+        "prompt": "Which photo would help study the overall shape of a very large desert in Niger?",
+        "choices": [
+          "A photo of a palm",
+          "A satellite photo from space",
+          "A close-up of a grain of sand",
+          "A photo of a shoe sole"
+        ],
+        "explanation": "Satellite images help us study large areas."
+      }
+    },
+    "observationJa": "ニジェールの景観（Today´s CBERS4 MUX Aïr and Ténéré Natural Reserves image. UNESCO World Heritage Site in Northern Niger）",
+    "observationEn": "Today´s CBERS4 MUX Aïr and Ténéré Natural Reserves image. UNESCO World Heritage Site in Northern Niger",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Today%C2%B4s_CBERS4_MUX_A%C3%AFr_and_T%C3%A9n%C3%A9r%C3%A9_Natural_Reserves_image._UNESCO_World_Heritage_Site_in_Northern_Niger.jpg",
+    "photoReview": {
+      "location": "Today´s CBERS4 MUX Aïr and Ténéré Natural Reserves image. UNESCO World Heritage Site in Northern Niger",
+      "author": "Coordenação-Geral de Observação da Terra/INPE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
   }
 ]
