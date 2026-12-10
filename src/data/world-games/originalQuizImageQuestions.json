@@ -44079,5 +44079,1017 @@
       "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
     }
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ph-f1",
+    "country": "ph",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banaue_Rice_Terraces,_Philippines.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ph-1.jpg",
+      "sha256": "b8d24cf6203211d486a7288a44ce26b6077c53cf1e3e57453e6499d50d749de8"
+    },
+    "prompt": "2024年、JICAはフィリピンのイフガオ州と小水力発電施設の改修に向けた協力を進めた。水力発電の直接のエネルギー源は？",
+    "choices": [
+      "流れる水のエネルギー",
+      "地下の化石燃料",
+      "太陽光そのもの",
+      "海水の塩分"
+    ],
+    "correctIndex": 0,
+    "explanation": "JICAの協力はイフガオ州の小水力発電施設の改修などを対象とした。水力発電は水の運動や位置エネルギーを利用する。写真は棚田の景観である。",
+    "translations": {
+      "en": {
+        "prompt": "In 2024, JICA and Ifugao Province advanced cooperation on rehabilitating a mini-hydropower plant. What directly supplies its energy?",
+        "choices": [
+          "Moving water",
+          "Underground fossil fuels",
+          "Sunlight itself",
+          "Salt in seawater"
+        ],
+        "explanation": "Hydropower uses the kinetic or potential energy of water. The image shows the province's rice terraces, not the power plant."
+      }
+    },
+    "observationJa": "フィリピン・コルディリェーラの棚田群",
+    "observationEn": "Rice Terraces of the Philippine Cordilleras",
+    "contentSourceUrl": "https://www.jica.go.jp/english/overseas/philippine/information/press/2024/1546395_53492.html",
+    "photoReview": {
+      "location": "Rice Terraces of the Philippine Cordilleras",
+      "author": "Andrewhaimerl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; separate institutional source checked for factual context."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ph-f2",
+    "country": "ph",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banaue_Rice_Terraces,_Philippines.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ph-1.jpg",
+      "sha256": "b8d24cf6203211d486a7288a44ce26b6077c53cf1e3e57453e6499d50d749de8"
+    },
+    "prompt": "コルディリェーラの棚田を支える伝統的な灌漑では、山の上部にある森林がどんな役割を果たす？",
+    "choices": [
+      "収穫した米を乾燥させる工場となる",
+      "棚田で利用する水を集める流域となる",
+      "棚田に海水を供給する",
+      "稲の受粉をすべて行う"
+    ],
+    "correctIndex": 1,
+    "explanation": "山の森林は棚田へ水を供給する流域の一部であり、水路とともに農業を支える。",
+    "translations": {
+      "en": {
+        "prompt": "What role do upland forests play in traditional irrigation of the Cordillera rice terraces?",
+        "choices": [
+          "They serve as factories for drying harvested rice",
+          "They form catchments supplying water to the terraces",
+          "They supply seawater to the terraces",
+          "They perform all rice pollination"
+        ],
+        "explanation": "The upland forest catchments and irrigation channels help supply water to the rice fields."
+      }
+    },
+    "observationJa": "フィリピン・コルディリェーラの棚田群",
+    "observationEn": "Rice Terraces of the Philippine Cordilleras",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/722",
+    "photoReview": {
+      "location": "Rice Terraces of the Philippine Cordilleras",
+      "author": "Andrewhaimerl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; separate institutional source checked for factual context."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-no-f3",
+    "country": "no",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_Norwegian_Fjords_%E2%80%93_Geirangerfjord_and_N%C3%A6r%C3%B8yfjord-113749.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/no-1.jpg",
+      "sha256": "c6f1a0adfdab3f6b55c7199d021f72e491b62e5487ccd0a8ae4f1d3101c14cd3"
+    },
+    "prompt": "ノルウェーと日本は1905年に外交関係を樹立した。120周年を迎えたのは何年？",
+    "choices": [
+      "2035年",
+      "2045年",
+      "2025年",
+      "2015年"
+    ],
+    "correctIndex": 2,
+    "explanation": "1905年に120年を加えると2025年となる。両国で交流行事が行われた。写真はノルウェーのフィヨルドである。",
+    "translations": {
+      "en": {
+        "prompt": "Norway and Japan established diplomatic relations in 1905. In which year was their 120th anniversary?",
+        "choices": [
+          "2035",
+          "2045",
+          "2025",
+          "2015"
+        ],
+        "explanation": "1905 plus 120 is 2025. The photograph shows a Norwegian fjord."
+      }
+    },
+    "observationJa": "ノルウェーの景観（West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113749）",
+    "observationEn": "West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113749",
+    "contentSourceUrl": "https://www.mofa.go.jp/region/europe/norway/data.html",
+    "photoReview": {
+      "location": "West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113749",
+      "author": "Vesna Vujicic-Lugassy",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; separate institutional source checked for factual context."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-to-f4",
+    "country": "to",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ha%CA%BBamonga.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/to-1.jpg",
+      "sha256": "7306fd8c2cbc421ed3d4d4f92e96e8062d63245adcc44b7da970725477539acc"
+    },
+    "prompt": "トンガで日本が支援した全国早期警報システムは、災害時のどの課題を改善するためのものか？",
+    "choices": [
+      "火山活動そのものを止めること",
+      "地震の発生を物理的に防ぐこと",
+      "すべての海岸の波を消すこと",
+      "危険情報を住民に迅速に伝えること"
+    ],
+    "correctIndex": 3,
+    "explanation": "早期警報と防災通信の強化は、住民が危険を認識し避難するための情報伝達を改善する。写真はトンガの文化遺産で、事業施設ではない。",
+    "translations": {
+      "en": {
+        "prompt": "What problem does the Japan-supported nationwide early warning system in Tonga address?",
+        "choices": [
+          "Stopping volcanic activity itself",
+          "Physically preventing earthquakes",
+          "Eliminating waves along all coasts",
+          "Communicating hazard information rapidly to residents"
+        ],
+        "explanation": "Early warning and emergency communications help residents receive information and act. The photo shows a heritage site, not project infrastructure."
+      }
+    },
+    "observationJa": "ハアモンガ・ア・マウイ",
+    "observationEn": "Haʻamonga ʻa Maui",
+    "contentSourceUrl": "https://www.jica.go.jp/oda/project/1860080/",
+    "photoReview": {
+      "location": "Haʻamonga ʻa Maui",
+      "author": "Tauʻolunga",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; separate institutional source checked for factual context."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-om-f5",
+    "country": "om",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahla_Fort.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/om-1.jpg",
+      "sha256": "69553dd800c4eedb70dd4ff0effc78df7671fb20629443c5d6018944f3e6b768"
+    },
+    "prompt": "オマーンのバハラ要塞の壁や塔は、石の基礎の上に主に何を積んで造られた？",
+    "choices": [
+      "日干しれんが",
+      "鉄板",
+      "大理石の板",
+      "ガラスブロック"
+    ],
+    "correctIndex": 0,
+    "explanation": "バハラ要塞は石の基礎と土のれんがによる壁・塔を特徴とする。",
+    "translations": {
+      "en": {
+        "prompt": "What material mainly forms the walls and towers of Bahla Fort above their stone foundations?",
+        "choices": [
+          "Mud bricks",
+          "Iron sheets",
+          "Marble slabs",
+          "Glass blocks"
+        ],
+        "explanation": "Bahla Fort is characterized by mud-brick walls and towers on stone foundations."
+      }
+    },
+    "observationJa": "バハラ城塞",
+    "observationEn": "Bahla Fort",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/433/",
+    "photoReview": {
+      "location": "Bahla Fort",
+      "author": "Francisco Anzola",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; separate institutional source checked for factual context."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ve-f6",
+    "country": "ve",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calle_colonial_del_Centro_Hist%C3%B3rico_de_Coro.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ve-2.jpg",
+      "sha256": "aa100df72859573d624d5c63f04f765ba52a7015081ab9ed39fb38b73d3dd276"
+    },
+    "prompt": "コロの伝統建築に用いられる tapia（版築）とは、どのような工法か？",
+    "choices": [
+      "金属を薄く伸ばして壁に張る",
+      "型枠の中で土を突き固めて壁を造る",
+      "石材を溶かして型に流す",
+      "木材を細い糸にして織る"
+    ],
+    "correctIndex": 1,
+    "explanation": "版築は型枠に入れた土を突き固める工法で、コロには複数の伝統的土造技法が残る。",
+    "translations": {
+      "en": {
+        "prompt": "What is tapia, a traditional building technique used in Coro, Venezuela?",
+        "choices": [
+          "Roll metal into sheets for walls",
+          "Compact earth in formwork to build walls",
+          "Melt stone and pour it into molds",
+          "Weave wood into thin threads"
+        ],
+        "explanation": "Tapia is rammed-earth construction, one of the earthen building traditions preserved in Coro."
+      }
+    },
+    "observationJa": "コロとその港",
+    "observationEn": "Coro and Its Port",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/658",
+    "photoReview": {
+      "location": "Coro and Its Port",
+      "author": "Carlos Santos Colorado",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; separate institutional source checked for factual context."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-td-f7",
+    "country": "td",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guelta_d%27Archei_Chad.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/td-1.jpg",
+      "sha256": "a83df7cc4be21ea8e794f543ca0a880aa32e19b47c8d323a85553a00fab96694"
+    },
+    "prompt": "チャドのエネディ高地では、岩の表面に描いた絵と刻んだ絵が残る。両者を区別する直接的な特徴は？",
+    "choices": [
+      "絵が北を向くか南を向くか",
+      "描かれた動物が大きいか小さいか",
+      "顔料による着色か、岩の表面を削った跡か",
+      "洞窟の標高が高いか低いか"
+    ],
+    "correctIndex": 2,
+    "explanation": "彩色と彫刻は岩絵の制作技法が異なる。エネディには両方が残されている。",
+    "translations": {
+      "en": {
+        "prompt": "What directly distinguishes painted from engraved rock art at Chad's Ennedi Massif?",
+        "choices": [
+          "North-facing versus south-facing art",
+          "Large versus small depicted animals",
+          "Pigment on the surface versus marks cut into rock",
+          "High versus low cave elevation"
+        ],
+        "explanation": "Painted and engraved images use different techniques; both occur at Ennedi."
+      }
+    },
+    "observationJa": "エネディ山地とゲルタ・ダルシェイ",
+    "observationEn": "Ennedi Massif and Guelta d'Archei",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1475/",
+    "photoReview": {
+      "location": "Ennedi Massif and Guelta d'Archei",
+      "author": "Sahararesearch",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; separate institutional source checked for factual context."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-na-f8",
+    "country": "na",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei,_Namibia,_2018-08-06,_DD_040.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/na-2.jpg",
+      "sha256": "1f8487dabc8c1808eb45928830ac339df5c09b4264bd265c6acbe896d2648f0b"
+    },
+    "prompt": "ソススフレイの さきゅうに かげが できています。おなじ ばしょで かげの むきが じかんと ともに かわる おもな りゆうは？",
+    "choices": [
+      "すなの いろが かわるから",
+      "さきゅうの なまえが かわるから",
+      "かげが かぜに のるから",
+      "たいようの みえる いちが かわるから"
+    ],
+    "correctIndex": 3,
+    "explanation": "たいようの みえる いちが かわると、かげの むきも かわります。",
+    "translations": {
+      "en": {
+        "prompt": "Why does the direction of a dune's shadow at Sossusvlei change during the day?",
+        "choices": [
+          "The sand changes color",
+          "The dune changes its name",
+          "The shadow rides the wind",
+          "The Sun's apparent position changes"
+        ],
+        "explanation": "As the Sun's apparent position changes, the direction of a shadow changes."
+      }
+    },
+    "observationJa": "ナミビアの景観（Sossusvlei, Namibia, 2018-08-06, DD 040）",
+    "observationEn": "Sossusvlei, Namibia, 2018-08-06, DD 040",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei,_Namibia,_2018-08-06,_DD_040.jpg",
+    "photoReview": {
+      "location": "Sossusvlei, Namibia, 2018-08-06, DD 040",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; self-contained learning task based on existing asset metadata."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-cf-f9",
+    "country": "cf",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tri-National_de_Dzanga-Ndoki_visitor_parking_sign.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cf-2.jpg",
+      "sha256": "19236e9d26a7ed0649e53b9554b4dd21658379fe9d78b067f5d1942113ac8abe"
+    },
+    "prompt": "中央アフリカ共和国の保護区で見かける英語の案内語 visitor は、どのような人を指す？",
+    "choices": [
+      "訪問する人",
+      "案内板を作る人",
+      "施設の所有者",
+      "動物の研究者だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "visitor はある場所を訪れる人を指す。研究者や所有者に限定されない。",
+    "translations": {
+      "en": {
+        "prompt": "At a protected area in the Central African Republic, what does visitor mean on a sign?",
+        "choices": [
+          "A person visiting a place",
+          "A person making the sign",
+          "The owner of the facility",
+          "Only a wildlife researcher"
+        ],
+        "explanation": "A visitor is someone who visits a place."
+      }
+    },
+    "observationJa": "中央アフリカ共和国の景観（Tri-National de Dzanga-Ndoki visitor parking sign）",
+    "observationEn": "Tri-National de Dzanga-Ndoki visitor parking sign",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tri-National_de_Dzanga-Ndoki_visitor_parking_sign.jpg",
+    "photoReview": {
+      "location": "Tri-National de Dzanga-Ndoki visitor parking sign",
+      "author": "JosepMGracia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; self-contained learning task based on existing asset metadata."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-bs-f10",
+    "country": "bs",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spiaggia_Exuma.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bs.jpg",
+      "sha256": "dc6b192c1a2ce520f78e8544500e62f66ac595337cf7db923f4c5cbc3634c36a"
+    },
+    "prompt": "バハマの しまの しゃしんを しょうかいします。『すなはま』に あたる えいごは？",
+    "choices": [
+      "bush",
+      "beach",
+      "bridge",
+      "bank"
+    ],
+    "correctIndex": 1,
+    "explanation": "beach は うみや みずうみの ふちの すなはま などを あらわします。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes a sandy shore like those in the Bahamas?",
+        "choices": [
+          "Bush",
+          "Beach",
+          "Bridge",
+          "Bank"
+        ],
+        "explanation": "A beach is a shore with sand or pebbles."
+      }
+    },
+    "observationJa": "エグズーマ諸島",
+    "observationEn": "Exuma Islands",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Spiaggia_Exuma.JPG",
+    "photoReview": {
+      "location": "Exuma Islands",
+      "author": "Cappo80",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; self-contained learning task based on existing asset metadata."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-lr-f11",
+    "country": "lr",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Providence_Island.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lr-2.jpg",
+      "sha256": "0bfea08bc96fbefee1e2e21320d2e691e7d2a84cdf274739031e8bcfe2e8b959"
+    },
+    "prompt": "プロビデンス島の歴史を紹介する写真と、19世紀の記録を比較する際、記録を書いた人の立場を確認する理由は？",
+    "choices": [
+      "写真の撮影機材を特定するため",
+      "現代の橋の長さを計算するため",
+      "記録に含まれる視点や省かれた経験を理解するため",
+      "記録の文字数から島の面積を求めるため"
+    ],
+    "correctIndex": 2,
+    "explanation": "歴史資料には作成者の立場が反映されるため、異なる立場の資料を比較することが重要である。",
+    "translations": {
+      "en": {
+        "prompt": "Why examine the authors' perspectives when comparing a photograph of Providence Island with nineteenth-century records?",
+        "choices": [
+          "To identify the camera model",
+          "To calculate the length of the modern bridge",
+          "To understand viewpoints and experiences that may have been omitted",
+          "To calculate island area from word counts"
+        ],
+        "explanation": "Historical accounts reflect their creators' perspectives; comparing sources helps reveal omissions."
+      }
+    },
+    "observationJa": "リベリアの景観（Providence Island）",
+    "observationEn": "Providence Island",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Providence_Island.jpg",
+    "photoReview": {
+      "location": "Providence Island",
+      "author": "Jforest59",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; self-contained learning task based on existing asset metadata."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-sz-f12",
+    "country": "sz",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Granite_monolith.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sz-2.jpg",
+      "sha256": "7825d692d70ccf2fad13e9799f430dc3d1909d7657ffb499815d796660f25b07"
+    },
+    "prompt": "エスワティニの シベベ・ロックは おおきな いわです。いわの しゃめんが きゅうな ところでは、ゆるやかな ところより あるきかたに どんな ちがいが ありますか？",
+    "choices": [
+      "いつも すわったまま のぼれる",
+      "かならず はやく のぼれる",
+      "のぼる ひつようが なくなる",
+      "のぼる ときに より ちからが いる"
+    ],
+    "correctIndex": 3,
+    "explanation": "きゅうな しゃめんは、みじかい みちのりでも たかく のぼる ため、ちからが ひつようです。",
+    "translations": {
+      "en": {
+        "prompt": "On a steep part of Eswatini's Sibebe Rock, how does walking uphill usually differ from walking on a gentle slope?",
+        "choices": [
+          "You can always climb while sitting",
+          "You always climb faster",
+          "There is no need to climb",
+          "Climbing requires more effort"
+        ],
+        "explanation": "A steeper slope generally requires more effort over the same horizontal distance."
+      }
+    },
+    "observationJa": "シベベ・ロック",
+    "observationEn": "Sibebe Rock",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Granite_monolith.jpg",
+    "photoReview": {
+      "location": "Sibebe Rock",
+      "author": "theswazigirl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; self-contained learning task based on existing asset metadata."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-so-f13",
+    "country": "so",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Somaliland,_Las_Geel_Caves_(29558477986).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/so-1.jpg",
+      "sha256": "5b12bafa155b5e9ebfcdf99b4ee6fb2bed5d862aa6b96b020d9be21b57f1d734"
+    },
+    "prompt": "ラース・ゲールの岩絵を英語で rock art と紹介する。この場合の art は何を意味する？",
+    "choices": [
+      "人が表現した美術や芸術",
+      "岩石の化学成分",
+      "洞窟の気温",
+      "家畜の種類"
+    ],
+    "correctIndex": 0,
+    "explanation": "rock art は岩の表面に描いたり刻んだりした芸術表現を指す。",
+    "translations": {
+      "en": {
+        "prompt": "In the phrase rock art at Las Geel, what does art mean?",
+        "choices": [
+          "Creative visual expression by people",
+          "The chemical composition of rock",
+          "The cave temperature",
+          "A type of livestock"
+        ],
+        "explanation": "Rock art consists of creative images painted or carved on rock surfaces."
+      }
+    },
+    "observationJa": "ソマリアの景観（Somaliland, Las Geel Caves (29558477986)）",
+    "observationEn": "Somaliland, Las Geel Caves (29558477986)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Somaliland,_Las_Geel_Caves_(29558477986).jpg",
+    "photoReview": {
+      "location": "Somaliland, Las Geel Caves (29558477986)",
+      "author": "Clay Gilliland from Chandler, U.S.A.",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; self-contained learning task based on existing asset metadata."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-dk-f14",
+    "country": "dk",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roskilde_Cathedral_dk.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dk-2.jpg",
+      "sha256": "7f65bdfe13a22d3091e6f90707265481a3953ea66f5b5055f9ecd62f2706c961"
+    },
+    "prompt": "ロスキレ大聖堂の見学を13時10分に開始し、45分見学した後、15分休憩する。休憩が終わるのは？",
+    "choices": [
+      "14時55分",
+      "14時10分",
+      "13時55分",
+      "14時25分"
+    ],
+    "correctIndex": 1,
+    "explanation": "45分と15分の合計は60分なので14時10分になる。",
+    "translations": {
+      "en": {
+        "prompt": "A visit to Roskilde Cathedral starts at 13:10. It lasts 45 minutes, followed by a 15-minute break. When does the break end?",
+        "choices": [
+          "14:55",
+          "14:10",
+          "13:55",
+          "14:25"
+        ],
+        "explanation": "The total is 60 minutes, so the break ends at 14:10."
+      }
+    },
+    "observationJa": "ロスキレ大聖堂",
+    "observationEn": "Roskilde Cathedral",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Roskilde_Cathedral_dk.jpg",
+    "photoReview": {
+      "location": "Roskilde Cathedral",
+      "author": "FaceMePLS from The Hague, The Netherlands",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; self-contained learning task based on existing asset metadata."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-tt-f15",
+    "country": "tt",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pigeon_Point,_Tobago,_West_Indies.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tt-2.jpg",
+      "sha256": "f5eaa0b68b37311894c9a7f22fd051c53a952c474fd7f6426a853c93b2c6a18e"
+    },
+    "prompt": "トバゴの うみで ふねに のる とき、life jacket は なにを する もの？",
+    "choices": [
+      "あしを すなから まもる",
+      "めを ひかりから まもる",
+      "みずに うかぶのを たすける",
+      "あたまを ひから まもる"
+    ],
+    "correctIndex": 2,
+    "explanation": "life jacket は みずに うかぶのを たすける きゅうめいどういです。",
+    "translations": {
+      "en": {
+        "prompt": "What does a life jacket do when traveling by boat near Tobago?",
+        "choices": [
+          "Protects feet from sand",
+          "Protects eyes from light",
+          "Helps a person stay afloat",
+          "Protects the head from sunlight"
+        ],
+        "explanation": "A life jacket helps keep a person afloat in water."
+      }
+    },
+    "observationJa": "ピジョン・ポイント",
+    "observationEn": "Pigeon Point",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Pigeon_Point,_Tobago,_West_Indies.jpg",
+    "photoReview": {
+      "location": "Pigeon Point",
+      "author": "Kalamazadkhan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; self-contained learning task based on existing asset metadata."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-vn-f16",
+    "country": "vn",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoi_An_Ancient_town_(98823).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vn-2.jpg",
+      "sha256": "a7a964686e3776f70482d95c2a5ffba3fb8edcde69f205cb71dd68023ac25548"
+    },
+    "prompt": "ホイアンの むかしの まちを ベトナムの ともだちに しょうかいして もらいます。まちの くらしを しるために どんな しつもんが よい？",
+    "choices": [
+      "わたしの なまえは なんですか",
+      "しゃしんの おもさは なんグラムですか",
+      "せかいに ほしは いくつ ありますか",
+      "まいにち どんな ばしょを つかいますか"
+    ],
+    "correctIndex": 3,
+    "explanation": "くらしに つかう ばしょを きくと、ともだちの まちの せいかつが わかります。",
+    "translations": {
+      "en": {
+        "prompt": "A Vietnamese friend introduces the old town of Hoi An. Which question helps you learn about daily life there?",
+        "choices": [
+          "What is my name?",
+          "How many grams does the photo weigh?",
+          "How many stars exist in the universe?",
+          "What places do you use every day?"
+        ],
+        "explanation": "Asking about places people use helps us learn about their daily life."
+      }
+    },
+    "observationJa": "ホイアン古都",
+    "observationEn": "Hoi An Ancient Town",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Hoi_An_Ancient_town_(98823).jpg",
+    "photoReview": {
+      "location": "Hoi An Ancient Town",
+      "author": "Andre Hospers",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; self-contained learning task based on existing asset metadata."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ua-f17",
+    "country": "ua",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St.Sophia_Cathedral,_Kyiv,_Ukraine.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ua-1.jpg",
+      "sha256": "0d0e994cd1323b694ee6594de08eaa8cfac13b26d9ca28897b3b930fa6b8d2db"
+    },
+    "prompt": "キーウの聖ソフィア大聖堂を紹介する英文で dome はどの部分を指す？",
+    "choices": [
+      "丸みを帯びた屋根",
+      "建物の地下室",
+      "壁に開いた窓",
+      "入口の階段"
+    ],
+    "correctIndex": 0,
+    "explanation": "dome は半球形などの丸い屋根を指す建築用語である。",
+    "translations": {
+      "en": {
+        "prompt": "In an architectural description of Saint Sophia Cathedral in Kyiv, what is a dome?",
+        "choices": [
+          "A rounded roof structure",
+          "A basement",
+          "A window in a wall",
+          "Steps at an entrance"
+        ],
+        "explanation": "A dome is a rounded roof structure."
+      }
+    },
+    "observationJa": "聖ソフィア大聖堂",
+    "observationEn": "Saint Sophia Cathedral, Kyiv",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:St.Sophia_Cathedral,_Kyiv,_Ukraine.jpg",
+    "photoReview": {
+      "location": "Saint Sophia Cathedral, Kyiv",
+      "author": "Ivan Sedlovskyi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; self-contained learning task based on existing asset metadata."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-lt-f18",
+    "country": "lt",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Curonian_spit,_Lithuania.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lt-2.jpg",
+      "sha256": "909cdf3e96ca7f720e787a711d13b3e8747c5aa2d1d3bd011853539bd720cbfe"
+    },
+    "prompt": "クルシュー砂州の砂丘を植生で安定させる試みについて、効果を比較する調査では何を測るとよい？",
+    "choices": [
+      "国全体の人口の変化",
+      "植生がある区画とない区画で同じ期間の砂の移動量",
+      "植生のある区画だけの観光客数",
+      "砂丘の名前と看板の色"
+    ],
+    "correctIndex": 1,
+    "explanation": "条件が近い複数の区画で砂の移動量を比較すると、植生の影響を評価する手掛かりになる。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers assess whether vegetation stabilizes dunes on the Curonian Spit?",
+        "choices": [
+          "Compare changes in the country's population",
+          "Compare sand movement over the same period in similar vegetated and unvegetated plots",
+          "Count visitors only in vegetated plots",
+          "Record dune names and sign colors"
+        ],
+        "explanation": "Comparable plots and consistent measurement periods help assess the effect of vegetation."
+      }
+    },
+    "observationJa": "クルシュー砂州",
+    "observationEn": "Curonian Spit",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Curonian_spit,_Lithuania.jpg",
+    "photoReview": {
+      "location": "Curonian Spit",
+      "author": "Baltictrails",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; self-contained learning task based on existing asset metadata."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-nl-f19",
+    "country": "nl",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Singel_--_2015_--_7171.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nl-1.jpg",
+      "sha256": "03a7d51ef1a7410e5347dc60daaefcacb67ee353acbfb08e7cab0fe27f08b741"
+    },
+    "prompt": "アムステルダムの運河を紹介する写真です。船で荷物を運ぶ場合、道路輸送とは異なり利用する交通路は？",
+    "choices": [
+      "歩道",
+      "航空路",
+      "水路",
+      "鉄道路線"
+    ],
+    "correctIndex": 2,
+    "explanation": "運河は人工的な水路であり、船による移動や輸送に利用されてきた。",
+    "translations": {
+      "en": {
+        "prompt": "When goods are carried by boat through Amsterdam's canals, which transport network is used?",
+        "choices": [
+          "Footpaths",
+          "Air routes",
+          "Waterways",
+          "Railways"
+        ],
+        "explanation": "Canals are artificial waterways that can support navigation and transport."
+      }
+    },
+    "observationJa": "オランダの景観（Amsterdam (NL), Singel -- 2015 -- 7171）",
+    "observationEn": "Amsterdam (NL), Singel -- 2015 -- 7171",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Singel_--_2015_--_7171.jpg",
+    "photoReview": {
+      "location": "Amsterdam (NL), Singel -- 2015 -- 7171",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; self-contained learning task based on existing asset metadata."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ie-f20",
+    "country": "ie",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skellig_Michael.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ie-2.jpg",
+      "sha256": "85a714f6e86b8c52ee5f740fa4dcca619f1ccb7f4af87064f88dcfa4074ced32"
+    },
+    "prompt": "アイルランドの スケリッグ・マイケルは うみの しまです。しまへ うみを わたって いく のりものは どれ？",
+    "choices": [
+      "じてんしゃ",
+      "でんしゃ",
+      "バス",
+      "ふね"
+    ],
+    "correctIndex": 3,
+    "explanation": "うみを わたる とき、ふねを つかう ことが できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which vehicle can cross the sea to an island such as Skellig Michael?",
+        "choices": [
+          "Bicycle",
+          "Train",
+          "Bus",
+          "Boat"
+        ],
+        "explanation": "Boats travel across water."
+      }
+    },
+    "observationJa": "スケリッグ・マイケル",
+    "observationEn": "Skellig Michael",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Skellig_Michael.jpg",
+    "photoReview": {
+      "location": "Skellig Michael",
+      "author": "User:Gdr.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; self-contained learning task based on existing asset metadata."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-pl-f21",
+    "country": "pl",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wieliczka_salt_mine,_Krakow,_Poland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pl-1.jpg",
+      "sha256": "9ce11ec8cb1d07e71abbd8da2699e2fb3d980828276a6c7f039e92e30ec4115f"
+    },
+    "prompt": "ヴィエリチカ岩塩坑の展示で、岩塩を採掘した労働者の生活を研究するために最も直接的な資料は？",
+    "choices": [
+      "当時の賃金台帳や勤務記録、労働者の証言",
+      "現在の観光チケットのデザイン",
+      "現代の食塩の広告だけ",
+      "鉱山から離れた都市の降水量"
+    ],
+    "correctIndex": 0,
+    "explanation": "賃金・勤務記録や証言は、労働の条件と生活を検討する直接的な資料である。",
+    "translations": {
+      "en": {
+        "prompt": "Which sources most directly help study the lives of workers at the Wieliczka Salt Mine?",
+        "choices": [
+          "Historical wage ledgers, work records and worker testimony",
+          "Current tourist ticket designs",
+          "Only modern table salt advertisements",
+          "Rainfall in a distant city"
+        ],
+        "explanation": "Work records, wages and testimony offer direct evidence about working conditions."
+      }
+    },
+    "observationJa": "ヴィエリチカ岩塩坑",
+    "observationEn": "Wieliczka Salt Mine",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Wieliczka_salt_mine,_Krakow,_Poland.jpg",
+    "photoReview": {
+      "location": "Wieliczka Salt Mine",
+      "author": "juliadbau",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; self-contained learning task based on existing asset metadata."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-iq-f22",
+    "country": "iq",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erbil_citadel.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/iq-2.jpg",
+      "sha256": "780fa425cc3c08bc34caec2ec59e2475fefc43e58e04bdb18e2b644fbaf0e736"
+    },
+    "prompt": "アルビールの むかしの まちを しょうかいするとき、old と いっしょに つかえる、まちを あらわす ことばは？",
+    "choices": [
+      "time",
+      "town",
+      "train",
+      "tree"
+    ],
+    "correctIndex": 1,
+    "explanation": "old town は ふるい まちなみが のこる ちくを あらわす ことが あります。",
+    "translations": {
+      "en": {
+        "prompt": "Which word completes the phrase old ___ for a historic urban district like the one in Erbil?",
+        "choices": [
+          "Time",
+          "Town",
+          "Train",
+          "Tree"
+        ],
+        "explanation": "Old town can mean the historic part of a city."
+      }
+    },
+    "observationJa": "アルビール城塞",
+    "observationEn": "Erbil Citadel",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Erbil_citadel.jpg",
+    "photoReview": {
+      "location": "Erbil Citadel",
+      "author": "Halmathalmat",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; self-contained learning task based on existing asset metadata."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-gm-f23",
+    "country": "gm",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gambia_abuko_004.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gm-2.jpg",
+      "sha256": "94224a34e20d9436f77853e2544b4e0c10160d6c28fe614d48e285e62bbb7979"
+    },
+    "prompt": "ガンビアのアブコ自然保護区を紹介する英語 nature reserve の reserve はここでは何を指す？",
+    "choices": [
+      "銀行に預けた貯金",
+      "予備の部品",
+      "保護のために指定された区域",
+      "旅行者が予約した座席"
+    ],
+    "correctIndex": 2,
+    "explanation": "reserve には複数の意味があるが、nature reserve は自然保護のための区域を表す。",
+    "translations": {
+      "en": {
+        "prompt": "In nature reserve, as in Abuko Nature Reserve in The Gambia, what does reserve mean?",
+        "choices": [
+          "Money deposited in a bank",
+          "A spare part",
+          "An area set aside for protection",
+          "A seat booked by a traveler"
+        ],
+        "explanation": "A nature reserve is an area set aside to protect nature."
+      }
+    },
+    "observationJa": "アブコ自然保護区",
+    "observationEn": "Abuko Nature Reserve",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Gambia_abuko_004.jpg",
+    "photoReview": {
+      "location": "Abuko Nature Reserve",
+      "author": "Atamari",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo; self-contained learning task based on existing asset metadata."
   }
 ]
