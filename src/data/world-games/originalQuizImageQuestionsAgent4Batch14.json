@@ -43,42 +43,42 @@
     }
   },
   {
-    "id": "tp-original-image-agent4-20261211-li-230",
-    "country": "li",
+    "id": "tp-original-image-agent4-20261211-ch-230",
+    "country": "ch",
     "gradeBand": "elementary",
     "domain": "place",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gutenberg_Castle,_Balzers,_Liechtenstein.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City_and_the_Aare_river_-_Bern,_Switzerland_-_panoramio.jpg",
     "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/li-2.jpg",
-      "sha256": "967d71ec7a3099ae6a63bb5b8e88ad4193c8e722dc5a84a8bccb5a7084cefcdb"
+      "deliveryUrl": "/geography/photos197/ch-2.jpg",
+      "sha256": "7456b76133a4572e0ff00a921802903ff29695113667298637791baa85f9de3a"
     },
-    "prompt": "しゃしんの おしろの ように、まわりより たかい ところに たてものが あると、まわりの けしきは どう みえる？",
+    "prompt": "スイスの ベルンの まちなみと かわの しゃしんです。かわは まちの そばを どんな かたちで ながれて いますか？",
     "choices": [
-      "ちかくの じめんしか みえない",
-      "とおくまで みわたしやすい",
-      "そらが なくなる",
-      "やまが すべて きえる"
+      "まっすぐな せんだけ",
+      "まがりながら ながれている",
+      "しかくい いけに なっている",
+      "たきの ように まっすぐ おちている"
     ],
     "correctIndex": 1,
-    "explanation": "たかい ところからは、さえぎる ものが なければ とおくまで みわたしやすい。",
+    "explanation": "ベルンの きゅうしがいの まわりを アーレがわが おおきく まがって ながれている。",
     "translations": {
       "en": {
-        "prompt": "What is an advantage of a building being on higher ground, like the castle shown?",
+        "prompt": "Look at the river beside the old city of Bern in Switzerland. What shape does its course take?",
         "choices": [
-          "Only the nearby ground is visible",
-          "It is easier to see far into the surroundings",
-          "The sky disappears",
-          "All mountains vanish"
+          "Only a straight line",
+          "A curving course",
+          "A square pond",
+          "A vertical waterfall"
         ],
-        "explanation": "Higher ground often offers a wider view when there are no obstructions."
+        "explanation": "The Aare River curves around Bern's old town."
       }
     },
-    "observationJa": "グーテンベルクじょう",
-    "observationEn": "Gutenberg Castle",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Gutenberg_Castle,_Balzers,_Liechtenstein.jpg",
+    "observationJa": "スイスの景観（Old City and the Aare river - Bern, Switzerland - panoramio）",
+    "observationEn": "Old City and the Aare river - Bern, Switzerland - panoramio",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City_and_the_Aare_river_-_Bern,_Switzerland_-_panoramio.jpg",
     "photoReview": {
-      "location": "Gutenberg Castle",
-      "author": "Guilherme Levandoski",
+      "location": "Old City and the Aare river - Bern, Switzerland - panoramio",
+      "author": "Sergey Ashmarin",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "review": "existing-local-asset-metadata-matched",
@@ -224,7 +224,7 @@
       "deliveryUrl": "/geography/photos197/tn-1.jpg",
       "sha256": "ab58692dd605906fa9bc58fc5e5b2521fb3b403135c32c68fe8b0e13a0643101"
     },
-    "prompt": "しゃしんの まちを ともだちに しょうかいします。『あお』を あらわす えいごは？",
+    "prompt": "チュニジアの シディ・ブ・サイドは、あおと しろの まちなみで しられています。しゃしんを しょうかいする とき、『あお』を あらわす えいごは？",
     "choices": [
       "green",
       "blue",
