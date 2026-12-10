@@ -262,6 +262,17 @@ function scheduleSound(
       });
       [523.25,659.25,783.99,1046.5].forEach(frequency=>createTone(context,{frequency,start:.42,duration:.55,gain:.023,attack:.025}));
       break;
+    case 'faceCorrect':
+      // Short original bright bell flourish, leaving room for rapid simultaneous answers.
+      [659.25,783.99,1046.5,1318.51].forEach((frequency,i)=>{createTone(context,{frequency,start:i*.058,duration:.29,gain:.038,attack:.008,type:'triangle'});createTone(context,{frequency:frequency*2,start:i*.058,duration:.12,gain:.007,attack:.006});});
+      [523.25,659.25,783.99].forEach(frequency=>createTone(context,{frequency,start:.22,duration:.37,gain:.014,attack:.025}));
+      break;
+    case 'faceVictory':
+      // Original arcade victory fanfare; once per match, respects the global sound preference.
+      [392,523.25,659.25,783.99,1046.5,1318.51].forEach((frequency,i)=>{createTone(context,{frequency,start:i*.12,duration:.43,gain:.044,attack:.012,type:'triangle'});createTone(context,{frequency:frequency*2,start:i*.12,duration:.23,gain:.009,attack:.008});});
+      [261.63,523.25,659.25,783.99,1046.5].forEach(frequency=>createTone(context,{frequency,start:.83,duration:1.02,gain:.023,attack:.035,type:'triangle'}));
+      [1568,2093,1568,2093].forEach((frequency,i)=>createTone(context,{frequency,start:.94+i*.11,duration:.22,gain:.018,attack:.008}));
+      break;
     case 'shuffleCorrect':
       // Original, gentle major-add9 bell flourish with a warm resolution.
       [523.25,659.25,783.99,1046.5].forEach((frequency,i)=>{createTone(context,{frequency,start:i*.085,duration:.5,gain:.027,attack:.016});createTone(context,{frequency:frequency*2,start:i*.085,duration:.21,gain:.006,attack:.01});});
