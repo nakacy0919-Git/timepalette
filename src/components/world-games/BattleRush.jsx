@@ -11,6 +11,8 @@ import './battleRush.css';
 import './battlePremium.css';
 import './battleRoleDashboard.css';
 import './battleGuidedSetup.css';
+import {useSetupViewportFit} from './useWorldViewportFit.js';
+import './worldViewportFit.css';
 import {isQualityPhotoQuestion} from '../../utils/worldGamePhotoQuality.js';
 import {setupCanAdvance,selectBattleRegion} from '../../utils/battleSetup.js';
 const clock=()=>Date.now();
@@ -150,6 +152,7 @@ export default function BattleRush({pool,bankLoading,grade,setGrade,language,set
  useEffect(()=>{alive.current=true;return()=>{alive.current=false;controller.current?.abort();};},[]);
  useEffect(()=>{const t=setInterval(()=>setNow(clock()),250);return()=>clearInterval(t);},[]);
  const view=local?battleView(local,'local-host',now):remote;
+ const setupFitRef=useSetupViewportFit('battle',screen+'-'+setupStep+'-'+String(!!view));
  const accept=v=>{if(!v)return;setRemote(old=>!old||v.revision>=old.revision?v:old);setOffset(v.serverTime-clock());setNetwork(true);};
  useEffect(()=>{
   if(!session)return;let stopped=false,timer,abort,socket,reconnect,connected=false,polling=false,queued=false,lastPoll=0;
@@ -220,7 +223,7 @@ export default function BattleRush({pool,bankLoading,grade,setGrade,language,set
  return <main className={'br-arena'+(view?.phase==='playing'?' br-in-play':'')+(view?.phase==='playing'&&!isRemoteHost?' br-player-arena':'')+(!view||view.phase==='lobby'?' br-guided-arena':'')}><div className="br-bg" aria-hidden="true"/><div className="br-sparks" aria-hidden="true">{Array.from({length:12},(_,i)=><i key={i} style={{'--i':i}}/>)}</div><div className="br-wrap">
   <header className="br-top"><button onClick={back}>← ホーム</button><b>🏆 WORLD QUIZ BATTLE</b><button onClick={()=>document.fullscreenElement?document.exitFullscreen?.():document.documentElement.requestFullscreen?.()}>⛶</button></header>
   {error&&<div className="br-error" role="alert">{error}</div>}{session&&!network&&<div className="br-error" role="status">接続が不安定です。再接続中…</div>}
-  {!view&&<section className={'br-panel br-setup br-setup-'+screen+' br-guided-setup'}>
+  {!view&&<section ref={setupFitRef} className={'br-panel br-setup br-setup-'+screen+' br-guided-setup'}>
    <div className="br-setup-brand"><div className="br-gold-trophy" aria-hidden="true">❦ 🏆 ❦</div><div className="br-brand-title">WORLD QUIZ BATTLE</div><small>GLOBAL QUIZ TOURNAMENT</small></div>
    {screen==='settings'?<nav className="br-stepper" aria-label="設定の進行状況">{headings.map((label,i)=><button key={label} type="button" disabled={i>setupStep||busy} aria-current={i===setupStep?'step':undefined} onClick={()=>goSetup(i)}><i>{i<setupStep?'✓':i+1}</i>{label}</button>)}</nav>:showRules}
    <div className="br-guided-heading"><h1>{screen==='mode'?'どんな遊び方にする？':screen==='roles'?'役割を選ぼう':screen==='join'?'ルームに参加':'プレイ設定 '+(setupStep+1)+' / 3'}</h1><p>{screen==='mode'?'端末に合わせて、世界クイズ大会に挑戦！':screen==='roles'?'先生と参加チーム、それぞれの役割を選択':screen==='join'?'ホストから共有された6桁のコードを入力してください':['まずは基本設定を選びましょう','地域やカテゴリーを絞り込みましょう','大会の設定を確認して、対戦を始めましょう'][setupStep]}</p></div>

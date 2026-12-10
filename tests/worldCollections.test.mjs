@@ -32,3 +32,12 @@ test('voice and filters remain outside the independently scrollable flag cards',
  assert.match(style,/\.wc-gallery\{display:flex;flex-direction:column;overflow:hidden/);
  assert.match(style,/\.wc-gallery-scroll\{[^}]*overflow-y:auto/);
 });
+
+test('setup pages use intrinsic fitting and Journey measures the prompt separately',()=>{
+ const dir=new URL('../src/components/world-games/',import.meta.url);
+ const read=name=>readFileSync(new URL(name,dir),'utf8');
+ const hub=read('WorldGameHub.jsx'),battle=read('BattleRush.jsx'),hook=read('useWorldViewportFit.js'),css=read('worldViewportFit.css');
+ assert.match(hub,/ref=\{setupFitRef\}/);assert.match(battle,/ref=\{setupFitRef\}/);assert.match(hub,/ref=\{promptRef\}/);
+ assert.match(hook,/heading\.scrollHeight<=available/);assert.match(hook,/img\.naturalWidth\/img\.naturalHeight/);
+ assert.match(css,/\.wg-guided-body\{flex:none!important;height:auto!important;max-height:none!important;overflow:visible!important/);
+});

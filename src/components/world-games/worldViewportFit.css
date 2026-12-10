@@ -1,0 +1,75 @@
+/* Final viewport sizing for all three classroom setup flows. */
+.wg-arcade .wg-setup-overlay{height:100dvh;max-height:100dvh;box-sizing:border-box;overflow:hidden!important;padding:clamp(44px,7dvh,58px) 9px 10px!important;align-items:center!important}
+.wg-arcade .wg-setup-overlay .wg-settings.wg-quick-wizard{width:min(98vw,1600px);max-width:none!important;height:auto!important;max-height:none!important;min-height:0;box-sizing:border-box;flex:none;overflow:visible!important;padding:clamp(9px,1.3dvh,15px)!important;gap:6px!important;animation:none}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-wizard-head{padding:7px 14px!important;min-height:0!important;gap:8px;flex:none}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-wizard-head h2{font-size:clamp(23px,3.6dvh,37px)!important;line-height:1.12;margin:2px 0}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-wizard-head small{font-size:clamp(10px,1.65dvh,15px);line-height:1.2}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .ws-step-description{font-size:clamp(11px,1.8dvh,16px);margin:2px 0 0;line-height:1.2}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-guided-body{flex:none!important;height:auto!important;max-height:none!important;overflow:visible!important;min-height:0;gap:6px!important;padding:3px 2px 5px!important;animation:none}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-wizard-footer{padding-top:6px;gap:6px}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-wizard-footer .wg-primary{min-height:43px;padding:8px 18px}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-wizard-footer b{font-size:clamp(24px,4dvh,38px)}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-guided-choices>button{height:auto!important;min-height:48px!important;box-sizing:border-box;padding:6px 22px 6px 8px!important;gap:3px!important;overflow:visible;white-space:normal;line-height:1.2;display:flex;flex-direction:row;flex-wrap:wrap;justify-content:center;align-content:center;align-items:center}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-guided-choices>button>span{font-size:clamp(15px,2.7dvh,23px)!important;line-height:1.05;flex:none}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-guided-choices>button strong{font-size:clamp(13px,2.45dvh,22px)!important;line-height:1.18;white-space:normal;overflow-wrap:anywhere;min-width:0}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-guided-choices>button small{font-size:10px!important;line-height:1.2;white-space:normal;overflow-wrap:anywhere;max-width:100%;flex:0 0 100%}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-guided-numbers>button small{flex:0 0 auto}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-quick-rule{padding:7px!important;gap:4px}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-quick-rule h3{font-size:clamp(13px,2.1dvh,19px);line-height:1.15;margin:0}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-note{font-size:11px;line-height:1.25;margin:2px 0}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wj-route-card{min-height:70px;padding-top:5px;padding-bottom:5px}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wj-route-title{font-size:18px;line-height:1.2}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wj-route-card select{min-height:34px;padding-top:4px;padding-bottom:4px}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wj-flight-art{max-height:72px}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-domain-cards button{min-height:65px!important;height:auto!important;padding:5px;white-space:normal}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-domain-cards button strong{white-space:normal;overflow-wrap:anywhere}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wj-mascot-options button{min-height:36px;padding:2px!important}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wj-mascot-options .wj-mascot-art{max-height:clamp(28px,6dvh,60px)}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wj-mascot-hero .wj-mascot-art{max-height:clamp(60px,13dvh,145px)}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wj-mascot-team{padding:6px}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wj-mascot-teams:has(> :nth-child(5)){grid-template-columns:repeat(4,minmax(0,1fr))}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wc-launch{margin:4px 0}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wc-launch-button{padding:7px 12px}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-guided-regions button{min-height:48px}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wg-country-grid button{min-height:39px!important}
+.br-guided-arena:has(.br-guided-setup){height:100dvh;min-height:0;overflow:hidden}
+.br-guided-arena:has(.br-guided-setup) .br-wrap{box-sizing:border-box;max-width:1700px;padding:7px 12px 8px}
+.br-guided-arena .br-guided-setup{max-width:none!important;box-sizing:border-box;padding:0 6px 5px!important;overflow:visible;margin:0 auto}
+.br-guided-arena .br-guided-setup .br-setup-brand{display:flex;align-items:center;justify-content:center;gap:10px;margin:2px 0 5px}
+.br-guided-arena .br-guided-setup .br-gold-trophy{font-size:clamp(25px,4dvh,46px);margin:0}
+.br-guided-arena .br-guided-setup .br-brand-title{font-size:clamp(25px,4.5dvh,48px)}
+.br-guided-arena .br-guided-setup .br-setup-brand>small{margin:0;font-size:10px}
+.br-guided-arena .br-guided-setup .br-guided-heading{margin:4px 0 7px}
+.br-guided-arena .br-guided-setup .br-guided-heading h1{font-size:clamp(22px,3.8dvh,39px);line-height:1.15}
+.br-guided-arena .br-guided-setup .br-guided-heading p{font-size:clamp(12px,1.9dvh,16px);margin:3px 0}
+.br-guided-arena .br-guided-setup .br-stepper{margin:5px 0 8px;gap:7px}
+.br-guided-arena .br-guided-setup .br-stepper button{min-height:33px;padding:4px 10px}
+.br-guided-arena .br-guided-setup .br-wizard-panel{padding:10px;gap:8px;overflow:visible}
+.br-guided-arena .br-guided-setup .br-wizard-group{padding:8px;gap:6px}
+.br-guided-arena .br-guided-setup .br-wizard-choices button{height:auto;min-height:38px;padding:6px;line-height:1.2;white-space:normal;overflow-wrap:anywhere}
+.br-guided-arena .br-guided-setup .br-wizard-footer{margin-top:8px;gap:8px}
+.br-guided-arena .br-guided-setup .br-wizard-footer button.br-primary{min-height:44px;padding:7px 14px;font-size:clamp(18px,3dvh,28px)}
+.br-guided-arena .br-guided-setup .br-summary-panel{padding:8px}
+.br-guided-arena .br-guided-setup .br-summary-panel dl>div{padding:4px 2px}
+.br-guided-arena .br-guided-setup .br-rule-strip{margin:5px 0 8px;gap:5px}
+.br-guided-arena .br-guided-setup .br-rule-strip span{padding:4px 9px;font-size:12px}
+.br-guided-arena .br-guided-setup .wc-launch{margin:4px 0}
+.br-guided-arena .br-guided-setup .wc-launch-button{padding:7px 10px}
+@media(min-width:721px){
+ .br-guided-arena .br-guided-setup .br-content-settings{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+ .br-guided-arena .br-guided-setup .br-content-settings>.br-wizard-warning{grid-column:1/-1}
+ .br-guided-arena .br-guided-setup .br-confirm-settings{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+}
+@media(max-width:720px){
+ .br-guided-arena .br-guided-setup .br-setup-brand>small{display:none}
+ .wg-arcade .wg-setup-overlay .wg-quick-wizard .wj-mascot-teams:has(> :nth-child(5)){grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+/* Question and answers get independent tracks. Use the actual photo ratio
+   and measured row height to reclaim the blank space beside a contained photo. */
+@media(min-width:721px) and (min-height:520px){
+ .wg-arcade.wg-theme-journey .wj-showcase-question .wj-question-media-row:not(.wj-no-media){grid-template-columns:minmax(0,1fr) minmax(0,var(--wj-media-width,45%));gap:10px}
+ .wg-arcade.wg-theme-journey .wj-showcase-question .wj-question-prompt{min-height:0;min-width:0;justify-content:flex-start;gap:6px;padding:clamp(8px,1.25vw,16px);overflow:auto;box-sizing:border-box}
+ .wg-arcade.wg-theme-journey .wj-showcase-question .wj-question-prompt h2{width:100%;min-width:0;flex:none;line-height:1.32;margin:0;overflow-wrap:anywhere}
+ .wg-arcade.wg-theme-journey .wj-showcase-question .wj-question-prompt>small,.wj-prompt-label{flex:none}
+ .wg-arcade.wg-theme-journey .wj-showcase-question>.wg-options{position:relative;z-index:1;margin:0;flex:none;padding-bottom:4px}
+}
