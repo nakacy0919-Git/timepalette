@@ -226,7 +226,7 @@ export default function WorldGameHub({onBackHome,initialMode}){
  const [practiceRetry,setPracticeRetry]=useState(0);
  useEffect(()=>{if(strictPhoto)return;let active=true;setPracticeStatus('loading');loadAiaPracticeBank().then(items=>{if(active){setPractice(items);setPracticeStatus('ready');}}).catch(()=>{if(active)setPracticeStatus('error');});return()=>{active=false;};},[practiceRetry,strictPhoto]);
  const allBank=useMemo(()=>uniqueQuestions(strictPhoto?originalImageBank.filter(isQualityPhotoQuestion):photoOnly?originalImageBank:[...baseBank,...school.questions,...practice,...originalImageBank]).map(q=>provisionalGrade(q,school.index)).filter(isWorldGameQuestion),[practice,school,photoOnly,strictPhoto]);
- const bank=useMemo(()=>allBank.filter(q=>q.gradeBand===grade),[allBank,grade]);
+ const bank=useMemo(()=>allBank.filter(q=>mode==='battle'?['elementary','middle','high'].indexOf(q.gradeBand)>=0&&['elementary','middle','high'].indexOf(q.gradeBand)<=['elementary','middle','high'].indexOf(grade):q.gradeBand===grade),[allBank,grade,mode]);
  const [online,setOnline]=useState(false);
  const [step,setStep]=useState(0),[countryPage,setCountryPage]=useState(0);
  const [search,setSearch]=useState(''),[limit,setLimit]=useState([5,8,10,12,20,30,50].includes(preset.limit)?preset.limit:10),[teams,setTeams]=useState(Number.isInteger(preset.teams)&&preset.teams>=2&&preset.teams<=8?preset.teams:2),[teacher,setTeacher]=useState(preset.teacher===true),[game,setGame]=useState(null);
