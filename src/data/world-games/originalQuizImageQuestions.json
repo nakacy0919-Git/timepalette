@@ -34520,5 +34520,797 @@
       "reviewDate": "2026-12-10"
     },
     "editorialNote": "Country context photo, not the project or event site; fact supported by separate institutional source."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-sy-c1",
+    "country": "sy",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Damascus,_Syria,_Street_in_the_Old_City_of_Damascus.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sy-1.jpg",
+      "sha256": "47f6919c229996372f7ca556d79203aea4d6b67ef3c38d234d1f2585203ae7da"
+    },
+    "prompt": "ダマスカス旧市街にあるウマイヤ・モスクは、主にどの宗教の礼拝施設か？",
+    "choices": [
+      "イスラム教",
+      "キリスト教",
+      "仏教",
+      "ヒンドゥー教"
+    ],
+    "correctIndex": 0,
+    "explanation": "ウマイヤ・モスクはイスラム教の礼拝施設で、旧市街の重要な文化遺産である。",
+    "translations": {
+      "en": {
+        "prompt": "The Umayyad Mosque in Damascus's old city is a place of worship for which religion?",
+        "choices": [
+          "Islam",
+          "Christianity",
+          "Buddhism",
+          "Hinduism"
+        ],
+        "explanation": "The Umayyad Mosque is an Islamic place of worship and an important heritage site."
+      }
+    },
+    "observationJa": "シリアの景観（Damascus, Syria, Street in the Old City of Damascus）",
+    "observationEn": "Damascus, Syria, Street in the Old City of Damascus",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/20/",
+    "photoReview": {
+      "location": "Damascus, Syria, Street in the Old City of Damascus",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ps-c2",
+    "country": "ps",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity,_Bethlehem,_Palestine.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ps-1.jpg",
+      "sha256": "46a0a4a1cbd06d44a8f7818af1c2f610e983e1dd2edc249cead9d789affd8c73"
+    },
+    "prompt": "ベツレヘムの降誕教会の保存事業で修復対象になったモザイクとは、どのような装飾技法か？",
+    "choices": [
+      "金属板をたたいて浮き彫りを作る",
+      "小さな石やガラス片を組み合わせて模様を作る",
+      "木材を削って立体的な像を作る",
+      "糸を織り合わせて布に模様を作る"
+    ],
+    "correctIndex": 1,
+    "explanation": "モザイクは小片を組み合わせる装飾技法で、降誕教会では床などのモザイクが保存対象になっている。",
+    "translations": {
+      "en": {
+        "prompt": "What technique is used to make mosaics, which have been restored at the Church of the Nativity in Bethlehem?",
+        "choices": [
+          "Hammer metal sheets into reliefs",
+          "Arrange small pieces of stone or glass into patterns",
+          "Carve wood into three-dimensional figures",
+          "Weave threads into patterned cloth"
+        ],
+        "explanation": "Mosaics form designs from small pieces; the church's mosaics are part of its conservation work."
+      }
+    },
+    "observationJa": "ベツレヘムの降誕教会",
+    "observationEn": "Church of the Nativity, Bethlehem",
+    "contentSourceUrl": "https://whc.unesco.org/en/decisions/7200/",
+    "photoReview": {
+      "location": "Church of the Nativity, Bethlehem",
+      "author": "Lewis Larsson, American Colony",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-sm-c3",
+    "country": "sm",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passo_delle_Streghe_-_Monte_Titano_-_San_Marino_-_GT_05_-_2024_04_30.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sm-1.jpg",
+      "sha256": "29d5764c79b69d0d24ab433c61288e591bb9d929e5c415f9694077c9860ffc66"
+    },
+    "prompt": "サンマリノの歴史地区は13世紀の都市国家の成立にさかのぼる。13世紀に含まれる年は？",
+    "choices": [
+      "1350年",
+      "1450年",
+      "1250年",
+      "1150年"
+    ],
+    "correctIndex": 2,
+    "explanation": "13世紀は1201年から1300年までで、1250年が含まれる。",
+    "translations": {
+      "en": {
+        "prompt": "San Marino's historic center dates back to the founding of the city-state in the 13th century. Which year falls within that century?",
+        "choices": [
+          "1350",
+          "1450",
+          "1250",
+          "1150"
+        ],
+        "explanation": "The 13th century spans 1201–1300."
+      }
+    },
+    "observationJa": "サンマリノの景観（Passo delle Streghe - Monte Titano - San Marino - GT 05 - 2024 04 30）",
+    "observationEn": "Passo delle Streghe - Monte Titano - San Marino - GT 05 - 2024 04 30",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1245",
+    "photoReview": {
+      "location": "Passo delle Streghe - Monte Titano - San Marino - GT 05 - 2024 04 30",
+      "author": "Terragio67",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-tm-c4",
+    "country": "tm",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KonyeUrgenchMausoleum.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tm-2.jpg",
+      "sha256": "3c7562b4ab226f7f2ecc4c62c40dc39ccee9f24c3155eb840182dd05e74f832b"
+    },
+    "prompt": "クニャ・ウルゲンチには歴史的な霊廟が残る。英語の mausoleum は何を意味する？",
+    "choices": [
+      "交易商の宿泊所",
+      "宗教学校の教室",
+      "城壁の見張り塔",
+      "記念的な墓の建物"
+    ],
+    "correctIndex": 3,
+    "explanation": "mausoleum は記念的な墓の建造物を指す。クニャ・ウルゲンチには複数の霊廟が残る。",
+    "translations": {
+      "en": {
+        "prompt": "Kunya-Urgench contains historic mausoleums. What does the word mausoleum mean?",
+        "choices": [
+          "A lodging house for merchants",
+          "A classroom in a religious school",
+          "A watchtower on a city wall",
+          "A monumental tomb building"
+        ],
+        "explanation": "A mausoleum is a monumental tomb; several survive at Kunya-Urgench."
+      }
+    },
+    "observationJa": "クニャ・ウルゲンチ",
+    "observationEn": "Kunya-Urgench",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1199",
+    "photoReview": {
+      "location": "Kunya-Urgench",
+      "author": "Doron",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-va-c6",
+    "country": "va",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Peter%27s_Basilica_in_Vatican_City.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/va-1.jpg",
+      "sha256": "570f601404fc28acaef8b573ec0119f5cef4c1120168d7e35e3a8fb9e154a6c4"
+    },
+    "prompt": "バチカン市国の独立国家としての地位を定めたラテラノ条約が結ばれた1929年は、どの歴史的時期に当たる？",
+    "choices": [
+      "冷戦終結後",
+      "第一次世界大戦と第二次世界大戦の間",
+      "第一次世界大戦の最中",
+      "第二次世界大戦の最中"
+    ],
+    "correctIndex": 1,
+    "explanation": "1929年は第一次世界大戦終結の1918年から第二次世界大戦勃発の1939年までの戦間期である。",
+    "translations": {
+      "en": {
+        "prompt": "The Lateran Treaty defining Vatican City's status as an independent state was signed in 1929. Which historical period was this?",
+        "choices": [
+          "After the Cold War",
+          "Between the First and Second World Wars",
+          "During the First World War",
+          "During the Second World War"
+        ],
+        "explanation": "1929 falls in the interwar period between 1918 and 1939."
+      }
+    },
+    "observationJa": "サン・ピエトロ大聖堂",
+    "observationEn": "St. Peter's Basilica",
+    "contentSourceUrl": "https://whc.unesco.org/pg.cfm?cid=31&id_site=286",
+    "photoReview": {
+      "location": "St. Peter's Basilica",
+      "author": "Didier Moïse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ss-c7",
+    "country": "ss",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fishing_in_Sudd_wetland_-_by_CPWF_Basin_Focal_Project.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ss-1.jpg",
+      "sha256": "fce96a908239f94725786c216c0d4364dad5ee5ce13c35c295f963787c549ef5"
+    },
+    "prompt": "南スーダンのスッド湿地を紹介する写真である。日本が2012〜2017年に派遣した自衛隊施設部隊が参加した国連活動は？",
+    "choices": [
+      "UNFICYP（国連キプロス平和維持軍）",
+      "UNDOF（国連兵力引き離し監視軍）",
+      "UNMISS（南スーダン国連ミッション）",
+      "UNIFIL（国連レバノン暫定軍）"
+    ],
+    "correctIndex": 2,
+    "explanation": "日本は2012年から2017年までUNMISSに施設部隊を派遣した。写真は活動現場ではなく南スーダンの景観である。",
+    "translations": {
+      "en": {
+        "prompt": "This photo introduces South Sudan's Sudd wetland. Which UN mission received Japanese Self-Defense Force engineering units from 2012 to 2017?",
+        "choices": [
+          "UNFICYP in Cyprus",
+          "UNDOF in the Golan Heights",
+          "UNMISS in South Sudan",
+          "UNIFIL in Lebanon"
+        ],
+        "explanation": "Japan sent engineering units to UNMISS from 2012 to 2017. The photo shows South Sudan, not the deployment site."
+      }
+    },
+    "observationJa": "南スーダンの景観（Fishing in Sudd wetland - by CPWF Basin Focal Project）",
+    "observationEn": "Fishing in Sudd wetland - by CPWF Basin Focal Project",
+    "contentSourceUrl": "https://www.mofa.go.jp/press/release/pressite_000001_02269.html",
+    "photoReview": {
+      "location": "Fishing in Sudd wetland - by CPWF Basin Focal Project",
+      "author": "Water, food and livelihoods in River Basins, Photographer: Karen Conniff",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-zw-c8",
+    "country": "zw",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Zimbabwe_8.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zw-1.jpg",
+      "sha256": "71115a473aedcc9ce0f693b6e0a5204e2c6ffc500a3938f32c549451bc49e7cf"
+    },
+    "prompt": "グレート・ジンバブエの遺跡から見つかった石製の鳥の像は、現代のジンバブエでどのような意味を持つ？",
+    "choices": [
+      "国の通貨単位の名称となっている",
+      "国の公用語の名称となっている",
+      "首都の正式名称となっている",
+      "国を象徴する意匠となっている"
+    ],
+    "correctIndex": 3,
+    "explanation": "石製のジンバブエ・バードは国の象徴となっている。",
+    "translations": {
+      "en": {
+        "prompt": "What significance do the stone bird figures found at Great Zimbabwe have in modern Zimbabwe?",
+        "choices": [
+          "They name the national currency unit",
+          "They name an official language",
+          "They name the capital city",
+          "They are a national emblem"
+        ],
+        "explanation": "The Zimbabwe Bird is a national emblem."
+      }
+    },
+    "observationJa": "大ジンバブエ遺跡",
+    "observationEn": "Great Zimbabwe National Monument",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/364/",
+    "photoReview": {
+      "location": "Great Zimbabwe National Monument",
+      "author": "Mike from Vancouver, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ec-c9",
+    "country": "ec",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gal%C3%A1pagos_Islands_(Ecuador).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ec-1.jpg",
+      "sha256": "935e6ddfd3d63c49eea97c24151a4066c785d2c4231e0909c35368803535984c"
+    },
+    "prompt": "ガラパゴスしょとうには、うみに もぐって えさを とる イグアナが います。その なまえは？",
+    "choices": [
+      "ウミイグアナ",
+      "グリーンイグアナ",
+      "サイイグアナ",
+      "サバクイグアナ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ウミイグアナは うみで えさを とる、ガラパゴスの とくべつな イグアナです。",
+    "translations": {
+      "en": {
+        "prompt": "Which iguana in the Galápagos dives into the sea to feed?",
+        "choices": [
+          "Marine iguana",
+          "Green iguana",
+          "Rhinoceros iguana",
+          "Desert iguana"
+        ],
+        "explanation": "The marine iguana is adapted to feeding in the sea."
+      }
+    },
+    "observationJa": "ガラパゴス諸島",
+    "observationEn": "Galápagos Islands",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1/",
+    "photoReview": {
+      "location": "Galápagos Islands",
+      "author": "Francesco Bandarin",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ec-c10",
+    "country": "ec",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Center_of_Quito,_Calle_Gal%C3%A1pagos,_Quito,_Ecuador.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ec-2.jpg",
+      "sha256": "d4792f47886091544fb3146b319965cdde46d8947fe25292ec8738fcde34b3a3"
+    },
+    "prompt": "キト旧市街では地震を経験しながら歴史的建物が保存されてきた。修復時に伝統技法を残す意義として最も適切なのは？",
+    "choices": [
+      "建築年代を記録する必要がなくなる",
+      "地域固有の材料・技能が伝える文化的価値を維持できる",
+      "すべての建物の耐震性能が自動的に同じになる",
+      "現代の安全基準を検討する必要がなくなる"
+    ],
+    "correctIndex": 1,
+    "explanation": "伝統材料と職人の技能は文化遺産の価値を支える。安全性は別途検討する必要がある。",
+    "translations": {
+      "en": {
+        "prompt": "Why preserve traditional building techniques when restoring Quito's historic buildings after earthquakes?",
+        "choices": [
+          "To eliminate the need to document construction dates",
+          "To retain cultural value expressed through local materials and skills",
+          "To automatically give every building identical earthquake resistance",
+          "To eliminate the need to consider modern safety standards"
+        ],
+        "explanation": "Traditional materials and skills sustain cultural heritage value; safety must be assessed separately."
+      }
+    },
+    "observationJa": "キト歴史地区",
+    "observationEn": "Historic Centre of Quito",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/2/",
+    "photoReview": {
+      "location": "Historic Centre of Quito",
+      "author": "David Adam Kess",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ke-c11",
+    "country": "ke",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ke-2.jpg",
+      "sha256": "78409ac8264a4087a362bc9f6ace480b1c69558db38b87446575689863b527e6"
+    },
+    "prompt": "ケニアのラム旧市街の伝統的な住宅に使われてきた、沿岸地域の材料の組合せは？",
+    "choices": [
+      "玄武岩とカエデ材",
+      "砂岩とトウヒ材",
+      "サンゴ石とマングローブ材",
+      "大理石とコルク材"
+    ],
+    "correctIndex": 2,
+    "explanation": "ラムの伝統建築ではサンゴ石とマングローブ材が使われ、地域の沿岸環境と暮らしの関係を示す。",
+    "translations": {
+      "en": {
+        "prompt": "Which pair of local coastal materials was traditionally used to build homes in Lamu Old Town?",
+        "choices": [
+          "Basalt and maple",
+          "Sandstone and spruce",
+          "Coral stone and mangrove timber",
+          "Marble and cork"
+        ],
+        "explanation": "Traditional Lamu architecture uses coral stone and mangrove timber."
+      }
+    },
+    "observationJa": "ラム旧市街",
+    "observationEn": "Lamu Old Town",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1055",
+    "photoReview": {
+      "location": "Lamu Old Town",
+      "author": "Almaddy2022",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-cu-c12",
+    "country": "cu",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Havana_Cuba.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cu-1.jpg",
+      "sha256": "61332628c5ad8583481fc0ef19ecc019bacaba0ce7f8afbb094a4f5a59fbcf58"
+    },
+    "prompt": "ハバナ旧市街には歴史的な広場が複数ある。スペイン語の plaza はこの文脈では何を意味する？",
+    "choices": [
+      "橋",
+      "城壁",
+      "港",
+      "広場"
+    ],
+    "correctIndex": 3,
+    "explanation": "plaza は都市の広場を指す。ハバナ旧市街には五つの主要な広場が残る。",
+    "translations": {
+      "en": {
+        "prompt": "Old Havana contains several historic plazas. What does plaza mean in this context?",
+        "choices": [
+          "Bridge",
+          "City wall",
+          "Harbor",
+          "Public square"
+        ],
+        "explanation": "A plaza is a public square; Old Havana retains five major squares."
+      }
+    },
+    "observationJa": "オールド・ハバナと要塞群",
+    "observationEn": "Old Havana and Its Fortification System",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/204/",
+    "photoReview": {
+      "location": "Old Havana and Its Fortification System",
+      "author": "Jialiang Gao www.peace-on-earth.org",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-in-c13",
+    "country": "in",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Lotus_Mahal.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/in-2.jpg",
+      "sha256": "38dbfa8bd96a0652a3b0ce78c5fabd8759b862c8183aa0a1bd8282dd31b94f70"
+    },
+    "prompt": "ハンピの寺院群周辺には、バザールや住宅とともに貯水施設も整備された。貯水施設が都市生活に果たした役割は？",
+    "choices": [
+      "水を蓄えて利用可能な時期を広げる",
+      "穀物を乾燥させて保存する",
+      "金属を溶かして加工する",
+      "商品を計量して課税する"
+    ],
+    "correctIndex": 0,
+    "explanation": "貯水施設は水を確保するための技術であり、ハンピでは都市計画の一部として発達した。",
+    "translations": {
+      "en": {
+        "prompt": "Hampi's temple complexes were associated with markets, residential areas and water tanks. What was a function of the tanks?",
+        "choices": [
+          "Store water and make it available over time",
+          "Dry grain for storage",
+          "Melt metal for processing",
+          "Weigh goods for taxation"
+        ],
+        "explanation": "Water storage was part of Hampi's hydraulic technology and urban planning."
+      }
+    },
+    "observationJa": "ハンピの建造物群",
+    "observationEn": "Group of Monuments at Hampi",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/241/",
+    "photoReview": {
+      "location": "Group of Monuments at Hampi",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-my-c14",
+    "country": "my",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Building_Melaka.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/my-1.jpg",
+      "sha256": "19faaf49ece7850636ef57c2bfbeb0e2e4e960b368c2bd23716463bb0845603c"
+    },
+    "prompt": "マラッカの歴史地区に見られるショップハウス（shophouse）は、どのような用途を組み合わせた建物か？",
+    "choices": [
+      "劇場と役所",
+      "商店と住居",
+      "学校と病院",
+      "倉庫と駅"
+    ],
+    "correctIndex": 1,
+    "explanation": "ショップハウスは商業と居住の機能を組み合わせた建物で、マラッカなどの歴史地区の特徴である。",
+    "translations": {
+      "en": {
+        "prompt": "What two functions does a traditional shophouse in historic Melaka combine?",
+        "choices": [
+          "Theater and government office",
+          "Shop and residence",
+          "School and hospital",
+          "Warehouse and station"
+        ],
+        "explanation": "Shophouses combine commercial and residential functions."
+      }
+    },
+    "observationJa": "マレーシアの景観（Old Building Melaka）",
+    "observationEn": "Old Building Melaka",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1223/",
+    "photoReview": {
+      "location": "Old Building Melaka",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-br-c15",
+    "country": "br",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:IG_-_Waterfall_trail_on_the_Brazilian_side_of_Iguazu_Falls,_2023.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/br.jpg",
+      "sha256": "444b4f91bf4652c3661b3f1a22c8cd429b6d32717ec2c4b5f51778c5e01666dd"
+    },
+    "prompt": "ブラジルのイグアス国立公園はアルゼンチン側の保護区と連続している。国境を越えた生態系の保全で有効な方策は？",
+    "choices": [
+      "両国の調査結果を相互に非公開にする",
+      "観光客数だけを共通の保全指標にする",
+      "両国が共通の生物調査指標を定めて情報を共有する",
+      "国境で野生動物の移動を一律に遮断する"
+    ],
+    "correctIndex": 2,
+    "explanation": "国境をまたぐ生態系では、共通の指標による監視と共同管理が有効である。",
+    "translations": {
+      "en": {
+        "prompt": "Brazil's Iguaçu National Park adjoins a protected area in Argentina. Which approach best supports cross-border ecosystem conservation?",
+        "choices": [
+          "Keep each country's survey results secret from the other",
+          "Use visitor numbers as the only shared conservation indicator",
+          "Use shared wildlife monitoring indicators and exchange data",
+          "Block all wildlife movement at the border"
+        ],
+        "explanation": "Shared monitoring and coordinated management support conservation across borders."
+      }
+    },
+    "observationJa": "ブラジル側イグアス国立公園の遊歩道",
+    "observationEn": "Viewpoint trail in Iguacu National Park, Brazil",
+    "contentSourceUrl": "https://whc.unesco.org/en/decisions/1637/",
+    "photoReview": {
+      "location": "Viewpoint trail in Iguacu National Park, Brazil",
+      "author": "Josep M. Gracia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ps-c17",
+    "country": "ps",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catholic_Grottos_under_the_Church_of_the_Nativity,_Bethlehem,_Palestine5.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ps-2.jpg",
+      "sha256": "4e207c01202cbac1664d9c062566b0928105b3aee65caf69bdef736c65906bbf"
+    },
+    "prompt": "ベツレヘムの降誕教会は pilgrimage route とともに世界遺産に登録されている。pilgrimage は何を意味する？",
+    "choices": [
+      "宗教的な目的で聖地を訪れる旅",
+      "商品を販売するための出張",
+      "競技会に参加するための遠征",
+      "自然を観察するための調査旅行"
+    ],
+    "correctIndex": 0,
+    "explanation": "pilgrimage は宗教的な意味を持つ巡礼の旅を指す。",
+    "translations": {
+      "en": {
+        "prompt": "The Church of the Nativity is a World Heritage site together with a pilgrimage route. What does pilgrimage mean?",
+        "choices": [
+          "A journey to a sacred place for religious reasons",
+          "A business trip to sell goods",
+          "A trip to compete in a sporting event",
+          "A field trip to observe nature"
+        ],
+        "explanation": "A pilgrimage is a journey undertaken for religious reasons."
+      }
+    },
+    "observationJa": "パレスチナの景観（Catholic Grottos under the Church of the Nativity, Bethlehem, Palestine5）",
+    "observationEn": "Catholic Grottos under the Church of the Nativity, Bethlehem, Palestine5",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1433/",
+    "photoReview": {
+      "location": "Catholic Grottos under the Church of the Nativity, Bethlehem, Palestine5",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-tm-c18",
+    "country": "tm",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KonyeUrgenchMausoleum.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tm-2.jpg",
+      "sha256": "3c7562b4ab226f7f2ecc4c62c40dc39ccee9f24c3155eb840182dd05e74f832b"
+    },
+    "prompt": "クニャ・ウルゲンチの主要な遺構は11〜16世紀にわたる。11世紀の建物と16世紀の建物は、年代の差が最も大きい場合におよそ何年離れる？",
+    "choices": [
+      "900年",
+      "600年",
+      "100年",
+      "300年"
+    ],
+    "correctIndex": 1,
+    "explanation": "11世紀の初めは1001年、16世紀の末は1600年。最大の差は599年で、およそ600年である。",
+    "translations": {
+      "en": {
+        "prompt": "Major monuments at Kunya-Urgench date from the 11th through 16th centuries. Roughly how far apart could their construction dates be at most?",
+        "choices": [
+          "900 years",
+          "600 years",
+          "100 years",
+          "300 years"
+        ],
+        "explanation": "The maximum span from 1001 to 1600 is 599 years, roughly 600 years."
+      }
+    },
+    "observationJa": "クニャ・ウルゲンチ",
+    "observationEn": "Kunya-Urgench",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1199",
+    "photoReview": {
+      "location": "Kunya-Urgench",
+      "author": "Doron",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-sy-c19",
+    "country": "sy",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_City_of_Damascus-107601_(retouched).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sy-2.jpg",
+      "sha256": "526c13ce3d8042547d2f7f7470b933c70b325039758eb4ea1b8d4b78ad8875b3"
+    },
+    "prompt": "ダマスカス旧市街の複数の時代の建築を比較して、異なる時代の改築を見分けるために最も直接的な資料は？",
+    "choices": [
+      "訪問者の年齢と出身地",
+      "都市の現在の人口と降水量",
+      "建築部材の年代測定と改築記録",
+      "現在の商店の売上と営業時間"
+    ],
+    "correctIndex": 2,
+    "explanation": "建築部材の年代や改築記録を照合すると、建物がどのように変化してきたかを検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence most directly helps distinguish alterations from different historical periods in Old Damascus?",
+        "choices": [
+          "Visitors' ages and origins",
+          "Current population and rainfall",
+          "Dating of building materials and renovation records",
+          "Current shop sales and opening hours"
+        ],
+        "explanation": "Dating materials and comparing historical records help reconstruct changes to buildings."
+      }
+    },
+    "observationJa": "シリアの景観（Ancient City of Damascus-107601 (retouched)）",
+    "observationEn": "Ancient City of Damascus-107601 (retouched)",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/20/",
+    "photoReview": {
+      "location": "Ancient City of Damascus-107601 (retouched)",
+      "author": "Francesco Bandarin\n\n(Minor retouching done by Robert Prazeres)",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ye-c20",
+    "country": "ye",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shibam,_Yemen_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ye-2.jpg",
+      "sha256": "fbf07daa959212a418b8a2265368855e6f80cd9aac0ff33ca911266fd8b5a7a3"
+    },
+    "prompt": "シバームの天日干しれんがを用いた高層住宅を保全するとき、豪雨後の劣化を評価するための記録として最も適切なのは？",
+    "choices": [
+      "屋根からの眺めと観光客の感想",
+      "周辺道路の名称と交通標識",
+      "建物の住民の職業と年齢だけ",
+      "壁の含水状態・ひび割れ・表面の侵食の変化"
+    ],
+    "correctIndex": 3,
+    "explanation": "土造建築では水分や侵食の影響を調べ、ひび割れなどの変化を記録することが保全に役立つ。",
+    "translations": {
+      "en": {
+        "prompt": "What records help assess rain-related deterioration in Shibam's sun-dried mud-brick tower houses?",
+        "choices": [
+          "Views from roofs and tourists' impressions",
+          "Nearby street names and traffic signs",
+          "Only the residents' ages and occupations",
+          "Changes in wall moisture, cracking and surface erosion"
+        ],
+        "explanation": "Monitoring moisture, cracking and erosion helps conserve earthen buildings."
+      }
+    },
+    "observationJa": "城壁都市シバーム",
+    "observationEn": "Old Walled City of Shibam",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/192/",
+    "photoReview": {
+      "location": "Old Walled City of Shibam",
+      "author": "Hasso Hohmann",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
   }
 ]
