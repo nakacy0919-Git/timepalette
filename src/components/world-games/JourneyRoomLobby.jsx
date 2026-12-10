@@ -16,7 +16,7 @@ export function JourneyPlayMode({stage,onSingle,onMulti,onHost,onJoin,onBack,onC
 }
 
 export default function JourneyRoomLobby({session,teamNames,onStart,onClose}){
- const [code,setCode]=useState(''),[name,setName]=useState(''),[mascot,setMascot]=useState(MASCOTS[0].id);
+ const [code,setCode]=useState(''),[mascot,setMascot]=useState(MASCOTS[0].id);
  const {room,notice,join,approve,remove}=session;
  const hostPlays=room?.hostPlays!==false,offset=hostPlays?1:0;
  const approved=room?.people.filter(p=>p.approved)||[];
@@ -35,7 +35,7 @@ export default function JourneyRoomLobby({session,teamNames,onStart,onClose}){
  </>:room&&room.status!=='error'?<>
  <div className="wj-room-code">{room.code}</div>
  <p role="status">{room.status==='connecting'?'接続中…':room.status==='waiting'?'ホストの参加許可を待っています…':room.status==='ready'?(room.people.find(p=>p.team===room.team)?.name||'チーム'+(room.team+1))+' で参加しました！ ゲーム開始までお待ちください。':'接続が停止しました'}</p>
- </>:<><p>ホストから教えてもらった6桁の番号を入力してね。</p><label className="wj-code-label">ルームコード<input className="wj-code-input" inputMode="numeric" pattern="[0-9]{6}" autoComplete="off" value={code} onChange={e=>setCode(e.target.value.replace(/[０-９]/g,c=>String(c.charCodeAt(0)-65296)).replace(/[^0-9]/g,'').slice(0,6))} placeholder="000000" maxLength={6}/></label><h3>キャラクターを選ぼう（24種類）</h3><div className="wj-mascot-options wj-join-mascots">{MASCOTS.map(m=><button type="button" key={m.id} aria-pressed={mascot===m.id} aria-label={m.label} onClick={()=>setMascot(m.id)}><JourneyMascot id={m.id}/><small>{m.label}</small></button>)}</div><label className="wj-code-label">チーム名（任意）<input className="wj-code-input" style={{fontSize:'1rem',letterSpacing:'normal'}} maxLength={24} value={name} onChange={e=>setName(e.target.value)} placeholder="名前は任意"/></label><button className="wg-primary" disabled={session.busy||code.length!==6} onClick={()=>join(code,name.trim()||MASCOTS.find(m=>m.id===mascot).label,mascot)}>🌐 接続する →</button></>}
+ </>:<><p>ホストから教えてもらった6桁の番号を入力してね。</p><label className="wj-code-label">ルームコード<input className="wj-code-input" inputMode="numeric" pattern="[0-9]{6}" autoComplete="off" value={code} onChange={e=>setCode(e.target.value.replace(/[０-９]/g,c=>String(c.charCodeAt(0)-65296)).replace(/[^0-9]/g,'').slice(0,6))} placeholder="000000" maxLength={6}/></label><h3>キャラクターを選ぼう（24種類）</h3><div className="wj-mascot-options wj-join-mascots">{MASCOTS.map(m=><button type="button" key={m.id} aria-pressed={mascot===m.id} aria-label={m.label} onClick={()=>setMascot(m.id)}><JourneyMascot id={m.id}/><small>{m.label}</small></button>)}</div><button className="wg-primary" disabled={session.busy||code.length!==6} onClick={()=>join(code,MASCOTS.find(m=>m.id===mascot).label,mascot)}>🌐 接続する →</button></>}
  {notice&&<p className="wj-room-error" role="alert">{notice}</p>}
  <small>🔒 HTTPS通信で同期します。別のWi-Fiでもインターネットに接続できれば参加できます。個人名は不要です。ホスト端末はゲーム中に画面を閉じないでください。</small>
  <button className="wj-room-back" onClick={onClose}>← 戻る</button>
