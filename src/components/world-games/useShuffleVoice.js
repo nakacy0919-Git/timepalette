@@ -2,7 +2,7 @@ import {useEffect,useRef,useState} from 'react';
 import {resolveVoiceAlternatives} from '../../utils/shuffleVoiceVotes.js';
 import {getSpeechRecognitionErrorMessage} from '../../utils/speechRecognitionDiagnostics.js';
 const empty=()=>[0,0,0,0];
-export function useShuffleVoice(enabled,language,choices,readings){
+export function useShuffleVoice(enabled,language,choices,readings,recognitionMode='auto'){
  const [counts,setCounts]=useState(empty),[listening,setListening]=useState(false),[status,setStatus]=useState(''),[transcript,setTranscript]=useState('');
  const recognition=useRef(null),wanted=useRef(false),restart=useRef(null),generation=useRef(0);
  const supported=typeof window!=='undefined'&&!!(window.SpeechRecognition||window.webkitSpeechRecognition);
@@ -18,9 +18,9 @@ export function useShuffleVoice(enabled,language,choices,readings){
    const Constructor=window.SpeechRecognition||window.webkitSpeechRecognition;
    let r;
    try{
-    r=new Constructor();recognition.current=r;r.lang=language==='en'?'en-US':'ja-JP';r.continuous=!appleMobile;r.interimResults=true;r.maxAlternatives=5;
+    r=new Constructor();recognition.current=r;r.lang=language==='en'?'en-US':'ja-JP';r.continuous=recognitionMode==='continuous'||(recognitionMode==='auto'&&!appleMobile&&!/CrOS/i.test(navigator.userAgent));r.interimResults=true;r.maxAlternatives=5;
     const seen=new Set();let received=false,interim='';
-    r.onstart=()=>{if(generation.current===id)setStatus(language==='en'?'Listening: say A, B, C, D or the full answer.':'受付中：A〜D・エー・ビー・シー・ディー、または選択肢の内容を発言');};
+    r.onstart=()=>{if(generation.current===id)setListening(true);if(generation.current===id)setStatus(language==='en'?'Listening: say A, B, C, D or the full answer.':'受付中：A〜D・エー・ビー・シー・ディー、または選択肢の内容を発言');};
     r.onaudiostart=()=>{if(generation.current===id)setStatus('マイク接続済み：A〜D または選択肢を話してください');};
     r.onspeechstart=()=>{if(generation.current===id)setStatus('声を検出しました。認識中…');};
     r.onresult=e=>{
@@ -36,7 +36,7 @@ export function useShuffleVoice(enabled,language,choices,readings){
      if(e.error==='no-speech')return;
      stop();setStatus(getSpeechRecognitionErrorMessage(e.error,r.lang)+' キーボードの音声入力も使えます。');
     };
-    r.onend=()=>{if(!wanted.current||generation.current!==id)return;if(interim)ingest(interim);emptySessions=received?0:emptySessions+1;if(emptySessions>=3){stop();setStatus('音声を取得できませんでした。マイクを再開するか、キーボードの音声入力をお試しください。');return;}restart.current=setTimeout(open,350);};
+    r.onend=()=>{if(!wanted.current||generation.current!==id)return;if(interim)ingest(interim);emptySessions=received?0:emptySessions+1;if(emptySessions>=5){stop();setStatus('音声を取得できませんでした。マイクを再開するか、キーボードの音声入力をお試しください。');return;}restart.current=setTimeout(open,350);};
     r.start();
    }catch{stop();setStatus('音声認識を開始できません。手動集計をご利用ください。');}
   };open();
