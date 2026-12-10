@@ -24,3 +24,19 @@ test('paid extra movement is included and an exhausted country never changes exa
  let g={...start(),goalIndex:2,used:pool.map(q=>q.id)};g.teams[0].money=200;
  g=rollJourney(g,1,random,'rail');assert.equal(g.teams[0].position,2);assert.equal(g.teams[0].arrivalRank,1);assert.equal(g.teams[0].money,1600);assert.equal(g.moveSteps,2);assert.equal(g.question.country,g.journeyStops[2].country);
 });
+
+test('pass rule clamps actual and animated movement to goal, including paid extra movement',()=>{
+ let g={...createGame({mode:'journey',pool,limit:12,teamCount:2,travelEconomy:true,journeyGoalRule:'pass',random}),goalIndex:3};
+ assert.equal(g.journeyGoalRule,'pass');assert.equal(restoreGame(publicGame(g)).journeyGoalRule,'pass');assert.equal(journeyAnimationSteps(g,5),3);
+ const short=rollJourney(g,2,random);assert.equal(short.teams[0].position,2);assert.equal(short.teams[0].arrivalRank,undefined);
+ const exact=rollJourney(g,3,random);assert.equal(exact.teams[0].arrivalRank,1);
+ g=rollJourney(g,5,random);assert.equal(g.teams[0].position,3);assert.equal(g.teams[0].goalOffset,0);assert.equal(g.teams[0].arrivalRank,1);assert.equal(g.teams[0].money,1500);assert.equal(g.moveSteps,3);assert.equal(g.question.country,g.journeyStops[3].country);
+ const paid={...start(),journeyGoalRule:'pass',goalIndex:1};paid.teams[0].money=200;
+ assert.equal(journeyAnimationSteps(paid,2,1),1);const p=rollJourney(paid,2,random,'rail');assert.equal(p.teams[0].position,1);assert.equal(p.teams[0].money,1600);
+});
+test('pass rule preserves wraparound goal and defaults old settings to exact',()=>{
+ const g=start();assert.equal(g.journeyGoalRule,'exact');const n=g.journeyStops.length;
+ const team={...g.teams[0],position:n-1};const wrap={...g,journeyGoalRule:'pass',goalIndex:1,teams:[team,g.teams[1]]};
+ assert.equal(journeyAnimationSteps(wrap,6),2);const next=rollJourney(wrap,6,random);assert.equal(next.teams[0].position,1);assert.equal(next.teams[0].arrivalRank,1);
+ const legacy={...g,goalIndex:1};delete legacy.journeyGoalRule;assert.equal(journeyAnimationSteps(legacy,3),3);assert.equal(rollJourney(legacy,3,random).teams[0].arrivalRank,undefined);
+});
