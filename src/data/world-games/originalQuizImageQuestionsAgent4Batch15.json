@@ -1,0 +1,1550 @@
+[
+  {
+    "id": "tp-original-image-agent4-20261211-af-241",
+    "country": "af",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monk_Caves_in_Bamiyan_Valley.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/af.jpg",
+      "sha256": "df439968336d1f82e0f1fe764de176148dc44a103235bcaebe0886cf43e90877"
+    },
+    "prompt": "バーミヤンの いわの がけを みて、がけの たかさを しらべたい。どんな ものが あると くらべやすい？",
+    "choices": [
+      "たかさが わかっている もの",
+      "しゃしんの なまえ",
+      "くにの はた",
+      "ひとびとの すきな たべもの"
+    ],
+    "correctIndex": 0,
+    "explanation": "たかさが わかる ものを ものさしの ように つかえる。",
+    "translations": {
+      "en": {
+        "prompt": "What would help estimate the height of the cliff at Bamiyan?",
+        "choices": [
+          "An object of known height",
+          "The photo's title",
+          "The national flag",
+          "People's favorite food"
+        ],
+        "explanation": "An object of known size provides a scale."
+      }
+    },
+    "observationJa": "バーミヤン渓谷の文化的景観",
+    "observationEn": "Cultural Landscape of the Bamiyan Valley",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Monk_Caves_in_Bamiyan_Valley.jpg",
+    "photoReview": {
+      "location": "Cultural Landscape of the Bamiyan Valley",
+      "author": "Tracy Hunter from Kabul, Afghanistan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-bd-242",
+    "country": "bd",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SUNDARBAN.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bd.jpg",
+      "sha256": "132164a5638fbf357def1566a95f91f203f1cd3461e5d222c599a1aef4b41e11"
+    },
+    "prompt": "シュンドルボンのような潮の影響を受ける森林で、海水が陸地に入り込む範囲を地図に表すには？",
+    "choices": [
+      "樹木の名前を一覧にする",
+      "満潮時と干潮時の水際を同じ地図に記録する",
+      "一年間の平均気温だけを記録する",
+      "森林の面積だけを調べる"
+    ],
+    "correctIndex": 1,
+    "explanation": "潮位が異なるときの水際を比較すると、海水が届く範囲を調べられる。",
+    "translations": {
+      "en": {
+        "prompt": "How could you map the area reached by tidal water in a forest like the Sundarbans?",
+        "choices": [
+          "List tree names",
+          "Map the water edges at high and low tide",
+          "Record only annual average temperature",
+          "Measure only forest area"
+        ],
+        "explanation": "Comparing water edges at different tides shows the tidal reach."
+      }
+    },
+    "observationJa": "シュンドルボン",
+    "observationEn": "The Sundarbans",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:SUNDARBAN.jpg",
+    "photoReview": {
+      "location": "The Sundarbans",
+      "author": "Shahid BDWiki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-td-243",
+    "country": "td",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:S46-84-051_-_STS-046_-_Ennedi_Plateau,_Chad-Sudan_Border,_Africa_-_DPLA_-_a597da0ede3522f40d8d97f275c9fc90.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/td-2.jpg",
+      "sha256": "e869648147b9eab76210036259453a92887881cb0d5a7950ce62ea6a351394ef"
+    },
+    "prompt": "エネディ高地の衛星写真から谷の起伏を調べる際、影の長さだけで標高差を求めるために追加で必要な条件は？",
+    "choices": [
+      "画像の保存形式だけ",
+      "周辺都市の人口",
+      "太陽の高度と画像の縮尺",
+      "衛星の名前と国旗"
+    ],
+    "correctIndex": 2,
+    "explanation": "影の長さと太陽高度の関係を利用できるが、画像の縮尺や地形の条件も必要になる。",
+    "translations": {
+      "en": {
+        "prompt": "What additional information is needed to estimate relief from shadow lengths in this satellite image of Ennedi?",
+        "choices": [
+          "Only the file format",
+          "Nearby city population",
+          "Sun elevation and image scale",
+          "Satellite name and national flag"
+        ],
+        "explanation": "Shadow geometry depends on illumination angle and scale."
+      }
+    },
+    "observationJa": "チャド・エネディ高地の衛星写真",
+    "observationEn": "Ennedi Chad landscape",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:S46-84-051_-_STS-046_-_Ennedi_Plateau,_Chad-Sudan_Border,_Africa_-_DPLA_-_a597da0ede3522f40d8d97f275c9fc90.jpg",
+    "photoReview": {
+      "location": "Ennedi Chad landscape",
+      "author": "National Aeronautics and Space Administration. Lyndon B. Johnson Space Center. 2/17/1973",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-ec-244",
+    "country": "ec",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Center_of_Quito,_Calle_Gal%C3%A1pagos,_Quito,_Ecuador.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ec-2.jpg",
+      "sha256": "d4792f47886091544fb3146b319965cdde46d8947fe25292ec8738fcde34b3a3"
+    },
+    "prompt": "キトの まちなみの しゃしんを みて、たてものが どこに ならんでいるか しらべよう。なにに そって ならんでいる？",
+    "choices": [
+      "うみの なか",
+      "そらの くも",
+      "ひこうきの なか",
+      "みち"
+    ],
+    "correctIndex": 3,
+    "explanation": "みちに そって たてものが ならんでいる。",
+    "translations": {
+      "en": {
+        "prompt": "Look at this street in Quito. What are the buildings arranged along?",
+        "choices": [
+          "Under the sea",
+          "Clouds in the sky",
+          "Inside an airplane",
+          "A street"
+        ],
+        "explanation": "Buildings line the street."
+      }
+    },
+    "observationJa": "キト歴史地区",
+    "observationEn": "Historic Centre of Quito",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Center_of_Quito,_Calle_Gal%C3%A1pagos,_Quito,_Ecuador.jpg",
+    "photoReview": {
+      "location": "Historic Centre of Quito",
+      "author": "David Adam Kess",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-ve-245",
+    "country": "ve",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angel_Falls_in_Venezuela.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ve-1.jpg",
+      "sha256": "8a81fca219c1306bf0cca2450a9281fa5bfbbb93874dc833b9fa71727499afb4"
+    },
+    "prompt": "エンジェルフォールのように高い崖から水が落ちる地形で、強風が滝の水の見え方に与える影響は？",
+    "choices": [
+      "水滴が風で横に流される",
+      "水が常に上へ逆流する",
+      "崖の高さがすぐに変わる",
+      "水滴が必ず凍る"
+    ],
+    "correctIndex": 0,
+    "explanation": "落下中の細かい水滴は風の影響を受け、横方向に運ばれることがある。",
+    "translations": {
+      "en": {
+        "prompt": "How can strong wind affect the appearance of water falling from a high cliff like Angel Falls?",
+        "choices": [
+          "Fine droplets can drift sideways",
+          "All water always flows upward",
+          "The cliff immediately changes height",
+          "Every droplet freezes"
+        ],
+        "explanation": "Wind can carry fine droplets sideways as they fall."
+      }
+    },
+    "observationJa": "カナイマ国立公園とエンジェルフォール",
+    "observationEn": "Canaima National Park and Angel Falls",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Angel_Falls_in_Venezuela.jpg",
+    "photoReview": {
+      "location": "Canaima National Park and Angel Falls",
+      "author": "Luis Carillo, Venezuela",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-nz-246",
+    "country": "nz",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_in_Tongariro_National_Park_08.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nz-1.jpg",
+      "sha256": "bb9a9c0c4c1fd455229398c44f7bf4f4446c7f3d3080b53bc31ed42f240a30cb"
+    },
+    "prompt": "トンガリロの山岳地形を調べる。山頂付近と低地の気温差を標高の影響として分析するには、どの観測が望ましい？",
+    "choices": [
+      "標高の代わりに山の名前を記録する",
+      "同時刻に複数の標高で気温を測り、天候も記録する",
+      "山頂の写真と別の季節の低地写真を比較する",
+      "気温を一地点だけで測る"
+    ],
+    "correctIndex": 1,
+    "explanation": "時間や天候をそろえて標高の異なる地点を観測すると、標高と気温の関係を検討しやすい。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers investigate the effect of elevation on temperature in the mountains of Tongariro?",
+        "choices": [
+          "Record mountain names instead of elevation",
+          "Measure temperature at several elevations at the same time and record weather",
+          "Compare summit and lowland photos from different seasons",
+          "Measure at only one site"
+        ],
+        "explanation": "Comparable observations help isolate the relationship between elevation and temperature."
+      }
+    },
+    "observationJa": "ニュージーランドの景観（Landscape in Tongariro National Park 08）",
+    "observationEn": "Landscape in Tongariro National Park 08",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_in_Tongariro_National_Park_08.jpg",
+    "photoReview": {
+      "location": "Landscape in Tongariro National Park 08",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-jo-247",
+    "country": "jo",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_in_Jordan.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jo-2.jpg",
+      "sha256": "624e0f9dae5cabe15f17f769958a3696c8e54ef2f7f64e4d5260658a4f2041f5"
+    },
+    "prompt": "しゃしんは ワディ・ラムの あさの けしきです。あさの つぎに くるのは いつ？",
+    "choices": [
+      "よなか",
+      "きのう",
+      "ひる",
+      "よる"
+    ],
+    "correctIndex": 2,
+    "explanation": "あさの あとに ひるが くる。",
+    "translations": {
+      "en": {
+        "prompt": "This photo shows Wadi Rum early in the morning. Which part of the day comes next?",
+        "choices": [
+          "Midnight",
+          "Yesterday",
+          "Daytime around noon",
+          "Night"
+        ],
+        "explanation": "Morning is followed by daytime around noon."
+      }
+    },
+    "observationJa": "ワディ・ラム保護区",
+    "observationEn": "Wadi Rum Protected Area",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_in_Jordan.JPG",
+    "photoReview": {
+      "location": "Wadi Rum Protected Area",
+      "author": "High Contrast",
+      "license": "CC BY 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-gd-248",
+    "country": "gd",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Anse_beach,_Grenada.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gd-1.jpg",
+      "sha256": "33e41acb541f9074d6d4023ca6129014c5fa9934d130ef994ca73dca26054cf0"
+    },
+    "prompt": "グレナダの夕日を紹介する交流を現地17:30に始める。現地UTC−4、日本UTC+9と仮定すると、日本での開始時刻は？",
+    "choices": [
+      "同日の4:30",
+      "同日の17:30",
+      "翌日の8:30",
+      "翌日の6:30"
+    ],
+    "correctIndex": 3,
+    "explanation": "日本は13時間進んでいる。17:30に13時間を足すと翌日6:30。",
+    "translations": {
+      "en": {
+        "prompt": "A session about Grenada's sunset begins at 17:30 local time. Assume UTC−4 in Grenada and UTC+9 in Japan. When does it begin in Japan?",
+        "choices": [
+          "4:30 the same day",
+          "17:30 the same day",
+          "8:30 the next day",
+          "6:30 the next day"
+        ],
+        "explanation": "Japan is 13 hours ahead, so the session starts the next morning at 6:30."
+      }
+    },
+    "observationJa": "グランド・アンス・ビーチ",
+    "observationEn": "Grand Anse Beach",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Anse_beach,_Grenada.jpg",
+    "photoReview": {
+      "location": "Grand Anse Beach",
+      "author": "Rein Ketelaars",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-kg-249",
+    "country": "kg",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(42812885110).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kg-2.jpg",
+      "sha256": "e047fdd61a052ea6d648fc8edf07c0326aae5ca09ec140f435aca715eb82edda"
+    },
+    "prompt": "イシク・クル湖の観察班（UTC+6）が現地18:00に観察を開始する。日本（UTC+9）の班が同時に開始し、90分後に終了する場合、日本の終了時刻は？",
+    "choices": [
+      "22:30",
+      "19:30",
+      "21:30",
+      "翌日0:30"
+    ],
+    "correctIndex": 0,
+    "explanation": "現地18:00は日本21:00。90分後は22:30。",
+    "translations": {
+      "en": {
+        "prompt": "A team at Issyk-Kul (UTC+6) starts observing at 18:00. A Japanese team (UTC+9) starts simultaneously and finishes 90 minutes later. What is the Japanese finish time?",
+        "choices": [
+          "22:30",
+          "19:30",
+          "21:30",
+          "00:30 the next day"
+        ],
+        "explanation": "18:00 at Issyk-Kul is 21:00 in Japan; 90 minutes later is 22:30."
+      }
+    },
+    "observationJa": "イシク・クル湖",
+    "observationEn": "Lake Issyk-Kul",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(42812885110).jpg",
+    "photoReview": {
+      "location": "Lake Issyk-Kul",
+      "author": "Ninara from Helsinki, Finland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-sn-250",
+    "country": "sn",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gor%C3%A9e_2024_-_coucher_de_soleil_sur_Dakar_-_25.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sn-1.jpg",
+      "sha256": "a0a3478182fa0b5dbfe69a54dd0185703eb9cd3118c64f6be0938a2c1d220262"
+    },
+    "prompt": "ゴレとうから みた ゆうひの しゃしんです。ゆうひが しずんだ あと、そらは ふつう どうなる？",
+    "choices": [
+      "そらが なくなる",
+      "だんだん くらくなる",
+      "すぐに まひるの あかるさに なる",
+      "たいようが ふたつに なる"
+    ],
+    "correctIndex": 1,
+    "explanation": "たいようが しずむと、そらは だんだん くらくなる。",
+    "translations": {
+      "en": {
+        "prompt": "This is a sunset viewed from Gorée. What usually happens to the sky after sunset?",
+        "choices": [
+          "The sky disappears",
+          "It gradually gets darker",
+          "It immediately becomes as bright as noon",
+          "Two suns appear"
+        ],
+        "explanation": "The sky gradually darkens after sunset."
+      }
+    },
+    "observationJa": "セネガルの景観（Gorée 2024 - coucher de soleil sur Dakar - 25）",
+    "observationEn": "Gorée 2024 - coucher de soleil sur Dakar - 25",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Gor%C3%A9e_2024_-_coucher_de_soleil_sur_Dakar_-_25.jpg",
+    "photoReview": {
+      "location": "Gorée 2024 - coucher de soleil sur Dakar - 25",
+      "author": "Fawaz.tairou",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-hn-251",
+    "country": "hn",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Pl%C3%A1tano_Biosphere_Reserve-109063.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/hn-2.jpg",
+      "sha256": "b196f585e278d71df5b8e8c83441fc566e2e76d4dbef4dc2a1ccac09ca2f79fe"
+    },
+    "prompt": "リオ・プラタノの自然保護をテーマに、ホンジュラス（UTC−6）の生徒が現地金曜7:00に発表する。日本（UTC+9）ではいつ？",
+    "choices": [
+      "金曜19:00",
+      "木曜22:00",
+      "金曜22:00",
+      "土曜7:00"
+    ],
+    "correctIndex": 2,
+    "explanation": "日本は15時間進むため、金曜7:00は金曜22:00。",
+    "translations": {
+      "en": {
+        "prompt": "Students in Honduras (UTC−6) present on Río Plátano conservation at 7:00 on Friday. When is this in Japan (UTC+9)?",
+        "choices": [
+          "Friday 19:00",
+          "Thursday 22:00",
+          "Friday 22:00",
+          "Saturday 7:00"
+        ],
+        "explanation": "Japan is 15 hours ahead of Honduras."
+      }
+    },
+    "observationJa": "リオ・プラタノ生物圏保護区",
+    "observationEn": "Río Plátano Biosphere Reserve",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Pl%C3%A1tano_Biosphere_Reserve-109063.jpg",
+    "photoReview": {
+      "location": "Río Plátano Biosphere Reserve",
+      "author": "Marc Patry",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-is-252",
+    "country": "is",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vatnaj%C3%B6kull_Iceland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/is-2.jpg",
+      "sha256": "7438ac9ce12f75a35f86cdedbddd68ef112fb34e994b049d111bf517f9f49fec"
+    },
+    "prompt": "ヴァトナヨークトル氷河の長期観測で、毎年同じ月に撮影する主な利点は？",
+    "choices": [
+      "氷河の移動が止まる",
+      "毎年同じ天候になる",
+      "撮影時刻の記録が不要になる",
+      "季節による積雪の違いの影響を抑えやすい"
+    ],
+    "correctIndex": 3,
+    "explanation": "同じ季節を選ぶと積雪などの季節変動を抑え、年ごとの変化を比較しやすい。",
+    "translations": {
+      "en": {
+        "prompt": "Why photograph Vatnajökull in the same month each year for long-term monitoring?",
+        "choices": [
+          "To stop glacier movement",
+          "To guarantee identical weather",
+          "To eliminate the need to record time",
+          "To reduce the influence of seasonal snow differences"
+        ],
+        "explanation": "Matching seasons helps distinguish long-term change from seasonal variation."
+      }
+    },
+    "observationJa": "ヴァトナヨークトル国立公園",
+    "observationEn": "Vatnajökull National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Vatnaj%C3%B6kull_Iceland.jpg",
+    "photoReview": {
+      "location": "Vatnajökull National Park",
+      "author": "Juhászlegeny",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-cf-253",
+    "country": "cf",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tri-National_de_Dzanga-Ndoki_visitor_parking_sign.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cf-2.jpg",
+      "sha256": "19236e9d26a7ed0649e53b9554b4dd21658379fe9d78b067f5d1942113ac8abe"
+    },
+    "prompt": "ザンガ・バイの いりぐちの あんないばんです。『ちゅうしゃする』を あらわす えいごは？",
+    "choices": [
+      "park",
+      "cook",
+      "swim",
+      "read"
+    ],
+    "correctIndex": 0,
+    "explanation": "park は くるまを とめる という いみでも つかわれる。",
+    "translations": {
+      "en": {
+        "prompt": "Which English verb means to leave a vehicle in a parking place, like the one indicated by this sign?",
+        "choices": [
+          "park",
+          "cook",
+          "swim",
+          "read"
+        ],
+        "explanation": "Park can mean to leave a vehicle in a designated place."
+      }
+    },
+    "observationJa": "中央アフリカ共和国の景観（Tri-National de Dzanga-Ndoki visitor parking sign）",
+    "observationEn": "Tri-National de Dzanga-Ndoki visitor parking sign",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tri-National_de_Dzanga-Ndoki_visitor_parking_sign.jpg",
+    "photoReview": {
+      "location": "Tri-National de Dzanga-Ndoki visitor parking sign",
+      "author": "JosepMGracia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-pt-254",
+    "country": "pt",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belem_Tower.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pt-1.jpg",
+      "sha256": "9f9d11d5df42f31340f5d84e41166bd0304602a370d910614eac614300b65f1c"
+    },
+    "prompt": "写真のベレンの塔はテージョ川の岸辺に建つ。『川の岸辺』を表す英語は？",
+    "choices": [
+      "waterfall",
+      "riverbank",
+      "riverbed",
+      "watershed"
+    ],
+    "correctIndex": 1,
+    "explanation": "riverbank は川の両側の岸を指す。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes the land along the river beside Belém Tower?",
+        "choices": [
+          "waterfall",
+          "riverbank",
+          "riverbed",
+          "watershed"
+        ],
+        "explanation": "A riverbank is land along the side of a river."
+      }
+    },
+    "observationJa": "ベレンの塔",
+    "observationEn": "Belém Tower",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Belem_Tower.jpg",
+    "photoReview": {
+      "location": "Belém Tower",
+      "author": "César Torres",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-uz-255",
+    "country": "uz",
+    "gradeBand": "high",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Registan_Samarkand.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uz-1.jpg",
+      "sha256": "24c9bcc1f99ca767b1c4b05b91ecbbf2400475cd8f29180122663128aad3689b"
+    },
+    "prompt": "レギスタン広場の建築を英語で説明する際、建物の正面を指す architectural term は？",
+    "choices": [
+      "ceiling",
+      "corridor",
+      "facade",
+      "foundation"
+    ],
+    "correctIndex": 2,
+    "explanation": "facade は建物の正面、特に主要な外観を指す。",
+    "translations": {
+      "en": {
+        "prompt": "Which architectural term refers to the main front of a building, such as those around Registan Square?",
+        "choices": [
+          "ceiling",
+          "corridor",
+          "facade",
+          "foundation"
+        ],
+        "explanation": "A facade is the main exterior face of a building."
+      }
+    },
+    "observationJa": "サマルカンド",
+    "observationEn": "Samarkand",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Registan_Samarkand.jpg",
+    "photoReview": {
+      "location": "Samarkand",
+      "author": "Euyasik",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-id-256",
+    "country": "id",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_at_Komodo_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/id-2.jpg",
+      "sha256": "aae0d8bbc7a087118d96eccd3cefebfc3bfc59c2a173c11423757e126aa13297"
+    },
+    "prompt": "コモドオオトカゲは あしを つかって じめんを うごきます。『あし』を あらわす えいごは？",
+    "choices": [
+      "wing",
+      "fin",
+      "beak",
+      "leg"
+    ],
+    "correctIndex": 3,
+    "explanation": "leg は からだを ささえて あるく あし。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word names a limb used by this Komodo dragon to walk?",
+        "choices": [
+          "wing",
+          "fin",
+          "beak",
+          "leg"
+        ],
+        "explanation": "A leg supports the body and helps an animal walk."
+      }
+    },
+    "observationJa": "コモド国立公園",
+    "observationEn": "Komodo National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_at_Komodo_National_Park.jpg",
+    "photoReview": {
+      "location": "Komodo National Park",
+      "author": "Adhi Rachdian from Indonesia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-pw-257",
+    "country": "pw",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jellyfish_Lake_Palau.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pw-2.jpg",
+      "sha256": "670d5157f6182a60a53d33f4fa55fcf5e27b0df5ea514f9e80cc660c76eb16b1"
+    },
+    "prompt": "ジェリーフィッシュ・レイクのクラゲについて、『水中を漂う』という動きを説明する動詞は？",
+    "choices": [
+      "drift",
+      "dig",
+      "climb",
+      "march"
+    ],
+    "correctIndex": 0,
+    "explanation": "drift は水や空気の流れに乗って漂うことを表す。",
+    "translations": {
+      "en": {
+        "prompt": "Which verb describes jellyfish moving gently with the water in this lake?",
+        "choices": [
+          "drift",
+          "dig",
+          "climb",
+          "march"
+        ],
+        "explanation": "To drift means to move gently with a current."
+      }
+    },
+    "observationJa": "ジェリーフィッシュ・レイク",
+    "observationEn": "Jellyfish Lake",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Jellyfish_Lake_Palau.jpg",
+    "photoReview": {
+      "location": "Jellyfish Lake",
+      "author": "Onyo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-nr-258",
+    "country": "nr",
+    "gradeBand": "high",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Living_on_a_Blue_Planet_-_Nauru.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nr-2.jpg",
+      "sha256": "91c2026a5508de3166608c5fdaf4b76a935cfd9ba5f3628b5eaa7a311a020dff"
+    },
+    "prompt": "アニバレ湾の岩礁を紹介する文に exposed reef とある。この文脈で exposed は何を表す？",
+    "choices": [
+      "常に凍結している",
+      "水面上などに露出している",
+      "人工的に塗装されている",
+      "地中深くに埋まっている"
+    ],
+    "correctIndex": 1,
+    "explanation": "exposed は覆われておらず外に現れているという意味。",
+    "translations": {
+      "en": {
+        "prompt": "In a description of the rocky coast of Anibare Bay, what does exposed mean in the phrase exposed reef?",
+        "choices": [
+          "Permanently frozen",
+          "Uncovered or visible above the water",
+          "Artificially painted",
+          "Buried deep underground"
+        ],
+        "explanation": "Exposed describes something uncovered or open to view."
+      }
+    },
+    "observationJa": "ナオエロ（旧称ナウル）の海岸",
+    "observationEn": "Anibare Bay Nauru",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Living_on_a_Blue_Planet_-_Nauru.jpg",
+    "photoReview": {
+      "location": "Anibare Bay Nauru",
+      "author": "Hadi Zaher from Melbourne, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-kr-259",
+    "country": "kr",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huijeongdang_Hall_interior_through_open_doors_at_Changdeokgung_Palace_in_Seoul.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kr-2.jpg",
+      "sha256": "f3853fc598f7e4b6d7a26f82ebbb39bd03c097ad4c27ab3c726cbbbeb504a753"
+    },
+    "prompt": "かんこくの れきしの ある たてものの なかを みます。きれいな とびらや かぐを まもる ために、どうする？",
+    "choices": [
+      "とびらに えを かく",
+      "ゆかに ごみを すてる",
+      "さわって よい ものか かくにんする",
+      "どの かぐも かってに うごかす"
+    ],
+    "correctIndex": 2,
+    "explanation": "けんがくの きまりを まもると、むかしの たてものを たいせつに できる。",
+    "translations": {
+      "en": {
+        "prompt": "How can you help protect doors and furnishings when visiting this historic Korean building?",
+        "choices": [
+          "Draw on the doors",
+          "Leave rubbish on the floor",
+          "Check whether touching is allowed",
+          "Move every piece of furniture freely"
+        ],
+        "explanation": "Following visitor rules helps preserve historic interiors."
+      }
+    },
+    "observationJa": "韓国の景観（Huijeongdang Hall interior through open doors at Changdeokgung Palace in Seoul）",
+    "observationEn": "Huijeongdang Hall interior through open doors at Changdeokgung Palace in Seoul",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Huijeongdang_Hall_interior_through_open_doors_at_Changdeokgung_Palace_in_Seoul.jpg",
+    "photoReview": {
+      "location": "Huijeongdang Hall interior through open doors at Changdeokgung Palace in Seoul",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-mn-260",
+    "country": "mn",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley_02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mn-1.jpg",
+      "sha256": "30b4efca9678c83450a35a5765d519d7a5231f4f42a5ab740d77738b17fcfb75"
+    },
+    "prompt": "写真のようなヤギを育てる遊牧生活で、冬に備えて飼料を確保する必要がある理由は？",
+    "choices": [
+      "ヤギが冬だけ草を食べなくなる",
+      "冬には水が不要になる",
+      "家畜の種類がすべて変わる",
+      "雪や寒さで草を利用しにくくなる場合がある"
+    ],
+    "correctIndex": 3,
+    "explanation": "寒さや積雪によって放牧地の草を利用しにくくなるため、飼料の準備が役立つ。",
+    "translations": {
+      "en": {
+        "prompt": "Why might herders raising goats like these prepare fodder before winter?",
+        "choices": [
+          "Goats stop eating grass in winter",
+          "Water becomes unnecessary in winter",
+          "All livestock species change",
+          "Snow and cold can make pasture grass harder to access"
+        ],
+        "explanation": "Stored fodder can supplement pasture when snow or cold limits grazing."
+      }
+    },
+    "observationJa": "モンゴルの景観（Goats in Orkhon Valley 02）",
+    "observationEn": "Goats in Orkhon Valley 02",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley_02.jpg",
+    "photoReview": {
+      "location": "Goats in Orkhon Valley 02",
+      "author": "Bernard Gagnon",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-om-261",
+    "country": "om",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahla_Fort.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/om-1.jpg",
+      "sha256": "69553dd800c4eedb70dd4ff0effc78df7671fb20629443c5d6018944f3e6b768"
+    },
+    "prompt": "バハラの要塞のような土造建築の維持に必要な技術を次世代に伝えるには？",
+    "choices": [
+      "職人の作業工程を記録し、実地の技能継承の機会を設ける",
+      "完成写真だけを保存する",
+      "修復方法をすべて現代素材に統一する",
+      "観光パンフレットだけを翻訳する"
+    ],
+    "correctIndex": 0,
+    "explanation": "技能の継承には工程の記録と実践的な学びが重要になる。",
+    "translations": {
+      "en": {
+        "prompt": "How can skills needed to maintain earthen buildings like Bahla Fort be passed on?",
+        "choices": [
+          "Document artisans' methods and provide hands-on training",
+          "Keep only finished photographs",
+          "Replace all methods with modern materials",
+          "Translate only tourist brochures"
+        ],
+        "explanation": "Documentation and practical training support transmission of craft skills."
+      }
+    },
+    "observationJa": "バハラ城塞",
+    "observationEn": "Bahla Fort",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bahla_Fort.jpg",
+    "photoReview": {
+      "location": "Bahla Fort",
+      "author": "Francisco Anzola",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-ls-262",
+    "country": "ls",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sehlabathebe_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ls-2.jpg",
+      "sha256": "503675420cc6fa05c5164fca0110622d6881c22c98f553f10aab3d5c7568d4ed"
+    },
+    "prompt": "レソトの くさはらの しゃしんです。くさを たべる ひつじを そだてる とき、ひつじに ひつような ものは？",
+    "choices": [
+      "ガソリンだけ",
+      "くさと みず",
+      "すなと いしだけ",
+      "かみと えんぴつ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ひつじが げんきに くらすには たべものと みずが ひつよう。",
+    "translations": {
+      "en": {
+        "prompt": "What do sheep raised on grassland like this in Lesotho need?",
+        "choices": [
+          "Only gasoline",
+          "Grass and water",
+          "Only sand and stones",
+          "Paper and pencils"
+        ],
+        "explanation": "Sheep need food and water to stay healthy."
+      }
+    },
+    "observationJa": "セアラバセベ国立公園",
+    "observationEn": "Sehlabathebe National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sehlabathebe_National_Park.jpg",
+    "photoReview": {
+      "location": "Sehlabathebe National Park",
+      "author": "Luke N. Vargas Dontexpect",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-sd-263",
+    "country": "sd",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archaeological_Sites_of_the_Island_of_Meroe-114973.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sd-2.jpg",
+      "sha256": "f4451520073d4cd838ab270c6d12fcbcad06bfabeb35a28cea9e95a646879af1"
+    },
+    "prompt": "メロエのピラミッドを文化遺産として学ぶとき、墓に関わる儀礼を理解するために建築写真と合わせて調べたい資料は？",
+    "choices": [
+      "現在の交通量だけ",
+      "観光客の年齢構成",
+      "当時の碑文や副葬品の研究記録",
+      "現代の建材の価格表"
+    ],
+    "correctIndex": 2,
+    "explanation": "碑文や副葬品の研究から、墓に関わる信仰や社会を考察できる。",
+    "translations": {
+      "en": {
+        "prompt": "Which additional sources help investigate burial rituals associated with the pyramids at Meroe?",
+        "choices": [
+          "Current traffic counts alone",
+          "Tourist age distributions",
+          "Research on inscriptions and grave goods",
+          "Modern building material price lists"
+        ],
+        "explanation": "Inscriptions and grave goods provide evidence of beliefs and society."
+      }
+    },
+    "observationJa": "スーダンの景観（Archaeological Sites of the Island of Meroe-114973）",
+    "observationEn": "Archaeological Sites of the Island of Meroe-114973",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Archaeological_Sites_of_the_Island_of_Meroe-114973.jpg",
+    "photoReview": {
+      "location": "Archaeological Sites of the Island of Meroe-114973",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-gt-264",
+    "country": "gt",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tikal_-_Guatemala,_Guatemala.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gt-1.jpg",
+      "sha256": "85e54219074abc7ba15d7167d523fe2d8c792adb37e3ce44c4fdc28345b895ee"
+    },
+    "prompt": "ティカルの古代都市で、人々の食生活を研究するために建築の写真以外で最も直接的な資料は？",
+    "choices": [
+      "神殿の高さだけ",
+      "現代の観光客の食事",
+      "都市の現在の気温だけ",
+      "発掘された植物の種子や動物骨、調理器具の分析"
+    ],
+    "correctIndex": 3,
+    "explanation": "食物の残りや調理器具は、過去の食材や調理の方法を示す証拠になる。",
+    "translations": {
+      "en": {
+        "prompt": "Which archaeological evidence most directly helps study the diet of ancient Tikal's inhabitants?",
+        "choices": [
+          "Only temple heights",
+          "Meals eaten by present-day tourists",
+          "Only present-day temperatures",
+          "Analysis of excavated seeds, animal bones and cooking vessels"
+        ],
+        "explanation": "Food remains and cooking vessels provide evidence about past diets."
+      }
+    },
+    "observationJa": "ティカル国立公園",
+    "observationEn": "Tikal National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tikal_-_Guatemala,_Guatemala.jpg",
+    "photoReview": {
+      "location": "Tikal National Park",
+      "author": "meg and rahul",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-ug-265",
+    "country": "ug",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rwenzori_Mountains_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ug-2.jpg",
+      "sha256": "e599b72ae5eff143ad0c99cc0fd7fb0fc271c57b98f6fcc4c7740ef5b56d30f3"
+    },
+    "prompt": "ウガンダの やまの しゃしんと にほんの やまを くらべます。どちらでも たかい ところは、ふもとより ふつう どうなる？",
+    "choices": [
+      "すずしく なりやすい",
+      "いつも あつく なる",
+      "うみの なかに なる",
+      "くうきが なくなる"
+    ],
+    "correctIndex": 0,
+    "explanation": "たかい ところほど、ふつう きおんは ひくく なる。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing mountains in Uganda and Japan, what is generally true at higher elevations?",
+        "choices": [
+          "They tend to be cooler",
+          "They are always hotter",
+          "They are underwater",
+          "There is no air"
+        ],
+        "explanation": "Temperature generally decreases with elevation."
+      }
+    },
+    "observationJa": "ルウェンゾリ山地国立公園",
+    "observationEn": "Rwenzori Mountains National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Rwenzori_Mountains_National_Park.jpg",
+    "photoReview": {
+      "location": "Rwenzori Mountains National Park",
+      "author": "GarethBessant",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-si-266",
+    "country": "si",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Bled_Slovenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/si-1.jpg",
+      "sha256": "cf1df0422066388b15eda30589bd14eff18d6a8b68fa3cabdab53c9e30985f28"
+    },
+    "prompt": "ブレッド湖と日本の湖の水辺で観光を行う際、湖の水質を守る共通の取り組みは？",
+    "choices": [
+      "観光船の色だけを統一する",
+      "排水の処理と水質の定期測定",
+      "湖面にごみを流す",
+      "湖の水をすべて取り替える"
+    ],
+    "correctIndex": 1,
+    "explanation": "排水管理と定期測定は水質悪化を防ぎ、変化を早期に把握するのに役立つ。",
+    "translations": {
+      "en": {
+        "prompt": "What shared measure helps protect water quality at tourist lakes such as Lake Bled and lakes in Japan?",
+        "choices": [
+          "Standardize only boat colors",
+          "Treat wastewater and monitor water quality regularly",
+          "Release rubbish into the lake",
+          "Replace all lake water"
+        ],
+        "explanation": "Wastewater management and monitoring help protect water quality."
+      }
+    },
+    "observationJa": "ブレッド湖",
+    "observationEn": "Lake Bled",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Bled_Slovenia.jpg",
+    "photoReview": {
+      "location": "Lake Bled",
+      "author": "Booyabazooka",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-gw-267",
+    "country": "gw",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilhas_Bijagos,_GUine_Bissau.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gw-1.jpg",
+      "sha256": "6e082c50253875326f4f90046f8c65be6c7b6c0a56316512c69cb5f41bbde56f"
+    },
+    "prompt": "ビジャゴ諸島と日本の干潟を比較し、渡り鳥が利用する環境を調べる。どの調査を両地域で共通にする？",
+    "choices": [
+      "観光客の国籍だけ",
+      "満潮時の風景写真一枚だけ",
+      "潮位・鳥の種別個体数・採餌行動の記録",
+      "島名の文字数だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "潮位によって利用できる採餌場所が変わるので、鳥と潮位のデータを合わせると比較しやすい。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing the Bijagós Islands and Japanese tidal flats as migratory bird habitats, which shared survey is most useful?",
+        "choices": [
+          "Only record visitor nationalities",
+          "Use one landscape photo at high tide",
+          "Record tide level, bird counts by species and feeding behavior",
+          "Only count letters in island names"
+        ],
+        "explanation": "Tides influence feeding areas, so comparable bird and tide records are useful."
+      }
+    },
+    "observationJa": "ビジャゴ諸島",
+    "observationEn": "Bijagós Archipelago",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Ilhas_Bijagos,_GUine_Bissau.jpg",
+    "photoReview": {
+      "location": "Bijagós Archipelago",
+      "author": "Mailsonribeiro",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-zm-268",
+    "country": "zm",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victoria_falls,_zambia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zm-1.jpg",
+      "sha256": "e35af8f5ef70be8df5824bc5f2b8654c8eedbb8bd82400003b760d35a178eae2"
+    },
+    "prompt": "ザンビアの ビクトリアの たきと にほんの たきを くらべます。どちらの たきでも みずは どちらへ ながれる？",
+    "choices": [
+      "ひくい ところから たかい ところへ",
+      "いつも そらへ",
+      "みずは うごかない",
+      "たかい ところから ひくい ところへ"
+    ],
+    "correctIndex": 3,
+    "explanation": "みずは じゅうりょくで たかい ところから ひくい ところへ ながれる。",
+    "translations": {
+      "en": {
+        "prompt": "Compare Victoria Falls in Zambia with waterfalls in Japan. Which direction does water flow in both?",
+        "choices": [
+          "From lower to higher ground",
+          "Always toward the sky",
+          "It does not move",
+          "From higher to lower ground"
+        ],
+        "explanation": "Gravity causes water to flow downhill."
+      }
+    },
+    "observationJa": "モシ・オ・トゥニャ／ヴィクトリアの滝",
+    "observationEn": "Mosi-oa-Tunya / Victoria Falls",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Victoria_falls,_zambia.jpg",
+    "photoReview": {
+      "location": "Mosi-oa-Tunya / Victoria Falls",
+      "author": "Someone35",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-kz-269",
+    "country": "kz",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petroglyphs_in_Tamgaly,_Kazakhstan_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kz-2.jpg",
+      "sha256": "adb541f40c170d6e60984fd59e634fb4415dd75188bedf66070540a44e84b8cc"
+    },
+    "prompt": "タムガリの岩絵と日本の古い絵画資料を比較する。描かれた動物が当時の生活とどう関係していたか調べるには？",
+    "choices": [
+      "同時代の動物骨や道具などの資料と照合する",
+      "絵の大きさだけで動物の数を決める",
+      "現在のペットの人気を調べる",
+      "絵の色を現代風に変える"
+    ],
+    "correctIndex": 0,
+    "explanation": "同時代の考古資料と絵を照合すると、動物利用の実態を考察できる。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing Tamgaly rock art with historical images in Japan, what helps investigate animals' roles in past life?",
+        "choices": [
+          "Compare the images with contemporary archaeological evidence such as bones and tools",
+          "Use image size to determine animal populations",
+          "Survey current pet popularity",
+          "Recolor the images"
+        ],
+        "explanation": "Archaeological evidence can help interpret the role of depicted animals."
+      }
+    },
+    "observationJa": "タムガリの岩絵群",
+    "observationEn": "Petroglyphs of Tamgaly",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Petroglyphs_in_Tamgaly,_Kazakhstan_01.jpg",
+    "photoReview": {
+      "location": "Petroglyphs of Tamgaly",
+      "author": "Ninaras",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-bh-270",
+    "country": "bh",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_March_2015.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bh-2.jpg",
+      "sha256": "762e3777f2b392bfbb34d3558934b45302c5b86ab07482e016a114a47e335ace"
+    },
+    "prompt": "バーレーンの歴史的港湾遺跡と日本の古代港湾遺跡を比較して、交易品がどこで生産されたかを調べる。どの分析が有用？",
+    "choices": [
+      "両国の面積を比べる",
+      "出土品の材質や産地に特徴的な化学組成を比較する",
+      "遺跡の現在の入場料を比べる",
+      "出土品の写真の解像度だけを比べる"
+    ],
+    "correctIndex": 1,
+    "explanation": "材質や化学組成の特徴を産地資料と照合すると、生産地や交易経路を推定できる。",
+    "translations": {
+      "en": {
+        "prompt": "Which analysis helps compare the origins of traded goods at ancient port sites in Bahrain and Japan?",
+        "choices": [
+          "Compare national land areas",
+          "Compare materials and chemical signatures associated with production regions",
+          "Compare present admission fees",
+          "Compare only photo resolution"
+        ],
+        "explanation": "Material and chemical signatures can help identify origins and trade networks."
+      }
+    },
+    "observationJa": "バーレーンの景観（Bahrain Fort March 2015）",
+    "observationEn": "Bahrain Fort March 2015",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_March_2015.JPG",
+    "photoReview": {
+      "location": "Bahrain Fort March 2015",
+      "author": "Martin Falbisoner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-ne-271",
+    "country": "ne",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Today%C2%B4s_CBERS4_MUX_A%C3%AFr_and_T%C3%A9n%C3%A9r%C3%A9_Natural_Reserves_image._UNESCO_World_Heritage_Site_in_Northern_Niger.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ne-2.jpg",
+      "sha256": "af41dc5629bae186d64beba993f10f68968742dbbd5513206a826e98038e31ce"
+    },
+    "prompt": "ニジェールの さばくを うえから うつした しゃしんです。ともだちと みて、わからない ことが あったら どうする？",
+    "choices": [
+      "ともだちの はなしを きかない",
+      "しゃしんを すぐに すてる",
+      "しゃしんを よく みて、しらべたい ことを はなしあう",
+      "わからない ことを すべて つくりばなしで うめる"
+    ],
+    "correctIndex": 2,
+    "explanation": "みた ことと わからない ことを わけて はなしあうと、しらべたい ことが はっきりする。",
+    "translations": {
+      "en": {
+        "prompt": "When looking at this aerial desert photograph with a classmate, what should you do if something is unclear?",
+        "choices": [
+          "Ignore your classmate",
+          "Throw the photo away",
+          "Observe closely and discuss questions to investigate",
+          "Invent answers to every uncertainty"
+        ],
+        "explanation": "Distinguishing observations from questions helps guide inquiry."
+      }
+    },
+    "observationJa": "ニジェールの景観（Today´s CBERS4 MUX Aïr and Ténéré Natural Reserves image. UNESCO World Heritage Site in Northern Niger）",
+    "observationEn": "Today´s CBERS4 MUX Aïr and Ténéré Natural Reserves image. UNESCO World Heritage Site in Northern Niger",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Today%C2%B4s_CBERS4_MUX_A%C3%AFr_and_T%C3%A9n%C3%A9r%C3%A9_Natural_Reserves_image._UNESCO_World_Heritage_Site_in_Northern_Niger.jpg",
+    "photoReview": {
+      "location": "Today´s CBERS4 MUX Aïr and Ténéré Natural Reserves image. UNESCO World Heritage Site in Northern Niger",
+      "author": "Coordenação-Geral de Observação da Terra/INPE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-sb-272",
+    "country": "sb",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_Rennell-112649.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sb-1.jpg",
+      "sha256": "630ec7fdd96b67c813a649c91648a57f5f1f11f5be588abb10511b7704cb7a71"
+    },
+    "prompt": "東レンネルの自然を紹介する交流で、地域の生徒が写真の場所について異なる説明をした。どう対応するとよい？",
+    "choices": [
+      "一方の説明を最初から否定する",
+      "写真だけでどちらが正しいか決める",
+      "全員に同じ説明を強制する",
+      "それぞれの説明の根拠や経験を聞き、共通点と相違点を整理する"
+    ],
+    "correctIndex": 3,
+    "explanation": "異なる経験を聞き、根拠を整理することで地域への理解を深められる。",
+    "translations": {
+      "en": {
+        "prompt": "During an exchange about East Rennell, local students explain the photographed place differently. How should you respond?",
+        "choices": [
+          "Reject one explanation immediately",
+          "Decide using only the photo",
+          "Force everyone to give the same explanation",
+          "Ask about their evidence and experiences, then compare similarities and differences"
+        ],
+        "explanation": "Listening to different experiences and examining evidence deepens understanding."
+      }
+    },
+    "observationJa": "ソロモン諸島の景観（East Rennell-112649）",
+    "observationEn": "East Rennell-112649",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:East_Rennell-112649.jpg",
+    "photoReview": {
+      "location": "East Rennell-112649",
+      "author": "S. A. Tabbasum",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-lc-273",
+    "country": "lc",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gros_and_Petit_Pitons_-_55375190535.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lc-2.jpg",
+      "sha256": "fe8c1e284f78513ba1eea3141074de0fe477230a71a8776ebee9d26445e86c8a"
+    },
+    "prompt": "ピトン山地の写真を観光広告と自然保護の報告書で見比べる。情報の偏りを判断するために確認したいことは？",
+    "choices": [
+      "資料の目的、撮影地点、掲載されなかった情報",
+      "写真の色の好みだけ",
+      "ファイル名の文字数",
+      "閲覧した端末の機種だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "広告と報告書では目的が異なり、選ばれる画像や情報も変わりうる。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing photographs of the Pitons in tourism advertisements and conservation reports, what helps evaluate possible bias?",
+        "choices": [
+          "Purpose, camera location and omitted information",
+          "Only preferred colors",
+          "Filename length",
+          "Only the viewing device"
+        ],
+        "explanation": "Different purposes may influence image selection and omitted information."
+      }
+    },
+    "observationJa": "セントルシアの景観（Gros and Petit Pitons - 55375190535）",
+    "observationEn": "Gros and Petit Pitons - 55375190535",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Gros_and_Petit_Pitons_-_55375190535.jpg",
+    "photoReview": {
+      "location": "Gros and Petit Pitons - 55375190535",
+      "author": "xiquinhosilva",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-mu-274",
+    "country": "mu",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Morne_Brabant_Mauritius_with_Car_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mu-2.jpg",
+      "sha256": "ab64f4f51a4047eec012c820539a3c75c6628387be692f3fa55827c088f67acf"
+    },
+    "prompt": "モーリシャスの うみべの ちゅうしゃじょうの しゃしんです。くるまで きた ひとが うみを きれいに つかう ために できる ことは？",
+    "choices": [
+      "しょくぶつを ひきぬく",
+      "ごみを もちかえる",
+      "ごみを うみに なげる",
+      "くるまを すなはまに のりいれる"
+    ],
+    "correctIndex": 1,
+    "explanation": "ごみを もちかえると、うみや すなはまを きれいに たもちやすい。",
+    "translations": {
+      "en": {
+        "prompt": "What can people arriving at this beach car park in Mauritius do to help keep the coast clean?",
+        "choices": [
+          "Pull up plants",
+          "Take their rubbish home",
+          "Throw rubbish into the sea",
+          "Drive onto the beach"
+        ],
+        "explanation": "Taking rubbish away helps protect coastal environments."
+      }
+    },
+    "observationJa": "モーリシャスの景観（Le Morne Brabant Mauritius with Car Park）",
+    "observationEn": "Le Morne Brabant Mauritius with Car Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Morne_Brabant_Mauritius_with_Car_Park.jpg",
+    "photoReview": {
+      "location": "Le Morne Brabant Mauritius with Car Park",
+      "author": "AmyAbroad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-km-275",
+    "country": "km",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Karthala_banner.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/km-2.jpg",
+      "sha256": "bec391e2f1947871484531b90b601e87743ecc6de7fd9222e11386330d03baaf"
+    },
+    "prompt": "カルタラ火山の火口写真を見た生徒が『今すぐ噴火する』と判断した。判断を確かめるために適切なのは？",
+    "choices": [
+      "撮影者の年齢を確認する",
+      "別の火山の写真で置き換える",
+      "火山観測機関の最新の活動情報を確認する",
+      "写真の色だけで判断する"
+    ],
+    "correctIndex": 2,
+    "explanation": "火口の外観だけでは現在の活動状況は判断できず、専門機関の観測情報が必要。",
+    "translations": {
+      "en": {
+        "prompt": "A student sees this Karthala crater photo and concludes an eruption is imminent. What should they do to check the claim?",
+        "choices": [
+          "Check the photographer's age",
+          "Substitute a photo of another volcano",
+          "Consult current volcanic activity reports from a monitoring agency",
+          "Judge only by photo color"
+        ],
+        "explanation": "A crater's appearance alone cannot establish current activity."
+      }
+    },
+    "observationJa": "コモロの景観（Mount Karthala banner）",
+    "observationEn": "Mount Karthala banner",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Karthala_banner.jpg",
+    "photoReview": {
+      "location": "Mount Karthala banner",
+      "author": "ZcarstvnzAuthor of original photo: Rokaso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-no-276",
+    "country": "no",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_Norwegian_Fjords_%E2%80%93_Geirangerfjord_and_N%C3%A6r%C3%B8yfjord-113748.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/no-2.jpg",
+      "sha256": "18927cadaf08d445163f253816364eac7159357a82949cbfc620a45305c0c661"
+    },
+    "prompt": "ノルウェーのフィヨルドを撮影した写真が、地域全体の生活環境を代表しているか検討する。最も適切な方法は？",
+    "choices": [
+      "同じ写真を何度も表示する",
+      "写真の色を鮮やかにする",
+      "撮影者の国籍だけを確認する",
+      "沿岸集落・内陸部など異なる地域の写真と生活統計を比較する"
+    ],
+    "correctIndex": 3,
+    "explanation": "地域全体の実態を知るには、複数の場所や生活データを調べることが重要。",
+    "translations": {
+      "en": {
+        "prompt": "How can you assess whether this fjord photograph represents living conditions across the wider region?",
+        "choices": [
+          "Display the same photo repeatedly",
+          "Make its colors brighter",
+          "Check only the photographer's nationality",
+          "Compare photos and living-condition data from different locations, including coastal settlements and inland areas"
+        ],
+        "explanation": "Multiple locations and relevant data are needed to assess representativeness."
+      }
+    },
+    "observationJa": "ノルウェーの景観（West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113748）",
+    "observationEn": "West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113748",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:West_Norwegian_Fjords_%E2%80%93_Geirangerfjord_and_N%C3%A6r%C3%B8yfjord-113748.jpg",
+    "photoReview": {
+      "location": "West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113748",
+      "author": "Vesna Vujicic-Lugassy",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  }
+]
