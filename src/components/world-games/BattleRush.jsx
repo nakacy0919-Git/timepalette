@@ -11,7 +11,7 @@ import './battlePremium.css';
 import './battleRoleDashboard.css';
 import './battleGuidedSetup.css';
 import {isQualityPhotoQuestion} from '../../utils/worldGamePhotoQuality.js';
-import {setupCanAdvance,selectBattleRegion} from '../../utils/battleSetup.js';
+import {setupCanAdvance,selectBattleRegion,BATTLE_YEARS,DEFAULT_BATTLE_YEAR,BATTLE_DIFFICULTIES,battleProfile,battleEligibleQuestions,battleDifficultyDeck} from '../../utils/battleSetup.js';
 const clock=()=>Date.now();
 const configuredEndpoint=(import.meta.env.VITE_BATTLE_RUSH_API_URL||'').replace(/\/$/,'');
 const endpoint=/^https:\/\/[a-z0-9.-]+(?::\d+)?$/i.test(configuredEndpoint)?configuredEndpoint:'';
@@ -22,9 +22,9 @@ async function request(body,signal){
  const response=await fetch(endpoint?endpoint+'/room':'/api/battle-rush',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),cache:'no-store',signal});
  const data=await response.json();if(!response.ok){const e=Error(messages[data.error]||'通信できません。接続を確認してください。');e.status=response.status;e.view=data.view;throw e;}return data;
 }
-function deckFor(pool){
- const available=pool.filter(q=>isQualityPhotoQuestion(q)&&quizPhotoForPhase(q,false)?.url);
- return photoPriorityDeck(available,Math.min(120,available.length)).map(q=>{
+const usablePhoto=q=>isQualityPhotoQuestion(q)&&quizPhotoForPhase(q,false)?.url&&q.prompt.length<=2000&&q.choices.every(x=>x.length<=500);
+function deckFor(pool,profile){
+ return battleDifficultyDeck(pool,profile,120,photoPriorityDeck).map(q=>{
   const p=quizPhotoForPhase(q,false);
   const photo=p?.url?{url:p.url,author:p.author,license:p.license,licenseUrl:p.licenseUrl,sourceUrl:p.sourceUrl}:null;
   return {id:q.id,country:q.country,prompt:q.prompt,choices:q.choices,correctIndex:q.correctIndex,explanation:q.explanation,language:q.language,gradeBand:q.gradeBand,readings:q.readings,photo,dataVisual:q.dataVisual};
@@ -92,6 +92,7 @@ function Question({view,act,busy,countryName,renderVisual}){
 export default function BattleRush({pool,bankLoading,grade,setGrade,language,setLanguage,selected,setSelected,regions,domains,setDomains,domainOptions,countries,regionLabels,photoOnly,setPhotoOnly,countryName,renderVisual,onBack}){
  const [role,setRole]=useState(null),[screen,setScreen]=useState('mode'),[duration,setDuration]=useState(180),[names,setNames]=useState(['TEAM 1','TEAM 2']),[code,setCode]=useState(''),[team,setTeam]=useState(''),[session,setSession]=useState(null);
  const [setupStep,setSetupStep]=useState(0);
+ const [schoolYear,setSchoolYear]=useState(DEFAULT_BATTLE_YEAR[grade]),[difficulty,setDifficulty]=useState('auto'),[englishLevel,setEnglishLevel]=useState('auto');
  const [local,setLocal]=useState(null),[remote,setRemote]=useState(null),[offset,setOffset]=useState(0),[now,setNow]=useState(clock),[busy,setBusy]=useState(false),[error,setError]=useState(''),[network,setNetwork]=useState(true);
  const busyRef=useRef(false),alive=useRef(true),controller=useRef(null),sessionRef=useRef(null),lastSound=useRef('');
  useEffect(()=>{alive.current=true;return()=>{alive.current=false;controller.current?.abort();};},[]);
@@ -140,8 +141,8 @@ export default function BattleRush({pool,bankLoading,grade,setGrade,language,set
  };
  const enter=async()=>{
   if(bankLoading||!pool.length||busyRef.current)return;
-  if(!setupCanAdvance({step:2,grade,language,duration,selected,domains,eligibleCount,bankLoading,role,names}))return;
-  const deck=deckFor(pool);if(!deck.length){setError('利用できる問題がありません。');return;}
+  if(!setupCanAdvance({step:2,grade,language,duration,selected,domains,eligibleCount:preparedCount,bankLoading,role,names}))return;
+  const deck=deckFor(eligiblePool,profile);if(!deck.length){setError('利用できる問題がありません。');return;}
   if(role==='single'){try{setLocal(makeBattle({deck,duration,hostToken:'local-host',localNames:names}));setScreen('room');}catch(e){setError('設定を確認してください。');}return;}
   const secret=token();await run({type:'create',token:secret,deck,duration},data=>{const s={code:data.code,token:secret};setSession(s);sessionRef.current=s;setScreen('room');});
  };
@@ -152,14 +153,17 @@ export default function BattleRush({pool,bankLoading,grade,setGrade,language,set
  useEffect(()=>{const k=view?.local?String(view.event?.sequence||''):view?.own?view.own.slot+':'+view.own.cursor+':'+last?.kind+':'+last?.effect:'';if(last&&k!==lastSound.current){lastSound.current=k;playUiSound(last.kind==='answer'?(last.correct?'correct':'wrong'):last.kind==='chest'?'coin':'tap');}},[last,view?.own?.cursor,view?.own?.slot]);
  const end=!!view&&view.phase==='finished',host=view?.role==='host'||view?.local;
  const isRemoteHost=view?.role==='host',gameNow=now+(local?0:offset);
- const eligibleCount=useMemo(()=>pool.filter(q=>isQualityPhotoQuestion(q)&&quizPhotoForPhase(q,false)?.url&&q.prompt.length<=2000&&q.choices.every(x=>x.length<=500)).length,[pool]);
+ const profile=useMemo(()=>{const p=battleProfile(grade,schoolYear,difficulty);return {...p,englishCap:englishLevel==='auto'?p.englishCap:['basic','standard','advanced'].indexOf(englishLevel)};},[grade,schoolYear,difficulty,englishLevel]);
+ const eligiblePool=useMemo(()=>battleEligibleQuestions(pool.filter(usablePhoto),profile),[pool,profile]);
+ const eligibleCount=eligiblePool.length;
+ const preparedCount=useMemo(()=>battleDifficultyDeck(eligiblePool,profile,120,(items,n)=>items.slice(0,n)).length,[eligiblePool,profile]);
  const allIds=useMemo(()=>countries.map(c=>c.iso),[countries]);
  const allSelected=allIds.length>0&&allIds.every(id=>selected.includes(id));
- const settingsReady=setupCanAdvance({step:setupStep,grade,language,duration,selected,domains,eligibleCount,bankLoading,role,names});
+ const settingsReady=setupCanAdvance({step:setupStep,grade,language,duration,selected,domains,eligibleCount:preparedCount,bankLoading,role,names});
  const headings=['基本設定','出題内容','最終確認'];
  const goSetup=step=>{setSetupStep(step);setError('');};
  const stepBack=()=>{if(screen==='settings'&&setupStep>0){goSetup(setupStep-1);return;}setScreen(screen==='roles'?'mode':screen==='join'||role==='host'?'roles':'mode');setError('');};
- const summary=[['遊び方',role==='single'?'1台で遊ぶ':'複数端末・ホスト'],['学年',({elementary:'小学校',middle:'中学校',high:'高校'})[grade]||grade],['言語',language==='en'?'English':'日本語'],['制限時間',duration/60+'分'],['出題形式','写真クイズのみ'],['地域',allSelected?'全世界':selected.length+'か国・地域'],['カテゴリー',domainOptions.filter(([id])=>domains.includes(id)).map(([,label])=>label).join('・')],['参加チーム',role==='single'?names.length+'チーム':'2〜40チーム（入室時に確定）']];
+ const summary=[['遊び方',role==='single'?'1台で遊ぶ':'複数端末・ホスト'],['学年',BATTLE_YEARS[grade]?.find(([id])=>id===profile.year)?.[1]||grade],['知識難易度',BATTLE_DIFFICULTIES.find(([id])=>id===difficulty)?.[1]],['言語',language==='en'?'English':'日本語'],...(language==='en'?[['英語の難易度',englishLevel==='auto'?'学年に合わせる':BATTLE_DIFFICULTIES.find(([id])=>id===englishLevel)?.[1]]]:[]),['制限時間',duration/60+'分'],['出題形式','写真クイズのみ'],['地域',allSelected?'全世界':selected.length+'か国・地域'],['カテゴリー',domainOptions.filter(([id])=>domains.includes(id)).map(([,label])=>label).join('・')],['参加チーム',role==='single'?names.length+'チーム':'2〜40チーム（入室時に確定）']];
  const showRules=<div className="br-rule-strip"><span>⚡ 正解 50〜100 pts</span><span>💡 不正解 +10 pts</span><span>🎁 3正解で宝箱</span></div>;
  return <main className={'br-arena'+(view?.phase==='playing'?' br-in-play':'')+(!view||view.phase==='lobby'?' br-guided-arena':'')}><div className="br-bg" aria-hidden="true"/><div className="br-sparks" aria-hidden="true">{Array.from({length:12},(_,i)=><i key={i} style={{'--i':i}}/>)}</div><div className="br-wrap">
   <header className="br-top"><button onClick={back}>← ホーム</button><b>🏆 WORLD QUIZ BATTLE</b><button onClick={()=>document.fullscreenElement?document.exitFullscreen?.():document.documentElement.requestFullscreen?.()}>⛶</button></header>
@@ -173,21 +177,22 @@ export default function BattleRush({pool,bankLoading,grade,setGrade,language,set
    {screen==='join'&&<form className="br-wizard-panel br-join-form" onSubmit={e=>{e.preventDefault();join();}}><label className="br-join-line"><span><i>STEP 1</i> 🔑 ルームコード</span><div className="br-code-entry"><div className="br-code-digits" aria-hidden="true">{Array.from({length:6},(_,i)=><b key={i} className={i===code.length?'br-digit-next':''}>{code[i]||'·'}</b>)}</div><input aria-label="6桁のルームコード" value={code} onChange={e=>setCode(e.target.value.replace(/[０-９]/g,c=>String(c.charCodeAt(0)-65296)).replace(/\D/g,'').slice(0,6))} inputMode="numeric" autoComplete="one-time-code" maxLength={6}/></div></label><label className="br-join-line"><span><i>STEP 2</i> 👥 ニックネーム（またはチーム名）</span><input aria-label="チーム名" value={team} onChange={e=>setTeam(e.target.value)} maxLength={24} placeholder="例：サクラ、チーム1"/></label><div className="br-join-line"><span><i>STEP 3</i> ▶ 参加</span><button type="submit" className="br-primary br-join-primary" disabled={busy||code.length!==6||!team.trim()}>{busy?'参加中…':'参加する →'}</button></div><p className="br-wizard-hint">ⓘ コードがわからない場合はホストに確認してください。</p></form>}
    {screen==='settings'&&<>
     {setupStep===0&&<div className="br-wizard-panel br-basic-settings">
-     <section className="br-wizard-group"><h3>🎓 学年</h3><div className="br-wizard-choices br-cols-3">{[['elementary','小学校'],['middle','中学校'],['high','高校']].map(([id,label])=><button type="button" key={id} aria-pressed={grade===id} onClick={()=>setGrade(id)}>{label}</button>)}</div></section>
-     <section className="br-wizard-group"><h3>🌐 言語</h3><div className="br-wizard-choices br-cols-2">{[['ja','日本語'],['en','English']].map(([id,label])=><button type="button" key={id} aria-pressed={language===id} onClick={()=>setLanguage(id)}>{label}</button>)}</div></section>
+     <section className="br-wizard-group"><h3>🎓 学年</h3><div className="br-wizard-choices br-cols-3">{[['elementary','小学校'],['middle','中学校'],['high','高校']].map(([id,label])=><button type="button" key={id} aria-pressed={grade===id} onClick={()=>{setGrade(id);setSchoolYear(DEFAULT_BATTLE_YEAR[id]);}}>{label}</button>)}</div><div className="br-wizard-choices br-cols-3" style={{marginTop:8}}>{(BATTLE_YEARS[grade]||[]).map(([id,label])=><button type="button" key={id} aria-pressed={profile.year===id} onClick={()=>setSchoolYear(id)}>{label}</button>)}</div></section>
+     <section className="br-wizard-group"><h3>📚 知識の難易度</h3><div className="br-wizard-choices br-cols-2">{BATTLE_DIFFICULTIES.map(([id,label])=><button type="button" key={id} aria-pressed={difficulty===id} onClick={()=>setDifficulty(id)}>{label}</button>)}</div><p className="br-wizard-hint">学年に合わせる：中学1年は基礎70%・標準30%を目安にし、発展問題は出題しません。問題不足時は難しくせず、出題数を減らします。</p></section>
+     <section className="br-wizard-group"><h3>🌐 言語</h3><div className="br-wizard-choices br-cols-2">{[['ja','日本語'],['en','English']].map(([id,label])=><button type="button" key={id} aria-pressed={language===id} onClick={()=>setLanguage(id)}>{label}</button>)}</div>{language==='en'&&<><h4>英語の難易度（上限）</h4><div className="br-wizard-choices br-cols-2">{BATTLE_DIFFICULTIES.map(([id,label])=><button type="button" key={id} aria-pressed={englishLevel===id} onClick={()=>setEnglishLevel(id)}>{label}</button>)}</div><p className="br-wizard-hint">英語と世界知識の難易度を別々に指定できます。現在は暫定的な分類です。</p></>}</section>
      <section className="br-wizard-group"><h3>⏱ 制限時間</h3><div className="br-wizard-choices br-cols-6">{[60,120,180,300,600,900].map(n=><button type="button" key={n} aria-pressed={duration===n} onClick={()=>setDuration(n)}>{n/60}分</button>)}</div></section>
      <section className="br-wizard-group"><h3>🖼 出題形式</h3><div className="br-wizard-choices br-cols-2"><button type="button" aria-pressed={true} disabled>📷 写真クイズのみ</button><p className="br-wizard-hint">写真がある一次選別済みの問題で対戦します。</p></div></section>
     </div>}
     {setupStep===1&&<div className="br-wizard-panel br-content-settings">
      <section className="br-wizard-group"><h3>📍 地域 <small>{selected.length}か国・地域</small></h3><div className="br-wizard-choices br-region-choices"><button type="button" aria-pressed={allSelected} onClick={()=>setSelected(allIds)}>🌐 全世界</button>{regions.map(r=>{const ids=countries.filter(c=>c.region===r).map(c=>c.iso),active=!allSelected&&ids.length>0&&ids.every(x=>selected.includes(x));return <button type="button" key={r} aria-pressed={active} onClick={()=>setSelected(old=>selectBattleRegion(old,allIds,ids))}>{regionLabels[r]||r}</button>;})}</div><p className="br-wizard-hint">地域は複数選択できます。全世界から地域を選ぶと、その地域に絞り込みます。</p></section>
      <section className="br-wizard-group"><h3>📚 カテゴリー <small>{domains.length} / {domainOptions.length} 選択中</small></h3><div className="br-wizard-choices br-category-choices">{domainOptions.map(([id,label],i)=><button type="button" key={id} aria-pressed={domains.includes(id)} onClick={()=>setDomains(old=>old.includes(id)?old.filter(x=>x!==id):[...old,id])}>{['🌍','⏱','💬','🎨','🌸','💡'][i%6]} {label}</button>)}</div><div className="br-selection-tools"><button type="button" onClick={()=>setDomains(domainOptions.map(([id])=>id))}>全選択</button><button type="button" onClick={()=>setDomains([])}>解除</button></div></section>
-     {(!selected.length||!domains.length)&&<p role="status" className="br-wizard-warning">地域とカテゴリーをそれぞれ1つ以上選択してください。</p>}{!bankLoading&&selected.length>0&&domains.length>0&&!eligibleCount&&<p role="status" className="br-wizard-warning">利用できる問題がありません。地域・カテゴリーを広げるか、基本設定を変更してください。</p>}
+     {(!selected.length||!domains.length)&&<p role="status" className="br-wizard-warning">地域とカテゴリーをそれぞれ1つ以上選択してください。</p>}{!bankLoading&&selected.length>0&&domains.length>0&&!preparedCount&&<p role="status" className="br-wizard-warning">利用できる問題がありません。地域・カテゴリーを広げるか、基本設定を変更してください。</p>}
     </div>}
     {setupStep===2&&<div className="br-wizard-panel br-confirm-settings"><div className="br-confirm-rules">
       {role==='single'?<><section className="br-wizard-group"><h3>👥 チーム数</h3><div className="br-wizard-choices br-cols-7">{[2,3,4,5,6,7,8].map(n=><button type="button" key={n} aria-pressed={names.length===n} onClick={()=>setNames(old=>Array.from({length:n},(_,i)=>old[i]||'TEAM '+(i+1)))}>{n}</button>)}</div><details><summary>チーム名を変更（任意）</summary><div className="br-team-name-grid">{names.map((n,i)=><label key={i}><BattleAvatar slot={i}/><input aria-label={'チーム '+(i+1)+' の名前'} value={n} placeholder={'TEAM '+(i+1)} maxLength={24} onChange={e=>setNames(old=>old.map((x,j)=>i===j?e.target.value:x))}/></label>)}</div></details></section></>:<section className="br-wizard-group"><h3>👥 参加チーム</h3><strong className="br-confirm-big">2〜40 チーム</strong><p>ルーム作成後に6桁コードを共有し、参加者を確認して開始します。</p></section>}
       <section className="br-wizard-group"><h3>🏆 大会ルール</h3><div className="br-confirm-rule-list"><span>⚡ 正解 50〜100 pt / 不正解 +10 pt</span><span>🎁 3正解ごとに宝箱（ポイント交換など）</span><span>✓ 正解は回答後に自動表示</span><span>⏱ {role==='single'?'交代で回答':'各チームが自分のペースで回答'}・制限時間で終了</span></div></section>
      </div><section className="br-summary-panel"><h3>▤ 今回の設定</h3><dl>{summary.map(([k,v])=><div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl></section></div>}
-    <footer className="br-wizard-footer"><button type="button" className="br-subtle" disabled={busy} onClick={stepBack}>← 戻る</button><div className="br-available-count" role="status"><small>{bankLoading?'問題を読み込み中…':'利用可能な問題'}</small><strong>{bankLoading?'…':eligibleCount.toLocaleString()} <span>問</span></strong>{!bankLoading&&<small>最大{Math.min(120,eligibleCount)}問を準備</small>}</div>{setupStep<2?<button type="button" className="br-primary" disabled={busy||!settingsReady} onClick={()=>goSetup(setupStep+1)}>次へ →</button>:<button type="button" className="br-primary" disabled={busy||!settingsReady} onClick={enter}>{busy?'準備中…':role==='single'?'対戦準備 →':'ルーム作成 →'}</button>}</footer>
+    <footer className="br-wizard-footer"><button type="button" className="br-subtle" disabled={busy} onClick={stepBack}>← 戻る</button><div className="br-available-count" role="status"><small>{bankLoading?'問題を読み込み中…':'利用可能な問題'}</small><strong>{bankLoading?'…':eligibleCount.toLocaleString()} <span>問</span></strong>{!bankLoading&&<small>今回 {preparedCount}問を準備</small>}</div>{setupStep<2?<button type="button" className="br-primary" disabled={busy||!settingsReady} onClick={()=>goSetup(setupStep+1)}>次へ →</button>:<button type="button" className="br-primary" disabled={busy||!settingsReady} onClick={enter}>{busy?'準備中…':role==='single'?'対戦準備 →':'ルーム作成 →'}</button>}</footer>
    </>}
    {screen!=='mode'&&screen!=='settings'&&<button type="button" className="br-subtle br-guided-back" disabled={busy} onClick={stepBack}>← 戻る</button>}
   </section>}
