@@ -181,7 +181,7 @@
       "deliveryUrl": "/geography/photos197/tw-2.jpg",
       "sha256": "8372c867a6f751bb823016c8ee0666b73c1cceebd56fca7aee3e0b85eb0b428e"
     },
-    "prompt": "しゃしんの たてものは、うえに いくほど おおきな だんが どう なっている？",
+    "prompt": "しゃしんでは、たかい たてものの おおきな だんは、うえに いくほど どう みえる？",
     "choices": [
       "せまく なっている",
       "ずっと ひろく なっている",
@@ -189,17 +189,17 @@
       "うえには だんが ひとつも ない"
     ],
     "correctIndex": 0,
-    "explanation": "たいぺい101は、したから うえへ いくと、だんの はばが せまく なっていきます。",
+    "explanation": "しゃしんでは、たいぺい101の うえの ほうの だんほど、はばが せまく みえます。",
     "translations": {
       "en": {
-        "prompt": "How do the major stacked sections change toward the top of Taipei 101?",
+        "prompt": "In this photo, how do the major stacked sections of Taipei 101 appear toward the top?",
         "choices": [
           "They become narrower",
           "They become wider throughout",
           "They all have the same width",
           "There are no sections above"
         ],
-        "explanation": "The upper sections of Taipei 101 generally become narrower."
+        "explanation": "The upper sections appear narrower in this view."
       }
     },
     "observationJa": "段状に細くなる高層建築",
@@ -820,31 +820,31 @@
     "id": "tp-original-image-agent5-b12-kh-020",
     "country": "kh",
     "gradeBand": "high",
-    "domain": "japanConnection",
+    "domain": "thinkConnect",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg",
     "localPhotoPin": {
       "deliveryUrl": "/geography/photos197/kh-2.jpg",
       "sha256": "2b804d9d02c8f7a259bcfa10f3db3ae3e34254aa81b0077b4634d086a7af62a2"
     },
-    "prompt": "アンコール・ワットと京都の金閣寺の水辺の写真を比較する。水面に映る建物を歴史的な庭園景観として研究するとき、光の反射以外に調べるべき点は？",
+    "prompt": "アンコール・ワットの前に広がる水面は、建物の反射像を生み出している。この池が造られた当初の役割を研究するために最も有用な証拠は？",
     "choices": [
-      "撮影者のカメラのメーカー",
-      "建物の名称の文字数",
-      "画像の保存形式だけ",
-      "水辺と建物の配置の歴史的な意図"
+      "現在の観光客の服装",
+      "写真の解像度",
+      "現在の空の色",
+      "造営時期や水路の跡を示す考古学・歴史資料"
     ],
     "correctIndex": 3,
-    "explanation": "水面と建物の配置の意味は文化や時代によって異なります。設計・造営の記録や庭園の歴史を調べることが大切です。",
+    "explanation": "現在の景観だけでは池の当初の用途を確定できません。造営の年代、水路の遺構、歴史資料を組み合わせて調べます。",
     "translations": {
       "en": {
-        "prompt": "When comparing views of Angkor Wat and Kyoto's Kinkakuji reflected in water as historic landscapes, what should be investigated beyond optics?",
+        "prompt": "The water in front of Angkor Wat reflects the temple. What evidence would best help researchers establish the pond's original purpose?",
         "choices": [
-          "The photographer's camera brand",
-          "The length of the building names",
-          "Only the image file format",
-          "The historical intent behind the placement of buildings and water"
+          "Present-day visitors' clothing",
+          "Image resolution",
+          "The current sky color",
+          "Archaeological and historical evidence of construction dates and former water channels"
         ],
-        "explanation": "The cultural meaning of water and architecture may differ by period and place. Historical planning and landscape records are important."
+        "explanation": "The current view alone cannot establish original use. Construction dates, water-channel remains and historical records can help."
       }
     },
     "observationJa": "建物と水面に映る反射像",
