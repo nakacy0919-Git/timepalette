@@ -46837,5 +46837,1061 @@
       "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
     }
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ma-g1",
+    "country": "ma",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kasbah_ait_ben_haddou.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ma-2.jpg",
+      "sha256": "62b1c3aa4d87e5f0e6a9c84bcfb5ff9ad3fb110f529e97e6919ce2e945b46487"
+    },
+    "prompt": "アイット・ベン・ハドゥの共同作業場で行われた脱穀とは、何をする作業？",
+    "choices": [
+      "穂から穀粒を取り離す",
+      "穀粒を粉にひく",
+      "穀粒を水で煮る",
+      "穀粒を畑にまく"
+    ],
+    "correctIndex": 0,
+    "explanation": "脱穀は穂などから穀粒を分離する作業である。集落には農作業のための共同空間もあった。",
+    "translations": {
+      "en": {
+        "prompt": "Aït-Ben-Haddou had communal threshing areas. What does threshing do?",
+        "choices": [
+          "Separates grain from the stalks",
+          "Grinds grain into flour",
+          "Boils grain in water",
+          "Sows grain in fields"
+        ],
+        "explanation": "Threshing separates grain from the harvested plant. The settlement had communal agricultural spaces."
+      }
+    },
+    "observationJa": "モロッコ・アイット・ベン・ハドゥ",
+    "observationEn": "Kasbah ait ben haddou",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/444",
+    "photoReview": {
+      "location": "Kasbah ait ben haddou",
+      "author": "hossienour",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source checked for factual context; no claim that the answer is visible."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ma-g2",
+    "country": "ma",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_Panorama_Taza_Morocco_Nov25_A7CR_09655-62_PanoC.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ma-1.jpg",
+      "sha256": "4078847e95cd7f6f927f9807d756de24002e60a6df18d3a2ca29798c2ac8e945"
+    },
+    "prompt": "モロッコと日本は1956年に外交関係を樹立した。2026年は樹立から何周年？",
+    "choices": [
+      "90周年",
+      "70周年",
+      "60周年",
+      "80周年"
+    ],
+    "correctIndex": 1,
+    "explanation": "2026年は両国の外交関係樹立70周年にあたる。写真はモロッコの都市タザである。",
+    "translations": {
+      "en": {
+        "prompt": "Japan and Morocco established diplomatic relations in 1956. Which anniversary fell in 2026?",
+        "choices": [
+          "90th",
+          "70th",
+          "60th",
+          "80th"
+        ],
+        "explanation": "2026 marked 70 years of diplomatic relations. The photograph shows the Moroccan city of Taza."
+      }
+    },
+    "observationJa": "モロッコ・タザの街並み",
+    "observationEn": "South Panorama Taza Morocco Nov25 A7CR 09655-62 PanoC",
+    "contentSourceUrl": "https://www.mofa.go.jp/press/release/pressite_000001_02438.html",
+    "photoReview": {
+      "location": "South Panorama Taza Morocco Nov25 A7CR 09655-62 PanoC",
+      "author": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.\n\n\n\nPlease do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source checked for factual context; no claim that the answer is visible."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-es-g3",
+    "country": "es",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alhambra_Granada_Spain.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/es-1.jpg",
+      "sha256": "9fbe4e5eb905f4df37f0f590f7f02774f4c6a6775edb410367c6a2521d23e92d"
+    },
+    "prompt": "アルハンブラとヘネラリフェの庭園では、水が装飾だけでなく農業にも利用された。庭園を維持する重要な技術は？",
+    "choices": [
+      "地下鉱石を採掘する技術",
+      "風力を利用した航海技術",
+      "水を計画的に配分する灌漑技術",
+      "海水を使う潮力発電技術"
+    ],
+    "correctIndex": 2,
+    "explanation": "灌漑設備は庭園や菜園に水を供給し、水と植物を組み合わせた景観を支えた。",
+    "translations": {
+      "en": {
+        "prompt": "Water served both decorative and agricultural purposes at the Alhambra and Generalife. Which technology maintained the gardens?",
+        "choices": [
+          "Underground mining",
+          "Wind-powered navigation",
+          "Irrigation systems distributing water",
+          "Tidal power generation"
+        ],
+        "explanation": "Irrigation supplied gardens and vegetable plots."
+      }
+    },
+    "observationJa": "アルハンブラ宮殿",
+    "observationEn": "Alhambra",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/314/",
+    "photoReview": {
+      "location": "Alhambra",
+      "author": "Mgimelfarb",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source checked for factual context; no claim that the answer is visible."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-lb-g4",
+    "country": "lb",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pano_Baalbek_1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lb-2.jpg",
+      "sha256": "de67dad9ff17dbe3134e87cddb33a6ab15a1b2d373af1b35c1165c78e822d380"
+    },
+    "prompt": "バールベックのユピテル神殿の柱は約20メートルあった。縮尺1:100の模型では柱の高さは何センチ？",
+    "choices": [
+      "2センチ",
+      "100センチ",
+      "200センチ",
+      "20センチ"
+    ],
+    "correctIndex": 3,
+    "explanation": "20メートルは2,000センチ。100分の1にすると20センチになる。",
+    "translations": {
+      "en": {
+        "prompt": "The columns of Baalbek's Temple of Jupiter were about 20 metres tall. How tall would they be in a 1:100 model?",
+        "choices": [
+          "2 cm",
+          "100 cm",
+          "200 cm",
+          "20 cm"
+        ],
+        "explanation": "Twenty metres is 2,000 centimetres; dividing by 100 gives 20 centimetres."
+      }
+    },
+    "observationJa": "レバノンの景観（Pano Baalbek 1）",
+    "observationEn": "Pano Baalbek 1",
+    "contentSourceUrl": "https://whc.unesco.org/pg.cfm?cid=31&id_site=294",
+    "photoReview": {
+      "location": "Pano Baalbek 1",
+      "author": "Eusebius",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source checked for factual context; no claim that the answer is visible."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-et-g5",
+    "country": "et",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Simien_National_Park-139421.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/et-2.jpg",
+      "sha256": "4974c6acf675c4728ffc16f30961582ab37a2031b2cfb0c4111426f43f020cef"
+    },
+    "prompt": "シミエン山地に固有のワリアアイベックスについて、固有種という言葉は何を意味する？",
+    "choices": [
+      "自然分布が特定の地域に限られる種",
+      "世界の全大陸に分布する種",
+      "人間によって品種改良された種",
+      "一年ごとに別の種に変化する動物"
+    ],
+    "correctIndex": 0,
+    "explanation": "ワリアアイベックスはシミエン山地に固有の野生のヤギであり、生息地の保全が重要である。",
+    "translations": {
+      "en": {
+        "prompt": "The Walia ibex is endemic to the Simien Mountains. What does endemic mean?",
+        "choices": [
+          "Naturally restricted to a particular region",
+          "Distributed across every continent",
+          "Created by selective breeding",
+          "Changing into another species each year"
+        ],
+        "explanation": "The Walia ibex is a wild goat with a restricted natural range."
+      }
+    },
+    "observationJa": "シミエン国立公園",
+    "observationEn": "Simien National Park",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/9/",
+    "photoReview": {
+      "location": "Simien National Park",
+      "author": "Guy Debonnet",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source checked for factual context; no claim that the answer is visible."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-tl-g6",
+    "country": "tl",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tl-1.jpg",
+      "sha256": "8e7cde3423d3f4a6c0d563ff666756f807e9db4258f95d2a178873090c302f3f"
+    },
+    "prompt": "東ティモールが独立を回復し、日本が同じ日に外交関係を樹立した年は？",
+    "choices": [
+      "2022年",
+      "2002年",
+      "1992年",
+      "2012年"
+    ],
+    "correctIndex": 1,
+    "explanation": "2002年5月20日、日本は独立回復と同じ日に外交関係を樹立した。写真はディリの景観である。",
+    "translations": {
+      "en": {
+        "prompt": "In which year did Timor-Leste restore independence and establish diplomatic relations with Japan on the same day?",
+        "choices": [
+          "2022",
+          "2002",
+          "1992",
+          "2012"
+        ],
+        "explanation": "Diplomatic relations began on 20 May 2002. The photograph shows Dili."
+      }
+    },
+    "observationJa": "クリスト・レイ",
+    "observationEn": "Cristo Rei of Dili",
+    "contentSourceUrl": "https://www.mofa.go.jp/region/asia-paci/e_timor/data.html",
+    "photoReview": {
+      "location": "Cristo Rei of Dili",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source checked for factual context; no claim that the answer is visible."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ml-g7",
+    "country": "ml",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timbuktu_Mosque_Sankore.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ml-1.jpg",
+      "sha256": "dc3bee17bbf4a4cb31f2d1d42d5d966baf745fa1969e319972ac1d660b36ecd4"
+    },
+    "prompt": "トンブクトゥでは塩や金などに加えて写本も取引された。写本は主にどのように作られた？",
+    "choices": [
+      "活字で大量に印刷する",
+      "写真をデジタル化する",
+      "文字を手で書き写して作る",
+      "音声をテープに記録する"
+    ],
+    "correctIndex": 2,
+    "explanation": "写本は手書きの書物であり、学問や知識の交流を伝える資料でもある。",
+    "translations": {
+      "en": {
+        "prompt": "Manuscripts were traded in Timbuktu alongside salt and gold. How were these manuscripts made?",
+        "choices": [
+          "By mass-printing with movable type",
+          "By digitizing photographs",
+          "By copying text by hand",
+          "By recording sound on tape"
+        ],
+        "explanation": "Manuscripts were handwritten documents that also preserved intellectual exchanges."
+      }
+    },
+    "observationJa": "トンブクトゥ",
+    "observationEn": "Timbuktu",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/119",
+    "photoReview": {
+      "location": "Timbuktu",
+      "author": "Senani P",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source checked for factual context; no claim that the answer is visible."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-by-g8",
+    "country": "by",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9C%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BC%D0%BA%D0%B0.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/by-2.jpg",
+      "sha256": "4c34d3e2d105559b92a374c8542542ce7ae7576fc3d32ed2d3e7171871604757"
+    },
+    "prompt": "ミール城に見られる三つの建築様式を、この城が影響を受けた順序に並べると？",
+    "choices": [
+      "バロック→ゴシック→ルネサンス",
+      "ルネサンス→バロック→ゴシック",
+      "ゴシック→バロック→ルネサンス",
+      "ゴシック→ルネサンス→バロック"
+    ],
+    "correctIndex": 3,
+    "explanation": "ミール城はゴシック様式で建設が始まり、その後ルネサンス、バロックの影響を受けた。",
+    "translations": {
+      "en": {
+        "prompt": "In which order did the three architectural styles influence Mir Castle?",
+        "choices": [
+          "Baroque → Gothic → Renaissance",
+          "Renaissance → Baroque → Gothic",
+          "Gothic → Baroque → Renaissance",
+          "Gothic → Renaissance → Baroque"
+        ],
+        "explanation": "The castle began in the Gothic style and was later influenced by Renaissance and Baroque design."
+      }
+    },
+    "observationJa": "ベラルーシの景観（Комплекс Мирского замка）",
+    "observationEn": "Комплекс Мирского замка",
+    "contentSourceUrl": "https://whc.unesco.org/pg.cfm?cid=31&id_site=625",
+    "photoReview": {
+      "location": "Комплекс Мирского замка",
+      "author": "Вадзім Новикаў",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source checked for factual context; no claim that the answer is visible."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-uz-g9",
+    "country": "uz",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Registan_Samarkand.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uz-1.jpg",
+      "sha256": "24c9bcc1f99ca767b1c4b05b91ecbbf2400475cd8f29180122663128aad3689b"
+    },
+    "prompt": "サマルカンドはザラフシャン川の谷にあるオアシスに発展した。乾燥地域の交易都市にとってオアシスの重要な役割は？",
+    "choices": [
+      "水や食料を得られる中継地点になる",
+      "海の港として使える",
+      "氷河の水を海に直接流す",
+      "海水から塩を作る場所になる"
+    ],
+    "correctIndex": 0,
+    "explanation": "オアシスでは水を確保できるため、定住や交易路の中継が可能になった。",
+    "translations": {
+      "en": {
+        "prompt": "Samarkand developed in an oasis in the Zerafshan River valley. Why were oases important to trade routes through dry regions?",
+        "choices": [
+          "They provided stopping points with water and food",
+          "They served as seaports",
+          "They drained glaciers directly into the sea",
+          "They produced salt from seawater"
+        ],
+        "explanation": "Oases provided water for settlements and travelers."
+      }
+    },
+    "observationJa": "サマルカンド",
+    "observationEn": "Samarkand",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/603",
+    "photoReview": {
+      "location": "Samarkand",
+      "author": "Euyasik",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source checked for factual context; no claim that the answer is visible."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ci-g10",
+    "country": "ci",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ville_historique_de_Grand-Bassam.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ci-1.jpg",
+      "sha256": "aa8a628450f7d6eecb49fc2dbb6080331724138033a3744ea5554bd1eb5ee9b8"
+    },
+    "prompt": "グラン・バッサムの歴史地区には植民地建築とンジマの漁村がともに残る。保存の対象として適切なのは？",
+    "choices": [
+      "観光客向けの商業施設だけ",
+      "異なる歴史を持つ建物と地域の暮らしの両方",
+      "植民地時代の建物だけ",
+      "現在使われていない建物だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "歴史地区の価値は植民地建築と地域社会の歴史の両方に関係する。",
+    "translations": {
+      "en": {
+        "prompt": "Grand-Bassam contains colonial architecture and an N'zima fishing village. What should conservation consider?",
+        "choices": [
+          "Only tourist businesses",
+          "Both buildings with different histories and local community life",
+          "Only colonial buildings",
+          "Only unused buildings"
+        ],
+        "explanation": "The heritage includes both architecture and community history."
+      }
+    },
+    "observationJa": "歴史都市グラン・バッサム",
+    "observationEn": "Historic Town of Grand-Bassam",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1322",
+    "photoReview": {
+      "location": "Historic Town of Grand-Bassam",
+      "author": "Jojoy99",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source checked for factual context; no claim that the answer is visible."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-rw-g11",
+    "country": "rw",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyungwe_National_Park,_Rwanda.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/rw-1.jpg",
+      "sha256": "478f93c14506d2494fdee08e7855c786d5a5b0e98bdc8128bc15b32958d5002e"
+    },
+    "prompt": "JICAが支援したルスモの国境施設では、ルワンダとタンザニア間の手続きを効率化した。改善の効果を測る直接的な指標は？",
+    "choices": [
+      "両国の平均標高",
+      "国内の学校の授業時間",
+      "貨物車の国境通過にかかる時間",
+      "首都の公園の面積"
+    ],
+    "correctIndex": 2,
+    "explanation": "通関などの手続きの効率化は国境通過時間で評価できる。写真はルワンダの国立公園で、国境施設ではない。",
+    "translations": {
+      "en": {
+        "prompt": "JICA supported more efficient border procedures at Rusumo between Rwanda and Tanzania. Which indicator measures that improvement directly?",
+        "choices": [
+          "Mean elevation of both countries",
+          "Duration of school lessons",
+          "Time taken for freight vehicles to cross the border",
+          "Area of parks in the capital"
+        ],
+        "explanation": "Crossing time measures procedural efficiency. The photograph shows a national park, not the border facility."
+      }
+    },
+    "observationJa": "ニュングウェ国立公園",
+    "observationEn": "Nyungwe National Park",
+    "contentSourceUrl": "https://www.jica.go.jp/english/overseas/rwanda/information/press/2026/1581379_71005.html",
+    "photoReview": {
+      "location": "Nyungwe National Park",
+      "author": "travelmag.com",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source checked for factual context; no claim that the answer is visible."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-py-g12",
+    "country": "py",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PMa_000004_PY_Trinidad.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/py-1.jpg",
+      "sha256": "ea507920312c348cecfd07474a7bb1df9aeed046f285f904cf1c4ca64dc78db5"
+    },
+    "prompt": "1959年、日本とパラグアイが結んだ政府間移住協定は、主にどのような人の移動に関係する？",
+    "choices": [
+      "パラグアイから日本への短期観光",
+      "両国間の航空機の乗り継ぎ",
+      "南極への研究者の派遣",
+      "日本からパラグアイへの移住"
+    ],
+    "correctIndex": 3,
+    "explanation": "協定は日本人のパラグアイへの移住に関するものである。写真はパラグアイの歴史遺跡である。",
+    "translations": {
+      "en": {
+        "prompt": "The 1959 migration agreement between Japan and Paraguay mainly concerned which movement of people?",
+        "choices": [
+          "Short tourist visits from Paraguay to Japan",
+          "Airline transfers",
+          "Sending researchers to Antarctica",
+          "Migration from Japan to Paraguay"
+        ],
+        "explanation": "The agreement concerned Japanese migration to Paraguay. The photo shows a historical site."
+      }
+    },
+    "observationJa": "ラ・サンティシマ・トリニダ・デ・パラナ",
+    "observationEn": "Jesuit Mission of La Santísima Trinidad de Paraná",
+    "contentSourceUrl": "https://www.jica.go.jp/overseas/paraguay/activities/immigrant/01.html",
+    "photoReview": {
+      "location": "Jesuit Mission of La Santísima Trinidad de Paraná",
+      "author": "PMRMaeyaert",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source checked for factual context; no claim that the answer is visible."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ba-g13",
+    "country": "ba",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bridge_of_mostar.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ba.jpg",
+      "sha256": "d632fb96b6333c7beb1c82c6f2d5cf726d815d2d51e16e622cd7aaa2ff18165b"
+    },
+    "prompt": "再建されたモスタルの旧橋を、ユネスコは多様な背景を持つ人々の共存の象徴と評価している。この評価に合う活動は？",
+    "choices": [
+      "異なる地域の住民が共同で橋の歴史を学ぶ",
+      "一つの集団だけが橋の歴史を伝える",
+      "橋を渡る人の文化的背景を限定する",
+      "異なる住民同士の交流をなくす"
+    ],
+    "correctIndex": 0,
+    "explanation": "共同学習は多様な人々の相互理解を促す活動である。",
+    "translations": {
+      "en": {
+        "prompt": "UNESCO recognizes Mostar's rebuilt bridge as a symbol of coexistence. Which activity reflects this value?",
+        "choices": [
+          "Residents from different communities study the bridge together",
+          "Only one group presents its history",
+          "Limit access by cultural background",
+          "End contact between communities"
+        ],
+        "explanation": "Shared learning can promote coexistence and understanding."
+      }
+    },
+    "observationJa": "モスタル旧市街と古橋",
+    "observationEn": "Old Bridge Area of Mostar",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/946",
+    "photoReview": {
+      "location": "Old Bridge Area of Mostar",
+      "author": "Vikiçizer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source checked for factual context; no claim that the answer is visible."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ar-g14",
+    "country": "ar",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:017_Iguazu_Falls_Argentina_side_-_Iguaz%C3%BA_National_Park_landscape.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ar-2.jpg",
+      "sha256": "fa10036ba92730ebceb72696447f8419617f419a52c1b629d7a7c8b6ef9c2871"
+    },
+    "prompt": "アルゼンチンの イグアスの たきの ように、みずが たくさん おちる けしきを みました。『おちる』を あらわす えいごは？",
+    "choices": [
+      "float",
+      "fall",
+      "rise",
+      "freeze"
+    ],
+    "correctIndex": 1,
+    "explanation": "fall は たかい ところから おちる ことを あらわします。",
+    "translations": {
+      "en": {
+        "prompt": "At Iguazú Falls in Argentina, water moves downward. Which verb means to drop downward?",
+        "choices": [
+          "Float",
+          "Fall",
+          "Rise",
+          "Freeze"
+        ],
+        "explanation": "Fall means to move downward."
+      }
+    },
+    "observationJa": "アルゼンチンの景観（017 Iguazu Falls Argentina side - Iguazú National Park landscape）",
+    "observationEn": "017 Iguazu Falls Argentina side - Iguazú National Park landscape",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:017_Iguazu_Falls_Argentina_side_-_Iguaz%C3%BA_National_Park_landscape.jpg",
+    "photoReview": {
+      "location": "017 Iguazu Falls Argentina side - Iguazú National Park landscape",
+      "author": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ws-g15",
+    "country": "ws",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:To_Sua_Ocean_Trench,_Upolu,_Samoa_-_August_2016.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ws-1.jpg",
+      "sha256": "fe3e7ce7e35a2a79815afc7275ec286cb192f4ea79762a5caabc635272e0f4d9"
+    },
+    "prompt": "サモアの みずべを しょうかいするとき、『およぐ』を あらわす えいごは？",
+    "choices": [
+      "walk",
+      "jump",
+      "swim",
+      "climb"
+    ],
+    "correctIndex": 2,
+    "explanation": "swim は みずの なかを およぐ ことです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English verb means moving through water using your body, as at a swimming spot in Samoa?",
+        "choices": [
+          "Walk",
+          "Jump",
+          "Swim",
+          "Climb"
+        ],
+        "explanation": "Swim means to move through water using your body."
+      }
+    },
+    "observationJa": "サモアの景観（To Sua Ocean Trench, Upolu, Samoa - August 2016）",
+    "observationEn": "To Sua Ocean Trench, Upolu, Samoa - August 2016",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:To_Sua_Ocean_Trench,_Upolu,_Samoa_-_August_2016.jpg",
+    "photoReview": {
+      "location": "To Sua Ocean Trench, Upolu, Samoa - August 2016",
+      "author": "Rickard Törnblad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-gb-g16",
+    "country": "gb",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stonehenge,_United_Kingdom..jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gb-1.jpg",
+      "sha256": "b841b2bdb610051e55d8e94ed70be8c63e967874ab0cf33d5847009957f4568c"
+    },
+    "prompt": "ストーンヘンジの おおきな いしを くらべます。ほんとうの たかさを くらべるために、しゃしんだけでなく なにが あると よい？",
+    "choices": [
+      "いしの なまえの もじすう",
+      "しゃしんを とった ひとの なまえ",
+      "しゃしんの わくの いろ",
+      "いしの たかさを はかった きろく"
+    ],
+    "correctIndex": 3,
+    "explanation": "しゃしんでは とりかたで おおきさが ちがって みえるので、はかった きろくが やくだちます。",
+    "translations": {
+      "en": {
+        "prompt": "What would help compare the actual heights of the stones at Stonehenge?",
+        "choices": [
+          "The number of letters in stone names",
+          "The photographer's name",
+          "The photo frame's color",
+          "Records of measured stone heights"
+        ],
+        "explanation": "Measured heights are useful because perspective changes apparent size."
+      }
+    },
+    "observationJa": "ストーンヘンジ",
+    "observationEn": "Stonehenge",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Stonehenge,_United_Kingdom..jpg",
+    "photoReview": {
+      "location": "Stonehenge",
+      "author": "Sherpalibre",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-sa-g17",
+    "country": "sa",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_at_Hegra_(Madain_Salih),_Saudi_Arabia_(3).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sa-2.jpg",
+      "sha256": "5e588a03b15075acc5f2d335300ac6daa01a830880dab575369356c12adae9fa"
+    },
+    "prompt": "ヘグラの いわの けしきを えいごで しょうかいします。『いわ』は どの ことば？",
+    "choices": [
+      "rock",
+      "rope",
+      "root",
+      "roof"
+    ],
+    "correctIndex": 0,
+    "explanation": "rock は いわを あらわします。",
+    "translations": {
+      "en": {
+        "prompt": "Which word means a mass of stone like those in Hegra?",
+        "choices": [
+          "Rock",
+          "Rope",
+          "Root",
+          "Roof"
+        ],
+        "explanation": "Rock means a mass of solid stone."
+      }
+    },
+    "observationJa": "サウジアラビアの景観（Landscape at Hegra (Madain Salih), Saudi Arabia (3)）",
+    "observationEn": "Landscape at Hegra (Madain Salih), Saudi Arabia (3)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_at_Hegra_(Madain_Salih),_Saudi_Arabia_(3).jpg",
+    "photoReview": {
+      "location": "Landscape at Hegra (Madain Salih), Saudi Arabia (3)",
+      "author": "Richard Mortel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-mc-g18",
+    "country": "mc",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hafen_und_Felsen_von_Monaco-La_Turbie.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mc-2.jpg",
+      "sha256": "d0b7a71d926cddb7145769a6ced0f7bbc2f6fd6f08b6c623b399b3601d55f7d6"
+    },
+    "prompt": "モナコの みなとを うえから みた しゃしんです。ふねの かずを しらべる とき、いちばん よい ほうほうは？",
+    "choices": [
+      "しゃしんの たての ながさを はかる",
+      "おなじ ふねを にど かぞえないように じゅんに かぞえる",
+      "ふねの なまえだけを しらべる",
+      "ふねの いろだけを きろくする"
+    ],
+    "correctIndex": 1,
+    "explanation": "じゅんに かぞえると、かぞえもれや にじゅうに かぞえる まちがいを へらせます。",
+    "translations": {
+      "en": {
+        "prompt": "How can you count boats in an overview photograph of Monaco's harbor accurately?",
+        "choices": [
+          "Measure the photo's height",
+          "Count systematically without counting a boat twice",
+          "Look up only boat names",
+          "Record only boat colors"
+        ],
+        "explanation": "Systematic counting reduces missed or double-counted boats."
+      }
+    },
+    "observationJa": "モナコの景観（Hafen und Felsen von Monaco-La Turbie）",
+    "observationEn": "Hafen und Felsen von Monaco-La Turbie",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Hafen_und_Felsen_von_Monaco-La_Turbie.jpg",
+    "photoReview": {
+      "location": "Hafen und Felsen von Monaco-La Turbie",
+      "author": "Tobi 87",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-mu-g19",
+    "country": "mu",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Morne_Peninsula_in_Mauritius_(53697779236).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mu-1.jpg",
+      "sha256": "c1214fee7ed4882ffc325a75a08ac0a21931af1d1838417c8745afe816f49be3"
+    },
+    "prompt": "ル・モーン半島を紹介する英文に peninsula とある。島との違いは？",
+    "choices": [
+      "水面より下に完全に沈んでいる",
+      "周囲の海が必ず淡水である",
+      "陸地の一部がより大きな陸地とつながっている",
+      "すべての側面が陸地に囲まれる"
+    ],
+    "correctIndex": 2,
+    "explanation": "peninsula は半島で、周囲の多くを水に囲まれながら陸地とつながる。",
+    "translations": {
+      "en": {
+        "prompt": "What distinguishes a peninsula, such as Le Morne, from an island?",
+        "choices": [
+          "It lies entirely below water",
+          "The surrounding sea must be freshwater",
+          "It remains connected to a larger landmass",
+          "It is surrounded entirely by land"
+        ],
+        "explanation": "A peninsula projects into water while remaining connected to land."
+      }
+    },
+    "observationJa": "モーリシャスの景観（Le Morne Peninsula in Mauritius (53697779236)）",
+    "observationEn": "Le Morne Peninsula in Mauritius (53697779236)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Morne_Peninsula_in_Mauritius_(53697779236).jpg",
+    "photoReview": {
+      "location": "Le Morne Peninsula in Mauritius (53697779236)",
+      "author": "\"dronepicr\"",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ht-g20",
+    "country": "ht",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sans-Souci_Palace,_National_History_Park,_Haiti.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ht-2.jpg",
+      "sha256": "444f51ee8c65383b9d6710604b8c44d0ec7d6b83325072bb35cfb08bd64e686b"
+    },
+    "prompt": "ハイチのサン・スーシ宮殿を紹介するフランス語の palais は何を意味する？",
+    "choices": [
+      "市場",
+      "港",
+      "橋",
+      "宮殿"
+    ],
+    "correctIndex": 3,
+    "explanation": "palais は宮殿を意味するフランス語である。",
+    "translations": {
+      "en": {
+        "prompt": "What does the French word palais mean in Palais Sans-Souci in Haiti?",
+        "choices": [
+          "Market",
+          "Harbor",
+          "Bridge",
+          "Palace"
+        ],
+        "explanation": "Palais is the French word for palace."
+      }
+    },
+    "observationJa": "サン＝スーシ宮殿",
+    "observationEn": "Sans-Souci Palace",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sans-Souci_Palace,_National_History_Park,_Haiti.jpg",
+    "photoReview": {
+      "location": "Sans-Souci Palace",
+      "author": "Didier Moïse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ao-g21",
+    "country": "ao",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desfile_Provincial_do_Carnaval_em_Mbanza_Kongo.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ao-2.jpg",
+      "sha256": "60feb5e9ca6dc160cb54d700e100ae7f0dd21b334a9ffe8d9d1b73da2cfd4f49"
+    },
+    "prompt": "ムバンザ・コンゴを紹介する英文に former capital とある。former はこの文脈でどんな意味？",
+    "choices": [
+      "以前の",
+      "現在の",
+      "将来の",
+      "隣接する"
+    ],
+    "correctIndex": 0,
+    "explanation": "former capital はかつての首都を意味する。",
+    "translations": {
+      "en": {
+        "prompt": "In the phrase former capital describing Mbanza Kongo, what does former mean?",
+        "choices": [
+          "Previous",
+          "Current",
+          "Future",
+          "Neighboring"
+        ],
+        "explanation": "Former capital means a city that was a capital in the past."
+      }
+    },
+    "observationJa": "ンバンザ・コンゴ",
+    "observationEn": "Mbanza Kongo",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Desfile_Provincial_do_Carnaval_em_Mbanza_Kongo.jpg",
+    "photoReview": {
+      "location": "Mbanza Kongo",
+      "author": "André Semeador",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-zm-g22",
+    "country": "zm",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lower_Zambezi,_Zambia_(2518067857).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zm-2.jpg",
+      "sha256": "12576e0e4751972c81612d5455667e9c6a4f659a8db825b1ff8f642306f22794"
+    },
+    "prompt": "ザンベジがわの けしきを 8じ40ぷんから 20ぷん かんさつします。おわるのは？",
+    "choices": [
+      "9じ20ぷん",
+      "9じ",
+      "8じ50ぷん",
+      "9じ10ぷん"
+    ],
+    "correctIndex": 1,
+    "explanation": "8じ40ぷんに 20ぷんを たすと 9じです。",
+    "translations": {
+      "en": {
+        "prompt": "An observation of the Zambezi River starts at 8:40 and lasts 20 minutes. When does it finish?",
+        "choices": [
+          "9:20",
+          "9:00",
+          "8:50",
+          "9:10"
+        ],
+        "explanation": "Adding 20 minutes to 8:40 gives 9:00."
+      }
+    },
+    "observationJa": "ローワー・ザンベジ国立公園",
+    "observationEn": "Lower Zambezi National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lower_Zambezi,_Zambia_(2518067857).jpg",
+    "photoReview": {
+      "location": "Lower Zambezi National Park",
+      "author": "Joachim Huber from Switzerland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-er-g23",
+    "country": "er",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asmara_City_Eritrea.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/er-1.jpg",
+      "sha256": "ff1ba7e8e060119b36451542a7e3410f64e65b6704701cd1e96ba08abcd7fcd7"
+    },
+    "prompt": "アスマラの近代建築を調べるとき、植民地期の設計者の記録に加えて地元の人々の証言を集める意義は？",
+    "choices": [
+      "記録の作成年代を調べなくてよくする",
+      "建物の材料をすべて同一と判断する",
+      "建設や利用の経験を異なる立場から理解する",
+      "建物の高さを証言だけで正確に求める"
+    ],
+    "correctIndex": 2,
+    "explanation": "設計記録と利用者・住民の証言は異なる側面を伝える。",
+    "translations": {
+      "en": {
+        "prompt": "Why collect residents' accounts alongside colonial-era architects' records when studying modernist Asmara?",
+        "choices": [
+          "To avoid checking record dates",
+          "To conclude all buildings use identical materials",
+          "To understand construction and use from different perspectives",
+          "To measure height precisely from testimony alone"
+        ],
+        "explanation": "Different sources reveal multiple perspectives on urban history."
+      }
+    },
+    "observationJa": "アスマラの近代建築",
+    "observationEn": "Modernist Asmara",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Asmara_City_Eritrea.jpg",
+    "photoReview": {
+      "location": "Modernist Asmara",
+      "author": "Robel Weldeab",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained learning task."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-cv-g24",
+    "country": "cv",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Football_on_a_beach_in_Cidade_Velha,_Cabo_Verde.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cv-2.jpg",
+      "sha256": "a297b98cce9dcf06a61018c344aea62c8c8e015dc1e9e6933a08820eb02ca852"
+    },
+    "prompt": "カーボベルデの砂浜でサッカーをする子どもたちの写真から、国内の子ども全体の遊びの傾向を調べたい。適切な方法は？",
+    "choices": [
+      "写真の3人の行動を全国の傾向とみなす",
+      "撮影地だけの天気を記録する",
+      "ボールの色から人気の競技を推定する",
+      "複数の地域や年齢層の子どもから遊びについて調査する"
+    ],
+    "correctIndex": 3,
+    "explanation": "一枚の写真は限られた場面を示す。全国の傾向を調べるには幅広い対象から情報を集める必要がある。",
+    "translations": {
+      "en": {
+        "prompt": "A photo shows children playing football in Cabo Verde. How could you investigate play habits nationwide?",
+        "choices": [
+          "Treat the three children's activity as a national trend",
+          "Record only the local weather",
+          "Infer the favorite sport from ball color",
+          "Survey children across regions and age groups"
+        ],
+        "explanation": "Nationwide conclusions require broader sampling than one photograph."
+      }
+    },
+    "observationJa": "カーボベルデの景観（Football on a beach in Cidade Velha, Cabo Verde）",
+    "observationEn": "Football on a beach in Cidade Velha, Cabo Verde",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Football_on_a_beach_in_Cidade_Velha,_Cabo_Verde.jpg",
+    "photoReview": {
+      "location": "Football on a beach in Cidade Velha, Cabo Verde",
+      "author": "Loulesanggg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained learning task."
   }
 ]
