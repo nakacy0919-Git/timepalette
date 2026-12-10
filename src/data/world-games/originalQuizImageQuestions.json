@@ -35312,5 +35312,797 @@
       "reviewDate": "2026-12-10"
     },
     "editorialNote": "Location context photo; fact or educational application supported by the linked institutional source; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-sy-c",
+    "country": "sy",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Damascus,_Syria,_Street_in_the_Old_City_of_Damascus.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sy-1.jpg",
+      "sha256": "47f6919c229996372f7ca556d79203aea4d6b67ef3c38d234d1f2585203ae7da"
+    },
+    "prompt": "ダマスカス旧市街の商店街で、店主に昔の商売について聞きたい。地域の暮らしを理解するために最も適切な質問は？",
+    "choices": [
+      "この通りでの商売は昔と比べてどう変わりましたか？",
+      "世界で一番古い店はどれですか？",
+      "この店の売上だけを教えてください。",
+      "観光客に人気の店だけ教えてください。"
+    ],
+    "correctIndex": 0,
+    "explanation": "昔と現在を比較する質問は、住民自身の経験を通して地域の変化を知る手掛かりになる。",
+    "translations": {
+      "en": {
+        "prompt": "You want to interview a shopkeeper in historic Damascus. Which question best explores local everyday life?",
+        "choices": [
+          "How has trading on this street changed over time?",
+          "Which is the oldest shop in the world?",
+          "Could you tell me only your sales figures?",
+          "Which shops are popular only with tourists?"
+        ],
+        "explanation": "Comparing past and present helps us understand change through residents' own experiences."
+      }
+    },
+    "observationJa": "シリアの景観（Damascus, Syria, Street in the Old City of Damascus）",
+    "observationEn": "Damascus, Syria, Street in the Old City of Damascus",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Damascus,_Syria,_Street_in_the_Old_City_of_Damascus.jpg",
+    "photoReview": {
+      "location": "Damascus, Syria, Street in the Old City of Damascus",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ps-c",
+    "country": "ps",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity,_Bethlehem,_Palestine.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ps-1.jpg",
+      "sha256": "46a0a4a1cbd06d44a8f7818af1c2f610e983e1dd2edc249cead9d789affd8c73"
+    },
+    "prompt": "ベツレヘムの きょうかいを 10じ45ふんに けんがくしはじめ、11じ15ふんに おわる よていです。なんぷん けんがくしますか？",
+    "choices": [
+      "60ぷん",
+      "30ぷん",
+      "15ぷん",
+      "45ぷん"
+    ],
+    "correctIndex": 1,
+    "explanation": "10じ45ふんから11じまで15ふん、そのあと15ふんで、あわせて30ぷん。",
+    "translations": {
+      "en": {
+        "prompt": "A planned visit to the church in Bethlehem starts at 10:45 and ends at 11:15. How long is it?",
+        "choices": [
+          "60 minutes",
+          "30 minutes",
+          "15 minutes",
+          "45 minutes"
+        ],
+        "explanation": "There are 15 minutes until 11:00 and another 15 minutes until 11:15."
+      }
+    },
+    "observationJa": "ベツレヘムの降誕教会",
+    "observationEn": "Church of the Nativity, Bethlehem",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity,_Bethlehem,_Palestine.jpg",
+    "photoReview": {
+      "location": "Church of the Nativity, Bethlehem",
+      "author": "Lewis Larsson, American Colony",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-eh-c",
+    "country": "eh",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dakhla,_Western_Sahara.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/eh-1.jpg",
+      "sha256": "1c728bb35ef3a5c6cdfc621a31fa826e9431ab70eebf63afa516d88ffde5f40d"
+    },
+    "prompt": "ダフラ半島とラグーンの位置関係を地図で確認するとき、半島を最も正確に説明するものは？",
+    "choices": [
+      "川が海に流れ込む地点そのもの",
+      "山と山の間の低地",
+      "陸地から水域に突き出し、一部が本土とつながる地形",
+      "四方すべてが水に囲まれた陸地"
+    ],
+    "correctIndex": 2,
+    "explanation": "半島は本土とつながりながら水域へ突き出した陸地で、島とは区別される。",
+    "translations": {
+      "en": {
+        "prompt": "When mapping the Dakhla Peninsula and lagoon, which definition best describes a peninsula?",
+        "choices": [
+          "The exact point where a river enters the sea",
+          "Low ground between mountains",
+          "Land projecting into water while remaining connected to a mainland",
+          "Land entirely surrounded by water"
+        ],
+        "explanation": "A peninsula projects into water but remains connected to a larger landmass."
+      }
+    },
+    "observationJa": "ダフラ半島とラグーン",
+    "observationEn": "Dakhla Peninsula and Lagoon",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Dakhla,_Western_Sahara.jpg",
+    "photoReview": {
+      "location": "Dakhla Peninsula and Lagoon",
+      "author": "YoTuT from United States",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-bs-c",
+    "country": "bs",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spiaggia_Exuma.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bs.jpg",
+      "sha256": "dc6b192c1a2ce520f78e8544500e62f66ac595337cf7db923f4c5cbc3634c36a"
+    },
+    "prompt": "バハマのエグズーマ諸島と日本の沖縄で、観光が浅い海の環境に与える影響を比較するなら、どんな調査設計が適切か？",
+    "choices": [
+      "観光客の総数だけで海の健康を判断する",
+      "海の写真の青さを加工して比較する",
+      "観光地一か所だけで両地域を代表させる",
+      "両地域で観光利用の多い地点と少ない地点を同じ指標・条件で比較する"
+    ],
+    "correctIndex": 3,
+    "explanation": "共通の指標で利用強度の異なる地点を調べ、季節や水深なども考慮すると比較しやすい。",
+    "translations": {
+      "en": {
+        "prompt": "Which study design would best compare tourism's effects on shallow marine environments in the Exumas and Okinawa?",
+        "choices": [
+          "Judge ocean health only by total visitor numbers",
+          "Edit photographs and compare how blue the sea looks",
+          "Use one tourist site to represent both regions",
+          "Compare heavily and lightly visited sites using the same measures and conditions in both regions"
+        ],
+        "explanation": "Shared measures and controls for season and depth make comparisons more meaningful."
+      }
+    },
+    "observationJa": "エグズーマ諸島",
+    "observationEn": "Exuma Islands",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Spiaggia_Exuma.JPG",
+    "photoReview": {
+      "location": "Exuma Islands",
+      "author": "Cappo80",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-lr-c",
+    "country": "lr",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Providence_Island.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lr-2.jpg",
+      "sha256": "0bfea08bc96fbefee1e2e21320d2e691e7d2a84cdf274739031e8bcfe2e8b959"
+    },
+    "prompt": "プロビデンス島についてリベリアの生徒とオンライン交流する。リベリアをUTC+0、日本をUTC+9とすると、リベリアの金曜日17時は日本のいつ？",
+    "choices": [
+      "土曜日02:00",
+      "金曜日08:00",
+      "金曜日02:00",
+      "土曜日08:00"
+    ],
+    "correctIndex": 0,
+    "explanation": "17時に9時間を足すと26時、つまり翌日の午前2時になる。交流計画では日付も確認しよう。",
+    "translations": {
+      "en": {
+        "prompt": "Students in Liberia and Japan plan a call about Providence Island. Given Liberia UTC+0 and Japan UTC+9, when is Friday 17:00 in Japan?",
+        "choices": [
+          "Saturday 02:00",
+          "Friday 08:00",
+          "Friday 02:00",
+          "Saturday 08:00"
+        ],
+        "explanation": "Adding nine hours gives 26:00, or 02:00 the next day. Check the date as well as the time."
+      }
+    },
+    "observationJa": "リベリアの景観（Providence Island）",
+    "observationEn": "Providence Island",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Providence_Island.jpg",
+    "photoReview": {
+      "location": "Providence Island",
+      "author": "Jforest59",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-sm-c",
+    "country": "sm",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_della_Libert%C3%A0_-_San_Marino_-_2024_02_13_-_GT_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sm-2.jpg",
+      "sha256": "d5c3f0fb06a17e7bb892071411197ee049f49771074d92a099f5092e3dd6b052"
+    },
+    "prompt": "サンマリノの ひろばで、まちの ひとが すごしています。みんなが きもちよく つかうために、どうする？",
+    "choices": [
+      "とおりみちを ふさいで あそぶ",
+      "ごみを もちかえり、ほかの ひとの じゃまを しない",
+      "ひろばの まんなかに にもつを おきっぱなしにする",
+      "ごみを ベンチの したに かくす"
+    ],
+    "correctIndex": 1,
+    "explanation": "ひろばは みんなの ばしょ。ほかの ひとが とおったり、やすんだり できるように つかおう。",
+    "translations": {
+      "en": {
+        "prompt": "People are using a public square in San Marino. What helps everyone enjoy it?",
+        "choices": [
+          "Play while blocking the walkway",
+          "Take your litter away and leave room for others",
+          "Leave bags in the middle of the square",
+          "Hide litter under a bench"
+        ],
+        "explanation": "A public square is shared space. Keep it clean and accessible."
+      }
+    },
+    "observationJa": "サンマリノの景観（Piazza della Libertà - San Marino - 2024 02 13 - GT 01）",
+    "observationEn": "Piazza della Libertà - San Marino - 2024 02 13 - GT 01",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_della_Libert%C3%A0_-_San_Marino_-_2024_02_13_-_GT_01.jpg",
+    "photoReview": {
+      "location": "Piazza della Libertà - San Marino - 2024 02 13 - GT 01",
+      "author": "Terragio67",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-so-c",
+    "country": "so",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Somaliland,_Las_Geel_Caves_(29558477986).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/so-1.jpg",
+      "sha256": "5b12bafa155b5e9ebfcdf99b4ee6fb2bed5d862aa6b96b020d9be21b57f1d734"
+    },
+    "prompt": "ラース・ゲールの岩絵に描かれた動物を手掛かりに、当時の食生活を研究する。岩絵以外に最も直接的な証拠は？",
+    "choices": [
+      "近くの道路の交通量",
+      "岩絵を撮影したカメラの価格",
+      "年代が確認された生活遺跡の動物骨や植物遺存体",
+      "現代の観光パンフレット"
+    ],
+    "correctIndex": 2,
+    "explanation": "描かれた動物が実際に食べられたとは限らない。年代の分かる食物の遺存体を組み合わせると検証できる。",
+    "translations": {
+      "en": {
+        "prompt": "When studying ancient diets using animal paintings at Laas Geel, which additional evidence would be most directly relevant?",
+        "choices": [
+          "Traffic volumes on nearby roads",
+          "The price of the camera used to photograph the art",
+          "Animal bones and plant remains from dated habitation sites",
+          "Modern tourist brochures"
+        ],
+        "explanation": "Painted animals were not necessarily eaten. Dated food remains can help test that interpretation."
+      }
+    },
+    "observationJa": "ソマリアの景観（Somaliland, Las Geel Caves (29558477986)）",
+    "observationEn": "Somaliland, Las Geel Caves (29558477986)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Somaliland,_Las_Geel_Caves_(29558477986).jpg",
+    "photoReview": {
+      "location": "Somaliland, Las Geel Caves (29558477986)",
+      "author": "Clay Gilliland from Chandler, U.S.A.",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-va-c",
+    "country": "va",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Peter%27s_Basilica_in_Vatican_City.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/va-1.jpg",
+      "sha256": "570f601404fc28acaef8b573ec0119f5cef4c1120168d7e35e3a8fb9e154a6c4"
+    },
+    "prompt": "バチカンの だいせいどうで、いりぐちの ばしょを えいごで たずねたい。どれが いい？",
+    "choices": [
+      "What time is it?",
+      "How old are you?",
+      "Where are you from?",
+      "Where is the entrance?"
+    ],
+    "correctIndex": 3,
+    "explanation": "entrance は「いりぐち」。Where is ...? で ばしょを きくことが できるよ。",
+    "translations": {
+      "en": {
+        "prompt": "You want to ask where the entrance to the basilica in Vatican City is. Which English question should you use?",
+        "choices": [
+          "What time is it?",
+          "How old are you?",
+          "Where are you from?",
+          "Where is the entrance?"
+        ],
+        "explanation": "Entrance means the way in. Where is ...? asks for a location."
+      }
+    },
+    "observationJa": "サン・ピエトロ大聖堂",
+    "observationEn": "St. Peter's Basilica",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:St._Peter%27s_Basilica_in_Vatican_City.jpg",
+    "photoReview": {
+      "location": "St. Peter's Basilica",
+      "author": "Didier Moïse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ec-c",
+    "country": "ec",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Center_of_Quito,_Calle_Gal%C3%A1pagos,_Quito,_Ecuador.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ec-2.jpg",
+      "sha256": "d4792f47886091544fb3146b319965cdde46d8947fe25292ec8738fcde34b3a3"
+    },
+    "prompt": "キト歴史地区には歴史的建築物が集中している。新しい交通計画で建築物への影響を予測するため、どの地理情報を重ねるとよいか？",
+    "choices": [
+      "保護対象建築物の分布と道路網・交通量",
+      "国旗の色と観光客の国籍",
+      "都市全体の人口と国土面積のみ",
+      "市外の農地の作物名だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "保護対象と交通の分布を地図上で重ねれば、交通による影響が集中しそうな場所を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "Quito's historic centre contains many historic buildings. Which geographic layers would best help assess a new traffic plan's effects on them?",
+        "choices": [
+          "Locations of protected buildings, road networks and traffic volumes",
+          "Flag colors and tourists' nationalities",
+          "Only city population and national land area",
+          "Only crop names from farms outside the city"
+        ],
+        "explanation": "Overlaying heritage locations and traffic data helps identify areas potentially exposed to traffic impacts."
+      }
+    },
+    "observationJa": "キト歴史地区",
+    "observationEn": "Historic Centre of Quito",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/2/",
+    "photoReview": {
+      "location": "Historic Centre of Quito",
+      "author": "David Adam Kess",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-tt-c",
+    "country": "tt",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trinidad,_Pitch_Lake.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tt-1.jpg",
+      "sha256": "751d9213c38de75b5da96f1dd0af56720e5c2de1758686df79725136fca4b75b"
+    },
+    "prompt": "ピッチ湖の天然アスファルトについて、温度によって流れやすさが変わるかを調べたい。安全な実験室で行う比較として適切なのは？",
+    "choices": [
+      "別の物質の重さだけを比べる",
+      "同じ量の試料を異なる温度で、同じ方法で測る",
+      "試料の量と温度を毎回同時に変える",
+      "異なる温度の試料を目で見ずに推測する"
+    ],
+    "correctIndex": 1,
+    "explanation": "温度以外の条件をそろえて流れやすさを測れば、温度の影響を調べられる。",
+    "translations": {
+      "en": {
+        "prompt": "To test whether temperature changes the flow of natural asphalt from Pitch Lake, which controlled laboratory comparison is appropriate?",
+        "choices": [
+          "Compare only the weights of unrelated substances",
+          "Measure equal samples at different temperatures using the same method",
+          "Change sample size and temperature at the same time",
+          "Guess without measuring the samples"
+        ],
+        "explanation": "Keeping other conditions constant allows the effect of temperature to be investigated."
+      }
+    },
+    "observationJa": "ピッチ湖",
+    "observationEn": "Pitch Lake",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Trinidad,_Pitch_Lake.jpg",
+    "photoReview": {
+      "location": "Pitch Lake",
+      "author": "Wikimedia Commons",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-zw-c",
+    "country": "zw",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Zimbabwe_8.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zw-1.jpg",
+      "sha256": "71115a473aedcc9ce0f693b6e0a5204e2c6ffc500a3938f32c549451bc49e7cf"
+    },
+    "prompt": "大ジンバブエの石壁と日本の城の石垣を比較する。外見が似ていることだけから直接交流があったと結論づけてよいか？",
+    "choices": [
+      "はい。壁が似ていれば同じ時代に建った",
+      "いいえ。異なる国の建築は比較できない",
+      "いいえ。年代、技術、交易記録など独立した証拠が必要",
+      "はい。石を使った建物は必ず同じ技術者が造った"
+    ],
+    "correctIndex": 2,
+    "explanation": "似た構造は別々の地域でも発達しうる。直接の歴史的つながりには別の証拠が必要である。",
+    "translations": {
+      "en": {
+        "prompt": "The stone walls of Great Zimbabwe are compared with Japanese castle walls. Does visual similarity alone establish direct historical contact?",
+        "choices": [
+          "Yes. Similar walls must date to the same period",
+          "No. Architecture from different countries cannot be compared",
+          "No. Independent evidence such as dates, techniques and trade records is needed",
+          "Yes. All stone buildings must share the same builders"
+        ],
+        "explanation": "Similar structures can develop independently. Direct historical contact requires additional evidence."
+      }
+    },
+    "observationJa": "大ジンバブエ遺跡",
+    "observationEn": "Great Zimbabwe National Monument",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Zimbabwe_8.jpg",
+    "photoReview": {
+      "location": "Great Zimbabwe National Monument",
+      "author": "Mike from Vancouver, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ws-c",
+    "country": "ws",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:To_Sua_Ocean_Trench,_Upolu,_Samoa_-_August_2016.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ws-1.jpg",
+      "sha256": "fe3e7ce7e35a2a79815afc7275ec286cb192f4ea79762a5caabc635272e0f4d9"
+    },
+    "prompt": "サモアのトスア・オーシャン・トレンチのような水辺で、仮に「Swimming is not allowed」と表示されていたら、何を意味する？",
+    "choices": [
+      "泳げる時間が延長された",
+      "泳ぐことを勧めている",
+      "泳いでから入場料を払う",
+      "遊泳は禁止されている"
+    ],
+    "correctIndex": 3,
+    "explanation": "not allowed は許可されていないという意味。これは仮の掲示で、現地の実際の規則は別途確認する。",
+    "translations": {
+      "en": {
+        "prompt": "At a waterside site such as To Sua Ocean Trench, suppose a sign reads 'Swimming is not allowed.' What does it mean?",
+        "choices": [
+          "Swimming hours have been extended",
+          "Swimming is recommended",
+          "Pay after swimming",
+          "Swimming is prohibited"
+        ],
+        "explanation": "Not allowed means prohibited. This is a hypothetical sign, not a statement of the site's actual rules."
+      }
+    },
+    "observationJa": "サモアの景観（To Sua Ocean Trench, Upolu, Samoa - August 2016）",
+    "observationEn": "To Sua Ocean Trench, Upolu, Samoa - August 2016",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:To_Sua_Ocean_Trench,_Upolu,_Samoa_-_August_2016.jpg",
+    "photoReview": {
+      "location": "To Sua Ocean Trench, Upolu, Samoa - August 2016",
+      "author": "Rickard Törnblad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ua-c",
+    "country": "ua",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lviv,_Rynok_square.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ua-2.jpg",
+      "sha256": "d452434d90a90ae06c819cd4dc3adf6ab4dfa73577ee3d92fab4c4cefabb6d27"
+    },
+    "prompt": "リヴィウの歴史地区を題材にした交流授業を計画する。仮に日本がUTC+9、リヴィウがUTC+2の日に、双方の授業可能時間が日本16〜19時、リヴィウ9〜12時なら、60分の交流を設定できる組合せは？",
+    "choices": [
+      "日本17〜18時／リヴィウ10〜11時",
+      "日本17〜18時／リヴィウ11〜12時",
+      "日本16〜17時／リヴィウ08〜09時",
+      "日本19〜20時／リヴィウ12〜13時"
+    ],
+    "correctIndex": 0,
+    "explanation": "設定した時差は7時間。両方の時間帯に収まる17〜18時と10〜11時が適切。実際の交流では日付ごとの時差を確認する。",
+    "translations": {
+      "en": {
+        "prompt": "Plan a lesson about historic Lviv. Assume Japan is UTC+9 and Lviv UTC+2 on the selected day. Japan is available 16:00–19:00 and Lviv 09:00–12:00. Which one-hour slot works?",
+        "choices": [
+          "Japan 17:00–18:00 / Lviv 10:00–11:00",
+          "Japan 17:00–18:00 / Lviv 11:00–12:00",
+          "Japan 16:00–17:00 / Lviv 08:00–09:00",
+          "Japan 19:00–20:00 / Lviv 12:00–13:00"
+        ],
+        "explanation": "The assumed difference is seven hours. 17:00–18:00 and 10:00–11:00 fit both schedules. Check the actual offset for a real event."
+      }
+    },
+    "observationJa": "リヴィウ歴史地区",
+    "observationEn": "Lviv Historic Centre",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lviv,_Rynok_square.jpg",
+    "photoReview": {
+      "location": "Lviv Historic Centre",
+      "author": "Star61",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-sa-c",
+    "country": "sa",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qasr_al-Farid,_Hegra_(Madain_Salih),_1st_cent._CE,_Saudi_Arabia_(8).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sa-1.jpg",
+      "sha256": "d8b7e4ac517d053ba7421cbd8c3464eea2a36853a668e7b449a2626512543108"
+    },
+    "prompt": "ヘグラの いわの けしきの ような かわいた ばしょでは、しょくぶつが そだつために とくに ひつような ものは？",
+    "choices": [
+      "てつの いた",
+      "みず",
+      "プラスチック",
+      "ガラス"
+    ],
+    "correctIndex": 1,
+    "explanation": "しょくぶつは みずを つかって そだつ。あめの すくない ばしょでは、みずの かくほが たいせつ。",
+    "translations": {
+      "en": {
+        "prompt": "In a dry landscape like the rocky setting of Hegra, what is especially important for plants to grow?",
+        "choices": [
+          "Iron sheets",
+          "Water",
+          "Plastic",
+          "Glass"
+        ],
+        "explanation": "Plants need water to grow. Access to water is especially important in dry places."
+      }
+    },
+    "observationJa": "サウジアラビアの景観（Qasr al-Farid, Hegra (Madain Salih), 1st cent. CE, Saudi Arabia (8)）",
+    "observationEn": "Qasr al-Farid, Hegra (Madain Salih), 1st cent. CE, Saudi Arabia (8)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Qasr_al-Farid,_Hegra_(Madain_Salih),_1st_cent._CE,_Saudi_Arabia_(8).jpg",
+    "photoReview": {
+      "location": "Qasr al-Farid, Hegra (Madain Salih), 1st cent. CE, Saudi Arabia (8)",
+      "author": "Richard Mortel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-pl-c",
+    "country": "pl",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wieliczka_salt_mine,_Krakow,_Poland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pl-1.jpg",
+      "sha256": "9ce11ec8cb1d07e71abbd8da2699e2fb3d980828276a6c7f039e92e30ec4115f"
+    },
+    "prompt": "写真のヴィエリチカ岩塩坑と日本の石見銀山は、ともに産業の歴史を伝える世界遺産である。採掘していた資源の組合せは？",
+    "choices": [
+      "石炭と銅",
+      "金と石油",
+      "岩塩と銀",
+      "銀と岩塩"
+    ],
+    "correctIndex": 2,
+    "explanation": "ヴィエリチカでは岩塩、石見銀山では銀が採掘された。異なる資源が各地の産業を支えた。",
+    "translations": {
+      "en": {
+        "prompt": "The Wieliczka Salt Mine and Japan's Iwami Ginzan are World Heritage sites of industrial history. Which resources were mined respectively?",
+        "choices": [
+          "Coal and copper",
+          "Gold and petroleum",
+          "Rock salt and silver",
+          "Silver and rock salt"
+        ],
+        "explanation": "Wieliczka mined rock salt, while Iwami Ginzan produced silver. Different resources supported local industries."
+      }
+    },
+    "observationJa": "ヴィエリチカ岩塩坑",
+    "observationEn": "Wieliczka Salt Mine",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1246/",
+    "photoReview": {
+      "location": "Wieliczka Salt Mine",
+      "author": "juliadbau",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-br-c",
+    "country": "br",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:IG_-_Waterfall_trail_on_the_Brazilian_side_of_Iguazu_Falls,_2023.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/br.jpg",
+      "sha256": "444b4f91bf4652c3661b3f1a22c8cd429b6d32717ec2c4b5f51778c5e01666dd"
+    },
+    "prompt": "ブラジルの イグアスの たきの ゆうほどうを あるきます。しぜんを まもりながら たのしむには？",
+    "choices": [
+      "さくを こえて たきに ちかづく",
+      "しょくぶつを ぬいて もちかえる",
+      "ごみを たきに なげる",
+      "きめられた みちを あるく"
+    ],
+    "correctIndex": 3,
+    "explanation": "きめられた みちを あるくと、しょくぶつや どうぶつの すみかを まもりやすい。",
+    "translations": {
+      "en": {
+        "prompt": "You are walking along a viewing trail at Iguacu Falls in Brazil. How can you enjoy it while protecting nature?",
+        "choices": [
+          "Climb over barriers to approach the falls",
+          "Pull up plants to take home",
+          "Throw litter into the falls",
+          "Stay on the designated trail"
+        ],
+        "explanation": "Staying on marked trails helps protect plants and animal habitats."
+      }
+    },
+    "observationJa": "ブラジル側イグアス国立公園の遊歩道",
+    "observationEn": "Viewpoint trail in Iguacu National Park, Brazil",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:IG_-_Waterfall_trail_on_the_Brazilian_side_of_Iguazu_Falls,_2023.jpg",
+    "photoReview": {
+      "location": "Viewpoint trail in Iguacu National Park, Brazil",
+      "author": "Josep M. Gracia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ht-c",
+    "country": "ht",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citadelle_La_Ferri%C3%A8re_Haiti_(8070539824).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ht-1.jpg",
+      "sha256": "d4278a14f6363b7f8c4eb398f58899eaa26e5c375b6f5ecf6ff7036e437d8914"
+    },
+    "prompt": "ハイチのシタデル要塞の石造構造物を豪雨による劣化から守るため、優先的に補修する箇所を判断するには何を調べる？",
+    "choices": [
+      "排水経路、浸水箇所、ひび割れの経時変化",
+      "観光写真の投稿数だけ",
+      "要塞の名前の文字数",
+      "補修材料の色だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "水の経路と構造物の変化を記録することで、劣化の原因と緊急性を評価しやすくなる。",
+    "translations": {
+      "en": {
+        "prompt": "To protect Haiti's Citadelle from heavy-rain damage, what evidence should guide decisions on repair priorities?",
+        "choices": [
+          "Drainage routes, water entry points and changes in cracks over time",
+          "Only the number of tourist photo posts",
+          "The length of the fortress's name",
+          "Only the color of repair materials"
+        ],
+        "explanation": "Tracking water movement and structural changes helps assess causes and urgency of deterioration."
+      }
+    },
+    "observationJa": "シタデル・ラフェリエール",
+    "observationEn": "Citadelle Laferrière",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Citadelle_La_Ferri%C3%A8re_Haiti_(8070539824).jpg",
+    "photoReview": {
+      "location": "Citadelle Laferrière",
+      "author": "Stefan Krasowski from New York, NY, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-my-c",
+    "country": "my",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Street_Melaka_2.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/my-2.jpg",
+      "sha256": "ebd6b93cdea1b43d8fab5cb36a788836473b045708e40d38d3ff71a3bf1cedbd"
+    },
+    "prompt": "マラッカの まちで、あった ひとの しゃしんを とりたい。さきに きょかを もらう えいごは？",
+    "choices": [
+      "Where is the station?",
+      "May I take your photo?",
+      "May I have the menu?",
+      "What is your favorite food?"
+    ],
+    "correctIndex": 1,
+    "explanation": "May I ...? は「〜しても いいですか」。あいてが いやだと いったら、とらないようにしよう。",
+    "translations": {
+      "en": {
+        "prompt": "You want to photograph someone you meet in Melaka. Which English question asks for permission first?",
+        "choices": [
+          "Where is the station?",
+          "May I take your photo?",
+          "May I have the menu?",
+          "What is your favorite food?"
+        ],
+        "explanation": "May I ...? asks permission. Respect the person's answer."
+      }
+    },
+    "observationJa": "マレーシアの景観（Old Street Melaka 2）",
+    "observationEn": "Old Street Melaka 2",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Street_Melaka_2.jpg",
+    "photoReview": {
+      "location": "Old Street Melaka 2",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
   }
 ]
