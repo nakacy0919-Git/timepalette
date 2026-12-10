@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 import {matchSpokenCountries,normalizeCountryText,sanitizeCollectionIds,readCollections,writeCollections,collectionGridLayout} from '../src/utils/worldCollections.js';
 const countries=[{iso:'us',nameJa:'アメリカ合衆国',nameEn:'United States'},{iso:'kr',nameJa:'韓国',nameEn:'South Korea'},{iso:'br',nameJa:'ブラジル',nameEn:'Brazil'},{iso:'sd',nameJa:'スーダン',nameEn:'Sudan'},{iso:'ss',nameJa:'南スーダン',nameEn:'South Sudan'},{iso:'au',nameJa:'オーストラリア',nameEn:'Australia'},{iso:'gb',nameJa:'イギリス',nameEn:'United Kingdom'}];
 test('voice input recognizes multiple Japanese names and deduplicates',()=>assert.deepEqual(matchSpokenCountries('あめりか、かんこく、ブラジル、アメリカ',countries),['us','kr','br']));
@@ -18,3 +19,16 @@ test('collection layout fits every flag without clipping at tablet sizes',()=>{
  assert.ok(collectionGridLayout(5,350,440).size>collectionGridLayout(40,350,440).size);
 });
 test('collection grid keeps minimum tile size on tiny screens',()=>assert.equal(collectionGridLayout(197,100,30).size,20));
+
+test('voice and filters remain outside the independently scrollable flag cards',()=>{
+ const source=readFileSync(new URL('../src/components/world-games/WorldCollection.jsx',import.meta.url),'utf8');
+ const style=readFileSync(new URL('../src/components/world-games/worldCollection.css',import.meta.url),'utf8');
+ const head=source.slice(source.indexOf('<header className="wc-header"'),source.indexOf('</header>'));
+ assert.ok(head.includes('className="wc-voice"'));
+ assert.ok(head.includes('className="wc-close"'));
+ assert.equal((source.match(/className="wc-voice"/g)||[]).length,1);
+ assert.ok(source.indexOf('className="wc-tools"')<source.indexOf('className="wc-gallery-scroll"'));
+ assert.ok(source.indexOf('className="wc-gallery-scroll"')<source.indexOf('className="wc-grid"'));
+ assert.match(style,/\.wc-gallery\{display:flex;flex-direction:column;overflow:hidden/);
+ assert.match(style,/\.wc-gallery-scroll\{[^}]*overflow-y:auto/);
+});
