@@ -57972,4 +57972,1597 @@
     "editorialNote": "Previously inspected local photo. Country-context prompts explicitly identify the photographed country; off-site subjects are not depicted.",
     "objectivePhotoReasoning": true
   }
+,
+  {
+    "id": "tp-original-image-caucasus-20261210-az-001",
+    "country": "az",
+    "gradeBand": "middle",
+    "domain": "place",
+    "prompt": "バクーの旧市街があるアプシェロン半島は、どの水域に突き出ている？",
+    "choices": [
+      "カスピ海",
+      "黒海",
+      "地中海",
+      "紅海"
+    ],
+    "correctIndex": 0,
+    "explanation": "アプシェロン半島はカスピ海の西側から突き出ている。",
+    "translations": {
+      "en": {
+        "prompt": "Into which body of water does the Absheron Peninsula, where Baku stands, extend?",
+        "choices": [
+          "Caspian Sea",
+          "Black Sea",
+          "Mediterranean Sea",
+          "Red Sea"
+        ],
+        "explanation": "The Absheron Peninsula projects into the Caspian Sea from its western shore."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_city_baku_azerbaijan6.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/az.jpg",
+      "sha256": "b2d04ee7de237c366cdb9e31160a8b2fa2d358ee478c1f60dafe170c013025fb"
+    },
+    "observationJa": "城壁都市バクーと乙女の塔",
+    "observationEn": "Walled City of Baku and Maiden Tower",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/958/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-az-002",
+    "country": "az",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "しゃしんの たてものは、どんな かたちに ちかい？",
+    "choices": [
+      "さんかくすい",
+      "はんきゅう",
+      "しかくすい",
+      "えんとう"
+    ],
+    "correctIndex": 3,
+    "explanation": "おとめの とうは、まるみの ある たかい とうです。",
+    "translations": {
+      "en": {
+        "prompt": "Which shape is closest to the main body of the tower?",
+        "choices": [
+          "Triangular pyramid",
+          "Hemisphere",
+          "Square pyramid",
+          "Cylinder"
+        ],
+        "explanation": "The Maiden Tower has a tall, rounded main body."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baku_Maiden_Tower.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/az-2.jpg",
+      "sha256": "2ad9ffa704a101bcdf3209e28f21a1f4fe5c83c1568d6bc594080b427be30e8a"
+    },
+    "observationJa": "アゼルバイジャンの景観（Baku Maiden Tower）",
+    "observationEn": "Baku Maiden Tower",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/958/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-az-003",
+    "country": "az",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "prompt": "バクー旧市街にペルシア、オスマン、ロシアなどの文化的痕跡が残ることから、どのような歴史が読み取れる？",
+    "choices": [
+      "近代まで外部との接触がなかった",
+      "街の建物はすべて同じ様式だった",
+      "異なる文化の影響が時代を超えて重なった",
+      "一度の建設事業で全建物が造られた"
+    ],
+    "correctIndex": 2,
+    "explanation": "旧市街の建築には複数の時代や文化圏との接触が反映されている。",
+    "translations": {
+      "en": {
+        "prompt": "What do Persian, Ottoman and Russian traces in Baku's Old City suggest?",
+        "choices": [
+          "There was no outside contact until modern times",
+          "Every building used the same style",
+          "Cultural influences accumulated over time",
+          "All buildings were built in one project"
+        ],
+        "explanation": "The architecture reflects contact with different cultures over successive periods."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_city_baku_azerbaijan6.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/az.jpg",
+      "sha256": "b2d04ee7de237c366cdb9e31160a8b2fa2d358ee478c1f60dafe170c013025fb"
+    },
+    "observationJa": "城壁都市バクーと乙女の塔",
+    "observationEn": "Walled City of Baku and Maiden Tower",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/958/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-az-004",
+    "country": "az",
+    "gradeBand": "middle",
+    "domain": "time",
+    "prompt": "乙女の塔の主要部分が12世紀、シルヴァンシャー宮殿が15世紀に建設されたとすると、世紀の番号の差は？",
+    "choices": [
+      "7世紀",
+      "3世紀",
+      "1世紀",
+      "5世紀"
+    ],
+    "correctIndex": 1,
+    "explanation": "15から12を引くと3になる。実際の建設年の差とは区別しよう。",
+    "translations": {
+      "en": {
+        "prompt": "If the main part of the Maiden Tower dates to the 12th century and the palace to the 15th, what is the difference in century numbers?",
+        "choices": [
+          "7 centuries",
+          "3 centuries",
+          "1 century",
+          "5 centuries"
+        ],
+        "explanation": "15 minus 12 is 3; this is not an exact difference in construction dates."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baku_Maiden_Tower.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/az-2.jpg",
+      "sha256": "2ad9ffa704a101bcdf3209e28f21a1f4fe5c83c1568d6bc594080b427be30e8a"
+    },
+    "observationJa": "アゼルバイジャンの景観（Baku Maiden Tower）",
+    "observationEn": "Baku Maiden Tower",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/958/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-az-005",
+    "country": "az",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "プロフを つくる とき、こめを やわらかく するには ふつう どうする？",
+    "choices": [
+      "こめを すなに まぜる",
+      "みずで たく",
+      "そのまま こおらせる",
+      "こめを ひやす"
+    ],
+    "correctIndex": 1,
+    "explanation": "こめは みずと ねつで やわらかく なります。",
+    "translations": {
+      "en": {
+        "prompt": "How is rice usually softened when preparing plov?",
+        "choices": [
+          "Mix it with sand",
+          "Cook it with water",
+          "Freeze it raw",
+          "Cool it raw"
+        ],
+        "explanation": "Water and heat soften the rice."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "parentId": "tp-original-hand-v1-az-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azerbaijani_plov.JPG",
+    "observationJa": "米を使ったアゼルバイジャンのプロフ",
+    "observationEn": "Azerbaijani rice plov"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-az-006",
+    "country": "az",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "prompt": "アゼルバイジャンのプロフと日本の炊き込みご飯に共通する特徴は？",
+    "choices": [
+      "米を使った料理である",
+      "主材料が小麦麺である",
+      "生の魚を主材料にする",
+      "主材料が発酵した乳である"
+    ],
+    "correctIndex": 0,
+    "explanation": "味付けや作り方は異なるが、どちらも米を使う料理である。",
+    "translations": {
+      "en": {
+        "prompt": "What do Azerbaijani plov and Japanese takikomi gohan have in common?",
+        "choices": [
+          "Both use rice",
+          "Both mainly use wheat noodles",
+          "Both mainly use raw fish",
+          "Both mainly use fermented milk"
+        ],
+        "explanation": "Their seasonings and methods differ, but both are rice dishes."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "parentId": "tp-original-hand-v1-az-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azerbaijani_plov.JPG",
+    "observationJa": "米を使ったアゼルバイジャンのプロフ",
+    "observationEn": "Azerbaijani rice plov"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-az-007",
+    "country": "az",
+    "gradeBand": "middle",
+    "domain": "language",
+    "prompt": "乙女の塔の英語名 Maiden Tower の tower は、どのような建物を表す？",
+    "choices": [
+      "地下の通路",
+      "横長の橋",
+      "屋根のない広場",
+      "高くそびえる塔"
+    ],
+    "correctIndex": 3,
+    "explanation": "tower は高くそびえる建造物を指す。",
+    "translations": {
+      "en": {
+        "prompt": "What does tower mean in the name Maiden Tower?",
+        "choices": [
+          "An underground passage",
+          "A long bridge",
+          "An open square",
+          "A tall structure"
+        ],
+        "explanation": "A tower is a tall structure."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baku_Maiden_Tower.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/az-2.jpg",
+      "sha256": "2ad9ffa704a101bcdf3209e28f21a1f4fe5c83c1568d6bc594080b427be30e8a"
+    },
+    "observationJa": "アゼルバイジャンの景観（Baku Maiden Tower）",
+    "observationEn": "Baku Maiden Tower",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/958/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-az-008",
+    "country": "az",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "旧市街の建築が2000年に世界遺産に登録された。建築そのものの年代と登録年を区別する理由は？",
+    "choices": [
+      "登録年に旧市街が初めて建設されたから",
+      "登録年は建物の改修年と必ず同じだから",
+      "建設と遺産としての認定は別の出来事だから",
+      "登録年は最古の建物の完成年だから"
+    ],
+    "correctIndex": 2,
+    "explanation": "世界遺産登録は価値を国際的に認定する出来事で、建設時期とは異なる。",
+    "translations": {
+      "en": {
+        "prompt": "Why distinguish the age of Baku's buildings from the 2000 World Heritage inscription date?",
+        "choices": [
+          "The Old City was first built in that year",
+          "Inscription always marks a renovation",
+          "Construction and recognition are separate events",
+          "Inscription marks the oldest building's completion"
+        ],
+        "explanation": "Inscription recognizes heritage value rather than dating its construction."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_city_baku_azerbaijan6.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/az.jpg",
+      "sha256": "b2d04ee7de237c366cdb9e31160a8b2fa2d358ee478c1f60dafe170c013025fb"
+    },
+    "observationJa": "城壁都市バクーと乙女の塔",
+    "observationEn": "Walled City of Baku and Maiden Tower",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/958/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-am-009",
+    "country": "am",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "しゃしんの しゅうどういんの そばに ある おおきな しぜんの ものは？",
+    "choices": [
+      "うみの なみ",
+      "こおりの うみ",
+      "いわの がけ",
+      "すなの おか"
+    ],
+    "correctIndex": 2,
+    "explanation": "ゲガルドの そばには おおきな いわの がけが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What large natural feature stands near Geghard Monastery?",
+        "choices": [
+          "Ocean waves",
+          "Sea ice",
+          "Rock cliffs",
+          "Sand dunes"
+        ],
+        "explanation": "Large rock cliffs stand near Geghard."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery_exterior_with_cliffs_in_snow_2026.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/am.jpg",
+      "sha256": "fa914e62ea72445c75a13a2f7da0c0b431ab8e56ea79bea3cb6c94e28af27e1e"
+    },
+    "observationJa": "アルメニア、ゲガルド修道院周辺",
+    "observationEn": "Cliffs near Geghard Monastery, Armenia",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/960/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-am-010",
+    "country": "am",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "ゲガルド修道院の一部を岩盤の中に造るとき、主に必要になる技術は？",
+    "choices": [
+      "金属を溶かして鋳造する技術",
+      "岩を削って空間を造る技術",
+      "木材を曲げて舟を造る技術",
+      "粘土をろくろで成形する技術"
+    ],
+    "correctIndex": 1,
+    "explanation": "ゲガルドには岩を掘り進めて造った礼拝空間がある。",
+    "translations": {
+      "en": {
+        "prompt": "Which technique was needed to create parts of Geghard inside rock?",
+        "choices": [
+          "Casting molten metal",
+          "Carving spaces into rock",
+          "Bending wood to build boats",
+          "Shaping clay on a wheel"
+        ],
+        "explanation": "Some worship spaces at Geghard were excavated into the rock."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Gavit,_Armenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/am-2.jpg",
+      "sha256": "95a392384be4376ee5ca3e5cd8b0e7999d4c16008c1252672c053f59725c85c5"
+    },
+    "observationJa": "ゲガルド修道院とアザト川上流域",
+    "observationEn": "Monastery of Geghard and the Upper Azat Valley",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/960/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-am-011",
+    "country": "am",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "prompt": "13世紀のゲガルドで活動した学者たちは、アルメニアのどの文化の発展に貢献した？",
+    "choices": [
+      "写本の制作と芸術",
+      "活版新聞の大量印刷",
+      "映画の撮影と上映",
+      "写真による報道"
+    ],
+    "correctIndex": 0,
+    "explanation": "ゲガルドで活動した歴史家たちは中世アルメニアの写本文化に貢献した。",
+    "translations": {
+      "en": {
+        "prompt": "Which cultural practice did scholars at 13th-century Geghard help develop?",
+        "choices": [
+          "Manuscript art",
+          "Mass printing of newspapers",
+          "Film production",
+          "Photojournalism"
+        ],
+        "explanation": "Medieval historians at Geghard contributed to Armenian manuscript art."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Gavit,_Armenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/am-2.jpg",
+      "sha256": "95a392384be4376ee5ca3e5cd8b0e7999d4c16008c1252672c053f59725c85c5"
+    },
+    "observationJa": "ゲガルド修道院とアザト川上流域",
+    "observationEn": "Monastery of Geghard and the Upper Azat Valley",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/960/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-am-012",
+    "country": "am",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "うすい ラヴァシュで ぐを つつむと、どんな かたちに しやすい？",
+    "choices": [
+      "こおりの かたまり",
+      "まるい びん",
+      "かたい つぼ",
+      "まきもの"
+    ],
+    "correctIndex": 3,
+    "explanation": "うすく たいらな パンは、ぐを のせて まく ことが できます。",
+    "translations": {
+      "en": {
+        "prompt": "What can thin lavash easily form when wrapped around a filling?",
+        "choices": [
+          "A block of ice",
+          "A round bottle",
+          "A hard pot",
+          "A roll"
+        ],
+        "explanation": "Thin flatbread can be rolled around a filling."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "parentId": "tp-original-hand-v1-am-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lavash_arm%C3%A9nien.jpg",
+    "observationJa": "ラヴァシュ（薄く平たいパン）",
+    "observationEn": "Armenian lavash flatbread"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-am-013",
+    "country": "am",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "prompt": "アルメニアのラヴァシュと日本のおにぎりは、食事の中でどんな共通点がある？",
+    "choices": [
+      "魚だけを使った食品である",
+      "乳だけを使った食品である",
+      "果物だけを使った食品である",
+      "穀物を使った食品である"
+    ],
+    "correctIndex": 3,
+    "explanation": "ラヴァシュは小麦、おにぎりは米を主に使う。",
+    "translations": {
+      "en": {
+        "prompt": "What do Armenian lavash and Japanese onigiri share?",
+        "choices": [
+          "Both are made only of fish",
+          "Both are made only of milk",
+          "Both are made only of fruit",
+          "Both are grain-based foods"
+        ],
+        "explanation": "Lavash mainly uses wheat, while onigiri uses rice."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "parentId": "tp-original-hand-v1-am-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lavash_arm%C3%A9nien.jpg",
+    "observationJa": "ラヴァシュ（薄く平たいパン）",
+    "observationEn": "Armenian lavash flatbread"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-am-014",
+    "country": "am",
+    "gradeBand": "middle",
+    "domain": "language",
+    "prompt": "Upper Azat Valley の valley は、地形を表すどの英単語の意味？",
+    "choices": [
+      "砂丘",
+      "平原",
+      "谷",
+      "半島"
+    ],
+    "correctIndex": 2,
+    "explanation": "valley は山や丘の間にある低い地形、谷を意味する。",
+    "translations": {
+      "en": {
+        "prompt": "What landform does valley mean in Upper Azat Valley?",
+        "choices": [
+          "A sand dune",
+          "A plain",
+          "A valley between hills",
+          "A peninsula"
+        ],
+        "explanation": "A valley is a low area between hills or mountains."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery_exterior_with_cliffs_in_snow_2026.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/am.jpg",
+      "sha256": "fa914e62ea72445c75a13a2f7da0c0b431ab8e56ea79bea3cb6c94e28af27e1e"
+    },
+    "observationJa": "アルメニア、ゲガルド修道院周辺",
+    "observationEn": "Cliffs near Geghard Monastery, Armenia",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/960/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-am-015",
+    "country": "am",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "崖に近いゲガルド修道院の保存計画で、建物と自然環境を一体として調べる利点は？",
+    "choices": [
+      "建物の高さだけで保存費用を決められる",
+      "岩盤の風化や排水が建物に与える影響を検討できる",
+      "訪問者数だけで岩盤の安定性を判断できる",
+      "写真の色だけで建設年を確定できる"
+    ],
+    "correctIndex": 1,
+    "explanation": "岩盤の状態と水の流れを把握することで周囲の環境に応じた保存策を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "Why study both Geghard's buildings and their natural setting in a conservation plan?",
+        "choices": [
+          "To set conservation costs from height alone",
+          "To examine weathering and drainage impacts",
+          "To judge rock stability from visitor numbers alone",
+          "To date buildings from photo colors alone"
+        ],
+        "explanation": "Understanding the rock and water flow helps plan suitable conservation."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery_exterior_with_cliffs_in_snow_2026.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/am.jpg",
+      "sha256": "fa914e62ea72445c75a13a2f7da0c0b431ab8e56ea79bea3cb6c94e28af27e1e"
+    },
+    "observationJa": "アルメニア、ゲガルド修道院周辺",
+    "observationEn": "Cliffs near Geghard Monastery, Armenia",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/960/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-am-016",
+    "country": "am",
+    "gradeBand": "middle",
+    "domain": "time",
+    "prompt": "ゲガルドの見学が現地10:40に始まり、45分で終了する。終了時刻は？",
+    "choices": [
+      "11:25",
+      "11:15",
+      "11:35",
+      "12:25"
+    ],
+    "correctIndex": 0,
+    "explanation": "10:40に45分を足すと11:25になる。",
+    "translations": {
+      "en": {
+        "prompt": "A Geghard tour starts at 10:40 local time and lasts 45 minutes. When does it end?",
+        "choices": [
+          "11:25",
+          "11:15",
+          "11:35",
+          "12:25"
+        ],
+        "explanation": "Adding 45 minutes to 10:40 gives 11:25."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Gavit,_Armenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/am-2.jpg",
+      "sha256": "95a392384be4376ee5ca3e5cd8b0e7999d4c16008c1252672c053f59725c85c5"
+    },
+    "observationJa": "ゲガルド修道院とアザト川上流域",
+    "observationEn": "Monastery of Geghard and the Upper Azat Valley",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Gavit,_Armenia.jpg"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-ge-017",
+    "country": "ge",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "しゃしんの むらに いくつも たっている ほそながい たてものは？",
+    "choices": [
+      "とう",
+      "トンネル",
+      "はし",
+      "いけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "スヴァネティの むらには たかい とうが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What tall, narrow structures stand in this village?",
+        "choices": [
+          "Towers",
+          "Tunnels",
+          "Bridges",
+          "Ponds"
+        ],
+        "explanation": "Svaneti villages have tall towers."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ushguli_towers_in_Svaneti,_Georgia.png",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ge-2.jpg",
+      "sha256": "1b141d7ab86aadff45689b3a693fddcc3dee09a51b2260ef7063654f425f6164"
+    },
+    "observationJa": "上スヴァネティ",
+    "observationEn": "Upper Svaneti",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/709/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-ge-018",
+    "country": "ge",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "上スヴァネティの伝統的な塔付き住居の重要な役割は？",
+    "choices": [
+      "船舶の誘導",
+      "水田への給水",
+      "列車の運行管理",
+      "住民を守る防御"
+    ],
+    "correctIndex": 3,
+    "explanation": "塔付き住居は山村の生活と防御の歴史を伝えている。",
+    "translations": {
+      "en": {
+        "prompt": "What was an important function of Upper Svaneti's traditional tower houses?",
+        "choices": [
+          "Guiding ships",
+          "Irrigating rice fields",
+          "Managing trains",
+          "Defending residents"
+        ],
+        "explanation": "These houses reflect the history of village life and defense."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ushguli_towers_in_Svaneti,_Georgia.png",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ge-2.jpg",
+      "sha256": "1b141d7ab86aadff45689b3a693fddcc3dee09a51b2260ef7063654f425f6164"
+    },
+    "observationJa": "上スヴァネティ",
+    "observationEn": "Upper Svaneti",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/709/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-ge-019",
+    "country": "ge",
+    "gradeBand": "middle",
+    "domain": "place",
+    "prompt": "ムツヘタはムトゥクヴァリ川とアラグヴィ川がどうなる地点に位置する？",
+    "choices": [
+      "地下へ消える",
+      "二つに分岐する",
+      "合流する",
+      "海に注ぐ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ムツヘタは二つの川が合流する地点に発達した。",
+    "translations": {
+      "en": {
+        "prompt": "How do the Mtkvari and Aragvi rivers meet at Mtskheta?",
+        "choices": [
+          "They disappear underground",
+          "They split into two branches",
+          "They join",
+          "They flow into the sea"
+        ],
+        "explanation": "Mtskheta developed near the confluence of the two rivers."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mtskheta,_Svetitskhoveli,_Georgia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ge-1.jpg",
+      "sha256": "dab5cf56cd37630ce76cd168fc5216b22b0a5debf3848e982609bf414ec3cf17"
+    },
+    "observationJa": "ムツヘタの歴史的建造物群",
+    "observationEn": "Historical Monuments of Mtskheta",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/708/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-ge-020",
+    "country": "ge",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "ハチャプリは パンの なかに、ふつう どんな たべものを いれる？",
+    "choices": [
+      "アイスクリーム",
+      "チーズ",
+      "チョコレート",
+      "ジャム"
+    ],
+    "correctIndex": 1,
+    "explanation": "ハチャプリは チーズを つかった パンりょうりです。",
+    "translations": {
+      "en": {
+        "prompt": "What filling is commonly used in khachapuri?",
+        "choices": [
+          "Ice cream",
+          "Cheese",
+          "Chocolate",
+          "Jam"
+        ],
+        "explanation": "Khachapuri is a bread dish made with cheese."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "parentId": "tp-original-hand-v1-ge-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khachapuri.jpg",
+    "observationJa": "イメレティ風ハチャプリ",
+    "observationEn": "Georgian Imeretian khachapuri"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-ge-021",
+    "country": "ge",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "prompt": "上スヴァネティと日本の白川郷を比較して学ぶとき、どの視点が適切？",
+    "choices": [
+      "建物の高さだけで文化の価値を比較すること",
+      "山間部の暮らしと伝統的な家屋の関係",
+      "両地域の建物が同じ建築様式かだけ",
+      "両地域の住民が同じ言語を話すかだけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "山間部の環境と住居の関係を比較すると、それぞれの地域の工夫と違いを考察できる。",
+    "translations": {
+      "en": {
+        "prompt": "Which approach is useful when comparing Upper Svaneti and Shirakawa-go in Japan?",
+        "choices": [
+          "Ranking cultures by building height",
+          "Relationships between mountain life and traditional houses",
+          "Only whether building styles are identical",
+          "Only whether people speak the same language"
+        ],
+        "explanation": "Comparing houses in their environments reveals local adaptations and differences."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ushguli_towers_in_Svaneti,_Georgia.png",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ge-2.jpg",
+      "sha256": "1b141d7ab86aadff45689b3a693fddcc3dee09a51b2260ef7063654f425f6164"
+    },
+    "observationJa": "上スヴァネティ",
+    "observationEn": "Upper Svaneti",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/709/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-ge-022",
+    "country": "ge",
+    "gradeBand": "middle",
+    "domain": "language",
+    "prompt": "ムツヘタについての英文にある confluence of rivers は何を指す？",
+    "choices": [
+      "川の合流点",
+      "川の水源",
+      "川の河口",
+      "川の中州"
+    ],
+    "correctIndex": 0,
+    "explanation": "confluence は流れが合流する場所を意味する。",
+    "translations": {
+      "en": {
+        "prompt": "What does confluence of rivers mean in a text about Mtskheta?",
+        "choices": [
+          "A river junction",
+          "A river source",
+          "A river mouth",
+          "A river island"
+        ],
+        "explanation": "A confluence is where flowing rivers meet."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mtskheta,_Svetitskhoveli,_Georgia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ge-1.jpg",
+      "sha256": "dab5cf56cd37630ce76cd168fc5216b22b0a5debf3848e982609bf414ec3cf17"
+    },
+    "observationJa": "ムツヘタの歴史的建造物群",
+    "observationEn": "Historical Monuments of Mtskheta",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/708/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-ge-023",
+    "country": "ge",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "上スヴァネティで伝統的な家屋が使われ続けるように観光と保存を両立させる方法は？",
+    "choices": [
+      "住民の意見を聞かず全家屋をホテルにする",
+      "観光客数だけを保存の指標にする",
+      "維持管理せず撮影場所だけを増やす",
+      "住民と相談し修繕や訪問のルールを決める"
+    ],
+    "correctIndex": 3,
+    "explanation": "住民の生活と建築の保存をともに考える仕組みが重要である。",
+    "translations": {
+      "en": {
+        "prompt": "How can tourism support conservation while traditional houses in Upper Svaneti remain in use?",
+        "choices": [
+          "Turn all houses into hotels without consultation",
+          "Measure conservation only by visitor counts",
+          "Expand photo spots without maintenance",
+          "Agree on repair and visiting rules with residents"
+        ],
+        "explanation": "Conservation should consider both residents' lives and the buildings."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ushguli_towers_in_Svaneti,_Georgia.png",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ge-2.jpg",
+      "sha256": "1b141d7ab86aadff45689b3a693fddcc3dee09a51b2260ef7063654f425f6164"
+    },
+    "observationJa": "上スヴァネティ",
+    "observationEn": "Upper Svaneti",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/709/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-ge-024",
+    "country": "ge",
+    "gradeBand": "middle",
+    "domain": "time",
+    "prompt": "ムツヘタの歴史的建造物群は1994年、上スヴァネティは1996年に世界遺産に登録された。登録年の差は？",
+    "choices": [
+      "6年",
+      "10年",
+      "2年",
+      "4年"
+    ],
+    "correctIndex": 2,
+    "explanation": "1996から1994を引くと2年になる。",
+    "translations": {
+      "en": {
+        "prompt": "Mtskheta's monuments were listed in 1994 and Upper Svaneti in 1996. What is the difference?",
+        "choices": [
+          "6 years",
+          "10 years",
+          "2 years",
+          "4 years"
+        ],
+        "explanation": "1996 minus 1994 equals two years."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mtskheta,_Svetitskhoveli,_Georgia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ge-1.jpg",
+      "sha256": "dab5cf56cd37630ce76cd168fc5216b22b0a5debf3848e982609bf414ec3cf17"
+    },
+    "observationJa": "ムツヘタの歴史的建造物群",
+    "observationEn": "Historical Monuments of Mtskheta",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/708/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-tr-025",
+    "country": "tr",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "カッパドキアの いわは、なにに にた かたちの ものが ありますか？",
+    "choices": [
+      "たいらな うみ",
+      "まるい いけ",
+      "とがった とう",
+      "まっすぐな せんろ"
+    ],
+    "correctIndex": 2,
+    "explanation": "カッパドキアには とうの ように そびえる いわが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What shape do some Cappadocia rock formations resemble?",
+        "choices": [
+          "Flat seas",
+          "Round ponds",
+          "Pointed towers",
+          "Straight railway tracks"
+        ],
+        "explanation": "Some rocks rise like pointed towers."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cappadocia_in_Turkey.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tr-1.jpg",
+      "sha256": "23fb3aea820fa3c3c919b97731e5df061ec173d4ade446c3dee5492205382c8a"
+    },
+    "observationJa": "ギョレメ国立公園とカッパドキア",
+    "observationEn": "Göreme National Park and Cappadocia",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/357/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-tr-026",
+    "country": "tr",
+    "gradeBand": "middle",
+    "domain": "place",
+    "prompt": "カッパドキアの特徴的な岩柱ができる主な自然の働きは？",
+    "choices": [
+      "川が砂を運び三角州を広げること",
+      "火山性の岩石が風や水で侵食されること",
+      "海水が凍って氷山になること",
+      "サンゴが浅い海で成長すること"
+    ],
+    "correctIndex": 1,
+    "explanation": "火山性の地層が長い年月にわたり侵食され、独特の岩柱ができた。",
+    "translations": {
+      "en": {
+        "prompt": "Which natural process mainly shaped Cappadocia's rock pillars?",
+        "choices": [
+          "Rivers building a delta",
+          "Erosion of volcanic rock by wind and water",
+          "Seawater freezing into icebergs",
+          "Coral growing in shallow seas"
+        ],
+        "explanation": "Long-term erosion shaped volcanic deposits into distinctive rock pillars."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cappadocia_in_Turkey.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tr-1.jpg",
+      "sha256": "23fb3aea820fa3c3c919b97731e5df061ec173d4ade446c3dee5492205382c8a"
+    },
+    "observationJa": "ギョレメ国立公園とカッパドキア",
+    "observationEn": "Göreme National Park and Cappadocia",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/357/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-tr-027",
+    "country": "tr",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "パムッカレの白い段丘を保つため、水の流れを管理する理由は？",
+    "choices": [
+      "鉱物を含む湧水が段丘の形成に関わるから",
+      "海水の潮位が段丘の高さを決めるから",
+      "段丘が氷河でできているから",
+      "水が一切流れないことで段丘が形成されるから"
+    ],
+    "correctIndex": 0,
+    "explanation": "湧水に含まれる炭酸カルシウムの堆積が段丘の形成に関わる。",
+    "translations": {
+      "en": {
+        "prompt": "Why manage water flow at Pamukkale to protect the white terraces?",
+        "choices": [
+          "Mineral-rich spring water helps form them",
+          "Ocean tides set their height",
+          "They are made of glacial ice",
+          "They form only when no water flows"
+        ],
+        "explanation": "Calcium carbonate deposited from spring water helps form the terraces."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkey.Pamukkale025.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tr-2.jpg",
+      "sha256": "2576dbc403330bff45d2d962c703f50031f72a703584529245614213897bc876"
+    },
+    "observationJa": "ヒエラポリス＝パムッカレ",
+    "observationEn": "Hierapolis-Pamukkale",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/485/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-tr-028",
+    "country": "tr",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "バクラヴァの食感に特徴を与える作り方は？",
+    "choices": [
+      "米粒を発酵させる",
+      "麺を水で冷やす",
+      "果汁を凍らせる",
+      "薄い生地を何層も重ねる"
+    ],
+    "correctIndex": 3,
+    "explanation": "バクラヴァは薄い生地の層を重ねて焼く菓子である。",
+    "translations": {
+      "en": {
+        "prompt": "Which preparation technique helps give baklava its distinctive texture?",
+        "choices": [
+          "Fermenting rice grains",
+          "Cooling noodles in water",
+          "Freezing fruit juice",
+          "Layering thin sheets of pastry"
+        ],
+        "explanation": "Baklava is made by baking layers of thin pastry."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "parentId": "tp-original-hand-v1-tr-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baklava.jpg",
+    "observationJa": "層状の生地とナッツが見えるバクラヴァ",
+    "observationEn": "Baklava showing pastry layers and nuts"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-ir-029",
+    "country": "ir",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "ペルセポリスに残る石造建築は、現代の何を研究する上で重要な資料になる？",
+    "choices": [
+      "現代の航空管制",
+      "近代の鉄道時刻表",
+      "現代の電子商取引",
+      "古代の建築技術や儀礼"
+    ],
+    "correctIndex": 3,
+    "explanation": "古代の宮殿遺構は当時の建築技術や王朝の儀礼を知る手がかりになる。",
+    "translations": {
+      "en": {
+        "prompt": "What can the stone remains at Persepolis help researchers study?",
+        "choices": [
+          "Modern air traffic control",
+          "Modern railway timetables",
+          "Online commerce",
+          "Ancient architecture and ceremonies"
+        ],
+        "explanation": "The palace remains provide evidence of ancient construction and royal ceremonies."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Persepolis,1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ir-1.jpg",
+      "sha256": "53688e8ddd8157f6c20104153e5e2a14a70c005fb83732483925f39059107e1a"
+    },
+    "observationJa": "ペルセポリス",
+    "observationEn": "Persepolis",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/114/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-ir-030",
+    "country": "ir",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "しゃしんの ひろばの ような ばしょで、たくさんの ひとが できる ことは？",
+    "choices": [
+      "やまの ちょうじょうに のぼる",
+      "ゆきの なかを スキーで すべる",
+      "あつまって すごす",
+      "うみを およぐ"
+    ],
+    "correctIndex": 2,
+    "explanation": "おおきな ひろばは ひとが あつまる ばしょに なります。",
+    "translations": {
+      "en": {
+        "prompt": "What can many people do in a large public square like this?",
+        "choices": [
+          "Climb a mountain peak",
+          "Ski in snow",
+          "Gather together",
+          "Swim in the sea"
+        ],
+        "explanation": "Large public squares provide space for people to gather."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naqsh-e-jahan.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ir-2.jpg",
+      "sha256": "95c6de27b1261f373fcfe04f63bf4218e571bfb4103767659d9cd9cfe2106a12"
+    },
+    "observationJa": "イスファハンのイマーム広場",
+    "observationEn": "Naqsh-e Jahan Square",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Naqsh-e-jahan.jpg"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-ir-031",
+    "country": "ir",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "写真のような手織りの絨毯を作るとき、模様を生み出す主な材料は？",
+    "choices": [
+      "液体のインクだけ",
+      "色の異なる糸",
+      "透明なガラス板",
+      "薄い金属板"
+    ],
+    "correctIndex": 1,
+    "explanation": "色糸を組み合わせて織ることで絨毯の模様が作られる。",
+    "translations": {
+      "en": {
+        "prompt": "What material mainly creates patterns in a handwoven carpet like this?",
+        "choices": [
+          "Liquid ink alone",
+          "Yarn of different colors",
+          "Clear glass sheets",
+          "Thin metal sheets"
+        ],
+        "explanation": "Weaving yarn of different colors creates carpet patterns."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "parentId": "tp-original-hand-v1-ir-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Persian_Carpet%2C_Ravar%2C_Kerman_Province_(27806393657).jpg",
+    "observationJa": "イランのラヴァルで絨毯を織る作業と色糸",
+    "observationEn": "Carpet weaving and coloured yarn in Ravar, Iran"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-ir-032",
+    "country": "ir",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "ペルセポリスの遺跡から古代の儀礼を推測するとき、石の浮彫とともに何を調べると根拠が強くなる？",
+    "choices": [
+      "発掘記録や同時代の文書",
+      "現在の観光客の服装",
+      "遺跡を訪れた曜日",
+      "現代の航空券の価格"
+    ],
+    "correctIndex": 0,
+    "explanation": "複数種類の歴史資料を照合すると推測の根拠が強くなる。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence could strengthen an interpretation of ancient ceremonies based on Persepolis reliefs?",
+        "choices": [
+          "Excavation records and contemporary texts",
+          "Modern tourists' clothing",
+          "The weekday of a visit",
+          "Modern airfares"
+        ],
+        "explanation": "Comparing independent historical evidence strengthens interpretations."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Persepolis,1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ir-1.jpg",
+      "sha256": "53688e8ddd8157f6c20104153e5e2a14a70c005fb83732483925f39059107e1a"
+    },
+    "observationJa": "ペルセポリス",
+    "observationEn": "Persepolis",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/114/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-ru-033",
+    "country": "ru",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "バイカルこは、どんな みずの ばしょ？",
+    "choices": [
+      "みずうみ",
+      "たき",
+      "かわ",
+      "おんせん"
+    ],
+    "correctIndex": 0,
+    "explanation": "バイカルこは ロシアに ある おおきな みずうみです。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of body of water is Lake Baikal?",
+        "choices": [
+          "A lake",
+          "A waterfall",
+          "A river",
+          "A hot spring"
+        ],
+        "explanation": "Baikal is a large lake in Russia."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20170306_Lake_Baikal_Russia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ru-2.jpg",
+      "sha256": "b415dbf3fc67f315b62fd2b8d6ce51728a1879518711d59c7e141229e33463ad"
+    },
+    "observationJa": "バイカル湖",
+    "observationEn": "Lake Baikal",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/754/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-ru-034",
+    "country": "ru",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "バイカル湖の生態系を守るため、湖を訪れた人ができる適切な行動は？",
+    "choices": [
+      "湖に洗剤を流す",
+      "外来の魚を放す",
+      "岸辺の植物を持ち去る",
+      "ごみを持ち帰り水を汚さない"
+    ],
+    "correctIndex": 3,
+    "explanation": "ごみや汚染を減らすことは湖の生態系保全につながる。",
+    "translations": {
+      "en": {
+        "prompt": "Which action helps protect Lake Baikal's ecosystem?",
+        "choices": [
+          "Pour detergent into the lake",
+          "Release non-native fish",
+          "Remove plants from the shore",
+          "Take rubbish away and avoid pollution"
+        ],
+        "explanation": "Reducing pollution supports the lake's ecosystem."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20170306_Lake_Baikal_Russia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ru-2.jpg",
+      "sha256": "b415dbf3fc67f315b62fd2b8d6ce51728a1879518711d59c7e141229e33463ad"
+    },
+    "observationJa": "バイカル湖",
+    "observationEn": "Lake Baikal",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/754/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-ru-035",
+    "country": "ru",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "prompt": "ロシアのブリヌイと日本のどら焼きの皮に共通する調理方法は？",
+    "choices": [
+      "生地を乾燥させるだけ",
+      "生地を氷の中で固める",
+      "生地を熱した面で焼く",
+      "生地を生のまま食べる"
+    ],
+    "correctIndex": 2,
+    "explanation": "どちらも生地を熱した面で焼いて作るが、材料や厚さは異なる。",
+    "translations": {
+      "en": {
+        "prompt": "What cooking method do blini and Japanese dorayaki pancakes share?",
+        "choices": [
+          "Only drying batter",
+          "Freezing batter in ice",
+          "Cooking batter on a hot surface",
+          "Eating raw batter"
+        ],
+        "explanation": "Both cook batter on a hot surface, although recipes and thickness differ."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "parentId": "tp-original-hand-v1-ru-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russian_blini.jpg",
+    "observationJa": "イチゴを添えた巻いたブリヌイ",
+    "observationEn": "Rolled Russian blini served with strawberries"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-ru-036",
+    "country": "ru",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "バイカル湖の長期的な水温変化を比較する際、年ごとに測定する季節をそろえる理由は？",
+    "choices": [
+      "魚の種類を一種類にするため",
+      "季節変動と長期変化を区別するため",
+      "湖の面積を毎年同じにするため",
+      "測定器の製造年をそろえるため"
+    ],
+    "correctIndex": 1,
+    "explanation": "季節の違いが測定値に与える影響を減らせば長期変化を検討しやすい。",
+    "translations": {
+      "en": {
+        "prompt": "Why measure Lake Baikal in the same season each year when studying long-term temperatures?",
+        "choices": [
+          "To reduce fish to one species",
+          "To distinguish seasonal variation from long-term change",
+          "To keep the lake area identical",
+          "To match the manufacture dates of instruments"
+        ],
+        "explanation": "Consistent timing reduces seasonal effects in long-term comparisons."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20170306_Lake_Baikal_Russia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ru-2.jpg",
+      "sha256": "b415dbf3fc67f315b62fd2b8d6ce51728a1879518711d59c7e141229e33463ad"
+    },
+    "observationJa": "バイカル湖",
+    "observationEn": "Lake Baikal",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/754/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-kz-037",
+    "country": "kz",
+    "gradeBand": "middle",
+    "domain": "language",
+    "prompt": "タムガリの説明に出てくる petroglyph は、どのようなもの？",
+    "choices": [
+      "砂に一時的に描いた線",
+      "岩の表面に刻まれた絵や記号",
+      "紙に印刷された地図",
+      "布に織られた模様"
+    ],
+    "correctIndex": 1,
+    "explanation": "petroglyph は岩の表面に刻んだ図像を指す。",
+    "translations": {
+      "en": {
+        "prompt": "What is a petroglyph, as described at Tamgaly?",
+        "choices": [
+          "A temporary line drawn in sand",
+          "An image or symbol carved into rock",
+          "A map printed on paper",
+          "A design woven into cloth"
+        ],
+        "explanation": "Petroglyphs are images carved into rock surfaces."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petroglyphs_in_Tamgaly,_Kazakhstan_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kz-2.jpg",
+      "sha256": "adb541f40c170d6e60984fd59e634fb4415dd75188bedf66070540a44e84b8cc"
+    },
+    "observationJa": "タムガリの岩絵群",
+    "observationEn": "Petroglyphs of Tamgaly",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1145/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-kz-038",
+    "country": "kz",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "タムガリの岩絵を傷つけずに記録し、将来の状態と比較する方法は？",
+    "choices": [
+      "同じ位置から写真を撮り記録を保存する",
+      "刻まれた線を新たに彫り直す",
+      "岩の表面を削って持ち帰る",
+      "模様の上にペンキを塗る"
+    ],
+    "correctIndex": 0,
+    "explanation": "写真など非破壊的な記録は文化財の状態を比較する助けになる。",
+    "translations": {
+      "en": {
+        "prompt": "How can researchers document Tamgaly rock carvings without damaging them for future comparisons?",
+        "choices": [
+          "Photograph them from consistent positions and archive the records",
+          "Carve over the old lines",
+          "Remove part of the rock",
+          "Paint over the images"
+        ],
+        "explanation": "Non-destructive records help compare the condition of heritage over time."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petroglyphs_in_Tamgaly,_Kazakhstan_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kz-2.jpg",
+      "sha256": "adb541f40c170d6e60984fd59e634fb4415dd75188bedf66070540a44e84b8cc"
+    },
+    "observationJa": "タムガリの岩絵群",
+    "observationEn": "Petroglyphs of Tamgaly",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1145/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-kz-039",
+    "country": "kz",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "ベシュバルマクには、にくの ほかに どんな しゅしょくが よく つかわれる？",
+    "choices": [
+      "コーンフレーク",
+      "おもち",
+      "ビスケット",
+      "たいらな めん"
+    ],
+    "correctIndex": 3,
+    "explanation": "ベシュバルマクでは にくと たいらな めんを つかう ことが おおいです。",
+    "translations": {
+      "en": {
+        "prompt": "What staple is commonly served with meat in beshbarmak?",
+        "choices": [
+          "Cornflakes",
+          "Rice cakes",
+          "Biscuits",
+          "Flat noodles"
+        ],
+        "explanation": "Beshbarmak commonly combines meat with flat noodles."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "parentId": "tp-original-hand-v1-kz-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kazakh_beshbarmak.jpg",
+    "observationJa": "カザフスタンのベシュバルマク（ジャガイモ入り）",
+    "observationEn": "Kazakh beshbarmak with potatoes"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-kz-040",
+    "country": "kz",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "prompt": "カザフスタンの岩絵と日本の古い土器の模様を比較する際、共通する学習目的は？",
+    "choices": [
+      "今日の天気を予報する",
+      "現在の交通時刻を調べる",
+      "過去の人々が残した表現から当時の暮らしを考える",
+      "現代の物価を調べる"
+    ],
+    "correctIndex": 2,
+    "explanation": "岩絵と土器は異なる種類の資料だが、ともに過去の人々の表現を伝える。",
+    "translations": {
+      "en": {
+        "prompt": "What shared learning goal fits comparing Kazakh rock art and ancient Japanese pottery designs?",
+        "choices": [
+          "Forecast today's weather",
+          "Check current transport schedules",
+          "Explore past life through surviving human expressions",
+          "Find modern prices"
+        ],
+        "explanation": "Both are different kinds of evidence of past human expression."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petroglyphs_in_Tamgaly,_Kazakhstan_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kz-2.jpg",
+      "sha256": "adb541f40c170d6e60984fd59e634fb4415dd75188bedf66070540a44e84b8cc"
+    },
+    "observationJa": "タムガリの岩絵群",
+    "observationEn": "Petroglyphs of Tamgaly",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1145/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-tm-041",
+    "country": "tm",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "しゃしんの メルブには、むかしの たてものが のこっています。このような ばしょを なんと よぶ？",
+    "choices": [
+      "すいぞくかん",
+      "こうえんの プール",
+      "いせき",
+      "くうこう"
+    ],
+    "correctIndex": 2,
+    "explanation": "いせきは むかしの ひとびとの くらしの あとです。",
+    "translations": {
+      "en": {
+        "prompt": "What do we call a place like Merv with remains of old buildings?",
+        "choices": [
+          "An aquarium",
+          "A swimming pool",
+          "Ruins",
+          "An airport"
+        ],
+        "explanation": "Ruins are surviving traces of past human activity."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merv_(3891847139).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tm-1.jpg",
+      "sha256": "a9d43368a3f6c21ea99ae875a38124a2031b4148da4adcf0afe152ed899fa9e2"
+    },
+    "observationJa": "古代都市メルブ",
+    "observationEn": "Ancient Merv",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/886/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-tm-042",
+    "country": "tm",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "クニャ・ウルゲンチの建築技術がイランやアフガニスタン方面にも影響したことは何を示す？",
+    "choices": [
+      "建築技術が地域の外へ出なかった",
+      "地域を越えて建築の知識が伝わった",
+      "各地域で建物の材料が完全に同じだった",
+      "すべての建物が一人の職人によって造られた"
+    ],
+    "correctIndex": 1,
+    "explanation": "建築様式や職人の技術は地域間の交流を通して広がることがある。",
+    "translations": {
+      "en": {
+        "prompt": "What does the influence of Kunya-Urgench architecture in Iran and Afghanistan suggest?",
+        "choices": [
+          "Techniques never spread beyond the area",
+          "Architectural knowledge spread across regions",
+          "All regions used exactly the same materials",
+          "One craftsperson built all buildings"
+        ],
+        "explanation": "Architectural styles and skills can spread through regional exchange."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KonyeUrgenchMausoleum.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tm-2.jpg",
+      "sha256": "3c7562b4ab226f7f2ecc4c62c40dc39ccee9f24c3155eb840182dd05e74f832b"
+    },
+    "observationJa": "クニャ・ウルゲンチ",
+    "observationEn": "Kunya-Urgench",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1199/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-tm-043",
+    "country": "tm",
+    "gradeBand": "middle",
+    "domain": "language",
+    "prompt": "メルブの紹介にある archaeological site の意味は？",
+    "choices": [
+      "考古学的な遺跡",
+      "現代の市場",
+      "気象観測所",
+      "旅客用の駅"
+    ],
+    "correctIndex": 0,
+    "explanation": "archaeological site は過去の人間活動の痕跡を調べる遺跡を指す。",
+    "translations": {
+      "en": {
+        "prompt": "What does archaeological site mean in a description of Merv?",
+        "choices": [
+          "A site of archaeological remains",
+          "A modern market",
+          "A weather station",
+          "A passenger railway station"
+        ],
+        "explanation": "An archaeological site contains evidence of past human activity."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merv_(3891847139).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tm-1.jpg",
+      "sha256": "a9d43368a3f6c21ea99ae875a38124a2031b4148da4adcf0afe152ed899fa9e2"
+    },
+    "observationJa": "古代都市メルブ",
+    "observationEn": "Ancient Merv",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/886/"
+  },
+  {
+    "id": "tp-original-image-caucasus-20261210-tm-044",
+    "country": "tm",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "クニャ・ウルゲンチの建築様式が他地域に伝わった経路を検討するには、どんな資料が役立つ？",
+    "choices": [
+      "現在の気温だけ",
+      "現代の観光客数だけ",
+      "建築物の現在の写真の色だけ",
+      "各地の建築年代と交易路の記録"
+    ],
+    "correctIndex": 3,
+    "explanation": "年代と交易路を照合することで技術の交流経路を考察できる。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence would help trace the spread of Kunya-Urgench architectural styles?",
+        "choices": [
+          "Current temperatures alone",
+          "Modern visitor counts alone",
+          "Colors in current photos alone",
+          "Building dates and records of trade routes"
+        ],
+        "explanation": "Comparing dates and trade routes helps investigate exchanges of techniques."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KonyeUrgenchMausoleum.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tm-2.jpg",
+      "sha256": "3c7562b4ab226f7f2ecc4c62c40dc39ccee9f24c3155eb840182dd05e74f832b"
+    },
+    "observationJa": "クニャ・ウルゲンチ",
+    "observationEn": "Kunya-Urgench",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1199/"
+  }
 ]
