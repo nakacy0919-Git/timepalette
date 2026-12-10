@@ -63308,4 +63308,1745 @@
     "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
     "objectivePhotoReasoning": true
   }
+,
+  {
+    "id": "tp-original-image-diverse-20261210-ao-001",
+    "country": "ao",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "たきの みずは どちらに ながれおちますか？",
+    "choices": [
+      "たかい ところから ひくい ところ",
+      "ひくい ところから たかい ところ",
+      "いつも みぎから ひだり",
+      "いつも ひだりから みぎ"
+    ],
+    "correctIndex": 0,
+    "explanation": "じゅうりょくで みずは ひくい ところへ ながれます。",
+    "translations": {
+      "en": {
+        "prompt": "Which way does the water flow at a waterfall?",
+        "choices": [
+          "From high to low ground",
+          "From low to high ground",
+          "Always right to left",
+          "Always left to right"
+        ],
+        "explanation": "Gravity makes water flow downhill."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalandula_waterfalls_of_the_Lucala-River_in_Malange,_Angola.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ao.jpg",
+      "sha256": "8da8636de6cdf1d308a0652d53b880aebf3afd8a021270085c72ddf1f837770e"
+    },
+    "observationJa": "アンゴラのカランドゥーラ滝",
+    "observationEn": "Kalandula Falls, Angola",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kalandula_waterfalls_of_the_Lucala-River_in_Malange,_Angola.JPG"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-ao-002",
+    "country": "ao",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "prompt": "カランドゥーラ滝の水量が季節で変わるか調べるには、どの比較が適切？",
+    "choices": [
+      "異なる滝の名称",
+      "観光ポスターの色",
+      "周辺都市の人口",
+      "同じ地点の雨季と乾季の流量"
+    ],
+    "correctIndex": 3,
+    "explanation": "同じ地点の季節別流量を測れば水量の違いを比較できる。",
+    "translations": {
+      "en": {
+        "prompt": "How could you test whether Kalandula Falls changes in flow by season?",
+        "choices": [
+          "Names of different waterfalls",
+          "Colors of tourism posters",
+          "Populations of nearby towns",
+          "Wet and dry season flow at the same site"
+        ],
+        "explanation": "Seasonal measurements at one site allow comparison."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalandula_waterfalls_of_the_Lucala-River_in_Malange,_Angola.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ao.jpg",
+      "sha256": "8da8636de6cdf1d308a0652d53b880aebf3afd8a021270085c72ddf1f837770e"
+    },
+    "observationJa": "アンゴラのカランドゥーラ滝",
+    "observationEn": "Kalandula Falls, Angola",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kalandula_waterfalls_of_the_Lucala-River_in_Malange,_Angola.JPG"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-ao-003",
+    "country": "ao",
+    "gradeBand": "high",
+    "domain": "language",
+    "prompt": "カランドゥーラ滝を説明する英文の downstream は、水の流れのどちら側を示す？",
+    "choices": [
+      "水源の上空",
+      "流域の外側",
+      "下流側",
+      "上流側"
+    ],
+    "correctIndex": 2,
+    "explanation": "downstream は流れが向かう下流方向を表す。",
+    "translations": {
+      "en": {
+        "prompt": "In a description of Kalandula Falls, what does downstream indicate?",
+        "choices": [
+          "Above the source",
+          "Outside the basin",
+          "Toward the lower course",
+          "Toward the source"
+        ],
+        "explanation": "Downstream is the direction in which water flows."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalandula_waterfalls_of_the_Lucala-River_in_Malange,_Angola.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ao.jpg",
+      "sha256": "8da8636de6cdf1d308a0652d53b880aebf3afd8a021270085c72ddf1f837770e"
+    },
+    "observationJa": "アンゴラのカランドゥーラ滝",
+    "observationEn": "Kalandula Falls, Angola",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kalandula_waterfalls_of_the_Lucala-River_in_Malange,_Angola.JPG"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-ba-004",
+    "country": "ba",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "しゃしんの はしの したには、なにが ながれていますか？",
+    "choices": [
+      "けむり",
+      "かわ",
+      "くも",
+      "すな"
+    ],
+    "correctIndex": 1,
+    "explanation": "モスタルの はしは ネレトヴァがわに かかっています。",
+    "translations": {
+      "en": {
+        "prompt": "What flows beneath the bridge in Mostar?",
+        "choices": [
+          "Smoke",
+          "A river",
+          "Clouds",
+          "Sand"
+        ],
+        "explanation": "The bridge spans the Neretva River."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bridge_of_mostar.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ba.jpg",
+      "sha256": "d632fb96b6333c7beb1c82c6f2d5cf726d815d2d51e16e622cd7aaa2ff18165b"
+    },
+    "observationJa": "モスタル旧市街と古橋",
+    "observationEn": "Old Bridge Area of Mostar",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/946/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-ba-005",
+    "country": "ba",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "モスタルの石造橋のようなアーチ橋で、曲線状の石組みが荷重を伝える主な方法は？",
+    "choices": [
+      "水の浮力だけで支える",
+      "石同士が押し合い両岸に力を伝える",
+      "石同士を引っ張り合う",
+      "橋の中央に全荷重を集中させる"
+    ],
+    "correctIndex": 1,
+    "explanation": "石造アーチは圧縮力を支点に伝える構造である。",
+    "translations": {
+      "en": {
+        "prompt": "How does a masonry arch like Mostar's bridge mainly transfer loads?",
+        "choices": [
+          "Buoyancy alone",
+          "Compression through stones to the supports",
+          "Tension between stones",
+          "All load concentrated at the center"
+        ],
+        "explanation": "Masonry arches transfer compressive forces to their supports."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bridge_of_mostar.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ba.jpg",
+      "sha256": "d632fb96b6333c7beb1c82c6f2d5cf726d815d2d51e16e622cd7aaa2ff18165b"
+    },
+    "observationJa": "モスタル旧市街と古橋",
+    "observationEn": "Old Bridge Area of Mostar",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/946/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-ba-006",
+    "country": "ba",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "モスタルの歴史地区の街路写真を使い、歩行者が利用しやすい街か評価するには何を追加調査する？",
+    "choices": [
+      "道路幅・段差・歩行者の動線",
+      "屋根の色だけ",
+      "建物の名称だけ",
+      "撮影者の国籍だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "街路の形状と利用者の動きを調べると歩行環境を評価しやすい。",
+    "translations": {
+      "en": {
+        "prompt": "What additional evidence helps assess pedestrian access in Mostar's historic streets?",
+        "choices": [
+          "Street widths, steps and pedestrian routes",
+          "Roof colors alone",
+          "Building names alone",
+          "The photographer's nationality alone"
+        ],
+        "explanation": "Street design and actual movement help assess access."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mostar_BW_2024-10-01_11-42-02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ba-2.jpg",
+      "sha256": "0bba015816e7716f64c4ccdc1443ee521a3c694841d857a9067a85bb1d296086"
+    },
+    "observationJa": "ボスニア・ヘルツェゴビナの景観（Mostar BW 2024-10-01 11-42-02）",
+    "observationEn": "Mostar BW 2024-10-01 11-42-02",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/946/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-bn-007",
+    "country": "bn",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "prompt": "みずの うえに ある いえを しょうかいします。『みず』を えいごで いうと？",
+    "choices": [
+      "wood",
+      "wind",
+      "wall",
+      "water"
+    ],
+    "correctIndex": 3,
+    "explanation": "water は みずという いみです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word means the liquid beneath these houses?",
+        "choices": [
+          "Wood",
+          "Wind",
+          "Wall",
+          "Water"
+        ],
+        "explanation": "Water is the liquid beneath the houses."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bn-2.jpg",
+      "sha256": "b7ed0d1b2506759e0d36029a4ca4b7b40eab8ff6df2bc660dcc2bad9f9261667"
+    },
+    "observationJa": "ブルネイの景観（Kampong Ayer, Brunei in January 2026 (DSCF1416)）",
+    "observationEn": "Kampong Ayer, Brunei in January 2026 (DSCF1416)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-bn-008",
+    "country": "bn",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "水上集落カンポン・アイールで、火災時に備えるため優先して確認する設備は？",
+    "choices": [
+      "住宅の壁の色",
+      "郵便番号の桁数",
+      "避難経路と消防用の水・設備",
+      "観光看板の字体"
+    ],
+    "correctIndex": 2,
+    "explanation": "水上住宅でも避難や消防活動に必要な経路・設備の確認が重要である。",
+    "translations": {
+      "en": {
+        "prompt": "What should be checked first for fire safety in a water village such as Kampong Ayer?",
+        "choices": [
+          "House wall colors",
+          "Postal code length",
+          "Escape routes and firefighting facilities",
+          "Tourism sign fonts"
+        ],
+        "explanation": "Escape and firefighting access matter in water settlements."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KAMPONG_AYER,_BRUNEI.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bn.jpg",
+      "sha256": "7e5f7eeb6005f8034e10b35ce04e10da183fd0602e6d3963b3e9bb936b47cca2"
+    },
+    "observationJa": "カンポン・アイール",
+    "observationEn": "Kampong Ayer",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:KAMPONG_AYER,_BRUNEI.jpg"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-bn-009",
+    "country": "bn",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "prompt": "ブルネイの水上住宅と日本の沿岸集落を比較する際、住環境と水の関係を捉える指標は？",
+    "choices": [
+      "地名の文字数と人口だけ",
+      "通貨の硬貨の直径",
+      "床の高さ・水位変動・移動経路",
+      "国旗の色と国歌の長さ"
+    ],
+    "correctIndex": 2,
+    "explanation": "水位や移動経路を比較すれば異なる水辺の暮らしの工夫が分かる。",
+    "translations": {
+      "en": {
+        "prompt": "Which indicators help compare adaptation to water in Brunei's water village and Japanese coastal settlements?",
+        "choices": [
+          "Place-name length and population alone",
+          "Coin diameters",
+          "Floor height, water levels and access routes",
+          "Flag colors and anthem lengths"
+        ],
+        "explanation": "These indicators reveal how people adapt their homes and movement to water."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bn-2.jpg",
+      "sha256": "b7ed0d1b2506759e0d36029a4ca4b7b40eab8ff6df2bc660dcc2bad9f9261667"
+    },
+    "observationJa": "ブルネイの景観（Kampong Ayer, Brunei in January 2026 (DSCF1416)）",
+    "observationEn": "Kampong Ayer, Brunei in January 2026 (DSCF1416)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-bt-010",
+    "country": "bt",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "しゃしんの たてものへ いく とき、やまを のぼる ために つかう ものは？",
+    "choices": [
+      "ちかてつの ホーム",
+      "やまみち",
+      "うみの こうろ",
+      "ひこうきの かっそうろ"
+    ],
+    "correctIndex": 1,
+    "explanation": "やまの たてものへは やまみちを たどります。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of route leads uphill to this mountain monastery?",
+        "choices": [
+          "A subway platform",
+          "A mountain trail",
+          "A sea lane",
+          "An airport runway"
+        ],
+        "explanation": "Mountain trails lead uphill to the monastery."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bt.jpg",
+      "sha256": "a72cf4c32b649840710d208f9e64a2c7ff231fe35681a65e3622c1f2fd011736"
+    },
+    "observationJa": "タクツァン僧院",
+    "observationEn": "Paro Taktsang",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang.jpg"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-bt-011",
+    "country": "bt",
+    "gradeBand": "middle",
+    "domain": "language",
+    "prompt": "タクツァン僧院の立地を cliffside と表現する場合、その意味は？",
+    "choices": [
+      "崖の斜面",
+      "湖の中央",
+      "砂浜の端",
+      "平原の中央"
+    ],
+    "correctIndex": 0,
+    "explanation": "cliffside は急な崖の側面を指す。",
+    "translations": {
+      "en": {
+        "prompt": "What does cliffside mean in a description of Taktsang Monastery?",
+        "choices": [
+          "The side of a cliff",
+          "The center of a lake",
+          "The edge of a beach",
+          "The center of a plain"
+        ],
+        "explanation": "A cliffside is the side of a steep rock face."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bt-2.jpg",
+      "sha256": "c8e3389e15dc6a4da8f809626bdc44ca2911a7222cf757c991a151f1c7a48074"
+    },
+    "observationJa": "ブータンの景観（Paro Taktsang, Bhutan (edited)）",
+    "observationEn": "Paro Taktsang, Bhutan (edited)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-bt-012",
+    "country": "bt",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "山腹にあるタクツァン僧院への見学計画で、距離だけでは移動時間を予測できない理由は？",
+    "choices": [
+      "建物の色が歩行速度を決める",
+      "地名の長さで時間が決まる",
+      "撮影時刻が距離を変える",
+      "標高差と道の傾斜も歩行速度に影響する"
+    ],
+    "correctIndex": 3,
+    "explanation": "山道では距離に加え、標高差や傾斜を考える必要がある。",
+    "translations": {
+      "en": {
+        "prompt": "Why is distance alone insufficient for estimating a walking time to Taktsang?",
+        "choices": [
+          "Building color sets walking speed",
+          "Name length sets travel time",
+          "Photo time changes distance",
+          "Elevation gain and slope also affect speed"
+        ],
+        "explanation": "Mountain walking time depends on slope and elevation as well as distance."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bt.jpg",
+      "sha256": "a72cf4c32b649840710d208f9e64a2c7ff231fe35681a65e3622c1f2fd011736"
+    },
+    "observationJa": "タクツァン僧院",
+    "observationEn": "Paro Taktsang",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang.jpg"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-bw-013",
+    "country": "bw",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "しゃしんの シマウマが よく たべる ものは？",
+    "choices": [
+      "さかな",
+      "きの みき",
+      "かい",
+      "くさ"
+    ],
+    "correctIndex": 3,
+    "explanation": "シマウマは おもに くさを たべる どうぶつです。",
+    "translations": {
+      "en": {
+        "prompt": "What do the zebras in the photograph mainly eat?",
+        "choices": [
+          "Fish",
+          "Tree trunks",
+          "Shellfish",
+          "Grass"
+        ],
+        "explanation": "Zebras mainly graze on grass."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bw-2.jpg",
+      "sha256": "47a931090fa4657cf6eecfd6aa2f1fbb1b3b6de47ae73572a3b7b6033512ed14"
+    },
+    "observationJa": "ボツワナの景観（Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30）",
+    "observationEn": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1432/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-bw-014",
+    "country": "bw",
+    "gradeBand": "middle",
+    "domain": "place",
+    "prompt": "オカバンゴ・デルタの水は最終的に主にどこへ広がる？",
+    "choices": [
+      "地中海の沿岸",
+      "紅海の湾内",
+      "カラハリ盆地の内陸",
+      "大西洋の沖合"
+    ],
+    "correctIndex": 2,
+    "explanation": "オカバンゴは海へ流出せず内陸の盆地に水が広がる。",
+    "translations": {
+      "en": {
+        "prompt": "Where does the Okavango Delta's water mainly spread?",
+        "choices": [
+          "Along the Mediterranean coast",
+          "In a Red Sea bay",
+          "Inland in the Kalahari Basin",
+          "Offshore in the Atlantic"
+        ],
+        "explanation": "The delta spreads inland rather than draining to the ocean."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Okavango_Delta,_Botswana.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bw.jpg",
+      "sha256": "c77d341112c13e2584cd912535823c8139c5499949437ee21dd97f9a8847170e"
+    },
+    "observationJa": "オカバンゴ・デルタ",
+    "observationEn": "Okavango Delta",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1432/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-bw-015",
+    "country": "bw",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "写真のようなシマウマの群れを長期的に追跡する調査で、毎回同じ飛行経路を使う利点は？",
+    "choices": [
+      "すべての群れを一度に数えられる",
+      "調査範囲の違いによる偏りを減らす",
+      "動物の移動を止める",
+      "個体の年齢を必ず判定する"
+    ],
+    "correctIndex": 1,
+    "explanation": "調査範囲をそろえると異なる時期の結果を比較しやすい。",
+    "translations": {
+      "en": {
+        "prompt": "Why use consistent flight routes in repeated aerial surveys of zebra herds?",
+        "choices": [
+          "To count every herd at once",
+          "To reduce bias from changing survey coverage",
+          "To stop animal movement",
+          "To always determine each animal's age"
+        ],
+        "explanation": "Consistent coverage helps compare surveys over time."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bw-2.jpg",
+      "sha256": "47a931090fa4657cf6eecfd6aa2f1fbb1b3b6de47ae73572a3b7b6033512ed14"
+    },
+    "observationJa": "ボツワナの景観（Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30）",
+    "observationEn": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1432/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-bz-016",
+    "country": "bz",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "うみの しゃしんの あおい あなの まわりは、どんな かたちに ちかい？",
+    "choices": [
+      "まる",
+      "さんかく",
+      "しかく",
+      "ほし"
+    ],
+    "correctIndex": 0,
+    "explanation": "グレート・ブルーホールは まるに ちかい かたちです。",
+    "translations": {
+      "en": {
+        "prompt": "What shape is the outline of the blue hole closest to?",
+        "choices": [
+          "Circle",
+          "Triangle",
+          "Square",
+          "Star"
+        ],
+        "explanation": "The Great Blue Hole is roughly circular."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Blue_Hole,_Belize.png",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bz.png",
+      "sha256": "6913ee560f68dbf3169797322e62f86108acc6d00862cdee0569f7a0293b488e"
+    },
+    "observationJa": "グレート・ブルーホール",
+    "observationEn": "Great Blue Hole",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/764/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-bz-017",
+    "country": "bz",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "prompt": "ベリーズのサンゴ礁と沖縄のサンゴ礁に共通する保全課題として適切なのは？",
+    "choices": [
+      "海水温の上昇や水質悪化",
+      "高山の積雪の減少だけ",
+      "内陸砂漠の砂丘移動",
+      "永久凍土の融解だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "海水温の上昇や水質悪化は両地域のサンゴ礁に影響しうる。",
+    "translations": {
+      "en": {
+        "prompt": "Which conservation challenge is shared by reefs in Belize and Okinawa?",
+        "choices": [
+          "Rising sea temperatures and poor water quality",
+          "Only reduced alpine snow",
+          "Inland dune movement",
+          "Only permafrost thaw"
+        ],
+        "explanation": "Warming and water pollution can affect reefs in both regions."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bz-2.jpg",
+      "sha256": "da69592b9fefe8a3ebac33c1c244299c59097e7a88edcc454c2e19e5d9ba4174"
+    },
+    "observationJa": "ベリーズの景観（Great Blue Hole）",
+    "observationEn": "Great Blue Hole",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/764/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-bz-018",
+    "country": "bz",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "ブルーホールの航空写真の濃い青色だけで水深を正確に決められない理由は？",
+    "choices": [
+      "水深がすべて同じだから",
+      "青色は水深と一切関係しないから",
+      "円形の水域は測量できないから",
+      "水の透明度や光の条件も色に影響する"
+    ],
+    "correctIndex": 3,
+    "explanation": "写真の色には複数の要因が関わるため、水深測定など別の資料が必要である。",
+    "translations": {
+      "en": {
+        "prompt": "Why can't exact depth be determined from the dark blue color alone?",
+        "choices": [
+          "All depths are identical",
+          "Color never relates to depth",
+          "Circular waters cannot be measured",
+          "Water clarity and lighting also affect color"
+        ],
+        "explanation": "Color has several causes, so direct depth data are needed."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Blue_Hole,_Belize.png",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bz.png",
+      "sha256": "6913ee560f68dbf3169797322e62f86108acc6d00862cdee0569f7a0293b488e"
+    },
+    "observationJa": "グレート・ブルーホール",
+    "observationEn": "Great Blue Hole",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/764/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-ci-019",
+    "country": "ci",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "アチェケは キャッサバから つくります。キャッサバの たべる ぶぶんは おもに どこ？",
+    "choices": [
+      "たね",
+      "きの かわ",
+      "ね",
+      "はな"
+    ],
+    "correctIndex": 2,
+    "explanation": "キャッサバの ねには でんぷんが ふくまれます。",
+    "translations": {
+      "en": {
+        "prompt": "Attiéké is made from cassava. Which part of cassava is mainly used?",
+        "choices": [
+          "Seed",
+          "Bark",
+          "Root",
+          "Flower"
+        ],
+        "explanation": "Cassava roots contain starch."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "parentId": "tp-original-hand-v1-ci-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atti%C3%A9k%C3%A9.jpg",
+    "observationJa": "アビジャンの市場で販売するアチェケ",
+    "observationEn": "Attiéké at a market in Abidjan"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-ci-020",
+    "country": "ci",
+    "gradeBand": "middle",
+    "domain": "place",
+    "prompt": "グラン・バッサムはコートジボワールのどのような地理的位置にある？",
+    "choices": [
+      "地中海の島",
+      "大西洋に面する沿岸部",
+      "サハラ砂漠の北端",
+      "東アフリカの高原"
+    ],
+    "correctIndex": 1,
+    "explanation": "グラン・バッサムはギニア湾に面する沿岸都市である。",
+    "translations": {
+      "en": {
+        "prompt": "Where is Grand-Bassam located geographically?",
+        "choices": [
+          "On a Mediterranean island",
+          "On the Atlantic coast",
+          "At the northern edge of the Sahara",
+          "On an East African plateau"
+        ],
+        "explanation": "Grand-Bassam is a coastal town on the Gulf of Guinea."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ville_historique_de_Grand-Bassam.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ci-1.jpg",
+      "sha256": "aa8a628450f7d6eecb49fc2dbb6080331724138033a3744ea5554bd1eb5ee9b8"
+    },
+    "observationJa": "歴史都市グラン・バッサム",
+    "observationEn": "Historic Town of Grand-Bassam",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1322/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-ci-021",
+    "country": "ci",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "沿岸の歴史都市グラン・バッサムの洪水リスクを評価するには、何を重ね合わせるとよい？",
+    "choices": [
+      "道路名と建物の色だけ",
+      "地形の標高・過去の浸水範囲・建物の分布",
+      "建物名と観光写真の枚数",
+      "国旗と郵便切手"
+    ],
+    "correctIndex": 1,
+    "explanation": "地形と浸水の実績を建物の位置に重ねると、危険な範囲を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "What should be combined to assess flood risk in coastal Grand-Bassam?",
+        "choices": [
+          "Street names and building colors alone",
+          "Elevation, past flood extent and building locations",
+          "Building names and photo counts",
+          "Flags and postage stamps"
+        ],
+        "explanation": "Combining terrain and flood records with building locations helps identify risk."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ville_historique_de_Grand-Bassam.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ci-1.jpg",
+      "sha256": "aa8a628450f7d6eecb49fc2dbb6080331724138033a3744ea5554bd1eb5ee9b8"
+    },
+    "observationJa": "歴史都市グラン・バッサム",
+    "observationEn": "Historic Town of Grand-Bassam",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1322/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-co-022",
+    "country": "co",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "アレパは おもに どんな こくもつから つくる？",
+    "choices": [
+      "とうもろこし",
+      "おおむぎ",
+      "そば",
+      "こめ"
+    ],
+    "correctIndex": 0,
+    "explanation": "アレパは とうもろこしの こななどから つくる たべものです。",
+    "translations": {
+      "en": {
+        "prompt": "What grain are arepas mainly made from?",
+        "choices": [
+          "Corn",
+          "Barley",
+          "Buckwheat",
+          "Rice"
+        ],
+        "explanation": "Arepas are mainly made with maize."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "parentId": "tp-original-hand-v1-co-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arepas_2.jpg",
+    "observationJa": "コロンビアのカルタヘナで販売されるアレパ",
+    "observationEn": "Arepas sold in Cartagena, Colombia"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-co-023",
+    "country": "co",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "prompt": "アレパと日本のおにぎりを比較したとき、主材料の組み合わせとして正しいものは？",
+    "choices": [
+      "米と小麦",
+      "小麦と大麦",
+      "大麦とトウモロコシ",
+      "トウモロコシと米"
+    ],
+    "correctIndex": 3,
+    "explanation": "アレパは主にトウモロコシ、おにぎりは米を使う。",
+    "translations": {
+      "en": {
+        "prompt": "Which pair correctly gives the main ingredients of arepas and Japanese onigiri?",
+        "choices": [
+          "Rice and wheat",
+          "Wheat and barley",
+          "Barley and maize",
+          "Maize and rice"
+        ],
+        "explanation": "Arepas use maize and onigiri use rice."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "parentId": "tp-original-hand-v1-co-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arepas_2.jpg",
+    "observationJa": "コロンビアのカルタヘナで販売されるアレパ",
+    "observationEn": "Arepas sold in Cartagena, Colombia"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-co-024",
+    "country": "co",
+    "gradeBand": "high",
+    "domain": "language",
+    "prompt": "ボゴタの国会議事堂を英語で national capitol と説明する。capital city との違いは？",
+    "choices": [
+      "どちらも必ず首都",
+      "capitol は港、capital city は山地",
+      "capitol は議会の建物、capital city は首都",
+      "どちらも必ず議会の建物"
+    ],
+    "correctIndex": 2,
+    "explanation": "capitol は議会などの建物、capital city は国の首都を指す。",
+    "translations": {
+      "en": {
+        "prompt": "What is the difference between national capitol and capital city?",
+        "choices": [
+          "Both always mean a capital city",
+          "A capitol is a port and a capital city is a mountain region",
+          "A capitol is a legislative building, while a capital city is the seat of government",
+          "Both always mean a legislative building"
+        ],
+        "explanation": "A capitol is a building, while a capital city is a city."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitalio_National_de_Colombia,_Bogot%C3%A1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/co-2.jpg",
+      "sha256": "7df456b07306490f4729310a6a3ae215ff830950c9d445acb595ee091e8801a0"
+    },
+    "observationJa": "コロンビアの景観（Capitalio National de Colombia, Bogotá）",
+    "observationEn": "Capitalio National de Colombia, Bogotá",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Capitalio_National_de_Colombia,_Bogot%C3%A1.jpg"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-cv-025",
+    "country": "cv",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "しゃしんの すなはまは どんな みずの ばしょに めんしている？",
+    "choices": [
+      "プール",
+      "たんぼ",
+      "うみ",
+      "いけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "シダーデ・ヴェーリャは うみの そばに あります。",
+    "translations": {
+      "en": {
+        "prompt": "What body of water borders this beach?",
+        "choices": [
+          "A swimming pool",
+          "A rice paddy",
+          "The sea",
+          "A pond"
+        ],
+        "explanation": "Cidade Velha is on the ocean coast."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Football_on_a_beach_in_Cidade_Velha,_Cabo_Verde.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cv-2.jpg",
+      "sha256": "a297b98cce9dcf06a61018c344aea62c8c8e015dc1e9e6933a08820eb02ca852"
+    },
+    "observationJa": "カーボベルデの景観（Football on a beach in Cidade Velha, Cabo Verde）",
+    "observationEn": "Football on a beach in Cidade Velha, Cabo Verde",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1310/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-cv-026",
+    "country": "cv",
+    "gradeBand": "middle",
+    "domain": "language",
+    "prompt": "この写真のように砂浜で行うサッカーを英語で表すと？",
+    "choices": [
+      "mountain biking",
+      "beach soccer",
+      "ice hockey",
+      "table tennis"
+    ],
+    "correctIndex": 1,
+    "explanation": "beach soccer は砂浜で行うサッカーを指す。",
+    "translations": {
+      "en": {
+        "prompt": "Which expression describes soccer played on a beach?",
+        "choices": [
+          "Mountain biking",
+          "Beach soccer",
+          "Ice hockey",
+          "Table tennis"
+        ],
+        "explanation": "Beach soccer is played on sand."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Football_on_a_beach_in_Cidade_Velha,_Cabo_Verde.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cv-2.jpg",
+      "sha256": "a297b98cce9dcf06a61018c344aea62c8c8e015dc1e9e6933a08820eb02ca852"
+    },
+    "observationJa": "カーボベルデの景観（Football on a beach in Cidade Velha, Cabo Verde）",
+    "observationEn": "Football on a beach in Cidade Velha, Cabo Verde",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1310/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-cv-027",
+    "country": "cv",
+    "gradeBand": "high",
+    "domain": "time",
+    "prompt": "シダーデ・ヴェーリャの見学を現地9:10から始め、45分間の案内と20分間の自由見学を行う場合、終了予定は？",
+    "choices": [
+      "10:15",
+      "09:55",
+      "10:05",
+      "10:35"
+    ],
+    "correctIndex": 0,
+    "explanation": "合計65分なので9:10の65分後は10:15である。",
+    "translations": {
+      "en": {
+        "prompt": "A Cidade Velha tour begins at 9:10, with 45 guided minutes and 20 free minutes. When does it end?",
+        "choices": [
+          "10:15",
+          "09:55",
+          "10:05",
+          "10:35"
+        ],
+        "explanation": "The total is 65 minutes, ending at 10:15."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cidade_Velha_0082.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cv-1.jpg",
+      "sha256": "44793dd20debe89a9f7b9603b234b38c3d5f843223c8e4807b000cd9e0d91232"
+    },
+    "observationJa": "シダーデ・ヴェーリャ",
+    "observationEn": "Cidade Velha",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1310/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-dm-028",
+    "country": "dm",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "しゃしんの あたたかい みずから みえる しろい もやは、なにが ひえて できた もの？",
+    "choices": [
+      "すな",
+      "しおの つぶ",
+      "いわの かけら",
+      "みずの じょうき"
+    ],
+    "correctIndex": 3,
+    "explanation": "みずの じょうきが ひえて ちいさな みずの つぶに なります。",
+    "translations": {
+      "en": {
+        "prompt": "What cools to form the white mist over hot water in this photo?",
+        "choices": [
+          "Sand",
+          "Salt grains",
+          "Rock fragments",
+          "Water vapor"
+        ],
+        "explanation": "Water vapor cools and forms tiny liquid droplets."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dominica_boiling_lake.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dm-1.jpg",
+      "sha256": "b08facb0ff8c1a660c0ba93c3787b0679cfd0519a0504e3391b35e8fd5c10b1e"
+    },
+    "observationJa": "ボイリング・レイク",
+    "observationEn": "Boiling Lake",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/814/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-dm-029",
+    "country": "dm",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "トラファルガー滝を見学する際、雨の後に特に注意する理由は？",
+    "choices": [
+      "空気中の酸素が必ずなくなる",
+      "岩がすべて溶ける",
+      "滝の位置が必ず移動する",
+      "水量の増加や岩の滑りやすさ"
+    ],
+    "correctIndex": 3,
+    "explanation": "雨の後は流量が増え、足元が滑りやすくなることがある。",
+    "translations": {
+      "en": {
+        "prompt": "Why take extra care at Trafalgar Falls after rain?",
+        "choices": [
+          "All oxygen disappears",
+          "All rocks dissolve",
+          "The waterfall always moves",
+          "Flow can increase and rocks become slippery"
+        ],
+        "explanation": "Rain can increase flow and make surfaces slippery."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trafalgar_Falls_at_Morne_Trois_Pitons_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dm-2.jpg",
+      "sha256": "09daf3290fb868c982a982cafe5a51207d887235ec6a28667ddacc66dea9bedb"
+    },
+    "observationJa": "トラファルガー滝",
+    "observationEn": "Trafalgar Falls",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/814/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-dm-030",
+    "country": "dm",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "prompt": "ドミニカ国のボイリング・レイクと日本の火山地域の温泉を比較する際、共通する自然の熱源は？",
+    "choices": [
+      "月の光",
+      "海面の波",
+      "地球内部の熱",
+      "潮の満ち引き"
+    ],
+    "correctIndex": 2,
+    "explanation": "火山地域では地球内部の熱が地下水を温めることがある。",
+    "translations": {
+      "en": {
+        "prompt": "What natural heat source is shared by Dominica's Boiling Lake and hot springs in Japanese volcanic areas?",
+        "choices": [
+          "Moonlight",
+          "Ocean waves",
+          "Heat from Earth's interior",
+          "Tides"
+        ],
+        "explanation": "Geothermal heat can warm underground water in volcanic regions."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dominica_boiling_lake.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dm-1.jpg",
+      "sha256": "b08facb0ff8c1a660c0ba93c3787b0679cfd0519a0504e3391b35e8fd5c10b1e"
+    },
+    "observationJa": "ボイリング・レイク",
+    "observationEn": "Boiling Lake",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/814/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-ee-031",
+    "country": "ee",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "しゃしんの うたの まつりでは、たくさんの ひとが いっしょに なにを しますか？",
+    "choices": [
+      "りょうりを する",
+      "うたう",
+      "およぐ",
+      "スキーを する"
+    ],
+    "correctIndex": 1,
+    "explanation": "エストニアの うたの まつりでは おおくの ひとが いっしょに うたいます。",
+    "translations": {
+      "en": {
+        "prompt": "What do many participants do together at this song festival?",
+        "choices": [
+          "Cook",
+          "Sing",
+          "Swim",
+          "Ski"
+        ],
+        "explanation": "Many people sing together at Estonia's song celebration."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "parentId": "tp-original-hand-v1-ee-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laulupidu_07072019.jpg",
+    "observationJa": "2019年エストニア歌の祭典の合唱会場",
+    "observationEn": "2019 Estonian Song Celebration"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-ee-032",
+    "country": "ee",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "prompt": "エストニアの歌の祭典と日本の合唱祭で共通して求められる音楽の技能は？",
+    "choices": [
+      "互いの声を聞き音程やテンポを合わせる",
+      "一人ずつ別のテンポで歌う",
+      "楽曲をすべて無音で演奏する",
+      "全員が異なる曲を同時に歌う"
+    ],
+    "correctIndex": 0,
+    "explanation": "合唱では声を合わせながら共同で音楽をつくる。",
+    "translations": {
+      "en": {
+        "prompt": "What musical skill is shared by Estonia's song celebration and Japanese choir festivals?",
+        "choices": [
+          "Listening to others and matching pitch and tempo",
+          "Each singing at a different tempo",
+          "Performing every piece silently",
+          "Everyone singing different songs at once"
+        ],
+        "explanation": "Choral music relies on coordinated voices."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "parentId": "tp-original-hand-v1-ee-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laulupidu_07072019.jpg",
+    "observationJa": "2019年エストニア歌の祭典の合唱会場",
+    "observationEn": "2019 Estonian Song Celebration"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-ee-033",
+    "country": "ee",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "タリンの歴史地区の写真に写る建物が中世のものか後世に再建されたものか確かめるには？",
+    "choices": [
+      "建築年代の記録と修復履歴",
+      "観光客の人数",
+      "現在の店舗の営業時間",
+      "写真のファイル容量"
+    ],
+    "correctIndex": 0,
+    "explanation": "建築史料と修復記録を照合すると、建物の年代や変化を確認できる。",
+    "translations": {
+      "en": {
+        "prompt": "How could you distinguish medieval buildings in Tallinn from later reconstructions?",
+        "choices": [
+          "Building dates and restoration records",
+          "Tourist counts",
+          "Current shop hours",
+          "Image file size"
+        ],
+        "explanation": "Historical records and restoration evidence help identify changes and dates."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tallinn,_Old_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ee-1.jpg",
+      "sha256": "e0f7adfe79dc241e082547f1e7947ff24c21245cdbfa631daf641cd08b77973b"
+    },
+    "observationJa": "タリン旧市街",
+    "observationEn": "Tallinn Old Town",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/822/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-fm-034",
+    "country": "fm",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "ナン・マドールの いせきの かべは おもに なにで できていますか？",
+    "choices": [
+      "かみ",
+      "ぬの",
+      "プラスチック",
+      "いし"
+    ],
+    "correctIndex": 3,
+    "explanation": "ナン・マドールには いしを つみあげた かべが のこります。",
+    "translations": {
+      "en": {
+        "prompt": "What are the surviving walls at Nan Madol mainly made of?",
+        "choices": [
+          "Paper",
+          "Cloth",
+          "Plastic",
+          "Stone"
+        ],
+        "explanation": "Nan Madol contains surviving stacked stone walls."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nan_Madol_megalithic_site,_Pohnpei_(Federated_States_of_Micronesia)_5.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fm-1.jpg",
+      "sha256": "50c0d197c1a1e86c607ab4847681b83ac2b3d2ba2087a09bce045a28c749816e"
+    },
+    "observationJa": "ミクロネシア連邦の景観（Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 5）",
+    "observationEn": "Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 5",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1503/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-fm-035",
+    "country": "fm",
+    "gradeBand": "middle",
+    "domain": "language",
+    "prompt": "ナン・マドールの石造遺跡を説明する megalithic の意味は？",
+    "choices": [
+      "木の葉で覆われた",
+      "地下水で満たされた",
+      "巨石を用いた",
+      "金属だけでできた"
+    ],
+    "correctIndex": 2,
+    "explanation": "megalithic は巨大な石を使った構造を説明する語である。",
+    "translations": {
+      "en": {
+        "prompt": "What does megalithic mean when describing Nan Madol?",
+        "choices": [
+          "Covered in leaves",
+          "Filled with groundwater",
+          "Built with large stones",
+          "Made only of metal"
+        ],
+        "explanation": "Megalithic describes structures made with very large stones."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nan_Madol_megalithic_site,_Pohnpei_(Federated_States_of_Micronesia)_2.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fm-2.jpg",
+      "sha256": "507320b636690b17537b014ad73a15e92c93109920a696baeea03492ac399aca"
+    },
+    "observationJa": "ミクロネシア連邦の景観（Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 2）",
+    "observationEn": "Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 2",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1503/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-fm-036",
+    "country": "fm",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "海に近いナン・マドールの石造遺跡で水位の長期変化を監視する際、最も有効な記録は？",
+    "choices": [
+      "一度だけ撮影した空の写真",
+      "固定地点の継続的な水位測定",
+      "単日の観光人数",
+      "遺跡の名称の長さ"
+    ],
+    "correctIndex": 1,
+    "explanation": "長期間にわたる定点測定で水位の変化を比較できる。",
+    "translations": {
+      "en": {
+        "prompt": "What record is most useful for monitoring long-term water level changes near Nan Madol?",
+        "choices": [
+          "One photograph of the sky",
+          "Repeated measurements at fixed locations",
+          "A single day's visitor count",
+          "The length of the site's name"
+        ],
+        "explanation": "Consistent measurements over time reveal water-level changes."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nan_Madol_megalithic_site,_Pohnpei_(Federated_States_of_Micronesia)_5.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fm-1.jpg",
+      "sha256": "50c0d197c1a1e86c607ab4847681b83ac2b3d2ba2087a09bce045a28c749816e"
+    },
+    "observationJa": "ミクロネシア連邦の景観（Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 5）",
+    "observationEn": "Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 5",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1503/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-gy-037",
+    "country": "gy",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "しゃしんの イウォクラマには、どんな しょくぶつが たくさん ありますか？",
+    "choices": [
+      "いねだけ",
+      "き",
+      "サボテンだけ",
+      "うみの かいそう"
+    ],
+    "correctIndex": 1,
+    "explanation": "イウォクラマは きが たくさん ある ねったいの もりです。",
+    "translations": {
+      "en": {
+        "prompt": "What plants are abundant in Iwokrama's landscape?",
+        "choices": [
+          "Only rice",
+          "Trees",
+          "Only cacti",
+          "Seaweed"
+        ],
+        "explanation": "Iwokrama is a tropical forest with many trees."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iwokrama_Rainforest,_Guyana_(12178909973).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gy-2.jpg",
+      "sha256": "a1488d470edf8907d09517b33f4f03649ea26df06c0a7e5cc0fab68a6f3bf377"
+    },
+    "observationJa": "イウォクラマ森林",
+    "observationEn": "Iwokrama Forest",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Iwokrama_Rainforest,_Guyana_(12178909973).jpg"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-gy-038",
+    "country": "gy",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "ガイアナのマシュラマニのような街頭パレードの開催に必要な準備は？",
+    "choices": [
+      "出演者と観客が安全に移動できる経路の設定",
+      "川の流れを逆向きにすること",
+      "すべての学校を恒久的に閉鎖すること",
+      "国の標高を測り直すこと"
+    ],
+    "correctIndex": 0,
+    "explanation": "街頭行事では行進経路や観客の安全を考える必要がある。",
+    "translations": {
+      "en": {
+        "prompt": "What preparation matters for a street parade like Mashramani?",
+        "choices": [
+          "Safe routes for performers and spectators",
+          "Reversing a river's flow",
+          "Permanently closing every school",
+          "Remeasuring national elevation"
+        ],
+        "explanation": "Street events require route and crowd safety planning."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "parentId": "tp-original-hand-v1-gy-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mashramani-in-Guyana-2007-by-GuyaneseTavern.jpg",
+    "observationJa": "ガイアナの2007年マシュラマニのパレード",
+    "observationEn": "2007 Mashramani parade in Guyana"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-gy-039",
+    "country": "gy",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "イウォクラマの森林で生物の多様性を比較する調査の公平性を高める方法は？",
+    "choices": [
+      "動物が多い場所だけ選ぶ",
+      "別々の時間と面積で一度だけ調べる",
+      "目立つ動物だけ記録する",
+      "同じ面積と同じ調査時間で複数地点を調べる"
+    ],
+    "correctIndex": 3,
+    "explanation": "調査条件をそろえ、複数地点を比較することで偏りを減らせる。",
+    "translations": {
+      "en": {
+        "prompt": "How can a biodiversity survey in Iwokrama make site comparisons fairer?",
+        "choices": [
+          "Choose only sites with many animals",
+          "Survey once with different areas and times",
+          "Record only conspicuous animals",
+          "Survey several sites with equal areas and times"
+        ],
+        "explanation": "Standardized sampling reduces bias across sites."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iwokrama_Rainforest,_Guyana_(12178909973).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gy-2.jpg",
+      "sha256": "a1488d470edf8907d09517b33f4f03649ea26df06c0a7e5cc0fab68a6f3bf377"
+    },
+    "observationJa": "イウォクラマ森林",
+    "observationEn": "Iwokrama Forest",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Iwokrama_Rainforest,_Guyana_(12178909973).jpg"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-jo-040",
+    "country": "jo",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "ワディ・ラムの しゃしんの けしきは、どんな しぜんの ばしょに ちかい？",
+    "choices": [
+      "こおりの うみ",
+      "すいでん",
+      "さばく",
+      "ねったいの もり"
+    ],
+    "correctIndex": 2,
+    "explanation": "ワディ・ラムは いわや すなの けしきが ひろがる さばくです。",
+    "translations": {
+      "en": {
+        "prompt": "Which natural landscape best describes Wadi Rum?",
+        "choices": [
+          "Frozen ocean",
+          "Rice fields",
+          "Desert",
+          "Tropical rainforest"
+        ],
+        "explanation": "Wadi Rum is a desert landscape of rock and sand."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_in_Jordan.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jo-2.jpg",
+      "sha256": "624e0f9dae5cabe15f17f769958a3696c8e54ef2f7f64e4d5260658a4f2041f5"
+    },
+    "observationJa": "ワディ・ラム保護区",
+    "observationEn": "Wadi Rum Protected Area",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1377/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-jo-041",
+    "country": "jo",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "ペトラの宝物殿のような岩を彫った建造物では、石を積む建物と異なる点は？",
+    "choices": [
+      "全ての壁を別の場所で作る",
+      "基礎を水に浮かべる",
+      "元の岩盤から不要な部分を取り除く",
+      "石材を必ず木材に置き換える"
+    ],
+    "correctIndex": 2,
+    "explanation": "岩窟建築は既存の岩盤を削ることで空間や外観を造る。",
+    "translations": {
+      "en": {
+        "prompt": "How does rock-cut architecture like Petra's Treasury differ from stacked masonry?",
+        "choices": [
+          "Every wall is made elsewhere",
+          "It floats its foundations on water",
+          "It removes material from existing rock",
+          "It always replaces stone with timber"
+        ],
+        "explanation": "Rock-cut architecture is formed by removing existing rock."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petra_-_The_Treasury.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jo-1.jpg",
+      "sha256": "c37ec3302fb47b2bb8a39ecd4156e57a3b0d6123096fd2fefd0a88faa258e992"
+    },
+    "observationJa": "ペトラ",
+    "observationEn": "Petra",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Petra_-_The_Treasury.JPG"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-jo-042",
+    "country": "jo",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "ワディ・ラムの砂漠の一枚の写真から年間降水量を判断できない理由は？",
+    "choices": [
+      "年間降水量は土地と無関係である",
+      "写真は特定の時点しか示さず降水の長期記録ではない",
+      "砂漠では雨が絶対に降らない",
+      "岩の色だけで降水量が確定する"
+    ],
+    "correctIndex": 1,
+    "explanation": "年間降水量は長期間の観測から求める必要がある。",
+    "translations": {
+      "en": {
+        "prompt": "Why can't annual rainfall be determined from one Wadi Rum photograph?",
+        "choices": [
+          "Rainfall is unrelated to place",
+          "It shows one moment rather than long-term rainfall records",
+          "Deserts never receive rain",
+          "Rock color determines rainfall exactly"
+        ],
+        "explanation": "Annual rainfall requires observations over time."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_in_Jordan.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jo-2.jpg",
+      "sha256": "624e0f9dae5cabe15f17f769958a3696c8e54ef2f7f64e4d5260658a4f2041f5"
+    },
+    "observationJa": "ワディ・ラム保護区",
+    "observationEn": "Wadi Rum Protected Area",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1377/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-lk-043",
+    "country": "lk",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "ホッパーの まんなかに のっている きみが みえる たべものは？",
+    "choices": [
+      "たまご",
+      "りんご",
+      "チーズ",
+      "じゃがいも"
+    ],
+    "correctIndex": 0,
+    "explanation": "たまごを いれて やく ホッパーも あります。",
+    "translations": {
+      "en": {
+        "prompt": "What food with a visible yolk sits in the center of an egg hopper?",
+        "choices": [
+          "Egg",
+          "Apple",
+          "Cheese",
+          "Potato"
+        ],
+        "explanation": "Some hoppers are cooked with an egg in the center."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "parentId": "tp-original-hand-v1-lk-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egg_hoppers_sri_Lanka.jpg",
+    "observationJa": "スリランカの器のような形のホッパーと卵入りホッパー",
+    "observationEn": "Bowl-shaped plain and egg hoppers in Sri Lanka"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-lk-044",
+    "country": "lk",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "prompt": "スリランカのホッパーと日本の米粉料理に共通して使われる材料は？",
+    "choices": [
+      "大麦の粒",
+      "小麦の全粒",
+      "そばの実だけ",
+      "米を粉にしたもの"
+    ],
+    "correctIndex": 3,
+    "explanation": "ホッパーには米粉が使われることが多く、日本にも米粉を使う料理がある。",
+    "translations": {
+      "en": {
+        "prompt": "Which ingredient is shared by Sri Lankan hoppers and Japanese rice-flour dishes?",
+        "choices": [
+          "Barley grains",
+          "Whole wheat kernels",
+          "Only buckwheat seeds",
+          "Ground rice"
+        ],
+        "explanation": "Hoppers commonly use rice flour, which is also used in Japanese dishes."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "parentId": "tp-original-hand-v1-lk-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egg_hoppers_sri_Lanka.jpg",
+    "observationJa": "スリランカの器のような形のホッパーと卵入りホッパー",
+    "observationEn": "Bowl-shaped plain and egg hoppers in Sri Lanka"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-lk-045",
+    "country": "lk",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "シギリヤの階段を写した写真を用い、混雑の安全対策を考える場合、どの資料が役立つ？",
+    "choices": [
+      "写真の解像度だけ",
+      "入場券の色",
+      "岩山の名称の文字数",
+      "通路幅・時間帯別の人数・避難経路"
+    ],
+    "correctIndex": 3,
+    "explanation": "通路の容量と利用者数、緊急時の経路を合わせて調べるとよい。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence would help plan crowd safety on Sigiriya's stairways?",
+        "choices": [
+          "Image resolution alone",
+          "Ticket colors",
+          "Length of the rock's name",
+          "Path width, visitor counts by time and escape routes"
+        ],
+        "explanation": "Capacity, visitor numbers and emergency routes help assess safety."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160124_Sri_Lanka_3805_Sigiriya_sRGB_(25144199213).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lk-2.jpg",
+      "sha256": "2d05be3a312a8f0553b1085165c196741ff18a925514ee232ba0dccbde21a89f"
+    },
+    "observationJa": "スリランカの景観（20160124 Sri Lanka 3805 Sigiriya sRGB (25144199213)）",
+    "observationEn": "20160124 Sri Lanka 3805 Sigiriya sRGB (25144199213)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:20160124_Sri_Lanka_3805_Sigiriya_sRGB_(25144199213).jpg"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-mn-046",
+    "country": "mn",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "ヤギを そだてて、ちちや けなどを えます。このような どうぶつを なんと よぶ？",
+    "choices": [
+      "さかな",
+      "こんちゅう",
+      "かちく",
+      "やせいの とり"
+    ],
+    "correctIndex": 2,
+    "explanation": "ひとが くらしの ために そだてる どうぶつを かちくと よびます。",
+    "translations": {
+      "en": {
+        "prompt": "What do we call animals raised for products such as milk or hair?",
+        "choices": [
+          "Fish",
+          "Insects",
+          "Livestock",
+          "Wild birds"
+        ],
+        "explanation": "Livestock are animals raised by people for their needs."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley_02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mn-1.jpg",
+      "sha256": "30b4efca9678c83450a35a5765d519d7a5231f4f42a5ab740d77738b17fcfb75"
+    },
+    "observationJa": "モンゴルの景観（Goats in Orkhon Valley 02）",
+    "observationEn": "Goats in Orkhon Valley 02",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1081/"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-mn-047",
+    "country": "mn",
+    "gradeBand": "middle",
+    "domain": "language",
+    "prompt": "モンゴルのホーミーを説明する throat singing の throat は体のどの部分？",
+    "choices": [
+      "足首",
+      "のど",
+      "ひざ",
+      "手首"
+    ],
+    "correctIndex": 1,
+    "explanation": "throat はのどを意味し、throat singing は喉歌を指す表現である。",
+    "translations": {
+      "en": {
+        "prompt": "Which part of the body does throat refer to in throat singing?",
+        "choices": [
+          "Ankle",
+          "Throat",
+          "Knee",
+          "Wrist"
+        ],
+        "explanation": "Throat refers to the passage in the neck used in breathing and vocal production."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "parentId": "tp-original-hand-v1-mn-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mongolian_Armed_Forces_share_culture_during_KQ14_140627-M-UY849-115.jpg",
+    "observationJa": "モンゴルの祭典で披露されるホーミー",
+    "observationEn": "Mongolian throat-singing performance at a mini-Naadam festival"
+  },
+  {
+    "id": "tp-original-image-diverse-20261210-mn-048",
+    "country": "mn",
+    "gradeBand": "high",
+    "domain": "time",
+    "prompt": "放牧地を移動する計画で、朝7:30から2時間15分歩き、30分休憩してさらに1時間40分歩く。到着予定時刻は？",
+    "choices": [
+      "11:55",
+      "11:25",
+      "12:15",
+      "12:55"
+    ],
+    "correctIndex": 0,
+    "explanation": "合計4時間25分なので7:30から11:55までとなる。",
+    "translations": {
+      "en": {
+        "prompt": "A herding route starts at 7:30: walk 2 h 15 min, rest 30 min, then walk 1 h 40 min. When is arrival?",
+        "choices": [
+          "11:55",
+          "11:25",
+          "12:15",
+          "12:55"
+        ],
+        "explanation": "The total time is 4 h 25 min, ending at 11:55."
+      }
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mn-2.jpg",
+      "sha256": "4dffb22df4a624f9543031e1e5cc43f843799234434603c0ac2fc669ab2e1639"
+    },
+    "observationJa": "モンゴルの景観（Goats in Orkhon Valley）",
+    "observationEn": "Goats in Orkhon Valley",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1081/"
+  }
 ]
