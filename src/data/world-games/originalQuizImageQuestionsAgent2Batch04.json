@@ -1,0 +1,779 @@
+[
+  {
+    "id": "tp-original-image-agent2-b04-kg-001",
+    "country": "kg",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "キルギスの スライマン・トーには、むかしの ひとが いわに きざんだ えが あります。えを きざんだ ばしょは？",
+    "choices": [
+      "くもの なか",
+      "いわの おもて",
+      "みずの おもて",
+      "きの はっぱ"
+    ],
+    "correctIndex": 1,
+    "explanation": "いわに きざんだ えは、むかしの ひとびとの くらしを つたえます。",
+    "translations": {
+      "en": {
+        "prompt": "At Sulaiman-Too in Kyrgyzstan, ancient people carved pictures. Where were these pictures carved?",
+        "choices": [
+          "Inside clouds",
+          "On rock surfaces",
+          "On water surfaces",
+          "On leaves"
+        ],
+        "explanation": "Rock carvings preserve traces of past human activity."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osh_sulaiman_Too.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kg-1.jpg",
+      "sha256": "b30d0f5da582604ba559d3694e8ba7a32717a345c550903f73dd1e21f39c6e4f"
+    },
+    "observationJa": "スライマン＝トー聖山",
+    "observationEn": "Sulaiman-Too Sacred Mountain",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1230/",
+    "photoReview": {
+      "location": "Sulaiman-Too Sacred Mountain",
+      "author": "Hzewo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b04-lc-002",
+    "country": "lc",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "セントルシアの ピトンの やまの そばの うみには、サンゴしょうが あります。サンゴは なにの なかま？",
+    "choices": [
+      "どうぶつ",
+      "きのこ",
+      "いしだけ",
+      "くさ"
+    ],
+    "correctIndex": 0,
+    "explanation": "サンゴは うみに すむ どうぶつです。",
+    "translations": {
+      "en": {
+        "prompt": "Coral reefs lie in the sea near the Pitons of Saint Lucia. What kind of living thing is coral?",
+        "choices": [
+          "Animal",
+          "Fungus",
+          "Only rock",
+          "Grass"
+        ],
+        "explanation": "Corals are marine animals."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gros_and_Petit_Pitons_-_55375190535.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lc-2.jpg",
+      "sha256": "fe8c1e284f78513ba1eea3141074de0fe477230a71a8776ebee9d26445e86c8a"
+    },
+    "observationJa": "セントルシアの景観（Gros and Petit Pitons - 55375190535）",
+    "observationEn": "Gros and Petit Pitons - 55375190535",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1161/",
+    "photoReview": {
+      "location": "Gros and Petit Pitons - 55375190535",
+      "author": "xiquinhosilva",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b04-mr-003",
+    "country": "mr",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "prompt": "シンゲッティの モスクの そばには、ふるい ほんを ほかんする しせつが あります。えいごで library は なに？",
+    "choices": [
+      "びょういん",
+      "えき",
+      "ゆうびんきょく",
+      "としょかん"
+    ],
+    "correctIndex": 3,
+    "explanation": "library は ほんを ほかんしたり よんだり する ばしょです。",
+    "translations": {
+      "en": {
+        "prompt": "There are historic book collections near the mosque of Chinguetti. What is a library?",
+        "choices": [
+          "A hospital",
+          "A station",
+          "A post office",
+          "A place for books"
+        ],
+        "explanation": "A library keeps books available for reading or preservation."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinguetti_Mosque_2007.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mr-2.jpg",
+      "sha256": "934afdb36082e681edc249bf174366df2a92f88f5b6799d7a870bab6fe50e24d"
+    },
+    "observationJa": "モーリタニアの景観（Chinguetti Mosque 2007）",
+    "observationEn": "Chinguetti Mosque 2007",
+    "contentSourceUrl": "https://whc.unesco.org/en/urban-heritage-atlas/ancient-ksour",
+    "photoReview": {
+      "location": "Chinguetti Mosque 2007",
+      "author": "Radosław Botev",
+      "license": "CC BY 3.0 pl",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b04-sm-004",
+    "country": "sm",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "prompt": "サンマリノの ひろばを 10じ50ぷんに でて、20ぷん あるきます。つぎの ばしょに つくのは？",
+    "choices": [
+      "10じ30ぷん",
+      "11じ20ぷん",
+      "11じ10ぷん",
+      "12じ10ぷん"
+    ],
+    "correctIndex": 2,
+    "explanation": "10じ50ぷんから 10ぷんで 11じ、さらに10ぷんで 11じ10ぷんです。",
+    "translations": {
+      "en": {
+        "prompt": "You leave a square in San Marino at 10:50 and walk for 20 minutes. When do you arrive?",
+        "choices": [
+          "10:30",
+          "11:20",
+          "11:10",
+          "12:10"
+        ],
+        "explanation": "Ten minutes takes you to 11:00; another ten takes you to 11:10."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_della_Libert%C3%A0_-_San_Marino_-_2024_02_13_-_GT_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sm-2.jpg",
+      "sha256": "d5c3f0fb06a17e7bb892071411197ee049f49771074d92a099f5092e3dd6b052"
+    },
+    "observationJa": "サンマリノの景観（Piazza della Libertà - San Marino - 2024 02 13 - GT 01）",
+    "observationEn": "Piazza della Libertà - San Marino - 2024 02 13 - GT 01",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1245/",
+    "photoReview": {
+      "location": "Piazza della Libertà - San Marino - 2024 02 13 - GT 01",
+      "author": "Terragio67",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b04-lc-005",
+    "country": "lc",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "prompt": "セントルシアで にほんが きょうりょくする ショゼールの ぎょこうは、どんな しごとの ひとが つかう ばしょ？",
+    "choices": [
+      "くつを つくる ひと",
+      "さかなを とる ひと",
+      "ほんを かく ひと",
+      "でんしゃを うごかす ひと"
+    ],
+    "correctIndex": 1,
+    "explanation": "ぎょこうは さかなを とる ふねが つかう みなとです。",
+    "translations": {
+      "en": {
+        "prompt": "Japan supports improvements to Choiseul Fishing Port in Saint Lucia. Who uses a fishing port for work?",
+        "choices": [
+          "Shoemakers",
+          "Fishers",
+          "Writers",
+          "Train drivers"
+        ],
+        "explanation": "A fishing port serves boats and people engaged in fishing."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gros_and_Petit_Pitons_-_55375190535.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lc-2.jpg",
+      "sha256": "fe8c1e284f78513ba1eea3141074de0fe477230a71a8776ebee9d26445e86c8a"
+    },
+    "observationJa": "セントルシアの景観（Gros and Petit Pitons - 55375190535）",
+    "observationEn": "Gros and Petit Pitons - 55375190535",
+    "contentSourceUrl": "https://www.jica.go.jp/information/press/2022/20221111_41.html",
+    "photoReview": {
+      "location": "Gros and Petit Pitons - 55375190535",
+      "author": "xiquinhosilva",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b04-na-006",
+    "country": "na",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "prompt": "ナミビアの さばくでは、きりが いきものに とって たいせつです。きりの ちいさな つぶは なに？",
+    "choices": [
+      "みず",
+      "しおの かたまり",
+      "てつ",
+      "すなだけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "きりは くうきの なかに うかぶ ちいさな みずの つぶです。",
+    "translations": {
+      "en": {
+        "prompt": "Fog is important for life in Namibia's desert. What are the tiny droplets in fog made of?",
+        "choices": [
+          "Water",
+          "Solid salt",
+          "Iron",
+          "Only sand"
+        ],
+        "explanation": "Fog consists of tiny water droplets suspended in the air."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei,_Namibia,_2018-08-06,_DD_040.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/na-2.jpg",
+      "sha256": "1f8487dabc8c1808eb45928830ac339df5c09b4264bd265c6acbe896d2648f0b"
+    },
+    "observationJa": "ナミビアの景観（Sossusvlei, Namibia, 2018-08-06, DD 040）",
+    "observationEn": "Sossusvlei, Namibia, 2018-08-06, DD 040",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1430/",
+    "photoReview": {
+      "location": "Sossusvlei, Namibia, 2018-08-06, DD 040",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent2-b04-kg-007",
+    "country": "kg",
+    "gradeBand": "middle",
+    "domain": "place",
+    "prompt": "スライマン・トー聖山は複数の峰からなる山です。UNESCOの説明では峰はいくつ？",
+    "choices": [
+      "2つ",
+      "3つ",
+      "8つ",
+      "5つ"
+    ],
+    "correctIndex": 3,
+    "explanation": "聖山は5つの峰と斜面に礼拝地や洞窟が点在する文化遺産です。",
+    "translations": {
+      "en": {
+        "prompt": "How many peaks does UNESCO describe at Sulaiman-Too Sacred Mountain?",
+        "choices": [
+          "Two",
+          "Three",
+          "Eight",
+          "Five"
+        ],
+        "explanation": "The five peaks and slopes contain sites of worship and caves."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osh_sulaiman_Too.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kg-1.jpg",
+      "sha256": "b30d0f5da582604ba559d3694e8ba7a32717a345c550903f73dd1e21f39c6e4f"
+    },
+    "observationJa": "スライマン＝トー聖山",
+    "observationEn": "Sulaiman-Too Sacred Mountain",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1230/",
+    "photoReview": {
+      "location": "Sulaiman-Too Sacred Mountain",
+      "author": "Hzewo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b04-mr-008",
+    "country": "mr",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "シンゲッティの歴史地区で、印刷技術が普及する以前の知識の伝承を示す文化財として、モスク周辺の図書館に保管されているものは？",
+    "choices": [
+      "映写機",
+      "蓄音機",
+      "手書きの写本",
+      "電子掲示板"
+    ],
+    "correctIndex": 2,
+    "explanation": "古い写本の収蔵施設は、サハラ地域の学問の歴史を伝えています。",
+    "translations": {
+      "en": {
+        "prompt": "What do the historic libraries near Chinguetti's mosque preserve as evidence of knowledge transmission before widespread printing?",
+        "choices": [
+          "Film projectors",
+          "Phonographs",
+          "Handwritten manuscripts",
+          "Electronic displays"
+        ],
+        "explanation": "The manuscript collections preserve the region's scholarly heritage."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinguetti_Mosque_2007.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mr-2.jpg",
+      "sha256": "934afdb36082e681edc249bf174366df2a92f88f5b6799d7a870bab6fe50e24d"
+    },
+    "observationJa": "モーリタニアの景観（Chinguetti Mosque 2007）",
+    "observationEn": "Chinguetti Mosque 2007",
+    "contentSourceUrl": "https://whc.unesco.org/en/urban-heritage-atlas/ancient-ksour",
+    "photoReview": {
+      "location": "Chinguetti Mosque 2007",
+      "author": "Radosław Botev",
+      "license": "CC BY 3.0 pl",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b04-jo-009",
+    "country": "jo",
+    "gradeBand": "middle",
+    "domain": "language",
+    "prompt": "ワディ・ラムに残る岩に刻まれた文字を inscriptions と呼びます。この語は何を表す？",
+    "choices": [
+      "山の稜線",
+      "刻まれた文字や銘文",
+      "岩の破片",
+      "砂漠の風"
+    ],
+    "correctIndex": 1,
+    "explanation": "inscription は石などに刻まれた文字を意味します。",
+    "translations": {
+      "en": {
+        "prompt": "What does inscriptions mean in descriptions of ancient writing at Wadi Rum?",
+        "choices": [
+          "Mountain ridges",
+          "Words engraved on a surface",
+          "Rock fragments",
+          "Desert winds"
+        ],
+        "explanation": "An inscription is writing engraved or marked on a surface."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_in_Jordan.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jo-2.jpg",
+      "sha256": "624e0f9dae5cabe15f17f769958a3696c8e54ef2f7f64e4d5260658a4f2041f5"
+    },
+    "observationJa": "ワディ・ラム保護区",
+    "observationEn": "Wadi Rum Protected Area",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1377/",
+    "photoReview": {
+      "location": "Wadi Rum Protected Area",
+      "author": "High Contrast",
+      "license": "CC BY 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b04-lc-010",
+    "country": "lc",
+    "gradeBand": "middle",
+    "domain": "time",
+    "prompt": "大ピトンと小ピトンを含む保護地域は2004年に世界遺産に登録されました。2029年は登録何周年？",
+    "choices": [
+      "25周年",
+      "15周年",
+      "20周年",
+      "30周年"
+    ],
+    "correctIndex": 0,
+    "explanation": "2029−2004＝25年です。",
+    "translations": {
+      "en": {
+        "prompt": "The Pitons Management Area was inscribed in 2004. Which anniversary falls in 2029?",
+        "choices": [
+          "25th",
+          "15th",
+          "20th",
+          "30th"
+        ],
+        "explanation": "2029 minus 2004 equals 25."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gros_and_Petit_Pitons_-_55375190535.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lc-2.jpg",
+      "sha256": "fe8c1e284f78513ba1eea3141074de0fe477230a71a8776ebee9d26445e86c8a"
+    },
+    "observationJa": "セントルシアの景観（Gros and Petit Pitons - 55375190535）",
+    "observationEn": "Gros and Petit Pitons - 55375190535",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1161/",
+    "photoReview": {
+      "location": "Gros and Petit Pitons - 55375190535",
+      "author": "xiquinhosilva",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b04-sm-011",
+    "country": "sm",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "自由広場に面するサンマリノの歴史地区は、城壁や修道院だけでなくパラッツォ・プッブリコも含みます。これはどの種類の建築？",
+    "choices": [
+      "製鉄所",
+      "温室",
+      "灯台",
+      "政治・行政のための宮殿"
+    ],
+    "correctIndex": 3,
+    "explanation": "パラッツォ・プッブリコは共和国の公的な政治活動の場です。",
+    "translations": {
+      "en": {
+        "prompt": "The historic center of San Marino includes the Palazzo Pubblico. What kind of building is it?",
+        "choices": [
+          "A steelworks",
+          "A greenhouse",
+          "A lighthouse",
+          "A government palace"
+        ],
+        "explanation": "The Palazzo Pubblico serves public and governmental functions."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_della_Libert%C3%A0_-_San_Marino_-_2024_02_13_-_GT_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sm-2.jpg",
+      "sha256": "d5c3f0fb06a17e7bb892071411197ee049f49771074d92a099f5092e3dd6b052"
+    },
+    "observationJa": "サンマリノの景観（Piazza della Libertà - San Marino - 2024 02 13 - GT 01）",
+    "observationEn": "Piazza della Libertà - San Marino - 2024 02 13 - GT 01",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1245/",
+    "photoReview": {
+      "location": "Piazza della Libertà - San Marino - 2024 02 13 - GT 01",
+      "author": "Terragio67",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b04-sk-012",
+    "country": "sk",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "prompt": "バンスカー・シュティアヴニツァの鉱山地域では人工の貯水池に水をため、機械の動力に利用しました。高い所から低い所へ水を流して利用するエネルギーは？",
+    "choices": [
+      "核エネルギー",
+      "光のエネルギー",
+      "水の位置エネルギー",
+      "音のエネルギー"
+    ],
+    "correctIndex": 2,
+    "explanation": "高所にある水は位置エネルギーをもち、流下によって機械を動かす力を得られます。",
+    "translations": {
+      "en": {
+        "prompt": "Mining reservoirs around Banská Štiavnica stored water for machinery. Which energy is harnessed when water flows from higher to lower ground?",
+        "choices": [
+          "Nuclear energy",
+          "Light energy",
+          "Gravitational potential energy",
+          "Sound energy"
+        ],
+        "explanation": "Elevated water stores gravitational potential energy that can drive machinery as it flows downhill."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bansk%C3%A1_%C5%A0tiavnica_-_Nov%C3%BD_z%C3%A1mok1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sk-1.jpg",
+      "sha256": "0ee242893beb92113f77bd19cb8b7559836567eaf138c8864cb8669387099ba1"
+    },
+    "observationJa": "スロバキアの景観（Banská Štiavnica - Nový zámok1）",
+    "observationEn": "Banská Štiavnica - Nový zámok1",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/618/",
+    "photoReview": {
+      "location": "Banská Štiavnica - Nový zámok1",
+      "author": "Pudelek (Marcin Szala)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent2-b04-lc-013",
+    "country": "lc",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "prompt": "日本が2022年に協力を決めたセントルシアのショゼール漁港改善計画では、港内にたまる何を減らすことが主要な目的の一つ？",
+    "choices": [
+      "海水中の酸素",
+      "堆積する砂などの土砂",
+      "漁船の燃料タンク",
+      "潮の満ち引きそのもの"
+    ],
+    "correctIndex": 1,
+    "explanation": "砂などの堆積を抑えて漁港を利用しやすくすることが計画の目的です。",
+    "translations": {
+      "en": {
+        "prompt": "Japan agreed in 2022 to support Choiseul Fishing Port in Saint Lucia. What does the project seek to reduce in the harbor?",
+        "choices": [
+          "Dissolved oxygen",
+          "Sediment accumulation",
+          "Fuel tanks on boats",
+          "The tides themselves"
+        ],
+        "explanation": "Reducing sedimentation is intended to improve the port's usability."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gros_and_Petit_Pitons_-_55375190535.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lc-2.jpg",
+      "sha256": "fe8c1e284f78513ba1eea3141074de0fe477230a71a8776ebee9d26445e86c8a"
+    },
+    "observationJa": "セントルシアの景観（Gros and Petit Pitons - 55375190535）",
+    "observationEn": "Gros and Petit Pitons - 55375190535",
+    "contentSourceUrl": "https://www.jica.go.jp/english/information/press/2022/20221111_41.html",
+    "photoReview": {
+      "location": "Gros and Petit Pitons - 55375190535",
+      "author": "xiquinhosilva",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b04-na-014",
+    "country": "na",
+    "gradeBand": "high",
+    "domain": "place",
+    "prompt": "ナミブ砂海は沿岸砂漠でありながら多様な生物を支えています。UNESCOがその生態系の特徴として重視している大気現象は？",
+    "choices": [
+      "霧",
+      "竜巻",
+      "降雪",
+      "雷雨の連続発生"
+    ],
+    "correctIndex": 0,
+    "explanation": "海岸から入り込む霧は、乾燥した砂漠に水分を供給します。",
+    "translations": {
+      "en": {
+        "prompt": "What atmospheric phenomenon does UNESCO emphasize as important to the ecosystem of the Namib Sand Sea?",
+        "choices": [
+          "Fog",
+          "Tornadoes",
+          "Snowfall",
+          "Continuous thunderstorms"
+        ],
+        "explanation": "Coastal fog supplies moisture to the arid desert."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei,_Namibia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/na-1.jpg",
+      "sha256": "8f947b7cc1abed2019653976f6410ec31db2ce67dd842bfe30edabec56041884"
+    },
+    "observationJa": "ソススフレイ",
+    "observationEn": "Sossusvlei",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1430/",
+    "photoReview": {
+      "location": "Sossusvlei",
+      "author": "Christoph Strässler",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b04-jo-015",
+    "country": "jo",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "prompt": "ワディ・ラムに残る岩絵・銘文・遺構は、約1万2000年の人間活動を示します。UNESCOはどのような生業の変化を読み取れると説明していますか？",
+    "choices": [
+      "宇宙開発・航空・鉄道",
+      "捕鯨・海底採掘・造船",
+      "製紙・印刷・映画",
+      "牧畜・農耕・都市生活"
+    ],
+    "correctIndex": 3,
+    "explanation": "遺構はアラビア半島の人々が自然環境と関わりながら生活を発展させた歴史を伝えています。",
+    "translations": {
+      "en": {
+        "prompt": "Rock art, inscriptions and remains at Wadi Rum document about 12,000 years of human activity. Which forms of livelihood and settlement do they illustrate?",
+        "choices": [
+          "Space, aviation and rail industries",
+          "Whaling, seabed mining and shipbuilding",
+          "Papermaking, printing and cinema",
+          "Pastoral, agricultural and urban life"
+        ],
+        "explanation": "The evidence documents changing ways of life in the Arabian Peninsula."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_in_Jordan.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jo-2.jpg",
+      "sha256": "624e0f9dae5cabe15f17f769958a3696c8e54ef2f7f64e4d5260658a4f2041f5"
+    },
+    "observationJa": "ワディ・ラム保護区",
+    "observationEn": "Wadi Rum Protected Area",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1377/",
+    "photoReview": {
+      "location": "Wadi Rum Protected Area",
+      "author": "High Contrast",
+      "license": "CC BY 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b04-sk-016",
+    "country": "sk",
+    "gradeBand": "high",
+    "domain": "time",
+    "prompt": "バンスカー・シュティアヴニツァの貯水池網は16世紀に建設され、18世紀にさらに発展しました。18世紀の中頃にあたる年は？",
+    "choices": [
+      "1650年",
+      "1850年",
+      "1750年",
+      "1950年"
+    ],
+    "correctIndex": 2,
+    "explanation": "18世紀は1701年から1800年までです。",
+    "translations": {
+      "en": {
+        "prompt": "Reservoirs at Banská Štiavnica began in the 16th century and developed further in the 18th. Which year is near the middle of the 18th century?",
+        "choices": [
+          "1650",
+          "1850",
+          "1750",
+          "1950"
+        ],
+        "explanation": "The 18th century runs from 1701 to 1800."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bansk%C3%A1_%C5%A0tiavnica_-_Nov%C3%BD_z%C3%A1mok1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sk-1.jpg",
+      "sha256": "0ee242893beb92113f77bd19cb8b7559836567eaf138c8864cb8669387099ba1"
+    },
+    "observationJa": "スロバキアの景観（Banská Štiavnica - Nový zámok1）",
+    "observationEn": "Banská Štiavnica - Nový zámok1",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/618/",
+    "photoReview": {
+      "location": "Banská Štiavnica - Nový zámok1",
+      "author": "Pudelek (Marcin Szala)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b04-sm-017",
+    "country": "sm",
+    "gradeBand": "high",
+    "domain": "language",
+    "prompt": "サンマリノの山上の城塞群を紹介する英文で fortification と表現するとき、その意味は？",
+    "choices": [
+      "宗教儀礼の歌",
+      "防御のために築かれた施設",
+      "取引のための通貨",
+      "季節の降水量"
+    ],
+    "correctIndex": 1,
+    "explanation": "fortification は城壁や砦など防御を目的とした構造物を表します。",
+    "translations": {
+      "en": {
+        "prompt": "What does fortification mean in a description of the structures on Mount Titano in San Marino?",
+        "choices": [
+          "A ritual song",
+          "A defensive structure",
+          "A currency",
+          "Seasonal rainfall"
+        ],
+        "explanation": "Fortifications are structures such as walls and forts built for defense."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passo_delle_Streghe_-_Monte_Titano_-_San_Marino_-_GT_05_-_2024_04_30.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sm-1.jpg",
+      "sha256": "29d5764c79b69d0d24ab433c61288e591bb9d929e5c415f9694077c9860ffc66"
+    },
+    "observationJa": "サンマリノの景観（Passo delle Streghe - Monte Titano - San Marino - GT 05 - 2024 04 30）",
+    "observationEn": "Passo delle Streghe - Monte Titano - San Marino - GT 05 - 2024 04 30",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1245/",
+    "photoReview": {
+      "location": "Passo delle Streghe - Monte Titano - San Marino - GT 05 - 2024 04 30",
+      "author": "Terragio67",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b04-jo-018",
+    "country": "jo",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "ワディ・ラムの岩絵を同じ照明条件で記録したい場合、異なる時刻の撮影で岩面の凹凸が違って見える原因の一つは？",
+    "choices": [
+      "太陽光が当たる角度の変化",
+      "岩の年代の急変",
+      "岩の質量の急増",
+      "地球の公転停止"
+    ],
+    "correctIndex": 0,
+    "explanation": "光の角度が変わると凹凸が作る影の長さや向きも変わります。",
+    "translations": {
+      "en": {
+        "prompt": "When recording rock art at Wadi Rum, why might surface relief appear different in photographs taken at different times?",
+        "choices": [
+          "Changes in the angle of sunlight",
+          "Sudden changes in the age of the rock",
+          "Sudden increase in rock mass",
+          "Earth stops orbiting the Sun"
+        ],
+        "explanation": "Changing light angles alter the shadows cast by surface relief."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_in_Jordan.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jo-2.jpg",
+      "sha256": "624e0f9dae5cabe15f17f769958a3696c8e54ef2f7f64e4d5260658a4f2041f5"
+    },
+    "observationJa": "ワディ・ラム保護区",
+    "observationEn": "Wadi Rum Protected Area",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1377/",
+    "photoReview": {
+      "location": "Wadi Rum Protected Area",
+      "author": "High Contrast",
+      "license": "CC BY 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "objectivePhotoReasoning": true
+  }
+]
