@@ -43391,5 +43391,693 @@
       "reviewDate": "2026-12-10"
     },
     "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent02e-20261210-ph-001",
+    "country": "ph",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banaue_Rice_Terraces,_Philippines.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ph-1.jpg",
+      "sha256": "b8d24cf6203211d486a7288a44ce26b6077c53cf1e3e57453e6499d50d749de8"
+    },
+    "prompt": "コルディリェーラの棚田で利用する水を確保するため、上流で特に大切にされてきた環境は？",
+    "choices": [
+      "山頂付近の森林",
+      "山頂の舗装道路",
+      "海岸の砂浜",
+      "河口の工業用地"
+    ],
+    "correctIndex": 0,
+    "explanation": "森林のある山から水を集め、棚田へ導く仕組みが受け継がれてきました。",
+    "translations": {
+      "en": {
+        "prompt": "Which upstream environment has traditionally been important for supplying water to the Cordillera rice terraces?",
+        "choices": [
+          "Forests near mountain summits",
+          "Paved roads on mountain summits",
+          "Sandy beaches",
+          "Industrial land at river mouths"
+        ],
+        "explanation": "Water collected from forested mountains feeds the traditional terrace irrigation system."
+      }
+    },
+    "observationJa": "フィリピン・コルディリェーラの棚田群",
+    "observationEn": "Rice Terraces of the Philippine Cordilleras",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/722/",
+    "photoReview": {
+      "location": "Rice Terraces of the Philippine Cordilleras",
+      "author": "Andrewhaimerl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02e-20261210-ph-002",
+    "country": "ph",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banaue_Rice_Terraces,_Philippines.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ph-1.jpg",
+      "sha256": "b8d24cf6203211d486a7288a44ce26b6077c53cf1e3e57453e6499d50d749de8"
+    },
+    "prompt": "棚田の水路を複数の農家が共同利用しています。少雨の年に水の利用を調整するとき、最も公平性を高める方法は？",
+    "choices": [
+      "農地の売却価格だけで配分する",
+      "水量を確認し、必要量と配分ルールを共同で決める",
+      "最上流の農家だけで使用量を決める",
+      "水量にかかわらず従来の取水を続ける"
+    ],
+    "correctIndex": 1,
+    "explanation": "共有する水資源では、供給量と需要を把握して合意したルールを設けることが重要です。",
+    "translations": {
+      "en": {
+        "prompt": "Several farmers share irrigation channels in the rice terraces. Which approach best promotes fairness in a dry year?",
+        "choices": [
+          "Allocate water solely by land prices",
+          "Measure available water and agree on needs and allocation rules",
+          "Let upstream farmers alone set usage",
+          "Keep previous withdrawals regardless of supply"
+        ],
+        "explanation": "Shared resources are better managed through evidence and agreed allocation rules."
+      }
+    },
+    "observationJa": "フィリピン・コルディリェーラの棚田群",
+    "observationEn": "Rice Terraces of the Philippine Cordilleras",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/722/",
+    "photoReview": {
+      "location": "Rice Terraces of the Philippine Cordilleras",
+      "author": "Andrewhaimerl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02e-20261210-ph-003",
+    "country": "ph",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banaue_Rice_Terraces,_Philippines.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ph-1.jpg",
+      "sha256": "b8d24cf6203211d486a7288a44ce26b6077c53cf1e3e57453e6499d50d749de8"
+    },
+    "prompt": "フィリピンの たなだと にほんの たなだで、どちらも そだてられている さくもつは？",
+    "choices": [
+      "コーヒー",
+      "カカオ",
+      "こめ",
+      "バナナ"
+    ],
+    "correctIndex": 2,
+    "explanation": "たなだは おもに こめを そだてるために つくられた だんだんの たんぼです。",
+    "translations": {
+      "en": {
+        "prompt": "What crop is grown in both the Philippine rice terraces and Japanese rice terraces?",
+        "choices": [
+          "Coffee",
+          "Cacao",
+          "Rice",
+          "Bananas"
+        ],
+        "explanation": "Both landscapes include stepped fields for growing rice."
+      }
+    },
+    "observationJa": "フィリピン・コルディリェーラの棚田群",
+    "observationEn": "Rice Terraces of the Philippine Cordilleras",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/722/",
+    "photoReview": {
+      "location": "Rice Terraces of the Philippine Cordilleras",
+      "author": "Andrewhaimerl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02e-20261210-ph-004",
+    "country": "ph",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banaue_Rice_Terraces,_Philippines.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ph-1.jpg",
+      "sha256": "b8d24cf6203211d486a7288a44ce26b6077c53cf1e3e57453e6499d50d749de8"
+    },
+    "prompt": "棚田の説明にある irrigation system は、農業で使うどのような仕組みを指す？",
+    "choices": [
+      "収穫物を乾燥させる仕組み",
+      "農産物を包装する仕組み",
+      "作物を冷蔵する仕組み",
+      "農地に水を供給する仕組み"
+    ],
+    "correctIndex": 3,
+    "explanation": "irrigation は灌漑を意味し、作物が育つ土地に水を供給することです。",
+    "translations": {
+      "en": {
+        "prompt": "What does an irrigation system in a description of the rice terraces do?",
+        "choices": [
+          "Dries harvested crops",
+          "Packages farm products",
+          "Refrigerates crops",
+          "Supplies water to fields"
+        ],
+        "explanation": "Irrigation provides water to land where crops grow."
+      }
+    },
+    "observationJa": "フィリピン・コルディリェーラの棚田群",
+    "observationEn": "Rice Terraces of the Philippine Cordilleras",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/722/",
+    "photoReview": {
+      "location": "Rice Terraces of the Philippine Cordilleras",
+      "author": "Andrewhaimerl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02e-20261210-om-005",
+    "country": "om",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahla_Fort.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/om-1.jpg",
+      "sha256": "69553dd800c4eedb70dd4ff0effc78df7671fb20629443c5d6018944f3e6b768"
+    },
+    "prompt": "オマーンの バハラの ような かわいた ちいきに ある、みずが えられて しょくぶつが そだつ ばしょを なんという？",
+    "choices": [
+      "オアシス",
+      "ひょうが",
+      "さんごしょう",
+      "さきゅう"
+    ],
+    "correctIndex": 0,
+    "explanation": "オアシスは かわいた ちいきで みずを えられる ばしょです。",
+    "translations": {
+      "en": {
+        "prompt": "What is a place in a dry region, such as Bahla in Oman, where water supports plant life called?",
+        "choices": [
+          "An oasis",
+          "A glacier",
+          "A coral reef",
+          "A sand dune"
+        ],
+        "explanation": "An oasis is a place with available water in a dry region."
+      }
+    },
+    "observationJa": "バハラ城塞",
+    "observationEn": "Bahla Fort",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/433/",
+    "photoReview": {
+      "location": "Bahla Fort",
+      "author": "Francisco Anzola",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02e-20261210-om-006",
+    "country": "om",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahla_Fort.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/om-1.jpg",
+      "sha256": "69553dd800c4eedb70dd4ff0effc78df7671fb20629443c5d6018944f3e6b768"
+    },
+    "prompt": "バハラの歴史的な要塞には土を使った建築が見られます。土を主な材料とする壁を長く保つため、特に対策が必要なのは？",
+    "choices": [
+      "ガラスの光の屈折",
+      "雨水による壁の浸食",
+      "金属の磁力の低下",
+      "木材の年輪の増加"
+    ],
+    "correctIndex": 1,
+    "explanation": "土の壁は水で浸食されることがあるため、排水や適切な補修が重要です。",
+    "translations": {
+      "en": {
+        "prompt": "Bahla Fort includes earthen architecture. Which problem is particularly important when preserving earthen walls?",
+        "choices": [
+          "Refraction of light in glass",
+          "Erosion caused by rainwater",
+          "Loss of magnetism in metal",
+          "Growth of tree rings"
+        ],
+        "explanation": "Water can erode earthen walls, so drainage and suitable maintenance matter."
+      }
+    },
+    "observationJa": "バハラ城塞",
+    "observationEn": "Bahla Fort",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/433/",
+    "photoReview": {
+      "location": "Bahla Fort",
+      "author": "Francisco Anzola",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02e-20261210-om-007",
+    "country": "om",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahla_Fort.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/om-1.jpg",
+      "sha256": "69553dd800c4eedb70dd4ff0effc78df7671fb20629443c5d6018944f3e6b768"
+    },
+    "prompt": "バハラの要塞と周囲のオアシス集落が一体の遺産として評価される理由は？",
+    "choices": [
+      "集落の建物がすべて同時に完成したため",
+      "オアシスが要塞の建設より常に新しいため",
+      "防御施設と居住・水利用の歴史的関係を示すため",
+      "要塞の高さだけで都市の歴史が分かるため"
+    ],
+    "correctIndex": 2,
+    "explanation": "要塞と集落の関係から、地域の防御、生活、土地利用の仕組みを理解できます。",
+    "translations": {
+      "en": {
+        "prompt": "Why are Bahla Fort and its surrounding oasis settlement valued together as heritage?",
+        "choices": [
+          "Every building was completed at the same time",
+          "The oasis is always newer than the fort",
+          "They show historical links between defense, settlement and water use",
+          "Fort height alone explains the city's history"
+        ],
+        "explanation": "Their relationship reveals how defense and settlement were integrated."
+      }
+    },
+    "observationJa": "バハラ城塞",
+    "observationEn": "Bahla Fort",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/433/",
+    "photoReview": {
+      "location": "Bahla Fort",
+      "author": "Francisco Anzola",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02e-20261210-ve-008",
+    "country": "ve",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calle_colonial_del_Centro_Hist%C3%B3rico_de_Coro.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ve-2.jpg",
+      "sha256": "aa100df72859573d624d5c63f04f765ba52a7015081ab9ed39fb38b73d3dd276"
+    },
+    "prompt": "ベネズエラのコロの歴史的建築に見られるバハレケという工法では、主にどの材料を組み合わせますか？",
+    "choices": [
+      "鉄・ガラス・アルミニウム",
+      "大理石・銅・鉛",
+      "氷・雪・石炭",
+      "土・木・竹"
+    ],
+    "correctIndex": 3,
+    "explanation": "バハレケは木や竹の骨組みと土を組み合わせる伝統的な建築技法です。",
+    "translations": {
+      "en": {
+        "prompt": "Which materials are mainly combined in the traditional bahareque construction technique found in Coro?",
+        "choices": [
+          "Steel, glass and aluminum",
+          "Marble, copper and lead",
+          "Ice, snow and coal",
+          "Earth, wood and bamboo"
+        ],
+        "explanation": "Bahareque combines earth with a framework of wood or bamboo."
+      }
+    },
+    "observationJa": "コロとその港",
+    "observationEn": "Coro and Its Port",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/658/",
+    "photoReview": {
+      "location": "Coro and Its Port",
+      "author": "Carlos Santos Colorado",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02e-20261210-ve-009",
+    "country": "ve",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calle_colonial_del_Centro_Hist%C3%B3rico_de_Coro.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ve-2.jpg",
+      "sha256": "aa100df72859573d624d5c63f04f765ba52a7015081ab9ed39fb38b73d3dd276"
+    },
+    "prompt": "コロの土造建築を紹介する英語の説明で、rammed earth はどの建築方法を表しますか？",
+    "choices": [
+      "土を型の中で突き固める",
+      "木材を薄く切って重ねる",
+      "石を溶かして型に流す",
+      "金属板を溶接する"
+    ],
+    "correctIndex": 0,
+    "explanation": "rammed earth は版築と呼ばれ、土を締め固めて壁を作る方法です。",
+    "translations": {
+      "en": {
+        "prompt": "What construction method does rammed earth refer to in a description of Coro's architecture?",
+        "choices": [
+          "Compacting earth inside a form",
+          "Layering thin pieces of wood",
+          "Melting stone and pouring it into molds",
+          "Welding metal sheets"
+        ],
+        "explanation": "Rammed earth is a technique for constructing walls by compacting soil."
+      }
+    },
+    "observationJa": "コロとその港",
+    "observationEn": "Coro and Its Port",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/658/",
+    "photoReview": {
+      "location": "Coro and Its Port",
+      "author": "Carlos Santos Colorado",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02e-20261210-ve-010",
+    "country": "ve",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calle_colonial_del_Centro_Hist%C3%B3rico_de_Coro.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ve-2.jpg",
+      "sha256": "aa100df72859573d624d5c63f04f765ba52a7015081ab9ed39fb38b73d3dd276"
+    },
+    "prompt": "コロの土造建築と日本の伝統的な土壁を比較するとき、材料の性質と建築技術の違いを調べるのに最も役立つ資料は？",
+    "choices": [
+      "建物の名称の文字数",
+      "壁の断面・材料の配合・施工方法の記録",
+      "建物の観光入場料の一覧",
+      "両国の現代の人口統計"
+    ],
+    "correctIndex": 1,
+    "explanation": "断面や材料の配合、施工法を比較すると、地域ごとの材料利用の特徴を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence would best support a comparison of earthen architecture in Coro and traditional Japanese earthen walls?",
+        "choices": [
+          "The length of building names",
+          "Wall cross-sections, material mixtures and construction records",
+          "A list of admission fees",
+          "Modern population statistics for both countries"
+        ],
+        "explanation": "Material and construction records allow meaningful comparisons of building techniques."
+      }
+    },
+    "observationJa": "コロとその港",
+    "observationEn": "Coro and Its Port",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/658/",
+    "photoReview": {
+      "location": "Coro and Its Port",
+      "author": "Carlos Santos Colorado",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02e-20261210-td-011",
+    "country": "td",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guelta_d%27Archei_Chad.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/td-1.jpg",
+      "sha256": "a83df7cc4be21ea8e794f543ca0a880aa32e19b47c8d323a85553a00fab96694"
+    },
+    "prompt": "チャドの エネディには、むかしの ひとが いわに えを かいた ばしょが あります。このような えを しらべると、なにを まなべる？",
+    "choices": [
+      "いまの でんしゃの じこく",
+      "きょうの みせの ねだん",
+      "むかしの ひとの くらし",
+      "あしたの てんき"
+    ],
+    "correctIndex": 2,
+    "explanation": "いわの えは むかしの ひとが なにを みたり したり していたかを しる てがかりです。",
+    "translations": {
+      "en": {
+        "prompt": "In Chad's Ennedi region, people made pictures on rocks long ago. What can these pictures help us learn about?",
+        "choices": [
+          "Today's train schedule",
+          "Today's shop prices",
+          "Life in the past",
+          "Tomorrow's weather"
+        ],
+        "explanation": "Rock art provides clues about past human experiences and activities."
+      }
+    },
+    "observationJa": "エネディ山地とゲルタ・ダルシェイ",
+    "observationEn": "Ennedi Massif and Guelta d'Archei",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1475/",
+    "photoReview": {
+      "location": "Ennedi Massif and Guelta d'Archei",
+      "author": "Sahararesearch",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02e-20261210-td-012",
+    "country": "td",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guelta_d%27Archei_Chad.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/td-1.jpg",
+      "sha256": "a83df7cc4be21ea8e794f543ca0a880aa32e19b47c8d323a85553a00fab96694"
+    },
+    "prompt": "エネディの岩絵には人と動物の関わりが描かれています。家畜の飼育を示す図として最も直接的なものは？",
+    "choices": [
+      "人が岩陰に立つ場面",
+      "野生動物が単独で走る場面",
+      "空に星が描かれた場面",
+      "人が牛の群れを導く場面"
+    ],
+    "correctIndex": 3,
+    "explanation": "人が家畜を導く場面は、牧畜を行っていた可能性を示す手がかりになります。",
+    "translations": {
+      "en": {
+        "prompt": "Ennedi rock art depicts relationships between people and animals. Which scene most directly suggests herding?",
+        "choices": [
+          "People standing in the shade of rocks",
+          "A wild animal running alone",
+          "Stars drawn in the sky",
+          "People guiding a herd of cattle"
+        ],
+        "explanation": "Scenes of people managing livestock provide evidence relevant to the study of herding."
+      }
+    },
+    "observationJa": "エネディ山地とゲルタ・ダルシェイ",
+    "observationEn": "Ennedi Massif and Guelta d'Archei",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1475/",
+    "photoReview": {
+      "location": "Ennedi Massif and Guelta d'Archei",
+      "author": "Sahararesearch",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02e-20261210-ki-013",
+    "country": "ki",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikumaroro_Lagoon_Entrance_AKK.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ki-1.jpg",
+      "sha256": "0eec70dfc9de15d4c14e7f61c4f84da6cfb1ac9908366046a62885798ac7d3cb"
+    },
+    "prompt": "フェニックス諸島の海洋生態系で、海鳥が島で繁殖することは何を示していますか？",
+    "choices": [
+      "海と陸の両方が生活史に関わること",
+      "海鳥が一年中陸上だけで餌をとること",
+      "海鳥が繁殖に淡水湖を必ず必要とすること",
+      "海鳥が海の生物と無関係に生活すること"
+    ],
+    "correctIndex": 0,
+    "explanation": "海で餌をとり島で繁殖する海鳥は、海洋と陸上の生態系をつなぐ存在です。",
+    "translations": {
+      "en": {
+        "prompt": "What does seabird breeding on the Phoenix Islands demonstrate about their life cycle?",
+        "choices": [
+          "Both marine and terrestrial habitats are involved",
+          "Seabirds feed only on land throughout the year",
+          "Seabirds always need freshwater lakes to breed",
+          "Seabirds live independently of marine organisms"
+        ],
+        "explanation": "Seabirds can feed at sea and breed on islands, connecting marine and terrestrial ecosystems."
+      }
+    },
+    "observationJa": "フェニックス諸島保護地域",
+    "observationEn": "Phoenix Islands Protected Area",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1325/",
+    "photoReview": {
+      "location": "Phoenix Islands Protected Area",
+      "author": "Angela K. Kepler",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02e-20261210-ki-014",
+    "country": "ki",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikumaroro_Lagoon_Entrance_AKK.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ki-1.jpg",
+      "sha256": "0eec70dfc9de15d4c14e7f61c4f84da6cfb1ac9908366046a62885798ac7d3cb"
+    },
+    "prompt": "フェニックス諸島のサンゴ礁で魚の個体群の回復を評価する場合、個体数に加えて調べると特に有用な情報は？",
+    "choices": [
+      "海域名の文字数",
+      "魚の体長分布と種類ごとの構成",
+      "調査船の船体の色",
+      "観光案内所の営業時間"
+    ],
+    "correctIndex": 1,
+    "explanation": "体長や種構成も調べると、成長段階の異なる個体や生態系の変化を把握できます。",
+    "translations": {
+      "en": {
+        "prompt": "When evaluating fish population recovery on reefs in the Phoenix Islands, what is especially useful alongside abundance data?",
+        "choices": [
+          "The length of the marine area's name",
+          "Fish size distribution and species composition",
+          "The color of the research vessel",
+          "Visitor center opening hours"
+        ],
+        "explanation": "Size and species data reveal population structure and ecological changes."
+      }
+    },
+    "observationJa": "フェニックス諸島保護地域",
+    "observationEn": "Phoenix Islands Protected Area",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1325/",
+    "photoReview": {
+      "location": "Phoenix Islands Protected Area",
+      "author": "Angela K. Kepler",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02e-20261210-ki-015",
+    "country": "ki",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikumaroro_Lagoon_Entrance_AKK.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ki-1.jpg",
+      "sha256": "0eec70dfc9de15d4c14e7f61c4f84da6cfb1ac9908366046a62885798ac7d3cb"
+    },
+    "prompt": "キリバスの フェニックスしょとうの ような、たくさんの さかなが くらす うみを しょうかいします。『さんご』を えいごで いうと？",
+    "choices": [
+      "sand",
+      "seaweed",
+      "coral",
+      "shell"
+    ],
+    "correctIndex": 2,
+    "explanation": "coral は さんご、shell は かいがら、sand は すな、seaweed は かいそうを いみします。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word means the reef-building organisms found around the Phoenix Islands?",
+        "choices": [
+          "sand",
+          "seaweed",
+          "coral",
+          "shell"
+        ],
+        "explanation": "Coral refers to marine animals that can build reefs."
+      }
+    },
+    "observationJa": "フェニックス諸島保護地域",
+    "observationEn": "Phoenix Islands Protected Area",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1325/",
+    "photoReview": {
+      "location": "Phoenix Islands Protected Area",
+      "author": "Angela K. Kepler",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02e-20261210-ki-016",
+    "country": "ki",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikumaroro_Lagoon_Entrance_AKK.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ki-1.jpg",
+      "sha256": "0eec70dfc9de15d4c14e7f61c4f84da6cfb1ac9908366046a62885798ac7d3cb"
+    },
+    "prompt": "キリバスのフェニックス諸島と日本のサンゴ礁の保全を比較する際、海水温上昇とサンゴの白化との関係を調べるための共通データは？",
+    "choices": [
+      "各国の海岸線の総延長だけ",
+      "観光船の乗客定員だけ",
+      "島の人口と面積だけ",
+      "同じ期間の海水温と白化率"
+    ],
+    "correctIndex": 3,
+    "explanation": "水温と白化率を同じ期間で記録すると、両者の関係を地域間で比較できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which shared data could help compare the relationship between ocean warming and coral bleaching in Kiribati's Phoenix Islands and Japanese reefs?",
+        "choices": [
+          "Only total coastline lengths",
+          "Only passenger capacities of tour boats",
+          "Only island populations and areas",
+          "Water temperatures and bleaching rates over matching periods"
+        ],
+        "explanation": "Matching temperature and bleaching records support comparison of the relationship across locations."
+      }
+    },
+    "observationJa": "フェニックス諸島保護地域",
+    "observationEn": "Phoenix Islands Protected Area",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1325/",
+    "photoReview": {
+      "location": "Phoenix Islands Protected Area",
+      "author": "Angela K. Kepler",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
   }
 ]
