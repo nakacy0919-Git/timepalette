@@ -42330,5 +42330,1066 @@
       "reviewDate": "2026-12-10"
     },
     "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-kz-g",
+    "country": "kz",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Khoja_Ahmed_Yasawi.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kz-1.jpg",
+      "sha256": "330e64529c4d2cdd634f126f2bc971779eba0f674386504bcc82b96e13e633a3"
+    },
+    "prompt": "カザフスタンのホージャ・アフマド・ヤサヴィー廟の青い丸屋根を英語で説明する。丸屋根を意味する語は？",
+    "choices": [
+      "column",
+      "arch",
+      "courtyard",
+      "dome"
+    ],
+    "correctIndex": 3,
+    "explanation": "dome はドーム状の丸屋根。column は柱、arch はアーチ、courtyard は中庭。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes the rounded roofs of the mausoleum of Khoja Ahmed Yasawi?",
+        "choices": [
+          "Column",
+          "Arch",
+          "Courtyard",
+          "Dome"
+        ],
+        "explanation": "A dome is a rounded roof. A column is a pillar, an arch is a curved opening, and a courtyard is an open space."
+      }
+    },
+    "observationJa": "青いドームが見えるホージャ・アフマド・ヤサヴィー廟",
+    "observationEn": "The mausoleum of Khoja Ahmed Yasawi with its blue domes",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Khoja_Ahmed_Yasawi.jpg",
+    "photoReview": {
+      "location": "Turkestan, Kazakhstan",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Mausoleum_of_Khoja_Ahmed_Yasawi.jpg",
+      "author": "Adam Harangozó",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-mm-g",
+    "country": "mm",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bagan,_Myanmar,_Htilominlo_Temple_and_other_Buddhist_stupas_in_Bagan_plain.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mm-2.jpg",
+      "sha256": "270b5d13a36c46ede607ed0988be25a0ba87eb90d5f1f0469ad23c0202d293ff"
+    },
+    "prompt": "バガン平原の仏教建築の分布を研究し、河川に近いほど建築物が密集しているか検証するには？",
+    "choices": [
+      "河川からの距離別に一定面積当たりの建築物数を比較する",
+      "河川に最も近い寺院の高さだけを測る",
+      "すべての寺院の写真を色別に分類する",
+      "平原全体の寺院数だけを数える"
+    ],
+    "correctIndex": 0,
+    "explanation": "距離別の密度を比較すれば、調査区域の面積の違いも考慮できる。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers test whether Buddhist monuments on the Bagan plain are more densely distributed near the river?",
+        "choices": [
+          "Compare monument counts per unit area at different distances from the river",
+          "Measure only the height of the temple closest to the river",
+          "Classify all temple photos by color",
+          "Count only the total monuments across the entire plain"
+        ],
+        "explanation": "Comparing density by distance accounts for differences in survey area."
+      }
+    },
+    "observationJa": "ミャンマーの景観（Bagan, Myanmar, Htilominlo Temple and other Buddhist stupas in Bagan plain）",
+    "observationEn": "Bagan, Myanmar, Htilominlo Temple and other Buddhist stupas in Bagan plain",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bagan,_Myanmar,_Htilominlo_Temple_and_other_Buddhist_stupas_in_Bagan_plain.jpg",
+    "photoReview": {
+      "location": "Bagan, Myanmar, Htilominlo Temple and other Buddhist stupas in Bagan plain",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-mv-g",
+    "country": "mv",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baa_atoll_islands.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mv-2.jpg",
+      "sha256": "a9a1c6f02d72f51694c220bd21be2503eadbf6e6e4b789d3bedafbf47beb141a"
+    },
+    "prompt": "モルディブの バーかんしょうの しゃしんの ように、いくつもの しまから なる くにです。しまから しまへ うみの うえを いどうする のりものは？",
+    "choices": [
+      "トラック",
+      "ふね",
+      "でんしゃ",
+      "じてんしゃ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ふねは うみの うえを すすみ、しまどうしを つなぐ ことが できる。",
+    "translations": {
+      "en": {
+        "prompt": "The Maldives consists of many islands, like those in Baa Atoll. Which vehicle travels on the sea between islands?",
+        "choices": [
+          "Truck",
+          "Boat",
+          "Train",
+          "Bicycle"
+        ],
+        "explanation": "Boats travel over water and can connect islands."
+      }
+    },
+    "observationJa": "モルディブの景観（Baa atoll islands）",
+    "observationEn": "Baa atoll islands",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Baa_atoll_islands.JPG",
+    "photoReview": {
+      "location": "Baa atoll islands",
+      "author": "Frédéric Ducarme",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-al-g",
+    "country": "al",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gjirokast%D1%91r_-_roofs.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/al-2.jpg",
+      "sha256": "1d482d3557270484a3dcba4d3aa85cca58e05f4d74ea1d11ec8c82581348ecaf"
+    },
+    "prompt": "アルバニアのジロカストラの街並みを見て、アルバニア語でお礼を言いたい。「ありがとう」はどれ？",
+    "choices": [
+      "Mirupafshim",
+      "Ju lutem",
+      "Faleminderit",
+      "Mirëmëngjes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Faleminderit はありがとう。ほかは、おはよう、さようなら、お願いしますなどの表現。",
+    "translations": {
+      "en": {
+        "prompt": "Which Albanian expression means thank you when visiting Gjirokastër?",
+        "choices": [
+          "Mirupafshim",
+          "Ju lutem",
+          "Faleminderit",
+          "Mirëmëngjes"
+        ],
+        "explanation": "Faleminderit means thank you. The other expressions mean good morning, goodbye, and please."
+      }
+    },
+    "observationJa": "アルバニア・ジロカストラの街並み",
+    "observationEn": "Gjirokaster Albania",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Gjirokast%D1%91r_-_roofs.JPG",
+    "photoReview": {
+      "location": "Gjirokaster Albania",
+      "author": "Pudelek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-do-g",
+    "country": "do",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Convento_de_los_Dominicos,_Zona_Colonial,_Santo_Domingo.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/do-1.jpg",
+      "sha256": "859d12ab47f93f30d1449444c56012ad4f7b63765ef81c357319f54d6b40f519"
+    },
+    "prompt": "サントドミンゴの街並みをきっかけに、日本とドミニカ共和国の近現代の関係を調べる。日本人の計画的な移住が始まった年は？",
+    "choices": [
+      "1934年",
+      "1975年",
+      "2005年",
+      "1956年"
+    ],
+    "correctIndex": 3,
+    "explanation": "1956年に日本人の移住が始まった。外交関係の樹立は1934年で、移住とは異なる出来事である。写真は同国の歴史都市を紹介するもの。",
+    "translations": {
+      "en": {
+        "prompt": "Looking beyond Santo Domingo's historic city to modern Japan–Dominican Republic relations, in which year did organized Japanese immigration begin?",
+        "choices": [
+          "1934",
+          "1975",
+          "2005",
+          "1956"
+        ],
+        "explanation": "Organized Japanese immigration began in 1956. Diplomatic relations were established in 1934, a separate event. The photo provides country context."
+      }
+    },
+    "observationJa": "サントドミンゴ旧市街の石造建築と広場",
+    "observationEn": "A stone building and square in the Colonial City of Santo Domingo",
+    "contentSourceUrl": "https://doi.org/10.1111/j.1931-0846.2000.tb00341.x",
+    "photoReview": {
+      "location": "Colonial City, Santo Domingo, Dominican Republic",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Convento_de_los_Dominicos%2C_Zona_Colonial%2C_Santo_Domingo.jpg",
+      "author": "Ramsés Santana (NotoriousGraffic)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-kp-g",
+    "country": "kp",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stone_Sheep_at_King_Kongmin%27s_Mausoleum.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kp-2.jpg",
+      "sha256": "c5cfb002aa6e8cc7ba13bfb75880b252fad6db5a686d7e65a076a2d025ead42c"
+    },
+    "prompt": "かいじょうの おはかの いしの ヒツジを えいごで しょうかいします。sheep が 2ひきなら、どの いいかたが ただしい？",
+    "choices": [
+      "two sheep",
+      "two sheeps",
+      "two sheepes",
+      "two a sheep"
+    ],
+    "correctIndex": 0,
+    "explanation": "sheep は 1ひきでも 2ひきいじょうでも おなじ かたちを つかう。",
+    "translations": {
+      "en": {
+        "prompt": "You are describing stone sheep at a royal tomb in Kaesong. Which expression is correct for two sheep?",
+        "choices": [
+          "Two sheep",
+          "Two sheeps",
+          "Two sheepes",
+          "Two a sheep"
+        ],
+        "explanation": "Sheep has the same singular and plural form."
+      }
+    },
+    "observationJa": "北朝鮮の景観（Stone Sheep at King Kongmin's Mausoleum）",
+    "observationEn": "Stone Sheep at King Kongmin's Mausoleum",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Stone_Sheep_at_King_Kongmin%27s_Mausoleum.jpg",
+    "photoReview": {
+      "location": "Stone Sheep at King Kongmin's Mausoleum",
+      "author": "John Pavelka from Austin, TX, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-bj-g",
+    "country": "bj",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Palaces_of_Abomey-133491.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bj.jpg",
+      "sha256": "1ce108b2ac1aaee8eebc964f3994f8116ebfb8d0e74478db3e86c2ab59ab9a69"
+    },
+    "prompt": "ベナンのアボメイ王宮群と日本の城郭を比較する。王宮と城郭が政治的に果たした役割を理解するための資料は？",
+    "choices": [
+      "観光写真の閲覧回数",
+      "歴史的な配置図、統治に関する記録、儀礼の記録",
+      "現在の入場料と駐車台数",
+      "建物の壁の色と現在の天気"
+    ],
+    "correctIndex": 1,
+    "explanation": "建物の配置や統治・儀礼の記録から、それぞれの施設が社会の中で果たした役割を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "Comparing the royal palaces of Abomey with Japanese castles, which evidence helps explain their political roles?",
+        "choices": [
+          "Views of tourist photographs",
+          "Historical plans, records of governance and ceremonies",
+          "Current admission fees and parking capacity",
+          "Wall colors and current weather"
+        ],
+        "explanation": "Historical layouts and governance and ceremonial records help explain how each complex functioned in society."
+      }
+    },
+    "observationJa": "アボメイの王宮群",
+    "observationEn": "Royal Palaces of Abomey",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Palaces_of_Abomey-133491.jpg",
+    "photoReview": {
+      "location": "Royal Palaces of Abomey",
+      "author": "Karalyn Monteil",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-cm-g",
+    "country": "cm",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_herd_of_Camels_off_the_Northern_part_of_the_Waza_National_Park_03.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cm-2.jpg",
+      "sha256": "7cd3f08bda24939fd7d085b17bd22b468c8e761411d815abe9c41201a4f02d59"
+    },
+    "prompt": "カメルーンの ラクダの むれを えいごで しょうかいする まえに、ラクダが たべる ものを しらべます。ラクダの おもな たべものは？",
+    "choices": [
+      "とりの たまご",
+      "こんちゅうだけ",
+      "くさや きの は",
+      "さかなや いか"
+    ],
+    "correctIndex": 2,
+    "explanation": "ラクダは おもに しょくぶつを たべる どうぶつ。かわいた ばしょの しょくぶつも たべる。",
+    "translations": {
+      "en": {
+        "prompt": "Before describing the herd of camels in Cameroon, you study what camels eat. What is their main food?",
+        "choices": [
+          "Bird eggs",
+          "Only insects",
+          "Grasses and leaves",
+          "Fish and squid"
+        ],
+        "explanation": "Camels are herbivores and feed on vegetation, including plants in dry areas."
+      }
+    },
+    "observationJa": "カメルーンの景観（A herd of Camels off the Northern part of the Waza National Park 03）",
+    "observationEn": "A herd of Camels off the Northern part of the Waza National Park 03",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:A_herd_of_Camels_off_the_Northern_part_of_the_Waza_National_Park_03.jpg",
+    "photoReview": {
+      "location": "A herd of Camels off the Northern part of the Waza National Park 03",
+      "author": "Adesolive",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-lv-g",
+    "country": "lv",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Riga_panorama.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lv-2.jpg",
+      "sha256": "e6437e8ff859ca1004554a011a05519d49f69177fc90f5ec9e5cc88b0db88176"
+    },
+    "prompt": "写真のラトビアの首都リガと姉妹都市関係にある日本の都市は？",
+    "choices": [
+      "横浜市",
+      "長崎市",
+      "新潟市",
+      "神戸市"
+    ],
+    "correctIndex": 3,
+    "explanation": "神戸とリガは姉妹都市である。都市間の国際交流は、国と国の外交関係とは別の交流の形でもある。",
+    "translations": {
+      "en": {
+        "prompt": "Which Japanese city has a sister-city relationship with Riga, the capital of Latvia?",
+        "choices": [
+          "Yokohama",
+          "Nagasaki",
+          "Niigata",
+          "Kobe"
+        ],
+        "explanation": "Kobe and Riga are sister cities, an example of international exchange at the municipal level."
+      }
+    },
+    "observationJa": "ラトビアの景観（Old Riga panorama）",
+    "observationEn": "Old Riga panorama",
+    "contentSourceUrl": "https://www.mofa.go.jp/a_o/ocn/pw/page23e_000154.html",
+    "photoReview": {
+      "location": "Old Riga panorama",
+      "author": "Kārlis Kalviškis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-nz-g",
+    "country": "nz",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_in_Tongariro_National_Park_08.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nz-1.jpg",
+      "sha256": "bb9a9c0c4c1fd455229398c44f7bf4f4446c7f3d3080b53bc31ed42f240a30cb"
+    },
+    "prompt": "トンガリロ国立公園を題材にニュージーランドの学校と交流する。現地がUTC+13、日本がUTC+9の日に、現地の9:30開始・50分間の授業は日本の何時に終わる？",
+    "choices": [
+      "06:20",
+      "05:30",
+      "10:20",
+      "14:20"
+    ],
+    "correctIndex": 0,
+    "explanation": "現地の終了は10:20。日本は4時間遅いので06:20。実際の日程では夏時間を確認する。",
+    "translations": {
+      "en": {
+        "prompt": "A 50-minute school exchange about Tongariro begins at 09:30 in New Zealand. Given UTC+13 there and UTC+9 in Japan on that day, when does it end in Japan?",
+        "choices": [
+          "06:20",
+          "05:30",
+          "10:20",
+          "14:20"
+        ],
+        "explanation": "The local ending time is 10:20. Japan is four hours behind, so it is 06:20. Check daylight saving time for actual scheduling."
+      }
+    },
+    "observationJa": "ニュージーランドの景観（Landscape in Tongariro National Park 08）",
+    "observationEn": "Landscape in Tongariro National Park 08",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_in_Tongariro_National_Park_08.jpg",
+    "photoReview": {
+      "location": "Landscape in Tongariro National Park 08",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ne-g",
+    "country": "ne",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Today%C2%B4s_CBERS4_MUX_A%C3%AFr_and_T%C3%A9n%C3%A9r%C3%A9_Natural_Reserves_image._UNESCO_World_Heritage_Site_in_Northern_Niger.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ne-2.jpg",
+      "sha256": "af41dc5629bae186d64beba993f10f68968742dbbd5513206a826e98038e31ce"
+    },
+    "prompt": "ニジェールの さばくの しゃしんを うちゅうから とる ことが あります。『さばく』を あらわす えいごは？",
+    "choices": [
+      "island",
+      "desert",
+      "dessert",
+      "forest"
+    ],
+    "correctIndex": 1,
+    "explanation": "desert は さばく。dessert は しょくごの あまい たべもの などを あらわす。",
+    "translations": {
+      "en": {
+        "prompt": "This image shows desert terrain in Niger from space. Which English word means a desert?",
+        "choices": [
+          "Island",
+          "Desert",
+          "Dessert",
+          "Forest"
+        ],
+        "explanation": "Desert means an arid region. Dessert means a sweet course after a meal."
+      }
+    },
+    "observationJa": "ニジェールの景観（Today´s CBERS4 MUX Aïr and Ténéré Natural Reserves image. UNESCO World Heritage Site in Northern Niger）",
+    "observationEn": "Today´s CBERS4 MUX Aïr and Ténéré Natural Reserves image. UNESCO World Heritage Site in Northern Niger",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Today%C2%B4s_CBERS4_MUX_A%C3%AFr_and_T%C3%A9n%C3%A9r%C3%A9_Natural_Reserves_image._UNESCO_World_Heritage_Site_in_Northern_Niger.jpg",
+    "photoReview": {
+      "location": "Today´s CBERS4 MUX Aïr and Ténéré Natural Reserves image. UNESCO World Heritage Site in Northern Niger",
+      "author": "Coordenação-Geral de Observação da Terra/INPE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-mr-g",
+    "country": "mr",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinguetti_Mosque_2007.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mr-2.jpg",
+      "sha256": "934afdb36082e681edc249bf174366df2a92f88f5b6799d7a870bab6fe50e24d"
+    },
+    "prompt": "シンゲッティの古い街並みの維持に向け、砂が道路にたまりやすい場所を把握したい。最も有効な調査は？",
+    "choices": [
+      "砂が少ない日の写真だけを選ぶ",
+      "町全体の人口だけを調べる",
+      "風向・風速と道路ごとの砂の堆積量を繰り返し記録する",
+      "建物の高さだけを測定する"
+    ],
+    "correctIndex": 2,
+    "explanation": "風と堆積量の観測を組み合わせると、砂が集まりやすい条件を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers identify streets in historic Chinguetti where sand tends to accumulate?",
+        "choices": [
+          "Select only photos from days with little sand",
+          "Study only the town's total population",
+          "Repeatedly record wind direction, speed and sand accumulation on individual streets",
+          "Measure only building heights"
+        ],
+        "explanation": "Combining wind and accumulation records helps identify conditions favoring sand deposition."
+      }
+    },
+    "observationJa": "シンゲッティのモスクの塔と周辺の石造建築",
+    "observationEn": "The mosque tower and surrounding stone buildings in Chinguetti",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Chinguetti_Mosque_2007.jpg",
+    "photoReview": {
+      "location": "Chinguetti, Mauritania",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Chinguetti_Mosque_2007.jpg",
+      "author": "Radosław Botev",
+      "license": "CC BY 3.0 pl",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-tv-g",
+    "country": "tv",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Funafuti_Atoll_from_the_Airplane.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tv-2.jpg",
+      "sha256": "20a5173af8b75d6d25ff81ef5eed77f1d3789f5ff307ac5bbceaa2f2918a7285"
+    },
+    "prompt": "フナフティ環礁についてツバルの生徒と交流する。ツバルをUTC+12、日本をUTC+9とすると、日本の金曜日22:00は現地のいつ？",
+    "choices": [
+      "金曜日19:00",
+      "金曜日01:00",
+      "土曜日03:00",
+      "土曜日01:00"
+    ],
+    "correctIndex": 3,
+    "explanation": "ツバルは日本より3時間先なので、22時に3時間足すと翌日1時になる。",
+    "translations": {
+      "en": {
+        "prompt": "Students discuss Funafuti online. Given Tuvalu UTC+12 and Japan UTC+9, when is Friday 22:00 in Japan in Tuvalu?",
+        "choices": [
+          "Friday 19:00",
+          "Friday 01:00",
+          "Saturday 03:00",
+          "Saturday 01:00"
+        ],
+        "explanation": "Tuvalu is three hours ahead, so 22:00 plus three hours is 01:00 the next day."
+      }
+    },
+    "observationJa": "ツバルの景観（Tuvalu Funafuti Atoll from the Airplane）",
+    "observationEn": "Tuvalu Funafuti Atoll from the Airplane",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Funafuti_Atoll_from_the_Airplane.jpg",
+    "photoReview": {
+      "location": "Tuvalu Funafuti Atoll from the Airplane",
+      "author": "Rosodo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-sb-g",
+    "country": "sb",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_Rennell-112649.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sb-1.jpg",
+      "sha256": "630ec7fdd96b67c813a649c91648a57f5f1f11f5be588abb10511b7704cb7a71"
+    },
+    "prompt": "ソロモン諸島の東レンネルと日本の屋久島の森林を比較して学ぶ。森林の生物多様性を比較する場合、種数以外に調査すべき重要な情報は？",
+    "choices": [
+      "種の固有性、個体数の分布、調査範囲",
+      "森林の名称の長さと国旗の色",
+      "観光客の人数だけ",
+      "一番高い木の高さだけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "同じ種数でも固有種の割合や個体数分布は異なる。調査範囲も考慮して比較する必要がある。",
+    "translations": {
+      "en": {
+        "prompt": "Comparing the forests of East Rennell in Solomon Islands and Yakushima in Japan, what important information should be studied in addition to species counts?",
+        "choices": [
+          "Species endemism, abundance patterns and survey coverage",
+          "Forest-name lengths and flag colors",
+          "Only visitor counts",
+          "Only the height of the tallest tree"
+        ],
+        "explanation": "Equal species counts can conceal differences in endemism and abundance. Survey coverage also matters."
+      }
+    },
+    "observationJa": "ソロモン諸島の景観（East Rennell-112649）",
+    "observationEn": "East Rennell-112649",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:East_Rennell-112649.jpg",
+    "photoReview": {
+      "location": "East Rennell-112649",
+      "author": "S. A. Tabbasum",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-cg-g",
+    "country": "cg",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loxodonta_cyclotis,_Odzala-Kokoua_National_Park,_Republic_of_the_Congo_53146541.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cg-2.jpg",
+      "sha256": "400057ee27cab161b6086f58400c44990ab7fc46ee231bf1b2206c3b06703f91"
+    },
+    "prompt": "コンゴきょうわこくの もりの ゾウを しょうかいします。『はな（ゾウの ながい はな）』を あらわす えいごは？",
+    "choices": [
+      "ear",
+      "trunk",
+      "tusk",
+      "tail"
+    ],
+    "correctIndex": 1,
+    "explanation": "trunk は ゾウの ながい はな。tusk は きば、tail は しっぽ、ear は みみ。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word refers to an elephant's long nose, as in the forest elephant in this photo from the Republic of the Congo?",
+        "choices": [
+          "Ear",
+          "Trunk",
+          "Tusk",
+          "Tail"
+        ],
+        "explanation": "Trunk means the elephant's long nose; tusk, tail and ear refer to other body parts."
+      }
+    },
+    "observationJa": "コンゴ共和国の景観（Loxodonta cyclotis, Odzala-Kokoua National Park, Republic of the Congo 53146541）",
+    "observationEn": "Loxodonta cyclotis, Odzala-Kokoua National Park, Republic of the Congo 53146541",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Loxodonta_cyclotis,_Odzala-Kokoua_National_Park,_Republic_of_the_Congo_53146541.jpg",
+    "photoReview": {
+      "location": "Loxodonta cyclotis, Odzala-Kokoua National Park, Republic of the Congo 53146541",
+      "author": "(c) John P Friel, some rights reserved (CC BY)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-bf-g",
+    "country": "bf",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016.05-441-131ap_wall_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni(Poni_Prv.),BF_sun15may2016-1106h.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bf-2.jpg",
+      "sha256": "e6e87e0879864d12ed5e73e8fd3765f1ea66c2cbff03aae1d0963e555680b9fc"
+    },
+    "prompt": "ブルキナファソのロロペニ遺跡の石壁について、崩れた箇所を復元する前に石の元の位置を記録するのはなぜ？",
+    "choices": [
+      "新しい壁を元より高くするため",
+      "現代の石材だけで置き換えるため",
+      "歴史的な構造や工法の証拠を失わないため",
+      "石をすべて同じ大きさに加工するため"
+    ],
+    "correctIndex": 2,
+    "explanation": "石の位置や積み方は当時の技術を示す資料になる。記録してから保存・修復することが重要。",
+    "translations": {
+      "en": {
+        "prompt": "Why should the original positions of stones be documented before restoring collapsed sections of the walls at Loropéni in Burkina Faso?",
+        "choices": [
+          "To make the new wall taller than the original",
+          "To replace everything with modern stone",
+          "To preserve evidence of historical structure and construction methods",
+          "To cut all stones to the same size"
+        ],
+        "explanation": "Stone positions and arrangements can reveal historical building techniques. Documentation is essential before conservation."
+      }
+    },
+    "observationJa": "ロロペニ遺跡の積み石の壁",
+    "observationEn": "Wall made of stacked stones at the Ruins of Loropéni",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:2016.05-441-131ap_wall_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni(Poni_Prv.),BF_sun15may2016-1106h.jpg",
+    "photoReview": {
+      "location": "Loropéni, Burkina Faso",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/2016.05-441-131ap_wall_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni%28Poni_Prv.%29%2CBF_sun15may2016-1106h.jpg",
+      "author": "Rik Schuiling / TropCrop-TCS",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ag-g",
+    "country": "ag",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson%27s_Dockyard_Antigua.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ag.jpg",
+      "sha256": "3c33e88892d5c22441a912966c5f6d82656d8a06e5b55663948ac78888b5c57c"
+    },
+    "prompt": "アンティグアのネルソン造船所と日本の長崎の造船関連遺産を比較する。時代による造船技術の変化を調べるのに適した資料は？",
+    "choices": [
+      "現在の港の入場料と売店の数",
+      "海の色を比較した観光写真だけ",
+      "港の名称と都市の人口だけ",
+      "年代が分かる船の設計図、工具、工場設備の記録"
+    ],
+    "correctIndex": 3,
+    "explanation": "船の設計や使用された工具・設備は、建造技術の変化を直接検討できる資料である。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing Nelson's Dockyard in Antigua with shipbuilding heritage in Nagasaki, which evidence best shows changes in shipbuilding technology over time?",
+        "choices": [
+          "Current admission fees and shop counts",
+          "Only tourist photos comparing sea colors",
+          "Only port names and city populations",
+          "Dated ship plans, tools and records of workshop equipment"
+        ],
+        "explanation": "Ship designs, tools and equipment provide direct evidence of technological change."
+      }
+    },
+    "observationJa": "アンティグアの入り江に面した造船所の建物",
+    "observationEn": "Naval dockyard buildings facing the inlet in Antigua",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson%27s_Dockyard_Antigua.jpg",
+    "photoReview": {
+      "location": "English Harbour, Antigua",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Nelson%27s_Dockyard_Antigua.jpg",
+      "author": "Kognos",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-gy-g",
+    "country": "gy",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaieteur_Falls,_Guyana_(23294865279).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gy-1.jpg",
+      "sha256": "445ec259d2502c792e7b362004df221b2838721de89800c7e0689efc2e14b8e1"
+    },
+    "prompt": "ガイアナの カイエトゥールの たきの しゃしんを つかって、9じ35ふんから 30ぷん がくしゅうします。おわるのは？",
+    "choices": [
+      "10じ05ふん",
+      "10じ15ふん",
+      "9じ55ふん",
+      "10じ35ふん"
+    ],
+    "correctIndex": 0,
+    "explanation": "10じまで25ふん。のこり5ふんを たすと10じ05ふん。",
+    "translations": {
+      "en": {
+        "prompt": "A lesson using a photo of Kaieteur Falls in Guyana starts at 9:35 and lasts 30 minutes. When does it end?",
+        "choices": [
+          "10:05",
+          "10:15",
+          "9:55",
+          "10:35"
+        ],
+        "explanation": "Twenty-five minutes takes you to 10:00, and five more minutes gives 10:05."
+      }
+    },
+    "observationJa": "カイエトゥール滝",
+    "observationEn": "Kaieteur Falls",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kaieteur_Falls,_Guyana_(23294865279).jpg",
+    "photoReview": {
+      "location": "Kaieteur Falls",
+      "author": "Dan Sloan",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-be-g",
+    "country": "be",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_184-186_HDR.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/be-2.jpg",
+      "sha256": "7b78dc4513da52f667d1363c1ddeff425780390ee9d31586bedc012add84564c"
+    },
+    "prompt": "ブリュッセルのグラン・プラスがあるベルギーと日本は、1866年に何を通じて外交関係を樹立した？",
+    "choices": [
+      "共同通貨の導入",
+      "修好通商条約の締結",
+      "国際連合への同時加盟",
+      "欧州連合への加盟"
+    ],
+    "correctIndex": 1,
+    "explanation": "1866年の日白修好通商条約を通じて外交関係が樹立された。写真はベルギーの首都の歴史的広場である。",
+    "translations": {
+      "en": {
+        "prompt": "How did Belgium, home to Brussels' Grand-Place, and Japan establish diplomatic relations in 1866?",
+        "choices": [
+          "Introducing a shared currency",
+          "Signing a treaty of amity, commerce and navigation",
+          "Joining the United Nations together",
+          "Joining the European Union"
+        ],
+        "explanation": "Diplomatic relations were established through the 1866 treaty. The photograph shows a historic square in Belgium's capital."
+      }
+    },
+    "observationJa": "ベルギーの景観（Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR）",
+    "observationEn": "Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR",
+    "contentSourceUrl": "https://www.mofa.go.jp/region/europe/belgium/data.html",
+    "photoReview": {
+      "location": "Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-bt-g",
+    "country": "bt",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bt-2.jpg",
+      "sha256": "c8e3389e15dc6a4da8f809626bdc44ca2911a7222cf757c991a151f1c7a48074"
+    },
+    "prompt": "パロ・タクツァンを紹介するブータンと日本は、1986年に外交関係を樹立した。2026年は何周年であり、どのような関係の節目か？",
+    "choices": [
+      "外交関係樹立50周年",
+      "外交関係樹立60周年",
+      "外交関係樹立40周年",
+      "外交関係樹立30周年"
+    ],
+    "correctIndex": 2,
+    "explanation": "2026−1986＝40。両国の外交関係樹立40周年に当たる。",
+    "translations": {
+      "en": {
+        "prompt": "Bhutan, home to Paro Taktsang, established diplomatic relations with Japan in 1986. What anniversary falls in 2026?",
+        "choices": [
+          "50th anniversary of diplomatic relations",
+          "60th anniversary of diplomatic relations",
+          "40th anniversary of diplomatic relations",
+          "30th anniversary of diplomatic relations"
+        ],
+        "explanation": "2026 minus 1986 equals 40, the 40th anniversary of diplomatic relations."
+      }
+    },
+    "observationJa": "ブータンの景観（Paro Taktsang, Bhutan (edited)）",
+    "observationEn": "Paro Taktsang, Bhutan (edited)",
+    "contentSourceUrl": "https://www.mofa.go.jp/region/asia-paci/bhutan/data.html",
+    "photoReview": {
+      "location": "Paro Taktsang, Bhutan (edited)",
+      "author": "Original:  Nina R from Africa\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-bz-g",
+    "country": "bz",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bz-2.jpg",
+      "sha256": "da69592b9fefe8a3ebac33c1c244299c59097e7a88edcc454c2e19e5d9ba4174"
+    },
+    "prompt": "ベリーズの グレート・ブルーホールは、うみの うえから みると まるい かたちに みえます。こうした けしきを うえから しらべる しりょうは？",
+    "choices": [
+      "じょうきせんの せっけいず",
+      "りょうりの レシピ",
+      "うみの おとの ろくおん",
+      "こうくうしゃしん"
+    ],
+    "correctIndex": 3,
+    "explanation": "こうくうしゃしんは、たかい ところから ちけいの かたちを しらべるのに やくだつ。",
+    "translations": {
+      "en": {
+        "prompt": "Belize's Great Blue Hole appears circular when viewed from above. Which material helps study its shape from overhead?",
+        "choices": [
+          "Steamship blueprint",
+          "Cooking recipe",
+          "Recording of ocean sounds",
+          "Aerial photograph"
+        ],
+        "explanation": "Aerial photographs help reveal landform shapes from above."
+      }
+    },
+    "observationJa": "ベリーズの景観（Great Blue Hole）",
+    "observationEn": "Great Blue Hole",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg",
+    "photoReview": {
+      "location": "Great Blue Hole",
+      "author": "U.S. Geological Survey (USGS)",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-cl-g",
+    "country": "cl",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chile-03027_-_Rapa_Nui_National_Park_(49072873766).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cl-2.jpg",
+      "sha256": "8f184b6ef2988532d10722ab97857a9a154be05358ce0a8c932d98a7751d75fe"
+    },
+    "prompt": "ラパ・ヌイのモアイを説明する英文に「The statues were carved from stone.」とある。statues の意味は？",
+    "choices": [
+      "像",
+      "階段",
+      "採石場",
+      "石材の破片"
+    ],
+    "correctIndex": 0,
+    "explanation": "statue は人物などの姿を表した像。複数形は statues。",
+    "translations": {
+      "en": {
+        "prompt": "A description of the moai of Rapa Nui says, 'The statues were carved from stone.' What does statues mean?",
+        "choices": [
+          "Sculpted figures",
+          "Stairs",
+          "Quarries",
+          "Stone fragments"
+        ],
+        "explanation": "A statue is a sculpted figure; statues is its plural form."
+      }
+    },
+    "observationJa": "チリの景観（Chile-03027 - Rapa Nui National Park (49072873766)）",
+    "observationEn": "Chile-03027 - Rapa Nui National Park (49072873766)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Chile-03027_-_Rapa_Nui_National_Park_(49072873766).jpg",
+    "photoReview": {
+      "location": "Chile-03027 - Rapa Nui National Park (49072873766)",
+      "author": "Dennis G. Jarvis",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-dm-g",
+    "country": "dm",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dominica_boiling_lake.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dm-1.jpg",
+      "sha256": "b08facb0ff8c1a660c0ba93c3787b0679cfd0519a0504e3391b35e8fd5c10b1e"
+    },
+    "prompt": "ドミニカこくの ボイリング・レイクを しらべる がくしゅうを 15ふん、まとめを 10ぷん します。あわせて なんぷん？",
+    "choices": [
+      "35ふん",
+      "25ぷん",
+      "20ぷん",
+      "15ふん"
+    ],
+    "correctIndex": 1,
+    "explanation": "15＋10＝25ふん。",
+    "translations": {
+      "en": {
+        "prompt": "You spend 15 minutes learning about Boiling Lake in Dominica and 10 minutes summarizing. How long is that?",
+        "choices": [
+          "35 minutes",
+          "25 minutes",
+          "20 minutes",
+          "15 minutes"
+        ],
+        "explanation": "Fifteen plus ten equals twenty-five minutes."
+      }
+    },
+    "observationJa": "ボイリング・レイク",
+    "observationEn": "Boiling Lake",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Dominica_boiling_lake.jpg",
+    "photoReview": {
+      "location": "Boiling Lake",
+      "author": "No machine-readable author provided. Pembo13 assumed (based on copyright claims).",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Dominica_boiling_lake.jpg",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ga-g",
+    "country": "ga",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:La-lop%C3%A9-gabon.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ga-2.jpg",
+      "sha256": "2165b685ccd47165946de79ea2facbc8f25cdffff542a421efb8d75bafde60d0"
+    },
+    "prompt": "ガボンのロペ＝オカンダの森林とサバンナの境界を、同じ季節に撮影した衛星画像で10年間追跡する。面積の変化を比較する前に何をそろえる？",
+    "choices": [
+      "画像を表示する画面の色だけ",
+      "撮影衛星の名前の文字数",
+      "地図上の位置、画像の解像度、土地被覆の分類基準",
+      "画像ファイルの名前の長さ"
+    ],
+    "correctIndex": 2,
+    "explanation": "画像の位置や細かさ、分類方法が違うと、見かけ上の変化が生じる。比較条件を統一する必要がある。",
+    "translations": {
+      "en": {
+        "prompt": "To track the forest–savanna boundary at Lopé-Okanda in Gabon for ten years using same-season satellite images, what should be standardized before comparing areas?",
+        "choices": [
+          "Only screen display colors",
+          "Lengths of satellite names",
+          "Geographic alignment, image resolution and land-cover classification criteria",
+          "Lengths of image filenames"
+        ],
+        "explanation": "Differences in alignment, resolution or classification can create apparent changes. Standardized comparison conditions are needed."
+      }
+    },
+    "observationJa": "ロペ＝オカンダの生態系と文化的景観",
+    "observationEn": "Ecosystem and Relict Cultural Landscape of Lopé-Okanda",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:La-lop%C3%A9-gabon.jpg",
+    "photoReview": {
+      "location": "Ecosystem and Relict Cultural Landscape of Lopé-Okanda",
+      "author": "Vincent.vaquin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked. Context photo; scheduling and comparative study tasks are hypothetical. Photo is not evidence of separate diplomatic events."
   }
 ]
