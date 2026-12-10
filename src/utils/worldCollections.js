@@ -44,3 +44,17 @@ export function readCollections(countries,storage){
  try{const data=JSON.parse((storage||globalThis.localStorage).getItem(COLLECTION_KEY)||'[]');return (Array.isArray(data)?data:[]).filter(x=>x&&typeof x.id==='string'&&typeof x.name==='string').map(x=>({...x,ids:sanitizeCollectionIds(x.ids,countries)})).filter(x=>x.ids.length);}catch{return [];}
 }
 export function writeCollections(collections,storage=globalThis.localStorage){try{(storage||globalThis.localStorage).setItem(COLLECTION_KEY,JSON.stringify(collections));return true;}catch{return false;}}
+
+// Fit the largest possible flag tiles into the available collection display.
+// At very small viewport sizes, retain a usable minimum and allow scrolling.
+export function collectionGridLayout(count,width,height){
+ const n=Math.max(1,Math.floor(count)||1),w=Math.max(0,width||0),h=Math.max(0,height||0);
+ const gap=n<=12?8:n<=40?5:3;
+ let best={columns:1,rows:n,size:0,gap};
+ for(let columns=1;columns<=Math.min(n,Math.max(1,Math.floor((w+gap)/(20+gap))));columns++){
+  const rows=Math.ceil(n/columns);
+  const size=Math.min((w-(columns-1)*gap)/columns,(h-(rows-1)*gap)/rows*1.4,180);
+  if(size>best.size)best={columns,rows,size,gap};
+ }
+ return {...best,size:Math.max(20,Math.floor(best.size))};
+}

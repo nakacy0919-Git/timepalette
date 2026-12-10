@@ -248,6 +248,20 @@ function scheduleSound(
       break;
 
 
+    case 'collectionPop':
+      // A rounded, audible pop with a bright bell overtone.
+      createTone(context,{frequency:430,endFrequency:690,duration:.13,gain:.065,attack:.008,type:'sine'});
+      createTone(context,{frequency:1046.5,start:.035,duration:.19,gain:.048,attack:.008,type:'triangle'});
+      createTone(context,{frequency:1568,start:.06,duration:.17,gain:.018,attack:.006});
+      break;
+    case 'collectionSaved':
+      // Original sparkling completion chime, separate from game sounds.
+      [659.25,880,1046.5,1318.51,1760].forEach((frequency,i)=>{
+        createTone(context,{frequency,start:i*.085,duration:.48,gain:.055,attack:.012,type:'triangle'});
+        createTone(context,{frequency:frequency*2,start:i*.085,duration:.23,gain:.012,attack:.009});
+      });
+      [523.25,659.25,783.99,1046.5].forEach(frequency=>createTone(context,{frequency,start:.42,duration:.55,gain:.023,attack:.025}));
+      break;
     case 'shuffleCorrect':
       // Original, gentle major-add9 bell flourish with a warm resolution.
       [523.25,659.25,783.99,1046.5].forEach((frequency,i)=>{createTone(context,{frequency,start:i*.085,duration:.5,gain:.027,attack:.016});createTone(context,{frequency:frequency*2,start:i*.085,duration:.21,gain:.006,attack:.01});});
