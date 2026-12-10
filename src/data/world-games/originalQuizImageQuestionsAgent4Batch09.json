@@ -1,0 +1,561 @@
+[
+  {
+    "id": "tp-original-image-agent4-20261210-de-155",
+    "country": "de",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle,_Schwangau.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/de-2.jpg",
+      "sha256": "6bcf16bc8a516c8c785302e420ded68ec53c4d216437039f02ecbb06ac44a1ce"
+    },
+    "prompt": "ドイツの ノイシュヴァンシュタインじょうの まわりには やまが あります。やまの たかい ところと ひくい ところの ちがいを しる ために、どんな ちずが やくだつ？",
+    "choices": [
+      "たかさが わかる ちず",
+      "くにの はたの ちず",
+      "ことばの ちず",
+      "じんこうだけの ちず"
+    ],
+    "correctIndex": 0,
+    "explanation": "たかさが わかる ちずを つかうと、やまや たにの かたちを しらべられます。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of map helps compare the high and low ground around Neuschwanstein Castle?",
+        "choices": [
+          "An elevation map",
+          "A map of national flags",
+          "A language map",
+          "A population-only map"
+        ],
+        "explanation": "An elevation map shows differences in land height."
+      }
+    },
+    "observationJa": "ノイシュヴァンシュタイン城",
+    "observationEn": "Neuschwanstein Castle",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle,_Schwangau.jpg",
+    "photoReview": {
+      "location": "Neuschwanstein Castle",
+      "author": "Endrjuch",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-np-157",
+    "country": "np",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-2.jpg",
+      "sha256": "6b0050924b70e9bec0db39c7a8ce4f18839378e33e7519398b1e371f7ad98c88"
+    },
+    "prompt": "ネパールの ナムチェ・バザールの ような やまの まちで、さかを まっすぐ のぼる みちよりも、ジグザグの みちは どんな よい ところが ある？",
+    "choices": [
+      "やまの たかさが かわる",
+      "さかが ゆるやかに なりやすい",
+      "みちの ながさが いつも みじかい",
+      "どこでも たいらに なる"
+    ],
+    "correctIndex": 1,
+    "explanation": "ジグザグの みちは ながく なりますが、のぼる さかを ゆるやかに できます。",
+    "translations": {
+      "en": {
+        "prompt": "What advantage can a zigzag path have in a mountain town like Namche Bazaar?",
+        "choices": [
+          "It changes the mountain's height",
+          "It can make the climb less steep",
+          "It is always shorter",
+          "It makes all ground flat"
+        ],
+        "explanation": "A longer zigzag route can reduce the gradient."
+      }
+    },
+    "observationJa": "ネパール・ナムチェバザールの町と山々",
+    "observationEn": "Namche Bazaar facing Kongde Ri towards west",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "photoReview": {
+      "location": "Namche Bazaar facing Kongde Ri towards west",
+      "author": "Nirojsedhai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ws-158",
+    "country": "ws",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:To_Sua_Ocean_Trench,_Upolu,_Samoa_-_August_2016.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ws-1.jpg",
+      "sha256": "fe3e7ce7e35a2a79815afc7275ec286cb192f4ea79762a5caabc635272e0f4d9"
+    },
+    "prompt": "サモアの トスアの しゃしんの ように、ふかく くぼんだ ばしょに みずが たまっています。みずの ふかさを しらべるには なにを はかる？",
+    "choices": [
+      "みずべの きの たかさ",
+      "みずの ひょうめんの はば",
+      "みずの ひょうめんから そこまでの たかさ",
+      "みずべの まわりの ながさ"
+    ],
+    "correctIndex": 2,
+    "explanation": "みずの ふかさは、みずの ひょうめんから そこまでの きょりです。",
+    "translations": {
+      "en": {
+        "prompt": "How do you measure the depth of a pool such as To Sua in Samoa?",
+        "choices": [
+          "Measure nearby tree heights",
+          "Measure the width of the surface",
+          "Measure vertically from the surface to the bottom",
+          "Measure around the edge"
+        ],
+        "explanation": "Depth is the vertical distance from the surface to the bottom."
+      }
+    },
+    "observationJa": "サモアの景観（To Sua Ocean Trench, Upolu, Samoa - August 2016）",
+    "observationEn": "To Sua Ocean Trench, Upolu, Samoa - August 2016",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:To_Sua_Ocean_Trench,_Upolu,_Samoa_-_August_2016.jpg",
+    "photoReview": {
+      "location": "To Sua Ocean Trench, Upolu, Samoa - August 2016",
+      "author": "Rickard Törnblad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-lr-159",
+    "country": "lr",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Providence_Island.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lr-2.jpg",
+      "sha256": "0bfea08bc96fbefee1e2e21320d2e691e7d2a84cdf274739031e8bcfe2e8b959"
+    },
+    "prompt": "リベリアの プロビデンスとうを えいごで Providence Island と いいます。island は どんな ばしょ？",
+    "choices": [
+      "うみへ ながれる かわ",
+      "やまと やまの あいだ",
+      "りくで かこまれた みず",
+      "まわりを みずに かこまれた りくち"
+    ],
+    "correctIndex": 3,
+    "explanation": "island は しまを あらわす ことばです。",
+    "translations": {
+      "en": {
+        "prompt": "What does island mean in the name Providence Island in Liberia?",
+        "choices": [
+          "A river flowing into the sea",
+          "A valley between mountains",
+          "Water surrounded by land",
+          "Land surrounded by water"
+        ],
+        "explanation": "An island is land surrounded by water."
+      }
+    },
+    "observationJa": "リベリアの景観（Providence Island）",
+    "observationEn": "Providence Island",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Providence_Island.jpg",
+    "photoReview": {
+      "location": "Providence Island",
+      "author": "Jforest59",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ni-161",
+    "country": "ni",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_Cathedral_Roof_-_Leon_-_Nicaragua_(31439823582).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ni-1.jpg",
+      "sha256": "f0099d9eeb35cd19b9fa2604b1d2976453821b649de704aa074b2d66bd4da03a"
+    },
+    "prompt": "ニカラグアの レオンの まちを たかい ところから みると、ひくい ところから みる ときよりも、どんな ことが わかりやすい？",
+    "choices": [
+      "まちの みちや いえの ならびかた",
+      "いえの なかの かぐの かず",
+      "ひとりひとりの すきな たべもの",
+      "たてものの なかの おんど"
+    ],
+    "correctIndex": 0,
+    "explanation": "たかい ところから みると、ひろい はんいの まちの ようすを みわたせます。",
+    "translations": {
+      "en": {
+        "prompt": "What is easier to see from a high viewpoint over León in Nicaragua?",
+        "choices": [
+          "The layout of streets and houses",
+          "The number of furnishings inside each house",
+          "Everyone's favorite food",
+          "Temperatures inside buildings"
+        ],
+        "explanation": "An elevated viewpoint reveals the layout of a wider area."
+      }
+    },
+    "observationJa": "ニカラグア・レオン大聖堂の屋上から見た街と山々",
+    "observationEn": "View from Cathedral Roof - Leon - Nicaragua (31439823582)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_Cathedral_Roof_-_Leon_-_Nicaragua_(31439823582).jpg",
+    "photoReview": {
+      "location": "View from Cathedral Roof - Leon - Nicaragua (31439823582)",
+      "author": "Adam Jones from Kelowna, BC, Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-kh-164",
+    "country": "kh",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_in_Cambodia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kh-1.jpg",
+      "sha256": "c3d04c70b26c23dc640abdead6885197743cf08dce1d1c8515123528d9184a7a"
+    },
+    "prompt": "アンコール・ワットのような大規模な石造建築で、石材の継ぎ目が規則的に配置されている場合、どんな技術を考察する手がかりになる？",
+    "choices": [
+      "植物の品種改良",
+      "金属を精錬する温度だけ",
+      "陶器の釉薬の色",
+      "石材を加工し組み合わせる技術"
+    ],
+    "correctIndex": 3,
+    "explanation": "石の形と継ぎ目から、加工・組積の工夫を調べられます。",
+    "translations": {
+      "en": {
+        "prompt": "What technique can regularly arranged stone joints at a monument such as Angkor Wat help investigate?",
+        "choices": [
+          "Selective breeding of plants",
+          "Only metal-smelting temperatures",
+          "Colors of pottery glaze",
+          "Cutting and assembling masonry blocks"
+        ],
+        "explanation": "Stone shapes and joints provide evidence of masonry workmanship."
+      }
+    },
+    "observationJa": "アンコール・ワット",
+    "observationEn": "Angkor Wat",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_in_Cambodia.jpg",
+    "photoReview": {
+      "location": "Angkor Wat",
+      "author": "Martaapue",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-vn-165",
+    "country": "vn",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoi_An_Ancient_town_(98823).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vn-2.jpg",
+      "sha256": "a7a964686e3776f70482d95c2a5ffba3fb8edcde69f205cb71dd68023ac25548"
+    },
+    "prompt": "ホイアンの歴史的な商家を学ぶ際、通りに面した部分と奥の部分の用途を調べることで、どんなことを理解できる？",
+    "choices": [
+      "商業活動と住居の関係",
+      "都市の緯度と経度",
+      "海洋の深さ",
+      "国内の全人口の変化"
+    ],
+    "correctIndex": 0,
+    "explanation": "建物の空間利用を調べると、商売と生活がどのように組み合わされていたか考えられます。",
+    "translations": {
+      "en": {
+        "prompt": "What can the uses of street-facing and rear spaces in historic Hội An merchant houses help explain?",
+        "choices": [
+          "The relationship between commerce and domestic life",
+          "The city's coordinates",
+          "Ocean depth",
+          "Changes in the entire national population"
+        ],
+        "explanation": "Spatial organization provides evidence of how trade and daily life were combined."
+      }
+    },
+    "observationJa": "ホイアン古都",
+    "observationEn": "Hoi An Ancient Town",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Hoi_An_Ancient_town_(98823).jpg",
+    "photoReview": {
+      "location": "Hoi An Ancient Town",
+      "author": "Andre Hospers",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-am-166",
+    "country": "am",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Gavit,_Armenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/am-2.jpg",
+      "sha256": "95a392384be4376ee5ca3e5cd8b0e7999d4c16008c1252672c053f59725c85c5"
+    },
+    "prompt": "ゲガルド修道院の岩窟部分を保存するため、雨水が岩の割れ目に入り込む経路を確認することにはどんな意味がある？",
+    "choices": [
+      "内部の湿度が屋外と必ず同じになる",
+      "水の浸入による岩盤や内部の劣化を予防する手がかりになる",
+      "修道院の建設年が水の量だけで特定できる",
+      "石材の色から降水量が正確に分かる"
+    ],
+    "correctIndex": 1,
+    "explanation": "水の流入経路を知ると、湿気や岩盤劣化の原因を検討して対策を立てられます。",
+    "translations": {
+      "en": {
+        "prompt": "Why identify routes by which rainwater enters cracks in the rock at Geghard Monastery?",
+        "choices": [
+          "To guarantee identical humidity inside and outside",
+          "To help prevent deterioration associated with water ingress",
+          "To date the monastery solely by water volume",
+          "To calculate rainfall exactly from stone color"
+        ],
+        "explanation": "Water pathways can inform conservation measures."
+      }
+    },
+    "observationJa": "ゲガルド修道院とアザト川上流域",
+    "observationEn": "Monastery of Geghard and the Upper Azat Valley",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Gavit,_Armenia.jpg",
+    "photoReview": {
+      "location": "Monastery of Geghard and the Upper Azat Valley",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-gw-167",
+    "country": "gw",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_building_independence_Guinea-Bissau_Madina_de_Bo%C3%A9.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gw-2.jpg",
+      "sha256": "8d29ed46061d40c061da196c4d3339ff5c3fc68ebbe6215b4fc12696a7261bb8"
+    },
+    "prompt": "ビサウの街並みを調べるとき、現在の写真に加えて異なる年代の地図を使う主な利点は？",
+    "choices": [
+      "住民全員の職業が確定する",
+      "地図だけで将来の人口が確定する",
+      "街路や市街地の拡大の変化を追える",
+      "建物内部の温度を直接測れる"
+    ],
+    "correctIndex": 2,
+    "explanation": "年代別の地図を比較することで都市の空間的な変化を確認できます。",
+    "translations": {
+      "en": {
+        "prompt": "Why use dated maps alongside a present-day street photograph of Bissau?",
+        "choices": [
+          "To identify every resident's occupation",
+          "To determine future population with certainty",
+          "To trace changes in streets and urban expansion",
+          "To directly measure indoor temperatures"
+        ],
+        "explanation": "Historical maps reveal spatial changes over time."
+      }
+    },
+    "observationJa": "ギニアビサウ・マディナ・ド・ボエの建物",
+    "observationEn": "Bissau Guinea Bissau buildings",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_building_independence_Guinea-Bissau_Madina_de_Bo%C3%A9.jpg",
+    "photoReview": {
+      "location": "Bissau Guinea Bissau buildings",
+      "author": "Gadogado123",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-tz-168",
+    "country": "tz",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serengeti_National.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tz-1.jpg",
+      "sha256": "3ea30a77abf5150838e4d32ef0eca2d1f5ef1d930e88a0a1f3be246e5a6de684"
+    },
+    "prompt": "セレンゲティのような草原生態系で、大型草食動物が同じ場所に長く集中した場合、植生への影響を判断するには、草食動物の密度に加えて何を測定するのが適切？",
+    "choices": [
+      "動物の体色の種類だけ",
+      "観光車両の移動距離だけ",
+      "地域の年間平均気圧だけ",
+      "植物の成長量と採食によって失われる量"
+    ],
+    "correctIndex": 3,
+    "explanation": "植物の再生量と採食量の関係によって、植生が維持されるかを考察できます。",
+    "translations": {
+      "en": {
+        "prompt": "In a grassland ecosystem such as Serengeti, what should be measured alongside herbivore density to evaluate grazing effects on vegetation?",
+        "choices": [
+          "Only animal coat colors",
+          "Only tourist vehicle distances",
+          "Only annual mean air pressure",
+          "Plant growth and the amount removed by grazing"
+        ],
+        "explanation": "The balance between plant growth and consumption helps explain vegetation change."
+      }
+    },
+    "observationJa": "セレンゲティ国立公園",
+    "observationEn": "Serengeti National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Serengeti_National.jpg",
+    "photoReview": {
+      "location": "Serengeti National Park",
+      "author": "Mclenny17",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-zw-169",
+    "country": "zw",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Zimbabwe_8.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zw-1.jpg",
+      "sha256": "71115a473aedcc9ce0f693b6e0a5204e2c6ffc500a3938f32c549451bc49e7cf"
+    },
+    "prompt": "グレート・ジンバブエの石壁の施工技術を研究する際、石材の配列や接触面を記録する意義は？",
+    "choices": [
+      "石材の荷重の伝わり方や積み方を分析できる",
+      "石の表面だけから当時の人口を正確に算出できる",
+      "すべての建設作業の時間が判明する",
+      "石材の配列から当時の降水量が直接測れる"
+    ],
+    "correctIndex": 0,
+    "explanation": "石の配置や接触は組積造の安定性や施工技術を理解するための資料です。",
+    "translations": {
+      "en": {
+        "prompt": "Why document the arrangement and contact surfaces of stones in Great Zimbabwe's walls?",
+        "choices": [
+          "To analyze load transfer and masonry techniques",
+          "To calculate exact historical population from stone surfaces",
+          "To determine the duration of every construction task",
+          "To measure historical rainfall directly from stone arrangement"
+        ],
+        "explanation": "Stone arrangement and contacts provide evidence of masonry structure and workmanship."
+      }
+    },
+    "observationJa": "大ジンバブエ遺跡",
+    "observationEn": "Great Zimbabwe National Monument",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Zimbabwe_8.jpg",
+    "photoReview": {
+      "location": "Great Zimbabwe National Monument",
+      "author": "Mike from Vancouver, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-mu-170",
+    "country": "mu",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Morne_Peninsula_in_Mauritius_(53697779236).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mu-1.jpg",
+      "sha256": "c1214fee7ed4882ffc325a75a08ac0a21931af1d1838417c8745afe816f49be3"
+    },
+    "prompt": "モーリシャスのル・モーンの歴史を伝える展示を作る際、奴隷制から逃れた人々の視点を尊重するための資料の選び方として最も適切なのは？",
+    "choices": [
+      "歴史資料を使わず景観の美しさだけを説明する",
+      "地域の口承や考古学資料と行政記録を照合する",
+      "植民地行政の記録だけを唯一の説明とする",
+      "現代の観光広告のみを採用する"
+    ],
+    "correctIndex": 1,
+    "explanation": "異なる資料を比較し、記録に残りにくかった人々の経験も慎重に扱うことが重要です。",
+    "translations": {
+      "en": {
+        "prompt": "Which approach best respects the perspectives of people who escaped slavery when creating an exhibit about Le Morne?",
+        "choices": [
+          "Describe scenery without historical evidence",
+          "Compare local oral traditions and archaeology with administrative records",
+          "Treat colonial administrative records as the sole account",
+          "Use only modern tourism advertisements"
+        ],
+        "explanation": "Multiple kinds of evidence help acknowledge experiences that were underrepresented in written records."
+      }
+    },
+    "observationJa": "モーリシャスの景観（Le Morne Peninsula in Mauritius (53697779236)）",
+    "observationEn": "Le Morne Peninsula in Mauritius (53697779236)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Morne_Peninsula_in_Mauritius_(53697779236).jpg",
+    "photoReview": {
+      "location": "Le Morne Peninsula in Mauritius (53697779236)",
+      "author": "\"dronepicr\"",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ad-172",
+    "country": "ad",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Refuge_perafita_andorra.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ad.jpg",
+      "sha256": "b6907fb756d47915399dc153e8fa4074f51b1077410f615bfc15281bfe6c9ed5"
+    },
+    "prompt": "アンドラのマドリウ渓谷のような高山地域で、標高差による植生帯の変化を調べる際、日当たりの違いの影響を抑える方法は？",
+    "choices": [
+      "標高を一定にして斜面方位だけ変える",
+      "異なる季節の写真だけを比較する",
+      "同じ方位を向く斜面で標高の異なる地点を比較する",
+      "標高と斜面方位を同時に変える"
+    ],
+    "correctIndex": 2,
+    "explanation": "斜面方位をそろえることで日射の違いを抑え、標高の影響を考察しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "How can researchers reduce the effect of slope aspect when studying elevation-related vegetation changes in the Madriu Valley?",
+        "choices": [
+          "Keep elevation fixed and vary only aspect",
+          "Compare only photographs from different seasons",
+          "Compare different elevations on slopes with similar aspects",
+          "Vary elevation and slope aspect together"
+        ],
+        "explanation": "Controlling aspect helps isolate elevation-related effects."
+      }
+    },
+    "observationJa": "マドリウ＝ペラフィタ＝クラロ渓谷",
+    "observationEn": "Madriu-Perafita-Claror Valley",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Refuge_perafita_andorra.jpg",
+    "photoReview": {
+      "location": "Madriu-Perafita-Claror Valley",
+      "author": "Aliento Más Allá",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]

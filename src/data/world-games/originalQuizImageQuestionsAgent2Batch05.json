@@ -1,0 +1,779 @@
+[
+  {
+    "id": "tp-original-image-agent2-b05-am-001",
+    "country": "am",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "アルメニアの ゲガルドしゅうどういんには、いわを ほって つくった へやが あります。へやを つくるときに した ことは？",
+    "choices": [
+      "いわを こおらせる",
+      "いわを うみに うかべる",
+      "いわを けずる",
+      "いわを かみで つつむ"
+    ],
+    "correctIndex": 2,
+    "explanation": "いわを けずって なかに へやを つくる ぎじゅつが つかわれました。",
+    "translations": {
+      "en": {
+        "prompt": "Some rooms at Geghard Monastery in Armenia were cut into rock. What did the builders do?",
+        "choices": [
+          "Froze the rock",
+          "Floated rock on the sea",
+          "Carved away rock",
+          "Wrapped rock in paper"
+        ],
+        "explanation": "Builders carved spaces into the rock."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Gavit,_Armenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/am-2.jpg",
+      "sha256": "95a392384be4376ee5ca3e5cd8b0e7999d4c16008c1252672c053f59725c85c5"
+    },
+    "observationJa": "ゲガルド修道院とアザト川上流域",
+    "observationEn": "Monastery of Geghard and the Upper Azat Valley",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/960",
+    "photoReview": {
+      "location": "Monastery of Geghard and the Upper Azat Valley",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b05-bw-002",
+    "country": "bw",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "prompt": "オカバンゴの シマウマの ように、むれで くらす どうぶつが います。むれの なかの 1とうが きけんに きづくと、ほかの なかまに どんな よい ことが ある？",
+    "choices": [
+      "いつも あめが やむ",
+      "きけんに はやく きづける ことが ある",
+      "みずが しおに なる",
+      "すべての びょうきが なくなる"
+    ],
+    "correctIndex": 1,
+    "explanation": "なかまの うごきや こえから きけんに きづく ことが あります。",
+    "translations": {
+      "en": {
+        "prompt": "Zebras in the Okavango often live in groups. If one zebra detects danger, what benefit can the others gain?",
+        "choices": [
+          "Rain always stops",
+          "They may detect danger sooner",
+          "Water turns into salt",
+          "All illness disappears"
+        ],
+        "explanation": "Animals may respond to the movement or calls of others in a group."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bw-2.jpg",
+      "sha256": "47a931090fa4657cf6eecfd6aa2f1fbb1b3b6de47ae73572a3b7b6033512ed14"
+    },
+    "observationJa": "ボツワナの景観（Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30）",
+    "observationEn": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1432/",
+    "photoReview": {
+      "location": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent2-b05-li-003",
+    "country": "li",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "prompt": "ファドゥーツじょうは リヒテンシュタインの こうしゃくけの すまいです。すまいを あらわす えいごの home は どんな ばしょ？",
+    "choices": [
+      "ひとが くらす ばしょ",
+      "にもつを はこぶ のりもの",
+      "うみの なみ",
+      "そらの くも"
+    ],
+    "correctIndex": 0,
+    "explanation": "home は ひとが くらす ばしょを あらわす ことばです。",
+    "translations": {
+      "en": {
+        "prompt": "Vaduz Castle is the home of Liechtenstein's princely family. What does home mean?",
+        "choices": [
+          "A place where someone lives",
+          "A vehicle for cargo",
+          "A sea wave",
+          "A cloud"
+        ],
+        "explanation": "Home means a place where someone lives."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liechtenstein_Schloss_Vaduz.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/li-1.jpg",
+      "sha256": "f30b80e4f538b20265a246f89cb7cb0624d3091a05fbefa172098297d01c64c1"
+    },
+    "observationJa": "ファドゥーツ城",
+    "observationEn": "Vaduz Castle",
+    "contentSourceUrl": "https://www.vaduz.li/en/vaduz/portrait/vaduz",
+    "photoReview": {
+      "location": "Vaduz Castle",
+      "author": "St9191",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b05-tj-004",
+    "country": "tj",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "prompt": "タジキスタンでは にほんが すいどうの せいびを てつだっています。すいどうを つかうと、いえで てに いれやすく なる ものは？",
+    "choices": [
+      "ガソリン",
+      "すな",
+      "こむぎ",
+      "せいけつな みず"
+    ],
+    "correctIndex": 3,
+    "explanation": "すいどうは くらしに ひつような みずを とどける しくみです。",
+    "translations": {
+      "en": {
+        "prompt": "Japan supports water supply improvements in Tajikistan. What becomes easier to obtain at home through a water supply system?",
+        "choices": [
+          "Gasoline",
+          "Sand",
+          "Wheat",
+          "Clean water"
+        ],
+        "explanation": "Water supply systems deliver water needed for everyday life."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tajikistan._Iskander-Kul.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tj-1.jpg",
+      "sha256": "ad0bf0dc3f58f698b159ccf6d4a54c563fa37b070ba361bb1a74235198a99ccb"
+    },
+    "observationJa": "イスカンデルクル湖",
+    "observationEn": "Iskanderkul Lake",
+    "contentSourceUrl": "https://www.jica.go.jp/english/information/press/2024/20240808_32.html",
+    "photoReview": {
+      "location": "Iskanderkul Lake",
+      "author": "Dan Lundberg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b05-lu-005",
+    "country": "lu",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "prompt": "ルクセンブルクの ふるい ようさいを みる よていで、10じ20ぷんから 40ぷん けんがくします。おわるのは？",
+    "choices": [
+      "10じ40ぷん",
+      "11じ20ぷん",
+      "11じ",
+      "12じ"
+    ],
+    "correctIndex": 2,
+    "explanation": "20ぷんと40ぷんを たすと60ぷんで、つぎの じかんに なります。",
+    "translations": {
+      "en": {
+        "prompt": "A visit to a historic fortification in Luxembourg starts at 10:20 and lasts 40 minutes. When does it end?",
+        "choices": [
+          "10:40",
+          "11:20",
+          "11:00",
+          "12:00"
+        ],
+        "explanation": "Twenty plus forty makes sixty minutes, bringing the time to 11:00."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luxembourg_(LU),_Fort_Obergr%C3%BCnewald_--_2023_--_8127.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lu-2.jpg",
+      "sha256": "816a6cc23d27080e7dfc9d550e5cd401341032465f6d73b05f5a0f3537d67e76"
+    },
+    "observationJa": "ルクセンブルクの景観（Luxembourg (LU), Fort Obergrünewald -- 2023 -- 8127）",
+    "observationEn": "Luxembourg (LU), Fort Obergrünewald -- 2023 -- 8127",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/699",
+    "photoReview": {
+      "location": "Luxembourg (LU), Fort Obergrünewald -- 2023 -- 8127",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b05-mk-006",
+    "country": "mk",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "prompt": "きたマケドニアの コキノの よぞらの ように、ほしを たくさん みたい とき、まちの あかりが すくない ばしょでは どうなる？",
+    "choices": [
+      "ほしが ぜんぶ きえる",
+      "くらい ほしも みえやすく なる",
+      "たいようが ちかく なる",
+      "つきが いつも まるく なる"
+    ],
+    "correctIndex": 1,
+    "explanation": "まちの あかりが すくないと、よぞらの くらい ほしも みえやすく なります。",
+    "translations": {
+      "en": {
+        "prompt": "At a night-sky site like Kokino in North Macedonia, what happens when there is less artificial light?",
+        "choices": [
+          "All stars disappear",
+          "Fainter stars become easier to see",
+          "The Sun moves closer",
+          "The Moon is always full"
+        ],
+        "explanation": "Less artificial light makes faint stars easier to see."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4_%D0%BD%D0%B0_%D0%9C%D0%BB%D0%B5%D1%87%D0%B5%D0%BD_%D0%9F%D0%B0%D1%82_%D1%81%D0%BE_%D0%9F%D0%B5%D1%80%D1%81%D0%B5%D0%B8%D0%B4%D0%B8_%D0%BE%D0%B4_%D0%9A%D0%BE%D0%BA%D0%B8%D0%BD%D0%BE.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mk-2.jpg",
+      "sha256": "8162729e8dece58faead69827c42068a33f0961e2ea84a9c0354cff21b83db84"
+    },
+    "observationJa": "北マケドニアの景観（Поглед на Млечен Пат со Персеиди од Кокино）",
+    "observationEn": "Поглед на Млечен Пат со Персеиди од Кокино",
+    "contentSourceUrl": "https://science.nasa.gov/universe/stars/",
+    "photoReview": {
+      "location": "Поглед на Млечен Пат со Персеиди од Кокино",
+      "author": "Petrovskyz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent2-b05-am-007",
+    "country": "am",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "ゲガルド修道院の写真に写るガヴィト（gavit）は、教会に付属するどのような空間？",
+    "choices": [
+      "入口の広間",
+      "鐘を鋳造する工場",
+      "地下の貯水槽",
+      "畑の温室"
+    ],
+    "correctIndex": 0,
+    "explanation": "ガヴィトは教会に通じる広間で、アルメニアの中世宗教建築に見られます。",
+    "translations": {
+      "en": {
+        "prompt": "The photograph shows a gavit at Geghard Monastery. What kind of space is a gavit?",
+        "choices": [
+          "An entrance hall",
+          "A bell-casting factory",
+          "An underground water tank",
+          "A greenhouse"
+        ],
+        "explanation": "A gavit is a hall adjoining a church in medieval Armenian architecture."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Gavit,_Armenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/am-2.jpg",
+      "sha256": "95a392384be4376ee5ca3e5cd8b0e7999d4c16008c1252672c053f59725c85c5"
+    },
+    "observationJa": "ゲガルド修道院とアザト川上流域",
+    "observationEn": "Monastery of Geghard and the Upper Azat Valley",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/960",
+    "photoReview": {
+      "location": "Monastery of Geghard and the Upper Azat Valley",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b05-bw-008",
+    "country": "bw",
+    "gradeBand": "middle",
+    "domain": "place",
+    "prompt": "オカバンゴ・デルタの水は、ボツワナの乾季にも上流から流れ込んできます。オカバンゴ川の源流がある国は？",
+    "choices": [
+      "エジプト",
+      "ソマリア",
+      "モロッコ",
+      "アンゴラ"
+    ],
+    "correctIndex": 3,
+    "explanation": "オカバンゴ川はアンゴラの高地からナミビアを経てボツワナへ流れます。",
+    "translations": {
+      "en": {
+        "prompt": "The Okavango Delta receives water even during Botswana's dry season. In which country does the Okavango River originate?",
+        "choices": [
+          "Egypt",
+          "Somalia",
+          "Morocco",
+          "Angola"
+        ],
+        "explanation": "The river rises in the Angolan highlands before reaching Botswana via Namibia."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Okavango_Delta,_Botswana.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bw.jpg",
+      "sha256": "c77d341112c13e2584cd912535823c8139c5499949437ee21dd97f9a8847170e"
+    },
+    "observationJa": "オカバンゴ・デルタ",
+    "observationEn": "Okavango Delta",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1432/",
+    "photoReview": {
+      "location": "Okavango Delta",
+      "author": "Joachim Huber",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b05-li-009",
+    "country": "li",
+    "gradeBand": "middle",
+    "domain": "time",
+    "prompt": "ファドゥーツ城が侯爵家の恒久的な居住地となったのは1939年です。この年は何世紀？",
+    "choices": [
+      "18世紀",
+      "19世紀",
+      "20世紀",
+      "21世紀"
+    ],
+    "correctIndex": 2,
+    "explanation": "1901年から2000年までが20世紀です。",
+    "translations": {
+      "en": {
+        "prompt": "Vaduz Castle became the permanent residence of Liechtenstein's princes in 1939. Which century was this?",
+        "choices": [
+          "18th century",
+          "19th century",
+          "20th century",
+          "21st century"
+        ],
+        "explanation": "The 20th century spans 1901–2000."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liechtenstein_Schloss_Vaduz.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/li-1.jpg",
+      "sha256": "f30b80e4f538b20265a246f89cb7cb0624d3091a05fbefa172098297d01c64c1"
+    },
+    "observationJa": "ファドゥーツ城",
+    "observationEn": "Vaduz Castle",
+    "contentSourceUrl": "https://www.vaduz.li/en/vaduz/portrait/vaduz",
+    "photoReview": {
+      "location": "Vaduz Castle",
+      "author": "St9191",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b05-nr-010",
+    "country": "nr",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "prompt": "アニバレ湾のあるナウルに対し、日本は2024年の太平洋・島サミットで海洋分野の支援として何の供与を表明した？",
+    "choices": [
+      "新幹線車両",
+      "巡視艇",
+      "除雪車",
+      "地下鉄車両"
+    ],
+    "correctIndex": 1,
+    "explanation": "日本はナウルへの巡視艇支援を表明し、海洋分野の協力を進めています。",
+    "translations": {
+      "en": {
+        "prompt": "At the 2024 Pacific Islands Leaders Meeting, what maritime support did Japan announce for Nauru?",
+        "choices": [
+          "Bullet train cars",
+          "Patrol boats",
+          "Snowplows",
+          "Subway cars"
+        ],
+        "explanation": "Japan announced support for patrol boats as part of maritime cooperation."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Living_on_a_Blue_Planet_-_Nauru.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nr-2.jpg",
+      "sha256": "91c2026a5508de3166608c5fdaf4b76a935cfd9ba5f3628b5eaa7a311a020dff"
+    },
+    "observationJa": "ナオエロ（旧称ナウル）の海岸",
+    "observationEn": "Anibare Bay Nauru",
+    "contentSourceUrl": "https://www.mofa.go.jp/policy/other/bluebook/2025/en_html/chapter3/c030201.html",
+    "photoReview": {
+      "location": "Anibare Bay Nauru",
+      "author": "Hadi Zaher from Melbourne, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b05-mk-011",
+    "country": "mk",
+    "gradeBand": "middle",
+    "domain": "language",
+    "prompt": "オフリド湖の生物を説明する英語の freshwater species の freshwater はどのような水を意味する？",
+    "choices": [
+      "塩分の少ない水",
+      "海水と同程度の塩分の水",
+      "凍った海水",
+      "油を含む水"
+    ],
+    "correctIndex": 0,
+    "explanation": "freshwater は川や湖などにある淡水を指します。",
+    "translations": {
+      "en": {
+        "prompt": "What does freshwater mean in the phrase freshwater species, used for organisms in Lake Ohrid?",
+        "choices": [
+          "Water with low salt content",
+          "Water as salty as seawater",
+          "Frozen seawater",
+          "Water containing oil"
+        ],
+        "explanation": "Freshwater refers to water with low salt content, such as in many lakes and rivers."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Ohrid_North_Macedonia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mk-1.jpg",
+      "sha256": "4d98e043b8fab371266af91c483ff956ef7a96b92d5256092cf7fc3220af6988"
+    },
+    "observationJa": "オフリド地域の自然・文化遺産",
+    "observationEn": "Natural and Cultural Heritage of the Ohrid Region",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/99",
+    "photoReview": {
+      "location": "Natural and Cultural Heritage of the Ohrid Region",
+      "author": "Radosław Botev",
+      "license": "CC BY 3.0 pl",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b05-lu-012",
+    "country": "lu",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "ルクセンブルク旧市街の要塞は、長い歴史の中で支配者が変わるたびに強化されました。要塞の構造に複数の時代の特徴が残る理由は？",
+    "choices": [
+      "一日で全て建て直されたため",
+      "建物が自然に移動したため",
+      "同じ設計図を変更せず使ったため",
+      "異なる時代に増築・改修されたため"
+    ],
+    "correctIndex": 3,
+    "explanation": "各時代の支配者が防御施設を増築し、異なる時代の建築が残りました。",
+    "translations": {
+      "en": {
+        "prompt": "Luxembourg's fortifications were strengthened under successive rulers. Why do the structures reflect different periods?",
+        "choices": [
+          "They were all rebuilt in one day",
+          "The buildings moved naturally",
+          "One unchanged design was used throughout",
+          "They were extended and altered over time"
+        ],
+        "explanation": "Successive building phases left architectural features from different periods."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luxembourg_(LU),_Fort_Obergr%C3%BCnewald_--_2023_--_8127.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lu-2.jpg",
+      "sha256": "816a6cc23d27080e7dfc9d550e5cd401341032465f6d73b05f5a0f3537d67e76"
+    },
+    "observationJa": "ルクセンブルクの景観（Luxembourg (LU), Fort Obergrünewald -- 2023 -- 8127）",
+    "observationEn": "Luxembourg (LU), Fort Obergrünewald -- 2023 -- 8127",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/699",
+    "photoReview": {
+      "location": "Luxembourg (LU), Fort Obergrünewald -- 2023 -- 8127",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b05-tj-013",
+    "country": "tj",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "prompt": "2024年に日本がタジキスタンと合意した水道技術協力では、使用水量に応じた料金制度を普及させるため、何の導入を支援する？",
+    "choices": [
+      "風速計",
+      "地震計",
+      "水量計",
+      "照度計"
+    ],
+    "correctIndex": 2,
+    "explanation": "水量計は使用した水の体積を測り、使用量に応じた料金を設定する基礎となります。",
+    "translations": {
+      "en": {
+        "prompt": "In a 2024 Japanese technical cooperation project in Tajikistan, what device supports water tariffs based on consumption?",
+        "choices": [
+          "An anemometer",
+          "A seismometer",
+          "A water flow meter",
+          "A light meter"
+        ],
+        "explanation": "A water meter measures consumption, enabling volumetric billing."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tajikistan._Iskander-Kul.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tj-1.jpg",
+      "sha256": "ad0bf0dc3f58f698b159ccf6d4a54c563fa37b070ba361bb1a74235198a99ccb"
+    },
+    "observationJa": "イスカンデルクル湖",
+    "observationEn": "Iskanderkul Lake",
+    "contentSourceUrl": "https://www.jica.go.jp/english/information/press/2024/20240813_32.html",
+    "photoReview": {
+      "location": "Iskanderkul Lake",
+      "author": "Dan Lundberg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b05-bw-014",
+    "country": "bw",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "オカバンゴ・デルタでは季節的に水位が変化します。浅い水域が広がる時期に、水鳥のえさとなる小魚や無脊椎動物が利用できる空間は一般にどう変化しうる？",
+    "choices": [
+      "必ず消失する",
+      "広がる",
+      "海底だけに移る",
+      "大気中だけになる"
+    ],
+    "correctIndex": 1,
+    "explanation": "氾濫で浅い水域が増えると、水生生物が利用できる場所が広がる場合があります。",
+    "translations": {
+      "en": {
+        "prompt": "Seasonal floods spread shallow water across the Okavango Delta. How may the area available to small fish and aquatic invertebrates that feed waterbirds change?",
+        "choices": [
+          "It necessarily disappears",
+          "It may expand",
+          "It moves exclusively to the ocean floor",
+          "It exists only in the atmosphere"
+        ],
+        "explanation": "Flooding can expand shallow aquatic habitats."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Okavango_Delta,_Botswana.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bw.jpg",
+      "sha256": "c77d341112c13e2584cd912535823c8139c5499949437ee21dd97f9a8847170e"
+    },
+    "observationJa": "オカバンゴ・デルタ",
+    "observationEn": "Okavango Delta",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1432/",
+    "photoReview": {
+      "location": "Okavango Delta",
+      "author": "Joachim Huber",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent2-b05-mk-015",
+    "country": "mk",
+    "gradeBand": "high",
+    "domain": "place",
+    "prompt": "オフリド湖には長期間の地理的隔離と進化を背景に、限られた地域に自然分布する生物が多く見られます。このような種を何と呼ぶ？",
+    "choices": [
+      "固有種",
+      "外来種",
+      "家畜種",
+      "栽培品種"
+    ],
+    "correctIndex": 0,
+    "explanation": "固有種は自然の分布が特定の地域に限られる生物種です。",
+    "translations": {
+      "en": {
+        "prompt": "Lake Ohrid has many species naturally restricted to a limited geographic region. What are these called?",
+        "choices": [
+          "Endemic species",
+          "Introduced species",
+          "Domesticated species",
+          "Cultivars"
+        ],
+        "explanation": "Endemic species have a restricted natural geographic range."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Ohrid_North_Macedonia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mk-1.jpg",
+      "sha256": "4d98e043b8fab371266af91c483ff956ef7a96b92d5256092cf7fc3220af6988"
+    },
+    "observationJa": "オフリド地域の自然・文化遺産",
+    "observationEn": "Natural and Cultural Heritage of the Ohrid Region",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/99",
+    "photoReview": {
+      "location": "Natural and Cultural Heritage of the Ohrid Region",
+      "author": "Radosław Botev",
+      "license": "CC BY 3.0 pl",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b05-lu-016",
+    "country": "lu",
+    "gradeBand": "high",
+    "domain": "time",
+    "prompt": "ルクセンブルク市では10世紀ごろの小規模な城を起点として、12世紀に石造の防御壁が整備されました。12世紀に該当する年は？",
+    "choices": [
+      "1050年",
+      "1250年",
+      "1350年",
+      "1150年"
+    ],
+    "correctIndex": 3,
+    "explanation": "12世紀は1101年から1200年までです。",
+    "translations": {
+      "en": {
+        "prompt": "Luxembourg City developed from a small castle around the 10th century and gained a stone defensive wall in the 12th. Which year falls in the 12th century?",
+        "choices": [
+          "1050",
+          "1250",
+          "1350",
+          "1150"
+        ],
+        "explanation": "The 12th century spans 1101–1200."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luxembourg_(LU),_Fort_Obergr%C3%BCnewald_--_2023_--_8127.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lu-2.jpg",
+      "sha256": "816a6cc23d27080e7dfc9d550e5cd401341032465f6d73b05f5a0f3537d67e76"
+    },
+    "observationJa": "ルクセンブルクの景観（Luxembourg (LU), Fort Obergrünewald -- 2023 -- 8127）",
+    "observationEn": "Luxembourg (LU), Fort Obergrünewald -- 2023 -- 8127",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/699",
+    "photoReview": {
+      "location": "Luxembourg (LU), Fort Obergrünewald -- 2023 -- 8127",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b05-am-017",
+    "country": "am",
+    "gradeBand": "high",
+    "domain": "language",
+    "prompt": "ゲガルド修道院の岩窟建築を指す英文 rock-hewn church の hewn は何を意味する？",
+    "choices": [
+      "織られた",
+      "蒸発した",
+      "切り出された・彫られた",
+      "発酵した"
+    ],
+    "correctIndex": 2,
+    "explanation": "hewn は hew の過去分詞で、硬い材料を切ったり削ったりして形を作ったことを示します。",
+    "translations": {
+      "en": {
+        "prompt": "What does hewn mean in the expression rock-hewn church at Geghard?",
+        "choices": [
+          "Woven",
+          "Evaporated",
+          "Cut or carved",
+          "Fermented"
+        ],
+        "explanation": "Hewn is the past participle of hew, meaning cut or shaped from a hard material."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Gavit,_Armenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/am-2.jpg",
+      "sha256": "95a392384be4376ee5ca3e5cd8b0e7999d4c16008c1252672c053f59725c85c5"
+    },
+    "observationJa": "ゲガルド修道院とアザト川上流域",
+    "observationEn": "Monastery of Geghard and the Upper Azat Valley",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/960",
+    "photoReview": {
+      "location": "Monastery of Geghard and the Upper Azat Valley",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b05-li-018",
+    "country": "li",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "prompt": "ファドゥーツ城は現在も侯爵家の居住地で、一般公開されていません。この建物の保存・利用上の特徴は？",
+    "choices": [
+      "建築がすべて博物館展示物になった",
+      "歴史建築が現役の住居として利用されている",
+      "遺跡はすべて地下にある",
+      "城は毎年別の国に移築される"
+    ],
+    "correctIndex": 1,
+    "explanation": "歴史的な建物の中には、その本来の機能を現在も維持しているものがあります。",
+    "translations": {
+      "en": {
+        "prompt": "Vaduz Castle remains the residence of the princely family and is closed to the public. What does this illustrate?",
+        "choices": [
+          "All buildings have become museum exhibits",
+          "A historic building still serves as a residence",
+          "All ruins are underground",
+          "The castle is moved to another country every year"
+        ],
+        "explanation": "Some historic buildings retain their original function."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liechtenstein_Schloss_Vaduz.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/li-1.jpg",
+      "sha256": "f30b80e4f538b20265a246f89cb7cb0624d3091a05fbefa172098297d01c64c1"
+    },
+    "observationJa": "ファドゥーツ城",
+    "observationEn": "Vaduz Castle",
+    "contentSourceUrl": "https://en.tourismus.li/map/poi/schloss-vaduz-8fb7e6cf-99b5-4ffb-b600-9e4c66398e1f.html",
+    "photoReview": {
+      "location": "Vaduz Castle",
+      "author": "St9191",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]

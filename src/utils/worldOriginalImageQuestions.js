@@ -1,3 +1,19 @@
+import main20261210Rows from '../data/world-games/originalQuizImageQuestionsMain20261210.json' with {type:'json'};
+import agent2Batch01Rows from '../data/world-games/originalQuizImageQuestionsAgent2Batch01.json' with {type:'json'};
+import agent2Batch02Rows from '../data/world-games/originalQuizImageQuestionsAgent2Batch02.json' with {type:'json'};
+import agent2Batch03Rows from '../data/world-games/originalQuizImageQuestionsAgent2Batch03.json' with {type:'json'};
+import agent2Batch04Rows from '../data/world-games/originalQuizImageQuestionsAgent2Batch04.json' with {type:'json'};
+import agent2Batch05Rows from '../data/world-games/originalQuizImageQuestionsAgent2Batch05.json' with {type:'json'};
+import agent2Batch06Rows from '../data/world-games/originalQuizImageQuestionsAgent2Batch06.json' with {type:'json'};
+import agent2Batch07Rows from '../data/world-games/originalQuizImageQuestionsAgent2Batch07.json' with {type:'json'};
+import agent2Batch08Rows from '../data/world-games/originalQuizImageQuestionsAgent2Batch08.json' with {type:'json'};
+import agent3Batch09Rows from '../data/world-games/originalQuizImageQuestionsAgent3Batch09.json' with {type:'json'};
+import agent3Batch10Rows from '../data/world-games/originalQuizImageQuestionsAgent3Batch10.json' with {type:'json'};
+import agent4Batch09Rows from '../data/world-games/originalQuizImageQuestionsAgent4Batch09.json' with {type:'json'};
+import agent5Batch08Rows from '../data/world-games/originalQuizImageQuestionsAgent5Batch08.json' with {type:'json'};
+import balancedChatA09Rows from '../data/world-games/originalQuizImageQuestionsBalancedChatA09.json' with {type:'json'};
+import parallelD07Rows from '../data/world-games/originalQuizImageQuestionsParallelD07.json' with {type:'json'};
+import parallelD08Rows from '../data/world-games/originalQuizImageQuestionsParallelD08.json' with {type:'json'};
 import parallelA01Rows from '../data/world-games/originalQuizImageQuestionsParallelA01.json' with {type:'json'};
 import wave13Rows from '../data/world-games/originalQuizImageQuestionsWave13.json' with {type:'json'};
 import wave14Rows from '../data/world-games/originalQuizImageQuestionsWave14.json' with {type:'json'};
@@ -53,6 +69,22 @@ import {validQuestion} from './worldGameEngine.js';
 import {hasEnglishQuestion} from './worldGameLanguage.js';
 import {hasCompleteReadings} from './schoolQuestionBank.js';
 const photoQuestionRows = [
+ ...main20261210Rows,
+ ...agent2Batch01Rows,
+ ...agent2Batch02Rows,
+ ...agent2Batch03Rows,
+ ...agent2Batch04Rows,
+ ...agent2Batch05Rows,
+ ...agent2Batch06Rows,
+ ...agent2Batch07Rows,
+ ...agent2Batch08Rows,
+ ...agent3Batch09Rows,
+ ...agent3Batch10Rows,
+ ...agent4Batch09Rows,
+ ...agent5Batch08Rows,
+ ...balancedChatA09Rows,
+ ...parallelD07Rows,
+ ...parallelD08Rows,
  ...rows,
  ...parallelA01Rows,
  ...wave13Rows, ...wave14Rows, ...wave15Rows, ...wave16Rows, ...wave17Rows, ...wave18Rows, ...wave19Rows, ...wave20Rows,
