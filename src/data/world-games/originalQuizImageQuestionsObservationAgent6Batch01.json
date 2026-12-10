@@ -1,0 +1,506 @@
+[
+  {
+    "id": "tp-original-image-observation-a6-gd-001",
+    "country": "gd",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Anse_beach,_Grenada.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gd-1.jpg",
+      "sha256": "33e41acb541f9074d6d4023ca6129014c5fa9934d130ef994ca73dca26054cf0"
+    },
+    "prompt": "しゃしんでは、たいようが うみの すぐ うえに みえます。まひるよりも かんがえやすい じかんは？",
+    "choices": [
+      "あさか ゆうがた",
+      "まひるだけ",
+      "まよなかだけ",
+      "いつも おなじ"
+    ],
+    "correctIndex": 0,
+    "explanation": "たいようが ちへいせんや すいへいせんの ちかくに みえるのは、ひのでや ひのいりの ころです。このしゃしんは ゆうがたに とられました。",
+    "translations": {
+      "en": {
+        "prompt": "The sun is just above the sea. When is this more likely than at midday?",
+        "choices": [
+          "Near sunrise or sunset",
+          "Only at noon",
+          "Only at midnight",
+          "Always at the same time"
+        ],
+        "explanation": "The sun appears near the horizon around sunrise or sunset. This photo was taken at sunset."
+      }
+    },
+    "observationJa": "たいようが すいへいせんの ちかくに みえます。",
+    "observationEn": "The sun appears low above the sea.",
+    "photoReview": {
+      "location": "Grand Anse Beach",
+      "author": "Rein Ketelaars",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-observation-a6-be-002",
+    "country": "be",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_184-186_HDR.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/be-2.jpg",
+      "sha256": "7b78dc4513da52f667d1363c1ddeff425780390ee9d31586bedc012add84564c"
+    },
+    "prompt": "グラン・プラスの写真から、撮影された時間について最も適切に言えることは？",
+    "choices": [
+      "正午12時と断定できる",
+      "夜の可能性が高いが、正確な時刻は分からない",
+      "午前2時と断定できる",
+      "建物の高さから時刻が分かる"
+    ],
+    "correctIndex": 1,
+    "explanation": "暗い空と点灯した照明は夜間の手掛かりですが、それだけで時計の時刻までは特定できません。",
+    "translations": {
+      "en": {
+        "prompt": "What is the best conclusion about when this photo of Grand-Place was taken?",
+        "choices": [
+          "It must be exactly noon",
+          "It was likely at night, but the exact time is unknown",
+          "It must be exactly 2 a.m.",
+          "Building heights reveal the exact time"
+        ],
+        "explanation": "The dark sky and illuminated buildings suggest nighttime, but do not establish the precise clock time."
+      }
+    },
+    "observationJa": "空は暗く、建物が照明で照らされています。",
+    "observationEn": "The sky is dark and the buildings are illuminated.",
+    "photoReview": {
+      "location": "Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-observation-a6-kh-003",
+    "country": "kh",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_in_Cambodia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kh-1.jpg",
+      "sha256": "c3d04c70b26c23dc640abdead6885197743cf08dce1d1c8515123528d9184a7a"
+    },
+    "prompt": "しゃしんの まんなかに みえる、さきの とがった たてものの くみあわせは どれ？",
+    "choices": [
+      "ひくい いえが ひとつ",
+      "まるい ドームが ひとつ",
+      "いくつもの たかい とう",
+      "ながい はしだけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "アンコール・ワットには、上に向かって せまくなる とうが あります。しゃしんでは その かげが みえます。",
+    "translations": {
+      "en": {
+        "prompt": "Which group of structures can you see in the center of the photo?",
+        "choices": [
+          "One low house",
+          "One round dome",
+          "Several tall pointed towers",
+          "Only a long bridge"
+        ],
+        "explanation": "Angkor Wat has towers that narrow toward their tops; their silhouettes are visible in the photo."
+      }
+    },
+    "observationJa": "まんなかに さきの とがった とうが いくつも みえます。",
+    "observationEn": "Several pointed tower silhouettes appear in the center.",
+    "photoReview": {
+      "location": "Angkor Wat",
+      "author": "Martaapue",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-observation-a6-pg-004",
+    "country": "pg",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Wilhelm.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pg-2.jpg",
+      "sha256": "f29c5214f3aa77a6c6ce199005eba62f1de33bd418626d28334daa5a92034e9b"
+    },
+    "prompt": "ウィルヘルム山の写真で、山頂近くの地表を最も正確に説明しているのは？",
+    "choices": [
+      "平らな砂浜",
+      "水田が広がる平野",
+      "一面の森林",
+      "岩が露出した険しい斜面"
+    ],
+    "correctIndex": 3,
+    "explanation": "写真には岩の露出した急な斜面とごつごつした山頂が見えます。海岸や平野とは異なる山岳景観です。",
+    "translations": {
+      "en": {
+        "prompt": "Which description best matches the ground near the summit of Mount Wilhelm?",
+        "choices": [
+          "A flat sandy beach",
+          "A plain covered in rice fields",
+          "Continuous forest",
+          "A steep slope of exposed rock"
+        ],
+        "explanation": "The image shows a rugged summit and steep exposed rock, characteristic of this mountain landscape."
+      }
+    },
+    "observationJa": "山頂近くには岩が露出し、斜面が急です。",
+    "observationEn": "Bare rock and steep slopes are visible near the summit.",
+    "photoReview": {
+      "location": "Mount Wilhelm",
+      "author": "Nomadtales (talk · contribs)",
+      "license": "CC BY-SA 2.1 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/au/deed.en",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-observation-a6-cz-005",
+    "country": "cz",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Prague_Castle_guard.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cz-2.jpg",
+      "sha256": "2e67b9d6226051d84ee319dc5b1b11c5827edd036631714e909a77bc93a97417"
+    },
+    "prompt": "しゃしんの ひとが あたまに かぶっている ものを えいごで なんと いう？",
+    "choices": [
+      "cap",
+      "belt",
+      "boots",
+      "gloves"
+    ],
+    "correctIndex": 0,
+    "explanation": "cap は つばの ある ぼうしです。しゃしんの えいへいは せいふくに あう ぼうしを かぶっています。",
+    "translations": {
+      "en": {
+        "prompt": "What is the person wearing on his head?",
+        "choices": [
+          "Cap",
+          "Belt",
+          "Boots",
+          "Gloves"
+        ],
+        "explanation": "A cap is a type of hat with a visor; the guard is wearing a uniform cap."
+      }
+    },
+    "observationJa": "あたまに つばの ある ぼうしが あります。",
+    "observationEn": "A peaked cap is visible on the person's head.",
+    "photoReview": {
+      "location": "A Prague Castle guard",
+      "author": "Skelanard (Aleksandr Petukhov)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-observation-a6-au-006",
+    "country": "au",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acanthurus_lineatus_Flynn_Reef.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/au-2.jpg",
+      "sha256": "7110ffa7532dd8f5512eac8ded562929c5c23d5fad06316aeb496a5dcfb87399"
+    },
+    "prompt": "しゃしんの さかなは どちらを むいていますか。あう えいごを えらぼう。",
+    "choices": [
+      "up",
+      "left",
+      "right",
+      "down"
+    ],
+    "correctIndex": 1,
+    "explanation": "さかなの めと くちが しゃしんの ひだりに あります。left は ひだりです。",
+    "translations": {
+      "en": {
+        "prompt": "Which way is the fish facing in the picture?",
+        "choices": [
+          "Up",
+          "Left",
+          "Right",
+          "Down"
+        ],
+        "explanation": "Its eye and mouth are on the left side of the picture. Left is the correct direction."
+      }
+    },
+    "observationJa": "さかなの あたまが ひだり、しっぽが みぎに あります。",
+    "observationEn": "The fish's head is on the left and its tail is on the right.",
+    "photoReview": {
+      "location": "Acanthurus lineatus Flynn Reef",
+      "author": "Toby Hudson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-observation-a6-bn-007",
+    "country": "bn",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bn-2.jpg",
+      "sha256": "b7ed0d1b2506759e0d36029a4ca4b7b40eab8ff6df2bc660dcc2bad9f9261667"
+    },
+    "prompt": "カンポン・アイールの水上交通の写真で、手前の船についている屋根は、乗客のどんな困りごとを減らすと考えられる？",
+    "choices": [
+      "水深を深くする",
+      "船を空中に浮かべる",
+      "日差しや雨に直接当たること",
+      "川の流れを止める"
+    ],
+    "correctIndex": 2,
+    "explanation": "船に張られた屋根は、日差しや雨をある程度遮る役割を果たします。水上での移動にも快適さの工夫が見られます。",
+    "translations": {
+      "en": {
+        "prompt": "What practical problem can the canopies on the boats help reduce for passengers?",
+        "choices": [
+          "Making the river deeper",
+          "Lifting the boats into the air",
+          "Direct exposure to sun and rain",
+          "Stopping the river from flowing"
+        ],
+        "explanation": "Boat canopies provide some shelter from sun and rain during water travel."
+      }
+    },
+    "observationJa": "手前の船には支柱で支えられた屋根があります。",
+    "observationEn": "The foreground boats have canopies supported by poles.",
+    "photoReview": {
+      "location": "Kampong Ayer, Brunei in January 2026 (DSCF1416)",
+      "author": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-observation-a6-ro-008",
+    "country": "ro",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danube_Delta,_fisherman.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ro-2.jpg",
+      "sha256": "ffcdee7577a21629333654288ac7ac0cdf1f83ea4265ef2619c5e96f3557e39c"
+    },
+    "prompt": "ドナウ・デルタの写真で、舟に乗る人が手に持つ長い棒を浅い水路で使うとき、舟を進める方法として考えられるのは？",
+    "choices": [
+      "棒を帆にする",
+      "棒で水路を凍らせる",
+      "棒を投げて舟を引く",
+      "棒で水底を押す"
+    ],
+    "correctIndex": 3,
+    "explanation": "浅い水路では長い棒を水底に当てて押すことで、舟を動かす方法があります。写真はそのような道具の使用を考える手掛かりです。",
+    "translations": {
+      "en": {
+        "prompt": "How can a long pole like the one held by the person propel a boat through shallow water?",
+        "choices": [
+          "Use it as a sail",
+          "Freeze the water with it",
+          "Throw it away to pull the boat",
+          "Push against the riverbed"
+        ],
+        "explanation": "In shallow water, a pole can propel a boat when the user pushes against the bottom."
+      }
+    },
+    "observationJa": "舟の人が水面に向けて長い棒を持っています。",
+    "observationEn": "The person in the boat holds a long pole toward the water.",
+    "photoReview": {
+      "location": "Danube Delta",
+      "author": "Raff",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-observation-a6-sg-009",
+    "country": "sg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Branches_of_a_Ficus_kurzii_reflecting_in_the_water_at_Singapore_Botanic_Gardens.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sg-2.jpg",
+      "sha256": "c14920970eebe7e1af98c74a6d75e81bed405fb70764c18ff31ebec484b234ca"
+    },
+    "prompt": "写真のように池の上に伸びた枝を大量に剪定し、池を覆う日陰が減ったとします。他の条件が同じなら、晴天の日中に生じやすい変化は？",
+    "choices": [
+      "水面が受ける日射が増える",
+      "太陽光が届かなくなる",
+      "池の水が必ず凍る",
+      "池の水面積が必ず倍になる"
+    ],
+    "correctIndex": 0,
+    "explanation": "枝葉がつくる日陰が減ると、他の条件が同じなら水面に届く日射が増えます。水温への影響を確かめるには追加の測定が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "If many branches hanging over this pond were pruned and shade decreased, what would be more likely on a sunny day, all else equal?",
+        "choices": [
+          "More sunlight would reach the water",
+          "No sunlight would reach the water",
+          "The pond would certainly freeze",
+          "The pond's surface area would certainly double"
+        ],
+        "explanation": "Less shade allows more sunlight to reach the surface, although actual water-temperature changes require measurement."
+      }
+    },
+    "observationJa": "枝葉が池の上を広く覆っています。",
+    "observationEn": "Leafy branches extend over much of the pond.",
+    "photoReview": {
+      "location": "Branches of a Ficus kurzii reflecting in the water at Singapore Botanic Gardens",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-observation-a6-mk-010",
+    "country": "mk",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4_%D0%BD%D0%B0_%D0%9C%D0%BB%D0%B5%D1%87%D0%B5%D0%BD_%D0%9F%D0%B0%D1%82_%D1%81%D0%BE_%D0%9F%D0%B5%D1%80%D1%81%D0%B5%D0%B8%D0%B4%D0%B8_%D0%BE%D0%B4_%D0%9A%D0%BE%D0%BA%D0%B8%D0%BD%D0%BE.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mk-2.jpg",
+      "sha256": "8162729e8dece58faead69827c42068a33f0961e2ea84a9c0354cff21b83db84"
+    },
+    "prompt": "コキノで撮影された星空を、同じ場所・同じ向きのカメラで数時間後に再撮影したとき、星の見かけの位置が変わる主な理由は？",
+    "choices": [
+      "山が数時間で移動するから",
+      "地球が自転しているから",
+      "すべての星が地球の周りを数時間で一周するから",
+      "月が光を作り出すから"
+    ],
+    "correctIndex": 1,
+    "explanation": "地球の自転によって、地上の観測者から見た星の位置は時間とともに変化します。同じ向きの連続写真でこの変化を調べられます。",
+    "translations": {
+      "en": {
+        "prompt": "Why would stars appear in different positions if this sky were photographed again several hours later from the same fixed camera orientation?",
+        "choices": [
+          "The mountains move in a few hours",
+          "Earth rotates",
+          "All stars orbit Earth once every few hours",
+          "The Moon produces its own light"
+        ],
+        "explanation": "Earth's rotation changes the apparent positions of stars for a ground-based observer. A series of fixed-camera photos can reveal this motion."
+      }
+    },
+    "observationJa": "山の上に星が密集した天の川が写っています。",
+    "observationEn": "A dense band of stars in the Milky Way is visible above the hills.",
+    "photoReview": {
+      "location": "Поглед на Млечен Пат со Персеиди од Кокино",
+      "author": "Petrovskyz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-observation-a6-pe-011",
+    "country": "pe",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_1605_Machu_Picchu_-_Peru.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pe-1.jpg",
+      "sha256": "34a99bd86bc667f20ef72c538e64b26a05032b89bc7a9622a8f64b99604b6732"
+    },
+    "prompt": "マチュ・ピチュの段状の土地利用と日本の棚田を比較する。写真だけで、ここでも水を張って稲を栽培していたと判断してよいか？",
+    "choices": [
+      "段状なら必ず水田だった",
+      "石垣の高さだけで稲作と断定できる",
+      "いいえ。栽培植物や水利施設の証拠が必要",
+      "日本の棚田と同じ年代であることが写真から分かる"
+    ],
+    "correctIndex": 2,
+    "explanation": "段状の土地利用という共通点は写真から比較できますが、作物や耕作方法は同じとは限りません。植物遺存体や水利施設などを調べる必要があります。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing these terraces at Machu Picchu with Japanese rice terraces, can the photo alone establish that flooded rice was cultivated here?",
+        "choices": [
+          "All terraces must have been rice paddies",
+          "Wall height alone proves rice cultivation",
+          "No; evidence of crops and water-management features is needed",
+          "The photo proves they date from the same period as Japanese terraces"
+        ],
+        "explanation": "The stepped land use is comparable, but crops and cultivation methods may differ. Plant remains and water-management evidence are needed."
+      }
+    },
+    "observationJa": "斜面に石垣で区切られた段状の土地が見えます。",
+    "observationEn": "Stone retaining walls form steps along the slope.",
+    "photoReview": {
+      "location": "Machu Picchu",
+      "author": "W. Bulach",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-observation-a6-to-012",
+    "country": "to",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Scence_In_And_Around_Nuku%27alofa_%3D_%E3%83%8C%E3%82%AF%E3%82%A2%E3%83%AD%E3%83%95%E3%82%A1%E3%81%AE%E9%A2%A8%E6%99%AF_(36585556941).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/to-2.jpg",
+      "sha256": "bada9947fc404c4c24a904255a98e9698e5fdde48357f18622b02635ab1130a2"
+    },
+    "prompt": "日本の農業研究機関が記録したトンガの海岸写真です。日本の海岸にも同様の自然現象があるか比較するため、最も役立つ写真記録は？",
+    "choices": [
+      "砂浜の売店だけを撮った写真",
+      "山頂から雲だけを撮った写真",
+      "波のない内陸の湖の写真",
+      "岩の割れ目や穴から波しぶきが噴き上がる海岸の写真"
+    ],
+    "correctIndex": 3,
+    "explanation": "この資料は日本の国際農林水産業研究センターの写真アーカイブに収録された潮吹き穴の記録です。同じ仕組みを比較するには岩の形と波しぶきの両方を記録します。",
+    "translations": {
+      "en": {
+        "prompt": "This Tongan coast was recorded in a Japanese agricultural research photo archive. Which photograph from Japan would be most useful for comparing the same natural phenomenon?",
+        "choices": [
+          "Only a beach shop",
+          "Only clouds seen from a mountain",
+          "A calm inland lake",
+          "A rocky coast where spray shoots through cracks or holes"
+        ],
+        "explanation": "The JIRCAS archive records a coastal blowhole. Comparing the same process requires evidence of both the rocky openings and wave-driven spray."
+      }
+    },
+    "observationJa": "岩の多い海岸から白い波しぶきが噴き上がっています。",
+    "observationEn": "White spray rises from a rocky coastal platform.",
+    "photoReview": {
+      "location": "Mapuʻa ʻa Vaea Blowholes",
+      "author": "JIRCAS Library from Tsukuba, Japan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]
