@@ -1,0 +1,1550 @@
+[
+  {
+    "id": "tp-original-image-agent5-b14-am-001",
+    "country": "am",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Gavit,_Armenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/am-2.jpg",
+      "sha256": "95a392384be4376ee5ca3e5cd8b0e7999d4c16008c1252672c053f59725c85c5"
+    },
+    "prompt": "ゲガルドの たてものの なかで、ちいさな ひを ともしている ものは？",
+    "choices": [
+      "ろうそく",
+      "でんきゅう",
+      "かいちゅうでんとう",
+      "たいまつ"
+    ],
+    "correctIndex": 0,
+    "explanation": "しゃしんの しゅうどういんには、ひを ともした ろうそくが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What objects have small flames inside the monastery?",
+        "choices": [
+          "Candles",
+          "Light bulbs",
+          "Flashlights",
+          "Torches"
+        ],
+        "explanation": "Lit candles are visible inside Geghard Monastery."
+      }
+    },
+    "observationJa": "室内で燃えるろうそく",
+    "observationEn": "Lit candles indoors",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Gavit,_Armenia.jpg",
+    "photoReview": {
+      "location": "Monastery of Geghard and the Upper Azat Valley",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-az-002",
+    "country": "az",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baku_Maiden_Tower.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/az-2.jpg",
+      "sha256": "2ad9ffa704a101bcdf3209e28f21a1f4fe5c83c1568d6bc594080b427be30e8a"
+    },
+    "prompt": "バクーの とうの まえの みちと、にほんの みちを くらべます。どちらにも ある、ひとが みちを わたる ための しろい せんは？",
+    "choices": [
+      "てつどう",
+      "おうだんほどう",
+      "ちゅうしゃじょう",
+      "じてんしゃの かご"
+    ],
+    "correctIndex": 1,
+    "explanation": "しゃしんの てまえには、ひとが みちを わたる ための しろい せんが あります。",
+    "translations": {
+      "en": {
+        "prompt": "Which white road markings in front of the tower also occur on Japanese streets to help people cross?",
+        "choices": [
+          "Railway tracks",
+          "A pedestrian crossing",
+          "A parking lot",
+          "A bicycle basket"
+        ],
+        "explanation": "The white stripes mark a pedestrian crossing."
+      }
+    },
+    "observationJa": "塔の前の横断歩道",
+    "observationEn": "Pedestrian crossing in front of the tower",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Baku_Maiden_Tower.jpg",
+    "photoReview": {
+      "location": "Baku Maiden Tower",
+      "author": "Derek Jones, uploaded by Jacobolus 09:16, 17 Jan 2005 (UTC)",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-by-003",
+    "country": "by",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9C%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BC%D0%BA%D0%B0.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/by-2.jpg",
+      "sha256": "4c34d3e2d105559b92a374c8542542ce7ae7576fc3d32ed2d3e7171871604757"
+    },
+    "prompt": "おしろの とうの やねに おおく みえる いろを えいごで いうと？",
+    "choices": [
+      "blue",
+      "purple",
+      "red",
+      "black"
+    ],
+    "correctIndex": 2,
+    "explanation": "red は あかです。ミールじょうの やねには あかっぽい いろが みえます。",
+    "translations": {
+      "en": {
+        "prompt": "Which English color word best matches the castle's tower roofs?",
+        "choices": [
+          "Blue",
+          "Purple",
+          "Red",
+          "Black"
+        ],
+        "explanation": "The tower roofs are reddish."
+      }
+    },
+    "observationJa": "赤い屋根の塔",
+    "observationEn": "Towers with reddish roofs",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9C%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BC%D0%BA%D0%B0.JPG",
+    "photoReview": {
+      "location": "Комплекс Мирского замка",
+      "author": "Вадзім Новикаў",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-ge-004",
+    "country": "ge",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ushguli_towers_in_Svaneti,_Georgia.png",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ge-2.jpg",
+      "sha256": "1b141d7ab86aadff45689b3a693fddcc3dee09a51b2260ef7063654f425f6164"
+    },
+    "prompt": "しゃしんの むらの おくで、ふたつの やまの あいだに ひろがる ひくい ところを なんと いう？",
+    "choices": [
+      "さばく",
+      "しま",
+      "うみ",
+      "たに"
+    ],
+    "correctIndex": 3,
+    "explanation": "やまに はさまれた ひくい ところを たにと いいます。",
+    "translations": {
+      "en": {
+        "prompt": "What is the low area between the mountains behind the village called?",
+        "choices": [
+          "A desert",
+          "An island",
+          "The sea",
+          "A valley"
+        ],
+        "explanation": "A valley is low land between higher slopes."
+      }
+    },
+    "observationJa": "山々の間に続く谷",
+    "observationEn": "Valley stretching between mountains",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Ushguli_towers_in_Svaneti,_Georgia.png",
+    "photoReview": {
+      "location": "Upper Svaneti",
+      "author": "Dito1993",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-md-005",
+    "country": "md",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_Orheiul_Vechi,_Orhei,_Moldavia,_2023-11-02,_DD_23.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/md-2.jpg",
+      "sha256": "d46ec97b1d6627a29fc9dd520f0b2b908c9d4449fde33a3145372dc6f553ad06"
+    },
+    "prompt": "しゃしんの みちの はしに さくが あります。どんな ことを ふせぐ ために やくだつ？",
+    "choices": [
+      "みちから そとへ おちること",
+      "そらに くもが でること",
+      "はなが さくこと",
+      "かぜが ふくこと"
+    ],
+    "correctIndex": 0,
+    "explanation": "たかい ところの みちでは、さくが みちの はしを しめして あんぜんを まもる ために やくだちます。",
+    "translations": {
+      "en": {
+        "prompt": "What can the fence beside this path help prevent?",
+        "choices": [
+          "Falling off the edge of the path",
+          "Clouds forming",
+          "Flowers blooming",
+          "Wind blowing"
+        ],
+        "explanation": "A railing helps protect people near the edge of a high path."
+      }
+    },
+    "observationJa": "崖沿いの道と柵",
+    "observationEn": "Path beside a drop with a railing",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_Orheiul_Vechi,_Orhei,_Moldavia,_2023-11-02,_DD_23.jpg",
+    "photoReview": {
+      "location": "Monasterio Orheiul Vechi, Orhei, Moldavia, 2023-11-02, DD 23",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-mk-006",
+    "country": "mk",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4_%D0%BD%D0%B0_%D0%9C%D0%BB%D0%B5%D1%87%D0%B5%D0%BD_%D0%9F%D0%B0%D1%82_%D1%81%D0%BE_%D0%9F%D0%B5%D1%80%D1%81%D0%B5%D0%B8%D0%B4%D0%B8_%D0%BE%D0%B4_%D0%9A%D0%BE%D0%BA%D0%B8%D0%BD%D0%BE.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mk-2.jpg",
+      "sha256": "8162729e8dece58faead69827c42068a33f0961e2ea84a9c0354cff21b83db84"
+    },
+    "prompt": "しゃしんには たくさんの ほしが みえます。ふつう、この ような ほしぞらが みやすいのは いつ？",
+    "choices": [
+      "ひるの 12じ",
+      "よる",
+      "ひるごはんの じかん",
+      "あかるい ごぜん"
+    ],
+    "correctIndex": 1,
+    "explanation": "よるは そらが くらく、ほしが みえやすく なります。",
+    "translations": {
+      "en": {
+        "prompt": "When is a sky full of visible stars like this usually easiest to see?",
+        "choices": [
+          "At noon",
+          "At night",
+          "At lunchtime",
+          "In bright morning daylight"
+        ],
+        "explanation": "Stars are easier to see against the dark night sky."
+      }
+    },
+    "observationJa": "天の川が見える星空",
+    "observationEn": "Starry sky with the Milky Way",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4_%D0%BD%D0%B0_%D0%9C%D0%BB%D0%B5%D1%87%D0%B5%D0%BD_%D0%9F%D0%B0%D1%82_%D1%81%D0%BE_%D0%9F%D0%B5%D1%80%D1%81%D0%B5%D0%B8%D0%B4%D0%B8_%D0%BE%D0%B4_%D0%9A%D0%BE%D0%BA%D0%B8%D0%BD%D0%BE.jpg",
+    "photoReview": {
+      "location": "Поглед на Млечен Пат со Персеиди од Кокино",
+      "author": "Petrovskyz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-rs-007",
+    "country": "rs",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monastery_Studenica,_St._Nicholas_church.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/rs-2.jpg",
+      "sha256": "3f113cd398ae6ac91529222b776a118b7236658251320e2e3e547084e3a70c52"
+    },
+    "prompt": "しゃしんの ちいさな きょうかいの やねの いちばん うえに ある しるしは？",
+    "choices": [
+      "まるい とけい",
+      "はた",
+      "じゅうじか",
+      "かざぐるま"
+    ],
+    "correctIndex": 2,
+    "explanation": "やねの うえには じゅうじかが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What symbol is at the top of the small church roof?",
+        "choices": [
+          "A round clock",
+          "A flag",
+          "A cross",
+          "A pinwheel"
+        ],
+        "explanation": "A cross is visible above the church roof."
+      }
+    },
+    "observationJa": "屋根の上の十字架",
+    "observationEn": "Cross above the church roof",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Monastery_Studenica,_St._Nicholas_church.JPG",
+    "photoReview": {
+      "location": "Monastery Studenica, St. Nicholas church",
+      "author": "Cornelius Bechtler",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-ch-008",
+    "country": "ch",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City_and_the_Aare_river_-_Bern,_Switzerland_-_panoramio.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ch-2.jpg",
+      "sha256": "7456b76133a4572e0ff00a921802903ff29695113667298637791baa85f9de3a"
+    },
+    "prompt": "ベルンの しゃしんで、かわの りょうがわを つないでいる ものは？",
+    "choices": [
+      "とう",
+      "やね",
+      "ふね",
+      "はし"
+    ],
+    "correctIndex": 3,
+    "explanation": "かわの むこうがわへ わたる ための はしが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What connects the two sides of the river in this Bern photo?",
+        "choices": [
+          "A tower",
+          "A roof",
+          "A boat",
+          "A bridge"
+        ],
+        "explanation": "A bridge spans the river."
+      }
+    },
+    "observationJa": "川をまたぐ橋",
+    "observationEn": "Bridge spanning the river",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City_and_the_Aare_river_-_Bern,_Switzerland_-_panoramio.jpg",
+    "photoReview": {
+      "location": "Old City and the Aare river - Bern, Switzerland - panoramio",
+      "author": "Sergey Ashmarin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-dk-009",
+    "country": "dk",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roskilde_Cathedral_dk.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dk-2.jpg",
+      "sha256": "7f65bdfe13a22d3091e6f90707265481a3953ea66f5b5055f9ecd62f2706c961"
+    },
+    "prompt": "しゃしんの たかい とうの さきは とがっています。『とがった』に ちかい えいごは？",
+    "choices": [
+      "pointed",
+      "round",
+      "flat",
+      "soft"
+    ],
+    "correctIndex": 0,
+    "explanation": "pointed は さきが とがった という いみです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes the tips of the tall towers?",
+        "choices": [
+          "Pointed",
+          "Round",
+          "Flat",
+          "Soft"
+        ],
+        "explanation": "The towers have pointed tips."
+      }
+    },
+    "observationJa": "先が尖った二つの塔",
+    "observationEn": "Two towers with pointed tips",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Roskilde_Cathedral_dk.jpg",
+    "photoReview": {
+      "location": "Roskilde Cathedral",
+      "author": "FaceMePLS from The Hague, The Netherlands",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-cy-010",
+    "country": "cy",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_Nea_Paphos_Archaeological_Site,_Cyprus-DSC09581.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cy-2.jpg",
+      "sha256": "6c20b87a1332c632491c279b1e68e2a6caccd65adb2184280847ca95f4218245"
+    },
+    "prompt": "パフォスの いりぐちの かんばんには、ちがう もじの かたちが ならんでいます。よめない ときは どうする？",
+    "choices": [
+      "かんばんを こわす",
+      "わかる ことばの かんばんや ほんやくを さがす",
+      "かならず じぶんの ことばだと おもう",
+      "もじを ぜんぶ けす"
+    ],
+    "correctIndex": 1,
+    "explanation": "ちがう ことばの ひょうじが あると、いろいろな ひとが りようしやすく なります。",
+    "translations": {
+      "en": {
+        "prompt": "The entrance sign uses different kinds of letters. What can you do if you cannot read one set?",
+        "choices": [
+          "Break the sign",
+          "Look for a familiar language or translation",
+          "Assume it must be your language",
+          "Erase all the letters"
+        ],
+        "explanation": "Multilingual signs help visitors find information they can understand."
+      }
+    },
+    "observationJa": "ギリシャ文字と英語の案内板",
+    "observationEn": "Sign with Greek and English lettering",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_Nea_Paphos_Archaeological_Site,_Cyprus-DSC09581.jpg",
+    "photoReview": {
+      "location": "Entrance Nea Paphos Archaeological Site, Cyprus-DSC09581",
+      "author": "Arjuno3",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-is-011",
+    "country": "is",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vatnaj%C3%B6kull_Iceland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/is-2.jpg",
+      "sha256": "7438ac9ce12f75a35f86cdedbddd68ef112fb34e994b049d111bf517f9f49fec"
+    },
+    "prompt": "アイスランドの ゆきの やまと、にほんの ゆきの やまを くらべます。しゃしんの ひとの ように さむさから からだを まもる ものは？",
+    "choices": [
+      "みずぎ",
+      "サンダル",
+      "あたたかい うわぎ",
+      "うすい はんそで"
+    ],
+    "correctIndex": 2,
+    "explanation": "ゆきの やまでは、さむさに あわせた あたたかい ふくが たいせつです。",
+    "translations": {
+      "en": {
+        "prompt": "What clothing, like the person's in the photo, helps protect people from cold in snowy mountains in Iceland and Japan?",
+        "choices": [
+          "A swimsuit",
+          "Sandals",
+          "A thick jacket",
+          "A thin T-shirt"
+        ],
+        "explanation": "Warm clothing is important in snowy mountain environments."
+      }
+    },
+    "observationJa": "雪山で防寒着を着た人",
+    "observationEn": "Person wearing cold-weather clothing on snow",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Vatnaj%C3%B6kull_Iceland.jpg",
+    "photoReview": {
+      "location": "Vatnajökull National Park",
+      "author": "Juhászlegeny",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-vn-012",
+    "country": "vn",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoi_An_Ancient_town_(98823).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vn-2.jpg",
+      "sha256": "a7a964686e3776f70482d95c2a5ffba3fb8edcde69f205cb71dd68023ac25548"
+    },
+    "prompt": "しゃしんの みぎしたの かざりに かいてある としの すうじは？",
+    "choices": [
+      "2020",
+      "2052",
+      "2015",
+      "2025"
+    ],
+    "correctIndex": 3,
+    "explanation": "ホイアンの かざりには 2025 と かいて あります。",
+    "translations": {
+      "en": {
+        "prompt": "Which year is written on the decoration at the lower right?",
+        "choices": [
+          "2020",
+          "2052",
+          "2015",
+          "2025"
+        ],
+        "explanation": "The decoration displays 2025."
+      }
+    },
+    "observationJa": "2025と書かれた夜の装飾",
+    "observationEn": "Night decoration displaying 2025",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Hoi_An_Ancient_town_(98823).jpg",
+    "photoReview": {
+      "location": "Hoi An Ancient Town",
+      "author": "Andre Hospers",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-ba-013",
+    "country": "ba",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mostar_BW_2024-10-01_11-42-02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ba-2.jpg",
+      "sha256": "0bba015816e7716f64c4ccdc1443ee521a3c694841d857a9067a85bb1d296086"
+    },
+    "prompt": "モスタルの建物の前には屋外のテーブルと閉じた大きな傘がある。晴天時に傘を開くと、どのような役割を果たす？",
+    "choices": [
+      "日陰を作る",
+      "建物の屋根を支える",
+      "雨水を地下からくみ上げる",
+      "道路を広げる"
+    ],
+    "correctIndex": 0,
+    "explanation": "屋外の飲食スペースで傘を開くと、日差しを避ける場所を作れます。",
+    "translations": {
+      "en": {
+        "prompt": "What is a likely function of opening the large umbrella beside the outdoor tables in Mostar on a sunny day?",
+        "choices": [
+          "Provide shade",
+          "Support the building roof",
+          "Pump water underground",
+          "Widen the street"
+        ],
+        "explanation": "An outdoor umbrella provides shade for people at the tables."
+      }
+    },
+    "observationJa": "屋外テーブルと閉じた傘",
+    "observationEn": "Outdoor tables and a folded umbrella",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mostar_BW_2024-10-01_11-42-02.jpg",
+    "photoReview": {
+      "location": "Mostar BW 2024-10-01 11-42-02",
+      "author": "Berthold Werner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-me-014",
+    "country": "me",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Durmitor_Montenegro.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/me-2.jpg",
+      "sha256": "6afe970391262fd64d5917ec8e6f76b9ada346a7f5188a9130beb560bbd7920c"
+    },
+    "prompt": "ドゥルミトルの写真では道の近くに緑の標識がある。山地で標識を設置する地理的な目的は？",
+    "choices": [
+      "山の高さを変える",
+      "現在地や進む方向を知らせる",
+      "谷を平らにする",
+      "雲の動きを止める"
+    ],
+    "correctIndex": 1,
+    "explanation": "標識は地形が複雑な場所で位置や経路を確認する手がかりになります。",
+    "translations": {
+      "en": {
+        "prompt": "What geographical purpose can a trail sign like the green sign in Durmitor serve?",
+        "choices": [
+          "Change mountain height",
+          "Show location or direction",
+          "Flatten the valley",
+          "Stop clouds moving"
+        ],
+        "explanation": "Trail signs help people orient themselves in complex terrain."
+      }
+    },
+    "observationJa": "山地の道沿いの緑の標識",
+    "observationEn": "Green sign beside a mountain path",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Durmitor_Montenegro.jpg",
+    "photoReview": {
+      "location": "Durmitor National Park",
+      "author": "Maju603",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-sk-015",
+    "country": "sk",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bansk%C3%A1_%C5%A0tiavnica_(Bansk%C3%A1_%C5%A0tiavnica_(Schemnitz,_Selmecb%C3%A1nya)_-_old_synagogue.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sk-2.jpg",
+      "sha256": "f29055c90a37e7be73113faaa69e4087b9a5cabc133850071001428f0dcf99c0"
+    },
+    "prompt": "バンスカー・シュチャヴニツァの通りを説明する英文で、道が左奥へ下っている様子を表すのは？",
+    "choices": [
+      "The street is a lake.",
+      "The street rises vertically.",
+      "The street slopes downhill.",
+      "The street is a roof."
+    ],
+    "correctIndex": 2,
+    "explanation": "slope downhill は下り坂になっているという意味です。",
+    "translations": {
+      "en": {
+        "prompt": "Which sentence best describes the street descending into the background?",
+        "choices": [
+          "The street is a lake.",
+          "The street rises vertically.",
+          "The street slopes downhill.",
+          "The street is a roof."
+        ],
+        "explanation": "Slope downhill describes a descending street."
+      }
+    },
+    "observationJa": "建物沿いに下る石畳の道",
+    "observationEn": "Paved street descending beside buildings",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bansk%C3%A1_%C5%A0tiavnica_(Bansk%C3%A1_%C5%A0tiavnica_(Schemnitz,_Selmecb%C3%A1nya)_-_old_synagogue.jpg",
+    "photoReview": {
+      "location": "Banská Štiavnica (Banská Štiavnica (Schemnitz, Selmecbánya) - old synagogue",
+      "author": "Pudelek (Marcin Szala)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-si-016",
+    "country": "si",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C5%A0kocjan,_Diva%C4%8Da_-_vas_(2).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/si-2.jpg",
+      "sha256": "0ce2a33a694da3542f9950958ee52d5ca232e1917a3738d1d2bb68b5905383a6"
+    },
+    "prompt": "シュコツィアンの集落の下には岩壁が見える。写真から見える崖の高さを正確に求めるには何が必要？",
+    "choices": [
+      "屋根の色の数",
+      "写真の容量",
+      "教会の名前の長さ",
+      "地形測量による標高差"
+    ],
+    "correctIndex": 3,
+    "explanation": "崖の高さは上端と下端の標高差を測ることで確認できます。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence would establish the height of the cliff below Škocjan village accurately?",
+        "choices": [
+          "Number of roof colors",
+          "Image file size",
+          "Length of the church name",
+          "Elevation differences from a survey"
+        ],
+        "explanation": "The cliff height can be measured using the elevations of its top and bottom."
+      }
+    },
+    "observationJa": "岩壁の上にある集落",
+    "observationEn": "Village above a rocky cliff",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:%C5%A0kocjan,_Diva%C4%8Da_-_vas_(2).jpg",
+    "photoReview": {
+      "location": "Škocjan, Divača - vas (2)",
+      "author": "Bryan Pocius from New York, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-se-017",
+    "country": "se",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholm_Sweden_Royal-Domain-of_Drottningholm-02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/se-2.jpg",
+      "sha256": "a362aaae5ee4d3a8cf208ce9914061d94daeba9de45a7630967086ec747754fb"
+    },
+    "prompt": "スウェーデンの宮殿を水辺から撮った写真と、日本の歴史的庭園の池を比較する。景観の見え方を調べるとき、共通して確認したいことは？",
+    "choices": [
+      "水面・樹木・建物と観察地点の位置関係",
+      "国旗の色だけ",
+      "建物名の文字数",
+      "撮影者の年齢"
+    ],
+    "correctIndex": 0,
+    "explanation": "景観は建物や自然の配置だけでなく、見る位置によっても変わります。",
+    "translations": {
+      "en": {
+        "prompt": "What should be compared when studying views of this Swedish palace across water and historic Japanese gardens with ponds?",
+        "choices": [
+          "Positions of water, trees, buildings and viewpoints",
+          "Only flag colors",
+          "Building name length",
+          "Photographer age"
+        ],
+        "explanation": "Landscape views depend on the arrangement of features and where they are viewed from."
+      }
+    },
+    "observationJa": "水辺と樹木の向こうに見える宮殿",
+    "observationEn": "Palace seen beyond water and trees",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholm_Sweden_Royal-Domain-of_Drottningholm-02.jpg",
+    "photoReview": {
+      "location": "Stockholm Sweden Royal-Domain-of Drottningholm-02",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-pl-018",
+    "country": "pl",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poland_2025_002_Krakow_3_May_-_Mercury_Plaque.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pl-2.jpg",
+      "sha256": "6395708800abf225e3e263d421e969d966034d494ca67f9889d87c91d7cc7fcc"
+    },
+    "prompt": "クラクフの記念板の下半分にある英語の文章は、ある年から始まる。その年から2026年までの年の差は？",
+    "choices": [
+      "10年",
+      "20年",
+      "16年",
+      "26年"
+    ],
+    "correctIndex": 1,
+    "explanation": "2026−2006＝20です。記念板の年は記された出来事の手がかりになります。",
+    "translations": {
+      "en": {
+        "prompt": "The English text in the lower half of this Kraków plaque begins with a year. How many years separate that year from 2026?",
+        "choices": [
+          "10 years",
+          "20 years",
+          "16 years",
+          "26 years"
+        ],
+        "explanation": "2026 minus 2006 equals 20 years."
+      }
+    },
+    "observationJa": "2006年と記された記念板",
+    "observationEn": "Commemorative plaque dated 2006",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Poland_2025_002_Krakow_3_May_-_Mercury_Plaque.jpg",
+    "photoReview": {
+      "location": "Poland 2025 002 Krakow 3 May - Mercury Plaque",
+      "author": "Scotch Mist",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-li-019",
+    "country": "li",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gutenberg_Castle,_Balzers,_Liechtenstein.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/li-2.jpg",
+      "sha256": "967d71ec7a3099ae6a63bb5b8e88ad4193c8e722dc5a84a8bccb5a7084cefcdb"
+    },
+    "prompt": "グーテンベルク城の下の斜面には横に長い帯状の区画が見える。この配置を地形図で調べるとき、帯と何の関係を見る？",
+    "choices": [
+      "国境線だけ",
+      "海岸の潮位",
+      "斜面の等高線",
+      "空港の滑走路"
+    ],
+    "correctIndex": 2,
+    "explanation": "斜面の区画が等高線に沿っているかを調べると、地形と土地利用の関係が分かります。",
+    "translations": {
+      "en": {
+        "prompt": "Which map feature should be compared with the horizontal bands below Gutenberg Castle to study their relationship to the slope?",
+        "choices": [
+          "Only national borders",
+          "Coastal tide levels",
+          "Contour lines",
+          "Airport runways"
+        ],
+        "explanation": "Contour lines help show how land-use patterns relate to the slope."
+      }
+    },
+    "observationJa": "城の下の斜面に並ぶ帯状区画",
+    "observationEn": "Bands of land on the hillside below the castle",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Gutenberg_Castle,_Balzers,_Liechtenstein.jpg",
+    "photoReview": {
+      "location": "Gutenberg Castle",
+      "author": "Guilherme Levandoski",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-mt-020",
+    "country": "mt",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_Gate,_Valletta_002.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mt-2.jpg",
+      "sha256": "3c7db3dd2cf6c4c802464d16335eff1ee89b197eef4271f73bd73cb961c7ee74"
+    },
+    "prompt": "バレッタの門の写真では人々が広い通路を歩いている。通路の幅を十分に確保する都市設計上の利点は？",
+    "choices": [
+      "建物が必ず高くなる",
+      "街の気温が一定になる",
+      "歴史が変わる",
+      "歩行者同士がすれ違いやすい"
+    ],
+    "correctIndex": 3,
+    "explanation": "広い歩行空間は人が安全に行き交うために役立ちます。",
+    "translations": {
+      "en": {
+        "prompt": "What benefit can the broad pedestrian passage at Valletta's City Gate provide?",
+        "choices": [
+          "Buildings must become taller",
+          "The city temperature stays constant",
+          "History changes",
+          "People can pass one another more easily"
+        ],
+        "explanation": "Adequate pedestrian space supports movement."
+      }
+    },
+    "observationJa": "門を通る広い歩行空間",
+    "observationEn": "Broad pedestrian passage through a city gate",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:City_Gate,_Valletta_002.jpg",
+    "photoReview": {
+      "location": "City Gate, Valletta 002",
+      "author": "Matthew Axiak",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-tj-021",
+    "country": "tj",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iskander-kul,_Tajikistan.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tj-2.jpg",
+      "sha256": "013c90f640016f733c9ea7024ba3422bdadde92f8be15f0724a0bcb60e7bd2da"
+    },
+    "prompt": "イスカンデルクル湖の手前に木々、奥に山々が見える。この位置関係を表す英語で『手前』を意味するのは？",
+    "choices": [
+      "foreground",
+      "horizon",
+      "ceiling",
+      "underground"
+    ],
+    "correctIndex": 0,
+    "explanation": "foreground は写真や絵の手前の部分を指します。",
+    "translations": {
+      "en": {
+        "prompt": "Which English term describes the part of this photo where the nearest trees appear?",
+        "choices": [
+          "Foreground",
+          "Horizon",
+          "Ceiling",
+          "Underground"
+        ],
+        "explanation": "Foreground means the part of an image nearest the viewer."
+      }
+    },
+    "observationJa": "手前の木々と奥の湖・山",
+    "observationEn": "Foreground trees and distant lake and mountains",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Iskander-kul,_Tajikistan.JPG",
+    "photoReview": {
+      "location": "Iskander-kul, Tajikistan",
+      "author": "Rjruiziii",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-my-022",
+    "country": "my",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Street_Melaka_2.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/my-2.jpg",
+      "sha256": "ebd6b93cdea1b43d8fab5cb36a788836473b045708e40d38d3ff71a3bf1cedbd"
+    },
+    "prompt": "マラッカの商店街と日本の商店街を比較する。写真に写る軒の下の空間に共通して期待できる機能は？",
+    "choices": [
+      "店舗の名前を統一する",
+      "歩行者を日差しや雨から守る",
+      "全ての車を停止させる",
+      "商品の値段を決める"
+    ],
+    "correctIndex": 1,
+    "explanation": "軒は建物の外壁やその下の人を日差しや雨から守ることに役立ちます。",
+    "translations": {
+      "en": {
+        "prompt": "What function can the projecting eaves in this Melaka shopping street share with eaves in Japanese shopping streets?",
+        "choices": [
+          "Unify store names",
+          "Shelter pedestrians from sun and rain",
+          "Stop every vehicle",
+          "Set product prices"
+        ],
+        "explanation": "Eaves can shelter the space beside buildings."
+      }
+    },
+    "observationJa": "商店の前に張り出す軒",
+    "observationEn": "Projecting eaves along storefronts",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Street_Melaka_2.jpg",
+    "photoReview": {
+      "location": "Old Street Melaka 2",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-ca-023",
+    "country": "ca",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banff_National_Park_(AB,_Canada),_Lake_Louise_--_2022_--_2211.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ca-2.jpg",
+      "sha256": "da4e44a00f297ba5804ad044315e2c3fe2483cad319729f19ffc6d1facad4cd9"
+    },
+    "prompt": "レイク・ルイーズの写真に写る赤いカヌーの利用が多い時間帯を調べるために、どの記録を取る？",
+    "choices": [
+      "カヌーの色だけ",
+      "湖の名前だけ",
+      "一定の時間間隔ごとの利用数",
+      "一日の最初の写真だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "時刻ごとに同じ方法で利用数を記録すると、混み合う時間帯を調べられます。",
+    "translations": {
+      "en": {
+        "prompt": "How could you identify the busiest time for canoe use at Lake Louise?",
+        "choices": [
+          "Record only canoe colors",
+          "Record only the lake name",
+          "Record usage at regular time intervals",
+          "Use only the first photo of the day"
+        ],
+        "explanation": "Regular counts help identify when canoe use peaks."
+      }
+    },
+    "observationJa": "湖岸に並ぶ赤いカヌー",
+    "observationEn": "Red canoes lined up at the lakeshore",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Banff_National_Park_(AB,_Canada),_Lake_Louise_--_2022_--_2211.jpg",
+    "photoReview": {
+      "location": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-sc-024",
+    "country": "sc",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_Mai_Nature_Reserve,_Praslin_(38960447954).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sc-2.jpg",
+      "sha256": "d1ab73ed6602ec8e34c92475059c40d7f869e720a4c7977f66d1bb88a9ac5eb9"
+    },
+    "prompt": "ヴァレ・ド・メの入口の案内板には道の地図がある。この地図を使って道に迷わないために、最初に確かめるべきことは？",
+    "choices": [
+      "案内板の重さ",
+      "木の葉の数",
+      "写真の画素数",
+      "現在地と目的地"
+    ],
+    "correctIndex": 3,
+    "explanation": "現在地と目的地を地図で確認すれば、進む道を選びやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "What should you identify first on this trail map at Vallée de Mai to avoid getting lost?",
+        "choices": [
+          "The weight of the sign",
+          "The number of leaves",
+          "The photo pixel count",
+          "Your current location and destination"
+        ],
+        "explanation": "Locating yourself and your destination helps you choose a route."
+      }
+    },
+    "observationJa": "自然保護区入口の地図",
+    "observationEn": "Trail map at the nature reserve entrance",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_Mai_Nature_Reserve,_Praslin_(38960447954).jpg",
+    "photoReview": {
+      "location": "Vallée de Mai Nature Reserve, Praslin (38960447954)",
+      "author": "dronepicr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-tr-025",
+    "country": "tr",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkey.Pamukkale025.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tr-2.jpg",
+      "sha256": "2576dbc403330bff45d2d962c703f50031f72a703584529245614213897bc876"
+    },
+    "prompt": "パムッカレの段状の水たまりの白い縁と色のある部分が見える。色の違いを鉱物の種類だけで説明してよいか確かめるには？",
+    "choices": [
+      "鉱物組成と水質・生物の有無を調べる",
+      "空の色だけを記録する",
+      "白い部分を全て雪とみなす",
+      "画像のファイル名を比較する"
+    ],
+    "correctIndex": 0,
+    "explanation": "色には鉱物、水の状態、生物など複数の要因が関わる可能性があり、現地の測定資料が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers test whether minerals alone explain the different colors in these Pamukkale pools?",
+        "choices": [
+          "Examine mineral composition, water conditions and biological presence",
+          "Record only sky color",
+          "Assume every white area is snow",
+          "Compare image filenames"
+        ],
+        "explanation": "Color may depend on minerals, water conditions and organisms; measurements help distinguish causes."
+      }
+    },
+    "observationJa": "白い縁と色の異なる水たまり",
+    "observationEn": "Pools with white edges and varied colors",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Turkey.Pamukkale025.jpg",
+    "photoReview": {
+      "location": "Hierapolis-Pamukkale",
+      "author": "Georges Jansoone (JoJan)",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-lt-026",
+    "country": "lt",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Curonian_spit,_Lithuania.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lt-2.jpg",
+      "sha256": "909cdf3e96ca7f720e787a711d13b3e8747c5aa2d1d3bd011853539bd720cbfe"
+    },
+    "prompt": "クルシュー砂州の写真で海岸線と砂地、森林が細長く並ぶ。これらの面積の割合を正確に比較するための資料は？",
+    "choices": [
+      "斜め写真の色だけ",
+      "位置と縮尺を補正した航空画像の土地被覆分類",
+      "国名の文字数",
+      "観光客数だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "縮尺と位置を補正した画像を土地被覆別に分類すると面積を比較できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which data would support an accurate comparison of the area covered by beach, bare sand and forest on the Curonian Spit?",
+        "choices": [
+          "Only colors in an oblique photo",
+          "Land-cover classification from geometrically corrected aerial imagery",
+          "Country name length",
+          "Only tourist numbers"
+        ],
+        "explanation": "Corrected imagery allows reliable area measurements by land-cover type."
+      }
+    },
+    "observationJa": "海岸に沿う砂地と森林",
+    "observationEn": "Sand and forest along the coast",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Curonian_spit,_Lithuania.jpg",
+    "photoReview": {
+      "location": "Curonian Spit",
+      "author": "Baltictrails",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-kz-027",
+    "country": "kz",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petroglyphs_in_Tamgaly,_Kazakhstan_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kz-2.jpg",
+      "sha256": "adb541f40c170d6e60984fd59e634fb4415dd75188bedf66070540a44e84b8cc"
+    },
+    "prompt": "タムガリの岩絵には動物の角や脚の形が表現されている。古代の人々が何を重視していたかを推測する際、最も慎重な方法は？",
+    "choices": [
+      "一枚の岩絵から全住民の信仰を断定する",
+      "現代の動物図鑑だけで作者を特定する",
+      "同じ地域の多数の図像と生活遺跡を比較する",
+      "動物の色だけで制作年を決める"
+    ],
+    "correctIndex": 2,
+    "explanation": "岩絵の意味は一枚から断定できません。繰り返される図像や生活の考古学的証拠と照合します。",
+    "translations": {
+      "en": {
+        "prompt": "The Tamgaly engraving depicts features such as horns and legs. What is a careful way to investigate what ancient people valued?",
+        "choices": [
+          "Infer every resident's beliefs from one engraving",
+          "Identify the artist using only a modern animal guide",
+          "Compare many regional images with archaeological evidence of daily life",
+          "Date the carving only by animal color"
+        ],
+        "explanation": "Repeated motifs and archaeological evidence help interpret ancient imagery without overgeneralizing."
+      }
+    },
+    "observationJa": "角と脚を表した動物の岩絵",
+    "observationEn": "Animal engraving showing horns and legs",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Petroglyphs_in_Tamgaly,_Kazakhstan_01.jpg",
+    "photoReview": {
+      "location": "Petroglyphs of Tamgaly",
+      "author": "Ninaras",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-uz-028",
+    "country": "uz",
+    "gradeBand": "high",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Centre_of_Bukhara_2023.9.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uz-2.jpg",
+      "sha256": "76b926fd185f22aed981087620e722fa07bfa518a4881713daef1a1992f55968"
+    },
+    "prompt": "ブハラの高い塔には装飾の帯が何層も重なる。この特徴を最も適切に説明する英文は？",
+    "choices": [
+      "The tower is entirely made of glass.",
+      "The tower has no surface patterns.",
+      "The tower is lying flat on the ground.",
+      "The tower is decorated with horizontal bands."
+    ],
+    "correctIndex": 3,
+    "explanation": "horizontal bands は横方向に続く帯状の模様を意味します。",
+    "translations": {
+      "en": {
+        "prompt": "Which sentence best describes the patterned bands on this Bukhara tower?",
+        "choices": [
+          "The tower is entirely made of glass.",
+          "The tower has no surface patterns.",
+          "The tower is lying flat on the ground.",
+          "The tower is decorated with horizontal bands."
+        ],
+        "explanation": "Horizontal bands are decorative patterns extending around the tower."
+      }
+    },
+    "observationJa": "塔に重なる横方向の装飾帯",
+    "observationEn": "Horizontal decorative bands around a tower",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Centre_of_Bukhara_2023.9.jpg",
+    "photoReview": {
+      "location": "Historic Centre of Bukhara",
+      "author": "ほっきー",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-la-029",
+    "country": "la",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-11-15_Vat_Phou_15.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/la-2.jpg",
+      "sha256": "087680ae7a6b7a6e5c7dab66abafa7afc520455d03a508828424554c22e47cf7"
+    },
+    "prompt": "ラオスのワット・プーの石造遺跡と日本の石造文化財を比較する。表面の模様が失われる原因を調べるために、どんな共通調査が適切？",
+    "choices": [
+      "降雨・湿度・岩石の性質と表面劣化を記録する",
+      "国旗の色だけを比べる",
+      "寺院の名称だけを調べる",
+      "新しい模様を刻む"
+    ],
+    "correctIndex": 0,
+    "explanation": "石材の風化には岩石の性質や水分などが関係するため、条件と劣化の程度を同時に記録します。",
+    "translations": {
+      "en": {
+        "prompt": "What shared investigation could help compare loss of carved surface detail at Vat Phou and stone heritage in Japan?",
+        "choices": [
+          "Record rainfall, humidity, rock properties and surface deterioration",
+          "Compare only flag colors",
+          "Study only temple names",
+          "Carve new patterns"
+        ],
+        "explanation": "Weathering depends on material and environmental conditions."
+      }
+    },
+    "observationJa": "石造寺院の装飾と表面",
+    "observationEn": "Decorated stone temple surfaces",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:2024-11-15_Vat_Phou_15.jpg",
+    "photoReview": {
+      "location": "Vat Phou and Associated Cultural Landscape",
+      "author": "Alexkom000",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-us-030",
+    "country": "us",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_NYC,_USA.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/us-2.jpg",
+      "sha256": "5cb0c28a68bb53c3d28e16d7013013b5d23830a310df0121d76d6c01e9a2a794"
+    },
+    "prompt": "自由の女神像の写真で表面が緑色に見える。表面の色が長期間にどう変化したかを調べる際、最も信頼できる時系列資料は？",
+    "choices": [
+      "現代の写真一枚だけ",
+      "年代の確かな記録写真と表面材料の調査記録",
+      "撮影者の国籍だけ",
+      "現在の空の色だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "銅の表面は環境との反応で変化します。年代別の写真と材料調査を組み合わせると経年変化を調べられます。",
+    "translations": {
+      "en": {
+        "prompt": "Which chronological evidence would best show how the green surface of the Statue of Liberty changed over time?",
+        "choices": [
+          "One modern photograph alone",
+          "Dated photographs and surface-material investigation records",
+          "Only photographer nationality",
+          "Only present sky color"
+        ],
+        "explanation": "Copper surfaces change through environmental reactions; dated images and material records help trace changes."
+      }
+    },
+    "observationJa": "緑色の表面の自由の女神像",
+    "observationEn": "Green surface of the Statue of Liberty",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_NYC,_USA.jpg",
+    "photoReview": {
+      "location": "Statue of Liberty",
+      "author": "Carptrash at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-bo-031",
+    "country": "bo",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bo-2.jpg",
+      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+    },
+    "prompt": "ウユニ塩原の写真には手前と奥に塩の山が並ぶ。実際の塩の山の体積を比較する際、写真の見かけの大きさだけでは不十分な理由は？",
+    "choices": [
+      "塩は必ず全て同じ体積だから",
+      "写真には距離が必ず正確に書かれているから",
+      "撮影距離と形状・高さが異なる可能性があるため",
+      "塩が光を全く反射しないから"
+    ],
+    "correctIndex": 2,
+    "explanation": "遠い物は小さく見えるため、体積には実測した寸法や形状が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "Why is apparent size alone insufficient to compare the volumes of the salt piles in this Uyuni photo?",
+        "choices": [
+          "All salt piles must have identical volumes",
+          "Exact distances are always written on photos",
+          "Camera distance, shape and height may differ",
+          "Salt reflects no light"
+        ],
+        "explanation": "Perspective changes apparent size, so volume requires actual measurements and shape information."
+      }
+    },
+    "observationJa": "遠近に並ぶ塩の山",
+    "observationEn": "Salt piles at different distances",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "photoReview": {
+      "location": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+      "author": "Luca Galuzzi (Lucag), edit by Trialsanderrors",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-pe-032",
+    "country": "pe",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nazca-lineas-colibri-c01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pe-2.jpg",
+      "sha256": "60a511963b8d836d3dcb4cdb966f3ac9d1c0e59d1000b0c2dce2fabbbf456cb5"
+    },
+    "prompt": "ナスカの地上絵の航空写真で、線の形を地図上の正確な位置に対応させるために使う情報は？",
+    "choices": [
+      "鳥の名前だけ",
+      "写真の保存形式だけ",
+      "撮影者の年齢",
+      "地上の基準点と座標情報"
+    ],
+    "correctIndex": 3,
+    "explanation": "地上の基準点や座標を使って画像を地図と位置合わせできます。",
+    "translations": {
+      "en": {
+        "prompt": "What information is needed to align the lines in this Nazca aerial photograph with their exact positions on a map?",
+        "choices": [
+          "Only the bird name",
+          "Only the image file format",
+          "Photographer age",
+          "Ground control points and coordinates"
+        ],
+        "explanation": "Control points and coordinates help georeference the image."
+      }
+    },
+    "observationJa": "上空から見た地上絵と周辺地形",
+    "observationEn": "Aerial view of geoglyph and surrounding terrain",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Nazca-lineas-colibri-c01.jpg",
+    "photoReview": {
+      "location": "Nazca and Palpa Lines and Geoglyphs",
+      "author": "Wikimedia Commons",
+      "license": "CC BY-SA 2.5 es",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/es/deed.en",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-uy-033",
+    "country": "uy",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fray_Bentos_industrial_plant.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uy-2.jpg",
+      "sha256": "4eafc844f44c3c5c6d42ce7e8346910d456f03d5b24e24cff4dcd60ac1f4b44b"
+    },
+    "prompt": "フライ・ベントスの工場建物の間に複数の配管が見える。工場が稼働していた時の配管の役割を確定するために調べるべきものは？",
+    "choices": [
+      "設備図面や配管の接続先、運転記録",
+      "外壁の色だけ",
+      "建物の名前の長さ",
+      "現在の観光客数"
+    ],
+    "correctIndex": 0,
+    "explanation": "配管の用途は見た目だけでは分かりません。設備図面や接続先、運転記録で機能を確かめます。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence would establish the original function of the pipes visible between the Fray Bentos industrial buildings?",
+        "choices": [
+          "Equipment plans, pipe connections and operating records",
+          "Only exterior wall color",
+          "Building name length",
+          "Present visitor counts"
+        ],
+        "explanation": "Appearance alone does not establish pipe function; technical records and connections help."
+      }
+    },
+    "observationJa": "工場の建物間に延びる配管",
+    "observationEn": "Pipes running between factory buildings",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Fray_Bentos_industrial_plant.jpg",
+    "photoReview": {
+      "location": "Fray Bentos Industrial Landscape",
+      "author": "Mx. Granger",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-cl-034",
+    "country": "cl",
+    "gradeBand": "high",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chile-03027_-_Rapa_Nui_National_Park_(49072873766).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cl-2.jpg",
+      "sha256": "8f184b6ef2988532d10722ab97857a9a154be05358ce0a8c932d98a7751d75fe"
+    },
+    "prompt": "ラパ・ヌイの斜面に石像が点々と見える。この分布を説明する最も適切な英語表現は？",
+    "choices": [
+      "The statues form one continuous wall.",
+      "The statues are scattered across the slope.",
+      "All statues are inside a building.",
+      "The statues float on water."
+    ],
+    "correctIndex": 1,
+    "explanation": "scattered across は広い範囲に点在している様子を表します。",
+    "translations": {
+      "en": {
+        "prompt": "Which sentence best describes the distribution of the statues on this Rapa Nui slope?",
+        "choices": [
+          "The statues form one continuous wall.",
+          "The statues are scattered across the slope.",
+          "All statues are inside a building.",
+          "The statues float on water."
+        ],
+        "explanation": "Scattered across describes objects distributed at intervals."
+      }
+    },
+    "observationJa": "草地の斜面に点在する石像",
+    "observationEn": "Stone statues scattered across a grassy slope",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Chile-03027_-_Rapa_Nui_National_Park_(49072873766).jpg",
+    "photoReview": {
+      "location": "Chile-03027 - Rapa Nui National Park (49072873766)",
+      "author": "Dennis G. Jarvis",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-ke-035",
+    "country": "ke",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ke-2.jpg",
+      "sha256": "78409ac8264a4087a362bc9f6ace480b1c69558db38b87446575689863b527e6"
+    },
+    "prompt": "ラム旧市街の水辺の船着き場と日本の離島の港を比較する。船と陸上交通の接続の便利さを評価する共通指標は？",
+    "choices": [
+      "屋根の色だけ",
+      "船の名前の長さ",
+      "船着き場から主要施設までの移動時間と経路の利用しやすさ",
+      "国の面積だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "船着き場から目的地への移動時間や歩行経路などを比較すると、接続の利便性を評価できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which shared measure helps compare boat-to-land transport connections in Lamu and ports on Japanese islands?",
+        "choices": [
+          "Only roof colors",
+          "Length of boat names",
+          "Travel time and accessibility of routes from landing points to key facilities",
+          "Only national area"
+        ],
+        "explanation": "Transfer times and route accessibility help evaluate transport connections."
+      }
+    },
+    "observationJa": "船着き場と街路が近接する水辺",
+    "observationEn": "Waterfront with boat landings beside streets",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+    "photoReview": {
+      "location": "Lamu Old Town",
+      "author": "Almaddy2022",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b14-mg-036",
+    "country": "mg",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha_Strict_Nature_Reserve.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mg-2.jpg",
+      "sha256": "1aa08f5019c9f33c713c4612d576536baf67b7783d025bedd3f29cf812ea3177"
+    },
+    "prompt": "ツィンギの石灰岩の表面には細い溝が多数ある。岩の溝が数年でどの程度変化したかを調べる際、最適な観測設計は？",
+    "choices": [
+      "別の岩を毎回異なる倍率で撮る",
+      "現在の色だけで年数を決める",
+      "観測時に岩を削る",
+      "同じ箇所を同じ精度で繰り返し非接触測定し、日付を記録する"
+    ],
+    "correctIndex": 3,
+    "explanation": "小さな変化には同じ箇所の高精度な経年観測が必要です。保護地域では許可を得て非接触で調べます。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers measure changes in the narrow limestone grooves at Tsingy over several years?",
+        "choices": [
+          "Photograph different rocks at different magnifications",
+          "Infer elapsed years from current color",
+          "Cut the rock during each survey",
+          "Repeat non-contact measurements of the same locations at consistent precision with dates"
+        ],
+        "explanation": "Consistent repeat measurements can detect gradual change without damaging protected rock."
+      }
+    },
+    "observationJa": "細かい溝がある石灰岩の岩峰",
+    "observationEn": "Limestone pinnacles with narrow grooves",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha_Strict_Nature_Reserve.jpg",
+    "photoReview": {
+      "location": "Tsingy de Bemaraha Strict Nature Reserve",
+      "author": "ASMaloney at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  }
+]

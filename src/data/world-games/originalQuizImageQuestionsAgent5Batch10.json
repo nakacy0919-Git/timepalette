@@ -1,0 +1,518 @@
+[
+  {
+    "id": "tp-original-image-agent5-b10-ag-001",
+    "country": "ag",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson_Dockyard_-_55378739294.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ag-2.jpg",
+      "sha256": "bd606f3c22c776d8d453768ae4b9ccc940340aacead3752f4b41f2b83e6a4055"
+    },
+    "prompt": "ふねから そらに むかって のびている ながい ぼうを えいごで なんと いう？",
+    "choices": [
+      "mast",
+      "wheel",
+      "anchor",
+      "rope"
+    ],
+    "correctIndex": 0,
+    "explanation": "mast は、ほを つける ための ふねの ながい ぼうです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word names the tall poles rising from the boats?",
+        "choices": [
+          "Mast",
+          "Wheel",
+          "Anchor",
+          "Rope"
+        ],
+        "explanation": "A mast is a tall pole on a boat that can support sails."
+      }
+    },
+    "observationJa": "港に停泊する帆船の長いマスト",
+    "observationEn": "Tall masts on sailboats in the harbor",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson_Dockyard_-_55378739294.jpg",
+    "photoReview": {
+      "location": "Nelson Dockyard - 55378739294",
+      "author": "xiquinhosilva",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b10-gy-002",
+    "country": "gy",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iwokrama_Rainforest,_Guyana_(12178909973).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gy-2.jpg",
+      "sha256": "a1488d470edf8907d09517b33f4f03649ea26df06c0a7e5cc0fab68a6f3bf377"
+    },
+    "prompt": "しゃしんの とりの おおきな くちばしを あらわす えいごは？",
+    "choices": [
+      "wing",
+      "beak",
+      "tail",
+      "claw"
+    ],
+    "correctIndex": 1,
+    "explanation": "beak は とりの くちばしです。しゃしんの とりには おおきな くちばしが あります。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word means the bird's large pointed mouth part?",
+        "choices": [
+          "Wing",
+          "Beak",
+          "Tail",
+          "Claw"
+        ],
+        "explanation": "A beak is the hard mouth part of a bird."
+      }
+    },
+    "observationJa": "枝にとまる大きなくちばしの鳥",
+    "observationEn": "A bird with a large beak perched on a branch",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Iwokrama_Rainforest,_Guyana_(12178909973).jpg",
+    "photoReview": {
+      "location": "Iwokrama Forest",
+      "author": "M M from Switzerland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b10-st-003",
+    "country": "st",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A3o_Grande_et_C%C3%A3o_Pequeno_%C3%A0_S%C3%A3o_Tom%C3%A9_(1).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/st-2.jpg",
+      "sha256": "13cc2832d093bdea0f00cb34f456b05a6fb32b3bb6bdf3eb7c77379e4502c85d"
+    },
+    "prompt": "しゃしんの とがった やまよりも てまえに ひろがっているのは？",
+    "choices": [
+      "すなばく",
+      "ゆきの のはら",
+      "うみ",
+      "まち"
+    ],
+    "correctIndex": 2,
+    "explanation": "サントメとうの やまは、うみの ほうからも みることが できます。",
+    "translations": {
+      "en": {
+        "prompt": "What stretches across the foreground, in front of the pointed mountains?",
+        "choices": [
+          "Desert",
+          "Snowfield",
+          "Sea",
+          "City"
+        ],
+        "explanation": "The mountains of São Tomé can be seen from the sea."
+      }
+    },
+    "observationJa": "海の向こうに見える岩峰と森林",
+    "observationEn": "Rock spires and forest seen across the sea",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A3o_Grande_et_C%C3%A3o_Pequeno_%C3%A0_S%C3%A3o_Tom%C3%A9_(1).jpg",
+    "photoReview": {
+      "location": "Cão Grande et Cão Pequeno à São Tomé (1)",
+      "author": "Ji-Elle",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b10-ws-004",
+    "country": "ws",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:To_Sua_Ocean_Trench,_Upolu,_Samoa_-_August_2016.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ws-1.jpg",
+      "sha256": "fe3e7ce7e35a2a79815afc7275ec286cb192f4ea79762a5caabc635272e0f4d9"
+    },
+    "prompt": "しゃしんの みずべで、たかい ところから したへ おりる ために つくられた ものは？",
+    "choices": [
+      "すべりだい",
+      "エレベーター",
+      "トンネル",
+      "はしご"
+    ],
+    "correctIndex": 3,
+    "explanation": "サモアの トスアには、みずべへ おりる はしごが あります。つかう ときは げんちの あんないを まもります。",
+    "translations": {
+      "en": {
+        "prompt": "What structure can people use to descend toward the water in the photo?",
+        "choices": [
+          "Slide",
+          "Elevator",
+          "Tunnel",
+          "Ladder"
+        ],
+        "explanation": "A ladder leads down toward the swimming area at To Sua; visitors should follow local safety rules."
+      }
+    },
+    "observationJa": "崖から水辺のデッキに延びるはしご",
+    "observationEn": "A ladder descending to a platform by the water",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:To_Sua_Ocean_Trench,_Upolu,_Samoa_-_August_2016.jpg",
+    "photoReview": {
+      "location": "To Sua Ocean Trench, Upolu, Samoa - August 2016",
+      "author": "Rickard Törnblad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b10-al-005",
+    "country": "al",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gjirokast%D1%91r_-_roofs.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/al-2.jpg",
+      "sha256": "1d482d3557270484a3dcba4d3aa85cca58e05f4d74ea1d11ec8c82581348ecaf"
+    },
+    "prompt": "ジロカストラの街並みと日本の瓦屋根の家を比べる。雨水を屋根から流す仕組みを写真から調べるとき、まず着目する部分は？",
+    "choices": [
+      "屋根の傾きと屋根材の重なり方",
+      "窓の数と建物の名前",
+      "街灯の色と道路の長さ",
+      "玄関の向きと居住者の人数"
+    ],
+    "correctIndex": 0,
+    "explanation": "屋根材は異なっても、傾きや重なり方は雨水を外へ流す仕組みを比較する手がかりになります。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing these Gjirokastër roofs with tiled roofs in Japan, which visible feature best helps explain how rainwater drains?",
+        "choices": [
+          "Roof slope and how roofing pieces overlap",
+          "Number of windows and building names",
+          "Streetlight color and road length",
+          "Door direction and household size"
+        ],
+        "explanation": "Roof slopes and overlapping materials help us compare how buildings shed rainwater."
+      }
+    },
+    "observationJa": "灰色の屋根が重なる街並み",
+    "observationEn": "A townscape of sloping gray roofs",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Gjirokast%D1%91r_-_roofs.JPG",
+    "photoReview": {
+      "location": "Gjirokaster Albania",
+      "author": "Pudelek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b10-ae-006",
+    "country": "ae",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al_Ain_Oasis.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ae-1.jpg",
+      "sha256": "82b29556ceb2c7fb87859d026a4b4b091a357d7a02afcff216f1b04bc6d1139b"
+    },
+    "prompt": "アル・アインの建物の壁に木の影が見える。晴れた同じ日の数時間後に、同じ位置から撮影すると影の形や位置が変わりうるのはなぜ？",
+    "choices": [
+      "建物全体が移動するから",
+      "太陽の見かけの位置が変わるから",
+      "地面の高さが必ず変わるから",
+      "木の葉が必ずすべて落ちるから"
+    ],
+    "correctIndex": 1,
+    "explanation": "地球の自転に伴って太陽の見かけの位置が変わるため、時間とともに影の向きや長さも変化します。",
+    "translations": {
+      "en": {
+        "prompt": "Why might the tree shadows on this Al Ain building change shape or position in a photo taken several hours later on the same sunny day?",
+        "choices": [
+          "The whole building moves",
+          "The apparent position of the Sun changes",
+          "The ground elevation must change",
+          "All the leaves must fall"
+        ],
+        "explanation": "The Sun's apparent position changes as Earth rotates, changing shadow direction and length."
+      }
+    },
+    "observationJa": "建物の壁に映る木の影",
+    "observationEn": "Tree shadows falling on the building's wall",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Al_Ain_Oasis.jpg",
+    "photoReview": {
+      "location": "Cultural Sites of Al Ain",
+      "author": "weirdweasel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b10-ls-007",
+    "country": "ls",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sehlabathebe_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ls-2.jpg",
+      "sha256": "503675420cc6fa05c5164fca0110622d6881c22c98f553f10aab3d5c7568d4ed"
+    },
+    "prompt": "レソトの草原の写真には、小さな水面が点在している。雨水が集まりやすい地形を推測するために注目するのは？",
+    "choices": [
+      "いちばん高い尾根",
+      "空の色が濃いところ",
+      "周囲より低くくぼんだところ",
+      "遠くの山頂だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "雨水は重力に従って低い場所に流れ、くぼ地では水がたまることがあります。写真だけでは水の由来までは断定できません。",
+    "translations": {
+      "en": {
+        "prompt": "Small pools appear in this Lesotho grassland. Which part of the terrain is most likely to collect rainwater?",
+        "choices": [
+          "The highest ridge",
+          "Where the sky is darkest",
+          "Depressions lower than their surroundings",
+          "Only the distant mountain summits"
+        ],
+        "explanation": "Rainwater flows downhill and may collect in depressions; the photo alone cannot establish the source of each pool."
+      }
+    },
+    "observationJa": "草原に点在する小さな水面",
+    "observationEn": "Small pools scattered through grassland",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sehlabathebe_National_Park.jpg",
+    "photoReview": {
+      "location": "Sehlabathebe National Park",
+      "author": "Luke N. Vargas Dontexpect",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b10-rw-008",
+    "country": "rw",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyungwe_National_Park,_Rwanda.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/rw-1.jpg",
+      "sha256": "478f93c14506d2494fdee08e7855c786d5a5b0e98bdc8128bc15b32958d5002e"
+    },
+    "prompt": "ニュングウェの森林を写真から観察する。この位置から地表に生える植物の種類をすべて記録できないのは、どの特徴が関係している？",
+    "choices": [
+      "空が見えること",
+      "遠くの山が青く見えること",
+      "山の高さが同じであること",
+      "木の葉や枝が地表を覆っていること"
+    ],
+    "correctIndex": 3,
+    "explanation": "森林の上部を覆う葉や枝は、下の植物を隠すことがあります。地表の植物には現地での観察など別の調査が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "Why can't you identify every plant growing on the forest floor from this viewpoint in Nyungwe?",
+        "choices": [
+          "The sky is visible",
+          "Distant mountains look blue",
+          "All mountains are the same height",
+          "Leaves and branches hide the forest floor"
+        ],
+        "explanation": "The canopy can obscure plants beneath it, so ground-level surveys are also needed."
+      }
+    },
+    "observationJa": "葉や枝が重なり地表が隠れた森林",
+    "observationEn": "Layered forest canopy obscuring the ground",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Nyungwe_National_Park,_Rwanda.jpg",
+    "photoReview": {
+      "location": "Nyungwe National Park",
+      "author": "travelmag.com",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b10-lc-009",
+    "country": "lc",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:World_Heritage_Site_Pitons_Management_Area.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lc-1.jpg",
+      "sha256": "3026e1f4d0e0d883e9aa169bd3848ca24af3f58dbb1dea6f012ee463486a1656"
+    },
+    "prompt": "ピトンの記念標識には WORLD HERITAGE、PATRIMONIO MUNDIAL などが同じ紋章の周囲に並ぶ。この表記の設計が果たす役割として最も妥当なのは？",
+    "choices": [
+      "異なる言語の読者に共通の意味を伝える",
+      "読者の母語を一つに統一する",
+      "標識の文字数から山の標高を示す",
+      "すべての来訪者に同じ母語を要求する"
+    ],
+    "correctIndex": 0,
+    "explanation": "複数言語と共通の紋章を組み合わせると、異なる言語背景の人に世界遺産であることを伝えやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "The Pitons marker places WORLD HERITAGE and PATRIMONIO MUNDIAL around the same emblem. What is the most plausible purpose of this design?",
+        "choices": [
+          "To communicate a shared meaning to readers of different languages",
+          "To make every reader adopt one native language",
+          "To indicate the mountain's height through the number of letters",
+          "To require every visitor to share one native language"
+        ],
+        "explanation": "A shared emblem and multilingual wording help communicate the site's heritage status across language backgrounds."
+      }
+    },
+    "observationJa": "世界遺産の共通紋章を囲む複数言語の文字",
+    "observationEn": "Multilingual wording around the shared World Heritage emblem",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:World_Heritage_Site_Pitons_Management_Area.JPG",
+    "photoReview": {
+      "location": "World Heritage Site Pitons Management Area",
+      "author": "Aneil Lutchman",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b10-ki-010",
+    "country": "ki",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiritimati_AKK_Aerial.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ki-2.jpg",
+      "sha256": "82e160c6f73635ff578eb36bee1c33b15cb82ef0c60148021f8b3900a79566b7"
+    },
+    "prompt": "キリスィマスィ島の航空写真では明るい青緑色と濃い青色の水域が見える。色の違いを海底の深さの違いだけに結びつける前に、何を考慮する必要がある？",
+    "choices": [
+      "航空機の座席番号",
+      "海底の材質や水中の濁り、光の反射",
+      "撮影者の名前の文字数",
+      "島の公用語の数"
+    ],
+    "correctIndex": 1,
+    "explanation": "水の見かけの色は水深だけでなく底質、濁り、光の条件にも影響されます。測深資料と組み合わせて解釈します。",
+    "translations": {
+      "en": {
+        "prompt": "Before attributing the pale turquoise and dark blue water in this Kiritimati aerial image solely to depth, what else should be considered?",
+        "choices": [
+          "The aircraft seat number",
+          "Seabed material, water turbidity and light reflection",
+          "The length of the photographer's name",
+          "The number of official languages"
+        ],
+        "explanation": "Water color depends on depth as well as bottom material, turbidity and lighting, so depth measurements are needed for interpretation."
+      }
+    },
+    "observationJa": "明るい青緑色と濃い青色の海域",
+    "observationEn": "Pale turquoise and dark blue water",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kiritimati_AKK_Aerial.jpg",
+    "photoReview": {
+      "location": "Kiritimati Atoll",
+      "author": "Angela K. Kepler",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b10-tv-011",
+    "country": "tv",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Funafuti_Atoll_from_the_Airplane.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tv-2.jpg",
+      "sha256": "20a5173af8b75d6d25ff81ef5eed77f1d3789f5ff307ac5bbceaa2f2918a7285"
+    },
+    "prompt": "ツバルの細長い島に並ぶ建物を、日本の海岸沿いの集落と比較する。避難経路を計画するとき、日本の山のある沿岸地域と同じ方法が通用するかを検討するために重要な情報は？",
+    "choices": [
+      "国旗の配色",
+      "家屋の外壁の色",
+      "徒歩で到達できる高所や安全な避難施設の分布",
+      "航空写真のファイル名"
+    ],
+    "correctIndex": 2,
+    "explanation": "細長く低い島では近くに高所がない場合があります。地形と避難施設を確認し、地域に合う計画を立てる必要があります。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing the buildings on this narrow Tuvalu island with a Japanese coastal settlement, what information helps determine whether an evacuation plan used on a mountainous Japanese coast would also work here?",
+        "choices": [
+          "National flag colors",
+          "Exterior wall colors",
+          "Distribution of reachable high ground or safe evacuation facilities",
+          "The aerial image filename"
+        ],
+        "explanation": "A narrow low island may lack nearby high ground. Evacuation planning must consider local terrain and safe facilities."
+      }
+    },
+    "observationJa": "細長い陸地に建物が並ぶ航空写真",
+    "observationEn": "Aerial view of buildings on a narrow strip of land",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Funafuti_Atoll_from_the_Airplane.jpg",
+    "photoReview": {
+      "location": "Tuvalu Funafuti Atoll from the Airplane",
+      "author": "Rosodo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b10-dm-012",
+    "country": "dm",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trafalgar_Falls_at_Morne_Trois_Pitons_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dm-2.jpg",
+      "sha256": "09daf3290fb868c982a982cafe5a51207d887235ec6a28667ddacc66dea9bedb"
+    },
+    "prompt": "ドミニカ国の滝のように流れる水を撮影する。水滴の動きを止めたように写すため、同じ明るさの条件でカメラの露光時間をどう変える？",
+    "choices": [
+      "長くする",
+      "何分間も開けたままにする",
+      "露光時間に関係なく同じになる",
+      "短くする"
+    ],
+    "correctIndex": 3,
+    "explanation": "露光時間を短くすると、撮影中の水滴の移動距離が小さくなり、動きを止めたように写しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "When photographing moving water like this waterfall in Dominica, how should exposure time change to make individual droplets appear frozen, assuming comparable lighting?",
+        "choices": [
+          "Make it longer",
+          "Leave the shutter open for several minutes",
+          "Exposure time makes no difference",
+          "Make it shorter"
+        ],
+        "explanation": "Shorter exposure reduces how far droplets travel during the exposure, helping freeze motion."
+      }
+    },
+    "observationJa": "岩の間を落ちる白い水の流れ",
+    "observationEn": "White water falling between rocks",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Trafalgar_Falls_at_Morne_Trois_Pitons_National_Park.jpg",
+    "photoReview": {
+      "location": "Trafalgar Falls",
+      "author": "Nelro (talk)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]

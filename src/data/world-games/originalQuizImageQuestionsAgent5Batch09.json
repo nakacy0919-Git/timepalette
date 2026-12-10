@@ -1,0 +1,475 @@
+[
+  {
+    "id": "tp-original-image-agent5-b09-cv-001",
+    "country": "cv",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Football_on_a_beach_in_Cidade_Velha,_Cabo_Verde.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cv-2.jpg",
+      "sha256": "a297b98cce9dcf06a61018c344aea62c8c8e015dc1e9e6933a08820eb02ca852"
+    },
+    "prompt": "この すなはまの すなの いろは、どれに ちかい？",
+    "choices": [
+      "くろ",
+      "ピンク",
+      "あお",
+      "むらさき"
+    ],
+    "correctIndex": 0,
+    "explanation": "この カーボベルデの すなはまには、くろっぽい すなが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What color is the sand on this beach closest to?",
+        "choices": [
+          "Black",
+          "Pink",
+          "Blue",
+          "Purple"
+        ],
+        "explanation": "This beach in Cabo Verde has dark sand."
+      }
+    },
+    "observationJa": "黒い砂浜で遊ぶ子どもたち",
+    "observationEn": "Children playing on a dark-sand beach",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Football_on_a_beach_in_Cidade_Velha,_Cabo_Verde.jpg",
+    "photoReview": {
+      "location": "Football on a beach in Cidade Velha, Cabo Verde",
+      "author": "Loulesanggg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b09-gd-002",
+    "country": "gd",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Anse_beach,_Grenada.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gd-1.jpg",
+      "sha256": "33e41acb541f9074d6d4023ca6129014c5fa9934d130ef994ca73dca26054cf0"
+    },
+    "prompt": "そらの いろや たいようの いちを みてみよう。この しゃしんが ゆうがたなら、この あと そらは どうなる？",
+    "choices": [
+      "もっと あかるくなる",
+      "だんだん くらくなる",
+      "ずっと おなじ あかるさ",
+      "ひるまに もどる"
+    ],
+    "correctIndex": 1,
+    "explanation": "たいようが しずんだ あとは、だんだん くらく なります。",
+    "translations": {
+      "en": {
+        "prompt": "Look at the sky and the position of the sun. If this is evening, what usually happens to the sky next?",
+        "choices": [
+          "It gets much brighter",
+          "It gradually gets darker",
+          "It stays equally bright",
+          "It returns to midday"
+        ],
+        "explanation": "After sunset, the sky gradually darkens."
+      }
+    },
+    "observationJa": "海辺の日没",
+    "observationEn": "Sunset by the sea",
+    "contentSourceUrl": "https://www.puregrenada.com/grand-anse-beach/",
+    "photoReview": {
+      "location": "Grand Anse Beach",
+      "author": "Rein Ketelaars",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b09-fj-003",
+    "country": "fj",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SigatokaDunesFiji.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fj-2.jpg",
+      "sha256": "102c605d78412ae609f3b0791da9f1ebbb869611e5ac7c200ea164d283913282"
+    },
+    "prompt": "しゃしんの ちけいを あらわす えいごは どれ？",
+    "choices": [
+      "tunnel",
+      "glacier",
+      "dune",
+      "seabed"
+    ],
+    "correctIndex": 2,
+    "explanation": "dune は、かぜなどで すなが あつまって できた おかです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word best describes the landform in the photo?",
+        "choices": [
+          "Tunnel",
+          "Glacier",
+          "Dune",
+          "Seabed"
+        ],
+        "explanation": "A dune is a hill or ridge of sand formed by moving sand."
+      }
+    },
+    "observationJa": "海岸の砂丘",
+    "observationEn": "Coastal sand dunes",
+    "contentSourceUrl": "https://nationaltrust.org.fj/ssd/",
+    "photoReview": {
+      "location": "Sigatoka Sand Dunes National Park",
+      "author": "RodBland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b09-mw-004",
+    "country": "mw",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_malawi_national_park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mw-2.jpg",
+      "sha256": "59c5745c29a23870d91e7bcd0d1b597e8df93c0905855681c334496878427ce5"
+    },
+    "prompt": "しゃしんの こどもたちは、どんな ばしょで あそんでいる？",
+    "choices": [
+      "やまの てっぺん",
+      "ゆきの うえ",
+      "いえの なか",
+      "みずうみの ほとり"
+    ],
+    "correctIndex": 3,
+    "explanation": "マラウイこには、みずの すぐ そばで すごせる ばしょが あります。",
+    "translations": {
+      "en": {
+        "prompt": "Where are the children in the photo playing?",
+        "choices": [
+          "On a mountain summit",
+          "On snow",
+          "Inside a house",
+          "By a lake"
+        ],
+        "explanation": "The photograph shows children near the shore of Lake Malawi."
+      }
+    },
+    "observationJa": "湖畔で遊ぶ子どもたち",
+    "observationEn": "Children playing by Lake Malawi",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_malawi_national_park.jpg",
+    "photoReview": {
+      "location": "Lake malawi national park",
+      "author": "Kevin Walsh from Oxford, England",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b09-to-005",
+    "country": "to",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Scence_In_And_Around_Nuku%27alofa_%3D_%E3%83%8C%E3%82%AF%E3%82%A2%E3%83%AD%E3%83%95%E3%82%A1%E3%81%AE%E9%A2%A8%E6%99%AF_(36585556941).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/to-2.jpg",
+      "sha256": "bada9947fc404c4c24a904255a98e9698e5fdde48357f18622b02635ab1130a2"
+    },
+    "prompt": "海岸の岩の穴から水が吹き上がる現象では、主に何が水を押し上げている？",
+    "choices": [
+      "打ち寄せる波",
+      "地下のマグマ",
+      "川の上流の雪解け",
+      "人工のポンプ"
+    ],
+    "correctIndex": 0,
+    "explanation": "潮吹き穴では波が岩の空洞や割れ目に入り、水や空気を押し上げます。",
+    "translations": {
+      "en": {
+        "prompt": "What mainly forces water upward through a coastal blowhole?",
+        "choices": [
+          "Incoming waves",
+          "Underground magma",
+          "Snowmelt upstream",
+          "An artificial pump"
+        ],
+        "explanation": "Waves force water and air through openings in coastal rock."
+      }
+    },
+    "observationJa": "海岸の潮吹き穴",
+    "observationEn": "Coastal blowholes",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Scence_In_And_Around_Nuku%27alofa_%3D_%E3%83%8C%E3%82%AF%E3%82%A2%E3%83%AD%E3%83%95%E3%82%A1%E3%81%AE%E9%A2%A8%E6%99%AF_(36585556941).jpg",
+    "photoReview": {
+      "location": "Mapuʻa ʻa Vaea Blowholes",
+      "author": "JIRCAS Library from Tsukuba, Japan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b09-nr-006",
+    "country": "nr",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Living_on_a_Blue_Planet_-_Nauru.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nr-2.jpg",
+      "sha256": "91c2026a5508de3166608c5fdaf4b76a935cfd9ba5f3628b5eaa7a311a020dff"
+    },
+    "prompt": "ナウルのアニバレ湾と沖縄のサンゴ礁海岸を比較するとき、両方の海岸で見られる地形を作る材料として注目するものは？",
+    "choices": [
+      "氷河の氷",
+      "サンゴ由来の石灰質の物質",
+      "鉄のレール",
+      "火山灰だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "サンゴ礁由来の石灰質の物質は、ナウルや沖縄の海岸地形を比較する手がかりになります。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing Anibare Bay with coral-reef coasts in Okinawa, which material helps explain both coastal landscapes?",
+        "choices": [
+          "Glacier ice",
+          "Calcareous material from coral reefs",
+          "Iron rails",
+          "Volcanic ash alone"
+        ],
+        "explanation": "Calcareous reef material is an important clue when comparing these coastal landscapes."
+      }
+    },
+    "observationJa": "海岸のサンゴ由来の岩",
+    "observationEn": "Coral formations along the coast",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Living_on_a_Blue_Planet_-_Nauru.jpg",
+    "photoReview": {
+      "location": "Anibare Bay Nauru",
+      "author": "Hadi Zaher from Melbourne, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b09-sz-007",
+    "country": "sz",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Granite_monolith.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sz-2.jpg",
+      "sha256": "7825d692d70ccf2fad13e9799f430dc3d1909d7657ffb499815d796660f25b07"
+    },
+    "prompt": "写真の岩山のような、一枚の巨大な岩の塊を表す英語 monolith はどの意味？",
+    "choices": [
+      "小さな砂粒",
+      "人工の水路",
+      "巨大な一つの岩塊",
+      "森林に住む動物"
+    ],
+    "correctIndex": 2,
+    "explanation": "monolith は一つの大きな石や岩の塊を指す語です。",
+    "translations": {
+      "en": {
+        "prompt": "What does the English word monolith mean in this rocky landscape?",
+        "choices": [
+          "A tiny grain of sand",
+          "An artificial canal",
+          "A single massive block of rock",
+          "A forest animal"
+        ],
+        "explanation": "A monolith is a single large mass of stone or rock."
+      }
+    },
+    "observationJa": "巨大な岩の斜面",
+    "observationEn": "Slope of a massive rock",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Granite_monolith.jpg",
+    "photoReview": {
+      "location": "Sibebe Rock",
+      "author": "theswazigirl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b09-bn-008",
+    "country": "bn",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bn-2.jpg",
+      "sha256": "b7ed0d1b2506759e0d36029a4ca4b7b40eab8ff6df2bc660dcc2bad9f9261667"
+    },
+    "prompt": "ブルネイの水上集落と京都府伊根の舟屋を比べる。両地域の建築を理解するため、写真からまず注目するとよい共通の視点は？",
+    "choices": [
+      "屋根の色が国旗と同じか",
+      "すべての家に同じ人数が住むか",
+      "全建物の建築年が一致するか",
+      "建物と水面の位置関係"
+    ],
+    "correctIndex": 3,
+    "explanation": "水上住宅と舟屋の用途や構造は同じではありませんが、水面と建築の位置関係を比べると水辺の暮らしを考えられます。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing this Brunei water settlement with the boat houses of Ine in Kyoto, what shared visual feature should you examine first?",
+        "choices": [
+          "Whether roof colors match national flags",
+          "Whether all homes have the same number of residents",
+          "Whether all buildings were built in the same year",
+          "How buildings are positioned relative to the water"
+        ],
+        "explanation": "The buildings differ in function and structure, but their relationship to the water helps us compare waterfront life."
+      }
+    },
+    "observationJa": "水面に近い建物",
+    "observationEn": "Buildings close to the water",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "photoReview": {
+      "location": "Kampong Ayer, Brunei in January 2026 (DSCF1416)",
+      "author": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b09-pw-009",
+    "country": "pw",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jellyfish_Lake_Palau.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pw-2.jpg",
+      "sha256": "670d5157f6182a60a53d33f4fa55fcf5e27b0df5ea514f9e80cc660c76eb16b1"
+    },
+    "prompt": "この湖のクラゲの個体数が増減したかを調べる際、水中写真の比較だけでは不十分な理由は？",
+    "choices": [
+      "撮影範囲や深さが異なると見える数が変わるから",
+      "クラゲは必ず同じ場所にいるから",
+      "水中では写真が撮れないから",
+      "湖の水はいつも完全に透明だから"
+    ],
+    "correctIndex": 0,
+    "explanation": "撮影条件やクラゲの分布が変わるため、標準化した調査方法による継続観測が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "Why are underwater photographs alone insufficient to determine whether jellyfish abundance has changed in this lake?",
+        "choices": [
+          "The visible count changes with the area and depth photographed",
+          "Jellyfish always stay in one place",
+          "Underwater photographs cannot be taken",
+          "The lake is always perfectly transparent"
+        ],
+        "explanation": "Standardized repeated surveys are needed because sampling conditions and jellyfish distribution vary."
+      }
+    },
+    "observationJa": "湖のクラゲ",
+    "observationEn": "Jellyfish in a marine lake",
+    "contentSourceUrl": "https://coralreefpalau.org/research/marine-lakes/marine-lakes-research/",
+    "photoReview": {
+      "location": "Jellyfish Lake",
+      "author": "Onyo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b09-tt-010",
+    "country": "tt",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trinidad,_Pitch_Lake.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tt-1.jpg",
+      "sha256": "751d9213c38de75b5da96f1dd0af56720e5c2de1758686df79725136fca4b75b"
+    },
+    "prompt": "ピッチ湖の黒い地表を普通の舗装道路と見比べた。色が似ているだけでは天然アスファルトと人工舗装の区別ができない。次に必要な証拠は？",
+    "choices": [
+      "撮影者の年齢",
+      "物質の組成と形成・施工の記録",
+      "写真のファイル名の長さ",
+      "周辺の国旗の色"
+    ],
+    "correctIndex": 1,
+    "explanation": "見た目だけで物質の由来は確定できません。組成分析や形成過程の資料が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "The dark surface of Pitch Lake resembles paved roads. What evidence helps distinguish natural asphalt from manufactured pavement beyond color?",
+        "choices": [
+          "The photographer's age",
+          "Composition and records of formation or construction",
+          "The length of the photo filename",
+          "Colors of nearby national flags"
+        ],
+        "explanation": "Appearance alone does not establish origin; composition and formation or construction evidence are needed."
+      }
+    },
+    "observationJa": "天然アスファルトの地表",
+    "observationEn": "Natural asphalt surface",
+    "contentSourceUrl": "https://nationaltrust.tt/location/pitch-lake/",
+    "photoReview": {
+      "location": "Pitch Lake",
+      "author": "Wikimedia Commons",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b09-bi-011",
+    "country": "bi",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_tanganyika.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bi-2.jpg",
+      "sha256": "814439646ed5fd2e4be2feda766e32c300d85da23d819409c9e6bfd7c79bdee2"
+    },
+    "prompt": "タンガニーカ湖の衛星写真を使って湖岸の長さを測るとき、より細かい縮尺で測ると結果が変わる理由は？",
+    "choices": [
+      "湖の水が必ず増えるから",
+      "緯度が変わるから",
+      "細かな入り江や曲がりを多く数えるから",
+      "衛星写真はすべて同じ縮尺だから"
+    ],
+    "correctIndex": 2,
+    "explanation": "複雑な湖岸は測定の細かさによって拾える曲がりが異なります。比較には同じ解像度と方法が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "Why can the measured shoreline length of Lake Tanganyika change when measured at a finer scale?",
+        "choices": [
+          "The lake must gain water",
+          "Its latitude changes",
+          "More small bays and bends are included",
+          "All satellite images have the same scale"
+        ],
+        "explanation": "Complex shorelines yield different lengths at different measurement resolutions."
+      }
+    },
+    "observationJa": "上空から見た湖と湖岸",
+    "observationEn": "Aerial view of the lake and shoreline",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_tanganyika.jpg",
+    "photoReview": {
+      "location": "Lake Tanganyika",
+      "author": "NASA",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]

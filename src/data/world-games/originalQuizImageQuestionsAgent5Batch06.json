@@ -1,0 +1,1550 @@
+[
+  {
+    "id": "tp-original-image-agent5-b06-20261210-no-001",
+    "country": "no",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_Norwegian_Fjords_%E2%80%93_Geirangerfjord_and_N%C3%A6r%C3%B8yfjord-113749.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/no-1.jpg",
+      "sha256": "c6f1a0adfdab3f6b55c7199d021f72e491b62e5487ccd0a8ae4f1d3101c14cd3"
+    },
+    "prompt": "ノルウェーのフィヨルドの入口付近で海底が浅くなっている部分を、海洋地形の用語で何と呼ぶ？",
+    "choices": [
+      "敷居（シル）",
+      "海溝",
+      "海嶺",
+      "大陸斜面"
+    ],
+    "correctIndex": 0,
+    "explanation": "フィヨルドの入口などにある浅い海底の高まりはシルと呼ばれます。",
+    "translations": {
+      "en": {
+        "prompt": "What is a shallow underwater ridge near the entrance to a fjord called?",
+        "choices": [
+          "Sill",
+          "Ocean trench",
+          "Mid-ocean ridge",
+          "Continental slope"
+        ],
+        "explanation": "A sill is a shallow underwater threshold, often found near a fjord entrance."
+      }
+    },
+    "observationJa": "ノルウェーの景観（West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113749）",
+    "observationEn": "West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113749",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:West_Norwegian_Fjords_%E2%80%93_Geirangerfjord_and_N%C3%A6r%C3%B8yfjord-113749.jpg",
+    "photoReview": {
+      "location": "West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113749",
+      "author": "Vesna Vujicic-Lugassy",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-sb-001",
+    "country": "sb",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_Rennell-112649.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sb-1.jpg",
+      "sha256": "630ec7fdd96b67c813a649c91648a57f5f1f11f5be588abb10511b7704cb7a71"
+    },
+    "prompt": "東レンネルを含むレンネル島は約86kmの長さと15kmの幅があります。長さは幅のおよそ何倍？",
+    "choices": [
+      "15倍",
+      "5.7倍",
+      "2.7倍",
+      "8.6倍"
+    ],
+    "correctIndex": 1,
+    "explanation": "86÷15は約5.7です。島の外形を表す概算です。",
+    "translations": {
+      "en": {
+        "prompt": "Rennell Island, including East Rennell, measures about 86 km long and 15 km wide. Approximately how many times its width is its length?",
+        "choices": [
+          "15 times",
+          "5.7 times",
+          "2.7 times",
+          "8.6 times"
+        ],
+        "explanation": "86 divided by 15 is about 5.7."
+      }
+    },
+    "observationJa": "ソロモン諸島の景観（East Rennell-112649）",
+    "observationEn": "East Rennell-112649",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/854",
+    "photoReview": {
+      "location": "East Rennell-112649",
+      "author": "S. A. Tabbasum",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-nz-001",
+    "country": "nz",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_in_Tongariro_National_Park_08.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nz-1.jpg",
+      "sha256": "bb9a9c0c4c1fd455229398c44f7bf4f4446c7f3d3080b53bc31ed42f240a30cb"
+    },
+    "prompt": "トンガリロの火山地帯などで、火口が水で満たされてできる湖を何と呼ぶ？",
+    "choices": [
+      "潟湖",
+      "人造湖",
+      "火口湖",
+      "三日月湖"
+    ],
+    "correctIndex": 2,
+    "explanation": "火口に水がたまってできる湖は火口湖です。",
+    "translations": {
+      "en": {
+        "prompt": "What is a lake formed when a volcanic crater fills with water, as can happen in volcanic regions such as Tongariro?",
+        "choices": [
+          "Lagoon",
+          "Reservoir",
+          "Crater lake",
+          "Oxbow lake"
+        ],
+        "explanation": "A crater lake forms when water collects in a volcanic crater."
+      }
+    },
+    "observationJa": "ニュージーランドの景観（Landscape in Tongariro National Park 08）",
+    "observationEn": "Landscape in Tongariro National Park 08",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_in_Tongariro_National_Park_08.jpg",
+    "photoReview": {
+      "location": "Landscape in Tongariro National Park 08",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-tv-001",
+    "country": "tv",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Funafuti_Atoll_from_the_Airplane.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tv-2.jpg",
+      "sha256": "20a5173af8b75d6d25ff81ef5eed77f1d3789f5ff307ac5bbceaa2f2918a7285"
+    },
+    "prompt": "フナフティ環礁の空からの写真を地形図と比較します。海面上昇に対する陸地の低さを調べるのに直接役立つのは？",
+    "choices": [
+      "海水の色",
+      "島の名称",
+      "航空機の速度",
+      "標高分布"
+    ],
+    "correctIndex": 3,
+    "explanation": "海面に対する地表の高さを表す標高分布が重要です。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing an aerial photo of Funafuti with a terrain map, what directly indicates how low the land is relative to sea level?",
+        "choices": [
+          "Seawater color",
+          "Island names",
+          "Aircraft speed",
+          "Elevation distribution"
+        ],
+        "explanation": "Elevation data show land height relative to sea level."
+      }
+    },
+    "observationJa": "ツバルの景観（Tuvalu Funafuti Atoll from the Airplane）",
+    "observationEn": "Tuvalu Funafuti Atoll from the Airplane",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Funafuti_Atoll_from_the_Airplane.jpg",
+    "photoReview": {
+      "location": "Tuvalu Funafuti Atoll from the Airplane",
+      "author": "Rosodo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-tt-001",
+    "country": "tt",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pigeon_Point,_Tobago,_West_Indies.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tt-2.jpg",
+      "sha256": "f5eaa0b68b37311894c9a7f22fd051c53a952c474fd7f6426a853c93b2c6a18e"
+    },
+    "prompt": "トリニダード・トバゴの はまべの ように、うみと りくが であう ところを なんと いう？",
+    "choices": [
+      "かいがん",
+      "さんちょう",
+      "さばく",
+      "たき"
+    ],
+    "correctIndex": 0,
+    "explanation": "かいがんは うみと りくの さかいの あたりです。",
+    "translations": {
+      "en": {
+        "prompt": "What do we call the area where sea and land meet, as at Pigeon Point in Trinidad and Tobago?",
+        "choices": [
+          "Coast",
+          "Summit",
+          "Desert",
+          "Waterfall"
+        ],
+        "explanation": "The coast is the area where land meets the sea."
+      }
+    },
+    "observationJa": "ピジョン・ポイント",
+    "observationEn": "Pigeon Point",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Pigeon_Point,_Tobago,_West_Indies.jpg",
+    "photoReview": {
+      "location": "Pigeon Point",
+      "author": "Kalamazadkhan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-tj-001",
+    "country": "tj",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tajikistan._Iskander-Kul.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tj-1.jpg",
+      "sha256": "ad0bf0dc3f58f698b159ccf6d4a54c563fa37b070ba361bb1a74235198a99ccb"
+    },
+    "prompt": "タジキスタンの イスカンデルクルこの ような みずうみは、ふつう まわりを なにに かこまれている？",
+    "choices": [
+      "ほし",
+      "りく",
+      "そら",
+      "くも"
+    ],
+    "correctIndex": 1,
+    "explanation": "みずうみは りくに かこまれた みずの ばしょです。",
+    "translations": {
+      "en": {
+        "prompt": "What usually surrounds a lake such as Iskanderkul in Tajikistan?",
+        "choices": [
+          "Stars",
+          "Land",
+          "Sky",
+          "Clouds"
+        ],
+        "explanation": "A lake is a body of water surrounded by land."
+      }
+    },
+    "observationJa": "イスカンデルクル湖",
+    "observationEn": "Iskanderkul Lake",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tajikistan._Iskander-Kul.jpg",
+    "photoReview": {
+      "location": "Iskanderkul Lake",
+      "author": "Dan Lundberg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-at-001",
+    "country": "at",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schonbrunn_Palace.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/at.jpg",
+      "sha256": "afd0986b12a7a32e7ee96936e449b0c563d6d9adfc6a93c3a0d1751d583814e2"
+    },
+    "prompt": "シェーンブルン宮殿と庭園の統一的な設計を特徴づけるヨーロッパの建築・芸術様式は？",
+    "choices": [
+      "アール・ヌーヴォー",
+      "バウハウス",
+      "バロック",
+      "ロマネスク"
+    ],
+    "correctIndex": 2,
+    "explanation": "宮殿と庭園はバロック様式のまとまりとして評価されています。",
+    "translations": {
+      "en": {
+        "prompt": "Which European artistic style characterizes the ensemble of Schönbrunn Palace and its gardens?",
+        "choices": [
+          "Art Nouveau",
+          "Bauhaus",
+          "Baroque",
+          "Romanesque"
+        ],
+        "explanation": "UNESCO recognizes the palace and gardens as a Baroque ensemble."
+      }
+    },
+    "observationJa": "シェーンブルン宮殿と庭園群",
+    "observationEn": "Palace and Gardens of Schönbrunn",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/786",
+    "photoReview": {
+      "location": "Palace and Gardens of Schönbrunn",
+      "author": "Truete",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-cl-001",
+    "country": "cl",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mo%C3%A1i_en_Isla_de_Pascua,_Chile.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cl-1.jpg",
+      "sha256": "6b9fcfd66f6bbf42fa49cbf0aea4bc2af58ed3c5e444681adcb78882ebb879ce"
+    },
+    "prompt": "ラパ・ヌイの文化で、モアイが置かれることもある祭祀用の石造基壇は何と呼ばれる？",
+    "choices": [
+      "ストゥーパ",
+      "ジッグラト",
+      "ドルメン",
+      "アフ"
+    ],
+    "correctIndex": 3,
+    "explanation": "アフは祭祀に用いられた石造基壇で、モアイを載せる例があります。",
+    "translations": {
+      "en": {
+        "prompt": "What are the ceremonial stone platforms that sometimes support moai on Rapa Nui called?",
+        "choices": [
+          "Stupas",
+          "Ziggurats",
+          "Dolmens",
+          "Ahu"
+        ],
+        "explanation": "Ahu are ceremonial platforms, some of which support moai."
+      }
+    },
+    "observationJa": "ラパ・ヌイ国立公園のモアイ像",
+    "observationEn": "Moai of Rapa Nui National Park",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/715",
+    "photoReview": {
+      "location": "Moai of Rapa Nui National Park",
+      "author": "María Cecilia Piderit",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-sd-001",
+    "country": "sd",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archaeological_Sites_of_the_Island_of_Meroe-114977.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sd-1.jpg",
+      "sha256": "0a5bf3181cbdba677cda62247680e19609d0b0346f0bf3305c831a4c4c46eda4"
+    },
+    "prompt": "メロエ遺跡群の乾燥した地域で、古代の水利用を知る資料としてユネスコが挙げる hafir は何？",
+    "choices": [
+      "貯水施設",
+      "製鉄炉",
+      "墓室",
+      "城門"
+    ],
+    "correctIndex": 0,
+    "explanation": "hafir は水を蓄える施設で、当時の水環境を研究する手がかりです。",
+    "translations": {
+      "en": {
+        "prompt": "What is a hafir, a structure associated with ancient water management at the Meroe archaeological sites?",
+        "choices": [
+          "Water reservoir",
+          "Iron smelting furnace",
+          "Burial chamber",
+          "City gate"
+        ],
+        "explanation": "Hafirs are reservoirs that help reveal ancient water management."
+      }
+    },
+    "observationJa": "スーダンの景観（Archaeological Sites of the Island of Meroe-114977）",
+    "observationEn": "Archaeological Sites of the Island of Meroe-114977",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1336/",
+    "photoReview": {
+      "location": "Archaeological Sites of the Island of Meroe-114977",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-tm-001",
+    "country": "tm",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KonyeUrgenchMausoleum.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tm-2.jpg",
+      "sha256": "3c7562b4ab226f7f2ecc4c62c40dc39ccee9f24c3155eb840182dd05e74f832b"
+    },
+    "prompt": "クニャ・ウルゲンチのような歴史都市に残るキャラバンサライは、隊商のためのどのような施設？",
+    "choices": [
+      "競技場",
+      "宿泊や荷物の保管をする施設",
+      "天文台",
+      "劇場"
+    ],
+    "correctIndex": 1,
+    "explanation": "キャラバンサライは旅人や隊商が休息する宿泊施設です。",
+    "translations": {
+      "en": {
+        "prompt": "What was a caravanserai, such as those associated with historic Kunya-Urgench?",
+        "choices": [
+          "Sports arena",
+          "Lodging and storage for traveling merchants",
+          "Observatory",
+          "Theater"
+        ],
+        "explanation": "Caravanserais provided rest and lodging for caravans."
+      }
+    },
+    "observationJa": "クニャ・ウルゲンチ",
+    "observationEn": "Kunya-Urgench",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1199",
+    "photoReview": {
+      "location": "Kunya-Urgench",
+      "author": "Doron",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-bn-001",
+    "country": "bn",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KAMPONG_AYER,_BRUNEI.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bn.jpg",
+      "sha256": "7e5f7eeb6005f8034e10b35ce04e10da183fd0602e6d3963b3e9bb936b47cca2"
+    },
+    "prompt": "ブルネイの みずの うえの いえで、あめが へやに はいらないように うえを おおう ものは？",
+    "choices": [
+      "ゆか",
+      "とびらの した",
+      "やね",
+      "はしご"
+    ],
+    "correctIndex": 2,
+    "explanation": "やねは あめや ひざしから いえを まもります。",
+    "translations": {
+      "en": {
+        "prompt": "What covers a water village house in Brunei to keep rain from entering from above?",
+        "choices": [
+          "Floor",
+          "Bottom of the door",
+          "Roof",
+          "Ladder"
+        ],
+        "explanation": "A roof shelters the house from rain and sunlight."
+      }
+    },
+    "observationJa": "カンポン・アイール",
+    "observationEn": "Kampong Ayer",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:KAMPONG_AYER,_BRUNEI.jpg",
+    "photoReview": {
+      "location": "Kampong Ayer",
+      "author": "JERRYE AND ROY KLOTZ MD",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-mr-001",
+    "country": "mr",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photo_View_of_the_minaret_of_the_Chinguetti_mosque_1965_-_Touring_Club_Italiano_BBC_09.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mr-1.jpg",
+      "sha256": "467e722030abf8d40040afd62720a7ef6176176681d85cf63e7a64fbb8643bf8"
+    },
+    "prompt": "シンゲッティの モスクの しゃしんです。モスクは おもに なにを する ばしょ？",
+    "choices": [
+      "えいがを みる",
+      "さかなを とる",
+      "くるまを なおす",
+      "いのりを する"
+    ],
+    "correctIndex": 3,
+    "explanation": "モスクは イスラムきょうの いのりの ばしょです。",
+    "translations": {
+      "en": {
+        "prompt": "What is a mosque such as the one in Chinguetti mainly used for?",
+        "choices": [
+          "Watching films",
+          "Fishing",
+          "Repairing cars",
+          "Prayer"
+        ],
+        "explanation": "A mosque is a place of Islamic worship."
+      }
+    },
+    "observationJa": "モーリタニア・シンゲッティのモスク",
+    "observationEn": "Chinguetti Mauritania mosque",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Photo_View_of_the_minaret_of_the_Chinguetti_mosque_1965_-_Touring_Club_Italiano_BBC_09.jpg",
+    "photoReview": {
+      "location": "Chinguetti Mauritania mosque",
+      "author": "Unknown authorUnknown author",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-az-001",
+    "country": "az",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baku_Maiden_Tower.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/az-2.jpg",
+      "sha256": "2ad9ffa704a101bcdf3209e28f21a1f4fe5c83c1568d6bc594080b427be30e8a"
+    },
+    "prompt": "バクーの乙女の塔のような歴史的建物を紹介する英語の landmark は、観光案内ではどんな意味？",
+    "choices": [
+      "目印となる有名な建造物や場所",
+      "地図の縮尺",
+      "入場券",
+      "道路の制限速度"
+    ],
+    "correctIndex": 0,
+    "explanation": "landmark は目立つ場所や建造物を指すことがあります。",
+    "translations": {
+      "en": {
+        "prompt": "In travel descriptions of Baku's Maiden Tower, what does landmark mean?",
+        "choices": [
+          "A recognizable or notable place or structure",
+          "Map scale",
+          "Admission ticket",
+          "Road speed limit"
+        ],
+        "explanation": "A landmark is a recognizable or notable feature or place."
+      }
+    },
+    "observationJa": "アゼルバイジャンの景観（Baku Maiden Tower）",
+    "observationEn": "Baku Maiden Tower",
+    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/english/landmark",
+    "photoReview": {
+      "location": "Baku Maiden Tower",
+      "author": "Derek Jones, uploaded by Jacobolus 09:16, 17 Jan 2005 (UTC)",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-ch-001",
+    "country": "ch",
+    "gradeBand": "high",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City_and_the_Aare_river_-_Bern,_Switzerland_-_panoramio.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ch-2.jpg",
+      "sha256": "7456b76133a4572e0ff00a921802903ff29695113667298637791baa85f9de3a"
+    },
+    "prompt": "ベルンの旧市街を説明する文で meander が川の地形を指す名詞として使われたとき、その意味は？",
+    "choices": [
+      "分水界",
+      "蛇行部",
+      "河口",
+      "滝"
+    ],
+    "correctIndex": 1,
+    "explanation": "meander は川の曲がりくねった部分を指します。",
+    "translations": {
+      "en": {
+        "prompt": "In a description of the Aare around Bern, what does the noun meander mean in geography?",
+        "choices": [
+          "Watershed divide",
+          "A bend in a winding river",
+          "River mouth",
+          "Waterfall"
+        ],
+        "explanation": "A meander is a bend in a winding river."
+      }
+    },
+    "observationJa": "スイスの景観（Old City and the Aare river - Bern, Switzerland - panoramio）",
+    "observationEn": "Old City and the Aare river - Bern, Switzerland - panoramio",
+    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/english/meander",
+    "photoReview": {
+      "location": "Old City and the Aare river - Bern, Switzerland - panoramio",
+      "author": "Sergey Ashmarin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-se-001",
+    "country": "se",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholm_Sweden_Royal-Domain-of_Drottningholm-03.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/se-1.jpg",
+      "sha256": "7835a8bca3a1d440aaf3f74d01be092f18a9f37277a7051cd11fa35ab0ec64da"
+    },
+    "prompt": "ドロットニングホルムの きゅうでんを royal palace と しょうかいします。royal は だれに かんけいする ことば？",
+    "choices": [
+      "やまの どうぶつ",
+      "まちの バス",
+      "おうや おうの かぞく",
+      "うみの さかな"
+    ],
+    "correctIndex": 2,
+    "explanation": "royal は おうや おうの かぞくに かんけいする ことばです。",
+    "translations": {
+      "en": {
+        "prompt": "Drottningholm is a royal palace. Who does royal refer to?",
+        "choices": [
+          "Mountain animals",
+          "City buses",
+          "A king or queen and their family",
+          "Fish in the sea"
+        ],
+        "explanation": "Royal relates to a king, queen or royal family."
+      }
+    },
+    "observationJa": "スウェーデンの景観（Stockholm Sweden Royal-Domain-of Drottningholm-03）",
+    "observationEn": "Stockholm Sweden Royal-Domain-of Drottningholm-03",
+    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/english/royal",
+    "photoReview": {
+      "location": "Stockholm Sweden Royal-Domain-of Drottningholm-03",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-pt-001",
+    "country": "pt",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belem_Tower.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pt-1.jpg",
+      "sha256": "9f9d11d5df42f31340f5d84e41166bd0304602a370d910614eac614300b65f1c"
+    },
+    "prompt": "ベレンの塔を説明するときに使う英語の maritime history の maritime は何に関係する？",
+    "choices": [
+      "森林",
+      "宇宙",
+      "地下鉱山",
+      "海や海上交通"
+    ],
+    "correctIndex": 3,
+    "explanation": "maritime は海や船舶などに関係する語です。",
+    "translations": {
+      "en": {
+        "prompt": "What does maritime refer to in the phrase maritime history used to describe Belém Tower?",
+        "choices": [
+          "Forests",
+          "Outer space",
+          "Underground mining",
+          "The sea and shipping"
+        ],
+        "explanation": "Maritime refers to the sea or shipping."
+      }
+    },
+    "observationJa": "ベレンの塔",
+    "observationEn": "Belém Tower",
+    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/english/maritime",
+    "photoReview": {
+      "location": "Belém Tower",
+      "author": "César Torres",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-pl-001",
+    "country": "pl",
+    "gradeBand": "high",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wieliczka_salt_mine,_Krakow,_Poland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pl-1.jpg",
+      "sha256": "9ce11ec8cb1d07e71abbd8da2699e2fb3d980828276a6c7f039e92e30ec4115f"
+    },
+    "prompt": "ヴィエリチカ岩塩坑の英語名 Wieliczka Salt Mine の mine と同じつづりを持ち、別の意味を表す文は？",
+    "choices": [
+      "This book is mine.",
+      "They work in a mine.",
+      "The mine produces salt.",
+      "We visited the salt mine."
+    ],
+    "correctIndex": 0,
+    "explanation": "This book is mine. の mine は「私のもの」という所有代名詞です。",
+    "translations": {
+      "en": {
+        "prompt": "Which sentence uses mine with a different meaning from Wieliczka Salt Mine?",
+        "choices": [
+          "This book is mine.",
+          "They work in a mine.",
+          "The mine produces salt.",
+          "We visited the salt mine."
+        ],
+        "explanation": "In the first sentence mine is a possessive pronoun meaning belonging to me."
+      }
+    },
+    "observationJa": "ヴィエリチカ岩塩坑",
+    "observationEn": "Wieliczka Salt Mine",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Wieliczka_salt_mine,_Krakow,_Poland.jpg",
+    "photoReview": {
+      "location": "Wieliczka Salt Mine",
+      "author": "juliadbau",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-sn-001",
+    "country": "sn",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senegal_Gor%C3%A9e_island_harbor.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sn-2.jpg",
+      "sha256": "e3eb0aad4caae6220c8cddc3addb01b598e444b61831f32b5fe2751d4dce0e56"
+    },
+    "prompt": "ゴレとうの みなとを しょうかいする とき、harbor は どんな ばしょ？",
+    "choices": [
+      "さばくの まんなか",
+      "ふねが とまれる みなと",
+      "やまの てっぺん",
+      "もりの なか"
+    ],
+    "correctIndex": 1,
+    "explanation": "harbor は ふねが とまれる みなとを いみします。",
+    "translations": {
+      "en": {
+        "prompt": "What is a harbor, such as the one on Gorée Island?",
+        "choices": [
+          "The middle of a desert",
+          "A sheltered place for boats",
+          "A mountain peak",
+          "The middle of a forest"
+        ],
+        "explanation": "A harbor is a sheltered place where boats can stop."
+      }
+    },
+    "observationJa": "セネガルの景観（Senegal Gorée island harbor）",
+    "observationEn": "Senegal Gorée island harbor",
+    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/english/harbor",
+    "photoReview": {
+      "location": "Senegal Gorée island harbor",
+      "author": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-pa-001",
+    "country": "pa",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casco_Viejo,_Panam%C3%A1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pa-2.jpg",
+      "sha256": "52bd1c69b50fd071a11a86cbe612b0943918be9962ac0205f2db1fec581196b1"
+    },
+    "prompt": "パナマの旧市街を学ぶとき、旧市街地から新たな場所への都市移転が1673年に行われたとします。1673年はどの世紀の後半？",
+    "choices": [
+      "18世紀",
+      "19世紀",
+      "17世紀",
+      "16世紀"
+    ],
+    "correctIndex": 2,
+    "explanation": "17世紀は1601年から1700年で、1673年は後半です。",
+    "translations": {
+      "en": {
+        "prompt": "Panama City relocated to a new site in 1673. In the latter half of which century did this occur?",
+        "choices": [
+          "18th",
+          "19th",
+          "17th",
+          "16th"
+        ],
+        "explanation": "1673 falls in the latter half of the seventeenth century."
+      }
+    },
+    "observationJa": "パナマ・ビエホとカスコ・アンティグオ",
+    "observationEn": "Panamá Viejo and Casco Antiguo",
+    "contentSourceUrl": "https://whc.unesco.org/en/tentativelists/5970/",
+    "photoReview": {
+      "location": "Panamá Viejo and Casco Antiguo",
+      "author": "Esteban Folch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-sv-001",
+    "country": "sv",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ES_Joya_Ceren_05_2012_Estructura_3_Area_3_1470.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sv-1.jpg",
+      "sha256": "8392e589043ebe1cc13247dca46a5330cf78582915c90f35e5c86ca969dfd579"
+    },
+    "prompt": "ホヤ・デ・セレン遺跡の仮の調査年表に、1976年、1980年、1993年があります。最初と最後の年の差は？",
+    "choices": [
+      "7年",
+      "13年",
+      "23年",
+      "17年"
+    ],
+    "correctIndex": 3,
+    "explanation": "1993−1976＝17年です。年表の読み取り練習です。",
+    "translations": {
+      "en": {
+        "prompt": "A practice timeline about Joya de Cerén lists 1976, 1980 and 1993. How many years separate the first and last dates?",
+        "choices": [
+          "7 years",
+          "13 years",
+          "23 years",
+          "17 years"
+        ],
+        "explanation": "1993 minus 1976 equals 17 years."
+      }
+    },
+    "observationJa": "ホヤ・デ・セレン遺跡",
+    "observationEn": "Joya de Cerén Archaeological Site",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:ES_Joya_Ceren_05_2012_Estructura_3_Area_3_1470.jpg",
+    "photoReview": {
+      "location": "Joya de Cerén Archaeological Site",
+      "author": "Mariordo (Mario Roberto Durán Ortiz)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-tl-001",
+    "country": "tl",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tl-1.jpg",
+      "sha256": "8e7cde3423d3f4a6c0d563ff666756f807e9db4258f95d2a178873090c302f3f"
+    },
+    "prompt": "ディリの しゃしんを つかった はっぴょうを、1グループ 4ぷんずつ 3グループが します。ぜんぶで なんぷん？",
+    "choices": [
+      "12ぷん",
+      "7ぷん",
+      "9ぷん",
+      "16ぷん"
+    ],
+    "correctIndex": 0,
+    "explanation": "4ぷんが3つで12ぷんです。",
+    "translations": {
+      "en": {
+        "prompt": "Three groups each present a Dili photo for four minutes. How long do they take altogether?",
+        "choices": [
+          "12 minutes",
+          "7 minutes",
+          "9 minutes",
+          "16 minutes"
+        ],
+        "explanation": "4 times 3 equals 12 minutes."
+      }
+    },
+    "observationJa": "クリスト・レイ",
+    "observationEn": "Cristo Rei of Dili",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste.jpg",
+    "photoReview": {
+      "location": "Cristo Rei of Dili",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-tw-001",
+    "country": "tw",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taipei_101.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tw-2.jpg",
+      "sha256": "8372c867a6f751bb823016c8ee0666b73c1cceebd56fca7aee3e0b85eb0b428e"
+    },
+    "prompt": "台北101の写真を紹介するオンライン授業の仮の予定で、台北がUTC+8、シンガポールもUTC+8です。台北で18:40開始の授業はシンガポールで何時に始まる？",
+    "choices": [
+      "20:40",
+      "18:40",
+      "17:40",
+      "19:40"
+    ],
+    "correctIndex": 1,
+    "explanation": "両地点のUTCとの差が等しいので時刻も同じです。",
+    "translations": {
+      "en": {
+        "prompt": "Taipei and Singapore both use UTC+8. If a practice lesson featuring Taipei 101 starts at 18:40 in Taipei, when does it start in Singapore?",
+        "choices": [
+          "20:40",
+          "18:40",
+          "17:40",
+          "19:40"
+        ],
+        "explanation": "The two cities have the same UTC offset."
+      }
+    },
+    "observationJa": "台北101",
+    "observationEn": "Taipei 101",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Taipei_101.JPG",
+    "photoReview": {
+      "location": "Taipei 101",
+      "author": "The original uploader was Firelam at Chinese Wikipedia.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-ws-001",
+    "country": "ws",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:To_Sua_Ocean_Trench,_Upolu,_Samoa_-_August_2016.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ws-1.jpg",
+      "sha256": "fe3e7ce7e35a2a79815afc7275ec286cb192f4ea79762a5caabc635272e0f4d9"
+    },
+    "prompt": "サモアの トスアの けしきを みる かりの よていで、ごご1じに はじまり、ごご2じに おわります。なんぷん？",
+    "choices": [
+      "90ぷん",
+      "120ぷん",
+      "60ぷん",
+      "30ぷん"
+    ],
+    "correctIndex": 2,
+    "explanation": "1じかんは60ぷんです。",
+    "translations": {
+      "en": {
+        "prompt": "An imaginary visit to To Sua in Samoa lasts from 1 p.m. to 2 p.m. How many minutes is that?",
+        "choices": [
+          "90 minutes",
+          "120 minutes",
+          "60 minutes",
+          "30 minutes"
+        ],
+        "explanation": "One hour is sixty minutes."
+      }
+    },
+    "observationJa": "サモアの景観（To Sua Ocean Trench, Upolu, Samoa - August 2016）",
+    "observationEn": "To Sua Ocean Trench, Upolu, Samoa - August 2016",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:To_Sua_Ocean_Trench,_Upolu,_Samoa_-_August_2016.jpg",
+    "photoReview": {
+      "location": "To Sua Ocean Trench, Upolu, Samoa - August 2016",
+      "author": "Rickard Törnblad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-ye-001",
+    "country": "ye",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shibam,_Yemen_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ye-2.jpg",
+      "sha256": "fbf07daa959212a418b8a2265368855e6f80cd9aac0ff33ca911266fd8b5a7a3"
+    },
+    "prompt": "シバームの歴史地区の建物を西暦1600年ごろと1700年ごろの二つの時期で比較する仮の年表を作ります。年代の間隔は約何世紀？",
+    "choices": [
+      "半世紀",
+      "2世紀",
+      "3世紀",
+      "1世紀"
+    ],
+    "correctIndex": 3,
+    "explanation": "1700−1600＝100年で1世紀です。仮の年表です。",
+    "translations": {
+      "en": {
+        "prompt": "A practice timeline for comparing buildings in Shibam uses dates around 1600 and 1700. Approximately how many centuries separate them?",
+        "choices": [
+          "Half a century",
+          "Two centuries",
+          "Three centuries",
+          "One century"
+        ],
+        "explanation": "The dates are about 100 years apart, or one century."
+      }
+    },
+    "observationJa": "城壁都市シバーム",
+    "observationEn": "Old Walled City of Shibam",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Shibam,_Yemen_01.jpg",
+    "photoReview": {
+      "location": "Old Walled City of Shibam",
+      "author": "Hasso Hohmann",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-fi-001",
+    "country": "fi",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wanhaa_Raumaa_Old_Rauma.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fi-2.jpg",
+      "sha256": "1de0dd78ada553af79c56f81af9090ee66a27fd91e38fb1e38c18cb6713214ad"
+    },
+    "prompt": "ラウマ旧市街の木造建築を手がかりに、フィンランドと日本が協力を深めようとしている資源利用の分野を学びます。2025年の両国共同声明に挙げられた分野は？",
+    "choices": [
+      "林業と循環型バイオエコノミー",
+      "深海の石油採掘",
+      "宇宙観光",
+      "砂漠の大規模採鉱"
+    ],
+    "correctIndex": 0,
+    "explanation": "2025年の共同声明では、林業や循環型バイオエコノミーなどの協力の可能性が示されました。写真はフィンランドの木造文化を紹介するものです。",
+    "translations": {
+      "en": {
+        "prompt": "Using Old Rauma's wooden buildings as context, which resource-related field did Finland and Japan identify for further cooperation in their 2025 joint statement?",
+        "choices": [
+          "Forestry and circular bioeconomy",
+          "Deep-sea oil drilling",
+          "Space tourism",
+          "Large-scale desert mining"
+        ],
+        "explanation": "The joint statement identified potential cooperation in forestry and circular bioeconomy. The photo illustrates Finland's wooden heritage."
+      }
+    },
+    "observationJa": "ラウマ旧市街",
+    "observationEn": "Old Rauma",
+    "contentSourceUrl": "https://www.presidentti.fi/joint-statement-on-reinforced-cooperation-in-the-future-between-japan-and-the-republic-of-finland/",
+    "photoReview": {
+      "location": "Old Rauma",
+      "author": "Pöllö",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-br-001",
+    "country": "br",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:IG_-_Waterfall_trail_on_the_Brazilian_side_of_Iguazu_Falls,_2023.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/br.jpg",
+      "sha256": "444b4f91bf4652c3661b3f1a22c8cd429b6d32717ec2c4b5f51778c5e01666dd"
+    },
+    "prompt": "ブラジルのイグアス国立公園と日本の自然公園を比較する授業で、車いす利用者が安全に景観を楽しめるかを考えるための資料は？",
+    "choices": [
+      "国旗の色",
+      "歩道の幅・傾斜・段差と設備",
+      "観光客の服の色",
+      "公園名の長さ"
+    ],
+    "correctIndex": 1,
+    "explanation": "歩道の設計や設備は移動のしやすさを評価する資料になります。",
+    "translations": {
+      "en": {
+        "prompt": "What information helps assess wheelchair access when comparing Iguaçu National Park in Brazil and nature parks in Japan?",
+        "choices": [
+          "Flag colors",
+          "Path widths, gradients, steps and facilities",
+          "Visitors' clothing colors",
+          "Lengths of park names"
+        ],
+        "explanation": "Path design and facilities help assess accessibility."
+      }
+    },
+    "observationJa": "ブラジル側イグアス国立公園の遊歩道",
+    "observationEn": "Viewpoint trail in Iguacu National Park, Brazil",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:IG_-_Waterfall_trail_on_the_Brazilian_side_of_Iguazu_Falls,_2023.jpg",
+    "photoReview": {
+      "location": "Viewpoint trail in Iguacu National Park, Brazil",
+      "author": "Josep M. Gracia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-ca-001",
+    "country": "ca",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banff_National_Park_(AB,_Canada),_Lake_Louise_--_2022_--_2211.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ca-2.jpg",
+      "sha256": "da4e44a00f297ba5804ad044315e2c3fe2483cad319729f19ffc6d1facad4cd9"
+    },
+    "prompt": "カナダの レイク・ルイーズと にほんの みずうみを くらべるとき、ふゆの けしきを くらべたいです。どの しゃしんを えらぶ？",
+    "choices": [
+      "どちらも まちの しゃしん",
+      "どちらも たべものの しゃしん",
+      "どちらも ふゆに とった しゃしん",
+      "かたほうだけ なつの しゃしん"
+    ],
+    "correctIndex": 2,
+    "explanation": "おなじ きせつの しゃしんを えらぶと、ふゆの けしきを くらべやすく なります。",
+    "translations": {
+      "en": {
+        "prompt": "Which photos would best compare winter lake scenery at Canada's Lake Louise and a lake in Japan?",
+        "choices": [
+          "Photos of two cities",
+          "Photos of two meals",
+          "Photos of both lakes taken in winter",
+          "One photo taken in summer"
+        ],
+        "explanation": "Photos from the same season allow a more meaningful winter comparison."
+      }
+    },
+    "observationJa": "カナダの景観（Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211）",
+    "observationEn": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Banff_National_Park_(AB,_Canada),_Lake_Louise_--_2022_--_2211.jpg",
+    "photoReview": {
+      "location": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-de-001",
+    "country": "de",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_facade_of_Cologne_cathedral.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/de-1.jpg",
+      "sha256": "c87885270d8cd349896fda6d4db5fad81722a61b30a3f1f30a5b799c65ba6264"
+    },
+    "prompt": "ケルン大聖堂があるケルン市は京都市の姉妹都市です。2012年に京都で両市の高校生などが参加した青少年会議では、主に何について意見交換した？",
+    "choices": [
+      "古代の王位継承",
+      "月面探査の設計",
+      "プロサッカーの移籍",
+      "環境問題"
+    ],
+    "correctIndex": 3,
+    "explanation": "京都市の記録によると、姉妹都市の青少年と京都の高校生が環境問題について意見を交換しました。",
+    "translations": {
+      "en": {
+        "prompt": "Cologne, shown here through its cathedral, is Kyoto's sister city. What topic did young participants from sister cities and Kyoto discuss at a 2012 youth conference?",
+        "choices": [
+          "Ancient royal succession",
+          "Designing lunar exploration",
+          "Professional football transfers",
+          "Environmental issues"
+        ],
+        "explanation": "Kyoto's records describe young people exchanging ideas about environmental issues."
+      }
+    },
+    "observationJa": "ケルン大聖堂",
+    "observationEn": "Cologne Cathedral",
+    "contentSourceUrl": "https://www.city.kyoto.lg.jp/sogo/page/0000067495.html",
+    "photoReview": {
+      "location": "Cologne Cathedral",
+      "author": "Yair-haklai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-nl-001",
+    "country": "nl",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Singel_--_2015_--_7171.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nl-1.jpg",
+      "sha256": "03a7d51ef1a7410e5347dc60daaefcacb67ee353acbfb08e7cab0fe27f08b741"
+    },
+    "prompt": "アムステルダムの運河はオランダの水との関わりを伝えます。1873年に来日したオランダ人技師デ・レーケが日本の近代化に貢献した主な分野は？",
+    "choices": [
+      "河川・港湾の土木事業",
+      "航空機の設計",
+      "電話交換機の製造",
+      "近代医学の教育"
+    ],
+    "correctIndex": 0,
+    "explanation": "デ・レーケは河川や港湾の整備に携わりました。写真の運河そのものが日本での事業を示すわけではありません。",
+    "translations": {
+      "en": {
+        "prompt": "Amsterdam's canals provide context for Dutch water engineering. In which field did Dutch engineer Johannis de Rijke, who arrived in Japan in 1873, contribute to Japan's modernization?",
+        "choices": [
+          "River and harbor engineering",
+          "Aircraft design",
+          "Telephone switch manufacturing",
+          "Modern medical education"
+        ],
+        "explanation": "De Rijke worked on rivers and harbors in Japan. The canal photo provides Dutch context rather than showing his Japanese projects."
+      }
+    },
+    "observationJa": "オランダの景観（Amsterdam (NL), Singel -- 2015 -- 7171）",
+    "observationEn": "Amsterdam (NL), Singel -- 2015 -- 7171",
+    "contentSourceUrl": "https://www.qsr.mlit.go.jp/suishin/story2019/english/03_4.html",
+    "photoReview": {
+      "location": "Amsterdam (NL), Singel -- 2015 -- 7171",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-vn-001",
+    "country": "vn",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoi_An_Ancient_town_(98823).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vn-2.jpg",
+      "sha256": "a7a964686e3776f70482d95c2a5ffba3fb8edcde69f205cb71dd68023ac25548"
+    },
+    "prompt": "ベトナムの ホイアンと にほんの ふるい まちの しゃしんを こうかんします。あいての まちについて しりたい とき、どうする？",
+    "choices": [
+      "しゃしんを かくす",
+      "しゃしんを みて しつもんする",
+      "みる まえに きめつける",
+      "あいての はなしを きかない"
+    ],
+    "correctIndex": 1,
+    "explanation": "しゃしんを みて しつもんすると、あいての まちについて まなべます。",
+    "translations": {
+      "en": {
+        "prompt": "Students exchange photos of Hội An and a historic town in Japan. What helps them learn about each other's town?",
+        "choices": [
+          "Hide the photo",
+          "Look at the photo and ask questions",
+          "Make assumptions before looking",
+          "Ignore the other students"
+        ],
+        "explanation": "Observing photos and asking questions supports cultural exchange."
+      }
+    },
+    "observationJa": "ホイアン古都",
+    "observationEn": "Hoi An Ancient Town",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Hoi_An_Ancient_town_(98823).jpg",
+    "photoReview": {
+      "location": "Hoi An Ancient Town",
+      "author": "Andre Hospers",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-ug-001",
+    "country": "ug",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bwindi_Impenetrable_National_Park_20190924_080342.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ug-1.jpg",
+      "sha256": "29406b7e97b1b38aee6e80e36d069392900bfc280041f11802c2717592e41593"
+    },
+    "prompt": "ブウィンディの森林で野生動物の移動経路と人間の活動の関係を検討するとき、有用な情報の組み合わせは？",
+    "choices": [
+      "観察者の好きな動物",
+      "国旗の形",
+      "動物の移動記録と道路・集落の位置",
+      "観光パンフレットの色"
+    ],
+    "correctIndex": 2,
+    "explanation": "移動記録と土地利用の位置情報を重ねると関係を調べられます。",
+    "translations": {
+      "en": {
+        "prompt": "Which data help investigate links between wildlife movements and human activity in Bwindi forest?",
+        "choices": [
+          "Observers' favorite animals",
+          "Flag shapes",
+          "Animal movement records and locations of roads and settlements",
+          "Tourist brochure colors"
+        ],
+        "explanation": "Combining movement data with land-use locations helps examine their relationship."
+      }
+    },
+    "observationJa": "ブウィンディ原生国立公園",
+    "observationEn": "Bwindi Impenetrable National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bwindi_Impenetrable_National_Park_20190924_080342.jpg",
+    "photoReview": {
+      "location": "Bwindi Impenetrable National Park",
+      "author": "Josefito123",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-sr-001",
+    "country": "sr",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Inner_City_of_Paramaribo-113545.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sr-1.jpg",
+      "sha256": "1a95297cc028669eb2da14f2efebf0d9d71d028cfc41c5f7db9cfe776fdf6736"
+    },
+    "prompt": "パラマリボの歴史地区で建物の修理を計画する場合、元の建材と新しい建材を区別して記録する利点は？",
+    "choices": [
+      "建物の高さが自動で増える",
+      "写真が不要になる",
+      "すべての材料が同じになる",
+      "修理履歴や歴史的な部分を後から確認できる"
+    ],
+    "correctIndex": 3,
+    "explanation": "修理の記録は後の保存活動や歴史研究に役立ちます。",
+    "translations": {
+      "en": {
+        "prompt": "Why record original and replacement materials separately when repairing historic buildings in Paramaribo?",
+        "choices": [
+          "To automatically increase building height",
+          "To eliminate photographs",
+          "To make all materials identical",
+          "To identify historic fabric and repair history later"
+        ],
+        "explanation": "Repair records support future conservation and historical research."
+      }
+    },
+    "observationJa": "スリナムの景観（Historic Inner City of Paramaribo-113545）",
+    "observationEn": "Historic Inner City of Paramaribo-113545",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Inner_City_of_Paramaribo-113545.jpg",
+    "photoReview": {
+      "location": "Historic Inner City of Paramaribo-113545",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-ve-001",
+    "country": "ve",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angel_Falls_in_Venezuela.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ve-1.jpg",
+      "sha256": "8a81fca219c1306bf0cca2450a9281fa5bfbbb93874dc833b9fa71727499afb4"
+    },
+    "prompt": "エンジェル滝のような遠い景観を観察して、滝の水量が一年を通じてどう変化するか調べるには？",
+    "choices": [
+      "季節を変えて流量を測定する",
+      "同じ日の写真だけを拡大する",
+      "観光客の人数だけを数える",
+      "滝の名前を比較する"
+    ],
+    "correctIndex": 0,
+    "explanation": "異なる季節の流量の記録から年間の変動を調べられます。",
+    "translations": {
+      "en": {
+        "prompt": "How can researchers study how water discharge at a waterfall such as Angel Falls varies over a year?",
+        "choices": [
+          "Measure discharge in different seasons",
+          "Only enlarge one day's photo",
+          "Only count tourists",
+          "Compare waterfall names"
+        ],
+        "explanation": "Measurements from different seasons reveal annual variation."
+      }
+    },
+    "observationJa": "カナイマ国立公園とエンジェルフォール",
+    "observationEn": "Canaima National Park and Angel Falls",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Angel_Falls_in_Venezuela.jpg",
+    "photoReview": {
+      "location": "Canaima National Park and Angel Falls",
+      "author": "Luis Carillo, Venezuela",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-zw-001",
+    "country": "zw",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Zimbabwe_8.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zw-1.jpg",
+      "sha256": "71115a473aedcc9ce0f693b6e0a5204e2c6ffc500a3938f32c549451bc49e7cf"
+    },
+    "prompt": "グレート・ジンバブエの石壁で、石の積み方の違いが安定性に影響するかを検討するとき、遺跡を傷つけずにできる研究は？",
+    "choices": [
+      "石を別の場所へ運び去る",
+      "模型と構造計算で積み方を比較する",
+      "現存する壁の石を抜く",
+      "壁を意図的に崩す"
+    ],
+    "correctIndex": 1,
+    "explanation": "模型や構造解析を使えば現存する遺構を壊さずに仮説を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "How can researchers compare the stability of masonry patterns at Great Zimbabwe without damaging the ruins?",
+        "choices": [
+          "Take stones away",
+          "Compare models and structural calculations",
+          "Remove stones from existing walls",
+          "Deliberately collapse a wall"
+        ],
+        "explanation": "Models and analysis allow hypotheses to be tested without damaging the site."
+      }
+    },
+    "observationJa": "大ジンバブエ遺跡",
+    "observationEn": "Great Zimbabwe National Monument",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Zimbabwe_8.jpg",
+    "photoReview": {
+      "location": "Great Zimbabwe National Monument",
+      "author": "Mike from Vancouver, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-sc-001",
+    "country": "sc",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_Mai_Nature_Reserve-109518.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sc-1.jpg",
+      "sha256": "6db4c4bf21c89ad1ef7acb2582ac88e656d6cb5f9f2d0e0c24979f4e50ba03a2"
+    },
+    "prompt": "セーシェルの もりで、きが どれだけ そだったか しらべたいです。どうすると よい？",
+    "choices": [
+      "しゃしんの いろを かえる",
+      "きの まわりを みずで ぬらすだけ",
+      "おなじ きの たかさを ときどき はかる",
+      "きの なまえを かえる"
+    ],
+    "correctIndex": 2,
+    "explanation": "おなじ きの たかさを なんども はかると、そだちかたを しらべられます。",
+    "translations": {
+      "en": {
+        "prompt": "How can students investigate how much a tree grows in a Seychelles forest?",
+        "choices": [
+          "Change the photo colors",
+          "Only wet the ground around it",
+          "Measure the same tree's height periodically",
+          "Rename the tree"
+        ],
+        "explanation": "Repeated measurements help track growth."
+      }
+    },
+    "observationJa": "セーシェルの景観（Vallée de Mai Nature Reserve-109518）",
+    "observationEn": "Vallée de Mai Nature Reserve-109518",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_Mai_Nature_Reserve-109518.jpg",
+    "photoReview": {
+      "location": "Vallée de Mai Nature Reserve-109518",
+      "author": "Marc Patry",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b06-20261210-sz-001",
+    "country": "sz",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mlilwane_Wildlife_Sanctuary_in_Eswatini_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sz-1.jpg",
+      "sha256": "f57765c538aefdeb8792de1058c0e813da1365774f9702e02174140df16ed021"
+    },
+    "prompt": "エスワティニの しぜんほごくで、どんな どうぶつを みつけたか みんなで しらべます。なにを きろくすると よい？",
+    "choices": [
+      "じぶんの すきな いろ",
+      "くつの ねだん",
+      "きょうの ひるごはん",
+      "どうぶつの なまえと みつけた ばしょ"
+    ],
+    "correctIndex": 3,
+    "explanation": "なまえと ばしょを きろくすると、みつけた どうぶつを くらべられます。",
+    "translations": {
+      "en": {
+        "prompt": "What should students record when identifying animals in an Eswatini nature reserve?",
+        "choices": [
+          "Their favorite colors",
+          "Shoe prices",
+          "Today's lunch",
+          "Animal names and where they were seen"
+        ],
+        "explanation": "Names and locations help students compare sightings."
+      }
+    },
+    "observationJa": "ムリルワネ野生生物保護区",
+    "observationEn": "Mlilwane Wildlife Sanctuary",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mlilwane_Wildlife_Sanctuary_in_Eswatini_01.jpg",
+    "photoReview": {
+      "location": "Mlilwane Wildlife Sanctuary",
+      "author": "Bernard Gagnon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]
