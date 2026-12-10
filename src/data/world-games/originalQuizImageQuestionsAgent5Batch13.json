@@ -1,0 +1,1292 @@
+[
+  {
+    "id": "tp-original-image-agent5-b13-au-001",
+    "country": "au",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acanthurus_lineatus_Flynn_Reef.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/au-2.jpg",
+      "sha256": "7110ffa7532dd8f5512eac8ded562929c5c23d5fad06316aeb496a5dcfb87399"
+    },
+    "prompt": "しゃしんの さかなに ある、ほそい せんが ならんだ もようを えいごで いうと？",
+    "choices": [
+      "stripes",
+      "dots",
+      "stars",
+      "squares"
+    ],
+    "correctIndex": 0,
+    "explanation": "しまもようを stripes と いいます。",
+    "translations": {
+      "en": {
+        "prompt": "Which word describes the fish's pattern?",
+        "choices": [
+          "Stripes",
+          "Dots",
+          "Stars",
+          "Squares"
+        ],
+        "explanation": "The fish has many colored stripes."
+      }
+    },
+    "observationJa": "青と黄色のしま模様の魚",
+    "observationEn": "Fish with blue and yellow stripes",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Acanthurus_lineatus_Flynn_Reef.jpg",
+    "photoReview": {
+      "location": "Acanthurus lineatus Flynn Reef",
+      "author": "Toby Hudson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-nz-002",
+    "country": "nz",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_in_Tongariro_National_Park_03.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nz-2.jpg",
+      "sha256": "b6c33f4adfef0d846a31acd28763dcb677d9f3a99c4581ffdce2bdde6d6cbe47"
+    },
+    "prompt": "しゃしんの やまの いちばん たかい ところを おおっているのは？",
+    "choices": [
+      "まち",
+      "くも",
+      "うみ",
+      "はし"
+    ],
+    "correctIndex": 1,
+    "explanation": "やまの うえには くもが かかっています。",
+    "translations": {
+      "en": {
+        "prompt": "What covers the top of the mountain in the photo?",
+        "choices": [
+          "A city",
+          "Clouds",
+          "Sea",
+          "A bridge"
+        ],
+        "explanation": "Clouds obscure the summit."
+      }
+    },
+    "observationJa": "山頂を覆う雲",
+    "observationEn": "Clouds covering a mountain summit",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_in_Tongariro_National_Park_03.jpg",
+    "photoReview": {
+      "location": "Landscape in Tongariro National Park 03",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-mx-003",
+    "country": "mx",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teotihuacan_Mexico.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mx-2.jpg",
+      "sha256": "6d6d4c1bf81f16b65ac3492aac4c298a8dea587c88fa5d1baa7c321da7d85594"
+    },
+    "prompt": "テオティワカンの しゃしんで、ひとが たくさん あるいている ひろい ひらたい ばしょは？",
+    "choices": [
+      "どうくつ",
+      "かわの なか",
+      "ひろば",
+      "やねの うえ"
+    ],
+    "correctIndex": 2,
+    "explanation": "いせきには ひとが あるける ひろい ひろばが あります。",
+    "translations": {
+      "en": {
+        "prompt": "Where are many people walking in this Teotihuacan photo?",
+        "choices": [
+          "A cave",
+          "In a river",
+          "An open plaza",
+          "On a roof"
+        ],
+        "explanation": "People are walking across a large open plaza."
+      }
+    },
+    "observationJa": "遺跡の広場を歩く人々",
+    "observationEn": "People walking across a plaza at the ruins",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Teotihuacan_Mexico.jpg",
+    "photoReview": {
+      "location": "Teotihuacan",
+      "author": "MongeNajera",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-ni-004",
+    "country": "ni",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le%C3%B3n_Cathedral,_Nicaragua_(181123419).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ni-2.jpg",
+      "sha256": "d88a7f5b0bdd9a29f7da2ef6e8dde139fe6092c55b93116451b67193104f6fc8"
+    },
+    "prompt": "レオンの たてものの たかい ところに ある、ならして おとを だす ものは？",
+    "choices": [
+      "たいこ",
+      "ピアノ",
+      "ギター",
+      "かね"
+    ],
+    "correctIndex": 3,
+    "explanation": "たてものの とうには かねが ついています。",
+    "translations": {
+      "en": {
+        "prompt": "What sound-making objects hang high in the building?",
+        "choices": [
+          "Drums",
+          "A piano",
+          "Guitars",
+          "Bells"
+        ],
+        "explanation": "Bells hang in the cathedral towers."
+      }
+    },
+    "observationJa": "大聖堂の塔に見える鐘",
+    "observationEn": "Bells in cathedral towers",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Le%C3%B3n_Cathedral,_Nicaragua_(181123419).jpg",
+    "photoReview": {
+      "location": "León Cathedral, Nicaragua (181123419)",
+      "author": "Daniel Aufgang",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-pa-005",
+    "country": "pa",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casco_Viejo,_Panam%C3%A1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pa-2.jpg",
+      "sha256": "52bd1c69b50fd071a11a86cbe612b0943918be9962ac0205f2db1fec581196b1"
+    },
+    "prompt": "しゃしんでは そらが くらく、たくさんの ライトが ついています。ひると よるの どちらに ちかい？",
+    "choices": [
+      "よる",
+      "ひるま",
+      "ひるの 12じ",
+      "あかるい ごぜん"
+    ],
+    "correctIndex": 0,
+    "explanation": "くらい そらと ライトから、よるの けしきだと わかります。",
+    "translations": {
+      "en": {
+        "prompt": "Which time of day best fits the dark sky and many lights?",
+        "choices": [
+          "Night",
+          "Daytime",
+          "Noon",
+          "Bright morning"
+        ],
+        "explanation": "The dark sky and lights indicate nighttime."
+      }
+    },
+    "observationJa": "夜の街を照らす電灯",
+    "observationEn": "Lights illuminating a street at night",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Casco_Viejo,_Panam%C3%A1.jpg",
+    "photoReview": {
+      "location": "Panamá Viejo and Casco Antiguo",
+      "author": "Esteban Folch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-co-006",
+    "country": "co",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitalio_National_de_Colombia,_Bogot%C3%A1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/co-2.jpg",
+      "sha256": "7df456b07306490f4729310a6a3ae215ff830950c9d445acb595ee091e8801a0"
+    },
+    "prompt": "ひろばの じめんに たくさん いる とりを えいごで いうと？",
+    "choices": [
+      "penguins",
+      "pigeons",
+      "eagles",
+      "ostriches"
+    ],
+    "correctIndex": 1,
+    "explanation": "pigeons は ハトの ことです。",
+    "translations": {
+      "en": {
+        "prompt": "Which word names the many birds on the ground in the square?",
+        "choices": [
+          "Penguins",
+          "Pigeons",
+          "Eagles",
+          "Ostriches"
+        ],
+        "explanation": "Pigeons gather in the square."
+      }
+    },
+    "observationJa": "広場に集まるハト",
+    "observationEn": "Pigeons gathered in a square",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Capitalio_National_de_Colombia,_Bogot%C3%A1.jpg",
+    "photoReview": {
+      "location": "Capitalio National de Colombia, Bogotá",
+      "author": "Bernard Gagnon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-ve-007",
+    "country": "ve",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calle_colonial_del_Centro_Hist%C3%B3rico_de_Coro.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ve-2.jpg",
+      "sha256": "aa100df72859573d624d5c63f04f765ba52a7015081ab9ed39fb38b73d3dd276"
+    },
+    "prompt": "しゃしんの みちの じめんは、どんな ものを ならべて つくられている？",
+    "choices": [
+      "かみ",
+      "ぬの",
+      "いし",
+      "こおり"
+    ],
+    "correctIndex": 2,
+    "explanation": "コロの ふるい みちには、いしを ならべた ところが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What has been laid to make the street surface?",
+        "choices": [
+          "Paper",
+          "Cloth",
+          "Stones",
+          "Ice"
+        ],
+        "explanation": "The historic street has a stone surface."
+      }
+    },
+    "observationJa": "丸みのある石を敷いた道",
+    "observationEn": "Street paved with rounded stones",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Calle_colonial_del_Centro_Hist%C3%B3rico_de_Coro.jpg",
+    "photoReview": {
+      "location": "Coro and Its Port",
+      "author": "Carlos Santos Colorado",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-do-008",
+    "country": "do",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahia_de_las_Aguilas.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/do-2.jpg",
+      "sha256": "457a23a6233667ade69ae6f05ade0672bd397747dffb20a7804adcb0736ea87e"
+    },
+    "prompt": "すなはまの じめんに ふたすじの ながい あとが あります。なにが とおった あとかを しらべる ため、なにを みると よい？",
+    "choices": [
+      "そらの いろだけ",
+      "うみの なまえ",
+      "くもの かずだけ",
+      "あとの はばと もよう"
+    ],
+    "correctIndex": 3,
+    "explanation": "あとの はばや もようを みると、タイヤなどが のこした あとかを かんがえられます。",
+    "translations": {
+      "en": {
+        "prompt": "What should you look at to investigate the origin of the paired tracks in the sand?",
+        "choices": [
+          "Only sky color",
+          "The sea's name",
+          "Only cloud count",
+          "Track width and pattern"
+        ],
+        "explanation": "Track width and patterns help identify what left them."
+      }
+    },
+    "observationJa": "砂浜に残る平行な走行跡",
+    "observationEn": "Paired tracks in beach sand",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bahia_de_las_Aguilas.jpg",
+    "photoReview": {
+      "location": "Bahía de las Águilas",
+      "author": "Scmjht",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-bw-009",
+    "country": "bw",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bw-2.jpg",
+      "sha256": "47a931090fa4657cf6eecfd6aa2f1fbb1b3b6de47ae73572a3b7b6033512ed14"
+    },
+    "prompt": "しゃしんの シマウマが みずべに どのくらいの あいだ いるかを しるには？",
+    "choices": [
+      "きた じこくと さった じこくを きろくする",
+      "しまの いろを かぞえる",
+      "そらを いちど みる",
+      "しゃしんの おおきさを はかる"
+    ],
+    "correctIndex": 0,
+    "explanation": "きた じこくと さった じこくを きろくすると、いた じかんが わかります。",
+    "translations": {
+      "en": {
+        "prompt": "How can you find how long the zebras stay by the water?",
+        "choices": [
+          "Record arrival and departure times",
+          "Count stripe colors",
+          "Look at the sky once",
+          "Measure photo size"
+        ],
+        "explanation": "Record arrival and departure times to find the duration."
+      }
+    },
+    "observationJa": "水辺に立つシマウマ",
+    "observationEn": "Zebras standing in water",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+    "photoReview": {
+      "location": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-mz-010",
+    "country": "mz",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mozambique_-_traditional_sailboat.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mz-2.jpg",
+      "sha256": "5a2ddeb9882025443bb8b299721c2dd2b5d137b06e016e31d8741bf37e3466ee"
+    },
+    "prompt": "モザンビークの ふねと、にほんの むかしの ほかけぶねを くらべます。かぜを うける ための おおきな ぬのは なに？",
+    "choices": [
+      "いかり",
+      "ほ",
+      "かじ",
+      "いす"
+    ],
+    "correctIndex": 1,
+    "explanation": "どちらにも、かぜを うける ほを つかう ふねが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What is the large cloth that catches the wind on both this Mozambican boat and traditional Japanese sailboats?",
+        "choices": [
+          "An anchor",
+          "A sail",
+          "A rudder",
+          "A seat"
+        ],
+        "explanation": "Both can use sails to catch the wind."
+      }
+    },
+    "observationJa": "大きな帆を広げた舟",
+    "observationEn": "Boat with a large sail",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mozambique_-_traditional_sailboat.jpg",
+    "photoReview": {
+      "location": "Mozambique - traditional sailboat",
+      "author": "Steve Evans from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-gt-011",
+    "country": "gt",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antigua_Guatemala_-_Volc%C3%A1n_de_Agua.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gt-2.jpg",
+      "sha256": "927cd1a81025c196b55be1e6baf8f1c9ac110b0952e88a54eeb9f33119b3069b"
+    },
+    "prompt": "アンティグアの街の奥に見える山と、日本の火山に近い街を比較する。火山灰が道路に積もった場合の共通の課題は？",
+    "choices": [
+      "街の標高を上げる",
+      "すべての道路を川に変える",
+      "交通の安全確保と灰の除去",
+      "建物の名前を変更する"
+    ],
+    "correctIndex": 2,
+    "explanation": "降灰は視界や道路状況に影響するため、交通の安全確保や清掃が課題になります。",
+    "translations": {
+      "en": {
+        "prompt": "What shared challenge may arise if volcanic ash falls on streets near this mountain in Antigua and near volcanoes in Japan?",
+        "choices": [
+          "Raise the town's altitude",
+          "Turn roads into rivers",
+          "Transport safety and ash removal",
+          "Rename buildings"
+        ],
+        "explanation": "Ash can affect visibility and road conditions, creating transport and cleanup challenges."
+      }
+    },
+    "observationJa": "街路の奥にそびえる山",
+    "observationEn": "Mountain rising behind a street",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Antigua_Guatemala_-_Volc%C3%A1n_de_Agua.jpg",
+    "photoReview": {
+      "location": "Antigua Guatemala",
+      "author": "Josué Goge",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-cr-012",
+    "country": "cr",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cr-2.jpg",
+      "sha256": "6feb04f1cabb915b0064b1b509f7c69dd5855b7c810ffb6a29db7d014074eaea"
+    },
+    "prompt": "アレナル火山の写真の山の形を表す英文として適切なのは？",
+    "choices": [
+      "The mountain is completely flat.",
+      "The mountain is a straight wall.",
+      "The mountain is underwater.",
+      "The mountain is cone-shaped."
+    ],
+    "correctIndex": 3,
+    "explanation": "cone-shaped は円すい形に近い形を表します。",
+    "translations": {
+      "en": {
+        "prompt": "Which sentence best describes the mountain's outline in this photo?",
+        "choices": [
+          "The mountain is completely flat.",
+          "The mountain is a straight wall.",
+          "The mountain is underwater.",
+          "The mountain is cone-shaped."
+        ],
+        "explanation": "Cone-shaped describes its approximately conical outline."
+      }
+    },
+    "observationJa": "円すい形に近い山",
+    "observationEn": "Mountain with a conical outline",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p).jpg",
+    "photoReview": {
+      "location": "Arenal volcano (70785p)",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-br-013",
+    "country": "br",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iguazu_Falls.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/br-2.jpg",
+      "sha256": "be2622af23a72de7145a1333993ea5f0647e5c966148a240164cc2987c4cdbd9"
+    },
+    "prompt": "イグアスの滝の航空写真で、滝の上流と下流を見分ける手がかりは？",
+    "choices": [
+      "水が落ちる段差と流れの向き",
+      "森林の色だけ",
+      "空の明るさ",
+      "写真の横幅"
+    ],
+    "correctIndex": 0,
+    "explanation": "水は高い側から滝を通って低い側へ流れます。段差と水の流れに注目します。",
+    "translations": {
+      "en": {
+        "prompt": "Which visible feature helps distinguish upstream and downstream in this aerial view of Iguaçu Falls?",
+        "choices": [
+          "The drop and direction of water flow",
+          "Only forest color",
+          "Sky brightness",
+          "Image width"
+        ],
+        "explanation": "Water flows from the higher side over the falls to the lower side."
+      }
+    },
+    "observationJa": "広い川が段差から落ちる景観",
+    "observationEn": "Wide river dropping over waterfalls",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Iguazu_Falls.jpg",
+    "photoReview": {
+      "location": "Iguaçu National Park",
+      "author": "Emesbe at Dutch Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-cu-014",
+    "country": "cu",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Havana_and_its_Fortification_System-109115.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cu-2.jpg",
+      "sha256": "dc521c1a98659d9da0635b206dab9636b4d3b124a118f5f40d39b2e6e27b46d3"
+    },
+    "prompt": "ハバナの建物の一階には、アーチが連続する屋根付きの通路が見える。この通路が歩行者に与える利点は？",
+    "choices": [
+      "自動車の燃料が増える",
+      "日差しや雨を避けやすい",
+      "歩行距離が必ずゼロになる",
+      "街の気温が一定になる"
+    ],
+    "correctIndex": 1,
+    "explanation": "屋根付きの通路は日差しや雨を避けながら歩くために役立ちます。",
+    "translations": {
+      "en": {
+        "prompt": "What benefit can the covered walkway with repeated arches offer pedestrians in Havana?",
+        "choices": [
+          "More fuel for cars",
+          "Shelter from sun and rain",
+          "Zero walking distance",
+          "Constant city temperature"
+        ],
+        "explanation": "A covered walkway offers shelter from sun and rain."
+      }
+    },
+    "observationJa": "建物の一階に連なるアーチ",
+    "observationEn": "Repeated arches along ground-floor buildings",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Havana_and_its_Fortification_System-109115.jpg",
+    "photoReview": {
+      "location": "Old Havana and its Fortification System-109115",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-ht-015",
+    "country": "ht",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sans-Souci_Palace,_National_History_Park,_Haiti.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ht-2.jpg",
+      "sha256": "444f51ee8c65383b9d6710604b8c44d0ec7d6b83325072bb35cfb08bd64e686b"
+    },
+    "prompt": "サン・スーシ宮殿には屋根が失われた部分が見える。元の建物の形を調べるために最も役立つ資料は？",
+    "choices": [
+      "現在の空の色",
+      "観光客の人数だけ",
+      "古い図面・写真と残存構造の記録",
+      "画像のファイル名"
+    ],
+    "correctIndex": 2,
+    "explanation": "古い図面や写真、残存する構造の記録を組み合わせると、失われた部分を推定できます。",
+    "translations": {
+      "en": {
+        "prompt": "Parts of the roof are missing from Sans-Souci Palace. What evidence would best help reconstruct its original form?",
+        "choices": [
+          "Present sky color",
+          "Only visitor numbers",
+          "Historic plans, photos and records of surviving structures",
+          "Image filename"
+        ],
+        "explanation": "Historic drawings and photos combined with surviving structures help reconstruct missing parts."
+      }
+    },
+    "observationJa": "屋根を失った宮殿の遺構",
+    "observationEn": "Palace ruins with missing roof sections",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sans-Souci_Palace,_National_History_Park,_Haiti.jpg",
+    "photoReview": {
+      "location": "Sans-Souci Palace",
+      "author": "Didier Moïse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-jm-016",
+    "country": "jm",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dunn%27s_River_Falls,_Ocho_Rios,_Jamaica.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jm-2.jpg",
+      "sha256": "1455215d3b1370b32cb32a0d4b0a5fc4502ba3207998ac380ffec3428bc6eea4"
+    },
+    "prompt": "ダンズリバー滝では水が何段もの岩の上を流れている。ひとつの大きな垂直の滝との写真上の違いは？",
+    "choices": [
+      "水が空へ上る",
+      "水が全く動かない",
+      "地面がすべて水平である",
+      "水が複数の段差を通る"
+    ],
+    "correctIndex": 3,
+    "explanation": "段状の地形では水が複数の小さな落差を通ります。",
+    "translations": {
+      "en": {
+        "prompt": "How does Dunn's River Falls visibly differ from a single large vertical waterfall?",
+        "choices": [
+          "Water rises into the sky",
+          "Water does not move",
+          "The ground is entirely level",
+          "Water passes over multiple drops"
+        ],
+        "explanation": "Water passes over several smaller drops in a stepped landscape."
+      }
+    },
+    "observationJa": "段状の岩を流れる水",
+    "observationEn": "Water flowing across rock steps",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Dunn%27s_River_Falls,_Ocho_Rios,_Jamaica.jpg",
+    "photoReview": {
+      "location": "Dunn's River Falls",
+      "author": "User: (WT-shared) Bz3rk at  wts wikivoyage",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-na-017",
+    "country": "na",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei,_Namibia,_2018-08-06,_DD_040.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/na-2.jpg",
+      "sha256": "1f8487dabc8c1808eb45928830ac339df5c09b4264bd265c6acbe896d2648f0b"
+    },
+    "prompt": "ソススフレイの砂丘の形が一日ではなく数年間でどう変わったかを調べるために、どの写真の組合せが適切？",
+    "choices": [
+      "同じ地点・方向から数年にわたり撮影した写真",
+      "同じ日の連写だけ",
+      "別の国の砂丘の写真だけ",
+      "撮影日が不明な画像だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "同じ地点・方向で長期間にわたって撮影した画像を比較すると、地形の変化を追いやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "Which photographs would help study changes in the dunes over several years rather than one day?",
+        "choices": [
+          "Photos from the same viewpoint across several years",
+          "Only a burst taken on one day",
+          "Only dunes in another country",
+          "Only undated images"
+        ],
+        "explanation": "Images taken from the same viewpoint over years support comparison of dune shapes."
+      }
+    },
+    "observationJa": "光と影が浮かぶ砂丘",
+    "observationEn": "Dunes with illuminated and shaded slopes",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei,_Namibia,_2018-08-06,_DD_040.jpg",
+    "photoReview": {
+      "location": "Sossusvlei, Namibia, 2018-08-06, DD 040",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-zw-018",
+    "country": "zw",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Island_in_the_Zambezi_River_at_Mana_Pools_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zw-2.jpg",
+      "sha256": "a0d949a5d0b63926f7aa71f475e2fe1474af8493dc45738a47142dc365bc5c5f"
+    },
+    "prompt": "マナ・プールズの写真では水辺の木の根元が水に近い。この木が一年中水に囲まれているかを確かめるには？",
+    "choices": [
+      "別の木を一度見る",
+      "同じ木を異なる季節に観察する",
+      "葉の色だけで決める",
+      "木の名前だけを調べる"
+    ],
+    "correctIndex": 1,
+    "explanation": "季節により水位が変化することがあるため、同じ木を異なる季節に観察します。",
+    "translations": {
+      "en": {
+        "prompt": "How could you test whether these Mana Pools trees are surrounded by water throughout the year?",
+        "choices": [
+          "View a different tree once",
+          "Observe the same trees in different seasons",
+          "Decide from leaf color alone",
+          "Look up only the tree name"
+        ],
+        "explanation": "Water levels can vary by season, so revisit the same trees across seasons."
+      }
+    },
+    "observationJa": "水辺の木と水面",
+    "observationEn": "Trees at the water's edge",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Island_in_the_Zambezi_River_at_Mana_Pools_National_Park.jpg",
+    "photoReview": {
+      "location": "Mana Pools National Park",
+      "author": "Babakathy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-tz-019",
+    "country": "tz",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tz-2.jpg",
+      "sha256": "76bc3467632d273eb2b6d070ab777e3a02b6e7bcb2dc58e60fcf8b66a2114187"
+    },
+    "prompt": "キリマンジャロと日本の富士山の雪を写真で比較する。雪が残る期間を公平に比べるには？",
+    "choices": [
+      "一枚の写真の白さだけを比べる",
+      "山の名前を比べる",
+      "両方の山で一年間同じ基準で積雪を観測する",
+      "観光客数だけを調べる"
+    ],
+    "correctIndex": 2,
+    "explanation": "それぞれの山で年間を通じて同じ基準の積雪観測を行い、雪がある日数などを比べます。",
+    "translations": {
+      "en": {
+        "prompt": "How could you fairly compare how long snow remains on Kilimanjaro and Mount Fuji?",
+        "choices": [
+          "Compare whiteness in a single photo",
+          "Compare mountain names",
+          "Use consistent year-round snow observations at both mountains",
+          "Only count visitors"
+        ],
+        "explanation": "Use consistent snow observations across a full year at each mountain."
+      }
+    },
+    "observationJa": "山頂付近に雪がある山",
+    "observationEn": "Mountain with snow near the summit",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+    "photoReview": {
+      "location": "Kilimanjaro National Park",
+      "author": "Sergey Pesterev",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-sd-020",
+    "country": "sd",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archaeological_Sites_of_the_Island_of_Meroe-114973.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sd-2.jpg",
+      "sha256": "f4451520073d4cd838ab270c6d12fcbcad06bfabeb35a28cea9e95a646879af1"
+    },
+    "prompt": "メロエのピラミッドの写真には頂部が欠けた建物も見える。文化財の修復で新しい石を加える場合に重要なのは？",
+    "choices": [
+      "根拠なくすべて同じ形にする",
+      "古い石をすべて捨てる",
+      "記録を残さない",
+      "元の状態の証拠を確認して追加部分を記録する"
+    ],
+    "correctIndex": 3,
+    "explanation": "元の状態を示す証拠を確認し、追加部分を記録することで、歴史的な資料としての価値を守ります。",
+    "translations": {
+      "en": {
+        "prompt": "Some Meroë pyramids have missing tops. What is important if new stone is added during conservation?",
+        "choices": [
+          "Make every building identical without evidence",
+          "Discard all old stones",
+          "Keep no records",
+          "Check evidence of original form and document additions"
+        ],
+        "explanation": "Evidence of the original state and records of additions preserve historical integrity."
+      }
+    },
+    "observationJa": "頂部が欠けたピラミッド群",
+    "observationEn": "Pyramids with some missing upper portions",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Archaeological_Sites_of_the_Island_of_Meroe-114973.jpg",
+    "photoReview": {
+      "location": "Archaeological Sites of the Island of Meroe-114973",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-sa-021",
+    "country": "sa",
+    "gradeBand": "high",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_at_Hegra_(Madain_Salih),_Saudi_Arabia_(3).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sa-2.jpg",
+      "sha256": "5e588a03b15075acc5f2d335300ac6daa01a830880dab575369356c12adae9fa"
+    },
+    "prompt": "ヘグラの写真には岩の表面に大小のくぼみが多数見える。地形を説明する英文として最も適切なのは？",
+    "choices": [
+      "The rock surface contains numerous hollows.",
+      "The rock is polished perfectly smooth.",
+      "The rock is entirely covered in ice.",
+      "The rock is made of transparent glass."
+    ],
+    "correctIndex": 0,
+    "explanation": "hollows はくぼみを意味します。写真の岩の表面には大小のくぼみが見えます。",
+    "translations": {
+      "en": {
+        "prompt": "Which sentence best describes the surface of the rock in this Hegra photo?",
+        "choices": [
+          "The rock surface contains numerous hollows.",
+          "The rock is polished perfectly smooth.",
+          "The rock is entirely covered in ice.",
+          "The rock is made of transparent glass."
+        ],
+        "explanation": "Hollows are depressions in a surface, visible here in different sizes."
+      }
+    },
+    "observationJa": "多数のくぼみがある岩の表面",
+    "observationEn": "Rock surface with many hollows",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_at_Hegra_(Madain_Salih),_Saudi_Arabia_(3).jpg",
+    "photoReview": {
+      "location": "Landscape at Hegra (Madain Salih), Saudi Arabia (3)",
+      "author": "Richard Mortel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-qa-022",
+    "country": "qa",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khor_Al_Adaid_Inland_Sea_and_desert_in_Katar.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/qa-2.jpg",
+      "sha256": "257106bc11254b8f976c5b47b76a9d12a297f7d022fb4f09a732d12bbec62ef5"
+    },
+    "prompt": "ホール・アル・ウデイドの写真には車両の走行跡が多数残る。車両の通行が地表の環境に与える影響を検証するには？",
+    "choices": [
+      "車の色だけを調べる",
+      "走行のある場所とない場所の土壌や植生を同じ方法で比較する",
+      "空の面積だけを測る",
+      "すべての跡を自然現象とみなす"
+    ],
+    "correctIndex": 1,
+    "explanation": "通行のある場所とない場所を比較し、土壌の硬さや植生などを同じ方法で測定します。",
+    "translations": {
+      "en": {
+        "prompt": "Many vehicle tracks appear in this Khor Al Adaid photo. How could their environmental impact be tested?",
+        "choices": [
+          "Check only vehicle colors",
+          "Compare soil and vegetation in traveled and untraveled areas consistently",
+          "Measure only the sky",
+          "Assume every track is natural"
+        ],
+        "explanation": "Compare traveled and untraveled areas using standardized measurements of soil and vegetation."
+      }
+    },
+    "observationJa": "砂地に重なる車両の跡",
+    "observationEn": "Overlapping vehicle tracks in sand",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Khor_Al_Adaid_Inland_Sea_and_desert_in_Katar.jpg",
+    "photoReview": {
+      "location": "Khor Al Adaid",
+      "author": "FLASHPACKER TRAVELGUIDE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-bh-023",
+    "country": "bh",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_March_2015.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bh-2.jpg",
+      "sha256": "762e3777f2b392bfbb34d3558934b45302c5b86ab07482e016a114a47e335ace"
+    },
+    "prompt": "バーレーン要塞の写真では石造建築と遠方の高層建築が同時に見える。この位置関係を都市の地理として正確に把握するには？",
+    "choices": [
+      "空の色だけ",
+      "建物の名前の長さ",
+      "両方の位置と周辺土地利用を示した地図",
+      "写真の画素数"
+    ],
+    "correctIndex": 2,
+    "explanation": "地図上に両者の位置を示すと、方向や距離、周辺の土地利用が確認できます。",
+    "translations": {
+      "en": {
+        "prompt": "The Bahrain Fort photo shows a stone fort and distant high-rises. What would accurately establish their spatial relationship?",
+        "choices": [
+          "Only sky color",
+          "Length of building names",
+          "A map locating both and surrounding land uses",
+          "Image pixel count"
+        ],
+        "explanation": "A map locating both features reveals direction, distance and surrounding land use."
+      }
+    },
+    "observationJa": "要塞と遠方の高層建築",
+    "observationEn": "Fort and distant high-rise buildings",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_March_2015.JPG",
+    "photoReview": {
+      "location": "Bahrain Fort March 2015",
+      "author": "Martin Falbisoner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-ir-024",
+    "country": "ir",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naqsh-e-jahan.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ir-2.jpg",
+      "sha256": "95c6de27b1261f373fcfe04f63bf4218e571bfb4103767659d9cd9cfe2106a12"
+    },
+    "prompt": "ナクシェ・ジャハーン広場には緑地と建物に囲まれた大きな空間が見える。この公共空間の現代の使われ方を理解するために必要な調査は？",
+    "choices": [
+      "芝生の色だけ",
+      "建物の高さだけ",
+      "写真の撮影機材だけ",
+      "利用者の活動・時間帯の観察と住民の意見"
+    ],
+    "correctIndex": 3,
+    "explanation": "利用者の活動や利用時間帯、地域住民の意見を調べることで、写真だけでは分からない公共空間の役割が見えてきます。",
+    "translations": {
+      "en": {
+        "prompt": "What research would help explain how the large open green space in Naqsh-e Jahan Square is used today?",
+        "choices": [
+          "Only lawn color",
+          "Only building heights",
+          "Only camera equipment",
+          "Observe activities and times and gather residents' perspectives"
+        ],
+        "explanation": "Observations of activities and times, along with residents' perspectives, reveal how public space functions."
+      }
+    },
+    "observationJa": "建物に囲まれた広い緑地",
+    "observationEn": "Large green space surrounded by buildings",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Naqsh-e-jahan.jpg",
+    "photoReview": {
+      "location": "Naqsh-e Jahan Square",
+      "author": "Ebrdarab",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-tm-025",
+    "country": "tm",
+    "gradeBand": "high",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KonyeUrgenchMausoleum.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tm-2.jpg",
+      "sha256": "3c7562b4ab226f7f2ecc4c62c40dc39ccee9f24c3155eb840182dd05e74f832b"
+    },
+    "prompt": "クニャ・ウルゲンチの建物の先端が細くなる円すい形の屋根を表す英文は？",
+    "choices": [
+      "A conical roof",
+      "A flat rectangular roof",
+      "A spherical window",
+      "A horizontal bridge"
+    ],
+    "correctIndex": 0,
+    "explanation": "conical は円すい形のという意味です。写真の屋根は上に向かって細くなっています。",
+    "translations": {
+      "en": {
+        "prompt": "Which phrase best describes the tapering cone-like roof in this Kunya-Urgench photo?",
+        "choices": [
+          "A conical roof",
+          "A flat rectangular roof",
+          "A spherical window",
+          "A horizontal bridge"
+        ],
+        "explanation": "Conical means shaped like a cone."
+      }
+    },
+    "observationJa": "上に向かって細くなる屋根",
+    "observationEn": "Roof tapering toward its top",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:KonyeUrgenchMausoleum.jpg",
+    "photoReview": {
+      "location": "Kunya-Urgench",
+      "author": "Doron",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-af-026",
+    "country": "af",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cultural_Landscape_and_Archaeological_Remains_of_the_Bamiyan_Valley-109157.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/af-2.jpg",
+      "sha256": "a0b45a45e90076b74af412c921984ed4aedf85a41c837aee130dceae0615d888"
+    },
+    "prompt": "バーミヤンの崖とその下の農地を、日本の山間の農地と比較する。水の供給方法を理解するために共通して確認すべき資料は？",
+    "choices": [
+      "屋根の色だけ",
+      "地形・水源・水路の位置と水利用の記録",
+      "国旗の形",
+      "山の名前だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "地形、水源、水路の配置や利用記録から、地域ごとの農業用水の仕組みを比較できます。",
+    "translations": {
+      "en": {
+        "prompt": "What shared evidence helps compare water supply to the farmland below Bamiyan's cliffs and farmland in Japanese mountain areas?",
+        "choices": [
+          "Only roof colors",
+          "Terrain, water sources, channels and water-use records",
+          "National flag shapes",
+          "Only mountain names"
+        ],
+        "explanation": "Terrain, sources, channels and records of water use reveal irrigation systems."
+      }
+    },
+    "observationJa": "崖の下に広がる耕地",
+    "observationEn": "Cultivated land below cliffs",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Cultural_Landscape_and_Archaeological_Remains_of_the_Bamiyan_Valley-109157.jpg",
+    "photoReview": {
+      "location": "Cultural Landscape and Archaeological Remains of the Bamiyan Valley-109157",
+      "author": "Alessandro Balsamo",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-mm-027",
+    "country": "mm",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bagan,_Myanmar,_Htilominlo_Temple_and_other_Buddhist_stupas_in_Bagan_plain.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mm-2.jpg",
+      "sha256": "270b5d13a36c46ede607ed0988be25a0ba87eb90d5f1f0469ad23c0202d293ff"
+    },
+    "prompt": "バガンのれんが造りの仏教建築と日本の木造寺院を比較する。地震による損傷の違いを研究するために重要な資料は？",
+    "choices": [
+      "屋根の色だけ",
+      "参拝者の国籍",
+      "建材・接合方法・構造と地震被害の記録",
+      "寺院名の文字数"
+    ],
+    "correctIndex": 2,
+    "explanation": "建材の性質、接合方法、建物の構造、地震動と損傷の記録を合わせて分析します。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence helps compare earthquake damage to brick Buddhist buildings in Bagan and wooden temples in Japan?",
+        "choices": [
+          "Only roof colors",
+          "Visitors' nationalities",
+          "Materials, connections, structures and earthquake damage records",
+          "Length of temple names"
+        ],
+        "explanation": "Material properties, connections, structural design and earthquake damage records help explain differences."
+      }
+    },
+    "observationJa": "れんが造りの仏教建築",
+    "observationEn": "Brick Buddhist structures",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bagan,_Myanmar,_Htilominlo_Temple_and_other_Buddhist_stupas_in_Bagan_plain.jpg",
+    "photoReview": {
+      "location": "Bagan, Myanmar, Htilominlo Temple and other Buddhist stupas in Bagan plain",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-th-028",
+    "country": "th",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%A8%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%83%E0%B8%99%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B9%82%E0%B8%9E%E0%B8%98%E0%B8%B4%E0%B9%8C.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/th-2.jpg",
+      "sha256": "b7f85892314dfe9c55acf0c2a2048a9226b18bf56c3fdaf94bcd16acfb9382b9"
+    },
+    "prompt": "アユタヤの仏頭は木の根に囲まれている。この状態が形成された順序を調べる際、最も有用な時系列資料は？",
+    "choices": [
+      "現在の写真の拡大画像だけ",
+      "観光客数だけ",
+      "木の色だけ",
+      "年代が確かな写真と保存記録"
+    ],
+    "correctIndex": 3,
+    "explanation": "年代が確かな写真や保存記録を比較すると、根と仏頭の位置関係が時間とともにどう変化したか研究できます。",
+    "translations": {
+      "en": {
+        "prompt": "What chronological evidence would best help investigate how roots came to surround this Buddha head at Ayutthaya?",
+        "choices": [
+          "Only an enlarged current photo",
+          "Only visitor counts",
+          "Only tree color",
+          "Dated photos and conservation records"
+        ],
+        "explanation": "Dated photographs and conservation records can trace changes in the relationship between the roots and sculpture."
+      }
+    },
+    "observationJa": "木の根に囲まれた仏頭",
+    "observationEn": "Buddha head surrounded by tree roots",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%A8%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%83%E0%B8%99%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B9%82%E0%B8%9E%E0%B8%98%E0%B8%B4%E0%B9%8C.jpg",
+    "photoReview": {
+      "location": "เศียรพระพุทธรูปในรากโพธิ์",
+      "author": "Siripatwongpin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-ug-029",
+    "country": "ug",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rwenzori_Mountains_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ug-2.jpg",
+      "sha256": "e599b72ae5eff143ad0c99cc0fd7fb0fc271c57b98f6fcc4c7740ef5b56d30f3"
+    },
+    "prompt": "ルウェンゾリ山地の写真では谷の一部が影に入っている。日照時間を調べる際、単に一枚の写真から判断せずに用いるべき資料は？",
+    "choices": [
+      "地形・季節ごとの太陽の位置・日照観測記録",
+      "写真の縦横比だけ",
+      "山名の文字数",
+      "岩の色だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "地形と季節ごとの太陽の位置、日照の観測記録を用いると、谷の各地点の日照時間を比較できます。",
+    "translations": {
+      "en": {
+        "prompt": "Part of this Rwenzori valley is in shade. What evidence helps estimate sunshine duration beyond one photograph?",
+        "choices": [
+          "Terrain, seasonal solar positions and sunshine records",
+          "Only image aspect ratio",
+          "Length of mountain names",
+          "Only rock color"
+        ],
+        "explanation": "Terrain, seasonal solar positions and sunshine observations support estimates."
+      }
+    },
+    "observationJa": "影が落ちる谷と山地",
+    "observationEn": "Mountain valley with shaded areas",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Rwenzori_Mountains_National_Park.jpg",
+    "photoReview": {
+      "location": "Rwenzori Mountains National Park",
+      "author": "GarethBessant",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent5-b13-za-030",
+    "country": "za",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-Section_courtyard,_Maximum_Security_Prison,_Robben_Island_(01).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/za-2.jpg",
+      "sha256": "5b3bcb307c5cb7bc1b2d7ad98b7425540f9fc2c62f3287a1927b211f314ae340"
+    },
+    "prompt": "ロベン島の刑務所の中庭には高い壁と植栽が見える。この場所の使われ方が時代によって変化したかを調べるために、写真と照合する資料は？",
+    "choices": [
+      "壁の色だけ",
+      "年代の確かな写真・施設の利用規則・当時の証言",
+      "写真の画素数",
+      "現在の天気だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "年代の確かな写真、施設の利用規則や当時の人々の証言を照合すると、空間の利用の変化を調べられます。",
+    "translations": {
+      "en": {
+        "prompt": "High walls and plants appear in this Robben Island prison courtyard. What evidence would help determine whether the use of the courtyard changed over time?",
+        "choices": [
+          "Only wall color",
+          "Dated photos, facility rules and first-person accounts",
+          "Image pixel count",
+          "Only current weather"
+        ],
+        "explanation": "Dated photographs, facility rules and first-person accounts can help reconstruct changes in the use of the space."
+      }
+    },
+    "observationJa": "壁に囲まれた刑務所の中庭",
+    "observationEn": "Prison courtyard enclosed by high walls",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:B-Section_courtyard,_Maximum_Security_Prison,_Robben_Island_(01).jpg",
+    "photoReview": {
+      "location": "B-Section courtyard, Maximum Security Prison, Robben Island (01)",
+      "author": "Moheen Reeyad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "actual-local-jpeg-viewed-agent5",
+      "reviewDate": "2026-12-11"
+    }
+  }
+]
