@@ -64608,5 +64608,1589 @@
       "reviewDate": "2026-12-10"
     },
     "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-ar-1",
+    "country": "ar",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:017_Iguazu_Falls_Argentina_side_-_Iguaz%C3%BA_National_Park_landscape.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ar-2.jpg",
+      "sha256": "fa10036ba92730ebceb72696447f8419617f419a52c1b629d7a7c8b6ef9c2871"
+    },
+    "prompt": "イグアスの たきを つくる みずは どの かわから ながれて きますか？",
+    "choices": [
+      "イグアスがわ",
+      "アマゾンがわ",
+      "ナイルがわ",
+      "テムズがわ"
+    ],
+    "correctIndex": 0,
+    "explanation": "イグアス川の水が滝となって落ちます。",
+    "translations": {
+      "en": {
+        "prompt": "Which river feeds Iguazú Falls?",
+        "choices": [
+          "Iguazú River",
+          "Amazon River",
+          "Nile River",
+          "Thames River"
+        ],
+        "explanation": "The falls are formed by the Iguazú River."
+      }
+    },
+    "observationJa": "アルゼンチンの景観（017 Iguazu Falls Argentina side - Iguazú National Park landscape）",
+    "observationEn": "017 Iguazu Falls Argentina side - Iguazú National Park landscape",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/303",
+    "photoReview": {
+      "location": "017 Iguazu Falls Argentina side - Iguazú National Park landscape",
+      "author": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-ar-2",
+    "country": "ar",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:017_Iguazu_Falls_Argentina_side_-_Iguaz%C3%BA_National_Park_landscape.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ar-2.jpg",
+      "sha256": "fa10036ba92730ebceb72696447f8419617f419a52c1b629d7a7c8b6ef9c2871"
+    },
+    "prompt": "イグアス国立公園は1934年に設立され、1984年に世界遺産に登録されました。何年の間隔がありますか？",
+    "choices": [
+      "70年",
+      "50年",
+      "40年",
+      "60年"
+    ],
+    "correctIndex": 1,
+    "explanation": "1984−1934＝50年です。",
+    "translations": {
+      "en": {
+        "prompt": "Iguazú National Park was established in 1934 and listed in 1984. How many years elapsed?",
+        "choices": [
+          "70 years",
+          "50 years",
+          "40 years",
+          "60 years"
+        ],
+        "explanation": "1984 minus 1934 equals 50."
+      }
+    },
+    "observationJa": "アルゼンチンの景観（017 Iguazu Falls Argentina side - Iguazú National Park landscape）",
+    "observationEn": "017 Iguazu Falls Argentina side - Iguazú National Park landscape",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/303",
+    "photoReview": {
+      "location": "017 Iguazu Falls Argentina side - Iguazú National Park landscape",
+      "author": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-ar-3",
+    "country": "ar",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:017_Iguazu_Falls_Argentina_side_-_Iguaz%C3%BA_National_Park_landscape.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ar-2.jpg",
+      "sha256": "fa10036ba92730ebceb72696447f8419617f419a52c1b629d7a7c8b6ef9c2871"
+    },
+    "prompt": "アルゼンチンと日本は1898年に外交関係を樹立しました。当時の日本はどの時代ですか？",
+    "choices": [
+      "江戸時代",
+      "昭和時代",
+      "明治時代",
+      "大正時代"
+    ],
+    "correctIndex": 2,
+    "explanation": "1898年は明治31年です。",
+    "translations": {
+      "en": {
+        "prompt": "Japan and Argentina established diplomatic relations in 1898. Which Japanese era was it?",
+        "choices": [
+          "Edo",
+          "Shōwa",
+          "Meiji",
+          "Taishō"
+        ],
+        "explanation": "1898 was the 31st year of Meiji."
+      }
+    },
+    "observationJa": "アルゼンチンの景観（017 Iguazu Falls Argentina side - Iguazú National Park landscape）",
+    "observationEn": "017 Iguazu Falls Argentina side - Iguazú National Park landscape",
+    "contentSourceUrl": "https://www.mofa.go.jp/region/latin/argentine/data.html",
+    "photoReview": {
+      "location": "017 Iguazu Falls Argentina side - Iguazú National Park landscape",
+      "author": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-dk-4",
+    "country": "dk",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roskilde_Cathedral_dk.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dk-2.jpg",
+      "sha256": "7f65bdfe13a22d3091e6f90707265481a3953ea66f5b5055f9ecd62f2706c961"
+    },
+    "prompt": "ロスキレだいせいどうを しょうかいします。tower は どんな たてもの？",
+    "choices": [
+      "はし",
+      "トンネル",
+      "へい",
+      "とう"
+    ],
+    "correctIndex": 3,
+    "explanation": "tower は たかく そびえる とうです。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of structure is a tower at a cathedral?",
+        "choices": [
+          "A bridge",
+          "A tunnel",
+          "A wall",
+          "A tower"
+        ],
+        "explanation": "A tower is a tall structure."
+      }
+    },
+    "observationJa": "ロスキレ大聖堂",
+    "observationEn": "Roskilde Cathedral",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/695",
+    "photoReview": {
+      "location": "Roskilde Cathedral",
+      "author": "FaceMePLS from The Hague, The Netherlands",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-dk-5",
+    "country": "dk",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roskilde_Cathedral_dk.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dk-2.jpg",
+      "sha256": "7f65bdfe13a22d3091e6f90707265481a3953ea66f5b5055f9ecd62f2706c961"
+    },
+    "prompt": "ロスキレ大聖堂はデンマークのどの文化的伝統と深く関係していますか？",
+    "choices": [
+      "王室の人々の埋葬",
+      "議会選挙の開票",
+      "造船技術の継承",
+      "大学の入学式"
+    ],
+    "correctIndex": 0,
+    "explanation": "大聖堂には歴代の王室の人々の墓があります。",
+    "translations": {
+      "en": {
+        "prompt": "Which Danish tradition is closely associated with Roskilde Cathedral?",
+        "choices": [
+          "Burial of royalty",
+          "Counting election votes",
+          "Teaching shipbuilding",
+          "University admission ceremonies"
+        ],
+        "explanation": "The cathedral contains royal tombs."
+      }
+    },
+    "observationJa": "ロスキレ大聖堂",
+    "observationEn": "Roskilde Cathedral",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/695",
+    "photoReview": {
+      "location": "Roskilde Cathedral",
+      "author": "FaceMePLS from The Hague, The Netherlands",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-dk-6",
+    "country": "dk",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roskilde_Cathedral_dk.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dk-2.jpg",
+      "sha256": "7f65bdfe13a22d3091e6f90707265481a3953ea66f5b5055f9ecd62f2706c961"
+    },
+    "prompt": "日本とデンマークが1867年に締結した条約の主な分野は何でしたか？",
+    "choices": [
+      "共通通貨の導入",
+      "友好・通商・航海",
+      "宇宙開発・衛星通信",
+      "大学入試の統一"
+    ],
+    "correctIndex": 1,
+    "explanation": "友好・通商・航海を扱う条約が外交使節の交換につながりました。",
+    "translations": {
+      "en": {
+        "prompt": "What were the main areas of the 1867 Denmark–Japan treaty?",
+        "choices": [
+          "A common currency",
+          "Friendship, commerce and navigation",
+          "Space exploration and satellites",
+          "Unified university admission"
+        ],
+        "explanation": "The treaty covered friendship, trade and navigation."
+      }
+    },
+    "observationJa": "ロスキレ大聖堂",
+    "observationEn": "Roskilde Cathedral",
+    "contentSourceUrl": "https://www.mofa.go.jp/region/europe/denmark/data.html",
+    "photoReview": {
+      "location": "Roskilde Cathedral",
+      "author": "FaceMePLS from The Hague, The Netherlands",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-in-7",
+    "country": "in",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Lotus_Mahal.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/in-2.jpg",
+      "sha256": "38dbfa8bd96a0652a3b0ce78c5fabd8759b862c8183aa0a1bd8282dd31b94f70"
+    },
+    "prompt": "ハンピの たてものを しょうかいします。arch は どんな かたち？",
+    "choices": [
+      "まるい たま",
+      "とがった ぼう",
+      "ゆみの ような かたち",
+      "まっすぐな せん"
+    ],
+    "correctIndex": 2,
+    "explanation": "arch は ゆみの ように まがった こうぞうです。",
+    "translations": {
+      "en": {
+        "prompt": "What shape does an architectural arch have?",
+        "choices": [
+          "A round ball",
+          "A pointed stick",
+          "A curved bow-like shape",
+          "A straight line"
+        ],
+        "explanation": "An arch is a curved structure spanning an opening."
+      }
+    },
+    "observationJa": "ハンピの建造物群",
+    "observationEn": "Group of Monuments at Hampi",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/241",
+    "photoReview": {
+      "location": "Group of Monuments at Hampi",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-in-8",
+    "country": "in",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Lotus_Mahal.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/in-2.jpg",
+      "sha256": "38dbfa8bd96a0652a3b0ce78c5fabd8759b862c8183aa0a1bd8282dd31b94f70"
+    },
+    "prompt": "ハンピの遺跡があるインド南部の州は？",
+    "choices": [
+      "パンジャーブ州",
+      "アッサム州",
+      "ビハール州",
+      "カルナータカ州"
+    ],
+    "correctIndex": 3,
+    "explanation": "ハンピはカルナータカ州にあります。",
+    "translations": {
+      "en": {
+        "prompt": "Which southern Indian state contains Hampi?",
+        "choices": [
+          "Punjab",
+          "Assam",
+          "Bihar",
+          "Karnataka"
+        ],
+        "explanation": "Hampi lies in Karnataka."
+      }
+    },
+    "observationJa": "ハンピの建造物群",
+    "observationEn": "Group of Monuments at Hampi",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/241",
+    "photoReview": {
+      "location": "Group of Monuments at Hampi",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-in-9",
+    "country": "in",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Lotus_Mahal.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/in-2.jpg",
+      "sha256": "38dbfa8bd96a0652a3b0ce78c5fabd8759b862c8183aa0a1bd8282dd31b94f70"
+    },
+    "prompt": "ハンピでかつて使われた水路のうち、水が自然に流れる経路を推定するために重要な資料は？",
+    "choices": [
+      "水路跡の標高と地形の傾斜",
+      "寺院の名称と建築年代だけ",
+      "観光客の人数",
+      "入口の装飾"
+    ],
+    "correctIndex": 0,
+    "explanation": "重力による水の流れには高低差が重要です。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence helps reconstruct gravity-fed water channels at Hampi?",
+        "choices": [
+          "Channel elevations and terrain slopes",
+          "Temple names and dates alone",
+          "Visitor numbers",
+          "Entrance decorations"
+        ],
+        "explanation": "Gravity-driven water flow depends on elevation and slope."
+      }
+    },
+    "observationJa": "ハンピの建造物群",
+    "observationEn": "Group of Monuments at Hampi",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/241",
+    "photoReview": {
+      "location": "Group of Monuments at Hampi",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-vn-10",
+    "country": "vn",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoi_An_Ancient_town_(98823).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vn-2.jpg",
+      "sha256": "a7a964686e3776f70482d95c2a5ffba3fb8edcde69f205cb71dd68023ac25548"
+    },
+    "prompt": "ホイアンのような むかしの まちの しょうにんは どんな しごとを していましたか？",
+    "choices": [
+      "いえを たてる",
+      "ものを うりかったり する",
+      "てがみを はいたつする",
+      "びょうきの ひとを みる"
+    ],
+    "correctIndex": 1,
+    "explanation": "しょうにんは ものの うりかいを しごとに します。",
+    "translations": {
+      "en": {
+        "prompt": "What was the main work of merchants in historic Hoi An?",
+        "choices": [
+          "Constructing houses",
+          "Buying and selling goods",
+          "Delivering letters",
+          "Treating patients"
+        ],
+        "explanation": "Merchants earn their living through trade."
+      }
+    },
+    "observationJa": "ホイアン古都",
+    "observationEn": "Hoi An Ancient Town",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/948",
+    "photoReview": {
+      "location": "Hoi An Ancient Town",
+      "author": "Andre Hospers",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-vn-11",
+    "country": "vn",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoi_An_Ancient_town_(98823).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vn-2.jpg",
+      "sha256": "a7a964686e3776f70482d95c2a5ffba3fb8edcde69f205cb71dd68023ac25548"
+    },
+    "prompt": "ホイアン（UTC+7）で金曜18時30分から45分間の交流発表が行われます。日本（UTC+9）で終了する時刻は？",
+    "choices": [
+      "金曜19時15分",
+      "金曜22時15分",
+      "金曜21時15分",
+      "金曜20時15分"
+    ],
+    "correctIndex": 2,
+    "explanation": "日本の開始時刻20時30分に45分を加えます。",
+    "translations": {
+      "en": {
+        "prompt": "A 45-minute presentation begins in Hoi An (UTC+7) at 18:30 Friday. When does it finish in Japan (UTC+9)?",
+        "choices": [
+          "19:15 Friday",
+          "22:15 Friday",
+          "21:15 Friday",
+          "20:15 Friday"
+        ],
+        "explanation": "Add two hours and then 45 minutes."
+      }
+    },
+    "observationJa": "ホイアン古都",
+    "observationEn": "Hoi An Ancient Town",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/948",
+    "photoReview": {
+      "location": "Hoi An Ancient Town",
+      "author": "Andre Hospers",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-vn-12",
+    "country": "vn",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoi_An_Ancient_town_(98823).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vn-2.jpg",
+      "sha256": "a7a964686e3776f70482d95c2a5ffba3fb8edcde69f205cb71dd68023ac25548"
+    },
+    "prompt": "ホイアンの歴史地区で建物の商業利用と住民の暮らしの変化を調べるには？",
+    "choices": [
+      "観光案内の写真だけ",
+      "宿泊料金だけ",
+      "屋根の形だけ",
+      "時期別の土地利用図と住民への聞き取り"
+    ],
+    "correctIndex": 3,
+    "explanation": "用途の変化と住民の経験を組み合わせて生活への影響を検討します。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence best examines changes in commercial use and residents' lives in historic Hoi An?",
+        "choices": [
+          "Tourist brochures only",
+          "Accommodation prices only",
+          "Roof shapes only",
+          "Historical land-use maps and resident interviews"
+        ],
+        "explanation": "Land-use changes and resident experiences reveal effects on daily life."
+      }
+    },
+    "observationJa": "ホイアン古都",
+    "observationEn": "Hoi An Ancient Town",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/948",
+    "photoReview": {
+      "location": "Hoi An Ancient Town",
+      "author": "Andre Hospers",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-tr-13",
+    "country": "tr",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkey.Pamukkale025.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tr-2.jpg",
+      "sha256": "2576dbc403330bff45d2d962c703f50031f72a703584529245614213897bc876"
+    },
+    "prompt": "パムッカレの しろい だんだんの いわは、なにを ふくむ みずから できましたか？",
+    "choices": [
+      "カルシウムなどの こうぶつ",
+      "こおりの かけら",
+      "プラスチック",
+      "もくざい"
+    ],
+    "correctIndex": 0,
+    "explanation": "おんせんの みずに とけた こうぶつが たまって できました。",
+    "translations": {
+      "en": {
+        "prompt": "What did the water contain that formed Pamukkale's white terraces?",
+        "choices": [
+          "Dissolved calcium minerals",
+          "Pieces of ice",
+          "Plastic",
+          "Wood"
+        ],
+        "explanation": "Dissolved minerals accumulated to form the terraces."
+      }
+    },
+    "observationJa": "ヒエラポリス＝パムッカレ",
+    "observationEn": "Hierapolis-Pamukkale",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/485/",
+    "photoReview": {
+      "location": "Hierapolis-Pamukkale",
+      "author": "Georges Jansoone (JoJan)",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-tr-14",
+    "country": "tr",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkey.Pamukkale025.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tr-2.jpg",
+      "sha256": "2576dbc403330bff45d2d962c703f50031f72a703584529245614213897bc876"
+    },
+    "prompt": "1890年のエルトゥールル号事件は日本のどの県の沖で起きましたか？",
+    "choices": [
+      "香川県",
+      "和歌山県",
+      "新潟県",
+      "宮城県"
+    ],
+    "correctIndex": 1,
+    "explanation": "和歌山県串本沖で遭難し、地元の人々が救助に協力しました。",
+    "translations": {
+      "en": {
+        "prompt": "Off which Japanese prefecture did the 1890 Ertuğrul disaster occur?",
+        "choices": [
+          "Kagawa",
+          "Wakayama",
+          "Niigata",
+          "Miyagi"
+        ],
+        "explanation": "It occurred off Kushimoto, Wakayama, where local people helped rescue survivors."
+      }
+    },
+    "observationJa": "ヒエラポリス＝パムッカレ",
+    "observationEn": "Hierapolis-Pamukkale",
+    "contentSourceUrl": "https://www.mofa.go.jp/mofaj/area/turkey/data.html",
+    "photoReview": {
+      "location": "Hierapolis-Pamukkale",
+      "author": "Georges Jansoone (JoJan)",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-tr-15",
+    "country": "tr",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkey.Pamukkale025.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tr-2.jpg",
+      "sha256": "2576dbc403330bff45d2d962c703f50031f72a703584529245614213897bc876"
+    },
+    "prompt": "パムッカレの温泉水から生じる石灰質の堆積速度を保護区外の実験室で比較するには？",
+    "choices": [
+      "写真の明るさだけ比べる",
+      "異なる材質を異なる期間で測る",
+      "同じ材質の測定面で同期間の堆積量を測り、水質も記録する",
+      "観光客の感想を平均する"
+    ],
+    "correctIndex": 2,
+    "explanation": "測定条件をそろえ、水の条件も記録すると比較できます。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers compare mineral deposition rates using water samples in a laboratory outside Pamukkale?",
+        "choices": [
+          "Compare photo brightness only",
+          "Use different materials for unequal periods",
+          "Use comparable surfaces for equal durations and record water conditions",
+          "Average tourist opinions"
+        ],
+        "explanation": "Consistent methods make deposition rates comparable."
+      }
+    },
+    "observationJa": "ヒエラポリス＝パムッカレ",
+    "observationEn": "Hierapolis-Pamukkale",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/485/",
+    "photoReview": {
+      "location": "Hierapolis-Pamukkale",
+      "author": "Georges Jansoone (JoJan)",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-ua-16",
+    "country": "ua",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St.Sophia_Cathedral,_Kyiv,_Ukraine.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ua-1.jpg",
+      "sha256": "0d0e994cd1323b694ee6594de08eaa8cfac13b26d9ca28897b3b930fa6b8d2db"
+    },
+    "prompt": "キーウの だいせいどうを しょうかいします。mosaic は どんな びじゅつ？",
+    "choices": [
+      "おとだけの おんがく",
+      "かみを おる こうさく",
+      "ことばだけの し",
+      "ちいさな かけらを ならべた え"
+    ],
+    "correctIndex": 3,
+    "explanation": "モザイクは いしや ガラスなどを ならべて えを つくります。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of artwork is a mosaic?",
+        "choices": [
+          "Music",
+          "Paper folding",
+          "Poetry",
+          "A picture made of small pieces"
+        ],
+        "explanation": "Mosaics are made by arranging small pieces of stone or glass."
+      }
+    },
+    "observationJa": "聖ソフィア大聖堂",
+    "observationEn": "Saint Sophia Cathedral, Kyiv",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/527/",
+    "photoReview": {
+      "location": "Saint Sophia Cathedral, Kyiv",
+      "author": "Ivan Sedlovskyi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-ua-17",
+    "country": "ua",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St.Sophia_Cathedral,_Kyiv,_Ukraine.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ua-1.jpg",
+      "sha256": "0d0e994cd1323b694ee6594de08eaa8cfac13b26d9ca28897b3b930fa6b8d2db"
+    },
+    "prompt": "聖ソフィア大聖堂に残るフレスコ画は伝統的にどのように描かれますか？",
+    "choices": [
+      "湿った漆喰に顔料を塗る",
+      "紙に鉛筆で描く",
+      "金属板に線を彫る",
+      "布に糸を縫い付ける"
+    ],
+    "correctIndex": 0,
+    "explanation": "フレスコ画は湿った漆喰に顔料を塗る壁画技法です。",
+    "translations": {
+      "en": {
+        "prompt": "How is a traditional fresco such as those at Saint Sophia Cathedral made?",
+        "choices": [
+          "Applying pigment to wet plaster",
+          "Drawing on paper",
+          "Engraving metal",
+          "Sewing thread onto cloth"
+        ],
+        "explanation": "Fresco painting fixes pigments into drying plaster."
+      }
+    },
+    "observationJa": "聖ソフィア大聖堂",
+    "observationEn": "Saint Sophia Cathedral, Kyiv",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/527/",
+    "photoReview": {
+      "location": "Saint Sophia Cathedral, Kyiv",
+      "author": "Ivan Sedlovskyi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-ua-18",
+    "country": "ua",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St.Sophia_Cathedral,_Kyiv,_Ukraine.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ua-1.jpg",
+      "sha256": "0d0e994cd1323b694ee6594de08eaa8cfac13b26d9ca28897b3b930fa6b8d2db"
+    },
+    "prompt": "キーウの歴史美術を学ぶ授業で11世紀初めと18世紀初めの作品を比較します。制作時期はおよそ何年離れていますか？",
+    "choices": [
+      "1700年",
+      "700年",
+      "70年",
+      "170年"
+    ],
+    "correctIndex": 1,
+    "explanation": "7世紀は約700年です。",
+    "translations": {
+      "en": {
+        "prompt": "An art lesson compares works from the early 11th and early 18th centuries. About how far apart were they made?",
+        "choices": [
+          "1700 years",
+          "700 years",
+          "70 years",
+          "170 years"
+        ],
+        "explanation": "Seven centuries equal approximately 700 years."
+      }
+    },
+    "observationJa": "聖ソフィア大聖堂",
+    "observationEn": "Saint Sophia Cathedral, Kyiv",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/527/",
+    "photoReview": {
+      "location": "Saint Sophia Cathedral, Kyiv",
+      "author": "Ivan Sedlovskyi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-nl-19",
+    "country": "nl",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Singel_--_2015_--_7171.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nl-1.jpg",
+      "sha256": "03a7d51ef1a7410e5347dc60daaefcacb67ee353acbfb08e7cab0fe27f08b741"
+    },
+    "prompt": "アムステルダムの うんがの むこうがわへ、あるいて わたる ために つかう ものは？",
+    "choices": [
+      "えんとつ",
+      "ふんすい",
+      "はし",
+      "とう"
+    ],
+    "correctIndex": 2,
+    "explanation": "はしが あると みずの むこうへ わたれます。",
+    "translations": {
+      "en": {
+        "prompt": "What structure lets people walk across a canal in Amsterdam?",
+        "choices": [
+          "A chimney",
+          "A fountain",
+          "A bridge",
+          "A tower"
+        ],
+        "explanation": "A bridge connects opposite sides of a waterway."
+      }
+    },
+    "observationJa": "オランダの景観（Amsterdam (NL), Singel -- 2015 -- 7171）",
+    "observationEn": "Amsterdam (NL), Singel -- 2015 -- 7171",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1349",
+    "photoReview": {
+      "location": "Amsterdam (NL), Singel -- 2015 -- 7171",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-nl-20",
+    "country": "nl",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Singel_--_2015_--_7171.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nl-1.jpg",
+      "sha256": "03a7d51ef1a7410e5347dc60daaefcacb67ee353acbfb08e7cab0fe27f08b741"
+    },
+    "prompt": "江戸時代にオランダ商館が置かれた出島は、日本のどの都市にありましたか？",
+    "choices": [
+      "金沢",
+      "仙台",
+      "松本",
+      "長崎"
+    ],
+    "correctIndex": 3,
+    "explanation": "1641年に商館が平戸から長崎の出島に移されました。",
+    "translations": {
+      "en": {
+        "prompt": "In which Japanese city was Dejima, the Edo-period Dutch trading post?",
+        "choices": [
+          "Kanazawa",
+          "Sendai",
+          "Matsumoto",
+          "Nagasaki"
+        ],
+        "explanation": "The Dutch trading post moved from Hirado to Dejima in 1641."
+      }
+    },
+    "observationJa": "オランダの景観（Amsterdam (NL), Singel -- 2015 -- 7171）",
+    "observationEn": "Amsterdam (NL), Singel -- 2015 -- 7171",
+    "contentSourceUrl": "https://nagasakidejima.jp/english/history/",
+    "photoReview": {
+      "location": "Amsterdam (NL), Singel -- 2015 -- 7171",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-nl-21",
+    "country": "nl",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Singel_--_2015_--_7171.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nl-1.jpg",
+      "sha256": "03a7d51ef1a7410e5347dc60daaefcacb67ee353acbfb08e7cab0fe27f08b741"
+    },
+    "prompt": "アムステルダムの運河沿いの建物で地盤沈下を調べるために最適な観測は？",
+    "choices": [
+      "安定した基準点から建物の高さを繰り返し測る",
+      "運河の幅を一度だけ測る",
+      "住民の年齢を記録する",
+      "外壁の色を分類する"
+    ],
+    "correctIndex": 0,
+    "explanation": "基準点からの継続測定で高さの変化を定量化できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which observation best investigates subsidence along Amsterdam's canals?",
+        "choices": [
+          "Repeat elevation measurements against stable reference points",
+          "Measure canal width once",
+          "Record residents' ages",
+          "Classify facade colors"
+        ],
+        "explanation": "Repeated measurements reveal elevation changes."
+      }
+    },
+    "observationJa": "オランダの景観（Amsterdam (NL), Singel -- 2015 -- 7171）",
+    "observationEn": "Amsterdam (NL), Singel -- 2015 -- 7171",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1349",
+    "photoReview": {
+      "location": "Amsterdam (NL), Singel -- 2015 -- 7171",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-pe-22",
+    "country": "pe",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_1605_Machu_Picchu_-_Peru.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pe-1.jpg",
+      "sha256": "34a99bd86bc667f20ef72c538e64b26a05032b89bc7a9622a8f64b99604b6732"
+    },
+    "prompt": "マチュ・ピチュの ような やまの まちで、いしは どんな ことに つかわれましたか？",
+    "choices": [
+      "ガラスびんを ふく",
+      "かべや たてものを つくる",
+      "くつしたを あむ",
+      "かみを すく"
+    ],
+    "correctIndex": 1,
+    "explanation": "インカの 人々は いしを くみあわせて たてものを つくりました。",
+    "translations": {
+      "en": {
+        "prompt": "What were stones used for at Machu Picchu?",
+        "choices": [
+          "Blowing glass bottles",
+          "Building walls and structures",
+          "Knitting socks",
+          "Making paper"
+        ],
+        "explanation": "The Inca used stone masonry to build structures."
+      }
+    },
+    "observationJa": "マチュ・ピチュ",
+    "observationEn": "Machu Picchu",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/274",
+    "photoReview": {
+      "location": "Machu Picchu",
+      "author": "W. Bulach",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-pe-23",
+    "country": "pe",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_1605_Machu_Picchu_-_Peru.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pe-1.jpg",
+      "sha256": "34a99bd86bc667f20ef72c538e64b26a05032b89bc7a9622a8f64b99604b6732"
+    },
+    "prompt": "1899年に日本人移住者を乗せた佐倉丸がペルーで到着した港は？",
+    "choices": [
+      "ブエノスアイレス",
+      "モンテビデオ",
+      "カヤオ",
+      "バルパライソ"
+    ],
+    "correctIndex": 2,
+    "explanation": "1899年4月3日にカヤオ港へ到着しました。",
+    "translations": {
+      "en": {
+        "prompt": "At which Peruvian port did the Sakura Maru arrive with Japanese immigrants in 1899?",
+        "choices": [
+          "Buenos Aires",
+          "Montevideo",
+          "Callao",
+          "Valparaíso"
+        ],
+        "explanation": "The ship reached Callao on April 3, 1899."
+      }
+    },
+    "observationJa": "マチュ・ピチュ",
+    "observationEn": "Machu Picchu",
+    "contentSourceUrl": "https://www.mofa.go.jp/policy/other/bluebook/2024/en_html/chapter2/c020403.html",
+    "photoReview": {
+      "location": "Machu Picchu",
+      "author": "W. Bulach",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-pe-24",
+    "country": "pe",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_1605_Machu_Picchu_-_Peru.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pe-1.jpg",
+      "sha256": "34a99bd86bc667f20ef72c538e64b26a05032b89bc7a9622a8f64b99604b6732"
+    },
+    "prompt": "ペルーをUTC−5、日本をUTC+9とします。日本の日曜7時から90分間マチュ・ピチュの文化交流を行う場合、ペルー側の終了時刻は？",
+    "choices": [
+      "土曜16時30分",
+      "日曜18時30分",
+      "日曜8時30分",
+      "土曜18時30分"
+    ],
+    "correctIndex": 3,
+    "explanation": "日本の日曜8時30分から14時間引くと土曜18時30分です。",
+    "translations": {
+      "en": {
+        "prompt": "A 90-minute exchange about Machu Picchu starts at 07:00 Sunday in Japan (UTC+9). When does it finish in Peru (UTC−5)?",
+        "choices": [
+          "16:30 Saturday",
+          "18:30 Sunday",
+          "08:30 Sunday",
+          "18:30 Saturday"
+        ],
+        "explanation": "Subtract 14 hours from 08:30 Sunday."
+      }
+    },
+    "observationJa": "マチュ・ピチュ",
+    "observationEn": "Machu Picchu",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/274",
+    "photoReview": {
+      "location": "Machu Picchu",
+      "author": "W. Bulach",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-pl-25",
+    "country": "pl",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wieliczka_salt_mine,_Krakow,_Poland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pl-1.jpg",
+      "sha256": "9ce11ec8cb1d07e71abbd8da2699e2fb3d980828276a6c7f039e92e30ec4115f"
+    },
+    "prompt": "ヴィエリチカの がんえんこうを しょうかいします。salt は なに？",
+    "choices": [
+      "しお",
+      "さとう",
+      "こしょう",
+      "こむぎこ"
+    ],
+    "correctIndex": 0,
+    "explanation": "salt は しおです。",
+    "translations": {
+      "en": {
+        "prompt": "What does salt mean in the name of Wieliczka salt mine?",
+        "choices": [
+          "Salt",
+          "Sugar",
+          "Pepper",
+          "Flour"
+        ],
+        "explanation": "Salt is the mineral mined there."
+      }
+    },
+    "observationJa": "ヴィエリチカ岩塩坑",
+    "observationEn": "Wieliczka Salt Mine",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/32",
+    "photoReview": {
+      "location": "Wieliczka Salt Mine",
+      "author": "juliadbau",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-pl-26",
+    "country": "pl",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wieliczka_salt_mine,_Krakow,_Poland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pl-1.jpg",
+      "sha256": "9ce11ec8cb1d07e71abbd8da2699e2fb3d980828276a6c7f039e92e30ec4115f"
+    },
+    "prompt": "ヴィエリチカ岩塩坑はポーランドのどの都市の近郊にありますか？",
+    "choices": [
+      "シュチェチン",
+      "クラクフ",
+      "グダニスク",
+      "ポズナン"
+    ],
+    "correctIndex": 1,
+    "explanation": "ヴィエリチカはクラクフ近郊です。",
+    "translations": {
+      "en": {
+        "prompt": "Which Polish city is near the Wieliczka salt mine?",
+        "choices": [
+          "Szczecin",
+          "Kraków",
+          "Gdańsk",
+          "Poznań"
+        ],
+        "explanation": "Wieliczka is near Kraków."
+      }
+    },
+    "observationJa": "ヴィエリチカ岩塩坑",
+    "observationEn": "Wieliczka Salt Mine",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/32",
+    "photoReview": {
+      "location": "Wieliczka Salt Mine",
+      "author": "juliadbau",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-pl-27",
+    "country": "pl",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wieliczka_salt_mine,_Krakow,_Poland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pl-1.jpg",
+      "sha256": "9ce11ec8cb1d07e71abbd8da2699e2fb3d980828276a6c7f039e92e30ec4115f"
+    },
+    "prompt": "ヴィエリチカ岩塩坑は1978年に世界遺産登録されました。2013年にボフニャ岩塩坑が追加されたのは何年後？",
+    "choices": [
+      "45年後",
+      "55年後",
+      "35年後",
+      "25年後"
+    ],
+    "correctIndex": 2,
+    "explanation": "2013−1978＝35年です。",
+    "translations": {
+      "en": {
+        "prompt": "Wieliczka was listed in 1978 and Bochnia added in 2013. How many years later?",
+        "choices": [
+          "45 years",
+          "55 years",
+          "35 years",
+          "25 years"
+        ],
+        "explanation": "2013 minus 1978 equals 35."
+      }
+    },
+    "observationJa": "ヴィエリチカ岩塩坑",
+    "observationEn": "Wieliczka Salt Mine",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/32",
+    "photoReview": {
+      "location": "Wieliczka Salt Mine",
+      "author": "juliadbau",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-my-28",
+    "country": "my",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Street_Melaka_2.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/my-2.jpg",
+      "sha256": "ebd6b93cdea1b43d8fab5cb36a788836473b045708e40d38d3ff71a3bf1cedbd"
+    },
+    "prompt": "マラッカの ような しょうてんの ある まちで、たべものの ねだんが わからない ときは どうする？",
+    "choices": [
+      "ちがう みせの ねだんで きめる",
+      "なにも きかず もっていく",
+      "じぶんで ねだんを かえる",
+      "おみせの ひとに きく"
+    ],
+    "correctIndex": 3,
+    "explanation": "おみせの 人に きいて ねだんを たしかめます。",
+    "translations": {
+      "en": {
+        "prompt": "What should you do if the price of food in a Melaka shop is unclear?",
+        "choices": [
+          "Use another shop's price",
+          "Take it without asking",
+          "Change the price yourself",
+          "Ask the shopkeeper"
+        ],
+        "explanation": "Ask the shopkeeper to confirm the price."
+      }
+    },
+    "observationJa": "マレーシアの景観（Old Street Melaka 2）",
+    "observationEn": "Old Street Melaka 2",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1223",
+    "photoReview": {
+      "location": "Old Street Melaka 2",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-my-29",
+    "country": "my",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Street_Melaka_2.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/my-2.jpg",
+      "sha256": "ebd6b93cdea1b43d8fab5cb36a788836473b045708e40d38d3ff71a3bf1cedbd"
+    },
+    "prompt": "マレーシアが1982年に始めたルックイースト政策で、日本との関係で重視されたのは？",
+    "choices": [
+      "留学や研修を通じた人材育成",
+      "共通通貨の導入",
+      "時差の統一",
+      "首都移転"
+    ],
+    "correctIndex": 0,
+    "explanation": "日本での学習や研修による人材育成が重視されました。",
+    "translations": {
+      "en": {
+        "prompt": "What did Malaysia's 1982 Look East Policy emphasize in relations with Japan?",
+        "choices": [
+          "Human resource development through study and training",
+          "A common currency",
+          "Unified time zones",
+          "Moving the capital"
+        ],
+        "explanation": "The policy promotes learning and professional training."
+      }
+    },
+    "observationJa": "マレーシアの景観（Old Street Melaka 2）",
+    "observationEn": "Old Street Melaka 2",
+    "contentSourceUrl": "https://www.mofa.go.jp/policy/other/bluebook/2025/en_html/chapter2/c020204.html",
+    "photoReview": {
+      "location": "Old Street Melaka 2",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-my-30",
+    "country": "my",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Street_Melaka_2.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/my-2.jpg",
+      "sha256": "ebd6b93cdea1b43d8fab5cb36a788836473b045708e40d38d3ff71a3bf1cedbd"
+    },
+    "prompt": "マラッカの観光地化が地元商店に及ぼす影響を調べるには？",
+    "choices": [
+      "建物の高さだけ比較する",
+      "店舗の業種・賃料・利用者の変化を時系列で調べる",
+      "観光ポスターだけ数える",
+      "新しい道路の長さだけ測る"
+    ],
+    "correctIndex": 1,
+    "explanation": "経営条件や利用者の変化を追うことで商業構造を分析できます。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers study tourism-related changes affecting local shops in Melaka?",
+        "choices": [
+          "Compare building heights only",
+          "Track business types, rents and customers over time",
+          "Count tourist posters only",
+          "Measure new roads only"
+        ],
+        "explanation": "Longitudinal data reveal changes in local commerce."
+      }
+    },
+    "observationJa": "マレーシアの景観（Old Street Melaka 2）",
+    "observationEn": "Old Street Melaka 2",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1223",
+    "photoReview": {
+      "location": "Old Street Melaka 2",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-ke-31",
+    "country": "ke",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ke-2.jpg",
+      "sha256": "78409ac8264a4087a362bc9f6ace480b1c69558db38b87446575689863b527e6"
+    },
+    "prompt": "ラムの うみの ちかくの まちを しょうかいします。harbor は なに？",
+    "choices": [
+      "はたけ",
+      "さばく",
+      "みなと",
+      "もり"
+    ],
+    "correctIndex": 2,
+    "explanation": "harbor は ふねが とまる みなとです。",
+    "translations": {
+      "en": {
+        "prompt": "What does harbor mean when describing a coastal town such as Lamu?",
+        "choices": [
+          "A field",
+          "A desert",
+          "A port or sheltered anchorage",
+          "A forest"
+        ],
+        "explanation": "A harbor is a sheltered place for vessels."
+      }
+    },
+    "observationJa": "ラム旧市街",
+    "observationEn": "Lamu Old Town",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1055",
+    "photoReview": {
+      "location": "Lamu Old Town",
+      "author": "Almaddy2022",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-ke-32",
+    "country": "ke",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ke-2.jpg",
+      "sha256": "78409ac8264a4087a362bc9f6ace480b1c69558db38b87446575689863b527e6"
+    },
+    "prompt": "ラム旧市街がある東アフリカ沿岸の海は？",
+    "choices": [
+      "大西洋",
+      "地中海",
+      "カリブ海",
+      "インド洋"
+    ],
+    "correctIndex": 3,
+    "explanation": "ラムはケニアのインド洋沿岸にあります。",
+    "translations": {
+      "en": {
+        "prompt": "Which ocean borders the East African coast where Lamu is located?",
+        "choices": [
+          "Atlantic Ocean",
+          "Mediterranean Sea",
+          "Caribbean Sea",
+          "Indian Ocean"
+        ],
+        "explanation": "Lamu lies on the Indian Ocean coast."
+      }
+    },
+    "observationJa": "ラム旧市街",
+    "observationEn": "Lamu Old Town",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1055",
+    "photoReview": {
+      "location": "Lamu Old Town",
+      "author": "Almaddy2022",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-ke-33",
+    "country": "ke",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ke-2.jpg",
+      "sha256": "78409ac8264a4087a362bc9f6ace480b1c69558db38b87446575689863b527e6"
+    },
+    "prompt": "海面上昇に弱いラム旧市街の浸水リスクを評価するには？",
+    "choices": [
+      "地盤高・潮位・高潮時の浸水記録",
+      "観光客の国籍と宿泊日数",
+      "建物の色と窓の数",
+      "市場の販売品目と価格"
+    ],
+    "correctIndex": 0,
+    "explanation": "地盤高、水位、過去の浸水を比較すると危険性を評価できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence best assesses flood risk in Lamu Old Town?",
+        "choices": [
+          "Ground elevation, tides and flood records",
+          "Visitor nationalities and stays",
+          "Building colors and windows",
+          "Market goods and prices"
+        ],
+        "explanation": "Elevation, water levels and flood records reveal exposure to flooding."
+      }
+    },
+    "observationJa": "ラム旧市街",
+    "observationEn": "Lamu Old Town",
+    "contentSourceUrl": "https://whc.unesco.org/en/Lamu_AFR/",
+    "photoReview": {
+      "location": "Lamu Old Town",
+      "author": "Almaddy2022",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-tl-34",
+    "country": "tl",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tl-1.jpg",
+      "sha256": "8e7cde3423d3f4a6c0d563ff666756f807e9db4258f95d2a178873090c302f3f"
+    },
+    "prompt": "ディリの クリスト・レイぞうの ような たいせつな ばしょを しょうかいして もらう とき、どんな たいどが よい？",
+    "choices": [
+      "ほかの ぶんかを わらう",
+      "せつめいを よく きく",
+      "はなしを さえぎる",
+      "かってに きまりを かえる"
+    ],
+    "correctIndex": 1,
+    "explanation": "ぶんかや しんこうの ちがいを たいせつに しましょう。",
+    "translations": {
+      "en": {
+        "prompt": "What is a respectful response when someone introduces a culturally important site such as Cristo Rei of Dili?",
+        "choices": [
+          "Mock other cultures",
+          "Listen carefully",
+          "Interrupt the speaker",
+          "Change local rules yourself"
+        ],
+        "explanation": "Listening respectfully helps us understand cultural differences."
+      }
+    },
+    "observationJa": "クリスト・レイ",
+    "observationEn": "Cristo Rei of Dili",
+    "contentSourceUrl": "https://www.mofa.go.jp/mofaj/area/easttimor/data.html",
+    "photoReview": {
+      "location": "Cristo Rei of Dili",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-tl-35",
+    "country": "tl",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tl-1.jpg",
+      "sha256": "8e7cde3423d3f4a6c0d563ff666756f807e9db4258f95d2a178873090c302f3f"
+    },
+    "prompt": "東ティモールの公用語の組合せは？",
+    "choices": [
+      "フランス語とベトナム語",
+      "オランダ語と韓国語",
+      "テトゥン語とポルトガル語",
+      "スペイン語とタイ語"
+    ],
+    "correctIndex": 2,
+    "explanation": "テトゥン語とポルトガル語が公用語です。",
+    "translations": {
+      "en": {
+        "prompt": "What are the two official languages of Timor-Leste?",
+        "choices": [
+          "French and Vietnamese",
+          "Dutch and Korean",
+          "Tetum and Portuguese",
+          "Spanish and Thai"
+        ],
+        "explanation": "Tetum and Portuguese are official languages."
+      }
+    },
+    "observationJa": "クリスト・レイ",
+    "observationEn": "Cristo Rei of Dili",
+    "contentSourceUrl": "https://www.mofa.go.jp/mofaj/area/easttimor/data.html",
+    "photoReview": {
+      "location": "Cristo Rei of Dili",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-1853b-tl-36",
+    "country": "tl",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tl-1.jpg",
+      "sha256": "8e7cde3423d3f4a6c0d563ff666756f807e9db4258f95d2a178873090c302f3f"
+    },
+    "prompt": "ディリと日本はともにUTC+9です。ディリで15時45分から70分間の文化交流を行う場合、日本側の終了時刻は？",
+    "choices": [
+      "15時55分",
+      "17時55分",
+      "14時55分",
+      "16時55分"
+    ],
+    "correctIndex": 3,
+    "explanation": "時差がないため、15時45分に70分を加えます。",
+    "translations": {
+      "en": {
+        "prompt": "Dili and Japan both use UTC+9. A 70-minute exchange begins at 15:45 in Dili. When does it end in Japan?",
+        "choices": [
+          "15:55",
+          "17:55",
+          "14:55",
+          "16:55"
+        ],
+        "explanation": "Add 70 minutes to 15:45."
+      }
+    },
+    "observationJa": "クリスト・レイ",
+    "observationEn": "Cristo Rei of Dili",
+    "contentSourceUrl": "https://www.mofa.go.jp/mofaj/area/easttimor/data.html",
+    "photoReview": {
+      "location": "Cristo Rei of Dili",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location context image, not a new visual review. Historical or cultural question does not imply the related subject is visible."
   }
 ]
