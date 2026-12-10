@@ -54773,5 +54773,1589 @@
     },
     "editorialNote": "Previously inspected local photo; country-context items do not depict the referenced off-site feature.",
     "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-ar-1",
+    "country": "ar",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:017_Iguazu_Falls_Argentina_side_-_Iguaz%C3%BA_National_Park_landscape.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ar-2.jpg",
+      "sha256": "fa10036ba92730ebceb72696447f8419617f419a52c1b629d7a7c8b6ef9c2871"
+    },
+    "prompt": "イグアスの たきの ような 『たき』を えいごで いうと？",
+    "choices": [
+      "waterfall",
+      "mountain",
+      "island",
+      "desert"
+    ],
+    "correctIndex": 0,
+    "explanation": "waterfall は たきです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word means a waterfall like Iguazu?",
+        "choices": [
+          "waterfall",
+          "mountain",
+          "island",
+          "desert"
+        ],
+        "explanation": "A waterfall is water falling from a height."
+      }
+    },
+    "observationJa": "アルゼンチンの景観（017 Iguazu Falls Argentina side - Iguazú National Park landscape）",
+    "observationEn": "017 Iguazu Falls Argentina side - Iguazú National Park landscape",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/303/",
+    "photoReview": {
+      "location": "017 Iguazu Falls Argentina side - Iguazú National Park landscape",
+      "author": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-ar-2",
+    "country": "ar",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:017_Iguazu_Falls_Argentina_side_-_Iguaz%C3%BA_National_Park_landscape.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ar-2.jpg",
+      "sha256": "fa10036ba92730ebceb72696447f8419617f419a52c1b629d7a7c8b6ef9c2871"
+    },
+    "prompt": "イグアス国立公園の滝を囲む森林はどのようなタイプ？",
+    "choices": [
+      "地中海性低木林",
+      "亜熱帯雨林",
+      "ツンドラ",
+      "針葉樹のタイガ"
+    ],
+    "correctIndex": 1,
+    "explanation": "滝の周囲にはパラナ地域の亜熱帯雨林が広がります。",
+    "translations": {
+      "en": {
+        "prompt": "What type of forest surrounds the falls in Iguazu National Park?",
+        "choices": [
+          "Mediterranean shrubland",
+          "Subtropical rainforest",
+          "Tundra",
+          "Boreal coniferous forest"
+        ],
+        "explanation": "The falls are surrounded by Paranaense subtropical rainforest."
+      }
+    },
+    "observationJa": "アルゼンチンの景観（017 Iguazu Falls Argentina side - Iguazú National Park landscape）",
+    "observationEn": "017 Iguazu Falls Argentina side - Iguazú National Park landscape",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/303/",
+    "photoReview": {
+      "location": "017 Iguazu Falls Argentina side - Iguazú National Park landscape",
+      "author": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-ar-3",
+    "country": "ar",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:017_Iguazu_Falls_Argentina_side_-_Iguaz%C3%BA_National_Park_landscape.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ar-2.jpg",
+      "sha256": "fa10036ba92730ebceb72696447f8419617f419a52c1b629d7a7c8b6ef9c2871"
+    },
+    "prompt": "日本のJICAがイグアス地域の自然保全事業で支援した、公園外の森林も守るための考え方は？",
+    "choices": [
+      "すべての野生動物を動物園へ移す",
+      "滝だけを保護対象とする",
+      "保護区を緑の回廊でつなぐ",
+      "保護区間の森林を宅地化する"
+    ],
+    "correctIndex": 2,
+    "explanation": "緑の回廊は分断された生息地の連続性を保つために役立ちます。",
+    "translations": {
+      "en": {
+        "prompt": "What approach did Japan's JICA conservation project in the Iguazu region support to protect forests outside the park as well?",
+        "choices": [
+          "Moving all wildlife to zoos",
+          "Protecting only the waterfall",
+          "Connecting protected areas through green corridors",
+          "Converting intervening forests to housing"
+        ],
+        "explanation": "Green corridors help maintain habitat connectivity."
+      }
+    },
+    "observationJa": "アルゼンチンの景観（017 Iguazu Falls Argentina side - Iguazú National Park landscape）",
+    "observationEn": "017 Iguazu Falls Argentina side - Iguazú National Park landscape",
+    "contentSourceUrl": "https://www.jica.go.jp/oda/project/200603318/",
+    "photoReview": {
+      "location": "017 Iguazu Falls Argentina side - Iguazú National Park landscape",
+      "author": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-dk-4",
+    "country": "dk",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roskilde_Cathedral_dk.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dk-2.jpg",
+      "sha256": "7f65bdfe13a22d3091e6f90707265481a3953ea66f5b5055f9ecd62f2706c961"
+    },
+    "prompt": "デンマークの ロスキレだいせいどうは、なにを つんで つくられた ことで ゆうめい？",
+    "choices": [
+      "こおり",
+      "かみ",
+      "ぬの",
+      "れんが"
+    ],
+    "correctIndex": 3,
+    "explanation": "この だいせいどうは れんがづくりで しられています。",
+    "translations": {
+      "en": {
+        "prompt": "What material is Roskilde Cathedral in Denmark famous for being built with?",
+        "choices": [
+          "Ice",
+          "Paper",
+          "Cloth",
+          "Bricks"
+        ],
+        "explanation": "The cathedral is renowned for its brick construction."
+      }
+    },
+    "observationJa": "ロスキレ大聖堂",
+    "observationEn": "Roskilde Cathedral",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/695/",
+    "photoReview": {
+      "location": "Roskilde Cathedral",
+      "author": "FaceMePLS from The Hague, The Netherlands",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-dk-5",
+    "country": "dk",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roskilde_Cathedral_dk.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dk-2.jpg",
+      "sha256": "7f65bdfe13a22d3091e6f90707265481a3953ea66f5b5055f9ecd62f2706c961"
+    },
+    "prompt": "ロスキレ大聖堂は主に12～13世紀に建設されました。13世紀に当たる年は？",
+    "choices": [
+      "1250年",
+      "1150年",
+      "1350年",
+      "1450年"
+    ],
+    "correctIndex": 0,
+    "explanation": "13世紀は1201～1300年です。",
+    "translations": {
+      "en": {
+        "prompt": "Roskilde Cathedral was built mainly in the 12th and 13th centuries. Which year falls in the 13th century?",
+        "choices": [
+          "1250",
+          "1150",
+          "1350",
+          "1450"
+        ],
+        "explanation": "The 13th century spans 1201–1300."
+      }
+    },
+    "observationJa": "ロスキレ大聖堂",
+    "observationEn": "Roskilde Cathedral",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/695/",
+    "photoReview": {
+      "location": "Roskilde Cathedral",
+      "author": "FaceMePLS from The Hague, The Netherlands",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-dk-6",
+    "country": "dk",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roskilde_Cathedral_dk.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dk-2.jpg",
+      "sha256": "7f65bdfe13a22d3091e6f90707265481a3953ea66f5b5055f9ecd62f2706c961"
+    },
+    "prompt": "ロスキレ大聖堂には異なる時代の礼拝堂が増築されています。建築の変遷を検証する資料は？",
+    "choices": [
+      "建物の写真のファイルサイズ",
+      "年代の分かる図面と建材・接合部の記録",
+      "現在の来館者数と入場料",
+      "最寄駅の利用者数"
+    ],
+    "correctIndex": 1,
+    "explanation": "図面と建築の物的痕跡を照合することで増築時期を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence would best establish the sequence of chapel additions at Roskilde Cathedral?",
+        "choices": [
+          "Image file sizes",
+          "Dated plans and records of materials and construction joints",
+          "Current admissions and ticket prices",
+          "Passenger counts at the nearest station"
+        ],
+        "explanation": "Plans and physical building evidence help reconstruct construction phases."
+      }
+    },
+    "observationJa": "ロスキレ大聖堂",
+    "observationEn": "Roskilde Cathedral",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/695/",
+    "photoReview": {
+      "location": "Roskilde Cathedral",
+      "author": "FaceMePLS from The Hague, The Netherlands",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-tt-7",
+    "country": "tt",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pigeon_Point,_Tobago,_West_Indies.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tt-2.jpg",
+      "sha256": "f5eaa0b68b37311894c9a7f22fd051c53a952c474fd7f6426a853c93b2c6a18e"
+    },
+    "prompt": "トバゴの ピジョン・ポイントには ふねが つく ばしょが あります。jetty は どんな もの？",
+    "choices": [
+      "もりの なかの みち",
+      "さばくの すなやま",
+      "みずの うえに のびた さんばし",
+      "やまの うえの とう"
+    ],
+    "correctIndex": 2,
+    "explanation": "jetty は みずの うえに のびた さんばしなどです。",
+    "translations": {
+      "en": {
+        "prompt": "Pigeon Point in Tobago is famous for its jetty. What is a jetty?",
+        "choices": [
+          "A path through a forest",
+          "A sand dune in a desert",
+          "A structure extending into water",
+          "A tower on a mountain"
+        ],
+        "explanation": "A jetty projects into a body of water."
+      }
+    },
+    "observationJa": "ピジョン・ポイント",
+    "observationEn": "Pigeon Point",
+    "contentSourceUrl": "https://visittobago.gov.tt/sea-beaches/pigeon-point-beach",
+    "photoReview": {
+      "location": "Pigeon Point",
+      "author": "Kalamazadkhan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-tt-8",
+    "country": "tt",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pigeon_Point,_Tobago,_West_Indies.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tt-2.jpg",
+      "sha256": "f5eaa0b68b37311894c9a7f22fd051c53a952c474fd7f6426a853c93b2c6a18e"
+    },
+    "prompt": "トバゴの海を紹介する交流で、現地をUTC−4、日本をUTC+9とします。現地の日曜8時に始めると日本は？",
+    "choices": [
+      "日曜13時",
+      "土曜19時",
+      "月曜21時",
+      "日曜21時"
+    ],
+    "correctIndex": 3,
+    "explanation": "日本は13時間進んでいるため8時＋13時間＝21時です。",
+    "translations": {
+      "en": {
+        "prompt": "For an exchange about Tobago's coast, assume Tobago is UTC−4 and Japan UTC+9. When is Sunday at 8 a.m. in Tobago in Japan?",
+        "choices": [
+          "Sunday 1 p.m.",
+          "Saturday 7 p.m.",
+          "Monday 9 p.m.",
+          "Sunday 9 p.m."
+        ],
+        "explanation": "Japan is 13 hours ahead, so 8 a.m. becomes 9 p.m."
+      }
+    },
+    "observationJa": "ピジョン・ポイント",
+    "observationEn": "Pigeon Point",
+    "contentSourceUrl": "https://visittobago.gov.tt/sea-beaches/pigeon-point-beach",
+    "photoReview": {
+      "location": "Pigeon Point",
+      "author": "Kalamazadkhan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-tt-9",
+    "country": "tt",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pigeon_Point,_Tobago,_West_Indies.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tt-2.jpg",
+      "sha256": "f5eaa0b68b37311894c9a7f22fd051c53a952c474fd7f6426a853c93b2c6a18e"
+    },
+    "prompt": "トバゴ島を含むトリニダード・トバゴで、日本が水産分野の協力をする目的として大切なのは？",
+    "choices": [
+      "水産資源を持続的に利用し漁業の発展を支える",
+      "全ての魚を輸出する",
+      "漁獲制限を一切なくす",
+      "海岸をすべて埋め立てる"
+    ],
+    "correctIndex": 0,
+    "explanation": "日本の水産協力は資源の持続可能な利用と水産業の発展を支援します。写真はトバゴの海岸で、事業現場ではありません。",
+    "translations": {
+      "en": {
+        "prompt": "What is an important goal of Japan's fisheries cooperation with Trinidad and Tobago?",
+        "choices": [
+          "Supporting sustainable use of fisheries resources and industry development",
+          "Exporting all fish",
+          "Removing every catch restriction",
+          "Reclaiming every beach"
+        ],
+        "explanation": "The cooperation supports sustainable fisheries development. The image is a coastal context photo."
+      }
+    },
+    "observationJa": "ピジョン・ポイント",
+    "observationEn": "Pigeon Point",
+    "contentSourceUrl": "https://www.tt.emb-japan.go.jp/grant%20aid%20for%20fisheries.htm",
+    "photoReview": {
+      "location": "Pigeon Point",
+      "author": "Kalamazadkhan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-gd-10",
+    "country": "gd",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Anse_beach,_Grenada.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gd-1.jpg",
+      "sha256": "33e41acb541f9074d6d4023ca6129014c5fa9934d130ef994ca73dca26054cf0"
+    },
+    "prompt": "グレナダの グランド・アンスの すなはまで あそぶとき、ひざしが つよければ どうする？",
+    "choices": [
+      "くつを ぬいで あつい すなの うえに たつ",
+      "ぼうしを かぶり ひかげで やすむ",
+      "あつくても みずを のまない",
+      "ひざしの したで ずっと ねる"
+    ],
+    "correctIndex": 1,
+    "explanation": "ぼうしや ひかげ、すいぶんで あつさに そなえます。",
+    "translations": {
+      "en": {
+        "prompt": "What is a sensible way to protect yourself from strong sunshine at Grand Anse Beach?",
+        "choices": [
+          "Stand barefoot on hot sand",
+          "Wear a hat and rest in the shade",
+          "Avoid drinking water even when hot",
+          "Stay asleep in direct sunshine"
+        ],
+        "explanation": "Shade, a hat and hydration help reduce heat exposure."
+      }
+    },
+    "observationJa": "グランド・アンス・ビーチ",
+    "observationEn": "Grand Anse Beach",
+    "contentSourceUrl": "https://www.puregrenada.com/grand-anse-beach/",
+    "photoReview": {
+      "location": "Grand Anse Beach",
+      "author": "Rein Ketelaars",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-gd-11",
+    "country": "gd",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Anse_beach,_Grenada.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gd-1.jpg",
+      "sha256": "33e41acb541f9074d6d4023ca6129014c5fa9934d130ef994ca73dca26054cf0"
+    },
+    "prompt": "グランド・アンス海岸があるグレナダの主島は、カリブ海のどの島弧に属する？",
+    "choices": [
+      "マスカリン諸島",
+      "ソロモン諸島",
+      "小アンティル諸島",
+      "アリューシャン列島"
+    ],
+    "correctIndex": 2,
+    "explanation": "グレナダは小アンティル諸島の南部に位置します。",
+    "translations": {
+      "en": {
+        "prompt": "Which island arc includes Grenada, home to Grand Anse Beach?",
+        "choices": [
+          "Mascarene Islands",
+          "Solomon Islands",
+          "Lesser Antilles",
+          "Aleutian Islands"
+        ],
+        "explanation": "Grenada lies in the southern Lesser Antilles."
+      }
+    },
+    "observationJa": "グランド・アンス・ビーチ",
+    "observationEn": "Grand Anse Beach",
+    "contentSourceUrl": "https://www.puregrenada.com/grand-anse-beach/",
+    "photoReview": {
+      "location": "Grand Anse Beach",
+      "author": "Rein Ketelaars",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-gd-12",
+    "country": "gd",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Anse_beach,_Grenada.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gd-1.jpg",
+      "sha256": "33e41acb541f9074d6d4023ca6129014c5fa9934d130ef994ca73dca26054cf0"
+    },
+    "prompt": "グランド・アンスで観光が住民の暮らしに与える影響を調べるには、どの方法が最も適切？",
+    "choices": [
+      "観光広告だけを読む",
+      "旅行者一人の感想だけを集める",
+      "ホテルの数だけで生活の質を決める",
+      "住民・観光業者・利用者の意見と経済・環境データを比較する"
+    ],
+    "correctIndex": 3,
+    "explanation": "複数の立場と客観的なデータを組み合わせると、利益と負担を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "How could students investigate tourism's effects on residents near Grand Anse?",
+        "choices": [
+          "Read advertisements only",
+          "Collect one tourist's opinion only",
+          "Judge quality of life solely by hotel counts",
+          "Compare residents', businesses' and visitors' views with economic and environmental data"
+        ],
+        "explanation": "Multiple perspectives and data help assess benefits and costs."
+      }
+    },
+    "observationJa": "グランド・アンス・ビーチ",
+    "observationEn": "Grand Anse Beach",
+    "contentSourceUrl": "https://www.puregrenada.com/grand-anse-beach/",
+    "photoReview": {
+      "location": "Grand Anse Beach",
+      "author": "Rein Ketelaars",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-dz-13",
+    "country": "dz",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esprit_nomade.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dz-2.jpg",
+      "sha256": "29d76e7621ccda1c7b4b2062c638bf0ee32bd15f28e89fa01c442ff1d8efc428"
+    },
+    "prompt": "アルジェリアの さばくの けしきを しょうかいします。sand は どんな もの？",
+    "choices": [
+      "すな",
+      "ゆき",
+      "くさ",
+      "こおり"
+    ],
+    "correctIndex": 0,
+    "explanation": "sand は すなです。",
+    "translations": {
+      "en": {
+        "prompt": "Which material does sand refer to in the Algerian desert?",
+        "choices": [
+          "Sand",
+          "Snow",
+          "Grass",
+          "Ice"
+        ],
+        "explanation": "Sand consists of small mineral or rock grains."
+      }
+    },
+    "observationJa": "アルジェリアの景観（Esprit nomade）",
+    "observationEn": "Esprit nomade",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/179",
+    "photoReview": {
+      "location": "Esprit nomade",
+      "author": "Hamdanmourad",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-dz-14",
+    "country": "dz",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esprit_nomade.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dz-2.jpg",
+      "sha256": "29d76e7621ccda1c7b4b2062c638bf0ee32bd15f28e89fa01c442ff1d8efc428"
+    },
+    "prompt": "アルジェリアのタッシリ・ナジェールは1982年に世界遺産に登録されました。2000年まで何年？",
+    "choices": [
+      "28年",
+      "18年",
+      "12年",
+      "22年"
+    ],
+    "correctIndex": 1,
+    "explanation": "2000−1982＝18年です。写真は同国の砂漠景観です。",
+    "translations": {
+      "en": {
+        "prompt": "Algeria's Tassili n'Ajjer became a World Heritage site in 1982. How many years later was 2000?",
+        "choices": [
+          "28 years",
+          "18 years",
+          "12 years",
+          "22 years"
+        ],
+        "explanation": "2000 minus 1982 is 18. The image shows a desert landscape in Algeria."
+      }
+    },
+    "observationJa": "アルジェリアの景観（Esprit nomade）",
+    "observationEn": "Esprit nomade",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/179",
+    "photoReview": {
+      "location": "Esprit nomade",
+      "author": "Hamdanmourad",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-dz-15",
+    "country": "dz",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esprit_nomade.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dz-2.jpg",
+      "sha256": "29d76e7621ccda1c7b4b2062c638bf0ee32bd15f28e89fa01c442ff1d8efc428"
+    },
+    "prompt": "サハラ砂漠のあるアルジェリアと日本は2023年に政府間の合同経済委員会設立に関する協定に署名しました。委員会の役割として最も適切なのは？",
+    "choices": [
+      "両国の通貨を直ちに統一する",
+      "両国の議会を廃止する",
+      "両国の経済協力を話し合う場を設ける",
+      "両国の国境を統合する"
+    ],
+    "correctIndex": 2,
+    "explanation": "政府間の委員会は経済関係を強化するための協議の枠組みです。",
+    "translations": {
+      "en": {
+        "prompt": "In 2023 Japan and Algeria signed an agreement establishing a joint economic committee. What is its appropriate role?",
+        "choices": [
+          "Immediately adopting a single currency",
+          "Abolishing both parliaments",
+          "Providing a forum for bilateral economic cooperation",
+          "Merging national borders"
+        ],
+        "explanation": "The committee creates a framework for discussing stronger economic relations."
+      }
+    },
+    "observationJa": "アルジェリアの景観（Esprit nomade）",
+    "observationEn": "Esprit nomade",
+    "contentSourceUrl": "https://www.mofa.go.jp/press/release/press4e_003287.html",
+    "photoReview": {
+      "location": "Esprit nomade",
+      "author": "Hamdanmourad",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-mt-16",
+    "country": "mt",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valletta_Malta.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mt-1.jpg",
+      "sha256": "54a545cc06d4271979c8bdc3281a0edc76aa19166bd081a6d82b17434dd92981"
+    },
+    "prompt": "マルタの ヴァレッタは うみに つきでた とちに あります。このような とちを なんと いう？",
+    "choices": [
+      "ひょうが",
+      "さばく",
+      "たき",
+      "はんとう"
+    ],
+    "correctIndex": 3,
+    "explanation": "はんとうは うみに つきでた とちです。",
+    "translations": {
+      "en": {
+        "prompt": "Valletta in Malta sits on land projecting into the sea. What is that landform called?",
+        "choices": [
+          "A glacier",
+          "A desert",
+          "A waterfall",
+          "A peninsula"
+        ],
+        "explanation": "A peninsula projects from a larger landmass into water."
+      }
+    },
+    "observationJa": "バレッタ市街",
+    "observationEn": "City of Valletta",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/131",
+    "photoReview": {
+      "location": "City of Valletta",
+      "author": "Alexyves13",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-mt-17",
+    "country": "mt",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valletta_Malta.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mt-1.jpg",
+      "sha256": "54a545cc06d4271979c8bdc3281a0edc76aa19166bd081a6d82b17434dd92981"
+    },
+    "prompt": "ヴァレッタの歴史的建築には、騎士団の病院も含まれています。当時の病院は何を目的とした施設？",
+    "choices": [
+      "病気やけがの人の治療",
+      "船舶の修理",
+      "貨幣の製造",
+      "農作物の貯蔵"
+    ],
+    "correctIndex": 0,
+    "explanation": "病院の存在は医療活動も都市の重要な役割だったことを伝えます。",
+    "translations": {
+      "en": {
+        "prompt": "The historic architecture of Valletta includes a hospital of the Order. What was its primary purpose?",
+        "choices": [
+          "Treating sick and injured people",
+          "Repairing ships",
+          "Minting coins",
+          "Storing crops"
+        ],
+        "explanation": "The hospital reflects the importance of medical care in the city's history."
+      }
+    },
+    "observationJa": "バレッタ市街",
+    "observationEn": "City of Valletta",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/131",
+    "photoReview": {
+      "location": "City of Valletta",
+      "author": "Alexyves13",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-mt-18",
+    "country": "mt",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valletta_Malta.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mt-1.jpg",
+      "sha256": "54a545cc06d4271979c8bdc3281a0edc76aa19166bd081a6d82b17434dd92981"
+    },
+    "prompt": "ヴァレッタの歴史地区で、車いす利用者の移動を改善しつつ歴史的景観を守るには？",
+    "choices": [
+      "利用者の意見を聞かず工事する",
+      "保存専門家と利用者が協議し、可逆的な改修を検討する",
+      "歴史的な建物をすべて取り壊す",
+      "移動に困る人の入場を一律に禁止する"
+    ],
+    "correctIndex": 1,
+    "explanation": "保存とアクセシビリティの両立には関係者の協議と慎重な設計が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "How can Valletta improve wheelchair access while respecting its historic landscape?",
+        "choices": [
+          "Build without consulting users",
+          "Consult users and heritage specialists about reversible adaptations",
+          "Demolish every historic building",
+          "Exclude everyone with mobility difficulties"
+        ],
+        "explanation": "Careful design and consultation support both conservation and accessibility."
+      }
+    },
+    "observationJa": "バレッタ市街",
+    "observationEn": "City of Valletta",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/131",
+    "photoReview": {
+      "location": "City of Valletta",
+      "author": "Alexyves13",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-lt-19",
+    "country": "lt",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Curonian_spit,_Lithuania.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lt-2.jpg",
+      "sha256": "909cdf3e96ca7f720e787a711d13b3e8747c5aa2d1d3bd011853539bd720cbfe"
+    },
+    "prompt": "リトアニアの クルシューさすの うみに ちかい みずうみを しょうかいします。lagoon は？",
+    "choices": [
+      "ひろい そうげん",
+      "こおった たき",
+      "すななどで うみと へだてられた みずべ",
+      "たかい やま"
+    ],
+    "correctIndex": 2,
+    "explanation": "lagoon は すななどで うみと へだてられた みずべです。",
+    "translations": {
+      "en": {
+        "prompt": "Which description best matches a lagoon such as the Curonian Lagoon?",
+        "choices": [
+          "A broad grassland",
+          "A frozen waterfall",
+          "Water separated from the sea by a natural barrier",
+          "A high mountain"
+        ],
+        "explanation": "A lagoon is a body of water separated from the sea by a barrier."
+      }
+    },
+    "observationJa": "クルシュー砂州",
+    "observationEn": "Curonian Spit",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/994/",
+    "photoReview": {
+      "location": "Curonian Spit",
+      "author": "Baltictrails",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-lt-20",
+    "country": "lt",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Curonian_spit,_Lithuania.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lt-2.jpg",
+      "sha256": "909cdf3e96ca7f720e787a711d13b3e8747c5aa2d1d3bd011853539bd720cbfe"
+    },
+    "prompt": "クルシュー砂州は2000年に世界遺産登録されました。2000年は何世紀の最後の年？",
+    "choices": [
+      "19世紀",
+      "21世紀",
+      "22世紀",
+      "20世紀"
+    ],
+    "correctIndex": 3,
+    "explanation": "20世紀は1901～2000年です。",
+    "translations": {
+      "en": {
+        "prompt": "The Curonian Spit was inscribed in 2000. Which century ended that year?",
+        "choices": [
+          "19th century",
+          "21st century",
+          "22nd century",
+          "20th century"
+        ],
+        "explanation": "The 20th century ran from 1901 to 2000."
+      }
+    },
+    "observationJa": "クルシュー砂州",
+    "observationEn": "Curonian Spit",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/994/",
+    "photoReview": {
+      "location": "Curonian Spit",
+      "author": "Baltictrails",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-lt-21",
+    "country": "lt",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Curonian_spit,_Lithuania.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lt-2.jpg",
+      "sha256": "909cdf3e96ca7f720e787a711d13b3e8747c5aa2d1d3bd011853539bd720cbfe"
+    },
+    "prompt": "クルシュー砂州があるリトアニアと日本の友好の歴史で、カウナスの日本副領事・杉原千畝は何をしたことで知られる？",
+    "choices": [
+      "迫害から逃れる人々に通過査証を発給した",
+      "砂州に日本の城を築いた",
+      "両国間に鉄道を開通させた",
+      "世界遺産条約を単独で制定した"
+    ],
+    "correctIndex": 0,
+    "explanation": "杉原千畝が発給した命のビザは両国の友好の象徴です。写真はリトアニアの景観で、領事館ではありません。",
+    "translations": {
+      "en": {
+        "prompt": "In the history of Japan–Lithuania friendship, what is vice-consul Chiune Sugihara remembered for doing in Kaunas?",
+        "choices": [
+          "Issuing transit visas to people fleeing persecution",
+          "Building a Japanese castle on the Curonian Spit",
+          "Opening a railway between the two countries",
+          "Single-handedly creating the World Heritage Convention"
+        ],
+        "explanation": "His visas for life are a symbol of bilateral friendship. The image is a Lithuanian landscape."
+      }
+    },
+    "observationJa": "クルシュー砂州",
+    "observationEn": "Curonian Spit",
+    "contentSourceUrl": "https://www.mofa.go.jp/erp/we/lt/page22e_000930.html",
+    "photoReview": {
+      "location": "Curonian Spit",
+      "author": "Baltictrails",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-cr-22",
+    "country": "cr",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arenal_Volcano,_Costa_Rica.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cr-1.jpg",
+      "sha256": "c21892d00de49f5a8a881e04d1b8068401ba55b8e976d918cd8d7006c603cf7b"
+    },
+    "prompt": "コスタリカの アレナルのような かざんから ふきでた とけた いわが、ひえると なにに なる？",
+    "choices": [
+      "しお",
+      "かたい いわ",
+      "わた",
+      "かみ"
+    ],
+    "correctIndex": 1,
+    "explanation": "とけた いわは ひえて かたまり、かざんがんに なります。",
+    "translations": {
+      "en": {
+        "prompt": "What does molten rock from a volcano such as Arenal become when it cools and solidifies?",
+        "choices": [
+          "Salt",
+          "Solid rock",
+          "Cotton",
+          "Paper"
+        ],
+        "explanation": "Cooling lava forms volcanic rock."
+      }
+    },
+    "observationJa": "アレナル火山",
+    "observationEn": "Arenal Volcano",
+    "contentSourceUrl": "https://www.visitcostarica.com/where-to-go/protected-areas/arenal-volcano-national-park",
+    "photoReview": {
+      "location": "Arenal Volcano",
+      "author": "Central Intelligence Agency",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Arenal_Volcano,_Costa_Rica.jpg",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-cr-23",
+    "country": "cr",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arenal_Volcano,_Costa_Rica.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cr-1.jpg",
+      "sha256": "c21892d00de49f5a8a881e04d1b8068401ba55b8e976d918cd8d7006c603cf7b"
+    },
+    "prompt": "アレナル火山国立公園のような保護地域で、地元ガイドが果たせる役割は？",
+    "choices": [
+      "立入禁止の区域に全員を案内する",
+      "保護地域のルールをすべて廃止する",
+      "自然の特徴や保護ルールを伝え、地域の雇用にもつなげる",
+      "野生動物を自由に持ち帰らせる"
+    ],
+    "correctIndex": 2,
+    "explanation": "ガイドは環境学習と地域の仕事を結びつける役割を担えます。",
+    "translations": {
+      "en": {
+        "prompt": "What role can local guides play in protected areas such as Arenal Volcano National Park?",
+        "choices": [
+          "Lead everyone into closed areas",
+          "Abolish all park rules",
+          "Teach visitors about nature and conservation rules while supporting local jobs",
+          "Allow visitors to take wildlife home"
+        ],
+        "explanation": "Guides can connect environmental education with local livelihoods."
+      }
+    },
+    "observationJa": "アレナル火山",
+    "observationEn": "Arenal Volcano",
+    "contentSourceUrl": "https://www.visitcostarica.com/where-to-go/protected-areas/arenal-volcano-national-park",
+    "photoReview": {
+      "location": "Arenal Volcano",
+      "author": "Central Intelligence Agency",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Arenal_Volcano,_Costa_Rica.jpg",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-cr-24",
+    "country": "cr",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arenal_Volcano,_Costa_Rica.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cr-1.jpg",
+      "sha256": "c21892d00de49f5a8a881e04d1b8068401ba55b8e976d918cd8d7006c603cf7b"
+    },
+    "prompt": "火山の多いコスタリカで、日本のJICAがグアナカステ州に支援した再生可能エネルギー発電は？",
+    "choices": [
+      "石炭火力発電",
+      "石油火力発電",
+      "天然ガス火力発電",
+      "地熱発電"
+    ],
+    "correctIndex": 3,
+    "explanation": "地熱は地下の熱を利用します。写真は同国のアレナル火山で、発電所ではありません。",
+    "translations": {
+      "en": {
+        "prompt": "In volcanic Costa Rica, what renewable power technology did JICA support in Guanacaste Province?",
+        "choices": [
+          "Coal-fired power",
+          "Oil-fired power",
+          "Natural gas-fired power",
+          "Geothermal power"
+        ],
+        "explanation": "Geothermal power uses underground heat. The photo shows Arenal, not the power station."
+      }
+    },
+    "observationJa": "アレナル火山",
+    "observationEn": "Arenal Volcano",
+    "contentSourceUrl": "https://www.jica.go.jp/oda/project/CR-P5-2/",
+    "photoReview": {
+      "location": "Arenal Volcano",
+      "author": "Central Intelligence Agency",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Arenal_Volcano,_Costa_Rica.jpg",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-cu-25",
+    "country": "cu",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Havana_Cuba.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cu-1.jpg",
+      "sha256": "61332628c5ad8583481fc0ef19ecc019bacaba0ce7f8afbb094a4f5a59fbcf58"
+    },
+    "prompt": "キューバの ハバナの ふるい まちを しょうかいします。old は どんな いみ？",
+    "choices": [
+      "ふるい",
+      "あたらしい",
+      "はやい",
+      "おそい"
+    ],
+    "correctIndex": 0,
+    "explanation": "old は ふるい という いみです。",
+    "translations": {
+      "en": {
+        "prompt": "What does old mean in the name Old Havana?",
+        "choices": [
+          "Not new",
+          "Brand new",
+          "Fast",
+          "Slow"
+        ],
+        "explanation": "Old means having existed for a long time."
+      }
+    },
+    "observationJa": "オールド・ハバナと要塞群",
+    "observationEn": "Old Havana and Its Fortification System",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/204",
+    "photoReview": {
+      "location": "Old Havana and Its Fortification System",
+      "author": "Jialiang Gao www.peace-on-earth.org",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-cu-26",
+    "country": "cu",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Havana_Cuba.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cu-1.jpg",
+      "sha256": "61332628c5ad8583481fc0ef19ecc019bacaba0ce7f8afbb094a4f5a59fbcf58"
+    },
+    "prompt": "ハバナ湾の入口に要塞が集中していた地理的な理由は？",
+    "choices": [
+      "山頂からのみ港へ入れた",
+      "狭い水路を通る船の動きを把握しやすかった",
+      "海から最も遠い場所だった",
+      "湾の水が常に凍結した"
+    ],
+    "correctIndex": 1,
+    "explanation": "湾の入口が狭いことは、港の出入りを監視するうえで重要でした。",
+    "translations": {
+      "en": {
+        "prompt": "Why were fortifications concentrated near the entrance to Havana Bay?",
+        "choices": [
+          "The harbor was accessible only from a mountain summit",
+          "The narrow channel made ship movements easier to monitor",
+          "It was farthest from the sea",
+          "The bay was permanently frozen"
+        ],
+        "explanation": "The narrow entrance was important to harbor control."
+      }
+    },
+    "observationJa": "オールド・ハバナと要塞群",
+    "observationEn": "Old Havana and Its Fortification System",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/204",
+    "photoReview": {
+      "location": "Old Havana and Its Fortification System",
+      "author": "Jialiang Gao www.peace-on-earth.org",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-cu-27",
+    "country": "cu",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Havana_Cuba.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cu-1.jpg",
+      "sha256": "61332628c5ad8583481fc0ef19ecc019bacaba0ce7f8afbb094a4f5a59fbcf58"
+    },
+    "prompt": "ハバナ旧市街の保存事業が住民の住みやすさを改善したかを調べる指標は？",
+    "choices": [
+      "ホテルの外壁の色だけ",
+      "観光写真の画素数だけ",
+      "住宅の安全性・家賃・住民の満足度の変化",
+      "観光ポスターの枚数だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "保存事業の生活への影響を調べるには、居住条件と住民の意見の両方が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "Which indicators help evaluate whether conservation in Old Havana improved residents' quality of life?",
+        "choices": [
+          "Hotel facade colors only",
+          "Resolution of tourism photos only",
+          "Changes in housing safety, rent and resident satisfaction",
+          "Number of tourism posters only"
+        ],
+        "explanation": "Housing conditions and residents' views help evaluate social impacts."
+      }
+    },
+    "observationJa": "オールド・ハバナと要塞群",
+    "observationEn": "Old Havana and Its Fortification System",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/204",
+    "photoReview": {
+      "location": "Old Havana and Its Fortification System",
+      "author": "Jialiang Gao www.peace-on-earth.org",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-pe-28",
+    "country": "pe",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_1605_Machu_Picchu_-_Peru.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pe-1.jpg",
+      "sha256": "34a99bd86bc667f20ef72c538e64b26a05032b89bc7a9622a8f64b99604b6732"
+    },
+    "prompt": "マチュ・ピチュの いしの たてものを まもる ため、けんがくの ときに どうする？",
+    "choices": [
+      "いしを もちかえる",
+      "かべに えを かく",
+      "たてものを よじのぼる",
+      "きめられた みちを あるく"
+    ],
+    "correctIndex": 3,
+    "explanation": "きめられた みちを あるくと いせきを いためにくく なります。",
+    "translations": {
+      "en": {
+        "prompt": "How should visitors help protect the stone buildings at Machu Picchu?",
+        "choices": [
+          "Take stones home",
+          "Draw on the walls",
+          "Climb the buildings",
+          "Follow designated paths"
+        ],
+        "explanation": "Following designated paths reduces damage to the site."
+      }
+    },
+    "observationJa": "マチュ・ピチュ",
+    "observationEn": "Machu Picchu",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/274",
+    "photoReview": {
+      "location": "Machu Picchu",
+      "author": "W. Bulach",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-pe-29",
+    "country": "pe",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_1605_Machu_Picchu_-_Peru.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pe-1.jpg",
+      "sha256": "34a99bd86bc667f20ef72c538e64b26a05032b89bc7a9622a8f64b99604b6732"
+    },
+    "prompt": "マチュ・ピチュは1983年に世界遺産登録されました。登録40周年に当たる年は？",
+    "choices": [
+      "2023年",
+      "2013年",
+      "2033年",
+      "2043年"
+    ],
+    "correctIndex": 0,
+    "explanation": "1983＋40＝2023年です。",
+    "translations": {
+      "en": {
+        "prompt": "Machu Picchu became a World Heritage site in 1983. In which year was its 40th anniversary?",
+        "choices": [
+          "2023",
+          "2013",
+          "2033",
+          "2043"
+        ],
+        "explanation": "1983 plus 40 equals 2023."
+      }
+    },
+    "observationJa": "マチュ・ピチュ",
+    "observationEn": "Machu Picchu",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/274",
+    "photoReview": {
+      "location": "Machu Picchu",
+      "author": "W. Bulach",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-pe-30",
+    "country": "pe",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_1605_Machu_Picchu_-_Peru.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pe-1.jpg",
+      "sha256": "34a99bd86bc667f20ef72c538e64b26a05032b89bc7a9622a8f64b99604b6732"
+    },
+    "prompt": "日本とペルーの外交関係樹立150周年の記念硬貨には、マチュ・ピチュと日本のどの山が描かれましたか？",
+    "choices": [
+      "御嶽山",
+      "富士山",
+      "阿蘇山",
+      "筑波山"
+    ],
+    "correctIndex": 1,
+    "explanation": "外務省の外交青書には、両国を象徴するマチュ・ピチュと富士山の記念硬貨が紹介されています。",
+    "translations": {
+      "en": {
+        "prompt": "Which Japanese mountain appears alongside Machu Picchu on a coin commemorating 150 years of Japan–Peru diplomatic relations?",
+        "choices": [
+          "Mount Ontake",
+          "Mount Fuji",
+          "Mount Aso",
+          "Mount Tsukuba"
+        ],
+        "explanation": "Japan's Diplomatic Bluebook features the commemorative coin depicting Machu Picchu and Mount Fuji."
+      }
+    },
+    "observationJa": "マチュ・ピチュ",
+    "observationEn": "Machu Picchu",
+    "contentSourceUrl": "https://www.mofa.go.jp/policy/other/bluebook/2024/en_html/chapter2/c020403.html",
+    "photoReview": {
+      "location": "Machu Picchu",
+      "author": "W. Bulach",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-pl-31",
+    "country": "pl",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wieliczka_salt_mine,_Krakow,_Poland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pl-1.jpg",
+      "sha256": "9ce11ec8cb1d07e71abbd8da2699e2fb3d980828276a6c7f039e92e30ec4115f"
+    },
+    "prompt": "ポーランドの ヴィエリチカの ように しおを ほりだす ばしょを えいごで mine と いいます。mine は？",
+    "choices": [
+      "としょかん",
+      "びょういん",
+      "こうざん",
+      "こうえん"
+    ],
+    "correctIndex": 2,
+    "explanation": "mine は こうざんという いみでも つかわれます。",
+    "translations": {
+      "en": {
+        "prompt": "What does mine mean in the name Wieliczka Salt Mine?",
+        "choices": [
+          "A library",
+          "A hospital",
+          "A place where minerals are extracted",
+          "A public park"
+        ],
+        "explanation": "A mine is a place where minerals are extracted."
+      }
+    },
+    "observationJa": "ヴィエリチカ岩塩坑",
+    "observationEn": "Wieliczka Salt Mine",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/32",
+    "photoReview": {
+      "location": "Wieliczka Salt Mine",
+      "author": "juliadbau",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-pl-32",
+    "country": "pl",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wieliczka_salt_mine,_Krakow,_Poland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pl-1.jpg",
+      "sha256": "9ce11ec8cb1d07e71abbd8da2699e2fb3d980828276a6c7f039e92e30ec4115f"
+    },
+    "prompt": "ヴィエリチカ岩塩坑の地下には、岩塩を彫って作られた彫刻や礼拝堂があります。これは何を示す？",
+    "choices": [
+      "採掘が一度も行われなかったこと",
+      "地下に海が存在したこと",
+      "岩塩が金属であること",
+      "採掘の場でも芸術や信仰が営まれたこと"
+    ],
+    "correctIndex": 3,
+    "explanation": "地下の芸術や礼拝施設は鉱山労働と文化の関わりを伝えます。",
+    "translations": {
+      "en": {
+        "prompt": "What do salt-carved sculptures and underground chapels at Wieliczka reveal?",
+        "choices": [
+          "Mining never occurred there",
+          "An ocean existed underground",
+          "Salt is a metal",
+          "Art and religious life existed alongside mining"
+        ],
+        "explanation": "Underground artworks and chapels reflect the cultural life of miners."
+      }
+    },
+    "observationJa": "ヴィエリチカ岩塩坑",
+    "observationEn": "Wieliczka Salt Mine",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/32",
+    "photoReview": {
+      "location": "Wieliczka Salt Mine",
+      "author": "juliadbau",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-pl-33",
+    "country": "pl",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wieliczka_salt_mine,_Krakow,_Poland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pl-1.jpg",
+      "sha256": "9ce11ec8cb1d07e71abbd8da2699e2fb3d980828276a6c7f039e92e30ec4115f"
+    },
+    "prompt": "岩塩坑の文化財を保存しながら公開するため、湿度管理の効果を評価する方法は？",
+    "choices": [
+      "湿度を継続記録し、塩の表面変化と照合する",
+      "観光客の国籍だけを数える",
+      "照明の色だけを毎日変える",
+      "測定記録を残さずに乾燥させる"
+    ],
+    "correctIndex": 0,
+    "explanation": "湿度と表面状態の継続記録から、保存環境を評価できます。",
+    "translations": {
+      "en": {
+        "prompt": "How could conservation staff evaluate humidity control in a salt mine open to visitors?",
+        "choices": [
+          "Log humidity over time and compare it with salt-surface changes",
+          "Count visitors' nationalities only",
+          "Change lighting color daily",
+          "Dry the site without keeping records"
+        ],
+        "explanation": "Continuous environmental and condition records help assess preservation."
+      }
+    },
+    "observationJa": "ヴィエリチカ岩塩坑",
+    "observationEn": "Wieliczka Salt Mine",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/32",
+    "photoReview": {
+      "location": "Wieliczka Salt Mine",
+      "author": "juliadbau",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-ie-34",
+    "country": "ie",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skellig_Michael.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ie-2.jpg",
+      "sha256": "85a714f6e86b8c52ee5f740fa4dcca619f1ccb7f4af87064f88dcfa4074ced32"
+    },
+    "prompt": "アイルランドの スケリッグ・マイケルは たいせいように ある しまです。しまは まわりが なにで かこまれて いる？",
+    "choices": [
+      "もり",
+      "みず",
+      "さばく",
+      "やま"
+    ],
+    "correctIndex": 1,
+    "explanation": "しまは まわりが みずで かこまれた とちです。",
+    "translations": {
+      "en": {
+        "prompt": "Skellig Michael is an island in the Atlantic. What surrounds an island?",
+        "choices": [
+          "Forest",
+          "Water",
+          "Desert",
+          "Mountains"
+        ],
+        "explanation": "An island is land surrounded by water."
+      }
+    },
+    "observationJa": "スケリッグ・マイケル",
+    "observationEn": "Skellig Michael",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/757",
+    "photoReview": {
+      "location": "Skellig Michael",
+      "author": "User:Gdr.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-ie-35",
+    "country": "ie",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skellig_Michael.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ie-2.jpg",
+      "sha256": "85a714f6e86b8c52ee5f740fa4dcca619f1ccb7f4af87064f88dcfa4074ced32"
+    },
+    "prompt": "スケリッグ・マイケルは1996年に世界遺産登録されました。登録30周年は何年？",
+    "choices": [
+      "2036年",
+      "2046年",
+      "2026年",
+      "2016年"
+    ],
+    "correctIndex": 2,
+    "explanation": "1996＋30＝2026年です。",
+    "translations": {
+      "en": {
+        "prompt": "Skellig Michael was inscribed in 1996. In which year was the 30th anniversary?",
+        "choices": [
+          "2036",
+          "2046",
+          "2026",
+          "2016"
+        ],
+        "explanation": "1996 plus 30 equals 2026."
+      }
+    },
+    "observationJa": "スケリッグ・マイケル",
+    "observationEn": "Skellig Michael",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/757",
+    "photoReview": {
+      "location": "Skellig Michael",
+      "author": "User:Gdr.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-wave3-ie-36",
+    "country": "ie",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skellig_Michael.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ie-2.jpg",
+      "sha256": "85a714f6e86b8c52ee5f740fa4dcca619f1ccb7f4af87064f88dcfa4074ced32"
+    },
+    "prompt": "スケリッグ・マイケルの修道院では、隔絶した島で食料を得る工夫も必要でした。食生活を研究するために重要な証拠は？",
+    "choices": [
+      "現在の映画の人気ランキング",
+      "現代の船の運賃だけ",
+      "島の写真の色だけ",
+      "栽培区画の遺構と植物・動物の遺存体"
+    ],
+    "correctIndex": 3,
+    "explanation": "生産の場と食物の物的痕跡は過去の食生活を復元する資料になります。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence would help investigate the diet of monks living on isolated Skellig Michael?",
+        "choices": [
+          "Modern movie popularity rankings",
+          "Modern boat fares only",
+          "Colors in island photos only",
+          "Remains of cultivation plots and ancient plant and animal material"
+        ],
+        "explanation": "Cultivation features and biological remains provide evidence of past food practices."
+      }
+    },
+    "observationJa": "スケリッグ・マイケル",
+    "observationEn": "Skellig Michael",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/757",
+    "photoReview": {
+      "location": "Skellig Michael",
+      "author": "User:Gdr.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing context photograph; JPEG presence checked. No claim of fresh visual inspection or that unpictured details are shown."
   }
 ]
