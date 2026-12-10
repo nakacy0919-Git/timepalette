@@ -1,0 +1,500 @@
+[
+  {
+    "id": "tp-original-image-agent4-20261210-cr-205",
+    "country": "cr",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "parentId": "tp-original-hand-v1-cr-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallo_pinto_cr.jpg",
+    "prompt": "しゃしんは コスタリカの あさごはんの れいです。この しょくじを たべる じかんに いちばん ちかいのは？",
+    "choices": [
+      "あさの 7じ",
+      "ひるの 12じ",
+      "よるの 7じ",
+      "よなかの 2じ"
+    ],
+    "correctIndex": 0,
+    "explanation": "あさごはんは ふつう あさに たべる。じかんは ひとに よって ちがう。",
+    "translations": {
+      "en": {
+        "prompt": "This photo shows an example of a Costa Rican breakfast. Which time best fits this meal?",
+        "choices": [
+          "7 a.m.",
+          "Noon",
+          "7 p.m.",
+          "2 a.m."
+        ],
+        "explanation": "Breakfast is usually eaten in the morning, although individual schedules vary."
+      }
+    },
+    "observationJa": "コスタリカの朝食（中央の米と豆がガジョ・ピント）",
+    "observationEn": "Costa Rican breakfast, with gallo pinto in the center",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Gallo_pinto_cr.jpg",
+    "photoReview": {
+      "location": "Costa Rican breakfast, with gallo pinto in the center",
+      "author": "Aleat88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "review": "prior-actual-image-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-dk-206",
+    "country": "dk",
+    "gradeBand": "middle",
+    "domain": "language",
+    "parentId": "tp-original-hand-v1-dk-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smorrebrod.jpg",
+    "prompt": "写真のスモーブローは、具がパンの上に見えるオープンサンドです。英語でその特徴を説明する文は？",
+    "choices": [
+      "The toppings are inside a sealed bag.",
+      "The toppings are on top of the bread.",
+      "The bread is hidden under a bowl.",
+      "The toppings are under the plate."
+    ],
+    "correctIndex": 1,
+    "explanation": "on top of は「〜の上に」を表す。",
+    "translations": {
+      "en": {
+        "prompt": "Which English sentence describes the arrangement of toppings and bread in this Danish open sandwich?",
+        "choices": [
+          "The toppings are inside a sealed bag.",
+          "The toppings are on top of the bread.",
+          "The bread is hidden under a bowl.",
+          "The toppings are under the plate."
+        ],
+        "explanation": "On top of describes the position of the toppings on the bread."
+      }
+    },
+    "observationJa": "デンマークのオープンサンド、スモーブロー",
+    "observationEn": "Danish open sandwiches (smørrebrød)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Smorrebrod.jpg",
+    "photoReview": {
+      "location": "Danish open sandwiches (smørrebrød)",
+      "author": "Thomas Angermann",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "review": "prior-actual-image-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-bg-207",
+    "country": "bg",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-bg-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banitsa_and_yogurt.jpg",
+    "prompt": "ブルガリアの バニツァと ヨーグルトの のみものです。しゃしんの くみあわせで、のむ ものは どれ？",
+    "choices": [
+      "パン",
+      "バニツァ",
+      "ヨーグルトの のみもの",
+      "くだもの"
+    ],
+    "correctIndex": 2,
+    "explanation": "ブルガリアでは バニツァと ヨーグルトの のみものを くみあわせる ことも ある。",
+    "translations": {
+      "en": {
+        "prompt": "In this Bulgarian meal of banitsa and a yogurt drink, which item is a beverage?",
+        "choices": [
+          "Bread",
+          "Banitsa",
+          "The yogurt drink",
+          "Fruit"
+        ],
+        "explanation": "Banitsa can be served with a yogurt drink in Bulgaria."
+      }
+    },
+    "observationJa": "ブルガリアのバニツァとヨーグルト飲料",
+    "observationEn": "Bulgarian banitsa and yogurt drink",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Banitsa_and_yogurt.jpg",
+    "photoReview": {
+      "location": "Bulgarian banitsa and yogurt drink",
+      "author": "Biso (Biser Todorov)",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "review": "prior-actual-image-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-et-208",
+    "country": "et",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "parentId": "tp-original-hand-v1-et-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Injera.jpg",
+    "prompt": "写真のインジェラを用いた食事と、日本の大皿料理を比較する。食べ方や食卓での作法を正確に理解するにはどの調査が適切？",
+    "choices": [
+      "料理の色だけを比べる",
+      "国籍で全員の作法を決めつける",
+      "料理の値段だけを比較する",
+      "現地の複数の家庭に取り分け方や食卓での作法を尋ねる"
+    ],
+    "correctIndex": 3,
+    "explanation": "食べ方は家庭や場面によって異なるため、複数の家庭から具体的な経験を聞くことが有効。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing a meal served on injera with shared dishes in Japan, how could you learn about serving and table manners accurately?",
+        "choices": [
+          "Compare only food colors",
+          "Assume everyone follows the same rules based on nationality",
+          "Compare prices only",
+          "Ask several households about serving practices and table manners"
+        ],
+        "explanation": "Practices vary across households and occasions, so multiple accounts are valuable."
+      }
+    },
+    "observationJa": "インジェラと付け合わせ",
+    "observationEn": "Ethiopian injera served with accompaniments",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Injera.jpg",
+    "photoReview": {
+      "location": "Ethiopian injera served with accompaniments",
+      "author": "Lelaw Wondimu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "review": "prior-actual-image-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ar-209",
+    "country": "ar",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "parentId": "tp-original-hand-v1-ar-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asado_(argentine_meat)_2019.jpg",
+    "prompt": "写真のように網の上で肉を焼く方法と、鍋で煮る方法を比較する。調理後の質量の減少がどの程度異なるか調べるには？",
+    "choices": [
+      "同じ種類・質量の肉を使い、加熱前後の質量を測る",
+      "異なる種類の肉を使って見た目だけ比べる",
+      "皿の重さだけを測る",
+      "写真の撮影時刻だけを調べる"
+    ],
+    "correctIndex": 0,
+    "explanation": "比較条件をそろえ、調理前後の質量を測定することで、減少量を比較できる。",
+    "translations": {
+      "en": {
+        "prompt": "How could you compare mass loss from grilling meat as shown and boiling it in a pot?",
+        "choices": [
+          "Use meat of the same type and initial mass, then weigh it before and after cooking",
+          "Use different meats and compare appearance only",
+          "Weigh only the plates",
+          "Check only when the photo was taken"
+        ],
+        "explanation": "Matching initial conditions and measuring mass before and after allows comparison."
+      }
+    },
+    "observationJa": "炭火で肉を焼くアルゼンチンのアサード",
+    "observationEn": "Argentine asado on a grill",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Asado_(argentine_meat)_2019.jpg",
+    "photoReview": {
+      "location": "Argentine asado on a grill",
+      "author": "Robertaleotta2020",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "review": "prior-actual-image-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-nl-210",
+    "country": "nl",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "parentId": "tp-original-hand-v1-nl-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stroopwafels.jpg",
+    "prompt": "オランダの ワッフルの しゃしんです。ワッフルの ひょうめんの もようは どれに ちかい？",
+    "choices": [
+      "おおきな みずたま",
+      "あみめの ような もよう",
+      "ほしの もよう",
+      "なにも ない"
+    ],
+    "correctIndex": 1,
+    "explanation": "ワッフルの ひょうめんには あみめの ような もようが みられる。",
+    "translations": {
+      "en": {
+        "prompt": "Which pattern is closest to the surface of the Dutch waffles shown?",
+        "choices": [
+          "Large polka dots",
+          "A grid-like pattern",
+          "Stars",
+          "No pattern"
+        ],
+        "explanation": "The waffle surface has a grid-like pattern."
+      }
+    },
+    "observationJa": "ストロープワッフル",
+    "observationEn": "Dutch stroopwafels",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Stroopwafels.jpg",
+    "photoReview": {
+      "location": "Dutch stroopwafels",
+      "author": "Teunie",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "prior-actual-image-viewed",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-it-211",
+    "country": "it",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venezia_Venice_Italy_-_Creative_Commons_by_gnuckx.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/it-2.jpg",
+      "sha256": "fc84391f764746fe31179e50d3cebf95fd277f423b0f4f95b1bb434ea5f73bee"
+    },
+    "prompt": "写真のヴェネツィアでは、水路が街の交通に利用されている。水路を移動する船のために、陸上道路の交差点と同様に注意が必要な場所は？",
+    "choices": [
+      "水路から離れた山頂",
+      "建物の屋根の上",
+      "複数の水路が合流する場所",
+      "地下の鉄道駅だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "水路の合流点では異なる方向から来る船が出会うため、交通上の注意が必要。",
+    "translations": {
+      "en": {
+        "prompt": "In Venice, where canals serve as transport routes, which location requires attention much like a road intersection?",
+        "choices": [
+          "A mountain summit far from canals",
+          "The roof of a building",
+          "A junction where several canals meet",
+          "Only an underground railway station"
+        ],
+        "explanation": "Boats approaching from different directions can meet at canal junctions."
+      }
+    },
+    "observationJa": "ヴェネツィアと潟",
+    "observationEn": "Venice and Its Lagoon",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Venezia_Venice_Italy_-_Creative_Commons_by_gnuckx.jpg",
+    "photoReview": {
+      "location": "Venice and Its Lagoon",
+      "author": "gnuckx",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ss-212",
+    "country": "ss",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fishing_Families.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ss-2.jpg",
+      "sha256": "f50e381cdbd89dbbed57ad2ec5ce49bb3d2e381156abbc74574632d121ef24e4"
+    },
+    "prompt": "写真の南スーダンの漁業と日本の内水面漁業で、魚の資源を守りながら漁業を続ける方法を比較する。共通して調べるとよい情報は？",
+    "choices": [
+      "漁業者の服の色",
+      "国旗の模様",
+      "港の看板の書体",
+      "魚の種類別の漁獲量と繁殖時期"
+    ],
+    "correctIndex": 3,
+    "explanation": "魚種ごとの漁獲量や繁殖時期の把握は、資源管理を考える基礎になる。",
+    "translations": {
+      "en": {
+        "prompt": "To compare sustainable fishing in this South Sudanese setting and inland fisheries in Japan, which information should both groups collect?",
+        "choices": [
+          "Fishers' clothing colors",
+          "National flag designs",
+          "Fonts on harbor signs",
+          "Catch by species and breeding seasons"
+        ],
+        "explanation": "Catch data by species and breeding seasons help inform fisheries management."
+      }
+    },
+    "observationJa": "南スーダン・スッド湿地で暮らす漁業の家族",
+    "observationEn": "Fishing Families",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Fishing_Families.jpg",
+    "photoReview": {
+      "location": "Fishing Families",
+      "author": "Bluwoad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-fj-213",
+    "country": "fj",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BeachStreetLevuka.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fj-1.jpg",
+      "sha256": "50d136ee4084eb665ddb2e0dab8f26d33624c4d36be107e703d06af004d5df0e"
+    },
+    "prompt": "写真のような港に面する商店街で、船による物資の到着が地域の商店に与える影響を調べる。どんな記録が役立つ？",
+    "choices": [
+      "船の到着日と商店への商品の入荷日",
+      "商店の屋根の色だけ",
+      "別の国の山の高さ",
+      "通行人の好きな音楽"
+    ],
+    "correctIndex": 0,
+    "explanation": "船の到着と入荷の記録を比較すると、港と商店の物流のつながりを調べられる。",
+    "translations": {
+      "en": {
+        "prompt": "Which records would help investigate how deliveries by ship affect shops along a port-town street like this?",
+        "choices": [
+          "Ship arrival dates and dates goods reach shops",
+          "Only the colors of shop roofs",
+          "Mountain heights in another country",
+          "Passersby's favorite music"
+        ],
+        "explanation": "Comparing arrivals and stock deliveries helps trace links between the port and local shops."
+      }
+    },
+    "observationJa": "レブカ歴史的港町",
+    "observationEn": "Levuka Historical Port Town",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:BeachStreetLevuka.jpg",
+    "photoReview": {
+      "location": "Levuka Historical Port Town",
+      "author": "Anton Leddin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-fi-214",
+    "country": "fi",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suomenlinna.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fi-1.jpg",
+      "sha256": "799399d493105186a90eedf6c1b4b85bba7b1646ea4d445b1b16c9ebc0d349f9"
+    },
+    "prompt": "写真はフェリーから撮影されたスオメンリンナです。船で島へ渡ることを表す自然な英語は？",
+    "choices": [
+      "fly across the desert",
+      "take a ferry to the island",
+      "climb a ladder to the moon",
+      "drive through a forest"
+    ],
+    "correctIndex": 1,
+    "explanation": "take a ferry はフェリーを利用するという意味。",
+    "translations": {
+      "en": {
+        "prompt": "This photo was taken from a ferry near Suomenlinna. Which phrase naturally describes traveling to an island by such a vessel?",
+        "choices": [
+          "Fly across the desert",
+          "Take a ferry to the island",
+          "Climb a ladder to the moon",
+          "Drive through a forest"
+        ],
+        "explanation": "Take a ferry means to travel on a ferry."
+      }
+    },
+    "observationJa": "スオメンリンナの要塞",
+    "observationEn": "Fortress of Suomenlinna",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Suomenlinna.jpg",
+    "photoReview": {
+      "location": "Fortress of Suomenlinna",
+      "author": "Michal Pise, Michal.Pise",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-mz-215",
+    "country": "mz",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mozambique_-_traditional_sailboat.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mz-2.jpg",
+      "sha256": "5a2ddeb9882025443bb8b299721c2dd2b5d137b06e016e31d8741bf37e3466ee"
+    },
+    "prompt": "写真のような帆船を使う漁業で、風向きと帰港時刻の関係を調べる。適切な記録方法は？",
+    "choices": [
+      "船体の色だけを記録する",
+      "魚の名前だけを記録する",
+      "出港・帰港時刻、航路、風向・風速を複数の日に記録する",
+      "一度の写真で一年間の状況を決める"
+    ],
+    "correctIndex": 2,
+    "explanation": "複数の日の航行と気象条件を合わせて記録すると、風が移動時間に及ぼす影響を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers investigate how wind affects return times for fishing boats using sails like those shown?",
+        "choices": [
+          "Record only hull colors",
+          "Record only fish names",
+          "Record departure and return times, routes, wind direction and speed across multiple days",
+          "Use a single photo to infer the entire year"
+        ],
+        "explanation": "Repeated records of trips and weather allow analysis of wind and travel time."
+      }
+    },
+    "observationJa": "モザンビークの景観（Mozambique - traditional sailboat）",
+    "observationEn": "Mozambique - traditional sailboat",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mozambique_-_traditional_sailboat.jpg",
+    "photoReview": {
+      "location": "Mozambique - traditional sailboat",
+      "author": "Steve Evans from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-sv-216",
+    "country": "sv",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ES_Joya_Ceren_05_2012_Estructura_3_Area_3_1470.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sv-1.jpg",
+      "sha256": "8392e589043ebe1cc13247dca46a5330cf78582915c90f35e5c86ca969dfd579"
+    },
+    "prompt": "しゃしんは むかしの マヤの むらの あとです。ひとびとが ここで くらしていた のは、いせきに なった あと？ それとも まえ？",
+    "choices": [
+      "いせきに なった あと だけ",
+      "あした",
+      "つぎの せいき",
+      "いせきに なる まえ"
+    ],
+    "correctIndex": 3,
+    "explanation": "むらでの くらしが さきに あり、その あと いせきと なった。",
+    "translations": {
+      "en": {
+        "prompt": "The photo shows remains of an old Maya village. When did the people live there?",
+        "choices": [
+          "Only after it became an archaeological site",
+          "Tomorrow",
+          "Next century",
+          "Before it became an archaeological site"
+        ],
+        "explanation": "The village was inhabited before it became an archaeological site."
+      }
+    },
+    "observationJa": "ホヤ・デ・セレン遺跡",
+    "observationEn": "Joya de Cerén Archaeological Site",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:ES_Joya_Ceren_05_2012_Estructura_3_Area_3_1470.jpg",
+    "photoReview": {
+      "location": "Joya de Cerén Archaeological Site",
+      "author": "Mariordo (Mario Roberto Durán Ortiz)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]
