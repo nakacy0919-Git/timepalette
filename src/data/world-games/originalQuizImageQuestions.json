@@ -62496,5 +62496,2117 @@
       "reviewDate": "2026-12-10"
     },
     "editorialNote": "Existing reviewed photo used as location context."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-in-01",
+    "country": "in",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Lotus_Mahal.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/in-2.jpg",
+      "sha256": "38dbfa8bd96a0652a3b0ce78c5fabd8759b862c8183aa0a1bd8282dd31b94f70"
+    },
+    "prompt": "ハンピの遺跡群はインドのどの州にありますか？",
+    "choices": [
+      "カルナータカ州",
+      "パンジャーブ州",
+      "アッサム州",
+      "ビハール州"
+    ],
+    "correctIndex": 0,
+    "explanation": "ハンピはインド南部のカルナータカ州にあります。",
+    "translations": {
+      "en": {
+        "prompt": "In which Indian state are the Hampi monuments located?",
+        "choices": [
+          "Karnataka",
+          "Punjab",
+          "Assam",
+          "Bihar"
+        ],
+        "explanation": "Hampi is in Karnataka, southern India."
+      }
+    },
+    "observationJa": "ハンピの建造物群",
+    "observationEn": "Group of Monuments at Hampi",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/241/",
+    "photoReview": {
+      "location": "Group of Monuments at Hampi",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-in-02",
+    "country": "in",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Lotus_Mahal.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/in-2.jpg",
+      "sha256": "38dbfa8bd96a0652a3b0ce78c5fabd8759b862c8183aa0a1bd8282dd31b94f70"
+    },
+    "prompt": "ハンピの れきしの ある たてものを monument と しょうかいします。どんな もの？",
+    "choices": [
+      "どうぶつ",
+      "きねんぶつ",
+      "くだもの",
+      "のりもの"
+    ],
+    "correctIndex": 1,
+    "explanation": "monument は記念物や歴史的な建造物を指します。",
+    "translations": {
+      "en": {
+        "prompt": "What is a monument, such as a historic structure in Hampi?",
+        "choices": [
+          "An animal",
+          "A historic or commemorative structure",
+          "A fruit",
+          "A vehicle"
+        ],
+        "explanation": "A monument is a structure of historic or commemorative importance."
+      }
+    },
+    "observationJa": "ハンピの建造物群",
+    "observationEn": "Group of Monuments at Hampi",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/241/",
+    "photoReview": {
+      "location": "Group of Monuments at Hampi",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-in-03",
+    "country": "in",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Lotus_Mahal.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/in-2.jpg",
+      "sha256": "38dbfa8bd96a0652a3b0ce78c5fabd8759b862c8183aa0a1bd8282dd31b94f70"
+    },
+    "prompt": "ハンピのあるインドで、日本の円借款によるデリー・メトロの整備が目指す都市交通上の効果は？",
+    "choices": [
+      "歩行者の移動禁止",
+      "道路の物流の全面停止",
+      "公共交通の利便性向上",
+      "鉄道から自動車への全面転換"
+    ],
+    "correctIndex": 2,
+    "explanation": "メトロ整備は都市の移動を改善します。写真はハンピで、デリーの事業現場ではありません。",
+    "translations": {
+      "en": {
+        "prompt": "What transport benefit does Japan-supported Delhi Metro development seek in India?",
+        "choices": [
+          "Prohibiting walking",
+          "Stopping all road freight",
+          "Improved urban public transport",
+          "Replacing all railways with cars"
+        ],
+        "explanation": "Metro development improves urban mobility. The photo depicts Hampi, not the project site."
+      }
+    },
+    "observationJa": "ハンピの建造物群",
+    "observationEn": "Group of Monuments at Hampi",
+    "contentSourceUrl": "https://www.jica.go.jp/english/overseas/india/information/press/2024/1565716_53431.html",
+    "photoReview": {
+      "location": "Group of Monuments at Hampi",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-in-04",
+    "country": "in",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Lotus_Mahal.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/in-2.jpg",
+      "sha256": "38dbfa8bd96a0652a3b0ce78c5fabd8759b862c8183aa0a1bd8282dd31b94f70"
+    },
+    "prompt": "ハンピが世界遺産登録された1986年の40周年は何年？",
+    "choices": [
+      "2016年",
+      "2036年",
+      "2046年",
+      "2026年"
+    ],
+    "correctIndex": 3,
+    "explanation": "1986＋40＝2026年です。",
+    "translations": {
+      "en": {
+        "prompt": "Hampi was inscribed in 1986. Which year marks its 40th anniversary?",
+        "choices": [
+          "2016",
+          "2036",
+          "2046",
+          "2026"
+        ],
+        "explanation": "1986 plus 40 equals 2026."
+      }
+    },
+    "observationJa": "ハンピの建造物群",
+    "observationEn": "Group of Monuments at Hampi",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/241/",
+    "photoReview": {
+      "location": "Group of Monuments at Hampi",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-gb-05",
+    "country": "gb",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stonehenge,_United_Kingdom..jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gb-1.jpg",
+      "sha256": "b841b2bdb610051e55d8e94ed70be8c63e967874ab0cf33d5847009957f4568c"
+    },
+    "prompt": "ストーンヘンジが ある イングランドは、どの おおきな しまの いちぶ？",
+    "choices": [
+      "スマトラとう",
+      "グレートブリテンとう",
+      "マダガスカルとう",
+      "ボルネオとう"
+    ],
+    "correctIndex": 1,
+    "explanation": "イングランドはグレートブリテン島の一部です。",
+    "translations": {
+      "en": {
+        "prompt": "England, home to Stonehenge, occupies part of which large island?",
+        "choices": [
+          "Sumatra",
+          "Great Britain",
+          "Madagascar",
+          "Borneo"
+        ],
+        "explanation": "England is part of Great Britain."
+      }
+    },
+    "observationJa": "ストーンヘンジ",
+    "observationEn": "Stonehenge",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/373/",
+    "photoReview": {
+      "location": "Stonehenge",
+      "author": "Sherpalibre",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-gb-06",
+    "country": "gb",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stonehenge,_United_Kingdom..jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gb-1.jpg",
+      "sha256": "b841b2bdb610051e55d8e94ed70be8c63e967874ab0cf33d5847009957f4568c"
+    },
+    "prompt": "ストーンヘンジと周辺の遺跡は、新石器時代などのどんな人間活動の手掛かりとなりますか？",
+    "choices": [
+      "中世の印刷技術",
+      "産業革命の工場経営",
+      "儀礼や埋葬の習慣",
+      "近代の鉄道運行"
+    ],
+    "correctIndex": 2,
+    "explanation": "遺跡群は先史時代の儀礼や埋葬習慣を伝えます。",
+    "translations": {
+      "en": {
+        "prompt": "What human activities are illuminated by Stonehenge and related prehistoric monuments?",
+        "choices": [
+          "Medieval printing",
+          "Industrial factory management",
+          "Ceremonial and burial practices",
+          "Modern railway operations"
+        ],
+        "explanation": "The monuments provide evidence of prehistoric ceremonial and burial practices."
+      }
+    },
+    "observationJa": "ストーンヘンジ",
+    "observationEn": "Stonehenge",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/373/",
+    "photoReview": {
+      "location": "Stonehenge",
+      "author": "Sherpalibre",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-gb-07",
+    "country": "gb",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stonehenge,_United_Kingdom..jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gb-1.jpg",
+      "sha256": "b841b2bdb610051e55d8e94ed70be8c63e967874ab0cf33d5847009957f4568c"
+    },
+    "prompt": "ストーンヘンジの おおきな いしを えいごで しょうかいするとき、stone は なに？",
+    "choices": [
+      "き",
+      "みず",
+      "くも",
+      "いし"
+    ],
+    "correctIndex": 3,
+    "explanation": "stone は石を意味します。",
+    "translations": {
+      "en": {
+        "prompt": "What does stone mean in the name Stonehenge?",
+        "choices": [
+          "A tree",
+          "Water",
+          "A cloud",
+          "A piece of rock"
+        ],
+        "explanation": "A stone is a piece of rock."
+      }
+    },
+    "observationJa": "ストーンヘンジ",
+    "observationEn": "Stonehenge",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/373/",
+    "photoReview": {
+      "location": "Stonehenge",
+      "author": "Sherpalibre",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-gb-08",
+    "country": "gb",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stonehenge,_United_Kingdom..jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gb-1.jpg",
+      "sha256": "b841b2bdb610051e55d8e94ed70be8c63e967874ab0cf33d5847009957f4568c"
+    },
+    "prompt": "ストーンヘンジのある英国と日本の外交関係の始まりとされる1858年の条約は？",
+    "choices": [
+      "日英修好通商条約",
+      "日米和親条約",
+      "日清講和条約",
+      "ポーツマス条約"
+    ],
+    "correctIndex": 0,
+    "explanation": "1858年の日英修好通商条約によって両国の外交関係が開設されました。",
+    "translations": {
+      "en": {
+        "prompt": "Which 1858 treaty established diplomatic relations between Japan and the United Kingdom?",
+        "choices": [
+          "Anglo-Japanese Treaty of Amity and Commerce",
+          "Convention of Kanagawa",
+          "Treaty of Shimonoseki",
+          "Treaty of Portsmouth"
+        ],
+        "explanation": "The Anglo-Japanese Treaty of Amity and Commerce established relations in 1858."
+      }
+    },
+    "observationJa": "ストーンヘンジ",
+    "observationEn": "Stonehenge",
+    "contentSourceUrl": "https://www.mofa.go.jp/region/europe/uk/data.html",
+    "photoReview": {
+      "location": "Stonehenge",
+      "author": "Sherpalibre",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-vn-09",
+    "country": "vn",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoi_An_Ancient_town_(98823).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vn-2.jpg",
+      "sha256": "a7a964686e3776f70482d95c2a5ffba3fb8edcde69f205cb71dd68023ac25548"
+    },
+    "prompt": "ホイアンの れきしの ある まちでは、むかし うみを こえて しなものを うりかいする しごとが さかんでした。なんという？",
+    "choices": [
+      "とうぎゅう",
+      "うちゅうりょこう",
+      "ぼうえき",
+      "ぼくちく"
+    ],
+    "correctIndex": 2,
+    "explanation": "貿易は国や地域を越えて品物などを取引することです。",
+    "translations": {
+      "en": {
+        "prompt": "Historic Hoi An flourished through buying and selling goods across the sea. What is this activity called?",
+        "choices": [
+          "Bullfighting",
+          "Space travel",
+          "Trade",
+          "Herding"
+        ],
+        "explanation": "Trade involves the exchange of goods between places."
+      }
+    },
+    "observationJa": "ホイアン古都",
+    "observationEn": "Hoi An Ancient Town",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/948/",
+    "photoReview": {
+      "location": "Hoi An Ancient Town",
+      "author": "Andre Hospers",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-vn-10",
+    "country": "vn",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoi_An_Ancient_town_(98823).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vn-2.jpg",
+      "sha256": "a7a964686e3776f70482d95c2a5ffba3fb8edcde69f205cb71dd68023ac25548"
+    },
+    "prompt": "ホイアンは1999年に世界遺産登録されました。25周年の年は？",
+    "choices": [
+      "2014年",
+      "2034年",
+      "2044年",
+      "2024年"
+    ],
+    "correctIndex": 3,
+    "explanation": "1999＋25＝2024年です。",
+    "translations": {
+      "en": {
+        "prompt": "Hoi An was inscribed in 1999. Which year marked its 25th anniversary?",
+        "choices": [
+          "2014",
+          "2034",
+          "2044",
+          "2024"
+        ],
+        "explanation": "1999 plus 25 equals 2024."
+      }
+    },
+    "observationJa": "ホイアン古都",
+    "observationEn": "Hoi An Ancient Town",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/948/",
+    "photoReview": {
+      "location": "Hoi An Ancient Town",
+      "author": "Andre Hospers",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-vn-11",
+    "country": "vn",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoi_An_Ancient_town_(98823).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vn-2.jpg",
+      "sha256": "a7a964686e3776f70482d95c2a5ffba3fb8edcde69f205cb71dd68023ac25548"
+    },
+    "prompt": "ホイアンを紹介する ancient town の ancient は、どんな意味ですか？",
+    "choices": [
+      "非常に古い",
+      "非常に高い",
+      "非常に混雑した",
+      "非常に明るい"
+    ],
+    "correctIndex": 0,
+    "explanation": "ancient は非常に古い時代に関わることを示します。",
+    "translations": {
+      "en": {
+        "prompt": "What does ancient mean in ancient town, describing Hoi An?",
+        "choices": [
+          "Very old",
+          "Very tall",
+          "Very crowded",
+          "Very bright"
+        ],
+        "explanation": "Ancient describes something from a very distant past."
+      }
+    },
+    "observationJa": "ホイアン古都",
+    "observationEn": "Hoi An Ancient Town",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/948/",
+    "photoReview": {
+      "location": "Hoi An Ancient Town",
+      "author": "Andre Hospers",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-vn-12",
+    "country": "vn",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoi_An_Ancient_town_(98823).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vn-2.jpg",
+      "sha256": "a7a964686e3776f70482d95c2a5ffba3fb8edcde69f205cb71dd68023ac25548"
+    },
+    "prompt": "ホイアンで歴史的な住居の保存と住民の生活を両立できるか評価する指標は？",
+    "choices": [
+      "道路名の長さだけ",
+      "建物の保存状態と住民の生活環境の両方",
+      "観光客の人数だけ",
+      "看板の色だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "文化財の状態と暮らしの双方を調べる必要があります。",
+    "translations": {
+      "en": {
+        "prompt": "Which indicators help evaluate whether Hoi An can preserve historic homes while supporting residents?",
+        "choices": [
+          "Street-name lengths alone",
+          "Both building condition and residents' living conditions",
+          "Visitor numbers alone",
+          "Sign colors alone"
+        ],
+        "explanation": "Heritage condition and resident welfare should both be evaluated."
+      }
+    },
+    "observationJa": "ホイアン古都",
+    "observationEn": "Hoi An Ancient Town",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/948/",
+    "photoReview": {
+      "location": "Hoi An Ancient Town",
+      "author": "Andre Hospers",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-cy-13",
+    "country": "cy",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paphos_Cyprus_2015.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cy-1.jpg",
+      "sha256": "bd32789b3715f0604b12a7f411522eb3d5577163ff513ed7c86482c78906c8c2"
+    },
+    "prompt": "パフォスの遺跡に含まれる「王たちの墓」と呼ばれる遺構はどのような場所？",
+    "choices": [
+      "古代の競技場",
+      "港の灯台",
+      "城門",
+      "岩を掘った墓地"
+    ],
+    "correctIndex": 3,
+    "explanation": "パフォスには岩盤を掘って造られた墓地が残ります。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of site is the Tombs of the Kings at Paphos?",
+        "choices": [
+          "An ancient stadium",
+          "A harbor lighthouse",
+          "A city gate",
+          "A rock-cut burial site"
+        ],
+        "explanation": "The necropolis contains tombs cut into rock."
+      }
+    },
+    "observationJa": "パフォスの考古遺跡",
+    "observationEn": "Archaeological Sites of Paphos",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/79/",
+    "photoReview": {
+      "location": "Archaeological Sites of Paphos",
+      "author": "Liilia Moroz",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-cy-14",
+    "country": "cy",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paphos_Cyprus_2015.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cy-1.jpg",
+      "sha256": "bd32789b3715f0604b12a7f411522eb3d5577163ff513ed7c86482c78906c8c2"
+    },
+    "prompt": "パフォスの むかしの モザイクは、ちいさな いしなどを ならべて なにを つくる もの？",
+    "choices": [
+      "えや もよう",
+      "おんがく",
+      "かおり",
+      "みずの ながれ"
+    ],
+    "correctIndex": 0,
+    "explanation": "小さな素材を組み合わせて絵や模様を作ります。",
+    "translations": {
+      "en": {
+        "prompt": "What is created by arranging small pieces in a mosaic like those at Paphos?",
+        "choices": [
+          "Pictures or patterns",
+          "Music",
+          "Scents",
+          "Streams of water"
+        ],
+        "explanation": "Mosaics form pictures or patterns from small pieces."
+      }
+    },
+    "observationJa": "パフォスの考古遺跡",
+    "observationEn": "Archaeological Sites of Paphos",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/79/",
+    "photoReview": {
+      "location": "Archaeological Sites of Paphos",
+      "author": "Liilia Moroz",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-cy-15",
+    "country": "cy",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paphos_Cyprus_2015.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cy-1.jpg",
+      "sha256": "bd32789b3715f0604b12a7f411522eb3d5577163ff513ed7c86482c78906c8c2"
+    },
+    "prompt": "パフォスのモザイクの劣化を年代を越えて比較するために必要な写真記録は？",
+    "choices": [
+      "色を加工した広告写真だけ",
+      "撮影位置・尺度・照明条件が分かる定期記録",
+      "異なる倍率の写真だけ",
+      "観光客の感想だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "同じ条件で記録すると欠損や退色を比較できます。",
+    "translations": {
+      "en": {
+        "prompt": "What photographic record helps compare the deterioration of Paphos mosaics over time?",
+        "choices": [
+          "Color-edited advertisements only",
+          "Regular images with known position, scale and lighting",
+          "Images with unknown varying magnification",
+          "Visitor opinions only"
+        ],
+        "explanation": "Consistent documentation helps identify loss and fading."
+      }
+    },
+    "observationJa": "パフォスの考古遺跡",
+    "observationEn": "Archaeological Sites of Paphos",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/79/",
+    "photoReview": {
+      "location": "Archaeological Sites of Paphos",
+      "author": "Liilia Moroz",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-cy-16",
+    "country": "cy",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paphos_Cyprus_2015.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cy-1.jpg",
+      "sha256": "bd32789b3715f0604b12a7f411522eb3d5577163ff513ed7c86482c78906c8c2"
+    },
+    "prompt": "パフォスは1980年に世界遺産登録されました。25周年は何年？",
+    "choices": [
+      "2010年",
+      "2015年",
+      "2005年",
+      "1995年"
+    ],
+    "correctIndex": 2,
+    "explanation": "1980＋25＝2005年です。",
+    "translations": {
+      "en": {
+        "prompt": "Paphos was inscribed in 1980. Which year marked its 25th anniversary?",
+        "choices": [
+          "2010",
+          "2015",
+          "2005",
+          "1995"
+        ],
+        "explanation": "1980 plus 25 equals 2005."
+      }
+    },
+    "observationJa": "パフォスの考古遺跡",
+    "observationEn": "Archaeological Sites of Paphos",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/79/",
+    "photoReview": {
+      "location": "Archaeological Sites of Paphos",
+      "author": "Liilia Moroz",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-ht-17",
+    "country": "ht",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sans-Souci_Palace,_National_History_Park,_Haiti.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ht-2.jpg",
+      "sha256": "444f51ee8c65383b9d6710604b8c44d0ec7d6b83325072bb35cfb08bd64e686b"
+    },
+    "prompt": "サン・スーシ宮殿を含むハイチ北部の歴史公園が伝える重要な社会の変化は？",
+    "choices": [
+      "独立国家の成立と新しい政治秩序",
+      "中世ヨーロッパの農奴制の成立",
+      "古代ローマの拡大",
+      "日本の鎖国"
+    ],
+    "correctIndex": 0,
+    "explanation": "宮殿などは独立後の国家形成の歴史を伝えます。",
+    "translations": {
+      "en": {
+        "prompt": "What major social change is reflected in Haiti's National History Park, which includes Sans-Souci?",
+        "choices": [
+          "Independence and formation of a new political order",
+          "Rise of medieval European serfdom",
+          "Expansion of ancient Rome",
+          "Japan's early modern isolation"
+        ],
+        "explanation": "The monuments reflect Haiti's post-independence nation-building."
+      }
+    },
+    "observationJa": "サン＝スーシ宮殿",
+    "observationEn": "Sans-Souci Palace",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/180/",
+    "photoReview": {
+      "location": "Sans-Souci Palace",
+      "author": "Didier Moïse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-ht-18",
+    "country": "ht",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sans-Souci_Palace,_National_History_Park,_Haiti.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ht-2.jpg",
+      "sha256": "444f51ee8c65383b9d6710604b8c44d0ec7d6b83325072bb35cfb08bd64e686b"
+    },
+    "prompt": "ハイチの おしろの はなしを きく のに 10ぷん、しゃしんを みて かんそうを はなす のに 15ふん。ぜんぶで？",
+    "choices": [
+      "30ぷん",
+      "25ふん",
+      "15ふん",
+      "20ぷん"
+    ],
+    "correctIndex": 1,
+    "explanation": "10＋15＝25分です。",
+    "translations": {
+      "en": {
+        "prompt": "A lesson about Haiti's palace includes a 10-minute talk and 15 minutes of photo discussion. How long in total?",
+        "choices": [
+          "30 minutes",
+          "25 minutes",
+          "15 minutes",
+          "20 minutes"
+        ],
+        "explanation": "10 plus 15 equals 25 minutes."
+      }
+    },
+    "observationJa": "サン＝スーシ宮殿",
+    "observationEn": "Sans-Souci Palace",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/180/",
+    "photoReview": {
+      "location": "Sans-Souci Palace",
+      "author": "Didier Moïse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-ht-19",
+    "country": "ht",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sans-Souci_Palace,_National_History_Park,_Haiti.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ht-2.jpg",
+      "sha256": "444f51ee8c65383b9d6710604b8c44d0ec7d6b83325072bb35cfb08bd64e686b"
+    },
+    "prompt": "サン・スーシ宮殿のあるハイチで2010年の大地震後、JICAが実施した復旧・復興支援の目的は？",
+    "choices": [
+      "地震発生を完全に止めること",
+      "独立記念日を変更すること",
+      "暮らしの再建と社会経済の復興",
+      "宮殿を日本へ移築すること"
+    ],
+    "correctIndex": 2,
+    "explanation": "2010～2011年に復旧・復興支援が行われました。写真は事業現場ではありません。",
+    "translations": {
+      "en": {
+        "prompt": "After Haiti's 2010 earthquake, what was the goal of JICA's rehabilitation and reconstruction project?",
+        "choices": [
+          "Stopping all earthquakes",
+          "Changing Independence Day",
+          "Restoring livelihoods and supporting socioeconomic recovery",
+          "Moving the palace to Japan"
+        ],
+        "explanation": "JICA supported recovery in 2010–2011. The photo is not the project site."
+      }
+    },
+    "observationJa": "サン＝スーシ宮殿",
+    "observationEn": "Sans-Souci Palace",
+    "contentSourceUrl": "https://jicamagazine.jica.go.jp/en/article/?id=202407_2f",
+    "photoReview": {
+      "location": "Sans-Souci Palace",
+      "author": "Didier Moïse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-ht-20",
+    "country": "ht",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sans-Souci_Palace,_National_History_Park,_Haiti.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ht-2.jpg",
+      "sha256": "444f51ee8c65383b9d6710604b8c44d0ec7d6b83325072bb35cfb08bd64e686b"
+    },
+    "prompt": "サン・スーシ宮殿の保存計画に地域住民が参加する意義は？",
+    "choices": [
+      "専門知識が一切不要になる",
+      "劣化が自動的に止まる",
+      "修復記録が不要になる",
+      "地域が大切にする歴史や利用上の課題を反映できる"
+    ],
+    "correctIndex": 3,
+    "explanation": "地域の知識と専門的な保存技術を組み合わせることが重要です。",
+    "translations": {
+      "en": {
+        "prompt": "Why involve local communities in conservation planning at Sans-Souci Palace?",
+        "choices": [
+          "To eliminate the need for expertise",
+          "To stop deterioration automatically",
+          "To remove the need for documentation",
+          "To include local historical values and practical concerns"
+        ],
+        "explanation": "Community knowledge complements professional expertise."
+      }
+    },
+    "observationJa": "サン＝スーシ宮殿",
+    "observationEn": "Sans-Souci Palace",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/180/",
+    "photoReview": {
+      "location": "Sans-Souci Palace",
+      "author": "Didier Moïse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-my-21",
+    "country": "my",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Street_Melaka_2.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/my-2.jpg",
+      "sha256": "ebd6b93cdea1b43d8fab5cb36a788836473b045708e40d38d3ff71a3bf1cedbd"
+    },
+    "prompt": "マラッカとともに海峡の歴史都市として世界遺産登録された都市は？",
+    "choices": [
+      "コタキナバル",
+      "ジョージタウン",
+      "クチン",
+      "ジョホールバル"
+    ],
+    "correctIndex": 1,
+    "explanation": "マラッカとジョージタウンは一つの世界遺産を構成します。",
+    "translations": {
+      "en": {
+        "prompt": "Which city shares the World Heritage inscription with Melaka?",
+        "choices": [
+          "Kota Kinabalu",
+          "George Town",
+          "Kuching",
+          "Johor Bahru"
+        ],
+        "explanation": "Melaka and George Town form the inscribed property."
+      }
+    },
+    "observationJa": "マレーシアの景観（Old Street Melaka 2）",
+    "observationEn": "Old Street Melaka 2",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1223/",
+    "photoReview": {
+      "location": "Old Street Melaka 2",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-my-22",
+    "country": "my",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Street_Melaka_2.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/my-2.jpg",
+      "sha256": "ebd6b93cdea1b43d8fab5cb36a788836473b045708e40d38d3ff71a3bf1cedbd"
+    },
+    "prompt": "マラッカの れきしの ある みちを しょうかいします。street は なに？",
+    "choices": [
+      "やま",
+      "かわ",
+      "とおり",
+      "くうこう"
+    ],
+    "correctIndex": 2,
+    "explanation": "street は街の通りです。",
+    "translations": {
+      "en": {
+        "prompt": "What does street mean in a description of historic Melaka?",
+        "choices": [
+          "A mountain",
+          "A river",
+          "A road in a town",
+          "An airport"
+        ],
+        "explanation": "A street is a road in a town or city."
+      }
+    },
+    "observationJa": "マレーシアの景観（Old Street Melaka 2）",
+    "observationEn": "Old Street Melaka 2",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1223/",
+    "photoReview": {
+      "location": "Old Street Melaka 2",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-my-23",
+    "country": "my",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Street_Melaka_2.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/my-2.jpg",
+      "sha256": "ebd6b93cdea1b43d8fab5cb36a788836473b045708e40d38d3ff71a3bf1cedbd"
+    },
+    "prompt": "マラッカのあるマレーシアと日本が第三国への開発協力を行う仕組みは何を促す？",
+    "choices": [
+      "第三国との交流を止める",
+      "日本だけで全活動を決める",
+      "歴史都市を移転する",
+      "両国の経験を他国の人材育成などに生かす"
+    ],
+    "correctIndex": 3,
+    "explanation": "日本とマレーシアの連携は東アジア域外にも及びます。",
+    "translations": {
+      "en": {
+        "prompt": "What does the Japan–Malaysia development partnership beyond East Asia promote?",
+        "choices": [
+          "Ending exchanges with third countries",
+          "Japan deciding every activity alone",
+          "Relocating historic towns",
+          "Sharing expertise for development and training in other countries"
+        ],
+        "explanation": "The partnership extends development cooperation beyond East Asia."
+      }
+    },
+    "observationJa": "マレーシアの景観（Old Street Melaka 2）",
+    "observationEn": "Old Street Melaka 2",
+    "contentSourceUrl": "https://www.jica.go.jp/english/overseas/malaysia/index.html",
+    "photoReview": {
+      "location": "Old Street Melaka 2",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-my-24",
+    "country": "my",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Street_Melaka_2.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/my-2.jpg",
+      "sha256": "ebd6b93cdea1b43d8fab5cb36a788836473b045708e40d38d3ff71a3bf1cedbd"
+    },
+    "prompt": "マラッカの多文化的な街並みが形成された歴史を調べる際、建築以外に有効な資料は？",
+    "choices": [
+      "交易記録・移住記録・住民の伝承",
+      "現代の観光広告の枚数だけ",
+      "道路の幅だけ",
+      "建物の色の好みだけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "人々や物資の移動記録は文化交流の背景を明らかにします。",
+    "translations": {
+      "en": {
+        "prompt": "Beyond architecture, what evidence helps explain Melaka's multicultural streets?",
+        "choices": [
+          "Trade records, migration records and community traditions",
+          "Only numbers of modern advertisements",
+          "Only street widths",
+          "Only preferences for building colors"
+        ],
+        "explanation": "Records of movement and exchange help explain cultural interaction."
+      }
+    },
+    "observationJa": "マレーシアの景観（Old Street Melaka 2）",
+    "observationEn": "Old Street Melaka 2",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1223/",
+    "photoReview": {
+      "location": "Old Street Melaka 2",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-ke-25",
+    "country": "ke",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ke-2.jpg",
+      "sha256": "78409ac8264a4087a362bc9f6ace480b1c69558db38b87446575689863b527e6"
+    },
+    "prompt": "ラム旧市街の伝統的な建築文化を理解する上で重要な特徴は？",
+    "choices": [
+      "内陸の遊牧文化だけで成立した",
+      "現代の観光施設だけで成立した",
+      "東アフリカ沿岸とインド洋各地の影響が重なる",
+      "近代の一国の様式だけで成立した"
+    ],
+    "correctIndex": 2,
+    "explanation": "ラムはアフリカ沿岸社会と海を越えた交流の歴史を伝えます。",
+    "translations": {
+      "en": {
+        "prompt": "Which feature helps explain the architecture of Lamu Old Town?",
+        "choices": [
+          "Only inland nomadic culture",
+          "Only modern tourism facilities",
+          "East African coastal culture combined with influences across the Indian Ocean",
+          "A single modern national style"
+        ],
+        "explanation": "Lamu reflects centuries of coastal and overseas cultural interaction."
+      }
+    },
+    "observationJa": "ラム旧市街",
+    "observationEn": "Lamu Old Town",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1055/",
+    "photoReview": {
+      "location": "Lamu Old Town",
+      "author": "Almaddy2022",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-ke-26",
+    "country": "ke",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ke-2.jpg",
+      "sha256": "78409ac8264a4087a362bc9f6ace480b1c69558db38b87446575689863b527e6"
+    },
+    "prompt": "ラムの うみべの まちを port town と しょうかいします。port は なに？",
+    "choices": [
+      "こうえん",
+      "がっこう",
+      "さばく",
+      "みなと"
+    ],
+    "correctIndex": 3,
+    "explanation": "port は船が出入りする港です。",
+    "translations": {
+      "en": {
+        "prompt": "What does port mean in port town, describing Lamu?",
+        "choices": [
+          "A park",
+          "A school",
+          "A desert",
+          "A harbor"
+        ],
+        "explanation": "A port is a harbor where ships load and unload."
+      }
+    },
+    "observationJa": "ラム旧市街",
+    "observationEn": "Lamu Old Town",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1055/",
+    "photoReview": {
+      "location": "Lamu Old Town",
+      "author": "Almaddy2022",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-ke-27",
+    "country": "ke",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ke-2.jpg",
+      "sha256": "78409ac8264a4087a362bc9f6ace480b1c69558db38b87446575689863b527e6"
+    },
+    "prompt": "ラムと同じケニア沿岸部のモンバサで、日本が支援する港周辺道路の整備は何を改善するため？",
+    "choices": [
+      "貨物の輸送や物流の効率",
+      "海水の全面淡水化",
+      "伝統言語の統一",
+      "国境の廃止"
+    ],
+    "correctIndex": 0,
+    "explanation": "港への交通を改善することで東アフリカの物流を支えます。",
+    "translations": {
+      "en": {
+        "prompt": "Why has Japan supported road development around Mombasa Port on Kenya's coast?",
+        "choices": [
+          "To improve cargo transport and logistics",
+          "To desalinate all seawater",
+          "To unify traditional languages",
+          "To abolish national borders"
+        ],
+        "explanation": "Improved port access supports efficient logistics."
+      }
+    },
+    "observationJa": "ラム旧市街",
+    "observationEn": "Lamu Old Town",
+    "contentSourceUrl": "https://www.jica.go.jp/oda/project/KE-P32/",
+    "photoReview": {
+      "location": "Lamu Old Town",
+      "author": "Almaddy2022",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-ke-28",
+    "country": "ke",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ke-2.jpg",
+      "sha256": "78409ac8264a4087a362bc9f6ace480b1c69558db38b87446575689863b527e6"
+    },
+    "prompt": "ラム旧市街が世界遺産に登録された2001年は、何世紀の最初の年？",
+    "choices": [
+      "22世紀",
+      "21世紀",
+      "20世紀",
+      "19世紀"
+    ],
+    "correctIndex": 1,
+    "explanation": "21世紀は2001年に始まりました。",
+    "translations": {
+      "en": {
+        "prompt": "Lamu Old Town was inscribed in 2001. Which century began that year?",
+        "choices": [
+          "22nd century",
+          "21st century",
+          "20th century",
+          "19th century"
+        ],
+        "explanation": "The 21st century began in 2001."
+      }
+    },
+    "observationJa": "ラム旧市街",
+    "observationEn": "Lamu Old Town",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1055/",
+    "photoReview": {
+      "location": "Lamu Old Town",
+      "author": "Almaddy2022",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-la-29",
+    "country": "la",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luang_Prabang,_Laos.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/la-1.jpg",
+      "sha256": "a4ce45ec1e169ab3420b96e50fe3715a1e7b5f0cd64fb38a4bce6271ca77eb9f"
+    },
+    "prompt": "ルアンパバーンは ラオスの まちです。ラオスは うみに めんして いますか？",
+    "choices": [
+      "はい、インドように めんしている",
+      "はい、たいへいように めんしている",
+      "はい、ちちゅうかいに めんしている",
+      "いいえ、うみに めんして いない"
+    ],
+    "correctIndex": 3,
+    "explanation": "ラオスは海に面しない内陸国です。",
+    "translations": {
+      "en": {
+        "prompt": "Luang Prabang is in Laos. Does Laos have a coastline?",
+        "choices": [
+          "Yes, on the Indian Ocean",
+          "Yes, on the Pacific Ocean",
+          "Yes, on the Mediterranean",
+          "No, it is landlocked"
+        ],
+        "explanation": "Laos is landlocked."
+      }
+    },
+    "observationJa": "ルアンパバーンの町",
+    "observationEn": "Town of Luang Prabang",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/479/",
+    "photoReview": {
+      "location": "Town of Luang Prabang",
+      "author": "David Perez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-la-30",
+    "country": "la",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luang_Prabang,_Laos.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/la-1.jpg",
+      "sha256": "a4ce45ec1e169ab3420b96e50fe3715a1e7b5f0cd64fb38a4bce6271ca77eb9f"
+    },
+    "prompt": "ルアンパバーンは1995年に世界遺産登録されました。30周年は何年？",
+    "choices": [
+      "2025年",
+      "2015年",
+      "2035年",
+      "2045年"
+    ],
+    "correctIndex": 0,
+    "explanation": "1995＋30＝2025年です。",
+    "translations": {
+      "en": {
+        "prompt": "Luang Prabang was inscribed in 1995. Which year marked its 30th anniversary?",
+        "choices": [
+          "2025",
+          "2015",
+          "2035",
+          "2045"
+        ],
+        "explanation": "1995 plus 30 equals 2025."
+      }
+    },
+    "observationJa": "ルアンパバーンの町",
+    "observationEn": "Town of Luang Prabang",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/479/",
+    "photoReview": {
+      "location": "Town of Luang Prabang",
+      "author": "David Perez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-la-31",
+    "country": "la",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luang_Prabang,_Laos.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/la-1.jpg",
+      "sha256": "a4ce45ec1e169ab3420b96e50fe3715a1e7b5f0cd64fb38a4bce6271ca77eb9f"
+    },
+    "prompt": "JICAが2022年にルアンパバーンで協力の合意を行った都市・交通管理事業は、何の両立を目指す？",
+    "choices": [
+      "鉱山開発と高層ビル建設",
+      "歴史都市の保全と持続可能な都市交通",
+      "歴史的建物の全撤去と車の増加",
+      "海港の建設と海洋漁業"
+    ],
+    "correctIndex": 1,
+    "explanation": "歴史都市の持続可能な発展を交通管理の改善から支援します。",
+    "translations": {
+      "en": {
+        "prompt": "What does JICA's 2022 urban and transport management project in Luang Prabang aim to reconcile?",
+        "choices": [
+          "Mining and skyscraper construction",
+          "Heritage conservation and sustainable urban transport",
+          "Demolition of heritage buildings and more cars",
+          "Seaport construction and ocean fishing"
+        ],
+        "explanation": "The project supports sustainable development through better transport management."
+      }
+    },
+    "observationJa": "ルアンパバーンの町",
+    "observationEn": "Town of Luang Prabang",
+    "contentSourceUrl": "https://www.jica.go.jp/english/information/press/2022/20221028_42.html",
+    "photoReview": {
+      "location": "Town of Luang Prabang",
+      "author": "David Perez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-la-32",
+    "country": "la",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luang_Prabang,_Laos.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/la-1.jpg",
+      "sha256": "a4ce45ec1e169ab3420b96e50fe3715a1e7b5f0cd64fb38a4bce6271ca77eb9f"
+    },
+    "prompt": "ルアンパバーンで歩行者中心の交通施策が住民に与える影響を評価するには？",
+    "choices": [
+      "寺院の色だけを記録する",
+      "道路名の文字数だけを調べる",
+      "歩行者数・交通量・住民の移動時間や意見を調べる",
+      "観光パンフレットだけを数える"
+    ],
+    "correctIndex": 2,
+    "explanation": "交通データと住民の経験を合わせると多面的に評価できます。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers assess pedestrian-focused transport policies in Luang Prabang?",
+        "choices": [
+          "Record temple colors only",
+          "Count letters in road names",
+          "Measure pedestrian counts, traffic, residents' travel times and views",
+          "Count tourist brochures only"
+        ],
+        "explanation": "Transport data and residents' experiences provide complementary evidence."
+      }
+    },
+    "observationJa": "ルアンパバーンの町",
+    "observationEn": "Town of Luang Prabang",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/479/",
+    "photoReview": {
+      "location": "Town of Luang Prabang",
+      "author": "David Perez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-iq-33",
+    "country": "iq",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erbil_citadel.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/iq-2.jpg",
+      "sha256": "780fa425cc3c08bc34caec2ec59e2475fefc43e58e04bdb18e2b644fbaf0e736"
+    },
+    "prompt": "アルビール城塞が築かれた人工の丘は、長い年月に何が積み重なって形成された？",
+    "choices": [
+      "住居などの建物や生活の痕跡",
+      "海から運ばれたサンゴだけ",
+      "氷河が運んだ氷だけ",
+      "火山から噴出した溶岩だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "長い居住の歴史の中で遺構や堆積物が重なりました。",
+    "translations": {
+      "en": {
+        "prompt": "How did the mound beneath Erbil Citadel form over many centuries?",
+        "choices": [
+          "Layers of buildings and settlement remains accumulated",
+          "Only ocean coral accumulated",
+          "Only glacial ice accumulated",
+          "Only volcanic lava accumulated"
+        ],
+        "explanation": "Successive settlement layers built up into the mound."
+      }
+    },
+    "observationJa": "アルビール城塞",
+    "observationEn": "Erbil Citadel",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1437/",
+    "photoReview": {
+      "location": "Erbil Citadel",
+      "author": "Halmathalmat",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-iq-34",
+    "country": "iq",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erbil_citadel.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/iq-2.jpg",
+      "sha256": "780fa425cc3c08bc34caec2ec59e2475fefc43e58e04bdb18e2b644fbaf0e736"
+    },
+    "prompt": "アルビールの ような むかしの まちの たてものを まもる ために、よい こうどうは？",
+    "choices": [
+      "ゆかを ほる",
+      "たてものを きずつけずに みる",
+      "いしを はずす",
+      "かべに えを かく"
+    ],
+    "correctIndex": 1,
+    "explanation": "古い建物を傷つけないことが文化財保護につながります。",
+    "translations": {
+      "en": {
+        "prompt": "What is a good way to protect old buildings when visiting a historic town like Erbil?",
+        "choices": [
+          "Dig into the floor",
+          "Observe without damaging them",
+          "Remove stones",
+          "Draw on walls"
+        ],
+        "explanation": "Avoiding damage helps preserve historic buildings."
+      }
+    },
+    "observationJa": "アルビール城塞",
+    "observationEn": "Erbil Citadel",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1437/",
+    "photoReview": {
+      "location": "Erbil Citadel",
+      "author": "Halmathalmat",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-iq-35",
+    "country": "iq",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erbil_citadel.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/iq-2.jpg",
+      "sha256": "780fa425cc3c08bc34caec2ec59e2475fefc43e58e04bdb18e2b644fbaf0e736"
+    },
+    "prompt": "アルビールの じょうさいを しょうかいする fortress は なに？",
+    "choices": [
+      "がっき",
+      "ぼうし",
+      "とりで",
+      "はし"
+    ],
+    "correctIndex": 2,
+    "explanation": "fortress は守りのための要塞です。",
+    "translations": {
+      "en": {
+        "prompt": "What does fortress mean when describing Erbil Citadel?",
+        "choices": [
+          "A musical instrument",
+          "A hat",
+          "A fortified place",
+          "A bridge"
+        ],
+        "explanation": "A fortress is a fortified place designed for defense."
+      }
+    },
+    "observationJa": "アルビール城塞",
+    "observationEn": "Erbil Citadel",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1437/",
+    "photoReview": {
+      "location": "Erbil Citadel",
+      "author": "Halmathalmat",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-iq-36",
+    "country": "iq",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erbil_citadel.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/iq-2.jpg",
+      "sha256": "780fa425cc3c08bc34caec2ec59e2475fefc43e58e04bdb18e2b644fbaf0e736"
+    },
+    "prompt": "アルビール城塞の建物の保存と再利用を進める際、改修前に行うべき調査は？",
+    "choices": [
+      "新しい看板の色の決定だけ",
+      "来訪者の服の調査だけ",
+      "工事後に初めて建物を記録する",
+      "構造の安全性・歴史的部材・利用計画の確認"
+    ],
+    "correctIndex": 3,
+    "explanation": "改修前の記録と構造調査は文化財の価値を守るために重要です。",
+    "translations": {
+      "en": {
+        "prompt": "What should be studied before rehabilitating buildings at Erbil Citadel?",
+        "choices": [
+          "Only new sign colors",
+          "Only visitors' clothing",
+          "Documenting buildings only after work",
+          "Structural safety, historic fabric and planned use"
+        ],
+        "explanation": "Pre-intervention documentation and assessment help preserve heritage values."
+      }
+    },
+    "observationJa": "アルビール城塞",
+    "observationEn": "Erbil Citadel",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1437/",
+    "photoReview": {
+      "location": "Erbil Citadel",
+      "author": "Halmathalmat",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-tl-37",
+    "country": "tl",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tl-1.jpg",
+      "sha256": "8e7cde3423d3f4a6c0d563ff666756f807e9db4258f95d2a178873090c302f3f"
+    },
+    "prompt": "ディリの クリスト・レイぞうは ファトゥカマみさきに あります。みさきは どんな ばしょ？",
+    "choices": [
+      "さばくの まんなか",
+      "うみへ つきでた りくち",
+      "やまの てっぺん だけ",
+      "かわの いちばん うえ"
+    ],
+    "correctIndex": 1,
+    "explanation": "岬は海へ突き出た陸地です。",
+    "translations": {
+      "en": {
+        "prompt": "Cristo Rei stands on Cape Fatucama in Dili. What is a cape?",
+        "choices": [
+          "The middle of a desert",
+          "Land projecting into the sea",
+          "Only a mountain summit",
+          "The source of a river"
+        ],
+        "explanation": "A cape is land extending into the sea."
+      }
+    },
+    "observationJa": "クリスト・レイ",
+    "observationEn": "Cristo Rei of Dili",
+    "contentSourceUrl": "https://timorleste.tl/destinations/cristo-rei",
+    "photoReview": {
+      "location": "Cristo Rei of Dili",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-tl-38",
+    "country": "tl",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tl-1.jpg",
+      "sha256": "8e7cde3423d3f4a6c0d563ff666756f807e9db4258f95d2a178873090c302f3f"
+    },
+    "prompt": "ディリのクリスト・レイを訪れる計画で、往路30分、見学20分、復路30分と見積もりました。合計は？",
+    "choices": [
+      "70分",
+      "90分",
+      "80分",
+      "60分"
+    ],
+    "correctIndex": 2,
+    "explanation": "30＋20＋30＝80分です。",
+    "translations": {
+      "en": {
+        "prompt": "For a planned visit to Cristo Rei, allow 30 minutes each way and 20 minutes at the site. What is the total?",
+        "choices": [
+          "70 minutes",
+          "90 minutes",
+          "80 minutes",
+          "60 minutes"
+        ],
+        "explanation": "30 + 20 + 30 = 80 minutes."
+      }
+    },
+    "observationJa": "クリスト・レイ",
+    "observationEn": "Cristo Rei of Dili",
+    "contentSourceUrl": "https://timorleste.tl/destinations/cristo-rei",
+    "photoReview": {
+      "location": "Cristo Rei of Dili",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-tl-39",
+    "country": "tl",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tl-1.jpg",
+      "sha256": "8e7cde3423d3f4a6c0d563ff666756f807e9db4258f95d2a178873090c302f3f"
+    },
+    "prompt": "クリスト・レイのような おおきな ぞうを えいごで なんと いいますか？",
+    "choices": [
+      "station",
+      "stadium",
+      "stairs",
+      "statue"
+    ],
+    "correctIndex": 3,
+    "explanation": "statue は像を意味します。",
+    "translations": {
+      "en": {
+        "prompt": "What English word means a sculpture like Cristo Rei?",
+        "choices": [
+          "station",
+          "stadium",
+          "stairs",
+          "statue"
+        ],
+        "explanation": "A statue is a sculpted figure."
+      }
+    },
+    "observationJa": "クリスト・レイ",
+    "observationEn": "Cristo Rei of Dili",
+    "contentSourceUrl": "https://timorleste.tl/destinations/cristo-rei",
+    "photoReview": {
+      "location": "Cristo Rei of Dili",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-tl-40",
+    "country": "tl",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tl-1.jpg",
+      "sha256": "8e7cde3423d3f4a6c0d563ff666756f807e9db4258f95d2a178873090c302f3f"
+    },
+    "prompt": "クリスト・レイのあるディリで、日本が2023年に無償資金協力の合意を行った交通施設は？",
+    "choices": [
+      "プレジデンテ・ニコラウ・ロバト国際空港",
+      "地下鉄駅",
+      "高速鉄道駅",
+      "国際客船専用ターミナル"
+    ],
+    "correctIndex": 0,
+    "explanation": "首都の国際空港の整備支援です。写真は別の観光名所です。",
+    "translations": {
+      "en": {
+        "prompt": "Which transport facility in Dili was the subject of a Japanese grant agreement in 2023?",
+        "choices": [
+          "Presidente Nicolau Lobato International Airport",
+          "A subway station",
+          "A high-speed rail station",
+          "A dedicated cruise terminal"
+        ],
+        "explanation": "The grant supports improvement of the international airport. The photo shows another landmark."
+      }
+    },
+    "observationJa": "クリスト・レイ",
+    "observationEn": "Cristo Rei of Dili",
+    "contentSourceUrl": "https://www.jica.go.jp/english/information/press/2022/20230209_10e.html",
+    "photoReview": {
+      "location": "Cristo Rei of Dili",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-uy-41",
+    "country": "uy",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fray_Bentos_industrial_plant.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uy-2.jpg",
+      "sha256": "4eafc844f44c3c5c6d42ce7e8346910d456f03d5b24e24cff4dcd60ac1f4b44b"
+    },
+    "prompt": "フライ・ベントスの産業遺産に工場と港の両方が含まれる理由は？",
+    "choices": [
+      "工場が船を製造するため",
+      "漁船をすべて陸上に保管するため",
+      "生産した食品を船で海外へ輸送したため",
+      "港で映画を撮影するため"
+    ],
+    "correctIndex": 2,
+    "explanation": "工場の生産と港の輸送が輸出産業を支えました。",
+    "translations": {
+      "en": {
+        "prompt": "Why does the Fray Bentos Industrial Landscape include both factories and port facilities?",
+        "choices": [
+          "The factory manufactured ships",
+          "All fishing boats were stored on land",
+          "Food products were exported overseas by ship",
+          "Films were made in the harbor"
+        ],
+        "explanation": "Production and shipping supported exports together."
+      }
+    },
+    "observationJa": "フライ・ベントスの産業景観",
+    "observationEn": "Fray Bentos Industrial Landscape",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1464/",
+    "photoReview": {
+      "location": "Fray Bentos Industrial Landscape",
+      "author": "Mx. Granger",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-uy-42",
+    "country": "uy",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fray_Bentos_industrial_plant.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uy-2.jpg",
+      "sha256": "4eafc844f44c3c5c6d42ce7e8346910d456f03d5b24e24cff4dcd60ac1f4b44b"
+    },
+    "prompt": "フライ・ベントスの産業景観は2015年に世界遺産登録されました。10周年は何年？",
+    "choices": [
+      "2020年",
+      "2030年",
+      "2035年",
+      "2025年"
+    ],
+    "correctIndex": 3,
+    "explanation": "2015＋10＝2025年です。",
+    "translations": {
+      "en": {
+        "prompt": "The Fray Bentos Industrial Landscape was inscribed in 2015. Which year was its tenth anniversary?",
+        "choices": [
+          "2020",
+          "2030",
+          "2035",
+          "2025"
+        ],
+        "explanation": "2015 plus 10 equals 2025."
+      }
+    },
+    "observationJa": "フライ・ベントスの産業景観",
+    "observationEn": "Fray Bentos Industrial Landscape",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1464/",
+    "photoReview": {
+      "location": "Fray Bentos Industrial Landscape",
+      "author": "Mx. Granger",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-uy-43",
+    "country": "uy",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fray_Bentos_industrial_plant.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uy-2.jpg",
+      "sha256": "4eafc844f44c3c5c6d42ce7e8346910d456f03d5b24e24cff4dcd60ac1f4b44b"
+    },
+    "prompt": "フライ・ベントスの こうじょうを えいごで なんと いいますか？",
+    "choices": [
+      "factory",
+      "library",
+      "hospital",
+      "museum"
+    ],
+    "correctIndex": 0,
+    "explanation": "factory は工場です。",
+    "translations": {
+      "en": {
+        "prompt": "What English word means a place where goods are manufactured, like the original Fray Bentos plant?",
+        "choices": [
+          "factory",
+          "library",
+          "hospital",
+          "museum"
+        ],
+        "explanation": "A factory is a place where goods are manufactured."
+      }
+    },
+    "observationJa": "フライ・ベントスの産業景観",
+    "observationEn": "Fray Bentos Industrial Landscape",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1464/",
+    "photoReview": {
+      "location": "Fray Bentos Industrial Landscape",
+      "author": "Mx. Granger",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-uy-44",
+    "country": "uy",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fray_Bentos_industrial_plant.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uy-2.jpg",
+      "sha256": "4eafc844f44c3c5c6d42ce7e8346910d456f03d5b24e24cff4dcd60ac1f4b44b"
+    },
+    "prompt": "フライ・ベントスの産業が周辺農村の経済に与えた影響を調べるには？",
+    "choices": [
+      "港の名前の長さだけ",
+      "家畜の仕入れ記録・雇用記録・農家の所得資料",
+      "工場の壁の色だけ",
+      "観光案内の紙の厚さだけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "取引や雇用の記録は経済的な関係を示します。",
+    "translations": {
+      "en": {
+        "prompt": "What evidence helps assess the impact of Fray Bentos industry on surrounding rural economies?",
+        "choices": [
+          "Only the length of port names",
+          "Livestock purchase, employment and farm income records",
+          "Only the color of factory walls",
+          "Only brochure paper thickness"
+        ],
+        "explanation": "Trade and employment records reveal economic links."
+      }
+    },
+    "observationJa": "フライ・ベントスの産業景観",
+    "observationEn": "Fray Bentos Industrial Landscape",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1464/",
+    "photoReview": {
+      "location": "Fray Bentos Industrial Landscape",
+      "author": "Mx. Granger",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-vu-45",
+    "country": "vu",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Yasur_2013-09-09_(9726114421).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vu-2.jpg",
+      "sha256": "ff5cb63bed1c2456b6554802443835d4fa716078895415b5881aa06343cd7e71"
+    },
+    "prompt": "ヤスール火山があるバヌアツはどの大洋に広がる島国？",
+    "choices": [
+      "大西洋",
+      "インド洋",
+      "北極海",
+      "太平洋"
+    ],
+    "correctIndex": 3,
+    "explanation": "バヌアツは南太平洋の島国です。",
+    "translations": {
+      "en": {
+        "prompt": "Which ocean contains Vanuatu, home to Mount Yasur?",
+        "choices": [
+          "Atlantic Ocean",
+          "Indian Ocean",
+          "Arctic Ocean",
+          "Pacific Ocean"
+        ],
+        "explanation": "Vanuatu is an island nation in the South Pacific."
+      }
+    },
+    "observationJa": "ヤスール山",
+    "observationEn": "Mount Yasur",
+    "contentSourceUrl": "https://www.vmgd.gov.vu/geohazards/volcanoes/yasur",
+    "photoReview": {
+      "location": "Mount Yasur",
+      "author": "Vincent Albanese from Rooty Hill, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-vu-46",
+    "country": "vu",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Yasur_2013-09-09_(9726114421).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vu-2.jpg",
+      "sha256": "ff5cb63bed1c2456b6554802443835d4fa716078895415b5881aa06343cd7e71"
+    },
+    "prompt": "ヤスールかざんの ちかくで あんぜんの ために まもるべき ことは？",
+    "choices": [
+      "げんちの あんぜんの きまり",
+      "じぶんだけの ちかみち",
+      "きけんな ばしょへの たちいり",
+      "かざんの いしを なげること"
+    ],
+    "correctIndex": 0,
+    "explanation": "公式の安全指示に従い、立入禁止区域に入りません。",
+    "translations": {
+      "en": {
+        "prompt": "What should visitors follow for safety near Mount Yasur?",
+        "choices": [
+          "Official local safety rules",
+          "Their own shortcuts",
+          "Entry into dangerous restricted areas",
+          "Throwing volcanic stones"
+        ],
+        "explanation": "Visitors should follow official safety restrictions."
+      }
+    },
+    "observationJa": "ヤスール山",
+    "observationEn": "Mount Yasur",
+    "contentSourceUrl": "https://www.vmgd.gov.vu/geohazards/volcanoes/yasur",
+    "photoReview": {
+      "location": "Mount Yasur",
+      "author": "Vincent Albanese from Rooty Hill, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-vu-47",
+    "country": "vu",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Yasur_2013-09-09_(9726114421).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vu-2.jpg",
+      "sha256": "ff5cb63bed1c2456b6554802443835d4fa716078895415b5881aa06343cd7e71"
+    },
+    "prompt": "ヤスール火山の降灰が農地に与える影響を調べるとき、記録すべき条件は？",
+    "choices": [
+      "火山からの距離だけ",
+      "作物の種類・降灰量・降水量",
+      "降灰のない農地を除外する",
+      "収穫時期を記録しない"
+    ],
+    "correctIndex": 1,
+    "explanation": "複数の条件を記録すると降灰と他の要因を区別しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "What should researchers record to study the effects of Yasur's ashfall on farms?",
+        "choices": [
+          "Distance from volcano alone",
+          "Crop species, ashfall amount and rainfall",
+          "Exclude all farms without ashfall",
+          "Do not record harvest dates"
+        ],
+        "explanation": "Multiple variables help distinguish ashfall effects from other factors."
+      }
+    },
+    "observationJa": "ヤスール山",
+    "observationEn": "Mount Yasur",
+    "contentSourceUrl": "https://www.vmgd.gov.vu/geohazards/volcanoes/yasur",
+    "photoReview": {
+      "location": "Mount Yasur",
+      "author": "Vincent Albanese from Rooty Hill, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-balance-b-vu-48",
+    "country": "vu",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Yasur_2013-09-09_(9726114421).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vu-2.jpg",
+      "sha256": "ff5cb63bed1c2456b6554802443835d4fa716078895415b5881aa06343cd7e71"
+    },
+    "prompt": "ヤスール火山周辺の防災情報を現地住民と外国人旅行者に伝えるための工夫は？",
+    "choices": [
+      "危険区域の地図を省く",
+      "一部の旅行者だけに知らせる",
+      "分かりやすい地図・図記号・複数言語の案内",
+      "専門用語だけで書く"
+    ],
+    "correctIndex": 2,
+    "explanation": "地図や複数言語の案内は多様な利用者の理解を助けます。",
+    "translations": {
+      "en": {
+        "prompt": "What helps communicate Yasur volcanic safety information to residents and international visitors?",
+        "choices": [
+          "Omitting hazard-zone maps",
+          "Informing selected visitors only",
+          "Clear maps, symbols and multilingual guidance",
+          "Technical terms only"
+        ],
+        "explanation": "Accessible maps and multilingual guidance support understanding."
+      }
+    },
+    "observationJa": "ヤスール山",
+    "observationEn": "Mount Yasur",
+    "contentSourceUrl": "https://www.vmgd.gov.vu/geohazards/volcanoes/yasur",
+    "photoReview": {
+      "location": "Mount Yasur",
+      "author": "Vincent Albanese from Rooty Hill, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location-context photo; repository JPEG presence checked, not newly visually inspected. No assertion that unrelated details are visible."
   }
 ]
