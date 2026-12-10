@@ -36,3 +36,11 @@
 @keyframes wj-showcase-fade{0%,80%{opacity:1}100%{opacity:0}}@keyframes wj-showcase-pop{from{transform:scale(.35)}75%{transform:scale(1.1)}to{transform:scale(1)}}@keyframes wj-showcase-rays{from{transform:scale(.3) rotate(-10deg)}to{transform:scale(1.2) rotate(10deg)}}@keyframes wj-showcase-confetti{from{transform:rotate(var(--angle)) translateX(0);opacity:1}to{transform:rotate(var(--angle)) translateX(var(--distance)) rotate(120deg);opacity:0}}
 @media(max-width:720px){.wj-route-cards{grid-template-columns:1fr;gap:8px}.wj-route-flight{display:none}.wg-shell .wg-journey-setup-v2 .wj-goal-setup{grid-template-columns:1fr}.wj-review-showcase.wj-review-has-photo,.wj-showcase-question .wj-question-media-row{grid-template-columns:1fr}.wg-arcade.wg-theme-journey .wj-showcase-question .wg-editorial-photo-frame{height:clamp(130px,25dvh,260px)}.wg-arcade.wg-theme-journey .wj-showcase-question .wj-review-photo .wg-editorial-photo-frame{height:clamp(145px,30dvh,300px)}.wj-showcase-question .wj-wallet{width:100%;margin:0}.wg-shell .wj-showcase-question .wj-review-actions button{flex:1;min-width:0}.wj-showcase-question .wj-question-prompt{gap:3px;padding:8px}}
 @media(prefers-reduced-motion:reduce){.wj-success-burst,.wj-success-medal,.wj-success-burst>strong{animation:none!important}.wj-success-rays,.wj-success-burst>i{display:none}}
+
+@media(min-width:721px){
+.wj-showcase-question .wj-question-media-row:has([data-photo-shape="portrait"]){grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.wj-review-showcase.wj-review-has-photo:has([data-photo-shape="portrait"]){grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.wj-showcase-question .wj-question-media-row:has([data-photo-shape="wide"]){grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr)}
+.wg-arcade.wg-theme-journey .wj-showcase-question .wj-question-media:has([data-photo-shape="portrait"]) .wg-editorial-photo-frame{height:clamp(160px,39dvh,460px)}
+}
+@media(max-width:720px){.wg-arcade.wg-theme-journey .wj-showcase-question .wj-question-media:has([data-photo-shape="portrait"]) .wg-editorial-photo-frame{height:clamp(140px,28dvh,320px)}}
