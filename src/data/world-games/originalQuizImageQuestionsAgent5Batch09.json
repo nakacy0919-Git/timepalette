@@ -52,7 +52,7 @@
       "deliveryUrl": "/geography/photos197/gd-1.jpg",
       "sha256": "33e41acb541f9074d6d4023ca6129014c5fa9934d130ef994ca73dca26054cf0"
     },
-    "prompt": "しゃしんは ひが しずむ ときです。この あと、ふつう そらは どう なる？",
+    "prompt": "そらの いろや たいようの いちを みてみよう。この しゃしんが ゆうがたなら、この あと そらは どうなる？",
     "choices": [
       "もっと あかるくなる",
       "だんだん くらくなる",
@@ -63,7 +63,7 @@
     "explanation": "たいようが しずんだ あとは、だんだん くらく なります。",
     "translations": {
       "en": {
-        "prompt": "This photo shows sunset. What usually happens to the sky next?",
+        "prompt": "Look at the sky and the position of the sun. If this is evening, what usually happens to the sky next?",
         "choices": [
           "It gets much brighter",
           "It gradually gets darker",
@@ -95,22 +95,22 @@
       "deliveryUrl": "/geography/photos197/fj-2.jpg",
       "sha256": "102c605d78412ae609f3b0791da9f1ebbb869611e5ac7c200ea164d283913282"
     },
-    "prompt": "しゃしんの ような、すなが もりあがった おかを えいごで dune と いいます。dune は どれ？",
+    "prompt": "しゃしんの ちけいを あらわす えいごは どれ？",
     "choices": [
-      "いわの トンネル",
-      "こおりの かわ",
-      "すなの おか",
-      "うみの そこ"
+      "tunnel",
+      "glacier",
+      "dune",
+      "seabed"
     ],
     "correctIndex": 2,
     "explanation": "dune は、かぜなどで すなが あつまって できた おかです。",
     "translations": {
       "en": {
-        "prompt": "What does dune mean in this landscape?",
+        "prompt": "Which English word best describes the landform in the photo?",
         "choices": [
-          "Rock tunnel",
-          "River of ice",
-          "Hill of sand",
+          "Tunnel",
+          "Glacier",
+          "Dune",
           "Seabed"
         ],
         "explanation": "A dune is a hill or ridge of sand formed by moving sand."
@@ -468,49 +468,6 @@
       "author": "NASA",
       "license": "Public domain",
       "licenseUrl": "",
-      "review": "existing-local-asset-metadata-matched",
-      "reviewDate": "2026-12-10"
-    }
-  },
-  {
-    "id": "tp-original-image-agent5-b09-gw-012",
-    "country": "gw",
-    "gradeBand": "high",
-    "domain": "time",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_building_independence_Guinea-Bissau_Madina_de_Bo%C3%A9.jpg",
-    "localPhotoPin": {
-      "deliveryUrl": "/geography/photos197/gw-2.jpg",
-      "sha256": "8d29ed46061d40c061da196c4d3339ff5c3fc68ebbe6215b4fc12696a7261bb8"
-    },
-    "prompt": "写真のギニアビサウの独立宣言記念施設について、1973年の独立宣言と1974年のポルトガルによる承認を年表に並べると、どの順番？",
-    "choices": [
-      "承認→宣言",
-      "同じ年に両方",
-      "1972年に両方",
-      "宣言→承認"
-    ],
-    "correctIndex": 3,
-    "explanation": "ギニアビサウは1973年に独立を宣言し、ポルトガルは1974年に独立を承認しました。",
-    "translations": {
-      "en": {
-        "prompt": "For the event commemorated by this building, which timeline correctly orders the 1973 declaration of independence and Portugal's 1974 recognition?",
-        "choices": [
-          "Recognition then declaration",
-          "Both in the same year",
-          "Both in 1972",
-          "Declaration then recognition"
-        ],
-        "explanation": "Guinea-Bissau declared independence in 1973, and Portugal recognized it in 1974."
-      }
-    },
-    "observationJa": "独立宣言を記念する建物",
-    "observationEn": "Building commemorating the declaration of independence",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_building_independence_Guinea-Bissau_Madina_de_Bo%C3%A9.jpg",
-    "photoReview": {
-      "location": "Bissau Guinea Bissau buildings",
-      "author": "Gadogado123",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
     }
