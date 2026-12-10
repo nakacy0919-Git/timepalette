@@ -41273,5 +41273,1062 @@
       "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
     }
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-mh-f",
+    "country": "mh",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bikini_Atoll_Nuclear_Test_Site-115017.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mh-1.jpg",
+      "sha256": "66e89c93a119f6b57fc581578d45a8563f45b738be7f2a4441ab4fabcddb35ff"
+    },
+    "prompt": "ビキニ環礁の核実験の歴史と日本の第五福竜丸の歴史を結び付けて学ぶとき、共通する重要な課題は？",
+    "choices": [
+      "船舶の燃料効率",
+      "核実験による放射性降下物と人々への影響",
+      "海洋資源の過剰漁獲",
+      "環礁の形成とサンゴの成長"
+    ],
+    "correctIndex": 1,
+    "explanation": "1954年のビキニ環礁での核実験による放射性降下物は第五福竜丸にも影響を与えた。核実験が国境を越えて人々に影響する事例である。",
+    "translations": {
+      "en": {
+        "prompt": "What major issue connects the history of nuclear testing at Bikini Atoll and Japan's fishing vessel Daigo Fukuryu Maru?",
+        "choices": [
+          "Fuel efficiency of vessels",
+          "Radioactive fallout from nuclear testing and its effects on people",
+          "Overfishing of marine resources",
+          "Atoll formation and coral growth"
+        ],
+        "explanation": "Fallout from the 1954 nuclear test at Bikini Atoll affected the Daigo Fukuryu Maru, illustrating the cross-border human consequences of nuclear testing."
+      }
+    },
+    "observationJa": "マーシャル諸島の景観（Bikini Atoll Nuclear Test Site-115017）",
+    "observationEn": "Bikini Atoll Nuclear Test Site-115017",
+    "contentSourceUrl": "https://www.d5f.org/",
+    "photoReview": {
+      "location": "Bikini Atoll Nuclear Test Site-115017",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-tn-f",
+    "country": "tn",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sidi_Bou_Said_-_Tunisia.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tn-1.jpg",
+      "sha256": "ab58692dd605906fa9bc58fc5e5b2521fb3b403135c32c68fe8b0e13a0643101"
+    },
+    "prompt": "シディ・ブ・サイドの街を訪れ、フランス語で「ありがとう」と伝えたい。どの表現を使う？",
+    "choices": [
+      "Pardon",
+      "Au revoir",
+      "Merci",
+      "Bonjour"
+    ],
+    "correctIndex": 2,
+    "explanation": "Merci は感謝を伝える表現。Bonjour はこんにちは、Pardon はすみません、Au revoir はさようなら。",
+    "translations": {
+      "en": {
+        "prompt": "While visiting Sidi Bou Said, which French expression means thank you?",
+        "choices": [
+          "Pardon",
+          "Au revoir",
+          "Merci",
+          "Bonjour"
+        ],
+        "explanation": "Merci expresses thanks. Bonjour is a greeting, Pardon means excuse me, and Au revoir means goodbye."
+      }
+    },
+    "observationJa": "シディ・ブ・サイド",
+    "observationEn": "Sidi Bou Said",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sidi_Bou_Said_-_Tunisia.JPG",
+    "photoReview": {
+      "location": "Sidi Bou Said",
+      "author": "DrFO.Jr.Tn",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-vc-f",
+    "country": "vc",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tobago_Cays.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vc-1.jpg",
+      "sha256": "7362ae33e7bc1c294811899e05a63a03ae77cdd8ca9e805da70e38f347eebe7b"
+    },
+    "prompt": "セントビンセント・グレナディーンの うみと、にほんの おきなわの うみには、サンゴしょうが あります。どちらでも サンゴを まもる ために たいせつな ことは？",
+    "choices": [
+      "サンゴを もちかえって かざる",
+      "サンゴの うえに たって やすむ",
+      "サンゴを さわって かたさを ためす",
+      "サンゴを ふんだり おったり しない"
+    ],
+    "correctIndex": 3,
+    "explanation": "サンゴは いきもの。ふんだり おったり すると、きずついて しまう。",
+    "translations": {
+      "en": {
+        "prompt": "Coral reefs occur around Saint Vincent and the Grenadines and Okinawa in Japan. What helps protect coral at both places?",
+        "choices": [
+          "Take coral home as decoration",
+          "Stand on coral to rest",
+          "Touch coral to test its hardness",
+          "Avoid stepping on or breaking coral"
+        ],
+        "explanation": "Corals are living organisms that can be damaged by stepping on or breaking them."
+      }
+    },
+    "observationJa": "トバゴ・ケイズ海洋公園",
+    "observationEn": "Tobago Cays Marine Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tobago_Cays.jpg",
+    "photoReview": {
+      "location": "Tobago Cays Marine Park",
+      "author": "Kevin Gabbert - User: (WT-shared) Kevin James at  wts wikivoyage",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ye-f",
+    "country": "ye",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shibam,_Yemen_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ye-2.jpg",
+      "sha256": "fbf07daa959212a418b8a2265368855e6f80cd9aac0ff33ca911266fd8b5a7a3"
+    },
+    "prompt": "シバームの土造高層建築の室内温度を現代の建物と比較する研究で、建材の影響を検討するために重要な条件は？",
+    "choices": [
+      "日射、外気温、換気などの条件を記録して比較する",
+      "異なる季節の室温だけをそのまま比較する",
+      "建物の高さだけをそろえる",
+      "外壁の色だけで断熱性能を判断する"
+    ],
+    "correctIndex": 0,
+    "explanation": "室温は建材以外の要因にも左右される。環境条件を記録し、影響を区別する必要がある。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing indoor temperatures in Shibam's earthen buildings with modern buildings, what is important when investigating the effect of building materials?",
+        "choices": [
+          "Record and account for sunlight, outdoor temperature and ventilation",
+          "Directly compare indoor temperatures from different seasons",
+          "Match only building heights",
+          "Judge insulation only from wall color"
+        ],
+        "explanation": "Indoor temperature depends on more than materials. Environmental conditions must be recorded to distinguish their effects."
+      }
+    },
+    "observationJa": "城壁都市シバーム",
+    "observationEn": "Old Walled City of Shibam",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Shibam,_Yemen_01.jpg",
+    "photoReview": {
+      "location": "Old Walled City of Shibam",
+      "author": "Hasso Hohmann",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-gn-f",
+    "country": "gn",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landschaft_bei_Dalaba_263.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gn-2.jpg",
+      "sha256": "a3fce853adabfe9e49eb187d7dac42b71ed9c717b46d7278a9a6b42852dec355"
+    },
+    "prompt": "ギニアのダラバについて交流する。ギニアをUTC+0、日本をUTC+9とすると、現地15:20に始まる40分の発表は日本の何時に終わる？",
+    "choices": [
+      "当日23:00",
+      "翌日01:00",
+      "当日16:00",
+      "翌日00:20"
+    ],
+    "correctIndex": 1,
+    "explanation": "現地の終了は16時。9時間足すと翌日の1時になる。",
+    "translations": {
+      "en": {
+        "prompt": "A 40-minute presentation about Dalaba begins at 15:20 in Guinea. Given Guinea UTC+0 and Japan UTC+9, when does it end in Japan?",
+        "choices": [
+          "23:00 the same day",
+          "01:00 the next day",
+          "16:00 the same day",
+          "00:20 the next day"
+        ],
+        "explanation": "The presentation ends at 16:00 locally. Adding nine hours gives 01:00 the next day."
+      }
+    },
+    "observationJa": "ギニア・ダラバ周辺の高地",
+    "observationEn": "Landschaft bei Dalaba 263",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Landschaft_bei_Dalaba_263.jpg",
+    "photoReview": {
+      "location": "Landschaft bei Dalaba 263",
+      "author": "Flucco",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-mg-f",
+    "country": "mg",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mg-1.jpg",
+      "sha256": "9428d47a73faed9d0cfcd04cdd59cc61dc8dd08953995c7d4c446d50520786a3"
+    },
+    "prompt": "マダガスカルの とがった いわを しょうかいします。『とがった』に ちかい えいごは？",
+    "choices": [
+      "flat",
+      "soft",
+      "sharp",
+      "round"
+    ],
+    "correctIndex": 2,
+    "explanation": "sharp は「するどい、とがった」。round は まるい、flat は たいら、soft は やわらかい。",
+    "translations": {
+      "en": {
+        "prompt": "Which English adjective describes pointed rocks like those at Tsingy de Bemaraha?",
+        "choices": [
+          "Flat",
+          "Soft",
+          "Sharp",
+          "Round"
+        ],
+        "explanation": "Sharp can mean having a pointed edge or tip, unlike round, flat or soft."
+      }
+    },
+    "observationJa": "ツィンギ・デ・ベマラ厳正自然保護区",
+    "observationEn": "Tsingy de Bemaraha Strict Nature Reserve",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha.jpg",
+    "photoReview": {
+      "location": "Tsingy de Bemaraha Strict Nature Reserve",
+      "author": "My father (who approves of its use)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-st-f",
+    "country": "st",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A3o_Grande_et_C%C3%A3o_Pequeno_%C3%A0_S%C3%A3o_Tom%C3%A9_(1).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/st-2.jpg",
+      "sha256": "13cc2832d093bdea0f00cb34f456b05a6fb32b3bb6bdf3eb7c77379e4502c85d"
+    },
+    "prompt": "サントメ島の火山地形と日本の火山島を比較する。両者の火山が同じ仕組みで生じたかを調べるために有用な資料は？",
+    "choices": [
+      "島の海岸線の長さと人口",
+      "山頂の標高だけ",
+      "島の面積と年間観光客数",
+      "プレート境界の位置と火山岩の地球化学的特徴"
+    ],
+    "correctIndex": 3,
+    "explanation": "火山の形が似ていても形成の仕組みは異なる場合がある。プレートの位置や岩石の組成が成因の検討に役立つ。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing volcanic landforms on São Tomé with Japanese volcanic islands, what evidence helps determine whether their volcanoes formed by the same mechanism?",
+        "choices": [
+          "Coastline lengths and populations",
+          "Summit elevations alone",
+          "Island areas and annual visitor counts",
+          "Plate-boundary locations and geochemical characteristics of volcanic rocks"
+        ],
+        "explanation": "Similar volcanic shapes can arise through different processes. Plate settings and rock chemistry help investigate origins."
+      }
+    },
+    "observationJa": "サントメ・プリンシペの景観（Cão Grande et Cão Pequeno à São Tomé (1)）",
+    "observationEn": "Cão Grande et Cão Pequeno à São Tomé (1)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A3o_Grande_et_C%C3%A3o_Pequeno_%C3%A0_S%C3%A3o_Tom%C3%A9_(1).jpg",
+    "photoReview": {
+      "location": "Cão Grande et Cão Pequeno à São Tomé (1)",
+      "author": "Ji-Elle",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-cd-f",
+    "country": "cd",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virunga_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cd-1.jpg",
+      "sha256": "86bc0e9e933d1337ca11271dc9b1ab4e3ff01019720ac4e03fc1121ea9d8c554"
+    },
+    "prompt": "ヴィルンガこくりつこうえんの しゃしんを みる じゅぎょうは 10じ10ぷんから 10じ35ふんまでです。なんぷん ありますか？",
+    "choices": [
+      "25ぷん",
+      "15ふん",
+      "35ふん",
+      "45ふん"
+    ],
+    "correctIndex": 0,
+    "explanation": "35から10を ひくと25ふん。",
+    "translations": {
+      "en": {
+        "prompt": "A lesson using a photograph of Virunga National Park lasts from 10:10 to 10:35. How long is it?",
+        "choices": [
+          "25 minutes",
+          "15 minutes",
+          "35 minutes",
+          "45 minutes"
+        ],
+        "explanation": "Subtract 10 from 35 to get 25 minutes."
+      }
+    },
+    "observationJa": "ヴィルンガ国立公園",
+    "observationEn": "Virunga National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Virunga_01.jpg",
+    "photoReview": {
+      "location": "Virunga National Park",
+      "author": "Ad Meskens",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-sc-f",
+    "country": "sc",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_Mai_Nature_Reserve-109518.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sc-1.jpg",
+      "sha256": "6db4c4bf21c89ad1ef7acb2582ac88e656d6cb5f9f2d0e0c24979f4e50ba03a2"
+    },
+    "prompt": "セーシェルのヴァレ・ド・メ自然保護区を紹介する観光案内で、固有の植物を守るために旅行者に伝えるべき行動は？",
+    "choices": [
+      "植物の名前を幹に刻む",
+      "指定された道を使い、植物を採取しない",
+      "珍しい種子を拾って持ち帰る",
+      "道を外れて植物に近づく"
+    ],
+    "correctIndex": 1,
+    "explanation": "保護区では植物を傷つけず、現地の規則に従って観察することが重要である。",
+    "translations": {
+      "en": {
+        "prompt": "What advice should a visitor guide to Vallée de Mai Nature Reserve in Seychelles include to protect its native plants?",
+        "choices": [
+          "Carve plant names into trunks",
+          "Stay on designated paths and do not collect plants",
+          "Collect unusual seeds to take home",
+          "Leave the trail to approach plants"
+        ],
+        "explanation": "Visitors should follow local rules and observe plants without damaging or removing them."
+      }
+    },
+    "observationJa": "セーシェルの景観（Vallée de Mai Nature Reserve-109518）",
+    "observationEn": "Vallée de Mai Nature Reserve-109518",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_Mai_Nature_Reserve-109518.jpg",
+    "photoReview": {
+      "location": "Vallée de Mai Nature Reserve-109518",
+      "author": "Marc Patry",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-gd-f",
+    "country": "gd",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Anse_beach,_Grenada.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gd-1.jpg",
+      "sha256": "33e41acb541f9074d6d4023ca6129014c5fa9934d130ef994ca73dca26054cf0"
+    },
+    "prompt": "グレナダのグランド・アンス海岸と日本の砂浜で、漂着ごみの量を比較したい。海岸の長さが異なるときに公平な指標は？",
+    "choices": [
+      "ごみ袋の色の種類",
+      "各海岸の観光客の国籍",
+      "同じ調査条件での海岸100m当たりのごみの個数",
+      "両海岸のごみの総数だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "調査距離を単位当たりに換算すると、長さの異なる海岸を比較しやすくなる。",
+    "translations": {
+      "en": {
+        "prompt": "To compare stranded litter at Grand Anse Beach in Grenada and a Japanese beach of different length, which measure is fairest?",
+        "choices": [
+          "Types of garbage-bag colors",
+          "Nationalities of visitors at each beach",
+          "Number of litter items per 100 m under the same survey conditions",
+          "Only the total litter count on each beach"
+        ],
+        "explanation": "Standardizing counts by survey length improves comparisons between beaches of different lengths."
+      }
+    },
+    "observationJa": "グランド・アンス・ビーチ",
+    "observationEn": "Grand Anse Beach",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Anse_beach,_Grenada.jpg",
+    "photoReview": {
+      "location": "Grand Anse Beach",
+      "author": "Rein Ketelaars",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-dz-f",
+    "country": "dz",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esprit_nomade.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dz-2.jpg",
+      "sha256": "29d76e7621ccda1c7b4b2062c638bf0ee32bd15f28e89fa01c442ff1d8efc428"
+    },
+    "prompt": "アルジェリアの さばくの しゃしんの ような すなの おおい ばしょで、かぜが ふくと すなは どうなることが ありますか？",
+    "choices": [
+      "いつも みずに かわる",
+      "すべて いしに かわる",
+      "かぜと かんけいなく かならず とまる",
+      "かぜに はこばれて いどうする"
+    ],
+    "correctIndex": 3,
+    "explanation": "かぜは すなの つぶを はこぶことが できる。すなの かたちが かわる ことも あるよ。",
+    "translations": {
+      "en": {
+        "prompt": "What can happen to loose sand in a desert landscape like this in Algeria when wind blows?",
+        "choices": [
+          "It always turns into water",
+          "It all turns into rock",
+          "It always stays still regardless of wind",
+          "It can be carried to another place by wind"
+        ],
+        "explanation": "Wind can transport sand grains and change the shape of sand deposits."
+      }
+    },
+    "observationJa": "アルジェリアの景観（Esprit nomade）",
+    "observationEn": "Esprit nomade",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Esprit_nomade.JPG",
+    "photoReview": {
+      "location": "Esprit nomade",
+      "author": "Hamdanmourad",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-in-f",
+    "country": "in",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Lotus_Mahal.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/in-2.jpg",
+      "sha256": "38dbfa8bd96a0652a3b0ce78c5fabd8759b862c8183aa0a1bd8282dd31b94f70"
+    },
+    "prompt": "インドのハンピの石造遺跡と日本の木造寺院を比較する。建築材の違いに応じた保存方法を考えるとき、最初に調べるべき情報は？",
+    "choices": [
+      "石材と木材の劣化原因および現地の気候条件",
+      "両施設の入場者数だけ",
+      "建築物の名称の長さ",
+      "同じ塗料の価格だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "石と木では水分や生物による劣化の仕組みが異なる。材料と環境に応じた保存が必要になる。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing Hampi's stone monuments and Japan's wooden temples, what should first be studied to plan conservation appropriate to each material?",
+        "choices": [
+          "Decay mechanisms of stone and wood and local climate conditions",
+          "Only visitor counts at both sites",
+          "Lengths of the building names",
+          "Only the price of one type of paint"
+        ],
+        "explanation": "Stone and wood deteriorate in different ways. Conservation should respond to the materials and environment."
+      }
+    },
+    "observationJa": "ハンピの建造物群",
+    "observationEn": "Group of Monuments at Hampi",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Lotus_Mahal.jpg",
+    "photoReview": {
+      "location": "Group of Monuments at Hampi",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-tr-f",
+    "country": "tr",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkey.Pamukkale025.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tr-2.jpg",
+      "sha256": "2576dbc403330bff45d2d962c703f50031f72a703584529245614213897bc876"
+    },
+    "prompt": "パムッカレの白い段丘を紹介する英文にある「mineral deposits」は何を意味する？",
+    "choices": [
+      "植物の種子",
+      "鉱物の堆積物",
+      "雪の結晶だけ",
+      "人工的な塗料"
+    ],
+    "correctIndex": 1,
+    "explanation": "deposit は堆積物を意味する。パムッカレの白い地形は水に含まれる鉱物成分の堆積に関係している。",
+    "translations": {
+      "en": {
+        "prompt": "What does the phrase 'mineral deposits' mean in a description of Pamukkale's white terraces?",
+        "choices": [
+          "Plant seeds",
+          "Accumulations of mineral matter",
+          "Only snow crystals",
+          "Artificial paint"
+        ],
+        "explanation": "A deposit is an accumulation of material. Pamukkale's white terraces are associated with minerals deposited from water."
+      }
+    },
+    "observationJa": "ヒエラポリス＝パムッカレ",
+    "observationEn": "Hierapolis-Pamukkale",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Turkey.Pamukkale025.jpg",
+    "photoReview": {
+      "location": "Hierapolis-Pamukkale",
+      "author": "Georges Jansoone (JoJan)",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-cn-f",
+    "country": "cn",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Wall_Of_China.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cn-1.jpg",
+      "sha256": "0e6d7ee5e870c47e8caa6455619c6ca30e1836ffaf9366d0150e7ee17f71cbb1"
+    },
+    "prompt": "万里の長城の写真から、山の尾根に沿って建てられた区間の建設負担を評価したい。地形と資材運搬を分析する上で適切な資料は？",
+    "choices": [
+      "城壁の現在の色だけ",
+      "現代の入場券の価格",
+      "当時の資材供給地と経路、標高・傾斜の情報",
+      "現在の観光客の写真の枚数"
+    ],
+    "correctIndex": 2,
+    "explanation": "資材の供給地から建設場所までの距離や高低差、斜面の傾斜は運搬負担を考える手掛かりとなる。",
+    "translations": {
+      "en": {
+        "prompt": "To evaluate construction challenges along a ridge section of the Great Wall of China, which evidence best addresses terrain and material transport?",
+        "choices": [
+          "Only the current wall color",
+          "Modern admission prices",
+          "Historical material sources and transport routes, elevation and slope data",
+          "The number of present-day tourist photos"
+        ],
+        "explanation": "Distance, elevation differences and slope between sources and building sites help explain transport difficulty."
+      }
+    },
+    "observationJa": "万里の長城",
+    "observationEn": "Great Wall of China",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Wall_Of_China.JPG",
+    "photoReview": {
+      "location": "Great Wall of China",
+      "author": "Johnrich121",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-mt-f",
+    "country": "mt",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valletta_Malta.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mt-1.jpg",
+      "sha256": "54a545cc06d4271979c8bdc3281a0edc76aa19166bd081a6d82b17434dd92981"
+    },
+    "prompt": "マルタの ヴァレッタの しゃしんを しょうかいする はっぴょうを 3じ25ふんから 20ぷん します。おわるのは？",
+    "choices": [
+      "3じ35ふん",
+      "4じ05ふん",
+      "3じ55ふん",
+      "3じ45ふん"
+    ],
+    "correctIndex": 3,
+    "explanation": "25ふんに20ぷんを たすと45ふん。",
+    "translations": {
+      "en": {
+        "prompt": "A presentation about Valletta starts at 3:25 and lasts 20 minutes. When does it end?",
+        "choices": [
+          "3:35",
+          "4:05",
+          "3:55",
+          "3:45"
+        ],
+        "explanation": "Adding 20 minutes to 3:25 gives 3:45."
+      }
+    },
+    "observationJa": "バレッタ市街",
+    "observationEn": "City of Valletta",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Valletta_Malta.jpg",
+    "photoReview": {
+      "location": "City of Valletta",
+      "author": "Alexyves13",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-cr-f",
+    "country": "cr",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arenal_Volcano,_Costa_Rica.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cr-1.jpg",
+      "sha256": "c21892d00de49f5a8a881e04d1b8068401ba55b8e976d918cd8d7006c603cf7b"
+    },
+    "prompt": "コスタリカのアレナル火山と日本の火山地域で、防災教育の効果を比較するために最も適切な評価方法は？",
+    "choices": [
+      "教育前後に共通の避難判断課題を実施し、改善度を比較する",
+      "火山の標高だけで教育効果を判断する",
+      "教材のページ数だけを比べる",
+      "教育前の知識を調べずに最終点だけを比べる"
+    ],
+    "correctIndex": 0,
+    "explanation": "事前と事後の共通課題で変化を測ることで、教育による学びを評価しやすくなる。",
+    "translations": {
+      "en": {
+        "prompt": "How could the effectiveness of volcanic-hazard education near Arenal in Costa Rica and in Japanese volcanic regions be compared?",
+        "choices": [
+          "Use shared evacuation-decision tasks before and after instruction and compare improvement",
+          "Judge educational effectiveness only by volcano height",
+          "Compare only the number of textbook pages",
+          "Compare final scores without measuring prior knowledge"
+        ],
+        "explanation": "Shared pre- and post-instruction tasks help measure learning gains."
+      }
+    },
+    "observationJa": "アレナル火山",
+    "observationEn": "Arenal Volcano",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Arenal_Volcano,_Costa_Rica.jpg",
+    "photoReview": {
+      "location": "Arenal Volcano",
+      "author": "Central Intelligence Agency",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Arenal_Volcano,_Costa_Rica.jpg",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-cu-f",
+    "country": "cu",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Havana_Cuba.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cu-1.jpg",
+      "sha256": "61332628c5ad8583481fc0ef19ecc019bacaba0ce7f8afbb094a4f5a59fbcf58"
+    },
+    "prompt": "ハバナ旧市街を紹介するオンライン交流を計画する。仮にハバナUTC−5、日本UTC+9の日に、日本の土曜日21時はハバナの何時？",
+    "choices": [
+      "日曜日11:00",
+      "土曜日07:00",
+      "金曜日07:00",
+      "土曜日11:00"
+    ],
+    "correctIndex": 1,
+    "explanation": "日本は14時間先と設定しているので、21時から14時間引くと同じ土曜日の7時。実際の日程では夏時間も確認する。",
+    "translations": {
+      "en": {
+        "prompt": "Plan an online exchange about Old Havana. Assume Havana is UTC−5 and Japan UTC+9 on the chosen day. What is Saturday 21:00 in Japan in Havana?",
+        "choices": [
+          "Sunday 11:00",
+          "Saturday 07:00",
+          "Friday 07:00",
+          "Saturday 11:00"
+        ],
+        "explanation": "The assumed difference is 14 hours, giving Saturday 07:00. Check daylight saving time for real scheduling."
+      }
+    },
+    "observationJa": "オールド・ハバナと要塞群",
+    "observationEn": "Old Havana and Its Fortification System",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Havana_Cuba.jpg",
+    "photoReview": {
+      "location": "Old Havana and Its Fortification System",
+      "author": "Jialiang Gao www.peace-on-earth.org",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-pe-f",
+    "country": "pe",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_1605_Machu_Picchu_-_Peru.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pe-1.jpg",
+      "sha256": "34a99bd86bc667f20ef72c538e64b26a05032b89bc7a9622a8f64b99604b6732"
+    },
+    "prompt": "ペルーの マチュ・ピチュの ような やまの たかい ばしょを しょうかいするとき、『たかい』を あらわす えいごは？",
+    "choices": [
+      "short",
+      "wide",
+      "high",
+      "low"
+    ],
+    "correctIndex": 2,
+    "explanation": "high は いちが たかい ことを あらわす。low は ひくい。",
+    "translations": {
+      "en": {
+        "prompt": "Which English adjective describes a place high above sea level, such as Machu Picchu?",
+        "choices": [
+          "Short",
+          "Wide",
+          "High",
+          "Low"
+        ],
+        "explanation": "High describes an elevated position; low is its opposite."
+      }
+    },
+    "observationJa": "マチュ・ピチュ",
+    "observationEn": "Machu Picchu",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:00_1605_Machu_Picchu_-_Peru.jpg",
+    "photoReview": {
+      "location": "Machu Picchu",
+      "author": "W. Bulach",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-mk-f",
+    "country": "mk",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4_%D0%BD%D0%B0_%D0%9C%D0%BB%D0%B5%D1%87%D0%B5%D0%BD_%D0%9F%D0%B0%D1%82_%D1%81%D0%BE_%D0%9F%D0%B5%D1%80%D1%81%D0%B5%D0%B8%D0%B4%D0%B8_%D0%BE%D0%B4_%D0%9A%D0%BE%D0%BA%D0%B8%D0%BD%D0%BE.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mk-2.jpg",
+      "sha256": "8162729e8dece58faead69827c42068a33f0961e2ea84a9c0354cff21b83db84"
+    },
+    "prompt": "北マケドニアのコキノで撮影された星空写真を使い、天の川の見え方と人工照明の関係を研究する。どの条件をそろえるとよい？",
+    "choices": [
+      "昼と夜の写真の明るさを直接比べる",
+      "カメラの露出を場所ごとに自由に変える",
+      "星が最も多く写った写真だけを選ぶ",
+      "月の明るさ、天候、カメラ設定をそろえ、照明の異なる場所を比較する"
+    ],
+    "correctIndex": 3,
+    "explanation": "月明かりや雲、露出設定も星の写り方に影響する。条件をそろえると人工照明の影響を検討しやすい。",
+    "translations": {
+      "en": {
+        "prompt": "Using night-sky photography from Kokino in North Macedonia, how could the effect of artificial light on Milky Way visibility be investigated?",
+        "choices": [
+          "Directly compare daytime and nighttime brightness",
+          "Freely change exposure settings at each location",
+          "Select only the photograph showing the most stars",
+          "Match moonlight, weather and camera settings while comparing locations with different artificial lighting"
+        ],
+        "explanation": "Moonlight, clouds and exposure influence star visibility. Matching these conditions helps isolate artificial lighting."
+      }
+    },
+    "observationJa": "北マケドニアの景観（Поглед на Млечен Пат со Персеиди од Кокино）",
+    "observationEn": "Поглед на Млечен Пат со Персеиди од Кокино",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4_%D0%BD%D0%B0_%D0%9C%D0%BB%D0%B5%D1%87%D0%B5%D0%BD_%D0%9F%D0%B0%D1%82_%D1%81%D0%BE_%D0%9F%D0%B5%D1%80%D1%81%D0%B5%D0%B8%D0%B4%D0%B8_%D0%BE%D0%B4_%D0%9A%D0%BE%D0%BA%D0%B8%D0%BD%D0%BE.jpg",
+    "photoReview": {
+      "location": "Поглед на Млечен Пат со Персеиди од Кокино",
+      "author": "Petrovskyz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ls-f",
+    "country": "ls",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:685_Thaba_Bosiu.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ls-1.jpg",
+      "sha256": "2adf523492d345083e036616cf9b7e402681631607ed6e5a86825180877237fb"
+    },
+    "prompt": "レソトのタバ・ボシウのような高台を地形図で調べるとき、高台の周囲から頂上までの高低差はどう求める？",
+    "choices": [
+      "頂上の標高から周囲の標高を引く",
+      "頂上と周囲の標高を足す",
+      "地図の縮尺の分母を標高に足す",
+      "等高線の本数だけを標高とする"
+    ],
+    "correctIndex": 0,
+    "explanation": "標高の差が高低差を表す。海抜そのものと周囲からの高さを区別することが大切。",
+    "translations": {
+      "en": {
+        "prompt": "On a topographic map of a plateau such as Thaba Bosiu in Lesotho, how can you calculate the elevation difference from the surrounding land to the top?",
+        "choices": [
+          "Subtract the surrounding elevation from the summit elevation",
+          "Add the summit and surrounding elevations",
+          "Add the map-scale denominator to the elevation",
+          "Use only the number of contour lines as elevation"
+        ],
+        "explanation": "The difference between elevations gives relative height. It is distinct from elevation above sea level."
+      }
+    },
+    "observationJa": "レソト・タバ・ボシウ",
+    "observationEn": "685 Thaba Bosiu",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:685_Thaba_Bosiu.jpg",
+    "photoReview": {
+      "location": "685 Thaba Bosiu",
+      "author": "Marduk",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-cy-f",
+    "country": "cy",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paphos_Cyprus_2015.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cy-1.jpg",
+      "sha256": "bd32789b3715f0604b12a7f411522eb3d5577163ff513ed7c86482c78906c8c2"
+    },
+    "prompt": "キプロスの パフォスいせきの ような ばしょでは、むかしの ものを みつける ことが あります。もし おちている かけらを みつけたら、どうする？",
+    "choices": [
+      "あらって いろを たしかめる",
+      "そのままにして かかりの ひとに しらせる",
+      "じぶんの おみやげに する",
+      "ほかの ばしょに うつす"
+    ],
+    "correctIndex": 1,
+    "explanation": "ものが どこに あったかも、れきしを しる たいせつな てがかり。かってに うごかさず しらせよう。",
+    "translations": {
+      "en": {
+        "prompt": "If you find a loose fragment at an archaeological site like Paphos in Cyprus, what should you do?",
+        "choices": [
+          "Wash it to check its color",
+          "Leave it in place and tell site staff",
+          "Keep it as a souvenir",
+          "Move it to another location"
+        ],
+        "explanation": "An object's location can provide important historical evidence. Leave it undisturbed and notify staff."
+      }
+    },
+    "observationJa": "パフォスの考古遺跡",
+    "observationEn": "Archaeological Sites of Paphos",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Paphos_Cyprus_2015.jpg",
+    "photoReview": {
+      "location": "Archaeological Sites of Paphos",
+      "author": "Liilia Moroz",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ke-f",
+    "country": "ke",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ke-2.jpg",
+      "sha256": "78409ac8264a4087a362bc9f6ace480b1c69558db38b87446575689863b527e6"
+    },
+    "prompt": "ケニアのラム旧市街を訪れ、スワヒリ語で感謝を伝えるとき、どの言葉を使う？",
+    "choices": [
+      "Habari",
+      "Pole",
+      "Asante",
+      "Karibu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Asante はありがとう。Karibu はようこそ、Habari はあいさつに使われ、Pole は相手へのいたわりを表す。",
+    "translations": {
+      "en": {
+        "prompt": "Which Swahili word expresses thanks when visiting Lamu Old Town in Kenya?",
+        "choices": [
+          "Habari",
+          "Pole",
+          "Asante",
+          "Karibu"
+        ],
+        "explanation": "Asante means thank you. Karibu means welcome, Habari is used in greetings, and Pole expresses sympathy."
+      }
+    },
+    "observationJa": "ラム旧市街",
+    "observationEn": "Lamu Old Town",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+    "photoReview": {
+      "location": "Lamu Old Town",
+      "author": "Almaddy2022",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-vu-f",
+    "country": "vu",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Yasur_2013-09-09_(9726114421).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vu-2.jpg",
+      "sha256": "ff5cb63bed1c2456b6554802443835d4fa716078895415b5881aa06343cd7e71"
+    },
+    "prompt": "バヌアツのヤスール火山と日本の活火山の危険情報を比較する。警戒レベルの数字が同じなら危険も同じと判断できるか？",
+    "choices": [
+      "はい。警戒レベルは全世界で統一されている",
+      "はい。数字が同じなら噴火規模も同じである",
+      "いいえ。警戒情報は現地の安全判断に使えない",
+      "いいえ。各国の警戒制度と具体的な規制・想定危険を確認する必要がある"
+    ],
+    "correctIndex": 3,
+    "explanation": "警戒レベルの定義や対応は制度によって異なる。数字だけでなく現地機関が示す具体的な行動指示を確認する。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing hazard alerts for Mount Yasur in Vanuatu and active volcanoes in Japan, do identical alert-level numbers necessarily indicate identical hazards?",
+        "choices": [
+          "Yes. Alert scales are standardized worldwide",
+          "Yes. Identical numbers mean identical eruption sizes",
+          "No. Alerts cannot inform local safety decisions",
+          "No. Check each country's alert system, restrictions and expected hazards"
+        ],
+        "explanation": "Alert systems can define levels differently. Check specific local guidance rather than comparing numbers alone."
+      }
+    },
+    "observationJa": "ヤスール山",
+    "observationEn": "Mount Yasur",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Yasur_2013-09-09_(9726114421).jpg",
+    "photoReview": {
+      "location": "Mount Yasur",
+      "author": "Vincent Albanese from Rooty Hill, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-qa-f",
+    "country": "qa",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al_Zubarah_Fort._Doha-Qatar.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/qa-1.jpg",
+      "sha256": "9e2e40c8901cdc7747be0a19c8d62402b8f6524a20d596dc0ca5c5c3d5ffac0a"
+    },
+    "prompt": "カタールの アル・ズバラの しゃしんを みて 10ぷん、しらべた ことを はなすのに 15ふん つかいます。ぜんぶで なんぷん？",
+    "choices": [
+      "25ぷん",
+      "15ふん",
+      "20ぷん",
+      "35ふん"
+    ],
+    "correctIndex": 0,
+    "explanation": "10ぷんと15ふんを たすと25ふん。",
+    "translations": {
+      "en": {
+        "prompt": "You spend 10 minutes studying a photo of Al Zubarah and 15 minutes discussing it. How much time is that altogether?",
+        "choices": [
+          "25 minutes",
+          "15 minutes",
+          "20 minutes",
+          "35 minutes"
+        ],
+        "explanation": "Ten plus fifteen equals twenty-five minutes."
+      }
+    },
+    "observationJa": "丸い塔のあるアル・ズバラ砦",
+    "observationEn": "Al Zubarah Fort with a round tower",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Al_Zubarah_Fort._Doha-Qatar.jpg",
+    "photoReview": {
+      "location": "Al Zubarah, Qatar",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Al_Zubarah_Fort._Doha-Qatar.jpg",
+      "author": "Oliver Romo Miranda",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: existing repository JPEG and license metadata checked. Contextual photograph; hypothetical educational tasks do not imply actual site events."
   }
 ]
