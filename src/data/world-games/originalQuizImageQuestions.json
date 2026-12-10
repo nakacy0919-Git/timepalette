@@ -62230,5 +62230,271 @@
     },
     "editorialNote": "Previously inspected local photo; contextual off-site topics are explicitly distinguished from the image.",
     "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1853-final-bo-1",
+    "country": "bo",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_Bolivia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bo.jpg",
+      "sha256": "a4e2ee121c6cf3233d12d440b192ca6a97aa23eec281779a4135383693e7803b"
+    },
+    "prompt": "しゃしんの あおい そらを スペインごで いうと？",
+    "choices": [
+      "cielo",
+      "mesa",
+      "libro",
+      "zapato"
+    ],
+    "correctIndex": 0,
+    "explanation": "cielo は そら という いみです。",
+    "translations": {
+      "en": {
+        "prompt": "Which Spanish word means the blue sky visible in the photo?",
+        "choices": [
+          "cielo",
+          "mesa",
+          "libro",
+          "zapato"
+        ],
+        "explanation": "Cielo means sky."
+      }
+    },
+    "observationJa": "ウユニ塩湖",
+    "observationEn": "Salar de Uyuni",
+    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/spanish-english/cielo",
+    "photoReview": {
+      "location": "Salar de Uyuni",
+      "author": "Entropy1963",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_Bolivia.jpg",
+      "review": "previously-viewed-local-image",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing reviewed photo used as location context."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1853-final-bo-2",
+    "country": "bo",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bo-2.jpg",
+      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+    },
+    "prompt": "日本のJICAが2016年からボリビアのコチャバンバで支援した総合的な資源管理事業の対象は？",
+    "choices": [
+      "北極の氷",
+      "水資源",
+      "海底油田",
+      "宇宙鉱物"
+    ],
+    "correctIndex": 1,
+    "explanation": "水資源の総合管理を支援しました。写真はウユニです。",
+    "translations": {
+      "en": {
+        "prompt": "Which resource was the focus of JICA's 2016–2021 integrated management project in Cochabamba?",
+        "choices": [
+          "Arctic ice",
+          "Water resources",
+          "Offshore oil fields",
+          "Space minerals"
+        ],
+        "explanation": "The project supported integrated water management. The photo shows Uyuni."
+      }
+    },
+    "observationJa": "ボリビアの景観（Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a）",
+    "observationEn": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+    "contentSourceUrl": "https://www.jica.go.jp/english/activities/issues/water/study.html",
+    "photoReview": {
+      "location": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+      "author": "Luca Galuzzi (Lucag), edit by Trialsanderrors",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "review": "previously-viewed-local-image",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing reviewed photo used as location context."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1853-final-bo-3",
+    "country": "bo",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_Bolivia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bo.jpg",
+      "sha256": "a4e2ee121c6cf3233d12d440b192ca6a97aa23eec281779a4135383693e7803b"
+    },
+    "prompt": "塩原で入射光100単位のうち70単位が反射されたと仮定する。反射率を表すアルベドは？",
+    "choices": [
+      "1.70",
+      "70.0",
+      "0.70",
+      "0.30"
+    ],
+    "correctIndex": 2,
+    "explanation": "アルベドは反射光÷入射光で、70÷100＝0.70です。",
+    "translations": {
+      "en": {
+        "prompt": "Suppose a salt flat reflects 70 of 100 units of incoming light. What is its albedo?",
+        "choices": [
+          "1.70",
+          "70.0",
+          "0.70",
+          "0.30"
+        ],
+        "explanation": "Albedo is reflected light divided by incoming light."
+      }
+    },
+    "observationJa": "ウユニ塩湖",
+    "observationEn": "Salar de Uyuni",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_Bolivia.jpg",
+    "photoReview": {
+      "location": "Salar de Uyuni",
+      "author": "Entropy1963",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_Bolivia.jpg",
+      "review": "previously-viewed-local-image",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing reviewed photo used as location context.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1853-final-np-4",
+    "country": "np",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-1.jpg",
+      "sha256": "514d6eb113feda9855249fc5e3179d4056d209b9a66b58125cf501c27d420681"
+    },
+    "prompt": "カトマンズの谷の世界遺産区域の一つ、パシュパティナートは主にどの宗教と関係する寺院地区？",
+    "choices": [
+      "キリスト教",
+      "イスラム教",
+      "ユダヤ教",
+      "ヒンドゥー教"
+    ],
+    "correctIndex": 3,
+    "explanation": "パシュパティナートはヒンドゥー教の寺院地区です。写真は別の区域であるダルバール広場です。",
+    "translations": {
+      "en": {
+        "prompt": "Pashupatinath, a monument zone of Kathmandu Valley, is chiefly associated with which religion?",
+        "choices": [
+          "Christianity",
+          "Islam",
+          "Judaism",
+          "Hinduism"
+        ],
+        "explanation": "It is a Hindu temple precinct. The photo shows a different zone, Durbar Square."
+      }
+    },
+    "observationJa": "ネパール・カトマンズのダルバール広場",
+    "observationEn": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/121",
+    "photoReview": {
+      "location": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+      "author": "Original:  Vyacheslav Argenberg\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "previously-viewed-local-image",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing reviewed photo used as location context."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1853-final-np-5",
+    "country": "np",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-2.jpg",
+      "sha256": "6b0050924b70e9bec0db39c7a8ce4f18839378e33e7519398b1e371f7ad98c88"
+    },
+    "prompt": "ナムチェのような山地で水平距離400m進む間に標高が80m上がった。勾配を標高差÷水平距離×100で表すと？",
+    "choices": [
+      "20%",
+      "5%",
+      "80%",
+      "50%"
+    ],
+    "correctIndex": 0,
+    "explanation": "80÷400×100＝20%です。",
+    "translations": {
+      "en": {
+        "prompt": "A mountain trail gains 80 m over 400 m horizontally. What is its percentage grade?",
+        "choices": [
+          "20%",
+          "5%",
+          "80%",
+          "50%"
+        ],
+        "explanation": "80 divided by 400 times 100 equals 20%."
+      }
+    },
+    "observationJa": "ネパール・ナムチェバザールの町と山々",
+    "observationEn": "Namche Bazaar facing Kongde Ri towards west",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "photoReview": {
+      "location": "Namche Bazaar facing Kongde Ri towards west",
+      "author": "Nirojsedhai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "previously-viewed-local-image",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing reviewed photo used as location context.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1853-final-np-6",
+    "country": "np",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-1.jpg",
+      "sha256": "514d6eb113feda9855249fc5e3179d4056d209b9a66b58125cf501c27d420681"
+    },
+    "prompt": "ネパールごの かずを まなびます。ek（エク）は いくつ？",
+    "choices": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "ek は 1 を あらわします。",
+    "translations": {
+      "en": {
+        "prompt": "What number is ek in Nepali?",
+        "choices": [
+          "4",
+          "1",
+          "2",
+          "3"
+        ],
+        "explanation": "Ek means one."
+      }
+    },
+    "observationJa": "ネパール・カトマンズのダルバール広場",
+    "observationEn": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "photoReview": {
+      "location": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+      "author": "Original:  Vyacheslav Argenberg\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "previously-viewed-local-image",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing reviewed photo used as location context."
   }
 ]
