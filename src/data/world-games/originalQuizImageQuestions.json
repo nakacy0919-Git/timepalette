@@ -36104,5 +36104,800 @@
       "reviewDate": "2026-12-10"
     },
     "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-la-d",
+    "country": "la",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-11-15_Vat_Phou_15.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/la-2.jpg",
+      "sha256": "087680ae7a6b7a6e5c7dab66abafa7afc520455d03a508828424554c22e47cf7"
+    },
+    "prompt": "ワット・プーがあるラオスと日本の地理を比較すると、ラオスから海上輸送で海外へ製品を届ける際に必要となる特徴的な手続きは？",
+    "choices": [
+      "国内輸送だけで海外に到着する",
+      "海岸線に沿って国内の港を選ぶ",
+      "近隣国を経由して海港にアクセスする",
+      "国内の海港から直接出港する"
+    ],
+    "correctIndex": 2,
+    "explanation": "ラオスは内陸国なので、海上輸送には周辺国の港へのアクセスが必要となる。日本は海に囲まれ、国内の海港を利用できる。",
+    "translations": {
+      "en": {
+        "prompt": "Comparing Laos, home to Vat Phou, with Japan, which additional logistical step is characteristic of shipping goods overseas by sea from Laos?",
+        "choices": [
+          "Reach an overseas destination using only domestic transport",
+          "Choose a domestic port along the coastline",
+          "Arrange transit through a neighboring country to reach a seaport",
+          "Depart directly from a domestic seaport"
+        ],
+        "explanation": "Laos is landlocked, so sea freight requires access to a port in another country. Japan has domestic seaports."
+      }
+    },
+    "observationJa": "ワット・プーと周辺の文化的景観",
+    "observationEn": "Vat Phou and Associated Cultural Landscape",
+    "contentSourceUrl": "https://www.cia.gov/the-world-factbook/countries/laos/",
+    "photoReview": {
+      "location": "Vat Phou and Associated Cultural Landscape",
+      "author": "Alexkom000",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-iq-d",
+    "country": "iq",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Babylon_iraq.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/iq-1.jpg",
+      "sha256": "679a2df5ebe47a0ba5dd7ff0fae7e3f7b649a855ea312db426a10791cc438307"
+    },
+    "prompt": "古代都市バビロンを紹介する英文に「The ruins reveal how people lived long ago.」とある。ruins の意味は？",
+    "choices": [
+      "住民",
+      "観光案内所",
+      "復元模型",
+      "遺跡"
+    ],
+    "correctIndex": 3,
+    "explanation": "ruins は昔の建物などの残存部分を指す。遺跡から過去の暮らしを研究できる。",
+    "translations": {
+      "en": {
+        "prompt": "A description of Babylon says, 'The ruins reveal how people lived long ago.' What does ruins mean?",
+        "choices": [
+          "Residents",
+          "Tourist information centers",
+          "Reconstruction models",
+          "Remains of old structures"
+        ],
+        "explanation": "Ruins are the surviving remains of old structures and can help researchers understand past lives."
+      }
+    },
+    "observationJa": "古代都市バビロン",
+    "observationEn": "Babylon",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Babylon_iraq.jpg",
+    "photoReview": {
+      "location": "Babylon",
+      "author": "ahmed_macro",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-tl-d",
+    "country": "tl",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tl-1.jpg",
+      "sha256": "8e7cde3423d3f4a6c0d563ff666756f807e9db4258f95d2a178873090c302f3f"
+    },
+    "prompt": "ディリの クリスト・レイぞうを たずねる まえに、いま いる ばしょから みちのりを しりたい。なにを みると よい？",
+    "choices": [
+      "みちが かかれた ちず",
+      "りょうりの ほん",
+      "どうぶつの ずかん",
+      "うたの かし"
+    ],
+    "correctIndex": 0,
+    "explanation": "ちずを つかうと、いまの ばしょと いきたい ばしょを つないで、みちを しらべられる。",
+    "translations": {
+      "en": {
+        "prompt": "Before visiting the Cristo Rei statue in Dili, what helps you find the route from your current location?",
+        "choices": [
+          "A map showing roads and paths",
+          "A cookbook",
+          "An animal encyclopedia",
+          "Song lyrics"
+        ],
+        "explanation": "A map helps you locate your starting point and destination and plan a route."
+      }
+    },
+    "observationJa": "クリスト・レイ",
+    "observationEn": "Cristo Rei of Dili",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste.jpg",
+    "photoReview": {
+      "location": "Cristo Rei of Dili",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-gm-d",
+    "country": "gm",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JamesIsland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gm-1.jpg",
+      "sha256": "30c3d9a5d56362dbb6964a0de38432f1205aae00acf03f6d1cd2fab226fa9536"
+    },
+    "prompt": "クンタ・キンテ島の歴史展示で、奴隷貿易に巻き込まれた人々の経験を伝える際、当時の商人の記録だけでは不十分な理由は？",
+    "choices": [
+      "島の写真だけですべての経験が分かるから",
+      "記録者の立場に偏りがあり、被害を受けた人々の視点が十分に残らない可能性がある",
+      "商人の記録は必ずすべて偽物だから",
+      "文字資料には歴史的な価値がないから"
+    ],
+    "correctIndex": 1,
+    "explanation": "史料は誰が何の目的で残したかを考える必要がある。考古資料や口承など、異なる立場の資料も組み合わせたい。",
+    "translations": {
+      "en": {
+        "prompt": "Why are merchants' records alone insufficient for explaining the experiences of people subjected to the slave trade at Kunta Kinteh Island?",
+        "choices": [
+          "A photograph of the island reveals every personal experience",
+          "They reflect the recorders' perspective and may omit the experiences of those subjected to enslavement",
+          "All merchants' records are necessarily fake",
+          "Written records have no historical value"
+        ],
+        "explanation": "Historical records should be evaluated in light of their authors and purposes. Archaeological evidence and oral histories can provide other perspectives."
+      }
+    },
+    "observationJa": "クンタ・キンテ島",
+    "observationEn": "Kunta Kinteh Island",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/761/",
+    "photoReview": {
+      "location": "Kunta Kinteh Island",
+      "author": "Niels Elgaard Larsen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-tz-d",
+    "country": "tz",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tz-2.jpg",
+      "sha256": "76bc3467632d273eb2b6d070ab777e3a02b6e7bcb2dc58e60fcf8b66a2114187"
+    },
+    "prompt": "キリマンジャロの しゃしんを みる がくしゅうを 20ぷん、やまの ちずを みる がくしゅうを 15ふん します。あわせて なんぷん？",
+    "choices": [
+      "30ぷん",
+      "45ふん",
+      "35ぷん",
+      "25ふん"
+    ],
+    "correctIndex": 2,
+    "explanation": "20ぷんと15ふんを たすと35ふんに なるよ。",
+    "translations": {
+      "en": {
+        "prompt": "Your class spends 20 minutes studying a photo of Kilimanjaro and 15 minutes studying a map. How long is the whole activity?",
+        "choices": [
+          "30 minutes",
+          "45 minutes",
+          "35 minutes",
+          "25 minutes"
+        ],
+        "explanation": "Adding 20 and 15 gives 35 minutes."
+      }
+    },
+    "observationJa": "キリマンジャロ国立公園",
+    "observationEn": "Kilimanjaro National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+    "photoReview": {
+      "location": "Kilimanjaro National Park",
+      "author": "Sergey Pesterev",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ml-d",
+    "country": "ml",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bandiagara_Escarpment_Mali.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ml-2.jpg",
+      "sha256": "8fc55d3453794671a935cbadd335483f91c562f604686f1562a85efb9e2d0e30"
+    },
+    "prompt": "バンディアガラの断崖周辺は、住民の暮らしが続く文化的景観である。保存計画で最も大切にしたい考え方は？",
+    "choices": [
+      "外部の観光業者だけで生活規則を決める",
+      "住民の意見を聞かずに建物をすべて博物館にする",
+      "歴史的な建物をすべて新築に置き換える",
+      "住民の生活上の必要と文化遺産の保全を両立させる"
+    ],
+    "correctIndex": 3,
+    "explanation": "文化的景観は建築物だけでなく、人々の営みも含む。住民の参加と生活の維持が重要になる。",
+    "translations": {
+      "en": {
+        "prompt": "The Bandiagara Escarpment is a cultural landscape where communities continue to live. Which principle is most important in heritage planning?",
+        "choices": [
+          "Allow only outside tourism companies to decide local rules",
+          "Turn every building into a museum without consulting residents",
+          "Replace every historic building with a new one",
+          "Balance residents' needs with heritage conservation"
+        ],
+        "explanation": "Cultural landscapes include people's living practices as well as buildings. Community participation and well-being matter."
+      }
+    },
+    "observationJa": "バンディアガラの断崖",
+    "observationEn": "Bandiagara Escarpment",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/516/",
+    "photoReview": {
+      "location": "Bandiagara Escarpment",
+      "author": "Jialiang Gao www.peace-on-earth.org",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-uy-d",
+    "country": "uy",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fray_Bentos_industrial_plant.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uy-2.jpg",
+      "sha256": "4eafc844f44c3c5c6d42ce7e8346910d456f03d5b24e24cff4dcd60ac1f4b44b"
+    },
+    "prompt": "ウルグアイのフライ・ベントス産業遺産と日本の富岡製糸場は、どのような生産活動の歴史を伝えている？",
+    "choices": [
+      "食肉加工と生糸生産",
+      "生糸生産と食肉加工",
+      "造船と石炭採掘",
+      "自動車組立と製紙"
+    ],
+    "correctIndex": 0,
+    "explanation": "フライ・ベントスは食肉加工、富岡製糸場は生糸生産の近代化を伝える。ともに地域の産業と世界市場の関係を学べる。",
+    "translations": {
+      "en": {
+        "prompt": "Which industries are documented by Uruguay's Fray Bentos Industrial Landscape and Japan's Tomioka Silk Mill, respectively?",
+        "choices": [
+          "Meat processing and raw silk production",
+          "Raw silk production and meat processing",
+          "Shipbuilding and coal mining",
+          "Car assembly and papermaking"
+        ],
+        "explanation": "Fray Bentos documents meat processing, while Tomioka documents industrial raw silk production. Both illustrate links between local industry and global markets."
+      }
+    },
+    "observationJa": "フライ・ベントスの工場建物に挟まれた通路",
+    "observationEn": "Passage between industrial buildings at Fray Bentos",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1464/",
+    "photoReview": {
+      "location": "Fray Bentos, Uruguay",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Fray_Bentos_industrial_plant.jpg",
+      "author": "Mx. Granger",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical. Additional source: https://whc.unesco.org/en/list/1449/"
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-za-d",
+    "country": "za",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robben_Island_Cape_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/za-1.jpg",
+      "sha256": "d53109f7a90a35b03eb28973d67ac88ebc22307288166a2f066b8c91a6173a1d"
+    },
+    "prompt": "ロベン島の歴史を学んだ後、異なる背景を持つ仲間と差別について話し合う。対話を深める発言はどれ？",
+    "choices": [
+      "過去の差別について話す必要はありません。",
+      "その経験をどう受け止めたか、あなたの考えを聞いてもいいですか？",
+      "全員が私と同じ考えのはずです。",
+      "出身地だけであなたの意見は分かります。"
+    ],
+    "correctIndex": 1,
+    "explanation": "相手の経験や意見を決めつけずに聞くことで、異なる視点から歴史や人権について学べる。",
+    "translations": {
+      "en": {
+        "prompt": "After learning about Robben Island's history, classmates from different backgrounds discuss discrimination. Which response encourages meaningful dialogue?",
+        "choices": [
+          "There is no need to discuss past discrimination.",
+          "May I hear how you understood that experience?",
+          "Everyone must think exactly as I do.",
+          "Your birthplace tells me what you believe."
+        ],
+        "explanation": "Listening without assuming another person's views helps people learn about history and human rights from different perspectives."
+      }
+    },
+    "observationJa": "ロベン島",
+    "observationEn": "Robben Island",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/916/",
+    "photoReview": {
+      "location": "Robben Island",
+      "author": "PHParsons",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-md-d",
+    "country": "md",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_Orheiul_Vechi,_Orhei,_Moldavia,_2023-11-02,_DD_23.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/md-2.jpg",
+      "sha256": "d46ec97b1d6627a29fc9dd520f0b2b908c9d4449fde33a3145372dc6f553ad06"
+    },
+    "prompt": "モルドバの オルヘイ・ヴェキの いせきには、いわを ほった しせつが あります。『どうくつ』を あらわす えいごは？",
+    "choices": [
+      "road",
+      "field",
+      "cave",
+      "wave"
+    ],
+    "correctIndex": 2,
+    "explanation": "cave は いわなどの なかに ある ほらあなを あらわす ことば。",
+    "translations": {
+      "en": {
+        "prompt": "The Orheiul Vechi site in Moldova includes rock-cut spaces. Which English word means an underground or hollow space in rock?",
+        "choices": [
+          "Road",
+          "Field",
+          "Cave",
+          "Wave"
+        ],
+        "explanation": "A cave is a hollow space in rock or underground."
+      }
+    },
+    "observationJa": "モルドバの景観（Monasterio Orheiul Vechi, Orhei, Moldavia, 2023-11-02, DD 23）",
+    "observationEn": "Monasterio Orheiul Vechi, Orhei, Moldavia, 2023-11-02, DD 23",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_Orheiul_Vechi,_Orhei,_Moldavia,_2023-11-02,_DD_23.jpg",
+    "photoReview": {
+      "location": "Monasterio Orheiul Vechi, Orhei, Moldavia, 2023-11-02, DD 23",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-mu-d",
+    "country": "mu",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Morne_Peninsula_in_Mauritius_(53697779236).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mu-1.jpg",
+      "sha256": "c1214fee7ed4882ffc325a75a08ac0a21931af1d1838417c8745afe816f49be3"
+    },
+    "prompt": "ル・モーン半島の海岸近くで、高潮による浸水の危険が高い場所を地図で推定したい。最も必要な地理情報は？",
+    "choices": [
+      "島の面積と国旗の色",
+      "山頂の気温と観光客の年齢",
+      "住民の使用言語と建築物の築年数",
+      "海岸付近の標高と想定される海水位"
+    ],
+    "correctIndex": 3,
+    "explanation": "高潮によって水位が上がると、標高の低い沿岸部が影響を受けやすい。地形と想定水位の組合せが基本となる。",
+    "translations": {
+      "en": {
+        "prompt": "Which geographic data are most useful for mapping potential storm-surge flooding near Mauritius's Le Morne Peninsula?",
+        "choices": [
+          "Island area and flag colors",
+          "Summit temperatures and tourists' ages",
+          "Residents' languages and building ages",
+          "Coastal elevations and projected water levels"
+        ],
+        "explanation": "Low coastal areas can be exposed when storm surges raise water levels. Elevation and projected water levels are fundamental inputs."
+      }
+    },
+    "observationJa": "モーリシャスの景観（Le Morne Peninsula in Mauritius (53697779236)）",
+    "observationEn": "Le Morne Peninsula in Mauritius (53697779236)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Morne_Peninsula_in_Mauritius_(53697779236).jpg",
+    "photoReview": {
+      "location": "Le Morne Peninsula in Mauritius (53697779236)",
+      "author": "\"dronepicr\"",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-py-d",
+    "country": "py",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PMa_000004_PY_Trinidad.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/py-1.jpg",
+      "sha256": "ea507920312c348cecfd07474a7bb1df9aeed046f285f904cf1c4ca64dc78db5"
+    },
+    "prompt": "パラグアイの宣教遺跡の石彫と日本の石造文化財を比較する。石の風化の違いを調べるために、共通して記録するべきものは？",
+    "choices": [
+      "石材の種類、雨への露出、表面の劣化状態",
+      "見学料金と観光客の国籍",
+      "作品の呼び名の長さ",
+      "撮影者が好きな色"
+    ],
+    "correctIndex": 0,
+    "explanation": "石材の性質や雨などの環境条件が風化に関係する。共通の指標を使うことで地域間の比較がしやすい。",
+    "translations": {
+      "en": {
+        "prompt": "Comparing stone carvings at Paraguayan mission ruins with stone cultural properties in Japan, what should be recorded consistently to study weathering?",
+        "choices": [
+          "Stone type, exposure to rain and surface deterioration",
+          "Admission prices and visitors' nationalities",
+          "The length of each artwork's name",
+          "The photographer's favorite color"
+        ],
+        "explanation": "Weathering depends on material properties and environmental exposure. Shared measures allow a meaningful comparison."
+      }
+    },
+    "observationJa": "遺跡に残る人物の石彫",
+    "observationEn": "Stone carving of a human figure at the mission ruins",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:PMa_000004_PY_Trinidad.jpg",
+    "photoReview": {
+      "location": "Trinidad, Itapúa, Paraguay",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/PMa_000004_PY_Trinidad.jpg",
+      "author": "PMRMaeyaert",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-uz-d",
+    "country": "uz",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Centre_of_Bukhara_2023.9.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uz-2.jpg",
+      "sha256": "76b926fd185f22aed981087620e722fa07bfa518a4881713daef1a1992f55968"
+    },
+    "prompt": "ブハラの れきしの まちを 9じ50ぷんに けんがくしはじめます。25ふん たつと、なんじ なんぷん？",
+    "choices": [
+      "10じ25ふん",
+      "10じ15ふん",
+      "10じ05ふん",
+      "9じ25ふん"
+    ],
+    "correctIndex": 1,
+    "explanation": "10じまで10ぷん。のこりの15ふんを たすと10じ15ふん。",
+    "translations": {
+      "en": {
+        "prompt": "A visit to the historic city of Bukhara begins at 9:50. What time is it 25 minutes later?",
+        "choices": [
+          "10:25",
+          "10:15",
+          "10:05",
+          "9:25"
+        ],
+        "explanation": "Ten minutes takes you to 10:00. Adding the remaining 15 minutes gives 10:15."
+      }
+    },
+    "observationJa": "ブハラ歴史地区",
+    "observationEn": "Historic Centre of Bukhara",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Centre_of_Bukhara_2023.9.jpg",
+    "photoReview": {
+      "location": "Historic Centre of Bukhara",
+      "author": "ほっきー",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-tj-d",
+    "country": "tj",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tajikistan._Iskander-Kul.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tj-1.jpg",
+      "sha256": "ad0bf0dc3f58f698b159ccf6d4a54c563fa37b070ba361bb1a74235198a99ccb"
+    },
+    "prompt": "イスカンデルクル湖の写真で水が澄んで見えても、その水が安全に飲めるとは限らない。飲用の安全性を判断するために何が必要？",
+    "choices": [
+      "湖の名前の意味の調査",
+      "近くの山の高さだけの測定",
+      "微生物や有害物質などの水質検査",
+      "写真の明るさの測定"
+    ],
+    "correctIndex": 2,
+    "explanation": "水が透明でも、目に見えない病原体や化学物質が存在する可能性がある。水質検査などで判断する必要がある。",
+    "translations": {
+      "en": {
+        "prompt": "Even if water looks clear in a photo of Iskanderkul Lake, it may not be safe to drink. What is needed to assess drinking-water safety?",
+        "choices": [
+          "Researching the meaning of the lake's name",
+          "Measuring only nearby mountain heights",
+          "Water-quality tests for microorganisms and harmful substances",
+          "Measuring the brightness of the photo"
+        ],
+        "explanation": "Clear water may contain invisible pathogens or chemicals. Safety must be assessed with appropriate testing."
+      }
+    },
+    "observationJa": "イスカンデルクル湖",
+    "observationEn": "Iskanderkul Lake",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tajikistan._Iskander-Kul.jpg",
+    "photoReview": {
+      "location": "Iskanderkul Lake",
+      "author": "Dan Lundberg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ci-d",
+    "country": "ci",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ville_historique_de_Grand-Bassam.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ci-1.jpg",
+      "sha256": "aa8a628450f7d6eecb49fc2dbb6080331724138033a3744ea5554bd1eb5ee9b8"
+    },
+    "prompt": "グラン・バッサムの れきしの ある たてものを けんがくします。むかしの たてものを たいせつに する こうどうは？",
+    "choices": [
+      "かべに じぶんの なまえを ほる",
+      "たてものの いしを もちかえる",
+      "はいっては いけない ばしょに はいる",
+      "きまりを まもり、かべに らくがきしない"
+    ],
+    "correctIndex": 3,
+    "explanation": "れきしの ある たてものは みんなの たいせつな たからもの。きずつけずに けんがくしよう。",
+    "translations": {
+      "en": {
+        "prompt": "You are visiting a historic building in Grand-Bassam. Which action helps protect it?",
+        "choices": [
+          "Carve your name into a wall",
+          "Take stones from the building",
+          "Enter restricted areas",
+          "Follow the rules and do not write on walls"
+        ],
+        "explanation": "Historic buildings are shared heritage. Visit them without causing damage."
+      }
+    },
+    "observationJa": "アーチ形の入口があるグラン・バッサムの歴史的建築",
+    "observationEn": "Historic building with an arched entrance at Grand-Bassam",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Ville_historique_de_Grand-Bassam.jpg",
+    "photoReview": {
+      "location": "Grand-Bassam, Côte d’Ivoire",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Ville_historique_de_Grand-Bassam.jpg",
+      "author": "Jojoy99",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-er-d",
+    "country": "er",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Massawa_Eritrea.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/er-2.jpg",
+      "sha256": "fc111d5065ecfe4864cdd801f9997fd1f40da5ab5eafd2d88ada7e6ea8796d49"
+    },
+    "prompt": "マッサワについてエリトリアの生徒と90分のオンライン交流を計画する。現地をUTC+3、日本をUTC+9とし、現地14時30分に開始する場合、日本の終了時刻は？",
+    "choices": [
+      "22:00",
+      "20:00",
+      "21:00",
+      "23:00"
+    ],
+    "correctIndex": 0,
+    "explanation": "日本は6時間先なので開始は20時30分。90分後の終了は22時となる。",
+    "translations": {
+      "en": {
+        "prompt": "A 90-minute online exchange about Massawa starts in Eritrea at 14:30. Given Eritrea UTC+3 and Japan UTC+9, when does it end in Japan?",
+        "choices": [
+          "22:00",
+          "20:00",
+          "21:00",
+          "23:00"
+        ],
+        "explanation": "Japan is six hours ahead, so the start is 20:30. Ninety minutes later is 22:00."
+      }
+    },
+    "observationJa": "マッサワ旧市街",
+    "observationEn": "Historic Massawa",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Massawa_Eritrea.jpg",
+    "photoReview": {
+      "location": "Historic Massawa",
+      "author": "Clay Gilliland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ir-d",
+    "country": "ir",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naqsh-e-jahan.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ir-2.jpg",
+      "sha256": "95c6de27b1261f373fcfe04f63bf4218e571bfb4103767659d9cd9cfe2106a12"
+    },
+    "prompt": "イランの ナクシェ・ジャハーンひろばの ような、まちの おおきな ひろばを あらわす えいごは？",
+    "choices": [
+      "forest",
+      "square",
+      "river",
+      "tunnel"
+    ],
+    "correctIndex": 1,
+    "explanation": "square は しかくの ほかに、まちの ひろば という いみも あるよ。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word can mean a large public open space in a city, such as Naqsh-e Jahan in Iran?",
+        "choices": [
+          "Forest",
+          "Square",
+          "River",
+          "Tunnel"
+        ],
+        "explanation": "Square can mean a shape, but it can also mean a public open space in a city."
+      }
+    },
+    "observationJa": "イスファハンのイマーム広場",
+    "observationEn": "Naqsh-e Jahan Square",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Naqsh-e-jahan.jpg",
+    "photoReview": {
+      "location": "Naqsh-e Jahan Square",
+      "author": "Ebrdarab",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-li-d",
+    "country": "li",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liechtenstein_Schloss_Vaduz.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/li-1.jpg",
+      "sha256": "f30b80e4f538b20265a246f89cb7cb0624d3091a05fbefa172098297d01c64c1"
+    },
+    "prompt": "ファドゥーツ城があるリヒテンシュタインを世界地図で確認すると、海に接していない国に分類できる。このような国の呼び方は？",
+    "choices": [
+      "群島国家",
+      "沿岸国",
+      "内陸国",
+      "島国"
+    ],
+    "correctIndex": 2,
+    "explanation": "内陸国は海に直接面していない国。リヒテンシュタインはスイスとオーストリアに囲まれている。",
+    "translations": {
+      "en": {
+        "prompt": "On a world map, Liechtenstein, home to Vaduz Castle, has no coastline. What is this type of country called?",
+        "choices": [
+          "Archipelagic country",
+          "Coastal country",
+          "Landlocked country",
+          "Island country"
+        ],
+        "explanation": "A landlocked country has no direct coastline. Liechtenstein lies between Switzerland and Austria."
+      }
+    },
+    "observationJa": "ファドゥーツ城",
+    "observationEn": "Vaduz Castle",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Liechtenstein_Schloss_Vaduz.jpg",
+    "photoReview": {
+      "location": "Vaduz Castle",
+      "author": "St9191",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-zm-d",
+    "country": "zm",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victoria_falls,_zambia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zm-1.jpg",
+      "sha256": "e35af8f5ef70be8df5824bc5f2b8654c8eedbb8bd82400003b760d35a178eae2"
+    },
+    "prompt": "ヴィクトリアの滝の流量が季節によってどう変わるかを調べたい。写真を比較する場合、どの方法が最も適切？",
+    "choices": [
+      "異なる地点で撮影された写真の大きさだけを比べる",
+      "一番水量が多く見える写真だけを採用する",
+      "写真の彩度を変えて雨季と乾季を判定する",
+      "同じ撮影地点の複数季節の写真を、河川の流量記録と照合する"
+    ],
+    "correctIndex": 3,
+    "explanation": "撮影条件をそろえることで見え方の違いを抑え、流量記録と照合することで実際の水量変化を検証できる。",
+    "translations": {
+      "en": {
+        "prompt": "Which method is best for using photographs to investigate seasonal changes in water flow at Victoria Falls?",
+        "choices": [
+          "Compare only the sizes of photographs from different locations",
+          "Select only the photograph that appears to show the most water",
+          "Alter image saturation to identify wet and dry seasons",
+          "Compare photos from the same viewpoint across seasons with river discharge records"
+        ],
+        "explanation": "Consistent viewpoints reduce visual differences, while discharge records help verify actual changes in water flow."
+      }
+    },
+    "observationJa": "モシ・オ・トゥニャ／ヴィクトリアの滝",
+    "observationEn": "Mosi-oa-Tunya / Victoria Falls",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Victoria_falls,_zambia.jpg",
+    "photoReview": {
+      "location": "Mosi-oa-Tunya / Victoria Falls",
+      "author": "Someone35",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: verified repository JPEG exists; context photo, not necessarily visual proof of answer. Scenario questions are hypothetical."
   }
 ]
