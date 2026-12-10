@@ -1,0 +1,1520 @@
+[
+  {
+    "id": "tp-original-image-agent4-20261211-bo-277",
+    "country": "bo",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bo-2.jpg",
+      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+    },
+    "prompt": "しゃしんの ウユニえんげんでは、しおを あつめて じめんに おいて います。あつめた しおは どんな かたちに なっていますか？",
+    "choices": [
+      "まるい あな",
+      "やまの ような かたち",
+      "ながい みぞ",
+      "たいらな しかく"
+    ],
+    "correctIndex": 1,
+    "explanation": "しおを ひとところに あつめると、ちいさな やまの ような かたちに なる。",
+    "translations": {
+      "en": {
+        "prompt": "Look at the salt collected on the ground at Salar de Uyuni. What shape do the piles resemble?",
+        "choices": [
+          "Round holes",
+          "Small hills",
+          "Long trenches",
+          "Flat squares"
+        ],
+        "explanation": "Collected salt forms small mound-like shapes."
+      }
+    },
+    "observationJa": "ボリビアの景観（Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a）",
+    "observationEn": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "photoReview": {
+      "location": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+      "author": "Luca Galuzzi (Lucag), edit by Trialsanderrors",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-me-278",
+    "country": "me",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kotor_Montenegro.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/me-1.jpg",
+      "sha256": "ad319c42c4162f4777d84810a363afcf625be59756a7c8a1b1558271fcee472e"
+    },
+    "prompt": "コトルのように山地が湾の近くまで迫る都市の写真から、住宅地を広げられる平らな土地の範囲を調べたい。何を重ねるとよい？",
+    "choices": [
+      "土地の傾斜を示す地図と現在の建物の分布図",
+      "海水の塩分分布図と海洋生物の図鑑",
+      "都市名と国名の一覧",
+      "年間の観光客数と宿泊料金"
+    ],
+    "correctIndex": 0,
+    "explanation": "地形と既存の土地利用を重ねると、平地の分布と開発条件が分かる。",
+    "translations": {
+      "en": {
+        "prompt": "What maps would help identify potential flat land for housing in a bay city surrounded by mountains like Kotor?",
+        "choices": [
+          "A slope map and a map of existing buildings",
+          "A salinity map and a marine species guide",
+          "A list of city and country names",
+          "Annual visitor numbers and hotel prices"
+        ],
+        "explanation": "Combining terrain and existing land use reveals the available flat areas."
+      }
+    },
+    "observationJa": "コトルの自然と文化歴史地域",
+    "observationEn": "Natural and Culturo-Historical Region of Kotor",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kotor_Montenegro.jpg",
+    "photoReview": {
+      "location": "Natural and Culturo-Historical Region of Kotor",
+      "author": "Jason Rogers",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-fr-279",
+    "country": "fr",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mont-saint-Michel_(France).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fr-1.jpg",
+      "sha256": "3e4ca908411dbfdf51819751bc85f2cfcca5663789a6514e3a41a8f2951cf3ef"
+    },
+    "prompt": "モン・サン・ミシェルの写真は干潮時に撮影された。干潮時に露出する地面を地図に示すために、満潮時の写真と比較する際にそろえたい条件は？",
+    "choices": [
+      "写真の明るさだけ",
+      "撮影者の国籍と年齢",
+      "写真の保存形式とファイル名",
+      "撮影地点・方向・縮尺"
+    ],
+    "correctIndex": 3,
+    "explanation": "同じ視点と縮尺で比較すると、水際の位置や露出する範囲の違いを把握しやすい。",
+    "translations": {
+      "en": {
+        "prompt": "This photograph of Mont-Saint-Michel was taken at low tide. What should be matched when comparing it with a high-tide image to map exposed ground?",
+        "choices": [
+          "Only image brightness",
+          "Photographer nationality and age",
+          "File format and name",
+          "Camera position, direction and scale"
+        ],
+        "explanation": "Comparable viewpoints and scales make shoreline changes easier to identify."
+      }
+    },
+    "observationJa": "モン・サン＝ミシェル",
+    "observationEn": "Mont-Saint-Michel",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mont-saint-Michel_(France).jpg",
+    "photoReview": {
+      "location": "Mont-Saint-Michel",
+      "author": "Freddy de Hosdent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-gh-280",
+    "country": "gh",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kakum_National_Park,_Ghana.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gh-2.jpg",
+      "sha256": "0993609f46ab98bf186ab0bc4bf9f316f5521fc70450b668322682c79d3685db"
+    },
+    "prompt": "ガーナの もりには、きの たかい ところを あるける つりばしが あります。そこから みやすいのは どちら？",
+    "choices": [
+      "うみの そこ",
+      "じめんの したの いわ",
+      "きの うえの ほうの はや えだ",
+      "つちの ふかい ところ"
+    ],
+    "correctIndex": 2,
+    "explanation": "たかい つりばしでは、きの うえの ほうを ちかくから みられる。",
+    "translations": {
+      "en": {
+        "prompt": "What can visitors observe more closely from the high canopy walkway in Ghana's Kakum forest?",
+        "choices": [
+          "The seabed",
+          "Rock beneath the ground",
+          "Leaves and branches high in the trees",
+          "Deep soil underground"
+        ],
+        "explanation": "A canopy walkway gives a closer view of the upper parts of trees."
+      }
+    },
+    "observationJa": "カクム国立公園",
+    "observationEn": "Kakum National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kakum_National_Park,_Ghana.jpg",
+    "photoReview": {
+      "location": "Kakum National Park",
+      "author": "ZSM",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-lt-281",
+    "country": "lt",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Curonian_spit,_Lithuania.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lt-2.jpg",
+      "sha256": "909cdf3e96ca7f720e787a711d13b3e8747c5aa2d1d3bd011853539bd720cbfe"
+    },
+    "prompt": "クルシュー砂州のような細長い砂の地形を歩く道を計画する。海側と内側の水域を区別するのに役立つ地図の情報は？",
+    "choices": [
+      "船の乗船料金",
+      "砂州の両側の水域と岸線の位置",
+      "砂粒の化学組成だけ",
+      "地域の公用語"
+    ],
+    "correctIndex": 1,
+    "explanation": "地図で岸線と水域を確認すると、細長い砂州の地形を理解できる。",
+    "translations": {
+      "en": {
+        "prompt": "Which map information helps distinguish the seaward and landward sides of a narrow sand spit like the Curonian Spit?",
+        "choices": [
+          "Boat ticket prices",
+          "The water bodies and shorelines on both sides",
+          "Only the chemical composition of sand grains",
+          "The region's official language"
+        ],
+        "explanation": "Shorelines and adjacent water bodies show the spit’s layout."
+      }
+    },
+    "observationJa": "クルシュー砂州",
+    "observationEn": "Curonian Spit",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Curonian_spit,_Lithuania.jpg",
+    "photoReview": {
+      "location": "Curonian Spit",
+      "author": "Baltictrails",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-mv-282",
+    "country": "mv",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baa_atoll_islands.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mv-2.jpg",
+      "sha256": "a9a1c6f02d72f51694c220bd21be2503eadbf6e6e4b789d3bedafbf47beb141a"
+    },
+    "prompt": "バー環礁の航空写真から島の形を比較する。海岸線の長さを画像から求める際、異なる画像間で測定値が変わりやすい理由は？",
+    "choices": [
+      "画像の解像度によって細かな凹凸をどこまで測るかが異なる",
+      "島の名前の文字数で海岸線が変わる",
+      "撮影者によって実際の島の形が変わる",
+      "国境の位置によって画像の縮尺が必ず同じになる"
+    ],
+    "correctIndex": 0,
+    "explanation": "細かな凹凸を測定できる解像度や測定間隔によって、海岸線の推定長は変わりうる。",
+    "translations": {
+      "en": {
+        "prompt": "Why might coastline lengths measured from different aerial images of Baa Atoll differ?",
+        "choices": [
+          "Image resolution changes how much fine shoreline detail is measured",
+          "The island name changes the shoreline",
+          "The photographer changes the island's actual shape",
+          "National borders always make image scales identical"
+        ],
+        "explanation": "Measured coastline length depends partly on resolution and sampling interval."
+      }
+    },
+    "observationJa": "モルディブの景観（Baa atoll islands）",
+    "observationEn": "Baa atoll islands",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Baa_atoll_islands.JPG",
+    "photoReview": {
+      "location": "Baa atoll islands",
+      "author": "Frédéric Ducarme",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-kh-283",
+    "country": "kh",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_in_Cambodia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kh-1.jpg",
+      "sha256": "c3d04c70b26c23dc640abdead6885197743cf08dce1d1c8515123528d9184a7a"
+    },
+    "prompt": "しゃしんは アンコール・ワットの ひのでの けしきです。ひのでの あと、そらは ふつう どう なる？",
+    "choices": [
+      "だんだん よなかに なる",
+      "ずっと おなじ くらさ",
+      "すぐ ひが しずむ",
+      "だんだん あかるく なる"
+    ],
+    "correctIndex": 3,
+    "explanation": "ひが のぼると、そらは だんだん あかるく なる。",
+    "translations": {
+      "en": {
+        "prompt": "This is a sunrise photograph at Angkor Wat. What usually happens to the sky after sunrise?",
+        "choices": [
+          "It gradually becomes midnight",
+          "It stays equally dark",
+          "The Sun immediately sets",
+          "It gets brighter"
+        ],
+        "explanation": "The sky normally brightens after sunrise."
+      }
+    },
+    "observationJa": "アンコール・ワット",
+    "observationEn": "Angkor Wat",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_in_Cambodia.jpg",
+    "photoReview": {
+      "location": "Angkor Wat",
+      "author": "Martaapue",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-er-284",
+    "country": "er",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Massawa_Eritrea.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/er-2.jpg",
+      "sha256": "fc111d5065ecfe4864cdd801f9997fd1f40da5ab5eafd2d88ada7e6ea8796d49"
+    },
+    "prompt": "マッサワの夕方の海岸写真を現地18:15に送信したとする。現地UTC+3、日本UTC+9の日に、日本側が30分後に見ると日本時刻は？",
+    "choices": [
+      "同日18:45",
+      "翌日6:45",
+      "翌日0:45",
+      "同日12:45"
+    ],
+    "correctIndex": 2,
+    "explanation": "日本は6時間先。18:15は日本の翌日0:15で、30分後は0:45。",
+    "translations": {
+      "en": {
+        "prompt": "Suppose a photo of Massawa's evening coast is sent at 18:15 local time (UTC+3). A student in Japan (UTC+9) views it 30 minutes later. What is the Japanese time?",
+        "choices": [
+          "18:45 the same day",
+          "06:45 the next day",
+          "00:45 the next day",
+          "12:45 the same day"
+        ],
+        "explanation": "Japan is six hours ahead; 18:15 becomes 00:15 the next day, then add 30 minutes."
+      }
+    },
+    "observationJa": "マッサワ旧市街",
+    "observationEn": "Historic Massawa",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Massawa_Eritrea.jpg",
+    "photoReview": {
+      "location": "Historic Massawa",
+      "author": "Clay Gilliland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-gr-285",
+    "country": "gr",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acropolis,_Athens.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gr-1.jpg",
+      "sha256": "c59bdb536a6e5e8f439cf0f6e32cbe604836035923182d867799e757cb7c3406"
+    },
+    "prompt": "夕暮れのアクロポリスを紹介するギリシャの生徒が現地19:00に撮影したと仮定する。現地UTC+3、日本UTC+9の日に、撮影時の日本の日付・時刻は？",
+    "choices": [
+      "翌日4:00",
+      "翌日1:00",
+      "同日13:00",
+      "同日19:00"
+    ],
+    "correctIndex": 1,
+    "explanation": "日本は6時間先なので、19:00に6時間を足すと翌日1:00になる。",
+    "translations": {
+      "en": {
+        "prompt": "Assume a student photographs the Acropolis at dusk at 19:00 in Greece (UTC+3). What is the simultaneous date-relative time in Japan (UTC+9)?",
+        "choices": [
+          "04:00 the next day",
+          "01:00 the next day",
+          "13:00 the same day",
+          "19:00 the same day"
+        ],
+        "explanation": "Adding six hours crosses midnight into the next day."
+      }
+    },
+    "observationJa": "アテネのアクロポリス",
+    "observationEn": "Acropolis of Athens",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Acropolis,_Athens.jpg",
+    "photoReview": {
+      "location": "Acropolis of Athens",
+      "author": "Oleksandr Troitskyi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-mk-286",
+    "country": "mk",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4_%D0%BD%D0%B0_%D0%9C%D0%BB%D0%B5%D1%87%D0%B5%D0%BD_%D0%9F%D0%B0%D1%82_%D1%81%D0%BE_%D0%9F%D0%B5%D1%80%D1%81%D0%B5%D0%B8%D0%B4%D0%B8_%D0%BE%D0%B4_%D0%9A%D0%BE%D0%BA%D0%B8%D0%BD%D0%BE.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mk-2.jpg",
+      "sha256": "8162729e8dece58faead69827c42068a33f0961e2ea84a9c0354cff21b83db84"
+    },
+    "prompt": "しゃしんには てんのがわが みえます。ふつう このような ほしぞらを みやすいのは いつ？",
+    "choices": [
+      "よる",
+      "あさごはんの ころ",
+      "ひるごはんの ころ",
+      "たいようが いちばん たかい ころ"
+    ],
+    "correctIndex": 0,
+    "explanation": "よるは たいようの ひかりが すくなく、ほしが みやすい。",
+    "translations": {
+      "en": {
+        "prompt": "This photograph shows the Milky Way. When is such a star-filled sky normally easiest to see?",
+        "choices": [
+          "At night",
+          "Around breakfast",
+          "Around lunch",
+          "When the Sun is highest"
+        ],
+        "explanation": "A dark nighttime sky makes stars easier to see."
+      }
+    },
+    "observationJa": "北マケドニアの景観（Поглед на Млечен Пат со Персеиди од Кокино）",
+    "observationEn": "Поглед на Млечен Пат со Персеиди од Кокино",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4_%D0%BD%D0%B0_%D0%9C%D0%BB%D0%B5%D1%87%D0%B5%D0%BD_%D0%9F%D0%B0%D1%82_%D1%81%D0%BE_%D0%9F%D0%B5%D1%80%D1%81%D0%B5%D0%B8%D0%B4%D0%B8_%D0%BE%D0%B4_%D0%9A%D0%BE%D0%BA%D0%B8%D0%BD%D0%BE.jpg",
+    "photoReview": {
+      "location": "Поглед на Млечен Пат со Персеиди од Кокино",
+      "author": "Petrovskyz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-ki-287",
+    "country": "ki",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiritimati_AKK_Aerial.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ki-2.jpg",
+      "sha256": "82e160c6f73635ff578eb36bee1c33b15cb82ef0c60148021f8b3900a79566b7"
+    },
+    "prompt": "キリティマティ島の航空写真について現地の生徒と話す。現地UTC+14、日本UTC+9とすると、日本の月曜20:30は現地のいつ？",
+    "choices": [
+      "月曜15:30",
+      "月曜23:30",
+      "火曜6:30",
+      "火曜1:30"
+    ],
+    "correctIndex": 3,
+    "explanation": "キリティマティ島は日本より5時間進むため、翌日1:30。",
+    "translations": {
+      "en": {
+        "prompt": "A class discusses this aerial image of Kiritimati. With Kiritimati at UTC+14 and Japan at UTC+9, what local time corresponds to Monday 20:30 in Japan?",
+        "choices": [
+          "Monday 15:30",
+          "Monday 23:30",
+          "Tuesday 06:30",
+          "Tuesday 01:30"
+        ],
+        "explanation": "Kiritimati is five hours ahead of Japan."
+      }
+    },
+    "observationJa": "キリスィマスィ島",
+    "observationEn": "Kiritimati Atoll",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kiritimati_AKK_Aerial.jpg",
+    "photoReview": {
+      "location": "Kiritimati Atoll",
+      "author": "Angela K. Kepler",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-fj-288",
+    "country": "fj",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BeachStreetLevuka.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fj-1.jpg",
+      "sha256": "50d136ee4084eb665ddb2e0dab8f26d33624c4d36be107e703d06af004d5df0e"
+    },
+    "prompt": "レブカの港町を紹介するフィジーの生徒（UTC+12）が現地の授業時間8:30〜15:30に発表する。日本（UTC+9）の授業時間9:00〜16:00と重なるのは何時間？",
+    "choices": [
+      "6時間30分",
+      "0分",
+      "3時間30分",
+      "7時間"
+    ],
+    "correctIndex": 2,
+    "explanation": "フィジーの8:30〜15:30は日本の5:30〜12:30。日本の授業と重なるのは9:00〜12:30。",
+    "translations": {
+      "en": {
+        "prompt": "A student in Levuka, Fiji (UTC+12), can present during 08:30–15:30 local school hours. Japanese school hours are 09:00–16:00 (UTC+9). How long do the two intervals overlap?",
+        "choices": [
+          "6 hours 30 minutes",
+          "0 minutes",
+          "3 hours 30 minutes",
+          "7 hours"
+        ],
+        "explanation": "Fiji's interval is 05:30–12:30 in Japan, overlapping Japanese classes from 09:00 to 12:30."
+      }
+    },
+    "observationJa": "レブカ歴史的港町",
+    "observationEn": "Levuka Historical Port Town",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:BeachStreetLevuka.jpg",
+    "photoReview": {
+      "location": "Levuka Historical Port Town",
+      "author": "Anton Leddin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-cz-289",
+    "country": "cz",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Prague_Castle_guard.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cz-2.jpg",
+      "sha256": "2e67b9d6226051d84ee319dc5b1b11c5827edd036631714e909a77bc93a97417"
+    },
+    "prompt": "プラハじょうの もんの まえに いる ひとは、おしろを まもる しごとを しています。『けいびの ひと』を あらわす えいごは？",
+    "choices": [
+      "pilot",
+      "guard",
+      "baker",
+      "farmer"
+    ],
+    "correctIndex": 1,
+    "explanation": "guard は ひとや ばしょを まもる ひとを いう。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes the person protecting the castle gate in the photograph?",
+        "choices": [
+          "Pilot",
+          "Guard",
+          "Baker",
+          "Farmer"
+        ],
+        "explanation": "A guard protects a person or place."
+      }
+    },
+    "observationJa": "チェコの景観（A Prague Castle guard）",
+    "observationEn": "A Prague Castle guard",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:A_Prague_Castle_guard.jpg",
+    "photoReview": {
+      "location": "A Prague Castle guard",
+      "author": "Skelanard (Aleksandr Petukhov)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-de-290",
+    "country": "de",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_facade_of_Cologne_cathedral.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/de-1.jpg",
+      "sha256": "c87885270d8cd349896fda6d4db5fad81722a61b30a3f1f30a5b799c65ba6264"
+    },
+    "prompt": "ケルン大聖堂の正面を説明する英文で cathedral と church の違いを表す説明として適切なのは？",
+    "choices": [
+      "cathedral は司教座が置かれる教会を指す",
+      "cathedral は屋根のない広場を指す",
+      "church は常に住宅を意味する",
+      "cathedral は城の防御壁だけを意味する"
+    ],
+    "correctIndex": 0,
+    "explanation": "cathedral は司教座聖堂のことで、一般の教会より限定的な語。",
+    "translations": {
+      "en": {
+        "prompt": "What distinguishes the word cathedral from the more general word church, as used for the building in the photo?",
+        "choices": [
+          "A cathedral is a church containing a bishop's seat",
+          "A cathedral is an open square",
+          "A church always means a house",
+          "A cathedral means only a castle wall"
+        ],
+        "explanation": "Cathedral is a more specific term for a bishop's church."
+      }
+    },
+    "observationJa": "ケルン大聖堂",
+    "observationEn": "Cologne Cathedral",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:West_facade_of_Cologne_cathedral.jpg",
+    "photoReview": {
+      "location": "Cologne Cathedral",
+      "author": "Yair-haklai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-eg-291",
+    "country": "eg",
+    "gradeBand": "high",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_Temple_Egypt.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/eg-2.jpg",
+      "sha256": "1f82eca9f71a8a55cbe74410d832532e267bab10b686dee7a3739573092f137a"
+    },
+    "prompt": "アブ・シンベルの岩に造られた神殿を説明する文で colossal statues とある。colossal の意味は？",
+    "choices": [
+      "非常に細い",
+      "近年造られた",
+      "地下に隠された",
+      "非常に巨大な"
+    ],
+    "correctIndex": 3,
+    "explanation": "colossal は非常に大きいという意味で、巨大な彫像の規模を表す。",
+    "translations": {
+      "en": {
+        "prompt": "What does colossal mean in the phrase colossal statues describing Abu Simbel?",
+        "choices": [
+          "Very narrow",
+          "Recently made",
+          "Hidden underground",
+          "Enormous"
+        ],
+        "explanation": "Colossal means extremely large."
+      }
+    },
+    "observationJa": "アブ・シンベル神殿",
+    "observationEn": "Abu Simbel Temples",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_Temple_Egypt.jpg",
+    "photoReview": {
+      "location": "Abu Simbel Temples",
+      "author": "Myousry6666",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-hu-292",
+    "country": "hu",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "parentId": "tp-original-hand-v1-hu-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guly%C3%A1s_soup.jpg",
+    "prompt": "ハンガリーの スープが おおきな なべに はいっています。『スープ』を あらわす えいごは？",
+    "choices": [
+      "rice",
+      "juice",
+      "soup",
+      "bread"
+    ],
+    "correctIndex": 2,
+    "explanation": "soup は しるの ある りょうり。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes the food in the large pot shown?",
+        "choices": [
+          "Rice",
+          "Juice",
+          "Soup",
+          "Bread"
+        ],
+        "explanation": "Soup is a liquid-based dish."
+      }
+    },
+    "observationJa": "大きな鍋で煮込まれた赤いグヤーシュ",
+    "observationEn": "Red Hungarian goulash soup in a kettle",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Guly%C3%A1s_soup.jpg",
+    "photoReview": {
+      "location": "Red Hungarian goulash soup in a kettle",
+      "author": "Top Budapest",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "review": "prior-actual-image-viewed",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-bb-293",
+    "country": "bb",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Bridgetown_Barbados.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bb.jpg",
+      "sha256": "596ba1d5c50e5a8eac68cf99d611273aba95d8576e20bce1dac697f3017d1597"
+    },
+    "prompt": "ブリッジタウンの航空写真を説明する英文で aerial view とある。aerial はどのような視点を指す？",
+    "choices": [
+      "建物の内部からの",
+      "空中からの",
+      "地下からの",
+      "水中からの"
+    ],
+    "correctIndex": 1,
+    "explanation": "aerial view は空中から見た景観を表す。",
+    "translations": {
+      "en": {
+        "prompt": "What does aerial mean in aerial view of Bridgetown?",
+        "choices": [
+          "From inside a building",
+          "From the air",
+          "From underground",
+          "From underwater"
+        ],
+        "explanation": "An aerial view is a view from above in the air."
+      }
+    },
+    "observationJa": "歴史都市ブリッジタウンと軍事施設",
+    "observationEn": "Historic Bridgetown and its Garrison",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Bridgetown_Barbados.jpg",
+    "photoReview": {
+      "location": "Historic Bridgetown and its Garrison",
+      "author": "Barry haynes",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-lb-294",
+    "country": "lb",
+    "gradeBand": "high",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pano_Baalbek_1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lb-2.jpg",
+      "sha256": "de67dad9ff17dbe3134e87cddb33a6ab15a1b2d373af1b35c1165c78e822d380"
+    },
+    "prompt": "バールベックの大中庭の写真を英語で説明するとき、courtyard とは建築のどの部分を指す？",
+    "choices": [
+      "建物や壁で囲まれた屋外空間",
+      "屋根裏の部屋",
+      "地下の貯蔵室",
+      "建物の正面を支える柱"
+    ],
+    "correctIndex": 0,
+    "explanation": "courtyard は建物や壁に囲まれた中庭を意味する。",
+    "translations": {
+      "en": {
+        "prompt": "What does courtyard refer to in an architectural description of the Great Court at Baalbek?",
+        "choices": [
+          "An outdoor space enclosed by buildings or walls",
+          "An attic room",
+          "An underground storage room",
+          "A column supporting a facade"
+        ],
+        "explanation": "A courtyard is an enclosed outdoor space."
+      }
+    },
+    "observationJa": "レバノンの景観（Pano Baalbek 1）",
+    "observationEn": "Pano Baalbek 1",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Pano_Baalbek_1.jpg",
+    "photoReview": {
+      "location": "Pano Baalbek 1",
+      "author": "Eusebius",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-cu-295",
+    "country": "cu",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-cu-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cubanfood.jpg",
+    "prompt": "キューバの ロパ・ビエハの しゃしんでは、にくが ほそく ほぐされて います。にくを このように するには どんな どうぐが つかえる？",
+    "choices": [
+      "おたま",
+      "ふるい",
+      "めんぼう",
+      "フォーク"
+    ],
+    "correctIndex": 3,
+    "explanation": "やわらかく なった にくを フォークで ほぐす ことが できる。",
+    "translations": {
+      "en": {
+        "prompt": "The meat in this Cuban ropa vieja is shredded. Which utensil can help pull cooked meat apart?",
+        "choices": [
+          "A ladle",
+          "A sieve",
+          "A rolling pin",
+          "A fork"
+        ],
+        "explanation": "Forks can pull tender cooked meat into strands."
+      }
+    },
+    "observationJa": "キューバ料理ロパ・ビエハ（写真左側の細く裂いた肉）",
+    "observationEn": "Cuban ropa vieja (shredded meat on left)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Cubanfood.jpg",
+    "photoReview": {
+      "location": "Cuban ropa vieja (shredded meat on left)",
+      "author": "Marc Averette",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Cubanfood.jpg",
+      "review": "prior-actual-image-viewed",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-cv-296",
+    "country": "cv",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Football_on_a_beach_in_Cidade_Velha,_Cabo_Verde.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cv-2.jpg",
+      "sha256": "a297b98cce9dcf06a61018c344aea62c8c8e015dc1e9e6933a08820eb02ca852"
+    },
+    "prompt": "カーボベルデの砂浜でサッカーをする子どもたちの写真から、身近な空間を遊び場として使う工夫を学ぶ。地域の子どもに尋ねるとよい質問は？",
+    "choices": [
+      "なぜ日本の遊びをしないのですか？",
+      "写真だけで遊び方がすべて分かりますか？",
+      "砂浜で遊ぶとき、どんなルールや場所の選び方がある？",
+      "国内の全員が同じ遊びをしますか？"
+    ],
+    "correctIndex": 2,
+    "explanation": "具体的な遊び方やルールを尋ねると、身近な環境と生活文化の関係を学べる。",
+    "translations": {
+      "en": {
+        "prompt": "Which question would help you understand how children in Cabo Verde use a beach like this as a play space?",
+        "choices": [
+          "Why don't you play Japanese games?",
+          "Does this photo explain every way you play?",
+          "What rules do you use and how do you choose where to play?",
+          "Does everyone in the country play the same game?"
+        ],
+        "explanation": "Specific questions reveal how everyday environments shape recreation."
+      }
+    },
+    "observationJa": "カーボベルデの景観（Football on a beach in Cidade Velha, Cabo Verde）",
+    "observationEn": "Football on a beach in Cidade Velha, Cabo Verde",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Football_on_a_beach_in_Cidade_Velha,_Cabo_Verde.jpg",
+    "photoReview": {
+      "location": "Football on a beach in Cidade Velha, Cabo Verde",
+      "author": "Loulesanggg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-ma-297",
+    "country": "ma",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ma-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tagine.jpg",
+    "prompt": "写真のタジン容器のように蓋付きで加熱する調理法を学ぶ。蓋の内側で生じた水滴が食材に戻る仕組みに関係する状態変化は？",
+    "choices": [
+      "凝固（液体から固体）",
+      "凝縮（気体から液体）",
+      "昇華（固体から気体）",
+      "融解（固体から液体）"
+    ],
+    "correctIndex": 1,
+    "explanation": "水蒸気が蓋の内側で冷えると液体の水になり、容器内に戻る。",
+    "translations": {
+      "en": {
+        "prompt": "Which change of state makes droplets form on the inside of a tagine lid and return to the food?",
+        "choices": [
+          "Freezing (liquid to solid)",
+          "Condensation (gas to liquid)",
+          "Sublimation (solid to gas)",
+          "Melting (solid to liquid)"
+        ],
+        "explanation": "Water vapor cools on the lid and condenses into liquid droplets."
+      }
+    },
+    "observationJa": "モロッコの円錐形の蓋を持つタジン容器",
+    "observationEn": "Moroccan tagine vessels with conical lids",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tagine.jpg",
+    "photoReview": {
+      "location": "Moroccan tagine vessels with conical lids",
+      "author": "H4m240m4r1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "review": "prior-actual-image-viewed",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-mr-298",
+    "country": "mr",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-mr-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tea_ceremony%2C_Mauritania.jpg",
+    "prompt": "モーリタニアで おちゃを そそいでいる しゃしんです。あつい おちゃを あいてに わたす とき、たいせつな ことは？",
+    "choices": [
+      "あつい ことを つたえて そっと わたす",
+      "うつわを ふりまわす",
+      "おちゃを あいての てに かける",
+      "あつさを かくして わたす"
+    ],
+    "correctIndex": 0,
+    "explanation": "あつい のみものは やけどを しないように きをつけて わたす。",
+    "translations": {
+      "en": {
+        "prompt": "In this photo tea is being poured in Mauritania. How should you hand a hot drink to a guest?",
+        "choices": [
+          "Warn that it is hot and hand it over carefully",
+          "Swing the cup around",
+          "Pour tea on their hand",
+          "Hide the fact that it is hot"
+        ],
+        "explanation": "Careful serving helps prevent burns."
+      }
+    },
+    "observationJa": "モーリタニアで茶を注ぐ様子",
+    "observationEn": "Tea pouring in Mauritania",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tea_ceremony%2C_Mauritania.jpg",
+    "photoReview": {
+      "location": "Tea pouring in Mauritania",
+      "author": "Valerian Guillot",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "review": "prior-actual-image-viewed",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-ml-299",
+    "country": "ml",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "parentId": "tp-original-hand-v1-ml-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bogolan_cloth_in_market_of_End%C3%A9%2C_Mali.JPG",
+    "prompt": "マリの市場に並ぶボゴランの布を見て、模様の意味を学びたい。制作者に尋ねる質問として適切なのは？",
+    "choices": [
+      "同じ模様は必ず同じ意味ですよね？",
+      "値段が高ければ歴史が古いですよね？",
+      "日本の布より優れていますよね？",
+      "この模様はどんな意味や由来があり、どのように選びましたか？"
+    ],
+    "correctIndex": 3,
+    "explanation": "模様の意味や制作時の選択を聞くと、制作者自身の文化的な解釈を学べる。",
+    "translations": {
+      "en": {
+        "prompt": "What question would help you learn about the patterns on the bogolan cloth displayed in this Malian market?",
+        "choices": [
+          "Identical patterns must always mean the same thing, right?",
+          "Higher prices mean older traditions, right?",
+          "Your cloth is better than Japanese cloth, right?",
+          "What do these patterns mean and how did you choose them?"
+        ],
+        "explanation": "Asking makers about meaning and choice helps reveal their own cultural interpretations."
+      }
+    },
+    "observationJa": "マリのエンデの市場に並ぶボゴランの布",
+    "observationEn": "Bogolan cloth displayed at the market in Endé, Mali",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bogolan_cloth_in_market_of_End%C3%A9%2C_Mali.JPG",
+    "photoReview": {
+      "location": "Bogolan cloth displayed at the market in Endé, Mali",
+      "author": "Taguelmoust",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "prior-actual-image-viewed",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-bn-300",
+    "country": "bn",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KAMPONG_AYER,_BRUNEI.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bn.jpg",
+      "sha256": "7e5f7eeb6005f8034e10b35ce04e10da183fd0602e6d3963b3e9bb936b47cca2"
+    },
+    "prompt": "カンポン・アイールの水上住宅の写真から、家屋の維持管理の特徴を考える。住民の経験を理解するために聞き取ると有用な情報は？",
+    "choices": [
+      "テレビ番組の視聴率だけ",
+      "住宅の名前の文字数",
+      "水に接する柱や床の点検・補修の頻度と方法",
+      "家屋の色と国旗の色の一致"
+    ],
+    "correctIndex": 2,
+    "explanation": "水上住宅では水に接する構造部分の維持が重要であり、住民の具体的な管理方法を学べる。",
+    "translations": {
+      "en": {
+        "prompt": "What should researchers ask residents to learn about maintaining houses in the water settlement shown?",
+        "choices": [
+          "Only television ratings",
+          "The number of letters in house names",
+          "How often and how they inspect and repair posts and floors exposed to water",
+          "Whether house colors match the flag"
+        ],
+        "explanation": "Maintenance practices reveal how residents adapt buildings to water-based conditions."
+      }
+    },
+    "observationJa": "カンポン・アイール",
+    "observationEn": "Kampong Ayer",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:KAMPONG_AYER,_BRUNEI.jpg",
+    "photoReview": {
+      "location": "Kampong Ayer",
+      "author": "JERRYE AND ROY KLOTZ MD",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-az-301",
+    "country": "az",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "parentId": "tp-original-hand-v1-az-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azerbaijani_plov.JPG",
+    "prompt": "アゼルバイジャンの プロフと にほんの ごはんを くらべます。しゃしんの プロフに みえる こめは、にほんの ごはんでも どの ぶぶんを たべている？",
+    "choices": [
+      "いねの くき",
+      "こめの つぶ",
+      "いねの は",
+      "いねの ね"
+    ],
+    "correctIndex": 1,
+    "explanation": "どちらも いねの たねである こめを たべている。",
+    "translations": {
+      "en": {
+        "prompt": "Compare Azerbaijani plov in the photo with Japanese rice dishes. Which part of the rice plant is eaten in both?",
+        "choices": [
+          "The stems",
+          "The grains",
+          "The leaves",
+          "The roots"
+        ],
+        "explanation": "Both use rice grains, the seeds of the plant."
+      }
+    },
+    "observationJa": "米を使ったアゼルバイジャンのプロフ",
+    "observationEn": "Azerbaijani rice plov",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Azerbaijani_plov.JPG",
+    "photoReview": {
+      "location": "Azerbaijani rice plov",
+      "author": "Urek Meniashvili",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "prior-actual-image-viewed",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-am-302",
+    "country": "am",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "parentId": "tp-original-hand-v1-am-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lavash_arm%C3%A9nien.jpg",
+    "prompt": "写真の薄いラヴァシュと日本の春巻きの皮を使う料理を比べ、包む材料の形や厚さが食べやすさに与える影響を調べる。どの比較が適切？",
+    "choices": [
+      "同じ量の具を包み、折りやすさや破れやすさを比較する",
+      "具の量を大きく変えて色だけ比べる",
+      "国の面積だけを調べる",
+      "料理名の長さで食べやすさを決める"
+    ],
+    "correctIndex": 0,
+    "explanation": "具の量などをそろえると、皮の特徴と包みやすさの関係を調べられる。",
+    "translations": {
+      "en": {
+        "prompt": "How could students compare the wrapping properties of thin lavash like this and wrappers used for spring rolls in Japan?",
+        "choices": [
+          "Wrap equal amounts of filling and compare folding and tearing",
+          "Vary filling amounts greatly and compare only color",
+          "Compare national land areas",
+          "Use dish-name length to decide ease of eating"
+        ],
+        "explanation": "Matching filling amounts helps compare the wrappers' properties."
+      }
+    },
+    "observationJa": "ラヴァシュ（薄く平たいパン）",
+    "observationEn": "Armenian lavash flatbread",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lavash_arm%C3%A9nien.jpg",
+    "photoReview": {
+      "location": "Armenian lavash flatbread",
+      "author": "Combrian",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "review": "prior-actual-image-viewed",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-bw-303",
+    "country": "bw",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bw-2.jpg",
+      "sha256": "47a931090fa4657cf6eecfd6aa2f1fbb1b3b6de47ae73572a3b7b6033512ed14"
+    },
+    "prompt": "ボツワナのシマウマと日本の野生のシカを対象に、草食動物が植物に与える影響を比較する。どの調査方法が共通して使える？",
+    "choices": [
+      "両動物の模様の色だけを比べる",
+      "写真の解像度だけをそろえる",
+      "各国の動物園の入場料を比べる",
+      "動物が入れる区画と入れない区画で植物の成長を比較する"
+    ],
+    "correctIndex": 3,
+    "explanation": "採食の有無を比較できる区画を設定すると、草食動物の植物への影響を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "What method could compare the effects of grazing zebras in Botswana and wild deer in Japan on vegetation?",
+        "choices": [
+          "Compare only coat patterns",
+          "Match only photograph resolution",
+          "Compare zoo ticket prices",
+          "Compare plant growth in plots with and without herbivore access"
+        ],
+        "explanation": "Exclusion plots help measure vegetation responses to herbivores."
+      }
+    },
+    "observationJa": "ボツワナの景観（Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30）",
+    "observationEn": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+    "photoReview": {
+      "location": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-ci-304",
+    "country": "ci",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "parentId": "tp-original-hand-v1-ci-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atti%C3%A9k%C3%A9.jpg",
+    "prompt": "コートジボワールの いちばの アチェケの しゃしんと、にほんの いちばを くらべます。どちらでも たべものを かう ときに たしかめたいのは？",
+    "choices": [
+      "たべものの なまえの もじの かずだけ",
+      "おみせの はたの いろだけ",
+      "ねだんと ほしい りょう",
+      "うりばの くにの めんせき"
+    ],
+    "correctIndex": 2,
+    "explanation": "ねだんと ほしい りょうを たしかめると、かいものが しやすい。",
+    "translations": {
+      "en": {
+        "prompt": "Compare this attiéké market in Côte d'Ivoire with a Japanese market. What should you check when buying food at either?",
+        "choices": [
+          "Only the length of the food's name",
+          "Only the shop's flag color",
+          "Price and desired quantity",
+          "The country's land area"
+        ],
+        "explanation": "Checking price and quantity helps you make a purchase."
+      }
+    },
+    "observationJa": "アビジャンの市場で販売するアチェケ",
+    "observationEn": "Attiéké at a market in Abidjan",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Atti%C3%A9k%C3%A9.jpg",
+    "photoReview": {
+      "location": "Attiéké at a market in Abidjan",
+      "author": "Blessingedi76",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "review": "prior-actual-image-viewed",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-cy-305",
+    "country": "cy",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "parentId": "tp-original-hand-v1-cy-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halloumi.jpg",
+    "prompt": "写真のキプロスのハルーミと、日本で食べられる焼き豆腐を比べる。焼いたときの形の保ち方を比較するためにそろえる条件は？",
+    "choices": [
+      "調理者の好きな食べ物",
+      "試料の大きさ・加熱温度・加熱時間",
+      "皿の色だけ",
+      "食材の産地名の文字数"
+    ],
+    "correctIndex": 1,
+    "explanation": "大きさや加熱条件をそろえると、食材ごとの形の変化を比較しやすい。",
+    "translations": {
+      "en": {
+        "prompt": "To compare how halloumi shown here and grilled tofu eaten in Japan keep their shapes when heated, what should be standardized?",
+        "choices": [
+          "Cooks' favorite foods",
+          "Sample size, heating temperature and heating time",
+          "Only plate color",
+          "Length of origin names"
+        ],
+        "explanation": "Comparable sample sizes and heating conditions enable fairer comparisons."
+      }
+    },
+    "observationJa": "ハルーミチーズ（加熱前）",
+    "observationEn": "Halloumi cheese before cooking",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Halloumi.jpg",
+    "photoReview": {
+      "location": "Halloumi cheese before cooking",
+      "author": "이동원 lee",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "review": "prior-actual-image-viewed",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-ge-306",
+    "country": "ge",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ushguli_towers_in_Svaneti,_Georgia.png",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ge-2.jpg",
+      "sha256": "1b141d7ab86aadff45689b3a693fddcc3dee09a51b2260ef7063654f425f6164"
+    },
+    "prompt": "ジョージアの山岳集落スヴァネティと日本の山村で、冬季の移動の課題を比較する。道路の寸断が暮らしに与える影響を調べるために共通して収集したい記録は？",
+    "choices": [
+      "道路の通行止め日数と医療・食料へのアクセス状況",
+      "屋根の色の人気順位",
+      "建物名の文字数",
+      "旅行パンフレットの写真数"
+    ],
+    "correctIndex": 0,
+    "explanation": "通行止めと生活サービスへのアクセスを合わせて調べると、山村の交通課題を比較できる。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing winter travel challenges in Georgia's Svaneti and Japanese mountain villages, what records help assess the effect of road closures?",
+        "choices": [
+          "Closure durations and access to health care and food",
+          "Roof-color popularity",
+          "Length of building names",
+          "Number of tourism brochure photos"
+        ],
+        "explanation": "Road closures and service access show practical effects on daily life."
+      }
+    },
+    "observationJa": "上スヴァネティ",
+    "observationEn": "Upper Svaneti",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Ushguli_towers_in_Svaneti,_Georgia.png",
+    "photoReview": {
+      "location": "Upper Svaneti",
+      "author": "Dito1993",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-mw-307",
+    "country": "mw",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_malawi_national_park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mw-2.jpg",
+      "sha256": "59c5745c29a23870d91e7bcd0d1b597e8df93c0905855681c334496878427ce5"
+    },
+    "prompt": "マラウイこの みずべで こどもたちが あそんで います。しゃしんを みて、こどもたちと なかよく はなす ときの しつもんは？",
+    "choices": [
+      "みんな おなじ あそびしか しないよね？",
+      "にほんの あそびしか しらないよね？",
+      "あそびを きかないで きめつけて いい？",
+      "いつも どんな あそびを するの？"
+    ],
+    "correctIndex": 3,
+    "explanation": "あいての ふだんの あそびを きくと、くらしを しる きっかけに なる。",
+    "translations": {
+      "en": {
+        "prompt": "Children are playing by Lake Malawi. Which question would help you learn about their lives in a friendly way?",
+        "choices": [
+          "Everyone plays only one game, right?",
+          "You know only Japanese games, right?",
+          "May I guess without asking you?",
+          "What games do you usually play?"
+        ],
+        "explanation": "Asking about everyday play opens a conversation about local life."
+      }
+    },
+    "observationJa": "マラウイの景観（Lake malawi national park）",
+    "observationEn": "Lake malawi national park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_malawi_national_park.jpg",
+    "photoReview": {
+      "location": "Lake malawi national park",
+      "author": "Kevin Walsh from Oxford, England",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-mc-308",
+    "country": "mc",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hafen_und_Felsen_von_Monaco-La_Turbie.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mc-2.jpg",
+      "sha256": "d0b7a71d926cddb7145769a6ced0f7bbc2f6fd6f08b6c623b399b3601d55f7d6"
+    },
+    "prompt": "モナコの港と市街地の写真を見て、『港にあるすべての船は観光用だ』と判断した生徒がいる。何を確認すればよい？",
+    "choices": [
+      "撮影者の国籍だけを調べる",
+      "写真のファイル容量で用途を決める",
+      "船の用途や港の利用記録を調べる",
+      "船の色だけで用途を決める"
+    ],
+    "correctIndex": 2,
+    "explanation": "写真だけでは船の用途を特定できない場合があり、運航や利用の記録が役立つ。",
+    "translations": {
+      "en": {
+        "prompt": "A student claims that every boat in this Monaco harbor image is for tourism. How can the claim be checked?",
+        "choices": [
+          "Check only the photographer's nationality",
+          "Use image file size to determine purpose",
+          "Investigate vessel purposes and harbor-use records",
+          "Decide from hull colors alone"
+        ],
+        "explanation": "Vessel uses may not be identifiable from a photo alone."
+      }
+    },
+    "observationJa": "モナコの景観（Hafen und Felsen von Monaco-La Turbie）",
+    "observationEn": "Hafen und Felsen von Monaco-La Turbie",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Hafen_und_Felsen_von_Monaco-La_Turbie.jpg",
+    "photoReview": {
+      "location": "Hafen und Felsen von Monaco-La Turbie",
+      "author": "Tobi 87",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-ht-309",
+    "country": "ht",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sans-Souci_Palace,_National_History_Park,_Haiti.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ht-2.jpg",
+      "sha256": "444f51ee8c65383b9d6710604b8c44d0ec7d6b83325072bb35cfb08bd64e686b"
+    },
+    "prompt": "サン・スーシ宮殿の写真から、遺跡が損傷した理由を推測する。自然災害と経年劣化の影響を区別するために最も有用なのは？",
+    "choices": [
+      "現在の入場料だけを調べる",
+      "災害前後の写真、修復記録、建物の状態調査を照合する",
+      "現在の写真の明るさだけを比較する",
+      "遺跡の名前の長さを比べる"
+    ],
+    "correctIndex": 1,
+    "explanation": "年代の分かる資料と構造の調査を照合することで、損傷の経緯を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers distinguish disaster damage from gradual deterioration at the Sans-Souci Palace ruins shown?",
+        "choices": [
+          "Check only present ticket prices",
+          "Compare dated before-and-after photos, repair records and condition surveys",
+          "Compare only the brightness of today's images",
+          "Compare site-name lengths"
+        ],
+        "explanation": "Dated evidence and condition surveys help reconstruct damage history."
+      }
+    },
+    "observationJa": "サン＝スーシ宮殿",
+    "observationEn": "Sans-Souci Palace",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sans-Souci_Palace,_National_History_Park,_Haiti.jpg",
+    "photoReview": {
+      "location": "Sans-Souci Palace",
+      "author": "Didier Moïse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-mx-310",
+    "country": "mx",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "parentId": "tp-original-hand-v1-mx-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altardediademuertos.jpg",
+    "prompt": "メキシコの まつりの さいだんには、はなや ろうそくが かざられて います。かざりの いみが わからない とき、どうする？",
+    "choices": [
+      "その ぶんかを しっている ひとに いみを きく",
+      "じぶんの すきな いみに きめる",
+      "かざりを かってに うごかす",
+      "みんな おなじ いみだと きめる"
+    ],
+    "correctIndex": 0,
+    "explanation": "かざりの いみを たずねると、ちがう ぶんかを たいせつに できる。",
+    "translations": {
+      "en": {
+        "prompt": "Flowers and candles decorate this Mexican altar. What should you do if you do not know their meaning?",
+        "choices": [
+          "Ask someone familiar with the tradition",
+          "Invent your own meaning",
+          "Move the decorations without permission",
+          "Assume every decoration means the same thing"
+        ],
+        "explanation": "Asking about meanings helps respect cultural traditions."
+      }
+    },
+    "observationJa": "死者の日の祭壇に飾られた花、ろうそく、供え物",
+    "observationEn": "Day of the Dead altar with flowers, candles and offerings",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Altardediademuertos.jpg",
+    "photoReview": {
+      "location": "Day of the Dead altar with flowers, candles and offerings",
+      "author": "Eneas de Troya",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "review": "prior-actual-image-viewed",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-gy-311",
+    "country": "gy",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iwokrama_Rainforest,_Guyana_(12178909973).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gy-2.jpg",
+      "sha256": "a1488d470edf8907d09517b33f4f03649ea26df06c0a7e5cc0fab68a6f3bf377"
+    },
+    "prompt": "イウォクラマの森林写真を使って、森林の音を紹介する交流教材を作る。写真から分からない音の情報を加えるために適切な資料は？",
+    "choices": [
+      "別の国の街の音だけ",
+      "写真の色を音に置き換えた想像",
+      "森林面積の数値だけ",
+      "撮影場所や日時が記録された現地の録音"
+    ],
+    "correctIndex": 3,
+    "explanation": "現地の録音を合わせると、写真では伝わらない音環境を学べる。",
+    "translations": {
+      "en": {
+        "prompt": "What resource would add reliable information about sounds to an exchange lesson using this Iwokrama forest photograph?",
+        "choices": [
+          "Only city sounds from another country",
+          "Imagined sounds based on image colors",
+          "Only forest area statistics",
+          "Field recordings with location and time documented"
+        ],
+        "explanation": "Field recordings complement visual information with evidence of the soundscape."
+      }
+    },
+    "observationJa": "イウォクラマ森林",
+    "observationEn": "Iwokrama Forest",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Iwokrama_Rainforest,_Guyana_(12178909973).jpg",
+    "photoReview": {
+      "location": "Iwokrama Forest",
+      "author": "M M from Switzerland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-lv-312",
+    "country": "lv",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gauja_National_Park_Latvia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lv-1.jpg",
+      "sha256": "056309446c401e13dc7155701c4d6d58b45a8c8c11e4d59deaf53d8ebb8dacb6"
+    },
+    "prompt": "ガウヤ国立公園の写真を使い、自然保護と観光利用の調整を話し合う。地域住民、観光客、保全担当者の意見を比較するときの適切な方法は？",
+    "choices": [
+      "写真に写る人だけに意見を聞く",
+      "先に結論を決めて都合のよい意見を集める",
+      "同じ論点についてそれぞれの根拠と優先事項を整理する",
+      "人数が最も多い立場の意見だけを採用する"
+    ],
+    "correctIndex": 2,
+    "explanation": "異なる立場の根拠や優先事項を比較すると、合意点と課題が見つかりやすい。",
+    "translations": {
+      "en": {
+        "prompt": "How should students compare the views of residents, visitors and conservation staff when discussing tourism in Gauja National Park?",
+        "choices": [
+          "Interview only people visible in the photograph",
+          "Decide first and collect only supporting opinions",
+          "Organize each group's reasons and priorities on the same issues",
+          "Use only the view of the largest group"
+        ],
+        "explanation": "Comparing reasons and priorities reveals common ground and trade-offs."
+      }
+    },
+    "observationJa": "ガウヤ国立公園",
+    "observationEn": "Gauja National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Gauja_National_Park_Latvia.jpg",
+    "photoReview": {
+      "location": "Gauja National Park",
+      "author": "Raul Cortez999",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  }
+]
