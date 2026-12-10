@@ -57971,8 +57971,7 @@
     },
     "editorialNote": "Previously inspected local photo. Country-context prompts explicitly identify the photographed country; off-site subjects are not depicted.",
     "objectivePhotoReasoning": true
-  }
-,
+  },
   {
     "id": "tp-original-image-caucasus-20261210-az-001",
     "country": "az",
@@ -59564,5 +59563,1595 @@
     "observationJa": "クニャ・ウルゲンチ",
     "observationEn": "Kunya-Urgench",
     "contentSourceUrl": "https://whc.unesco.org/en/list/1199/"
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-bo-01",
+    "country": "bo",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_Bolivia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bo.jpg",
+      "sha256": "a4e2ee121c6cf3233d12d440b192ca6a97aa23eec281779a4135383693e7803b"
+    },
+    "prompt": "しゃしんの ウユニえんげんが ある ボリビアは、どの たいりくに ありますか？",
+    "choices": [
+      "みなみアメリカ",
+      "アフリカ",
+      "ヨーロッパ",
+      "オーストラリア"
+    ],
+    "correctIndex": 0,
+    "explanation": "ボリビアは みなみアメリカの くにです。",
+    "translations": {
+      "en": {
+        "prompt": "On which continent is Bolivia, home of Uyuni?",
+        "choices": [
+          "South America",
+          "Africa",
+          "Europe",
+          "Australia"
+        ],
+        "explanation": "Bolivia is in South America."
+      }
+    },
+    "observationJa": "ウユニ塩湖",
+    "observationEn": "Salar de Uyuni",
+    "contentSourceUrl": "https://science.nasa.gov/earth/earth-observatory/a-salt-bath-in-bolivia-149502/",
+    "photoReview": {
+      "location": "Salar de Uyuni",
+      "author": "Entropy1963",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-bo-02",
+    "country": "bo",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_Bolivia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bo.jpg",
+      "sha256": "a4e2ee121c6cf3233d12d440b192ca6a97aa23eec281779a4135383693e7803b"
+    },
+    "prompt": "ウユニ塩原のあるボリビアは海に面していません。このような国を何と呼ぶ？",
+    "choices": [
+      "沿岸国",
+      "内陸国",
+      "島国",
+      "群島国"
+    ],
+    "correctIndex": 1,
+    "explanation": "海岸線を持たない国を内陸国といいます。",
+    "translations": {
+      "en": {
+        "prompt": "Bolivia, home of Uyuni, has no coastline. What kind of country is it?",
+        "choices": [
+          "Coastal country",
+          "Landlocked country",
+          "Island country",
+          "Archipelagic country"
+        ],
+        "explanation": "A landlocked country has no coastline."
+      }
+    },
+    "observationJa": "ウユニ塩湖",
+    "observationEn": "Salar de Uyuni",
+    "contentSourceUrl": "https://www.exteriores.gob.es/Documents/FichasPais/BOLIVIA_FICHA%20PAIS.pdf",
+    "photoReview": {
+      "location": "Salar de Uyuni",
+      "author": "Entropy1963",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-bo-03",
+    "country": "bo",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_Bolivia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bo.jpg",
+      "sha256": "a4e2ee121c6cf3233d12d440b192ca6a97aa23eec281779a4135383693e7803b"
+    },
+    "prompt": "NASAがウユニ塩原を地球観測衛星の測定器の校正に利用する理由の一つは？",
+    "choices": [
+      "毎日の大規模な隆起",
+      "厚い森林の樹冠",
+      "広く平坦で反射の強い地表",
+      "一年中の雲"
+    ],
+    "correctIndex": 2,
+    "explanation": "広く平坦で明るい地表は衛星の測定値を検証する基準になります。",
+    "translations": {
+      "en": {
+        "prompt": "Why is Uyuni useful for calibrating Earth-observation satellite instruments?",
+        "choices": [
+          "Large daily uplift",
+          "Thick forest canopy",
+          "Broad flat reflective surface",
+          "Permanent clouds"
+        ],
+        "explanation": "Its flat reflective surface provides a useful reference."
+      }
+    },
+    "observationJa": "ウユニ塩湖",
+    "observationEn": "Salar de Uyuni",
+    "contentSourceUrl": "https://science.nasa.gov/earth/earth-observatory/a-salt-bath-in-bolivia-149502/",
+    "photoReview": {
+      "location": "Salar de Uyuni",
+      "author": "Entropy1963",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-bo-04",
+    "country": "bo",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bo-2.jpg",
+      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+    },
+    "prompt": "しゃしんの しおの やまを よこから みると、どんな かたちに にていますか？",
+    "choices": [
+      "まる",
+      "ほそい ぼう",
+      "しかく",
+      "さんかく"
+    ],
+    "correctIndex": 3,
+    "explanation": "しおの やまは よこから みると さんかくに にています。",
+    "translations": {
+      "en": {
+        "prompt": "What shape do the salt piles resemble when viewed from the side?",
+        "choices": [
+          "Circle",
+          "Thin rod",
+          "Square",
+          "Triangle"
+        ],
+        "explanation": "Their profiles are approximately triangular."
+      }
+    },
+    "observationJa": "ボリビアの景観（Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a）",
+    "observationEn": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "photoReview": {
+      "location": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+      "author": "Luca Galuzzi (Lucag), edit by Trialsanderrors",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-bo-05",
+    "country": "bo",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bo-2.jpg",
+      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+    },
+    "prompt": "ウユニで採れる岩塩の主成分で、食塩の主成分でもある物質は？",
+    "choices": [
+      "塩化ナトリウム",
+      "炭酸カルシウム",
+      "二酸化ケイ素",
+      "酸化鉄"
+    ],
+    "correctIndex": 0,
+    "explanation": "岩塩の主要な鉱物はハライトで、主成分は塩化ナトリウムです。",
+    "translations": {
+      "en": {
+        "prompt": "What is the main chemical component of halite, the rock salt found at Uyuni?",
+        "choices": [
+          "Sodium chloride",
+          "Calcium carbonate",
+          "Silicon dioxide",
+          "Iron oxide"
+        ],
+        "explanation": "Halite is composed primarily of sodium chloride."
+      }
+    },
+    "observationJa": "ボリビアの景観（Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a）",
+    "observationEn": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+    "contentSourceUrl": "https://science.nasa.gov/earth/earth-observatory/a-salt-bath-in-bolivia-149502/",
+    "photoReview": {
+      "location": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+      "author": "Luca Galuzzi (Lucag), edit by Trialsanderrors",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-bo-06",
+    "country": "bo",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_Bolivia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bo.jpg",
+      "sha256": "a4e2ee121c6cf3233d12d440b192ca6a97aa23eec281779a4135383693e7803b"
+    },
+    "prompt": "ウユニ塩原のあるポトシ県には世界遺産の都市ポトシもあります。その都市の発展を歴史的に支えた鉱産資源は？",
+    "choices": [
+      "天然ゴム",
+      "銀",
+      "石油",
+      "ダイヤモンド"
+    ],
+    "correctIndex": 1,
+    "explanation": "ポトシはセロ・リコの銀鉱山で発展しました。写真は同じ県のウユニです。",
+    "translations": {
+      "en": {
+        "prompt": "Which mineral resource historically drove the growth of Potosí, a World Heritage city in the department containing Uyuni?",
+        "choices": [
+          "Natural rubber",
+          "Silver",
+          "Oil",
+          "Diamonds"
+        ],
+        "explanation": "Silver from Cerro Rico drove its growth. The photo shows Uyuni."
+      }
+    },
+    "observationJa": "ウユニ塩湖",
+    "observationEn": "Salar de Uyuni",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/420",
+    "photoReview": {
+      "location": "Salar de Uyuni",
+      "author": "Entropy1963",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-bo-07",
+    "country": "bo",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_Bolivia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bo.jpg",
+      "sha256": "a4e2ee121c6cf3233d12d440b192ca6a97aa23eec281779a4135383693e7803b"
+    },
+    "prompt": "しゃしんの あおい そらを スペインごで なんと いいますか？",
+    "choices": [
+      "libro",
+      "zapato",
+      "cielo",
+      "mesa"
+    ],
+    "correctIndex": 2,
+    "explanation": "cielo は そら という いみです。",
+    "translations": {
+      "en": {
+        "prompt": "Which Spanish word means the blue sky in the photo?",
+        "choices": [
+          "libro",
+          "zapato",
+          "cielo",
+          "mesa"
+        ],
+        "explanation": "Cielo means sky."
+      }
+    },
+    "observationJa": "ウユニ塩湖",
+    "observationEn": "Salar de Uyuni",
+    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/spanish-english/cielo",
+    "photoReview": {
+      "location": "Salar de Uyuni",
+      "author": "Entropy1963",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-bo-08",
+    "country": "bo",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bo-2.jpg",
+      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+    },
+    "prompt": "写真の塩の山をスペイン語で montaña de sal と表すとき、montaña の意味は？",
+    "choices": [
+      "海",
+      "窓",
+      "道",
+      "山"
+    ],
+    "correctIndex": 3,
+    "explanation": "montaña は山という意味です。",
+    "translations": {
+      "en": {
+        "prompt": "In montaña de sal, what does montaña mean?",
+        "choices": [
+          "Sea",
+          "Window",
+          "Road",
+          "Mountain"
+        ],
+        "explanation": "Montaña means mountain."
+      }
+    },
+    "observationJa": "ボリビアの景観（Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a）",
+    "observationEn": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/spanish-english/montana",
+    "photoReview": {
+      "location": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+      "author": "Luca Galuzzi (Lucag), edit by Trialsanderrors",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-bo-09",
+    "country": "bo",
+    "gradeBand": "high",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_Bolivia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bo.jpg",
+      "sha256": "a4e2ee121c6cf3233d12d440b192ca6a97aa23eec281779a4135383693e7803b"
+    },
+    "prompt": "ボリビアでは先住民の言語も公用語です。次のうちアンデス地域の公用語の一つは？",
+    "choices": [
+      "アイマラ語",
+      "フィンランド語",
+      "タイ語",
+      "スウェーデン語"
+    ],
+    "correctIndex": 0,
+    "explanation": "アイマラ語はボリビアの公用語です。",
+    "translations": {
+      "en": {
+        "prompt": "Which Andean Indigenous language has official status in Bolivia?",
+        "choices": [
+          "Aymara",
+          "Finnish",
+          "Thai",
+          "Swedish"
+        ],
+        "explanation": "Aymara is one of Bolivia's official languages."
+      }
+    },
+    "observationJa": "ウユニ塩湖",
+    "observationEn": "Salar de Uyuni",
+    "contentSourceUrl": "https://assets.crvslaws.org/laws/Bolivia/Bolivia_2009_Political-Constitution-of-the-Plurinational-State-of-Bolivia_EN.pdf",
+    "photoReview": {
+      "location": "Salar de Uyuni",
+      "author": "Entropy1963",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-bo-10",
+    "country": "bo",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bo-2.jpg",
+      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+    },
+    "prompt": "ウユニの しおの やまの しゃしんを ごぜん9じに とり、2じかんあとに もういちど とります。なんじ？",
+    "choices": [
+      "ごご9じ",
+      "ごぜん11じ",
+      "ごぜん7じ",
+      "ごご1じ"
+    ],
+    "correctIndex": 1,
+    "explanation": "9じから 2じかんあと は 11じです。",
+    "translations": {
+      "en": {
+        "prompt": "A salt-pile photo is taken at 9 a.m. Another is taken two hours later. When?",
+        "choices": [
+          "9 p.m.",
+          "11 a.m.",
+          "7 a.m.",
+          "1 p.m."
+        ],
+        "explanation": "Two hours after 9 a.m. is 11 a.m."
+      }
+    },
+    "observationJa": "ボリビアの景観（Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a）",
+    "observationEn": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+    "contentSourceUrl": "https://www.timeanddate.com/time/zone/bolivia",
+    "photoReview": {
+      "location": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+      "author": "Luca Galuzzi (Lucag), edit by Trialsanderrors",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-bo-11",
+    "country": "bo",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_Bolivia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bo.jpg",
+      "sha256": "a4e2ee121c6cf3233d12d440b192ca6a97aa23eec281779a4135383693e7803b"
+    },
+    "prompt": "ウユニ（UTC−4）のガイドがリマ（UTC−5）の友人に通話する。ウユニが15:00ならリマは？",
+    "choices": [
+      "10:00",
+      "20:00",
+      "14:00",
+      "16:00"
+    ],
+    "correctIndex": 2,
+    "explanation": "リマはウユニより1時間遅れています。",
+    "translations": {
+      "en": {
+        "prompt": "A Uyuni guide (UTC−4) calls a friend in Lima (UTC−5). If it is 15:00 in Uyuni, what time is it in Lima?",
+        "choices": [
+          "10:00",
+          "20:00",
+          "14:00",
+          "16:00"
+        ],
+        "explanation": "Lima is one hour behind Uyuni."
+      }
+    },
+    "observationJa": "ウユニ塩湖",
+    "observationEn": "Salar de Uyuni",
+    "contentSourceUrl": "https://www.timeanddate.com/time/zone/bolivia",
+    "photoReview": {
+      "location": "Salar de Uyuni",
+      "author": "Entropy1963",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-bo-12",
+    "country": "bo",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_Bolivia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bo.jpg",
+      "sha256": "a4e2ee121c6cf3233d12d440b192ca6a97aa23eec281779a4135383693e7803b"
+    },
+    "prompt": "日本の生徒が12月10日07:00（UTC+9）にウユニ（UTC−4）のガイドへ連絡する。現地の日時は？",
+    "choices": [
+      "12月10日18:00",
+      "12月9日20:00",
+      "12月10日02:00",
+      "12月9日18:00"
+    ],
+    "correctIndex": 3,
+    "explanation": "日本時間から13時間引くと前日の18:00です。",
+    "translations": {
+      "en": {
+        "prompt": "A student in Japan contacts a Uyuni guide at 07:00 on December 10 (UTC+9). What is the local date and time in Uyuni (UTC−4)?",
+        "choices": [
+          "Dec 10, 18:00",
+          "Dec 9, 20:00",
+          "Dec 10, 02:00",
+          "Dec 9, 18:00"
+        ],
+        "explanation": "Subtract 13 hours to get 18:00 on the previous day."
+      }
+    },
+    "observationJa": "ウユニ塩湖",
+    "observationEn": "Salar de Uyuni",
+    "contentSourceUrl": "https://www.timeanddate.com/time/zone/bolivia",
+    "photoReview": {
+      "location": "Salar de Uyuni",
+      "author": "Entropy1963",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-bo-13",
+    "country": "bo",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bo-2.jpg",
+      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+    },
+    "prompt": "しゃしんの くに ボリビアで、にほんが さいばいの きょうりょくを してきた さくもつは？",
+    "choices": [
+      "おこめ",
+      "サンゴ",
+      "うみの こんぶ",
+      "しんじゅ"
+    ],
+    "correctIndex": 0,
+    "explanation": "にほんは ボリビアで おこめの さいばいも しえんしてきました。しゃしんは たんぼでは ありません。",
+    "translations": {
+      "en": {
+        "prompt": "Which crop has Japan helped Bolivia cultivate?",
+        "choices": [
+          "Rice",
+          "Coral",
+          "Sea kelp",
+          "Pearls"
+        ],
+        "explanation": "Japanese cooperation has supported rice cultivation. The photo is not of a rice field."
+      }
+    },
+    "observationJa": "ボリビアの景観（Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a）",
+    "observationEn": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+    "contentSourceUrl": "https://www.jica.go.jp/english/overseas/bolivia/office/about/message.html",
+    "photoReview": {
+      "location": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+      "author": "Luca Galuzzi (Lucag), edit by Trialsanderrors",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-bo-14",
+    "country": "bo",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_Bolivia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bo.jpg",
+      "sha256": "a4e2ee121c6cf3233d12d440b192ca6a97aa23eec281779a4135383693e7803b"
+    },
+    "prompt": "写真の国ボリビアで、日本が持続的な生産に向けた科学技術協力を行ってきたアンデス原産の作物は？",
+    "choices": [
+      "コーヒー",
+      "キヌア",
+      "カカオ",
+      "オリーブ"
+    ],
+    "correctIndex": 1,
+    "explanation": "JICAはキヌアの持続的な生産に向けた科学技術協力を行ってきました。写真は栽培地ではありません。",
+    "translations": {
+      "en": {
+        "prompt": "Which Andean crop has Japan supported through scientific cooperation on sustainable production in Bolivia?",
+        "choices": [
+          "Coffee",
+          "Quinoa",
+          "Cacao",
+          "Olives"
+        ],
+        "explanation": "JICA has supported sustainable quinoa production. The photo is not a crop field."
+      }
+    },
+    "observationJa": "ウユニ塩湖",
+    "observationEn": "Salar de Uyuni",
+    "contentSourceUrl": "https://www.jica.go.jp/english/overseas/bolivia/office/about/message.html",
+    "photoReview": {
+      "location": "Salar de Uyuni",
+      "author": "Entropy1963",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-bo-15",
+    "country": "bo",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_Bolivia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bo.jpg",
+      "sha256": "a4e2ee121c6cf3233d12d440b192ca6a97aa23eec281779a4135383693e7803b"
+    },
+    "prompt": "ウユニ塩原のあるボリビアと日本の貿易で、JICAが日本向け資源として挙げる金属の組み合わせは？",
+    "choices": [
+      "鉄とアルミニウム",
+      "水銀とスズ",
+      "亜鉛と鉛",
+      "金と白金"
+    ],
+    "correctIndex": 2,
+    "explanation": "JICAは亜鉛や鉛と日本との貿易関係を紹介しています。写真は鉱山ではありません。",
+    "translations": {
+      "en": {
+        "prompt": "Which pair of metals does JICA highlight in Bolivia's trade relationship with Japan?",
+        "choices": [
+          "Iron and aluminum",
+          "Mercury and tin",
+          "Zinc and lead",
+          "Gold and platinum"
+        ],
+        "explanation": "JICA highlights zinc and lead. The photo is not of a mine."
+      }
+    },
+    "observationJa": "ウユニ塩湖",
+    "observationEn": "Salar de Uyuni",
+    "contentSourceUrl": "https://www.jica.go.jp/english/overseas/bolivia/",
+    "photoReview": {
+      "location": "Salar de Uyuni",
+      "author": "Entropy1963",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-bo-16",
+    "country": "bo",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bo-2.jpg",
+      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+    },
+    "prompt": "しゃしんの しおの やまの ひかりが あたる ところと かげの ところ。ふつう くらく みえるのは？",
+    "choices": [
+      "ひかりが あたる ところ",
+      "どちらも おなじ",
+      "かげは できない",
+      "かげの ところ"
+    ],
+    "correctIndex": 3,
+    "explanation": "かげは ひかりが とどきにくいので くらく みえます。",
+    "translations": {
+      "en": {
+        "prompt": "Which side of a salt mound usually appears darker?",
+        "choices": [
+          "The sunlit side",
+          "Both are identical",
+          "No shadow forms",
+          "The shaded side"
+        ],
+        "explanation": "A shaded surface receives less direct light."
+      }
+    },
+    "observationJa": "ボリビアの景観（Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a）",
+    "observationEn": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "photoReview": {
+      "location": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a",
+      "author": "Luca Galuzzi (Lucag), edit by Trialsanderrors",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-bo-17",
+    "country": "bo",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_Bolivia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bo.jpg",
+      "sha256": "a4e2ee121c6cf3233d12d440b192ca6a97aa23eec281779a4135383693e7803b"
+    },
+    "prompt": "ウユニ塩原の白い地表と黒い布に同じ強さの光が当たる。一般に可視光を多く反射するのは？",
+    "choices": [
+      "白い地表",
+      "黒い布",
+      "必ず同じ",
+      "どちらも反射しない"
+    ],
+    "correctIndex": 0,
+    "explanation": "白い表面は一般に可視光を多く反射します。",
+    "translations": {
+      "en": {
+        "prompt": "The white salt surface and a black cloth receive equal illumination. Which generally reflects more visible light?",
+        "choices": [
+          "The white surface",
+          "The black cloth",
+          "They must be equal",
+          "Neither"
+        ],
+        "explanation": "White surfaces generally reflect more visible light."
+      }
+    },
+    "observationJa": "ウユニ塩湖",
+    "observationEn": "Salar de Uyuni",
+    "contentSourceUrl": "https://science.nasa.gov/earth/earth-observatory/a-salt-bath-in-bolivia-149502/",
+    "photoReview": {
+      "location": "Salar de Uyuni",
+      "author": "Entropy1963",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-bo-18",
+    "country": "bo",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_Bolivia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bo.jpg",
+      "sha256": "a4e2ee121c6cf3233d12d440b192ca6a97aa23eec281779a4135383693e7803b"
+    },
+    "prompt": "ウユニで衛星の高度測定を検証する。地上で測った標高が3656m、衛星が3659mと示した場合、衛星値の誤差（衛星値−地上値）は？",
+    "choices": [
+      "0m",
+      "＋3m",
+      "−3m",
+      "＋6m"
+    ],
+    "correctIndex": 1,
+    "explanation": "3659−3656＝＋3mです。数値は練習用の仮定です。",
+    "translations": {
+      "en": {
+        "prompt": "Suppose a ground survey at Uyuni gives 3,656 m and a satellite gives 3,659 m. What is the signed error (satellite minus ground)?",
+        "choices": [
+          "0 m",
+          "+3 m",
+          "−3 m",
+          "+6 m"
+        ],
+        "explanation": "The difference is +3 m. These are hypothetical values."
+      }
+    },
+    "observationJa": "ウユニ塩湖",
+    "observationEn": "Salar de Uyuni",
+    "contentSourceUrl": "https://science.nasa.gov/earth/earth-observatory/a-salt-bath-in-bolivia-149502/",
+    "photoReview": {
+      "location": "Salar de Uyuni",
+      "author": "Entropy1963",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-np-19",
+    "country": "np",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-2.jpg",
+      "sha256": "6b0050924b70e9bec0db39c7a8ce4f18839378e33e7519398b1e371f7ad98c88"
+    },
+    "prompt": "しゃしんの ヒマラヤの くに ネパールは、どの たいりくに ありますか？",
+    "choices": [
+      "ヨーロッパ",
+      "みなみアメリカ",
+      "アジア",
+      "アフリカ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ネパールは アジアの くにです。",
+    "translations": {
+      "en": {
+        "prompt": "On which continent is Nepal, the Himalayan country shown?",
+        "choices": [
+          "Europe",
+          "South America",
+          "Asia",
+          "Africa"
+        ],
+        "explanation": "Nepal is in Asia."
+      }
+    },
+    "observationJa": "ネパール・ナムチェバザールの町と山々",
+    "observationEn": "Namche Bazaar facing Kongde Ri towards west",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/120/",
+    "photoReview": {
+      "location": "Namche Bazaar facing Kongde Ri towards west",
+      "author": "Nirojsedhai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-np-20",
+    "country": "np",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-2.jpg",
+      "sha256": "6b0050924b70e9bec0db39c7a8ce4f18839378e33e7519398b1e371f7ad98c88"
+    },
+    "prompt": "ナムチェ・バザール周辺の山岳地域にある世界自然遺産の国立公園は？",
+    "choices": [
+      "イエローストーン国立公園",
+      "セレンゲティ国立公園",
+      "カカドゥ国立公園",
+      "サガルマータ国立公園"
+    ],
+    "correctIndex": 3,
+    "explanation": "サガルマータ国立公園はエベレストを含む自然遺産です。",
+    "translations": {
+      "en": {
+        "prompt": "Which World Heritage national park lies around Namche Bazaar?",
+        "choices": [
+          "Yellowstone National Park",
+          "Serengeti National Park",
+          "Kakadu National Park",
+          "Sagarmatha National Park"
+        ],
+        "explanation": "Sagarmatha National Park protects landscapes including Everest."
+      }
+    },
+    "observationJa": "ネパール・ナムチェバザールの町と山々",
+    "observationEn": "Namche Bazaar facing Kongde Ri towards west",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/120/",
+    "photoReview": {
+      "location": "Namche Bazaar facing Kongde Ri towards west",
+      "author": "Nirojsedhai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-np-21",
+    "country": "np",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-1.jpg",
+      "sha256": "514d6eb113feda9855249fc5e3179d4056d209b9a66b58125cf501c27d420681"
+    },
+    "prompt": "カトマンズの谷の世界遺産は複数の記念物群から構成されます。ユネスコが挙げる記念物群の数は？",
+    "choices": [
+      "7",
+      "3",
+      "12",
+      "20"
+    ],
+    "correctIndex": 0,
+    "explanation": "世界遺産は7つの記念物群で構成されます。",
+    "translations": {
+      "en": {
+        "prompt": "How many monument groups make up the UNESCO Kathmandu Valley property?",
+        "choices": [
+          "7",
+          "3",
+          "12",
+          "20"
+        ],
+        "explanation": "The property comprises seven monument groups."
+      }
+    },
+    "observationJa": "ネパール・カトマンズのダルバール広場",
+    "observationEn": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/121",
+    "photoReview": {
+      "location": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+      "author": "Original:  Vyacheslav Argenberg\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-np-22",
+    "country": "np",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-1.jpg",
+      "sha256": "514d6eb113feda9855249fc5e3179d4056d209b9a66b58125cf501c27d420681"
+    },
+    "prompt": "しゃしんの ひろばで、たてものの まえに ある ひとが のぼったり すわったり できる ものは？",
+    "choices": [
+      "ブランコ",
+      "かいだん",
+      "エスカレーター",
+      "すべりだい"
+    ],
+    "correctIndex": 1,
+    "explanation": "たてものの まえに かいだんが みえます。",
+    "translations": {
+      "en": {
+        "prompt": "What visible feature in front of the buildings lets people climb or sit?",
+        "choices": [
+          "Swings",
+          "Steps",
+          "Escalators",
+          "Slides"
+        ],
+        "explanation": "Steps are visible in front of the buildings."
+      }
+    },
+    "observationJa": "ネパール・カトマンズのダルバール広場",
+    "observationEn": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "photoReview": {
+      "location": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+      "author": "Original:  Vyacheslav Argenberg\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-np-23",
+    "country": "np",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-2.jpg",
+      "sha256": "6b0050924b70e9bec0db39c7a8ce4f18839378e33e7519398b1e371f7ad98c88"
+    },
+    "prompt": "ナムチェ・バザールを含むクンブ地方で、伝統文化を受け継いできた民族の一つは？",
+    "choices": [
+      "イヌイット",
+      "サーミ",
+      "シェルパ",
+      "マオリ"
+    ],
+    "correctIndex": 2,
+    "explanation": "シェルパの人々はクンブ地方に暮らし、地域文化を受け継いでいます。",
+    "translations": {
+      "en": {
+        "prompt": "Which community has long maintained its traditions in Khumbu, including Namche Bazaar?",
+        "choices": [
+          "Inuit",
+          "Sámi",
+          "Sherpa",
+          "Māori"
+        ],
+        "explanation": "Sherpa communities have long lived in Khumbu."
+      }
+    },
+    "observationJa": "ネパール・ナムチェバザールの町と山々",
+    "observationEn": "Namche Bazaar facing Kongde Ri towards west",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/120/",
+    "photoReview": {
+      "location": "Namche Bazaar facing Kongde Ri towards west",
+      "author": "Nirojsedhai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-np-24",
+    "country": "np",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-1.jpg",
+      "sha256": "514d6eb113feda9855249fc5e3179d4056d209b9a66b58125cf501c27d420681"
+    },
+    "prompt": "ダルバール広場などがあるカトマンズの谷で、伝統的な建築や工芸を発展させてきた文化は？",
+    "choices": [
+      "ケルト文化",
+      "マヤ文化",
+      "アボリジナル文化",
+      "ネワール文化"
+    ],
+    "correctIndex": 3,
+    "explanation": "ネワールの伝統は谷の建築や工芸に深く関わっています。",
+    "translations": {
+      "en": {
+        "prompt": "Which cultural tradition is closely associated with Kathmandu Valley architecture and crafts?",
+        "choices": [
+          "Celtic culture",
+          "Maya culture",
+          "Aboriginal Australian culture",
+          "Newar culture"
+        ],
+        "explanation": "Newar traditions have shaped the valley's architecture and crafts."
+      }
+    },
+    "observationJa": "ネパール・カトマンズのダルバール広場",
+    "observationEn": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/121",
+    "photoReview": {
+      "location": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+      "author": "Original:  Vyacheslav Argenberg\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-np-25",
+    "country": "np",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-1.jpg",
+      "sha256": "514d6eb113feda9855249fc5e3179d4056d209b9a66b58125cf501c27d420681"
+    },
+    "prompt": "しゃしんの カトマンズ・ダルバール・スクエアの Square は、えいごで ここでは なにを あらわす？",
+    "choices": [
+      "ひろば",
+      "かわ",
+      "やま",
+      "はし"
+    ],
+    "correctIndex": 0,
+    "explanation": "Square は まちの ひろばを あらわす ことが あります。",
+    "translations": {
+      "en": {
+        "prompt": "In Kathmandu Durbar Square, what does the English word square mean here?",
+        "choices": [
+          "Public plaza",
+          "River",
+          "Mountain",
+          "Bridge"
+        ],
+        "explanation": "Square can mean an open public plaza."
+      }
+    },
+    "observationJa": "ネパール・カトマンズのダルバール広場",
+    "observationEn": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/english/square",
+    "photoReview": {
+      "location": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+      "author": "Original:  Vyacheslav Argenberg\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-np-26",
+    "country": "np",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-2.jpg",
+      "sha256": "6b0050924b70e9bec0db39c7a8ce4f18839378e33e7519398b1e371f7ad98c88"
+    },
+    "prompt": "写真のヒマラヤ地域にあるエベレストは、ネパール語では何と呼ばれる？",
+    "choices": [
+      "デナリ",
+      "サガルマータ",
+      "キリマンジャロ",
+      "アコンカグア"
+    ],
+    "correctIndex": 1,
+    "explanation": "サガルマータはエベレストのネパール語名です。写真の山そのものをエベレストと示しているわけではありません。",
+    "translations": {
+      "en": {
+        "prompt": "What is the Nepali name of Everest in the Himalayan region?",
+        "choices": [
+          "Denali",
+          "Sagarmatha",
+          "Kilimanjaro",
+          "Aconcagua"
+        ],
+        "explanation": "Sagarmatha is Everest's Nepali name. The pictured peak is not identified as Everest."
+      }
+    },
+    "observationJa": "ネパール・ナムチェバザールの町と山々",
+    "observationEn": "Namche Bazaar facing Kongde Ri towards west",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/120/",
+    "photoReview": {
+      "location": "Namche Bazaar facing Kongde Ri towards west",
+      "author": "Nirojsedhai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-np-27",
+    "country": "np",
+    "gradeBand": "high",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-1.jpg",
+      "sha256": "514d6eb113feda9855249fc5e3179d4056d209b9a66b58125cf501c27d420681"
+    },
+    "prompt": "写真のダルバール広場の名称 Durbar が歴史的に指すものは？",
+    "choices": [
+      "農地",
+      "鉱山",
+      "王宮や王の宮廷",
+      "海港"
+    ],
+    "correctIndex": 2,
+    "explanation": "Durbar は王宮や宮廷を意味し、広場は歴史的な王宮と関係します。",
+    "translations": {
+      "en": {
+        "prompt": "What does Durbar historically refer to in Kathmandu Durbar Square?",
+        "choices": [
+          "Farmland",
+          "Mine",
+          "Royal palace or court",
+          "Seaport"
+        ],
+        "explanation": "Durbar refers to a royal court or palace."
+      }
+    },
+    "observationJa": "ネパール・カトマンズのダルバール広場",
+    "observationEn": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/121",
+    "photoReview": {
+      "location": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+      "author": "Original:  Vyacheslav Argenberg\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-np-28",
+    "country": "np",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-1.jpg",
+      "sha256": "514d6eb113feda9855249fc5e3179d4056d209b9a66b58125cf501c27d420681"
+    },
+    "prompt": "カトマンズの ひろばを ごぜん10じに あるきはじめ、30ぷん あるきました。なんじに おわりましたか？",
+    "choices": [
+      "ごぜん9じ30ぷん",
+      "ごご10じ30ぷん",
+      "ごぜん11じ30ぷん",
+      "ごぜん10じ30ぷん"
+    ],
+    "correctIndex": 3,
+    "explanation": "10じに 30ぷんを たすと 10じ30ぷんです。",
+    "translations": {
+      "en": {
+        "prompt": "A walk around Kathmandu's square starts at 10 a.m. and lasts 30 minutes. When does it end?",
+        "choices": [
+          "9:30 a.m.",
+          "10:30 p.m.",
+          "11:30 a.m.",
+          "10:30 a.m."
+        ],
+        "explanation": "Thirty minutes after 10 a.m. is 10:30 a.m."
+      }
+    },
+    "observationJa": "ネパール・カトマンズのダルバール広場",
+    "observationEn": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+    "contentSourceUrl": "https://www.timeanddate.com/time/zone/nepal",
+    "photoReview": {
+      "location": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+      "author": "Original:  Vyacheslav Argenberg\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-np-29",
+    "country": "np",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-2.jpg",
+      "sha256": "6b0050924b70e9bec0db39c7a8ce4f18839378e33e7519398b1e371f7ad98c88"
+    },
+    "prompt": "ナムチェ・バザールはUTC+5:45、デリーはUTC+5:30です。ナムチェが午前9時ならデリーは？",
+    "choices": [
+      "08:45",
+      "09:15",
+      "09:30",
+      "08:30"
+    ],
+    "correctIndex": 0,
+    "explanation": "ネパールはインドより15分進んでいます。",
+    "translations": {
+      "en": {
+        "prompt": "Namche is UTC+5:45 and Delhi UTC+5:30. If it is 09:00 in Namche, what time is it in Delhi?",
+        "choices": [
+          "08:45",
+          "09:15",
+          "09:30",
+          "08:30"
+        ],
+        "explanation": "Nepal is 15 minutes ahead of India."
+      }
+    },
+    "observationJa": "ネパール・ナムチェバザールの町と山々",
+    "observationEn": "Namche Bazaar facing Kongde Ri towards west",
+    "contentSourceUrl": "https://www.timeanddate.com/time/zone/nepal",
+    "photoReview": {
+      "location": "Namche Bazaar facing Kongde Ri towards west",
+      "author": "Nirojsedhai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-np-30",
+    "country": "np",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-1.jpg",
+      "sha256": "514d6eb113feda9855249fc5e3179d4056d209b9a66b58125cf501c27d420681"
+    },
+    "prompt": "日本（UTC+9）で12月10日02:00にカトマンズ（UTC+5:45）のオンライン展示が配信される。カトマンズの現地日時は？",
+    "choices": [
+      "12月10日00:45",
+      "12月9日22:45",
+      "12月10日05:15",
+      "12月9日23:15"
+    ],
+    "correctIndex": 1,
+    "explanation": "日本から3時間15分引くと前日22:45です。",
+    "translations": {
+      "en": {
+        "prompt": "A Kathmandu exhibition streams at 02:00 on Dec 10 in Japan (UTC+9). What is the local time in Kathmandu (UTC+5:45)?",
+        "choices": [
+          "Dec 10, 00:45",
+          "Dec 9, 22:45",
+          "Dec 10, 05:15",
+          "Dec 9, 23:15"
+        ],
+        "explanation": "Subtract 3 hours 15 minutes to get 22:45 the previous day."
+      }
+    },
+    "observationJa": "ネパール・カトマンズのダルバール広場",
+    "observationEn": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+    "contentSourceUrl": "https://www.timeanddate.com/time/zone/nepal",
+    "photoReview": {
+      "location": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+      "author": "Original:  Vyacheslav Argenberg\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-np-31",
+    "country": "np",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-1.jpg",
+      "sha256": "514d6eb113feda9855249fc5e3179d4056d209b9a66b58125cf501c27d420681"
+    },
+    "prompt": "しゃしんの まち カトマンズと バクタプルを むすぶ みちを よくするため、にほんは なにの せいびを しえんしましたか？",
+    "choices": [
+      "うみの みなと",
+      "スキーじょう",
+      "どうろ",
+      "ロケット"
+    ],
+    "correctIndex": 2,
+    "explanation": "にほんは ふたつの まちの あいだの どうろを よくする しごとを しえんしました。しゃしんは こうじでは ありません。",
+    "translations": {
+      "en": {
+        "prompt": "What did Japan help improve between Kathmandu and Bhaktapur?",
+        "choices": [
+          "A seaport",
+          "A ski resort",
+          "A road",
+          "A rocket"
+        ],
+        "explanation": "Japan supported road improvements. The photo is not a construction site."
+      }
+    },
+    "observationJa": "ネパール・カトマンズのダルバール広場",
+    "observationEn": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+    "contentSourceUrl": "https://www.jica.go.jp/english/overseas/nepal/information/press/2026/1583892_70955.html",
+    "photoReview": {
+      "location": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+      "author": "Original:  Vyacheslav Argenberg\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-np-32",
+    "country": "np",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-1.jpg",
+      "sha256": "514d6eb113feda9855249fc5e3179d4056d209b9a66b58125cf501c27d420681"
+    },
+    "prompt": "カトマンズからネパール南部のタライ平原への交通改善のため、日本が整備を支援してきた道路は？",
+    "choices": [
+      "東名高速道路",
+      "シルクロード全線",
+      "アラスカ・ハイウェイ",
+      "シンズリ道路"
+    ],
+    "correctIndex": 3,
+    "explanation": "シンズリ道路はカトマンズとタライを結ぶ道路です。写真は道路そのものではありません。",
+    "translations": {
+      "en": {
+        "prompt": "Which road has Japan helped develop to improve transport between Kathmandu and the southern Terai?",
+        "choices": [
+          "Tomei Expressway",
+          "The entire Silk Road",
+          "Alaska Highway",
+          "Sindhuli Road"
+        ],
+        "explanation": "Sindhuli Road links Kathmandu with the Terai. The photo is not of the road."
+      }
+    },
+    "observationJa": "ネパール・カトマンズのダルバール広場",
+    "observationEn": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+    "contentSourceUrl": "https://www.jica.go.jp/english/overseas/nepal/activities/transportation.html",
+    "photoReview": {
+      "location": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+      "author": "Original:  Vyacheslav Argenberg\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-np-33",
+    "country": "np",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-1.jpg",
+      "sha256": "514d6eb113feda9855249fc5e3179d4056d209b9a66b58125cf501c27d420681"
+    },
+    "prompt": "2025年10月、日本とネパールがシンズリ道路の緊急復旧に関する無償資金協力に合意しました。復旧を必要とした災害は？",
+    "choices": [
+      "洪水",
+      "火山噴火",
+      "津波",
+      "砂嵐"
+    ],
+    "correctIndex": 0,
+    "explanation": "合意は洪水で被害を受けた道路の緊急復旧を支援するものです。写真は被災現場ではありません。",
+    "translations": {
+      "en": {
+        "prompt": "In October 2025, Japan and Nepal agreed on grant aid for emergency rehabilitation of Sindhuli Road. Which disaster caused the damage?",
+        "choices": [
+          "Flooding",
+          "Volcanic eruption",
+          "Tsunami",
+          "Sandstorm"
+        ],
+        "explanation": "The grant supports rehabilitation of flood-damaged roads. The photo is not of the damage."
+      }
+    },
+    "observationJa": "ネパール・カトマンズのダルバール広場",
+    "observationEn": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+    "contentSourceUrl": "https://www.jica.go.jp/english/information/press/2025/20251106_12.html",
+    "photoReview": {
+      "location": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+      "author": "Original:  Vyacheslav Argenberg\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-np-34",
+    "country": "np",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-2.jpg",
+      "sha256": "6b0050924b70e9bec0db39c7a8ce4f18839378e33e7519398b1e371f7ad98c88"
+    },
+    "prompt": "しゃしんの やまの しゃめんで、きゅうな さかを のぼるとき、ひらたい みちより ふつう どうなりますか？",
+    "choices": [
+      "みちが うみになる",
+      "より ちからが いる",
+      "まったく ちからが いらない",
+      "いつも すべって おりる"
+    ],
+    "correctIndex": 1,
+    "explanation": "さかを のぼるときは からだを たかい ところへ うごかすため、ちからが いります。",
+    "translations": {
+      "en": {
+        "prompt": "Compared with a level path, what happens when walking steeply uphill?",
+        "choices": [
+          "The path becomes sea",
+          "More effort is required",
+          "No effort is required",
+          "You always slide down"
+        ],
+        "explanation": "Climbing raises the body against gravity."
+      }
+    },
+    "observationJa": "ネパール・ナムチェバザールの町と山々",
+    "observationEn": "Namche Bazaar facing Kongde Ri towards west",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "photoReview": {
+      "location": "Namche Bazaar facing Kongde Ri towards west",
+      "author": "Nirojsedhai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-np-35",
+    "country": "np",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-2.jpg",
+      "sha256": "6b0050924b70e9bec0db39c7a8ce4f18839378e33e7519398b1e371f7ad98c88"
+    },
+    "prompt": "ナムチェ周辺の地図で等高線が密集している場所は、等高線の間隔が広い場所より一般にどんな地形？",
+    "choices": [
+      "海面より低い",
+      "必ず平坦",
+      "傾斜が急",
+      "傾斜が緩い"
+    ],
+    "correctIndex": 2,
+    "explanation": "同じ標高差が短い水平距離に集中すると傾斜が急になります。",
+    "translations": {
+      "en": {
+        "prompt": "On a map of Namche, what do closely spaced contour lines indicate?",
+        "choices": [
+          "Below sea level",
+          "Perfectly flat land",
+          "Steeper slope",
+          "Gentler slope"
+        ],
+        "explanation": "Close contours show large elevation changes over short distances."
+      }
+    },
+    "observationJa": "ネパール・ナムチェバザールの町と山々",
+    "observationEn": "Namche Bazaar facing Kongde Ri towards west",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/120/",
+    "photoReview": {
+      "location": "Namche Bazaar facing Kongde Ri towards west",
+      "author": "Nirojsedhai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-focus2-np-36",
+    "country": "np",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-1.jpg",
+      "sha256": "514d6eb113feda9855249fc5e3179d4056d209b9a66b58125cf501c27d420681"
+    },
+    "prompt": "カトマンズの建築修復前後の写真で撮影位置・向き・レンズ・距離を同じにした。屋根の画像上の幅が同じなら、実際の幅は？",
+    "choices": [
+      "必ず2倍",
+      "必ず半分",
+      "ゼロになった",
+      "ほぼ同じと推定できる"
+    ],
+    "correctIndex": 3,
+    "explanation": "撮影条件を一致させれば、画像上の幅は実寸の比較に利用できます。",
+    "translations": {
+      "en": {
+        "prompt": "Before-and-after roof photos use the same camera position, angle, lens and distance. If the image width is unchanged, what is the likely physical width?",
+        "choices": [
+          "Exactly double",
+          "Exactly half",
+          "Zero",
+          "Approximately unchanged"
+        ],
+        "explanation": "Matched imaging conditions allow physical widths to be compared."
+      }
+    },
+    "observationJa": "ネパール・カトマンズのダルバール広場",
+    "observationEn": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/121",
+    "photoReview": {
+      "location": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+      "author": "Original:  Vyacheslav Argenberg\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Previously visually inspected local photograph; country-context questions do not assert an unpictured subject is shown.",
+    "objectivePhotoReasoning": true
   }
 ]
