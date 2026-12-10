@@ -19,7 +19,10 @@ export function journeyDirection(game,team){
  return journeyGoalOffset(game,team)>0?-1:1;
 }
 export function journeyMoveSteps(game,die,extra=0){
- return die+extra;
+ const rolled=die+extra;
+ const team=game.teams[game.turn];
+ const offset=team?journeyGoalOffset(game,team):null;
+ return game.journeyGoalRule==='pass'&&offset!==null?Math.min(rolled,Math.abs(offset)):rolled;
 }
 export function journeyPositionAt(game,team,steps){
  const n=game.journeyStops.length;
@@ -27,7 +30,7 @@ export function journeyPositionAt(game,team,steps){
 }
 export function journeyAnimationSteps(game,die,extra=0){
  const steps=journeyMoveSteps(game,die,extra),stops=game.journeyStops,team=game.teams[game.turn];
- // Exact-goal races never change the rolled distance to find a question.
+ // Goal races use the same movement distance as the authoritative landing rule.
  if(!game.pool||journeyGoalOffset(game,team)!==null)return steps;
  for(let i=0;i<stops.length;i++)if(game.pool.some(q=>q.country===stops[(team.position+steps+i)%stops.length].country&&!game.used.includes(q.id)))return steps+i;
  return steps;
