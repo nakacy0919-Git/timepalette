@@ -46149,5 +46149,693 @@
       "reviewDate": "2026-12-10"
     },
     "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent02f-20261210-ma-001",
+    "country": "ma",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kasbah_ait_ben_haddou.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ma-2.jpg",
+      "sha256": "62b1c3aa4d87e5f0e6a9c84bcfb5ff9ad3fb110f529e97e6919ce2e945b46487"
+    },
+    "prompt": "アイット・ベン・ハドゥの集落にはキャラバンサライがありました。これはどのような施設ですか？",
+    "choices": [
+      "交易の旅をする人々の宿泊施設",
+      "農作物を加工する水車小屋",
+      "宗教文書を保管する図書館",
+      "住民が水をくむ共同井戸"
+    ],
+    "correctIndex": 0,
+    "explanation": "キャラバンサライは隊商などが旅の途中で休息・宿泊する施設です。",
+    "translations": {
+      "en": {
+        "prompt": "A caravanserai existed in Ait-Ben-Haddou. What was its main function?",
+        "choices": [
+          "Accommodation for traveling merchants",
+          "A watermill for processing crops",
+          "A library for religious manuscripts",
+          "A communal well"
+        ],
+        "explanation": "Caravanserais provided shelter for caravans and travelers."
+      }
+    },
+    "observationJa": "モロッコ・アイット・ベン・ハドゥ",
+    "observationEn": "Kasbah ait ben haddou",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/444/",
+    "photoReview": {
+      "location": "Kasbah ait ben haddou",
+      "author": "hossienour",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02f-20261210-ma-002",
+    "country": "ma",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kasbah_ait_ben_haddou.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ma-2.jpg",
+      "sha256": "62b1c3aa4d87e5f0e6a9c84bcfb5ff9ad3fb110f529e97e6919ce2e945b46487"
+    },
+    "prompt": "アイット・ベン・ハドゥのような集落を説明するとき、fortified village の fortified は何を意味する？",
+    "choices": [
+      "海上に浮かぶ",
+      "防御設備を備えた",
+      "季節ごとに移動する",
+      "農業だけを営む"
+    ],
+    "correctIndex": 1,
+    "explanation": "fortified は攻撃に備えて防御を強化したことを表します。",
+    "translations": {
+      "en": {
+        "prompt": "What does fortified mean in the expression fortified village, used for a settlement such as Ait-Ben-Haddou?",
+        "choices": [
+          "Floating at sea",
+          "Equipped with defenses",
+          "Moving seasonally",
+          "Devoted only to farming"
+        ],
+        "explanation": "Fortified means strengthened for defense."
+      }
+    },
+    "observationJa": "モロッコ・アイット・ベン・ハドゥ",
+    "observationEn": "Kasbah ait ben haddou",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/444/",
+    "photoReview": {
+      "location": "Kasbah ait ben haddou",
+      "author": "hossienour",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02f-20261210-ma-003",
+    "country": "ma",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kasbah_ait_ben_haddou.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ma-2.jpg",
+      "sha256": "62b1c3aa4d87e5f0e6a9c84bcfb5ff9ad3fb110f529e97e6919ce2e945b46487"
+    },
+    "prompt": "アイット・ベン・ハドゥには共同広場や宗教施設、穀物を処理する場所が残っています。集落の暮らしを復元する上で、この配置が示すのは？",
+    "choices": [
+      "各家庭がすべての設備を個別に所有したこと",
+      "防御機能が集落から完全に排除されたこと",
+      "生活に必要な機能が集落内外で分担されたこと",
+      "全住民が同じ職業に就いていたこと"
+    ],
+    "correctIndex": 2,
+    "explanation": "施設の配置から、共同生活を支えた機能の分担や空間利用を考察できます。",
+    "translations": {
+      "en": {
+        "prompt": "Ait-Ben-Haddou retains communal squares, religious sites and grain-processing areas. What can their arrangement help explain?",
+        "choices": [
+          "That each family owned every type of facility",
+          "That defense was entirely absent",
+          "How different functions were distributed across the settlement",
+          "That every resident had the same occupation"
+        ],
+        "explanation": "Spatial arrangements provide evidence of the organization of communal life."
+      }
+    },
+    "observationJa": "モロッコ・アイット・ベン・ハドゥ",
+    "observationEn": "Kasbah ait ben haddou",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/444/",
+    "photoReview": {
+      "location": "Kasbah ait ben haddou",
+      "author": "hossienour",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02f-20261210-es-004",
+    "country": "es",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alhambra_Granada_Spain.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/es-1.jpg",
+      "sha256": "9fbe4e5eb905f4df37f0f590f7f02774f4c6a6775edb410367c6a2521d23e92d"
+    },
+    "prompt": "アルハンブラとヘネラリフェの庭園で、農地と装飾庭園の両方を支えた技術は？",
+    "choices": [
+      "製鉄技術",
+      "印刷技術",
+      "航海技術",
+      "灌漑技術"
+    ],
+    "correctIndex": 3,
+    "explanation": "水を引く仕組みは作物の栽培と庭園の景観づくりの両方を支えました。",
+    "translations": {
+      "en": {
+        "prompt": "Which technology supported both productive land and ornamental gardens at the Alhambra and Generalife?",
+        "choices": [
+          "Ironmaking",
+          "Printing",
+          "Navigation",
+          "Irrigation"
+        ],
+        "explanation": "Water distribution supported both cultivation and garden design."
+      }
+    },
+    "observationJa": "アルハンブラ宮殿",
+    "observationEn": "Alhambra",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/314/",
+    "photoReview": {
+      "location": "Alhambra",
+      "author": "Mgimelfarb",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02f-20261210-es-005",
+    "country": "es",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alhambra_Granada_Spain.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/es-1.jpg",
+      "sha256": "9fbe4e5eb905f4df37f0f590f7f02774f4c6a6775edb410367c6a2521d23e92d"
+    },
+    "prompt": "スペインの アルハンブラの にわと にほんの にわでは、いけや みずの ながれを つかう ことが あります。どちらも にわに なにを とりいれて いる？",
+    "choices": [
+      "みず",
+      "ゆきだけ",
+      "すなだけ",
+      "けむり"
+    ],
+    "correctIndex": 0,
+    "explanation": "みずは にわの けしきや おとを つくる たいせつな そざいに なります。",
+    "translations": {
+      "en": {
+        "prompt": "Gardens at the Alhambra and in Japan may include ponds or flowing streams. What natural element do they share?",
+        "choices": [
+          "Water",
+          "Only snow",
+          "Only sand",
+          "Smoke"
+        ],
+        "explanation": "Water can shape the appearance and sounds of gardens."
+      }
+    },
+    "observationJa": "アルハンブラ宮殿",
+    "observationEn": "Alhambra",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/314/",
+    "photoReview": {
+      "location": "Alhambra",
+      "author": "Mgimelfarb",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02f-20261210-es-006",
+    "country": "es",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alhambra_Granada_Spain.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/es-1.jpg",
+      "sha256": "9fbe4e5eb905f4df37f0f590f7f02774f4c6a6775edb410367c6a2521d23e92d"
+    },
+    "prompt": "ヘネラリフェでは庭園と農地に水が利用されてきました。歴史的な水利用を調べるため、どの資料の組合せが適切か？",
+    "choices": [
+      "庭園の面積・写真の解像度・撮影機材",
+      "水路の勾配・取水地点・農地の配置",
+      "庭園の名称・花の色・現在の入場料",
+      "宮殿の高さ・窓の数・観光客の国籍"
+    ],
+    "correctIndex": 1,
+    "explanation": "水源から利用場所までの経路と高低差を調べることで、水の分配方法を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence would best help reconstruct historic water distribution in the Generalife gardens and farmland?",
+        "choices": [
+          "Garden area, photo resolution and camera equipment",
+          "Channel gradients, water intake points and field layouts",
+          "Garden names, flower colors and current admission fees",
+          "Palace heights, window counts and visitor nationalities"
+        ],
+        "explanation": "The route and elevation of channels help explain how water was distributed."
+      }
+    },
+    "observationJa": "アルハンブラ宮殿",
+    "observationEn": "Alhambra",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/314/",
+    "photoReview": {
+      "location": "Alhambra",
+      "author": "Mgimelfarb",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02f-20261210-ml-007",
+    "country": "ml",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timbuktu_Mosque_Sankore.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ml-1.jpg",
+      "sha256": "dc3bee17bbf4a4cb31f2d1d42d5d966baf745fa1969e319972ac1d660b36ecd4"
+    },
+    "prompt": "マリの トンブクトゥでは、むかしから たてものを なおす わざが うけつがれて きました。わざを つぎの せだいに つたえるには？",
+    "choices": [
+      "なおしかたを だれにも おしえない",
+      "ふるい わざを すべて やめる",
+      "しょくにんから ならって れんしゅうする",
+      "どうぐを しまって つかわない"
+    ],
+    "correctIndex": 2,
+    "explanation": "しょくにんから まなび、じっさいに れんしゅうすることで わざを つたえられます。",
+    "translations": {
+      "en": {
+        "prompt": "Building repair skills have been passed down in Timbuktu, Mali. How can a new generation learn them?",
+        "choices": [
+          "Keep repair methods secret from everyone",
+          "Stop using all older techniques",
+          "Learn and practice with skilled craftspeople",
+          "Store tools without using them"
+        ],
+        "explanation": "Learning from experienced craftspeople and practicing helps preserve skills."
+      }
+    },
+    "observationJa": "トンブクトゥ",
+    "observationEn": "Timbuktu",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/119/",
+    "photoReview": {
+      "location": "Timbuktu",
+      "author": "Senani P",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02f-20261210-ml-008",
+    "country": "ml",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timbuktu_Mosque_Sankore.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ml-1.jpg",
+      "sha256": "dc3bee17bbf4a4cb31f2d1d42d5d966baf745fa1969e319972ac1d660b36ecd4"
+    },
+    "prompt": "トンブクトゥの歴史的なモスクの補修で、伝統工法を学ぶ若い職人の育成が重要な理由は？",
+    "choices": [
+      "補修後は点検が不要になるため",
+      "伝統的な建物を別の用途に変更できるため",
+      "建物の価値を外観だけで判断できるため",
+      "将来も適切な材料と技術で建物を維持できるため"
+    ],
+    "correctIndex": 3,
+    "explanation": "技能の継承は、一度の修復にとどまらない継続的な維持管理を可能にします。",
+    "translations": {
+      "en": {
+        "prompt": "Why is training young craftspeople in traditional methods important for preserving Timbuktu's mosques?",
+        "choices": [
+          "It eliminates the need for inspections after repair",
+          "It allows every historic building to change its function",
+          "It makes appearance the only measure of value",
+          "It supports future maintenance with suitable materials and skills"
+        ],
+        "explanation": "Passing on skills supports conservation beyond a single restoration project."
+      }
+    },
+    "observationJa": "トンブクトゥ",
+    "observationEn": "Timbuktu",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/119/",
+    "photoReview": {
+      "location": "Timbuktu",
+      "author": "Senani P",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02f-20261210-ml-009",
+    "country": "ml",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timbuktu_Mosque_Sankore.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ml-1.jpg",
+      "sha256": "dc3bee17bbf4a4cb31f2d1d42d5d966baf745fa1969e319972ac1d660b36ecd4"
+    },
+    "prompt": "トンブクトゥの歴史的建築と日本の伝統建築を保存する共通の課題として適切なのは？",
+    "choices": [
+      "地域の材料や工法を理解した職人の確保",
+      "すべての建築を同じ材料に統一すること",
+      "観光客の人数だけを増やすこと",
+      "補修履歴を残さないこと"
+    ],
+    "correctIndex": 0,
+    "explanation": "地域に合った材料と技術を理解する職人の育成は、伝統建築の保存に共通する課題です。",
+    "translations": {
+      "en": {
+        "prompt": "What conservation challenge can historic buildings in Timbuktu and traditional Japanese buildings share?",
+        "choices": [
+          "Maintaining skilled craftspeople who understand local materials and techniques",
+          "Making every building use identical materials",
+          "Only increasing visitor numbers",
+          "Avoiding records of repairs"
+        ],
+        "explanation": "Conservation depends on knowledge of appropriate materials and techniques."
+      }
+    },
+    "observationJa": "トンブクトゥ",
+    "observationEn": "Timbuktu",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/119/",
+    "photoReview": {
+      "location": "Timbuktu",
+      "author": "Senani P",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02f-20261210-lb-010",
+    "country": "lb",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Byblos_ancient_ruins,_Phoenician_city_of_Byblos,_Lebanon.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lb-1.jpg",
+      "sha256": "ad139caad755564b096eaba4798f54abc291538a6ba525fe8085b93f98226d0d"
+    },
+    "prompt": "ビブロスで発見されたアヒラム王の石棺に刻まれた文字は、主に何の歴史を調べる資料ですか？",
+    "choices": [
+      "活版印刷機の普及",
+      "アルファベットの発達",
+      "羅針盤の発明",
+      "火薬の伝播"
+    ],
+    "correctIndex": 1,
+    "explanation": "石棺のフェニキア文字はアルファベットの歴史を考える重要な資料です。",
+    "translations": {
+      "en": {
+        "prompt": "The inscription on King Ahiram's sarcophagus found at Byblos is important for studying the history of what?",
+        "choices": [
+          "The spread of movable-type printing presses",
+          "The development of the alphabet",
+          "The invention of the compass",
+          "The spread of gunpowder"
+        ],
+        "explanation": "Its Phoenician inscription is important evidence for the history of alphabetic writing."
+      }
+    },
+    "observationJa": "ビブロス",
+    "observationEn": "Byblos",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/295/",
+    "photoReview": {
+      "location": "Byblos",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02f-20261210-lb-011",
+    "country": "lb",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Byblos_ancient_ruins,_Phoenician_city_of_Byblos,_Lebanon.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lb-1.jpg",
+      "sha256": "ad139caad755564b096eaba4798f54abc291538a6ba525fe8085b93f98226d0d"
+    },
+    "prompt": "ビブロスの古い港の周辺で新しい建設事業を計画する場合、遺産への影響を事前に検討する資料として適切なのは？",
+    "choices": [
+      "港の観光パンフレットだけ",
+      "他国の港の年間来訪者数だけ",
+      "工事範囲と遺構の分布を重ねた地図",
+      "新築物件の販売価格だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "工事範囲と遺跡の分布を照合すれば、遺構に影響する可能性を事前に調べられます。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence would help assess the heritage impact of proposed construction around the historic port of Byblos?",
+        "choices": [
+          "Only tourism brochures about the port",
+          "Only visitor counts at foreign ports",
+          "A map overlaying construction boundaries and known archaeological remains",
+          "Only sale prices of new buildings"
+        ],
+        "explanation": "Comparing construction boundaries and archaeological locations can identify potential impacts before work begins."
+      }
+    },
+    "observationJa": "ビブロス",
+    "observationEn": "Byblos",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/295/",
+    "photoReview": {
+      "location": "Byblos",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02f-20261210-lb-012",
+    "country": "lb",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Byblos_ancient_ruins,_Phoenician_city_of_Byblos,_Lebanon.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lb-1.jpg",
+      "sha256": "ad139caad755564b096eaba4798f54abc291538a6ba525fe8085b93f98226d0d"
+    },
+    "prompt": "レバノンの ビブロスは れきしの ある まちです。『むかしの』を あらわす えいごは？",
+    "choices": [
+      "modern",
+      "future",
+      "recent",
+      "ancient"
+    ],
+    "correctIndex": 3,
+    "explanation": "ancient は とても むかしの、modern は げんだいの、recent は さいきんの という いみです。",
+    "translations": {
+      "en": {
+        "prompt": "Byblos is a historic town. Which word describes something from a very long time ago?",
+        "choices": [
+          "modern",
+          "future",
+          "recent",
+          "ancient"
+        ],
+        "explanation": "Ancient describes something from the distant past."
+      }
+    },
+    "observationJa": "ビブロス",
+    "observationEn": "Byblos",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/295/",
+    "photoReview": {
+      "location": "Byblos",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02f-20261210-et-013",
+    "country": "et",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Simien_National_Park-139421.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/et-2.jpg",
+      "sha256": "4974c6acf675c4728ffc16f30961582ab37a2031b2cfb0c4111426f43f020cef"
+    },
+    "prompt": "シミエン国立公園の断崖が主な生息地である、エチオピアの固有の野生ヤギは？",
+    "choices": [
+      "ワリアアイベックス",
+      "アルパカ",
+      "ビクーニャ",
+      "ムフロン"
+    ],
+    "correctIndex": 0,
+    "explanation": "ワリアアイベックスはシミエン山地に固有の野生ヤギです。",
+    "translations": {
+      "en": {
+        "prompt": "Which endemic wild goat mainly inhabits the cliffs of Simien National Park?",
+        "choices": [
+          "Walia ibex",
+          "Alpaca",
+          "Vicuña",
+          "Mouflon"
+        ],
+        "explanation": "The Walia ibex is a wild goat endemic to the Simien Mountains."
+      }
+    },
+    "observationJa": "シミエン国立公園",
+    "observationEn": "Simien National Park",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/9/",
+    "photoReview": {
+      "location": "Simien National Park",
+      "author": "Guy Debonnet",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02f-20261210-et-014",
+    "country": "et",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Simien_National_Park-139421.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/et-2.jpg",
+      "sha256": "4974c6acf675c4728ffc16f30961582ab37a2031b2cfb0c4111426f43f020cef"
+    },
+    "prompt": "シミエン山地にしか生息しない動物の保全において、国立公園内の生息地の縮小が重大な理由は？",
+    "choices": [
+      "固有種はどの気候にも容易に適応するため",
+      "分布範囲が限られ、他地域の個体群で補われにくいため",
+      "すべての固有種は季節ごとに海を渡るため",
+      "個体数は生息地の面積と無関係なため"
+    ],
+    "correctIndex": 1,
+    "explanation": "限られた地域に分布する種では、生息地の減少が種全体に影響しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "Why is habitat loss especially serious for animals restricted to the Simien Mountains?",
+        "choices": [
+          "Endemic species readily adapt to every climate",
+          "Their limited range means populations elsewhere cannot readily compensate",
+          "All endemic species migrate across oceans seasonally",
+          "Population sizes are unrelated to habitat area"
+        ],
+        "explanation": "For a species with a restricted range, local habitat loss can threaten the species as a whole."
+      }
+    },
+    "observationJa": "シミエン国立公園",
+    "observationEn": "Simien National Park",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/9/",
+    "photoReview": {
+      "location": "Simien National Park",
+      "author": "Guy Debonnet",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02f-20261210-uz-015",
+    "country": "uz",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Registan_Samarkand.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uz-1.jpg",
+      "sha256": "24c9bcc1f99ca767b1c4b05b91ecbbf2400475cd8f29180122663128aad3689b"
+    },
+    "prompt": "サマルカンドが「文化の十字路」と呼ばれる背景として適切なのは？",
+    "choices": [
+      "都市のすべての建物が同じ時代に完成したこと",
+      "近代の工業だけで都市が発展したこと",
+      "異なる地域の文化が交流し、建築や街並みに影響したこと",
+      "外部との交流が長期間完全に途絶えていたこと"
+    ],
+    "correctIndex": 2,
+    "explanation": "サマルカンドは古くから異文化が出会い、その影響が都市の景観に残っています。",
+    "translations": {
+      "en": {
+        "prompt": "Why is Samarkand known as a crossroads of cultures?",
+        "choices": [
+          "Every building dates from the same time",
+          "The city developed only through modern industry",
+          "Contacts among regions influenced its architecture and townscape",
+          "All outside contact was absent for a long period"
+        ],
+        "explanation": "Long-standing cultural exchange contributed to the historic urban landscape."
+      }
+    },
+    "observationJa": "サマルカンド",
+    "observationEn": "Samarkand",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/603/",
+    "photoReview": {
+      "location": "Samarkand",
+      "author": "Euyasik",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02f-20261210-uz-016",
+    "country": "uz",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Registan_Samarkand.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uz-1.jpg",
+      "sha256": "24c9bcc1f99ca767b1c4b05b91ecbbf2400475cd8f29180122663128aad3689b"
+    },
+    "prompt": "ウズベキスタンの サマルカンドは、いろいろな ちいきの ひとが であった まちです。『まち』を あらわす えいごは？",
+    "choices": [
+      "river",
+      "forest",
+      "desert",
+      "city"
+    ],
+    "correctIndex": 3,
+    "explanation": "city は まち、river は かわ、forest は もり、desert は さばくを いみします。",
+    "translations": {
+      "en": {
+        "prompt": "Samarkand in Uzbekistan brought people from different regions together. Which English word means a large town?",
+        "choices": [
+          "river",
+          "forest",
+          "desert",
+          "city"
+        ],
+        "explanation": "A city is a large urban settlement."
+      }
+    },
+    "observationJa": "サマルカンド",
+    "observationEn": "Samarkand",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/603/",
+    "photoReview": {
+      "location": "Samarkand",
+      "author": "Euyasik",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
   }
 ]
