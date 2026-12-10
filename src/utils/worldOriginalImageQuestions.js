@@ -60,6 +60,7 @@ import parallelD03Rows from '../data/world-games/originalQuizImageQuestionsParal
 import parallelD04Rows from '../data/world-games/originalQuizImageQuestionsParallelD04.json' with {type:'json'};
 import parallelD05Rows from '../data/world-games/originalQuizImageQuestionsParallelD05.json' with {type:'json'};
 import parallelD06Rows from '../data/world-games/originalQuizImageQuestionsParallelD06.json' with {type:'json'};
+import december11Rows from '../data/world-games/originalQuizImageQuestionsDecember11.json' with {type:'json'};
 import rows from '../data/world-games/originalQuizImageQuestions.json' with {type:'json'};
 import audit from '../data/world-games/originalQuizPhotoAudit.json' with {type:'json'};
 import wave10Photos from '../data/world-games/originalQuizPhotoWave10.json' with {type:'json'};
@@ -94,6 +95,7 @@ const photoQuestionRows = [
  ...balancedChatARows,
  ...balancedChatA02Rows, ...balancedChatA03Rows, ...balancedChatA04Rows, ...balancedChatA05Rows, ...balancedChatA06Rows, ...balancedChatA07Rows, ...balancedChatA08Rows,
  ...parallelD01Rows, ...parallelD02Rows, ...parallelD03Rows, ...parallelD04Rows, ...parallelD05Rows, ...parallelD06Rows,
+ ...december11Rows,
 ];
 
 // Reuse only a pinned, previously visually reviewed asset; no country or filename inference.

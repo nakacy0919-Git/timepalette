@@ -13,7 +13,8 @@ import { localizeQuestion } from '../src/utils/worldGameLanguage.js';
 test('wave 10 photo questions pass the shared filters in both languages', () => {
  const countries = Object.keys(geography);
  const bank = buildOriginalImageQuestions(countries.map(iso => ({ iso })));
- const fresh = bank.filter(q => q.id.startsWith('tp-original-image-v10-'));
+ const originalIds = new Set(rows.map(q => q.id));
+ const fresh = bank.filter(q => originalIds.has(q.id) && q.id.startsWith('tp-original-image-v10-'));
  assert.equal(fresh.length, 15);
  assert.equal(new Set(fresh.map(q => q.image.url)).size, 14);
  assert.equal(new Set(rows.map(q => q.id)).size, rows.length);
