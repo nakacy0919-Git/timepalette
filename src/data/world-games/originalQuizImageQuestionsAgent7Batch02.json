@@ -1,0 +1,506 @@
+[
+  {
+    "id": "tp-original-image-agent7-20261210-li-013",
+    "country": "li",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gutenberg_Castle,_Balzers,_Liechtenstein.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/li-2.jpg",
+      "sha256": "967d71ec7a3099ae6a63bb5b8e88ad4193c8e722dc5a84a8bccb5a7084cefcdb"
+    },
+    "prompt": "リヒテンシュタインの しゃしんで、おしろは どこに ありますか？",
+    "choices": [
+      "おかの いちばん たかい あたり",
+      "かわの なか",
+      "ひろい のはらの まんなか",
+      "やまの ふもとの あな"
+    ],
+    "correctIndex": 0,
+    "explanation": "グーテンベルクじょうは おかの うえに あります。しゃしんでは、のはらより たかい ところに たっています。",
+    "translations": {
+      "en": {
+        "prompt": "Where is the castle in this photo of Liechtenstein?",
+        "choices": [
+          "Near the top of a hill",
+          "In a river",
+          "In the middle of a flat field",
+          "In a hole at the foot of a mountain"
+        ],
+        "explanation": "Gutenberg Castle stands on a hill, visibly higher than the field in the foreground."
+      }
+    },
+    "observationJa": "おかの うえに おしろが みえます。",
+    "observationEn": "A castle is visible on top of a hill.",
+    "photoReview": {
+      "location": "Gutenberg Castle",
+      "author": "Guilherme Levandoski",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent7-20261210-nr-014",
+    "country": "nr",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Living_on_a_Blue_Planet_-_Nauru.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nr-2.jpg",
+      "sha256": "91c2026a5508de3166608c5fdaf4b76a935cfd9ba5f3628b5eaa7a311a020dff"
+    },
+    "prompt": "ナウルの うみの しゃしんで、みずの うえに つきでて いる ものは？",
+    "choices": [
+      "ゆきの かたまり",
+      "ごつごつした いわ",
+      "おおきな ふね",
+      "たかい ビル"
+    ],
+    "correctIndex": 1,
+    "explanation": "アニバレわんの しゃしんでは、うみの なかや うみべに ごつごつした いわが みえます。",
+    "translations": {
+      "en": {
+        "prompt": "What rises above the water in this coastal photo from Nauru?",
+        "choices": [
+          "Blocks of snow",
+          "Rough rock formations",
+          "Large ships",
+          "Tall buildings"
+        ],
+        "explanation": "The photo of Anibare Bay shows rough rock formations in and beside the sea."
+      }
+    },
+    "observationJa": "うみの みずから いわが つきでています。",
+    "observationEn": "Rocks protrude above the seawater.",
+    "photoReview": {
+      "location": "Anibare Bay Nauru",
+      "author": "Hadi Zaher from Melbourne, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent7-20261210-ba-015",
+    "country": "ba",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mostar_BW_2024-10-01_11-42-02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ba-2.jpg",
+      "sha256": "0bba015816e7716f64c4ccdc1443ee521a3c694841d857a9067a85bb1d296086"
+    },
+    "prompt": "モスタルの たてものの まえに Welcome と かいて あります。どんな きもちを つたえる ことば？",
+    "choices": [
+      "おやすみ",
+      "さようなら",
+      "ようこそ",
+      "ごめんなさい"
+    ],
+    "correctIndex": 2,
+    "explanation": "Welcome は、きた ひとを むかえる ときの ことばです。しゃしんでは、たてものの まえの かんばんに あります。",
+    "translations": {
+      "en": {
+        "prompt": "A sign outside the building in Mostar says Welcome. What does it express?",
+        "choices": [
+          "Good night",
+          "Goodbye",
+          "We are glad you are here",
+          "I am sorry"
+        ],
+        "explanation": "Welcome is a greeting used to receive visitors. It appears on the sign in front of the building."
+      }
+    },
+    "observationJa": "いりぐちの ひだりの かんばんに Welcome と あります。",
+    "observationEn": "The sign to the left of the entrance says Welcome.",
+    "photoReview": {
+      "location": "Mostar BW 2024-10-01 11-42-02",
+      "author": "Berthold Werner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent7-20261210-sm-016",
+    "country": "sm",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_della_Libert%C3%A0_-_San_Marino_-_2024_02_13_-_GT_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sm-2.jpg",
+      "sha256": "d5c3f0fb06a17e7bb892071411197ee049f49771074d92a099f5092e3dd6b052"
+    },
+    "prompt": "サンマリノの たてものの うえに ある とけいは、どうやって じこくを しめしていますか？",
+    "choices": [
+      "もじを よみあげる",
+      "すうじだけを ひょうじする",
+      "はたの いろを かえる",
+      "はりを つかう"
+    ],
+    "correctIndex": 3,
+    "explanation": "しゃしんの とけいには、まるい もじばんと はりが あります。はりの いちで じこくを よむ とけいです。",
+    "translations": {
+      "en": {
+        "prompt": "How does the clock high on this building in San Marino display the time?",
+        "choices": [
+          "By reading words aloud",
+          "By displaying only digital numbers",
+          "By changing the flag's color",
+          "By using hands"
+        ],
+        "explanation": "The clock has a round face with hands that indicate the time."
+      }
+    },
+    "observationJa": "たてものの うえに まるい とけいが あります。",
+    "observationEn": "A round clock is visible high on the building.",
+    "photoReview": {
+      "location": "Piazza della Libertà - San Marino - 2024 02 13 - GT 01",
+      "author": "Terragio67",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent7-20261210-ao-017",
+    "country": "ao",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desfile_Provincial_do_Carnaval_em_Mbanza_Kongo.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ao-2.jpg",
+      "sha256": "60feb5e9ca6dc160cb54d700e100ae7f0dd21b334a9ffe8d9d1b73da2cfd4f49"
+    },
+    "prompt": "アンゴラのムバンザ・コンゴの祭りの写真で、出演者の衣装に共通する特徴は？",
+    "choices": [
+      "白と黒の幾何学模様を取り入れている",
+      "全員が同じ青いコートを着ている",
+      "全員が金属のよろいを着ている",
+      "全員が赤一色の服を着ている"
+    ],
+    "correctIndex": 0,
+    "explanation": "出演者のズボンやスカート、帽子に白黒の模様が見られます。この写真は一つの祭りの衣装を示すもので、アンゴラの人々全体の普段着を表すものではありません。",
+    "translations": {
+      "en": {
+        "prompt": "What feature do the performers' outfits share in this festival photo from Mbanza Kongo, Angola?",
+        "choices": [
+          "Black-and-white geometric patterns",
+          "Identical blue coats",
+          "Metal armor on every performer",
+          "Entirely red outfits"
+        ],
+        "explanation": "Black-and-white patterns appear on trousers, a skirt and hats. This shows clothing at one festival, not everyday dress across Angola."
+      }
+    },
+    "observationJa": "複数の出演者の服に白黒の模様がある。",
+    "observationEn": "Several performers wear black-and-white patterned clothing.",
+    "photoReview": {
+      "location": "Mbanza Kongo",
+      "author": "André Semeador",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent7-20261210-sc-018",
+    "country": "sc",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_Mai_Nature_Reserve,_Praslin_(38960447954).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sc-2.jpg",
+      "sha256": "d1ab73ed6602ec8e34c92475059c40d7f869e720a4c7977f66d1bb88a9ac5eb9"
+    },
+    "prompt": "セーシェルの自然保護区の看板に Your forest adventure starts here! とあります。どんな意味？",
+    "choices": [
+      "森の冒険はここで終わります",
+      "森の冒険はここから始まります",
+      "森では写真を撮れません",
+      "森には今日は入れません"
+    ],
+    "correctIndex": 1,
+    "explanation": "start は「始まる」、here は「ここで」という意味です。入口の看板が来訪者を森林の散策へ誘っています。",
+    "translations": {
+      "en": {
+        "prompt": "What does Your forest adventure starts here! on the Seychelles nature reserve sign mean?",
+        "choices": [
+          "Your forest adventure ends here",
+          "Your forest adventure begins at this place",
+          "You cannot take photos in the forest",
+          "The forest is closed today"
+        ],
+        "explanation": "Start means begin, and here indicates this place. The entrance sign welcomes visitors to explore the forest."
+      }
+    },
+    "observationJa": "入口の青い看板に Your forest adventure starts here! と書かれている。",
+    "observationEn": "The blue entrance sign reads Your forest adventure starts here!",
+    "photoReview": {
+      "location": "Vallée de Mai Nature Reserve, Praslin (38960447954)",
+      "author": "dronepicr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent7-20261210-sr-019",
+    "country": "sr",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Inner_City_of_Paramaribo-113545.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sr-1.jpg",
+      "sha256": "1a95297cc028669eb2da14f2efebf0d9d71d028cfc41c5f7db9cfe776fdf6736"
+    },
+    "prompt": "スリナムのパラマリボの住宅で、窓の外側に付いているすき間のある戸には、どんな利点が考えられる？",
+    "choices": [
+      "外の音を完全に消す",
+      "屋根の雨水を飲み水に変える",
+      "日差しを調節しながら風を通せる",
+      "室内の温度を自動で一定にする"
+    ],
+    "correctIndex": 2,
+    "explanation": "写真の窓にはルーバー状の戸があります。角度や開閉によって日差しや通風を調節できます。ただし実際の使い方は住民や建物によって異なります。",
+    "translations": {
+      "en": {
+        "prompt": "What benefit might the slatted exterior window shutters on this house in Paramaribo, Suriname provide?",
+        "choices": [
+          "Completely eliminating outdoor sound",
+          "Turning roof runoff into drinking water",
+          "Allowing airflow while controlling sunlight",
+          "Automatically maintaining a fixed indoor temperature"
+        ],
+        "explanation": "Slatted shutters can help regulate sunlight and ventilation, depending on their design and position. Actual use varies by building and resident."
+      }
+    },
+    "observationJa": "窓の外側に白い羽板状の戸がある。",
+    "observationEn": "White slatted shutters are visible outside the windows.",
+    "photoReview": {
+      "location": "Historic Inner City of Paramaribo-113545",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent7-20261210-er-020",
+    "country": "er",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asmara_City_Eritrea.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/er-1.jpg",
+      "sha256": "ff1ba7e8e060119b36451542a7e3410f64e65b6704701cd1e96ba08abcd7fcd7"
+    },
+    "prompt": "アスマラの広場の地面に影が見えます。同じ場所で太陽の高さが今より低くなったとき、同じ物体の影の長さは一般にどうなる？",
+    "choices": [
+      "必ずなくなる",
+      "必ず同じ長さになる",
+      "必ず短くなる",
+      "長くなる"
+    ],
+    "correctIndex": 3,
+    "explanation": "同じ物体と水平な地面を考えると、太陽の高度が低いほど影は長くなります。影の長さだけで正確な時刻が決まるわけではありません。",
+    "translations": {
+      "en": {
+        "prompt": "Shadows are visible on the ground in this Asmara square. If the Sun becomes lower in the sky, what generally happens to the shadow of the same object?",
+        "choices": [
+          "It always disappears",
+          "It always stays the same length",
+          "It always becomes shorter",
+          "It becomes longer"
+        ],
+        "explanation": "For the same object on level ground, a lower Sun produces a longer shadow. Shadow length alone does not establish an exact time."
+      }
+    },
+    "observationJa": "手前の舗装された地面に影が伸びている。",
+    "observationEn": "A shadow extends across the paved foreground.",
+    "photoReview": {
+      "location": "Modernist Asmara",
+      "author": "Robel Weldeab",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent7-20261210-ua-021",
+    "country": "ua",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lviv,_Rynok_square.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ua-2.jpg",
+      "sha256": "d452434d90a90ae06c819cd4dc3adf6ab4dfa73577ee3d92fab4c4cefabb6d27"
+    },
+    "prompt": "リヴィウ旧市街の道路には線路と架線が見える。日本の広島などの路面電車と共通する都市交通上の特徴は？",
+    "choices": [
+      "道路空間を利用して電気で走る公共交通を提供できる",
+      "必ず地下だけを走る",
+      "道路に線路を設けず走る",
+      "すべての区間が道路交通と完全に分離される"
+    ],
+    "correctIndex": 0,
+    "explanation": "写真には路面の線路と上空の架線が見えます。リヴィウや広島の路面電車には街路を走る電気式の公共交通という共通点があります。",
+    "translations": {
+      "en": {
+        "prompt": "Rails and overhead wires are visible in Lviv's old town. What urban transport feature does this share with trams in cities such as Hiroshima, Japan?",
+        "choices": [
+          "Electric public transport can operate in street space",
+          "Trams always run underground",
+          "Trams run without rails on the road",
+          "Every section is fully separated from road traffic"
+        ],
+        "explanation": "The photo shows street rails and overhead wires. Lviv and Hiroshima both have electric trams that can operate along city streets."
+      }
+    },
+    "observationJa": "石畳の道路に線路があり、上に架線が張られている。",
+    "observationEn": "Rails run through the paved street, with overhead wires above.",
+    "photoReview": {
+      "location": "Lviv Historic Centre",
+      "author": "Star61",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent7-20261210-tn-022",
+    "country": "tn",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sidi_Bou_Said_-_Tunisia.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tn-1.jpg",
+      "sha256": "ab58692dd605906fa9bc58fc5e5b2521fb3b403135c32c68fe8b0e13a0643101"
+    },
+    "prompt": "チュニジアのシディ・ブ・サイドと日本の都市の街路樹を比較する。写真で確認できる、夏の歩行環境に役立つ仕組みは？",
+    "choices": [
+      "街路樹がすべての雨を止める",
+      "木の枝葉が日射を遮り、日陰をつくる",
+      "街路樹が道路の傾きをなくす",
+      "木がすべての排気ガスを除去する"
+    ],
+    "correctIndex": 1,
+    "explanation": "写真では道路沿いの樹木が日陰をつくっています。日本でも街路樹による日射の遮蔽は歩行者の暑さ対策の一つです。気温への効果は樹種や配置などで変わります。",
+    "translations": {
+      "en": {
+        "prompt": "Compare the street trees in Sidi Bou Said, Tunisia, with those in Japanese cities. Which mechanism visible in the photo can improve walking conditions in summer?",
+        "choices": [
+          "Trees stop all rainfall",
+          "Branches and leaves block sunlight and create shade",
+          "Trees eliminate road slopes",
+          "Trees remove all exhaust gases"
+        ],
+        "explanation": "Roadside trees cast shade in the photo. Shading is also one heat-mitigation measure in Japan, though the temperature effect varies with species and layout."
+      }
+    },
+    "observationJa": "道路の両側に樹木があり、日陰が見える。",
+    "observationEn": "Trees line the road and cast visible shade.",
+    "photoReview": {
+      "location": "Sidi Bou Said",
+      "author": "DrFO.Jr.Tn",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent7-20261210-kw-023",
+    "country": "kw",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Az_Zaur_(town)_on_Failaka_Island,_Kuwait.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kw-2.jpg",
+      "sha256": "3580c4d4f1cd0cc389f5a1582f9a97c28c7e3e05dfb0fe97f7103b779cd6b87b"
+    },
+    "prompt": "クウェートのファイラカ島の街路の写真には破損した車が写っている。この一枚から島全体の現在の暮らしを説明する際、最も妥当な姿勢は？",
+    "choices": [
+      "全住民が同じ状況だと結論づける",
+      "写真の破損だけで原因と年代を断定する",
+      "撮影時期・場所を確認し、別の地域の記録や住民の話も調べる",
+      "車の色だけで住民の所得を推定する"
+    ],
+    "correctIndex": 2,
+    "explanation": "写真は特定の時期と場所の記録です。破損の理由や現在の島全体の状況には追加の資料が必要で、一枚で一般化することはできません。",
+    "translations": {
+      "en": {
+        "prompt": "A street photo from Kuwait's Failaka Island shows a damaged vehicle. What is the most appropriate approach before using it to describe life across the island today?",
+        "choices": [
+          "Conclude that every resident faces the same situation",
+          "Determine the cause and date of damage from the photo alone",
+          "Check when and where it was taken and consult records and residents elsewhere",
+          "Estimate residents' incomes from the vehicle's color"
+        ],
+        "explanation": "A photo records one place and time. The cause of the damage and present conditions across the island require additional evidence; one image cannot justify broad generalizations."
+      }
+    },
+    "observationJa": "道路沿いに窓ガラスなどが破損した車がある。",
+    "observationEn": "A vehicle with damaged windows is visible beside the road.",
+    "photoReview": {
+      "location": "Az Zaur on Failaka Island",
+      "author": "Photographer: Mosbatho",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent7-20261210-tl-024",
+    "country": "tl",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste_2.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tl-2.jpg",
+      "sha256": "9ced1cb6a20e58943f1b79c7f8a6c147bd0093181d192c804ec26ede077b9c05"
+    },
+    "prompt": "東ティモールのクリスト・レイ像の写真を使って現地の高校生と宗教文化について交流する。最も適切な質問は？",
+    "choices": [
+      "あなたの国の人は全員この像を信仰していますよね？",
+      "この像だけであなたの価値観は分かりますよね？",
+      "宗教行事はどの国でも同じですよね？",
+      "この像は地域の人々にどんな意味を持っていますか。人による違いもありますか？"
+    ],
+    "correctIndex": 3,
+    "explanation": "像は文化を知る入口になりますが、個人の信仰や価値観を決めつけることはできません。地域の人々の多様な解釈を尊重する質問が交流に適しています。",
+    "translations": {
+      "en": {
+        "prompt": "When discussing religious culture with students in Timor-Leste using this Cristo Rei statue photo, which question is most appropriate?",
+        "choices": [
+          "Everyone in your country worships this statue, right?",
+          "This statue tells me all your personal values, right?",
+          "Religious events are identical in every country, right?",
+          "What does this statue mean to local people, and do views differ among individuals?"
+        ],
+        "explanation": "A statue can open a cultural discussion, but it cannot establish an individual's beliefs or values. Respectful questions leave room for diverse interpretations."
+      }
+    },
+    "observationJa": "丘の上に両腕を広げた像が立っている。",
+    "observationEn": "A statue with outstretched arms stands above the hillside.",
+    "photoReview": {
+      "location": "Cristo Rei Dili Timor Leste 2",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "local-jpeg-visually-inspected-observation-matched",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]
