@@ -1,0 +1,779 @@
+[
+  {
+    "id": "tp-original-image-agent2-b06-au-001",
+    "country": "au",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "prompt": "サンゴしょうの さかなが、むなびれを うごかすとき、なにに やくだつ？",
+    "choices": [
+      "そらに くもを つくる",
+      "からだを いしに する",
+      "およぐ むきを かえる",
+      "うみの しおを なくす"
+    ],
+    "correctIndex": 2,
+    "explanation": "ひれは およぐ むきや からだの バランスを たもつのに やくだちます。",
+    "translations": {
+      "en": {
+        "prompt": "What can a reef fish use its pectoral fins for?",
+        "choices": [
+          "Making clouds",
+          "Turning into stone",
+          "Changing swimming direction",
+          "Removing sea salt"
+        ],
+        "explanation": "Fins help fish steer and balance."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acanthurus_lineatus_Flynn_Reef.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/au-2.jpg",
+      "sha256": "7110ffa7532dd8f5512eac8ded562929c5c23d5fad06316aeb496a5dcfb87399"
+    },
+    "observationJa": "オーストラリアの景観（Acanthurus lineatus Flynn Reef）",
+    "observationEn": "Acanthurus lineatus Flynn Reef",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/154/",
+    "photoReview": {
+      "location": "Acanthurus lineatus Flynn Reef",
+      "author": "Toby Hudson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent2-b06-ch-002",
+    "country": "ch",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "スイスの ベルンの まちを かこむ ように ながれる かわは、どんな かたち？",
+    "choices": [
+      "まっすぐな せんだけ",
+      "おおきく カーブしている",
+      "まるい みずたま",
+      "たての かべ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ベルンの まちの まわりでは かわが おおきく まがっています。",
+    "translations": {
+      "en": {
+        "prompt": "What shape does the river around the old city of Bern form?",
+        "choices": [
+          "Only a straight line",
+          "A large bend",
+          "A round droplet",
+          "A vertical wall"
+        ],
+        "explanation": "The river makes a large bend around the old city."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City_and_the_Aare_river_-_Bern,_Switzerland_-_panoramio.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ch-2.jpg",
+      "sha256": "7456b76133a4572e0ff00a921802903ff29695113667298637791baa85f9de3a"
+    },
+    "observationJa": "スイスの景観（Old City and the Aare river - Bern, Switzerland - panoramio）",
+    "observationEn": "Old City and the Aare river - Bern, Switzerland - panoramio",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/267/",
+    "photoReview": {
+      "location": "Old City and the Aare river - Bern, Switzerland - panoramio",
+      "author": "Sergey Ashmarin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b06-fi-003",
+    "country": "fi",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "prompt": "フィンランドと にほんが がいこうかんけいを むすんだのは 1919ねんです。100ねんの おいわいを したのは？",
+    "choices": [
+      "2019ねん",
+      "2009ねん",
+      "2029ねん",
+      "2119ねん"
+    ],
+    "correctIndex": 0,
+    "explanation": "1919に100を たすと2019です。",
+    "translations": {
+      "en": {
+        "prompt": "Japan and Finland established diplomatic relations in 1919. When did they celebrate 100 years of ties?",
+        "choices": [
+          "2019",
+          "2009",
+          "2029",
+          "2119"
+        ],
+        "explanation": "Adding 100 to 1919 gives 2019."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wanhaa_Raumaa_Old_Rauma.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fi-2.jpg",
+      "sha256": "1de0dd78ada553af79c56f81af9090ee66a27fd91e38fb1e38c18cb6713214ad"
+    },
+    "observationJa": "ラウマ旧市街",
+    "observationEn": "Old Rauma",
+    "contentSourceUrl": "https://www.mofa.go.jp/region/europe/finland/data.html",
+    "photoReview": {
+      "location": "Old Rauma",
+      "author": "Pöllö",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b06-se-004",
+    "country": "se",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "prompt": "スウェーデンの きゅうでんの しゃしんを みずの うえから とる とき、のりものを えいごで boat と いいます。boat は なに？",
+    "choices": [
+      "じてんしゃ",
+      "でんしゃ",
+      "ひこうき",
+      "ふね"
+    ],
+    "correctIndex": 3,
+    "explanation": "boat は みずの うえを すすむ のりものです。",
+    "translations": {
+      "en": {
+        "prompt": "You photograph a Swedish palace from a boat. What is a boat?",
+        "choices": [
+          "A bicycle",
+          "A train",
+          "An airplane",
+          "A watercraft"
+        ],
+        "explanation": "A boat travels on water."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholm_Sweden_Royal-Domain-of_Drottningholm-02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/se-2.jpg",
+      "sha256": "a362aaae5ee4d3a8cf208ce9914061d94daeba9de45a7630967086ec747754fb"
+    },
+    "observationJa": "スウェーデンの景観（Stockholm Sweden Royal-Domain-of Drottningholm-02）",
+    "observationEn": "Stockholm Sweden Royal-Domain-of Drottningholm-02",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/559/",
+    "photoReview": {
+      "location": "Stockholm Sweden Royal-Domain-of Drottningholm-02",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b06-gr-005",
+    "country": "gr",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "prompt": "ギリシャの メテオラを みる よていで、9じ40ぷんから 50ぷん けんがくします。おわるのは？",
+    "choices": [
+      "10じ10ぷん",
+      "10じ40ぷん",
+      "10じ30ぷん",
+      "11じ30ぷん"
+    ],
+    "correctIndex": 2,
+    "explanation": "9じ40ぷんから20ぷんで10じ、あと30ぷんで10じ30ぷんです。",
+    "translations": {
+      "en": {
+        "prompt": "A planned visit to Meteora starts at 9:40 and lasts 50 minutes. When does it end?",
+        "choices": [
+          "10:10",
+          "10:40",
+          "10:30",
+          "11:30"
+        ],
+        "explanation": "Twenty minutes takes you to 10:00, then thirty more to 10:30."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meteora_-Greece-_Kalambaka.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gr-2.jpg",
+      "sha256": "4921c6c2a9a85d435148fa2add5846accce124332eb37ad74df962c83714e8e4"
+    },
+    "observationJa": "メテオラ",
+    "observationEn": "Meteora",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/455/",
+    "photoReview": {
+      "location": "Meteora",
+      "author": "Dimitris9444",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b06-mx-006",
+    "country": "mx",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "テオティワカンの ピラミッドは、うえに むかって どんな かたちに なっていますか？",
+    "choices": [
+      "だんだん ひろくなる",
+      "だんだん せまくなる",
+      "ずっと おなじ はば",
+      "ぜんぶ まるい"
+    ],
+    "correctIndex": 1,
+    "explanation": "したが ひろく、うえに むかって せまくなる かたちです。",
+    "translations": {
+      "en": {
+        "prompt": "How does the pyramid shape at Teotihuacan change toward the top?",
+        "choices": [
+          "It becomes wider",
+          "It becomes narrower",
+          "It stays the same width",
+          "It is entirely round"
+        ],
+        "explanation": "The base is wide and the structure narrows upward."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teotihuacan_Mexico.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mx-2.jpg",
+      "sha256": "6d6d4c1bf81f16b65ac3492aac4c298a8dea587c88fa5d1baa7c321da7d85594"
+    },
+    "observationJa": "テオティワカン",
+    "observationEn": "Teotihuacan",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/414/",
+    "photoReview": {
+      "location": "Teotihuacan",
+      "author": "MongeNajera",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b06-mx-007",
+    "country": "mx",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "チチェン・イッツァはセノーテと呼ばれる自然のくぼ地の近くに発展しました。セノーテは生活に必要な何の供給源だった？",
+    "choices": [
+      "水",
+      "鉄鉱石",
+      "石炭",
+      "木材"
+    ],
+    "correctIndex": 0,
+    "explanation": "石灰岩地帯の自然のくぼ地には地下水が現れることがあり、生活用水に利用されました。",
+    "translations": {
+      "en": {
+        "prompt": "Chichen Itza developed near natural cavities called cenotes. What vital resource did they supply?",
+        "choices": [
+          "Water",
+          "Iron ore",
+          "Coal",
+          "Timber"
+        ],
+        "explanation": "Cenotes expose groundwater that can supply water for daily life."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_Mexico.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mx-1.jpg",
+      "sha256": "bb0eb633642d8c65cadd675878fbbb76829c9c5adccdeb2e0c7bfcd01ca24263"
+    },
+    "observationJa": "チチェン・イッツァ",
+    "observationEn": "Chichén Itzá",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/483/",
+    "photoReview": {
+      "location": "Chichén Itzá",
+      "author": "RachLWard",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b06-no-008",
+    "country": "no",
+    "gradeBand": "middle",
+    "domain": "place",
+    "prompt": "ノルウェー西部のフィヨルドでは支流の谷が本流の深い谷より高い位置で終わり、滝ができることがあります。この地形は？",
+    "choices": [
+      "三角州",
+      "砂州",
+      "カルデラ",
+      "懸谷"
+    ],
+    "correctIndex": 3,
+    "explanation": "氷河の侵食で本流の谷がより深くなると、支流の谷との高低差が残ります。",
+    "translations": {
+      "en": {
+        "prompt": "In western Norway, tributary valleys may end high above a deeper fjord valley, forming waterfalls. What is this landform called?",
+        "choices": [
+          "Delta",
+          "Sandbar",
+          "Caldera",
+          "Hanging valley"
+        ],
+        "explanation": "Unequal glacial erosion can leave a tributary valley above the main valley."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_Norwegian_Fjords_%E2%80%93_Geirangerfjord_and_N%C3%A6r%C3%B8yfjord-113748.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/no-2.jpg",
+      "sha256": "18927cadaf08d445163f253816364eac7159357a82949cbfc620a45305c0c661"
+    },
+    "observationJa": "ノルウェーの景観（West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113748）",
+    "observationEn": "West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113748",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1195/",
+    "photoReview": {
+      "location": "West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113748",
+      "author": "Vesna Vujicic-Lugassy",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b06-fi-009",
+    "country": "fi",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "ラウマ旧市街では建物が建て替えられた後も、中世以来の何が残っている？",
+    "choices": [
+      "地下鉄路線",
+      "高速道路網",
+      "街路や区画の構成",
+      "空港の滑走路"
+    ],
+    "correctIndex": 2,
+    "explanation": "中世に由来する不規則な街路や敷地の配置が維持されています。",
+    "translations": {
+      "en": {
+        "prompt": "What feature of Old Rauma survives from medieval times despite rebuilding?",
+        "choices": [
+          "Subway routes",
+          "Motorway networks",
+          "The layout of streets and plots",
+          "Airport runways"
+        ],
+        "explanation": "The irregular medieval street and plot layout survives."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wanhaa_Raumaa_Old_Rauma.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fi-2.jpg",
+      "sha256": "1de0dd78ada553af79c56f81af9090ee66a27fd91e38fb1e38c18cb6713214ad"
+    },
+    "observationJa": "ラウマ旧市街",
+    "observationEn": "Old Rauma",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/582/",
+    "photoReview": {
+      "location": "Old Rauma",
+      "author": "Pöllö",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b06-se-010",
+    "country": "se",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "ドロットニングホルム宮殿の敷地には1766年の劇場が残っています。劇場は何を行う施設？",
+    "choices": [
+      "鉱石の採掘",
+      "演劇や舞台芸術の上演",
+      "船の修理",
+      "天体の観測"
+    ],
+    "correctIndex": 1,
+    "explanation": "宮殿劇場は宮廷の舞台芸術の歴史を伝えています。",
+    "translations": {
+      "en": {
+        "prompt": "The grounds of Drottningholm preserve a theater built in 1766. What was the theater used for?",
+        "choices": [
+          "Mining ore",
+          "Performing plays and stage arts",
+          "Repairing ships",
+          "Observing stars"
+        ],
+        "explanation": "The court theater preserves the history of royal performing arts."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholm_Sweden_Royal-Domain-of_Drottningholm-03.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/se-1.jpg",
+      "sha256": "7835a8bca3a1d440aaf3f74d01be092f18a9f37277a7051cd11fa35ab0ec64da"
+    },
+    "observationJa": "スウェーデンの景観（Stockholm Sweden Royal-Domain-of Drottningholm-03）",
+    "observationEn": "Stockholm Sweden Royal-Domain-of Drottningholm-03",
+    "contentSourceUrl": "https://whc.unesco.org/en/documents/103985",
+    "photoReview": {
+      "location": "Stockholm Sweden Royal-Domain-of Drottningholm-03",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b06-nz-011",
+    "country": "nz",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "prompt": "トンガリロがあるニュージーランドの北島では、温泉で知られるロトルアが日本の都市と姉妹都市提携をしています。その都市は？",
+    "choices": [
+      "別府市",
+      "旭川市",
+      "松江市",
+      "高松市"
+    ],
+    "correctIndex": 0,
+    "explanation": "ロトルアと大分県別府市は1987年に姉妹都市となりました。",
+    "translations": {
+      "en": {
+        "prompt": "Rotorua, on New Zealand's North Island like Tongariro, is known for hot springs. Which Japanese city is its sister city?",
+        "choices": [
+          "Beppu",
+          "Asahikawa",
+          "Matsue",
+          "Takamatsu"
+        ],
+        "explanation": "Rotorua and Beppu became sister cities in 1987."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_in_Tongariro_National_Park_08.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nz-1.jpg",
+      "sha256": "bb9a9c0c4c1fd455229398c44f7bf4f4446c7f3d3080b53bc31ed42f240a30cb"
+    },
+    "observationJa": "ニュージーランドの景観（Landscape in Tongariro National Park 08）",
+    "observationEn": "Landscape in Tongariro National Park 08",
+    "contentSourceUrl": "https://www.mfat.govt.nz/en/countries-and-regions/asia/japan/new-zealand-embassy/sister-city-and-friendly-city-links",
+    "photoReview": {
+      "location": "Landscape in Tongariro National Park 08",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b06-ch-012",
+    "country": "ch",
+    "gradeBand": "middle",
+    "domain": "language",
+    "prompt": "ベルン旧市街の建物を支えるアーチが連続した通路は英語で arcade と呼ばれます。この文脈で arcade は何を指す？",
+    "choices": [
+      "川を渡る船",
+      "時計の歯車",
+      "建物の煙突",
+      "連続するアーチのある通路"
+    ],
+    "correctIndex": 3,
+    "explanation": "arcade は建築ではアーチが並ぶ通路を意味します。",
+    "translations": {
+      "en": {
+        "prompt": "In descriptions of Bern's architecture, what does arcade mean?",
+        "choices": [
+          "A boat crossing a river",
+          "A clock gear",
+          "A chimney",
+          "A passage with a series of arches"
+        ],
+        "explanation": "An architectural arcade is a series of arches forming a passage."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC_0011%2B0_%2B1_-1_tonemapped3.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ch-1.jpg",
+      "sha256": "3d22e5ae8f4b91491d561da148a24c6526d4e96ad8c8108aef0fff792ccd0d4b"
+    },
+    "observationJa": "スイスの景観（DSC 0011+0 +1 -1 tonemapped3）",
+    "observationEn": "DSC 0011+0 +1 -1 tonemapped3",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/267/",
+    "photoReview": {
+      "location": "DSC 0011+0 +1 -1 tonemapped3",
+      "author": "Hyperplane",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b06-mx-013",
+    "country": "mx",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "テオティワカンではサン・フアン川の流路を変え、都市の大通りと交差させました。この事例が示す都市計画の特徴は？",
+    "choices": [
+      "河川を一切利用しなかった",
+      "すべての道路を地下に設置した",
+      "自然の水系を都市設計に組み込んだ",
+      "都市の建物をすべて移動式にした"
+    ],
+    "correctIndex": 2,
+    "explanation": "川の流路を調整し、自然地形と都市の構造を組み合わせました。",
+    "translations": {
+      "en": {
+        "prompt": "Teotihuacan altered the San Juan River to cross a major avenue. What does this demonstrate about its urban planning?",
+        "choices": [
+          "Rivers were never used",
+          "All streets were underground",
+          "Natural waterways were incorporated into urban design",
+          "All buildings were movable"
+        ],
+        "explanation": "The city integrated natural features into its planned layout."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teotihuacan_Mexico.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mx-2.jpg",
+      "sha256": "6d6d4c1bf81f16b65ac3492aac4c298a8dea587c88fa5d1baa7c321da7d85594"
+    },
+    "observationJa": "テオティワカン",
+    "observationEn": "Teotihuacan",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/414/",
+    "photoReview": {
+      "location": "Teotihuacan",
+      "author": "MongeNajera",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent2-b06-nz-014",
+    "country": "nz",
+    "gradeBand": "high",
+    "domain": "time",
+    "prompt": "トンガリロ国立公園は1993年に文化的景観の基準で世界遺産に登録されました。この年から30年が経過したのは何年？",
+    "choices": [
+      "2013年",
+      "2023年",
+      "2033年",
+      "2003年"
+    ],
+    "correctIndex": 1,
+    "explanation": "1993＋30＝2023年です。",
+    "translations": {
+      "en": {
+        "prompt": "Tongariro gained World Heritage cultural landscape recognition in 1993. When had 30 years elapsed?",
+        "choices": [
+          "2013",
+          "2023",
+          "2033",
+          "2003"
+        ],
+        "explanation": "1993 plus 30 equals 2023."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_in_Tongariro_National_Park_03.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nz-2.jpg",
+      "sha256": "b6c33f4adfef0d846a31acd28763dcb677d9f3a99c4581ffdce2bdde6d6cbe47"
+    },
+    "observationJa": "ニュージーランドの景観（Landscape in Tongariro National Park 03）",
+    "observationEn": "Landscape in Tongariro National Park 03",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/421/",
+    "photoReview": {
+      "location": "Landscape in Tongariro National Park 03",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b06-ca-015",
+    "country": "ca",
+    "gradeBand": "high",
+    "domain": "place",
+    "prompt": "カナディアンロッキーの世界遺産にはバージェス頁岩の化石産地も含まれます。ここに豊富に保存されている化石はどの時代の生物？",
+    "choices": [
+      "カンブリア紀の海洋生物",
+      "ジュラ紀の陸上恐竜",
+      "第四紀のマンモス",
+      "白亜紀の陸上植物のみ"
+    ],
+    "correctIndex": 0,
+    "explanation": "バージェス頁岩にはカンブリア紀の海洋生物の化石が豊富に保存されています。",
+    "translations": {
+      "en": {
+        "prompt": "The Canadian Rocky Mountain Parks include the Burgess Shale fossil site. Which fossils are especially abundant there?",
+        "choices": [
+          "Cambrian marine organisms",
+          "Jurassic land dinosaurs",
+          "Quaternary mammoths",
+          "Only Cretaceous land plants"
+        ],
+        "explanation": "The Burgess Shale preserves abundant Cambrian marine fossils."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banff_National_Park_(AB,_Canada),_Lake_Louise_--_2022_--_2211.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ca-2.jpg",
+      "sha256": "da4e44a00f297ba5804ad044315e2c3fe2483cad319729f19ffc6d1facad4cd9"
+    },
+    "observationJa": "カナダの景観（Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211）",
+    "observationEn": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/304/",
+    "photoReview": {
+      "location": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b06-mx-016",
+    "country": "mx",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "prompt": "日本出身の考古学者・杉山三郎氏が長年研究してきた、写真のメキシコの古代都市は？",
+    "choices": [
+      "ポンペイ",
+      "ペトラ",
+      "カルタゴ",
+      "テオティワカン"
+    ],
+    "correctIndex": 3,
+    "explanation": "杉山氏はテオティワカンの考古学研究に貢献し、メキシコ政府の文化省もその功績を紹介しています。",
+    "translations": {
+      "en": {
+        "prompt": "Which ancient Mexican city in the photograph has Japanese-born archaeologist Saburo Sugiyama studied extensively?",
+        "choices": [
+          "Pompeii",
+          "Petra",
+          "Carthage",
+          "Teotihuacan"
+        ],
+        "explanation": "Sugiyama has contributed significantly to archaeological research at Teotihuacan."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teotihuacan_Mexico.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mx-2.jpg",
+      "sha256": "6d6d4c1bf81f16b65ac3492aac4c298a8dea587c88fa5d1baa7c321da7d85594"
+    },
+    "observationJa": "テオティワカン",
+    "observationEn": "Teotihuacan",
+    "contentSourceUrl": "https://www.gob.mx/cultura/prensa/japon-reconocio-el-trabajo-del-arqueologo-saburo-sugiyama-en-mexico?idiom=es",
+    "photoReview": {
+      "location": "Teotihuacan",
+      "author": "MongeNajera",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b06-it-017",
+    "country": "it",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "ヴェネツィアの運河に面する歴史的建物を保全する際、海面が上昇した場合に同じ高さの建物の入口で増える可能性がある現象は？",
+    "choices": [
+      "建材の融点",
+      "地球の自転速度",
+      "浸水の頻度",
+      "運河の水の沸点"
+    ],
+    "correctIndex": 2,
+    "explanation": "水位が高くなると入口の高さを超える機会が増え、浸水の危険性が高まります。",
+    "translations": {
+      "en": {
+        "prompt": "If sea level rises in Venice, what may increase at building entrances that remain at the same elevation?",
+        "choices": [
+          "Melting point of materials",
+          "Earth's rotation speed",
+          "Frequency of flooding",
+          "Boiling point of canal water"
+        ],
+        "explanation": "Higher water levels can make flooding more frequent."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venezia_Venice_Italy_-_Creative_Commons_by_gnuckx.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/it-2.jpg",
+      "sha256": "fc84391f764746fe31179e50d3cebf95fd277f423b0f4f95b1bb434ea5f73bee"
+    },
+    "observationJa": "ヴェネツィアと潟",
+    "observationEn": "Venice and Its Lagoon",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/394/",
+    "photoReview": {
+      "location": "Venice and Its Lagoon",
+      "author": "gnuckx",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent2-b06-gr-018",
+    "country": "gr",
+    "gradeBand": "high",
+    "domain": "language",
+    "prompt": "メテオラの修道院の歴史を説明する英語で retreat と表現するとき、宗教的文脈での意味は？",
+    "choices": [
+      "軍事用の新型機械",
+      "日常から離れ静かに祈る場や期間",
+      "都市間の高速道路",
+      "商品の割引販売"
+    ],
+    "correctIndex": 1,
+    "explanation": "retreat は日常から離れて祈りや内省を行う場所や期間を指すことがあります。",
+    "translations": {
+      "en": {
+        "prompt": "In the religious context of Meteora, what can retreat mean?",
+        "choices": [
+          "A new military machine",
+          "A place or period for withdrawal and reflection",
+          "An intercity motorway",
+          "A discount sale"
+        ],
+        "explanation": "A retreat can provide a setting for prayer and reflection away from daily life."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meteora_-Greece-_Kalambaka.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gr-2.jpg",
+      "sha256": "4921c6c2a9a85d435148fa2add5846accce124332eb37ad74df962c83714e8e4"
+    },
+    "observationJa": "メテオラ",
+    "observationEn": "Meteora",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/455/",
+    "photoReview": {
+      "location": "Meteora",
+      "author": "Dimitris9444",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]
