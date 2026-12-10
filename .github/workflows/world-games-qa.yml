@@ -38,7 +38,7 @@ jobs:
           node-version: '24'
       - run: npm ci
       - run: node --test tests/worldGameEngine.test.mjs tests/worldBattleRoom.test.mjs tests/worldBattleService.test.mjs tests/worldGameLanguage.test.mjs tests/worldGameAiaAuthoring.test.mjs
-      - run: node --test tests/battleRush.test.mjs
+      - run: node --test tests/battleRush.test.mjs tests/battlePremium.test.mjs tests/battleRoleDashboard.test.mjs tests/battleGuidedSetup.test.mjs
       - run: node --check cloudflare/timepalette-battle-rush-api/src/index.js
       - run: node --check cloudflare/timepalette-battle-api/src/index.js
       - run: node scripts/qa-aia-bilingual.mjs --plan
