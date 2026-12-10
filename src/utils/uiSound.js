@@ -248,6 +248,11 @@ function scheduleSound(
       break;
 
 
+    case 'mascotSelect':
+      // A short two-note confirmation, intentionally quieter than a victory fanfare.
+      createTone(context,{frequency:783.99,duration:.16,gain:.045,attack:.008,type:'triangle'});
+      createTone(context,{frequency:1046.5,start:.075,duration:.23,gain:.04,attack:.01,type:'sine'});
+      break;
     case 'collectionPop':
       // A rounded, audible pop with a bright bell overtone.
       createTone(context,{frequency:430,endFrequency:690,duration:.13,gain:.065,attack:.008,type:'sine'});

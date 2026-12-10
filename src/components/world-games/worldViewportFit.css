@@ -73,3 +73,28 @@
  .wg-arcade.wg-theme-journey .wj-showcase-question .wj-question-prompt>small,.wj-prompt-label{flex:none}
  .wg-arcade.wg-theme-journey .wj-showcase-question>.wg-options{position:relative;z-index:1;margin:0;flex:none;padding-bottom:4px}
 }
+
+/* Journey STEP 5: devote the available height to the characters, not the banner. */
+.wg-arcade .wg-setup-overlay .wg-quick-wizard.wg-journey-setup-v2.wg-quick-confirm .wg-wizard-head{height:clamp(72px,12dvh,102px)!important;min-height:0!important;max-height:102px!important;box-sizing:border-box;padding:7px 14px!important;flex:0 0 auto!important}
+.wg-arcade .wg-setup-overlay .wg-journey-setup-v2.wg-quick-confirm .wg-wizard-head h2{font-size:clamp(22px,3.2dvh,34px)!important}
+.wg-arcade .wg-setup-overlay .wg-journey-setup-v2.wg-quick-confirm .wj-departure-art{height:100%;bottom:0;width:min(48%,570px)}
+.wg-arcade .wg-setup-overlay .wg-journey-setup-v2.wg-quick-confirm .wj-compact-summary{padding:5px 8px;gap:4px}
+.wg-arcade .wg-setup-overlay .wg-journey-setup-v2.wg-quick-confirm .wj-compact-summary span{padding:3px 6px}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard.wg-quick-confirm .wj-mascot-team{padding:8px;min-width:0}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard.wg-quick-confirm .wj-mascot-team-body{grid-template-columns:minmax(0,36%) minmax(0,1fr);gap:8px}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard.wg-quick-confirm .wj-mascot-hero{gap:6px;position:relative;isolation:isolate;align-self:stretch;justify-content:center}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard.wg-quick-confirm .wj-mascot-hero::before{content:'';position:absolute;inset:5% 0 15%;background:radial-gradient(ellipse,#ffffffce 0%,#ffffff40 42%,transparent 73%);z-index:-1;pointer-events:none}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard.wg-quick-confirm .wj-mascot-hero .wj-mascot-art{width:100%;height:auto;max-height:clamp(132px,32dvh,285px);aspect-ratio:1;animation:wj-mascot-selected-pop .42s cubic-bezier(.18,.8,.28,1.25) both;filter:drop-shadow(0 5px 3px #164b7e35)}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard.wg-quick-confirm .wj-mascot-hero>b{font-size:clamp(12px,1.5vw,20px);white-space:normal;overflow-wrap:anywhere}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard.wg-quick-confirm .wj-mascot-options{grid-template-columns:repeat(4,minmax(0,1fr));max-height:clamp(220px,46dvh,410px);gap:5px;padding:4px;overflow-y:auto;scrollbar-gutter:stable}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard.wg-quick-confirm .wj-mascot-options button{min-height:0;height:auto;padding:3px!important;gap:2px;transition:background .18s,border-color .18s,box-shadow .18s}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard.wg-quick-confirm .wj-mascot-options .wj-mascot-art{width:100%;height:clamp(56px,9.4dvh,84px);max-height:none;aspect-ratio:1;flex:none}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard.wg-quick-confirm .wj-mascot-options small{font-size:clamp(10px,1vw,14px);line-height:1.2}
+.wj-mascot-options button[aria-pressed=true] .wj-mascot-art{animation:wj-mascot-selected-pop .35s ease-out both}
+.wj-mascot-options button:focus-visible{outline:3px solid #154f9e!important;outline-offset:1px}
+.wj-join-mascots{max-height:min(48dvh,420px)}.wj-join-mascots button{min-height:80px}.wj-join-mascots .wj-mascot-art{width:100%;height:64px;max-height:none}
+@keyframes wj-mascot-selected-pop{0%{transform:scale(.84) translateY(4px)}65%{transform:scale(1.07) translateY(-3px)}100%{transform:scale(1) translateY(0)}}
+@media(min-width:1350px){.wg-arcade .wg-setup-overlay .wg-quick-wizard.wg-quick-confirm .wj-mascot-teams:not(:has(> :nth-child(3))) .wj-mascot-options{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(min-width:721px){.wg-arcade .wg-setup-overlay .wg-quick-wizard.wg-quick-confirm .wj-mascot-teams:has(> :nth-child(3)) .wj-mascot-options{max-height:clamp(126px,24dvh,220px)}.wg-arcade .wg-setup-overlay .wg-quick-wizard.wg-quick-confirm .wj-mascot-teams:has(> :nth-child(3)) .wj-mascot-hero .wj-mascot-art{max-height:clamp(84px,17dvh,155px)}}
+@media(max-width:720px){.wg-arcade .wg-setup-overlay .wg-quick-wizard.wg-quick-confirm .wj-mascot-team-body{grid-template-columns:minmax(0,30%) minmax(0,1fr)}.wg-arcade .wg-setup-overlay .wg-quick-wizard.wg-quick-confirm .wj-mascot-options{max-height:clamp(140px,30dvh,260px)}.wg-arcade .wg-setup-overlay .wg-quick-wizard.wg-quick-confirm .wj-mascot-options .wj-mascot-art{height:clamp(42px,8dvh,65px)}}
+@media(prefers-reduced-motion:reduce){.wg-arcade .wg-setup-overlay .wg-quick-wizard.wg-quick-confirm .wj-mascot-hero .wj-mascot-art,.wj-mascot-options button[aria-pressed=true] .wj-mascot-art{animation:none!important}}
