@@ -23,7 +23,7 @@ const aliases={
 export const normalizeCountryText=value=>String(value||'').normalize('NFKC').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').normalize('NFC').replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-96)).replace(/[’'・]/g,'').replace(/[-‐‑–—]/g,' ').replace(/\s+/g,' ').trim();
 export const countryAliases=c=>[c.nameJa,c.nameEn,...(aliases[c.iso]||[])].filter(Boolean);
 export const countrySortKey=c=>normalizeCountryText(({jp:'にほん',kr:'かんこく',kp:'きたちょうせん',cn:'ちゅうごく',tw:'たいわん',za:'みなみあふりか',ss:'みなみすーだん',mk:'きたまけどにあ',gq:'せきどうぎにあ',cf:'ちゅうおうあふりか',tl:'ひがしてぃもーる'})[c.iso]||c.nameJa);
-export function matchSpokenCountries(value,countries,language='ja'){
+export function matchSpokenCountries(value,countries){
  const source=normalizeCountryText(value);
  const candidates=countries.flatMap(c=>countryAliases(c).map(label=>({iso:c.iso,label:normalizeCountryText(label)}))).filter(c=>c.label.length>1).sort((a,b)=>b.label.length-a.label.length);
  const found=[];
@@ -40,7 +40,7 @@ export function matchSpokenCountries(value,countries,language='ja'){
 }
 export const COLLECTION_KEY='timepalette.worldCollections.v1';
 export function sanitizeCollectionIds(ids,countries){const valid=new Set(countries.map(c=>c.iso));return [...new Set(Array.isArray(ids)?ids:[])].filter(id=>valid.has(id));}
-export function readCollections(countries,storage=globalThis.localStorage){
- try{const data=JSON.parse(storage.getItem(COLLECTION_KEY)||'[]');return (Array.isArray(data)?data:[]).filter(x=>x&&typeof x.id==='string'&&typeof x.name==='string').map(x=>({...x,ids:sanitizeCollectionIds(x.ids,countries)})).filter(x=>x.ids.length);}catch{return [];}
+export function readCollections(countries,storage){
+ try{const data=JSON.parse((storage||globalThis.localStorage).getItem(COLLECTION_KEY)||'[]');return (Array.isArray(data)?data:[]).filter(x=>x&&typeof x.id==='string'&&typeof x.name==='string').map(x=>({...x,ids:sanitizeCollectionIds(x.ids,countries)})).filter(x=>x.ids.length);}catch{return [];}
 }
-export function writeCollections(collections,storage=globalThis.localStorage){try{storage.setItem(COLLECTION_KEY,JSON.stringify(collections));return true;}catch{return false;}}
+export function writeCollections(collections,storage=globalThis.localStorage){try{(storage||globalThis.localStorage).setItem(COLLECTION_KEY,JSON.stringify(collections));return true;}catch{return false;}}
