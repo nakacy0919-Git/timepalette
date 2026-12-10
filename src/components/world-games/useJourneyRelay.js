@@ -10,7 +10,7 @@ import {publicGame,restoreGame,acceptsJourneyAction,applyJourneyAction} from '..
 const messages={name_required:'チーム名を入力してください。',roster_changed:'参加チームが変わりました。確認して再度開始してください。',room_unavailable:'ルームが終了したか、コードが違います。',room_full:'参加枠が満員です。ホストに空き枠を確認してください。',room_started:'ゲームがすでに開始されています。',room_not_ready:'参加者を確認してください。',stale_action:'ゲームの進行が更新されました。',relay_unavailable:'通信サービスに接続できません。再試行してください。'};
 const token=()=>Array.from(crypto.getRandomValues(new Uint8Array(32)),x=>x.toString(16).padStart(2,'0')).join('');
 async function request(op,session,extra={}){
- const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),30000);
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
  try{
   const response=await fetch(JOURNEY_ENDPOINT?JOURNEY_ENDPOINT+'/room':'/api/journey-room',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op,...session,...extra}),signal:controller.signal,cache:'no-store'});
   const data=await response.json();if(!response.ok||!data.ok){const e=Error(messages[data.error]||'通信に失敗しました。再試行してください。');e.status=response.status;e.code=data.error;throw e;}
@@ -94,6 +94,11 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
    const data=await request('poll',s);
    if(id!==epoch.current)return;
    applyView(data);
+   const wait=submitted.current;
+   if(data.role==='guest'&&wait&&!acting.current&&Date.now()-wait.sentAt>8000){
+    wait.sentAt=Date.now();setNotice('回答を同期中です。再接続しています…');
+    try{await request('action',s,{id:wait.id,action:wait.action});}catch(err){if(id!==epoch.current)return;if(err.status===400||err.status===403||err.status===404){submitted.current=null;setBusy(false);setNotice(err.message);}}
+   }
    if(data.role==='host'){
     const ids=[];
     for(const a of data.actions||[]){ids.push(a.id);if(!seen.current.has(a.id)){seen.current.add(a.id);actHost(a.action,a.team,a.id);}}
@@ -105,8 +110,9 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
    if(e.status===404||e.status===403){signalRef.current?.close();signalRef.current=null;fail(e.message);return;}
    setNotice('通信が不安定です。自動で再接続しています…');
   }finally{if(id===epoch.current)pollRunning.current=false;}
-  if(id===epoch.current&&!(roomRef.current?.role==='guest'&&gameRef.current?.phase==='finished'))pollTimer.current=setTimeout(()=>poll(id),pollAgain.current?0:signalRef.current?.connected()?30000:document.hidden||gameRef.current?.phase==='finished'?3500:gameRef.current?850:1200);
+  if(id===epoch.current&&!(roomRef.current?.role==='guest'&&gameRef.current?.phase==='finished'))pollTimer.current=setTimeout(()=>poll(id),pollAgain.current?0:submitted.current?700:document.hidden||gameRef.current?.phase==='finished'?3500:signalRef.current?.connected()?2500:gameRef.current?850:1200);
  };
+ useEffect(()=>{const wake=()=>{if(session.current&&(!document.hidden||navigator.onLine))void poll(epoch.current);};window.addEventListener('online',wake);document.addEventListener('visibilitychange',wake);return()=>{window.removeEventListener('online',wake);document.removeEventListener('visibilitychange',wake);};},[]);
  const enter=async(role,code,teamCount,hostPlays=true,name='',mascot=null)=>{
   reset();const id=epoch.current,s={token:token(),...(code?{code}:{})};
   update({role,code:code||'------',status:'connecting',teamCount,hostPlays,people:[],team:null});setBusy(true);
@@ -145,9 +151,9 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
   const msg={type,round:g.round,phase:g.phase,...extra};
   if(roomRef.current?.role==='host'){if(roomRef.current.hostPlays===true&&g.turn===0)actHost(msg,0);return;}
   if(roomRef.current?.role!=='guest'||roomRef.current.status!=='ready'||roomRef.current.team!==g.turn||acting.current||submitted.current||!session.current)return;
-  const id=crypto.randomUUID(),s=session.current,e=epoch.current;submitted.current={id,round:g.round,phase:g.phase,turn:g.turn};acting.current=true;setBusy(true);
+  const id=crypto.randomUUID(),s=session.current,e=epoch.current;submitted.current={id,round:g.round,phase:g.phase,turn:g.turn,action:msg,sentAt:Date.now()};acting.current=true;setBusy(true);
   try{try{await request('action',s,{id,action:msg});}catch(err){if(err.status&&err.status<500)throw err;await request('action',s,{id,action:msg});}}
-  catch(err){if(e===epoch.current&&submitted.current?.id===id){submitted.current=null;setBusy(false);setNotice(err.message);}}
+  catch(err){if(e===epoch.current&&submitted.current?.id===id){if(err.status===400||err.status===403||err.status===404){submitted.current=null;setBusy(false);setNotice(err.message);}else{setNotice('回答を同期中です。自動で再接続しています…');void poll(e);}}}
   finally{if(e===epoch.current)acting.current=false;}
  };
  return {room,notice,roll,busy,openHost,join,approve,remove,lock,unlock,close,action,canControl:!room||(room.status==='ready'&&!busy&&!roll&&(room.role==='host'?room.hostPlays===true&&game?.turn===0:room.role==='guest'&&room.team===game?.turn))};
