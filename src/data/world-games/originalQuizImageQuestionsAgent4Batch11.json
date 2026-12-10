@@ -95,22 +95,22 @@
       "deliveryUrl": "/geography/photos/ba.jpg",
       "sha256": "d632fb96b6333c7beb1c82c6f2d5cf726d815d2d51e16e622cd7aaa2ff18165b"
     },
-    "prompt": "しゃしんの はしの したの、まがった かたちは どれに にている？",
+    "prompt": "しゃしんの はしの したの あきは、どんな かたち？",
     "choices": [
       "まっすぐな せん",
       "しかく",
-      "はんぶんの まる",
+      "アーチの ような まがった かたち",
       "さんかく"
     ],
     "correctIndex": 2,
     "explanation": "モスタルの はしには、まるく まがった アーチが ある。",
     "translations": {
       "en": {
-        "prompt": "What shape does the curved opening below the bridge most resemble?",
+        "prompt": "What shape is the opening below the bridge?",
         "choices": [
           "A straight line",
           "A square",
-          "A semicircle",
+          "A curved arch",
           "A triangle"
         ],
         "explanation": "The bridge has a curved arch."
@@ -138,25 +138,25 @@
       "deliveryUrl": "/geography/photos197/be-2.jpg",
       "sha256": "7b78dc4513da52f667d1363c1ddeff425780390ee9d31586bedc012add84564c"
     },
-    "prompt": "しゃしんの ように、そらが くらく なり、たてものに あかりが ついて います。いちばん あてはまる じかんは？",
+    "prompt": "しゃしんの ひろばは たてものに あかりが ついて います。この けしきは いつの ものに ちかい？",
     "choices": [
-      "ひるの 12じ",
-      "あさの 10じ",
-      "ごごの 2じ",
-      "よるの 10じ"
+      "あさ",
+      "ひる",
+      "ごごの はやい じかん",
+      "よる"
     ],
     "correctIndex": 3,
-    "explanation": "くらい そらと たてものの あかりは、よるの けしきを しめす てがかり。",
+    "explanation": "たてものが あかりで てらされている よるの けしき。しゃしんだけでは せいかくな じこくは わからない。",
     "translations": {
       "en": {
-        "prompt": "The sky is dark and the buildings are lit. Which time best fits this photograph?",
+        "prompt": "The buildings in the square are illuminated. Which part of the day best fits the photograph?",
         "choices": [
-          "12 noon",
-          "10 a.m.",
-          "2 p.m.",
-          "10 p.m."
+          "Morning",
+          "Noon",
+          "Early afternoon",
+          "Night"
         ],
-        "explanation": "A dark sky and illuminated buildings are clues to nighttime; the exact time cannot be determined from the photo."
+        "explanation": "This is a night view of illuminated buildings; the exact time cannot be determined from the photograph."
       }
     },
     "observationJa": "ブリュッセルの よるの ひろば",
@@ -396,25 +396,25 @@
       "deliveryUrl": "/geography/photos197/cl-2.jpg",
       "sha256": "8f184b6ef2988532d10722ab97857a9a154be05358ce0a8c932d98a7751d75fe"
     },
-    "prompt": "写真のように石像の採石場に未完成の像が残っている。完成した像と見比べることで、特に何を学べる？",
+    "prompt": "写真ではモアイ像の頭が地面から出ているように見える。地中に胴体が続いているかを、遺跡を傷つけずに確かめるには？",
     "choices": [
-      "現在の島民の全員の職業",
-      "石を切り出し形を整える制作技術",
-      "島の一年間の降水量",
-      "世界中の石像の正確な数"
+      "地上部分の色だけで判断する",
+      "過去の発掘記録や非破壊の地下調査結果を確認する",
+      "像を無断で掘り出す",
+      "別の島の像の高さだけを調べる"
     ],
     "correctIndex": 1,
-    "explanation": "未完成の像には制作途中の形や加工の痕跡が残り、制作技術の理解につながる。",
+    "explanation": "発掘記録や非破壊調査を利用すると、文化遺産を傷つけずに地中部分の情報を得られる。",
     "translations": {
       "en": {
-        "prompt": "What can unfinished statues at the quarry shown help us learn when compared with finished statues?",
+        "prompt": "Some moai heads appear above the ground in the photo. How could you investigate whether their bodies extend underground without damaging the site?",
         "choices": [
-          "Every island resident's current occupation",
-          "Techniques for cutting and shaping stone",
-          "Annual island rainfall",
-          "The exact number of statues worldwide"
+          "Judge only by the color above ground",
+          "Consult earlier excavation records or non-invasive subsurface surveys",
+          "Dig out the statues without permission",
+          "Measure only statues on another island"
         ],
-        "explanation": "Unfinished statues can preserve evidence of carving techniques."
+        "explanation": "Earlier excavation records and non-invasive surveys can provide evidence without damaging heritage."
       }
     },
     "observationJa": "ラノ・ララクのモアイ",
