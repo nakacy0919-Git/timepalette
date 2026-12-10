@@ -34,3 +34,20 @@ test('tabletop layout uses independent rotated panels, two timer instances and n
  const jsx=read('FaceBattle.jsx'),css=read('faceBattle.css'),hub=read('BattleRush.jsx');
  assert.match(jsx,/<FacePlayer state=\{state\} slot=\{1\}/);assert.match(jsx,/<FacePlayer state=\{state\} slot=\{0\}/);assert.match(css,/\.ff-player-1\{[^}]*transform:rotate\(180deg\)/);assert.ok(!jsx.includes('WORLD QUIZ BATTLE'));assert.match(hub,/choose\('face'\)/);assert.match(hub,/if\(face\)return <FaceBattle/);
 });
+
+test('victory is always based on the actual correct totals, not team position or attempts',()=>{
+ const s=start();const [a,b]=s.players;
+ assert.equal(faceWinner({...s,players:[{...a,correct:4,attempts:11},{...b,correct:13,attempts:19}]}),1);
+ assert.equal(faceWinner({...s,players:[{...a,correct:13,attempts:19},{...b,correct:4,attempts:11}]}),0);
+ assert.equal(faceWinner({...s,players:[{...a,correct:3,attempts:5},{...b,correct:3,attempts:9}]}),null);
+});
+test('winner-only trophy and confetti, result sound once, and left-aligned player controls are wired',()=>{
+ const read=p=>readFileSync(new URL('../src/components/world-games/'+p,import.meta.url),'utf8');
+ const jsx=read('FaceBattle.jsx'),css=read('faceBattle.css'),sound=readFileSync(new URL('../src/utils/uiSound.js',import.meta.url),'utf8');
+ for(const x of ['ff-prompt-copy','ff-opt-label','ff-answer-rays','ff-answer-ring','ff-victory-confetti','<TrophyArt/>','won=winner===p.slot','{won&&<>','playedFinal.current=true','faceVictory','faceCorrect'])assert.ok(jsx.includes(x),x);
+ assert.match(css,/\.ff-opt \.ff-opt-label\{[^}]*text-align:left/);
+ assert.match(css,/\.ff-prompt-copy\{[^}]*padding-top:/);
+ assert.match(css,/\.ff-player-1\{[^}]*transform:rotate\(180deg\)/);
+ assert.match(css,/prefers-reduced-motion:reduce/);
+ assert.ok(sound.includes("case 'faceCorrect':"));assert.ok(sound.includes("case 'faceVictory':"));
+});
