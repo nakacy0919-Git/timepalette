@@ -51937,5 +51937,709 @@
       "review": "existing-visual-review-parent-reused",
       "reviewDate": "2026-12-10"
     }
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-low-za-01",
+    "country": "za",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robben_Island_Cape_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/za-1.jpg",
+      "sha256": "d53109f7a90a35b03eb28973d67ac88ebc22307288166a2f066b8c91a6173a1d"
+    },
+    "prompt": "ロベン島の歴史的な施設には刑務所のほか、どのような施設も残っていますか？",
+    "choices": [
+      "灯台",
+      "ピラミッド",
+      "仏塔",
+      "闘牛場"
+    ],
+    "correctIndex": 0,
+    "explanation": "島には灯台など、異なる時代の歴史を示す施設が残っています。",
+    "translations": {
+      "en": {
+        "prompt": "Besides the prison, what other historic structure survives on Robben Island?",
+        "choices": [
+          "A lighthouse",
+          "A pyramid",
+          "A Buddhist stupa",
+          "A bullring"
+        ],
+        "explanation": "A lighthouse is among the structures reflecting different periods of the island's history."
+      }
+    },
+    "observationJa": "ロベン島",
+    "observationEn": "Robben Island",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/916/",
+    "photoReview": {
+      "location": "Robben Island",
+      "author": "PHParsons",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location-context photo; existing repository JPEG confirmed. Not a new visual review. Questions do not assert unpictured details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-low-za-02",
+    "country": "za",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robben_Island_Cape_Town.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/za-1.jpg",
+      "sha256": "d53109f7a90a35b03eb28973d67ac88ebc22307288166a2f066b8c91a6173a1d"
+    },
+    "prompt": "ロベン島の歴史を後世に伝えるため、建物の保存とともに重要なのはどれですか？",
+    "choices": [
+      "過去の用途を説明しない",
+      "歴史的な背景と人々の経験を説明する",
+      "建物をすべて新築に置き換える",
+      "入場者数だけを記録する"
+    ],
+    "correctIndex": 1,
+    "explanation": "建物の意味は、それに関わった人々の歴史や経験とともに伝えることで理解しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "To pass on the history of Robben Island, what is important alongside preserving buildings?",
+        "choices": [
+          "Omitting the buildings' former uses",
+          "Explaining the historical context and people's experiences",
+          "Replacing every building with a new one",
+          "Recording only visitor numbers"
+        ],
+        "explanation": "Historical context and lived experiences help visitors understand the significance of the buildings."
+      }
+    },
+    "observationJa": "ロベン島",
+    "observationEn": "Robben Island",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/916/",
+    "photoReview": {
+      "location": "Robben Island",
+      "author": "PHParsons",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location-context photo; existing repository JPEG confirmed. Not a new visual review. Questions do not assert unpictured details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-low-bs-03",
+    "country": "bs",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spiaggia_Exuma.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bs.jpg",
+      "sha256": "dc6b192c1a2ce520f78e8544500e62f66ac595337cf7db923f4c5cbc3634c36a"
+    },
+    "prompt": "バハマの エグズーマの うみでは、どんな いきものの すみかが まもられていますか？",
+    "choices": [
+      "コアラの すみか",
+      "ペンギンの すみか",
+      "サンゴの すみか",
+      "ホッキョクグマの すみか"
+    ],
+    "correctIndex": 2,
+    "explanation": "エグズーマの ほごくには サンゴしょうが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of marine habitat is protected in the Exuma islands of the Bahamas?",
+        "choices": [
+          "Koala habitats",
+          "Penguin colonies",
+          "Coral reefs",
+          "Polar bear habitats"
+        ],
+        "explanation": "The Exuma park protects coral reefs."
+      }
+    },
+    "observationJa": "エグズーマ諸島",
+    "observationEn": "Exuma Islands",
+    "contentSourceUrl": "https://bnt.bs/explore/exuma/exuma-cays-land-sea-park/",
+    "photoReview": {
+      "location": "Exuma Islands",
+      "author": "Cappo80",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location-context photo; existing repository JPEG confirmed. Not a new visual review. Questions do not assert unpictured details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-low-bs-04",
+    "country": "bs",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spiaggia_Exuma.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bs.jpg",
+      "sha256": "dc6b192c1a2ce520f78e8544500e62f66ac595337cf7db923f4c5cbc3634c36a"
+    },
+    "prompt": "エグズーマの陸海公園は1958年に設立されました。この年は何世紀ですか？",
+    "choices": [
+      "18世紀",
+      "19世紀",
+      "21世紀",
+      "20世紀"
+    ],
+    "correctIndex": 3,
+    "explanation": "1901年から2000年までが20世紀です。",
+    "translations": {
+      "en": {
+        "prompt": "The Exuma Cays Land and Sea Park was established in 1958. Which century was that?",
+        "choices": [
+          "18th century",
+          "19th century",
+          "21st century",
+          "20th century"
+        ],
+        "explanation": "The 20th century lasted from 1901 to 2000."
+      }
+    },
+    "observationJa": "エグズーマ諸島",
+    "observationEn": "Exuma Islands",
+    "contentSourceUrl": "https://bnt.bs/explore/exuma/exuma-cays-land-sea-park/",
+    "photoReview": {
+      "location": "Exuma Islands",
+      "author": "Cappo80",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location-context photo; existing repository JPEG confirmed. Not a new visual review. Questions do not assert unpictured details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-low-cf-05",
+    "country": "cf",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tri-National_de_Dzanga-Ndoki_visitor_parking_sign.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cf-2.jpg",
+      "sha256": "19236e9d26a7ed0649e53b9554b4dd21658379fe9d78b067f5d1942113ac8abe"
+    },
+    "prompt": "ザンガ・サンガを含むサンガ三国保護区は、どの大きな熱帯林地域にありますか？",
+    "choices": [
+      "コンゴ盆地",
+      "アマゾン盆地",
+      "シベリア",
+      "中央オーストラリア"
+    ],
+    "correctIndex": 0,
+    "explanation": "この国境を越えた保護区はコンゴ盆地北西部にあります。",
+    "translations": {
+      "en": {
+        "prompt": "Which major tropical forest region contains the Sangha Trinational site, including Dzanga-Sangha?",
+        "choices": [
+          "Congo Basin",
+          "Amazon Basin",
+          "Siberia",
+          "Central Australia"
+        ],
+        "explanation": "The transboundary site lies in the northwestern Congo Basin."
+      }
+    },
+    "observationJa": "中央アフリカ共和国の景観（Tri-National de Dzanga-Ndoki visitor parking sign）",
+    "observationEn": "Tri-National de Dzanga-Ndoki visitor parking sign",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1380/",
+    "photoReview": {
+      "location": "Tri-National de Dzanga-Ndoki visitor parking sign",
+      "author": "JosepMGracia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location-context photo; existing repository JPEG confirmed. Not a new visual review. Questions do not assert unpictured details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-low-cf-06",
+    "country": "cf",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tri-National_de_Dzanga-Ndoki_visitor_parking_sign.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cf-2.jpg",
+      "sha256": "19236e9d26a7ed0649e53b9554b4dd21658379fe9d78b067f5d1942113ac8abe"
+    },
+    "prompt": "サンガ三国保護区で国境を越える動物の個体数を調べる際、3か国が調査方法をそろえる利点は？",
+    "choices": [
+      "すべての動物が同じ数になる",
+      "国ごとの調査結果を比較しやすくなる",
+      "動物が国境を渡らなくなる",
+      "調査の必要がなくなる"
+    ],
+    "correctIndex": 1,
+    "explanation": "同じ調査方法を使うことで、調査方法の違いによる結果のずれを減らせます。",
+    "translations": {
+      "en": {
+        "prompt": "Why should the three countries in the Sangha Trinational site use comparable methods to survey animals crossing borders?",
+        "choices": [
+          "To make all animal populations equal",
+          "To make their results easier to compare",
+          "To stop animals from crossing borders",
+          "To eliminate the need for surveys"
+        ],
+        "explanation": "Consistent methods reduce differences caused by the way data are collected."
+      }
+    },
+    "observationJa": "中央アフリカ共和国の景観（Tri-National de Dzanga-Ndoki visitor parking sign）",
+    "observationEn": "Tri-National de Dzanga-Ndoki visitor parking sign",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1380/",
+    "photoReview": {
+      "location": "Tri-National de Dzanga-Ndoki visitor parking sign",
+      "author": "JosepMGracia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location-context photo; existing repository JPEG confirmed. Not a new visual review. Questions do not assert unpictured details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-low-lr-07",
+    "country": "lr",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Providence_Island.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lr-2.jpg",
+      "sha256": "0bfea08bc96fbefee1e2e21320d2e691e7d2a84cdf274739031e8bcfe2e8b959"
+    },
+    "prompt": "プロビデンス島があるリベリアも参加した、日本政府支援のUNESCO事業の主な目的は？",
+    "choices": [
+      "世界遺産をすべて日本へ移す",
+      "観光客の国籍を限定する",
+      "アフリカの文化・自然遺産の専門家を育成し、世界遺産推薦を支援する",
+      "日本の自動車工場を建設する"
+    ],
+    "correctIndex": 2,
+    "explanation": "日本政府の支援事業は、遺産の推薦書作成や保全の能力向上を目指しています。",
+    "translations": {
+      "en": {
+        "prompt": "What was the main aim of the Japan-supported UNESCO programme involving Liberia, home to Providence Island?",
+        "choices": [
+          "Moving all World Heritage sites to Japan",
+          "Restricting visitors by nationality",
+          "Training African heritage experts and supporting World Heritage nominations",
+          "Building Japanese car factories"
+        ],
+        "explanation": "The programme strengthens expertise in heritage nominations and conservation."
+      }
+    },
+    "observationJa": "リベリアの景観（Providence Island）",
+    "observationEn": "Providence Island",
+    "contentSourceUrl": "https://whc.unesco.org/en/activities/1158/",
+    "photoReview": {
+      "location": "Providence Island",
+      "author": "Jforest59",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location-context photo; existing repository JPEG confirmed. Not a new visual review. Questions do not assert unpictured details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-low-lr-08",
+    "country": "lr",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Providence_Island.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lr-2.jpg",
+      "sha256": "0bfea08bc96fbefee1e2e21320d2e691e7d2a84cdf274739031e8bcfe2e8b959"
+    },
+    "prompt": "プロビデンス島のあるリベリアでは、物語やことわざを口頭で伝える文化があります。この文化の役割は？",
+    "choices": [
+      "道路の長さを正確に測る",
+      "国の時差を変更する",
+      "海水を真水に変える",
+      "歴史や価値観を次の世代へ伝える"
+    ],
+    "correctIndex": 3,
+    "explanation": "口承の物語やことわざは歴史や社会の教訓を世代を越えて伝える方法です。",
+    "translations": {
+      "en": {
+        "prompt": "Liberia, home to Providence Island, has traditions of spoken stories and proverbs. What is one role of these traditions?",
+        "choices": [
+          "Measuring road lengths precisely",
+          "Changing national time zones",
+          "Turning seawater into fresh water",
+          "Passing history and values to the next generation"
+        ],
+        "explanation": "Oral stories and proverbs pass history and social lessons between generations."
+      }
+    },
+    "observationJa": "リベリアの景観（Providence Island）",
+    "observationEn": "Providence Island",
+    "contentSourceUrl": "https://nic.gov.lr/pages/location/",
+    "photoReview": {
+      "location": "Providence Island",
+      "author": "Jforest59",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location-context photo; existing repository JPEG confirmed. Not a new visual review. Questions do not assert unpictured details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-low-ly-09",
+    "country": "ly",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leptis_Magna,_Libya.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ly-1.jpg",
+      "sha256": "9b8b308e580b5de94ecfcbfb1ea1af08f2c715fdfb7e5aaccf42b34a1929f324"
+    },
+    "prompt": "リビアの レプティス・マグナのような むかしの たてものの あとを、えいごで なんと いいますか？",
+    "choices": [
+      "ruins",
+      "clouds",
+      "waves",
+      "leaves"
+    ],
+    "correctIndex": 0,
+    "explanation": "ruins は こわれたり くずれたりした たてものの あとを いいます。",
+    "translations": {
+      "en": {
+        "prompt": "What English word means the remains of old buildings, like those at Leptis Magna in Libya?",
+        "choices": [
+          "ruins",
+          "clouds",
+          "waves",
+          "leaves"
+        ],
+        "explanation": "Ruins are the remains of buildings that have fallen into decay."
+      }
+    },
+    "observationJa": "レプティス・マグナ",
+    "observationEn": "Leptis Magna",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/183/",
+    "photoReview": {
+      "location": "Leptis Magna",
+      "author": "AbdAlrhman Abdulrasol",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location-context photo; existing repository JPEG confirmed. Not a new visual review. Questions do not assert unpictured details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-low-ly-10",
+    "country": "ly",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leptis_Magna,_Libya.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ly-1.jpg",
+      "sha256": "9b8b308e580b5de94ecfcbfb1ea1af08f2c715fdfb7e5aaccf42b34a1929f324"
+    },
+    "prompt": "レプティス・マグナの古代ローマの都市には、入浴や交流に使われたどんな公共施設がありましたか？",
+    "choices": [
+      "映画館",
+      "公衆浴場",
+      "空港",
+      "地下鉄駅"
+    ],
+    "correctIndex": 1,
+    "explanation": "古代ローマの都市では、公衆浴場は入浴や交流の場でした。",
+    "translations": {
+      "en": {
+        "prompt": "What public facility in the Roman city of Leptis Magna was used for bathing and socializing?",
+        "choices": [
+          "Cinemas",
+          "Public baths",
+          "Airports",
+          "Subway stations"
+        ],
+        "explanation": "Public baths served as places for bathing and social interaction in Roman cities."
+      }
+    },
+    "observationJa": "レプティス・マグナ",
+    "observationEn": "Leptis Magna",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/183/",
+    "photoReview": {
+      "location": "Leptis Magna",
+      "author": "AbdAlrhman Abdulrasol",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location-context photo; existing repository JPEG confirmed. Not a new visual review. Questions do not assert unpictured details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-low-mh-11",
+    "country": "mh",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bikini_Atoll_Nuclear_Test_Site-115017.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mh-1.jpg",
+      "sha256": "66e89c93a119f6b57fc581578d45a8563f45b738be7f2a4441ab4fabcddb35ff"
+    },
+    "prompt": "マーシャルしょとうの ビキニかんしょうには、しまに かこまれた うみが あります。このような うみを なんと いいますか？",
+    "choices": [
+      "ひょうが",
+      "たき",
+      "ラグーン",
+      "さばく"
+    ],
+    "correctIndex": 2,
+    "explanation": "ラグーンは しまや さんごしょうなどに かこまれた うみです。",
+    "translations": {
+      "en": {
+        "prompt": "Bikini Atoll in the Marshall Islands surrounds a body of seawater. What is it called?",
+        "choices": [
+          "A glacier",
+          "A waterfall",
+          "A lagoon",
+          "A desert"
+        ],
+        "explanation": "A lagoon is a body of water partly or fully enclosed by islands or reefs."
+      }
+    },
+    "observationJa": "マーシャル諸島の景観（Bikini Atoll Nuclear Test Site-115017）",
+    "observationEn": "Bikini Atoll Nuclear Test Site-115017",
+    "contentSourceUrl": "https://marshallislands.llnl.gov/affected-areas/bikini-atoll",
+    "photoReview": {
+      "location": "Bikini Atoll Nuclear Test Site-115017",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location-context photo; existing repository JPEG confirmed. Not a new visual review. Questions do not assert unpictured details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-low-mh-12",
+    "country": "mh",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bikini_Atoll_Nuclear_Test_Site-115017.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mh-1.jpg",
+      "sha256": "66e89c93a119f6b57fc581578d45a8563f45b738be7f2a4441ab4fabcddb35ff"
+    },
+    "prompt": "ビキニ環礁の土壌の放射性物質の量を長期間比較するには、どの調査方法が適切ですか？",
+    "choices": [
+      "毎回違う物質だけを測定する",
+      "見た目の色だけで判断する",
+      "測定時期を記録しない",
+      "同じ地点・深さ・測定方法で定期的に調べる"
+    ],
+    "correctIndex": 3,
+    "explanation": "地点や採取深さ、測定法を統一することで、経年変化を比較しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "Which method is appropriate for comparing levels of radioactive substances in Bikini Atoll's soil over time?",
+        "choices": [
+          "Measuring a different substance each time",
+          "Judging only by visible color",
+          "Not recording sampling dates",
+          "Sampling the same sites and depths at regular intervals using consistent methods"
+        ],
+        "explanation": "Consistent sampling and measurement make changes over time easier to compare."
+      }
+    },
+    "observationJa": "マーシャル諸島の景観（Bikini Atoll Nuclear Test Site-115017）",
+    "observationEn": "Bikini Atoll Nuclear Test Site-115017",
+    "contentSourceUrl": "https://marshallislands.llnl.gov/affected-areas/bikini-atoll",
+    "photoReview": {
+      "location": "Bikini Atoll Nuclear Test Site-115017",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location-context photo; existing repository JPEG confirmed. Not a new visual review. Questions do not assert unpictured details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-low-so-13",
+    "country": "so",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Somaliland,_Las_Geel_Caves_(29558477986).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/so-1.jpg",
+      "sha256": "5b12bafa155b5e9ebfcdf99b4ee6fb2bed5d862aa6b96b020d9be21b57f1d734"
+    },
+    "prompt": "ラース・ゲールの岩絵がフランスの調査隊により報告された2002年は、何世紀ですか？",
+    "choices": [
+      "21世紀",
+      "19世紀",
+      "20世紀",
+      "22世紀"
+    ],
+    "correctIndex": 0,
+    "explanation": "2001年から2100年までは21世紀です。これは岩絵が描かれた時期ではありません。",
+    "translations": {
+      "en": {
+        "prompt": "A French research mission documented Laas Geel in 2002. Which century was that?",
+        "choices": [
+          "21st century",
+          "19th century",
+          "20th century",
+          "22nd century"
+        ],
+        "explanation": "The 21st century spans 2001–2100. This is not the date when the paintings were created."
+      }
+    },
+    "observationJa": "ソマリアの景観（Somaliland, Las Geel Caves (29558477986)）",
+    "observationEn": "Somaliland, Las Geel Caves (29558477986)",
+    "contentSourceUrl": "https://archeologie.culture.gouv.fr/en/laas-geel-african-lascaux",
+    "photoReview": {
+      "location": "Somaliland, Las Geel Caves (29558477986)",
+      "author": "Clay Gilliland from Chandler, U.S.A.",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location-context photo; existing repository JPEG confirmed. Not a new visual review. Questions do not assert unpictured details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-low-so-14",
+    "country": "so",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Somaliland,_Las_Geel_Caves_(29558477986).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/so-1.jpg",
+      "sha256": "5b12bafa155b5e9ebfcdf99b4ee6fb2bed5d862aa6b96b020d9be21b57f1d734"
+    },
+    "prompt": "ラース・ゲールのような むかしの いわえを みるとき、たいせつな ことは？",
+    "choices": [
+      "えを ぬりなおす",
+      "えに さわらずに みる",
+      "えの うえに なまえを かく",
+      "いわを けずって もちかえる"
+    ],
+    "correctIndex": 1,
+    "explanation": "むかしの いわえは こわれやすい ため、さわらずに まもります。",
+    "translations": {
+      "en": {
+        "prompt": "What should visitors do when viewing ancient rock paintings such as those at Laas Geel?",
+        "choices": [
+          "Repaint the pictures",
+          "Look without touching the paintings",
+          "Write their names on the paintings",
+          "Chip off rock to take home"
+        ],
+        "explanation": "Ancient rock paintings are fragile and should be protected from contact."
+      }
+    },
+    "observationJa": "ソマリアの景観（Somaliland, Las Geel Caves (29558477986)）",
+    "observationEn": "Somaliland, Las Geel Caves (29558477986)",
+    "contentSourceUrl": "https://vr.africanrockart.britishmuseum.org/country/somalia-somaliland/laas-geel/",
+    "photoReview": {
+      "location": "Somaliland, Las Geel Caves (29558477986)",
+      "author": "Clay Gilliland from Chandler, U.S.A.",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location-context photo; existing repository JPEG confirmed. Not a new visual review. Questions do not assert unpictured details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-low-va-15",
+    "country": "va",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Peter%27s_Basilica_in_Vatican_City.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/va-1.jpg",
+      "sha256": "570f601404fc28acaef8b573ec0119f5cef4c1120168d7e35e3a8fb9e154a6c4"
+    },
+    "prompt": "サン・ピエトロ大聖堂のあるバチカン市国は、どの都市に囲まれていますか？",
+    "choices": [
+      "ウィーン",
+      "マドリード",
+      "ローマ",
+      "パリ"
+    ],
+    "correctIndex": 2,
+    "explanation": "バチカン市国はイタリアのローマ市内に位置する独立国家です。",
+    "translations": {
+      "en": {
+        "prompt": "Which city surrounds Vatican City, home to St. Peter's Basilica?",
+        "choices": [
+          "Vienna",
+          "Madrid",
+          "Rome",
+          "Paris"
+        ],
+        "explanation": "Vatican City is an independent state located within Rome, Italy."
+      }
+    },
+    "observationJa": "サン・ピエトロ大聖堂",
+    "observationEn": "St. Peter's Basilica",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/286/",
+    "photoReview": {
+      "location": "St. Peter's Basilica",
+      "author": "Didier Moïse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location-context photo; existing repository JPEG confirmed. Not a new visual review. Questions do not assert unpictured details are visible."
+  },
+  {
+    "id": "tp-original-image-agent05-20261210-low-va-16",
+    "country": "va",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Peter%27s_Basilica_in_Vatican_City.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/va-1.jpg",
+      "sha256": "570f601404fc28acaef8b573ec0119f5cef4c1120168d7e35e3a8fb9e154a6c4"
+    },
+    "prompt": "バチカン市国の宗教建築と日本の歴史的な寺社を比較するとき、宗教文化の違いを尊重する調べ方は？",
+    "choices": [
+      "建物の高さだけで宗教の価値を決める",
+      "両方に同じ儀礼があると仮定する",
+      "一方の文化を基準に他方を評価する",
+      "それぞれの建築の用途・歴史・信仰上の意味を調べる"
+    ],
+    "correctIndex": 3,
+    "explanation": "建築の役割と歴史をそれぞれの文化的背景から理解することが大切です。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing religious architecture in Vatican City with historic Japanese temples and shrines, which approach respects cultural differences?",
+        "choices": [
+          "Ranking religions only by building height",
+          "Assuming both have identical rituals",
+          "Judging one culture solely by the standards of the other",
+          "Studying the use, history and religious meaning of each"
+        ],
+        "explanation": "Each building should be understood through its own cultural, historical and religious context."
+      }
+    },
+    "observationJa": "サン・ピエトロ大聖堂",
+    "observationEn": "St. Peter's Basilica",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/286/",
+    "photoReview": {
+      "location": "St. Peter's Basilica",
+      "author": "Didier Moïse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-jpeg-asset-confirmed-metadata-reused",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Location-context photo; existing repository JPEG confirmed. Not a new visual review. Questions do not assert unpictured details are visible."
   }
 ]
