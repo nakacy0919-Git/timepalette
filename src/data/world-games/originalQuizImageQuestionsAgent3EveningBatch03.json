@@ -95,29 +95,29 @@
       "deliveryUrl": "/geography/photos197/bt-2.jpg",
       "sha256": "c8e3389e15dc6a4da8f809626bdc44ca2911a7222cf757c991a151f1c7a48074"
     },
-    "prompt": "ブータンの寺院の写真で、建物が立つ場所の特徴を最も正確に述べたものは？",
+    "prompt": "ブータンの寺院の写真で、右奥の山の斜面と寺院のすぐ背後の斜面を比べると、地表の特徴はどう違う？",
     "choices": [
-      "急な岩壁の途中に建っている",
-      "平坦な谷底の中央に建っている",
-      "湖の中央の島に建っている",
-      "海岸の砂丘の上に建っている"
+      "右奥は森林が広がり、寺院の背後は岩肌が目立つ",
+      "右奥は岩肌が広がり、寺院の背後は一面の森林",
+      "両方とも砂丘で覆われている",
+      "両方とも建物が密集している"
     ],
     "correctIndex": 0,
-    "explanation": "建物は急な崖の岩壁に接して立ち、その下にも斜面が続いています。",
+    "explanation": "右奥には木々が密集する斜面があり、寺院の背後にはむき出しの岩壁が見えます。",
     "translations": {
       "en": {
-        "prompt": "Which description best matches the location of the buildings in this Bhutanese monastery photo?",
+        "prompt": "How does the slope on the far right of this Bhutanese monastery photo differ from the slope directly behind the buildings?",
         "choices": [
-          "They stand partway up a steep rock face",
-          "They stand in the middle of a flat valley floor",
-          "They stand on an island in a lake",
-          "They stand on a coastal sand dune"
+          "The far slope is forested, while exposed rock dominates behind the buildings",
+          "The far slope is bare rock, while dense forest covers the area behind the buildings",
+          "Both slopes are covered in sand dunes",
+          "Both slopes are densely built up"
         ],
-        "explanation": "The buildings stand against a steep rock face, with slopes extending below them."
+        "explanation": "Dense trees cover the distant slope, while an exposed rock face rises behind the monastery."
       }
     },
-    "observationJa": "岩壁に接する建物と急な斜面が見える。",
-    "observationEn": "Buildings against a rock face and steep slopes are visible.",
+    "observationJa": "右奥の山には森林があり、寺院の背後には岩壁がある。",
+    "observationEn": "Forest covers the distant slope, and a rock face rises behind the monastery.",
     "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
     "photoReview": {
       "location": "Paro Taktsang, Bhutan (edited)",
