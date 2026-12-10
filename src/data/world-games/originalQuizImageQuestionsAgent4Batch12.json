@@ -46,7 +46,7 @@
     "domain": "language",
     "parentId": "tp-original-hand-v1-dk-primary",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smorrebrod.jpg",
-    "prompt": "写真のスモーブローは、具がパンの上に見えるオープンサンドです。英語でその特徴を説明する文は？",
+    "prompt": "デンマークの スモーブローの 写真を見て、パンと具の位置関係を説明している英文を選ぼう。",
     "choices": [
       "The toppings are inside a sealed bag.",
       "The toppings are on top of the bread.",
@@ -86,23 +86,23 @@
     "domain": "lifeCulture",
     "parentId": "tp-original-hand-v1-bg-primary",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banitsa_and_yogurt.jpg",
-    "prompt": "ブルガリアの バニツァと ヨーグルトの のみものです。しゃしんの くみあわせで、のむ ものは どれ？",
+    "prompt": "しゃしんは ブルガリアの しょくじです。たべものと いっしょに だされて いる のみものは？",
     "choices": [
-      "パン",
-      "バニツァ",
+      "コーヒー",
+      "オレンジジュース",
       "ヨーグルトの のみもの",
-      "くだもの"
+      "コーラ"
     ],
     "correctIndex": 2,
     "explanation": "ブルガリアでは バニツァと ヨーグルトの のみものを くみあわせる ことも ある。",
     "translations": {
       "en": {
-        "prompt": "In this Bulgarian meal of banitsa and a yogurt drink, which item is a beverage?",
+        "prompt": "Look at this Bulgarian meal. Which drink is served with the food?",
         "choices": [
-          "Bread",
-          "Banitsa",
-          "The yogurt drink",
-          "Fruit"
+          "Coffee",
+          "Orange juice",
+          "A yogurt drink",
+          "Cola"
         ],
         "explanation": "Banitsa can be served with a yogurt drink in Bulgaria."
       }
@@ -200,43 +200,46 @@
     }
   },
   {
-    "id": "tp-original-image-agent4-20261210-nl-210",
-    "country": "nl",
+    "id": "tp-original-image-agent4-20261210-ph-210",
+    "country": "ph",
     "gradeBand": "elementary",
     "domain": "place",
-    "parentId": "tp-original-hand-v1-nl-primary",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stroopwafels.jpg",
-    "prompt": "オランダの ワッフルの しゃしんです。ワッフルの ひょうめんの もようは どれに ちかい？",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banaue_Rice_Terraces,_Philippines.jpg",
+    "prompt": "しゃしんの たんぼは、やまの しゃめんに つくられて います。たんぼは どんな ならびかたを して いる？",
     "choices": [
-      "おおきな みずたま",
-      "あみめの ような もよう",
-      "ほしの もよう",
-      "なにも ない"
+      "ひとつの おおきな まる",
+      "かいだんの ような だんだん",
+      "まっすぐな たての せん だけ",
+      "ひとつの しかく だけ"
     ],
     "correctIndex": 1,
-    "explanation": "ワッフルの ひょうめんには あみめの ような もようが みられる。",
+    "explanation": "やまの しゃめんに たんぼを だんだんに つくった ものを たなだと いう。",
     "translations": {
       "en": {
-        "prompt": "Which pattern is closest to the surface of the Dutch waffles shown?",
+        "prompt": "Look at how these Philippine rice fields are arranged on the mountainside. What do they resemble?",
         "choices": [
-          "Large polka dots",
-          "A grid-like pattern",
-          "Stars",
-          "No pattern"
+          "One large circle",
+          "A series of steps",
+          "Only one straight vertical line",
+          "Only one square"
         ],
-        "explanation": "The waffle surface has a grid-like pattern."
+        "explanation": "Rice terraces are fields arranged in steps on a slope."
       }
     },
-    "observationJa": "ストロープワッフル",
-    "observationEn": "Dutch stroopwafels",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Stroopwafels.jpg",
+    "observationJa": "フィリピン・コルディリェーラの棚田群",
+    "observationEn": "Rice Terraces of the Philippine Cordilleras",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Banaue_Rice_Terraces,_Philippines.jpg",
     "photoReview": {
-      "location": "Dutch stroopwafels",
-      "author": "Teunie",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "review": "prior-actual-image-viewed",
+      "location": "Rice Terraces of the Philippine Cordilleras",
+      "author": "Andrewhaimerl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
+    },
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ph-1.jpg",
+      "sha256": "b8d24cf6203211d486a7288a44ce26b6077c53cf1e3e57453e6499d50d749de8"
     }
   },
   {
@@ -464,25 +467,25 @@
       "deliveryUrl": "/geography/photos197/sv-1.jpg",
       "sha256": "8392e589043ebe1cc13247dca46a5330cf78582915c90f35e5c86ca969dfd579"
     },
-    "prompt": "しゃしんは むかしの マヤの むらの あとです。ひとびとが ここで くらしていた のは、いせきに なった あと？ それとも まえ？",
+    "prompt": "エルサルバドルの むかしの むらの いせきです。ひとびとが くらした むらと、いまの いせきの じゅんばんは？",
     "choices": [
-      "いせきに なった あと だけ",
-      "あした",
-      "つぎの せいき",
-      "いせきに なる まえ"
+      "いまの いせき → むかしの くらし",
+      "どちらも みらい",
+      "どちらも あした",
+      "むかしの くらし → いまの いせき"
     ],
     "correctIndex": 3,
     "explanation": "むらでの くらしが さきに あり、その あと いせきと なった。",
     "translations": {
       "en": {
-        "prompt": "The photo shows remains of an old Maya village. When did the people live there?",
+        "prompt": "This photograph shows the remains of an ancient village in El Salvador. Which sequence is correct?",
         "choices": [
-          "Only after it became an archaeological site",
-          "Tomorrow",
-          "Next century",
-          "Before it became an archaeological site"
+          "Present ruins → ancient village life",
+          "Both are in the future",
+          "Both happen tomorrow",
+          "Ancient village life → present ruins"
         ],
-        "explanation": "The village was inhabited before it became an archaeological site."
+        "explanation": "People lived in the village before it became the archaeological site we see today."
       }
     },
     "observationJa": "ホヤ・デ・セレン遺跡",
