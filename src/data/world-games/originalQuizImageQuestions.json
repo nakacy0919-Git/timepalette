@@ -39617,5 +39617,973 @@
       "reviewDate": "2026-12-10"
     },
     "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-cn-e1",
+    "country": "cn",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Wall_Of_China.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cn-1.jpg",
+      "sha256": "0e6d7ee5e870c47e8caa6455619c6ca30e1836ffaf9366d0150e7ee17f71cbb1"
+    },
+    "prompt": "万里の長城の防御施設には、離れた場所へ警報を伝えるための烽火台もあった。通信手段として使われたものは？",
+    "choices": [
+      "煙や火による合図",
+      "石に刻んだ地図",
+      "城壁に並べた彫像",
+      "兵士の衣服の模様"
+    ],
+    "correctIndex": 0,
+    "explanation": "烽火台は煙や火などの視覚的な合図で情報を伝える施設だった。",
+    "translations": {
+      "en": {
+        "prompt": "The Great Wall included beacon towers for warning distant posts. What kind of signal did they use?",
+        "choices": [
+          "Smoke or fire signals",
+          "Maps carved into stone",
+          "Statues along walls",
+          "Patterns on soldiers' clothes"
+        ],
+        "explanation": "Beacon towers transmitted warnings through visible signals such as smoke or fire."
+      }
+    },
+    "observationJa": "万里の長城",
+    "observationEn": "Great Wall of China",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/438/",
+    "photoReview": {
+      "location": "Great Wall of China",
+      "author": "Johnrich121",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-th-e2",
+    "country": "th",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%A8%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%83%E0%B8%99%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B9%82%E0%B8%9E%E0%B8%98%E0%B8%B4%E0%B9%8C.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/th-2.jpg",
+      "sha256": "b7f85892314dfe9c55acf0c2a2048a9226b18bf56c3fdaf94bcd16acfb9382b9"
+    },
+    "prompt": "アユタヤを紹介する写真です。2011年のタイの大洪水を受け、日本が支援したパサック川東部の事業は何を目指した？",
+    "choices": [
+      "歴史的な運河の観光船運航",
+      "洪水被害の軽減",
+      "仏像の国際輸送",
+      "高地の茶栽培の普及"
+    ],
+    "correctIndex": 1,
+    "explanation": "日本の無償資金協力による洪水対策事業は、アユタヤ地区の浸水被害の軽減を目指した。写真は事業現場ではない。",
+    "translations": {
+      "en": {
+        "prompt": "This photo introduces Ayutthaya. What was the aim of the Japanese-supported project east of the Pasak River following Thailand's 2011 floods?",
+        "choices": [
+          "Operating sightseeing boats in historic canals",
+          "Reducing flood damage",
+          "International transport of Buddha statues",
+          "Promoting highland tea cultivation"
+        ],
+        "explanation": "The grant-aid project aimed to reduce flood damage in Ayutthaya. The photo is not the project site."
+      }
+    },
+    "observationJa": "タイの景観（เศียรพระพุทธรูปในรากโพธิ์）",
+    "observationEn": "เศียรพระพุทธรูปในรากโพธิ์",
+    "contentSourceUrl": "https://www.jica.go.jp/oda/project/1161660/",
+    "photoReview": {
+      "location": "เศียรพระพุทธรูปในรากโพธิ์",
+      "author": "Siripatwongpin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-is-e3",
+    "country": "is",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thingvellir,_Iceland_landscape.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/is-1.jpg",
+      "sha256": "79e5158bdeaac98423bf2f1501dd4fb28d530b795b995cf662f6393cb7761ab2"
+    },
+    "prompt": "シンクヴェトリルの地溝は、プレート境界のどのような動きと関係する？",
+    "choices": [
+      "一方が他方の下に沈み込む動き",
+      "横方向だけにすれ違う動き",
+      "互いに離れる動き",
+      "互いに近づく動き"
+    ],
+    "correctIndex": 2,
+    "explanation": "アイスランドは大西洋中央海嶺上に位置し、プレートが離れることで地溝が発達する。",
+    "translations": {
+      "en": {
+        "prompt": "Which plate motion is associated with the rift valley at Þingvellir?",
+        "choices": [
+          "One sinking beneath the other",
+          "Sliding only horizontally past one another",
+          "Moving apart",
+          "Moving toward each other"
+        ],
+        "explanation": "Iceland lies on the Mid-Atlantic Ridge, where diverging plates create rifts."
+      }
+    },
+    "observationJa": "シンクヴェトリル国立公園",
+    "observationEn": "Þingvellir National Park",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1152",
+    "photoReview": {
+      "location": "Þingvellir National Park",
+      "author": "Someone35",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-mx-e4",
+    "country": "mx",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teotihuacan_Mexico.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mx-2.jpg",
+      "sha256": "6d6d4c1bf81f16b65ac3492aac4c298a8dea587c88fa5d1baa7c321da7d85594"
+    },
+    "prompt": "テオティワカンの都市計画では、サン・フアン川の流路が変えられた。これは何を示す資料となる？",
+    "choices": [
+      "都市のすべての道路が自然に形成された",
+      "住民が川を利用しなかった",
+      "建物がすべて川の水面上に浮かんでいた",
+      "都市の設計に合わせて自然環境を改変する技術があった"
+    ],
+    "correctIndex": 3,
+    "explanation": "川の流路を都市の主要な大通りに合わせて変更したことは、計画的な土木技術を示している。",
+    "translations": {
+      "en": {
+        "prompt": "The San Juan River was redirected in ancient Teotihuacan. What does this demonstrate?",
+        "choices": [
+          "That all streets formed naturally",
+          "That inhabitants never used the river",
+          "That all buildings floated on the river",
+          "Engineering that adapted the natural environment to urban planning"
+        ],
+        "explanation": "Redirecting the river to fit the urban layout shows deliberate engineering."
+      }
+    },
+    "observationJa": "テオティワカン",
+    "observationEn": "Teotihuacan",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/0414/",
+    "photoReview": {
+      "location": "Teotihuacan",
+      "author": "MongeNajera",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ni-e5",
+    "country": "ni",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le%C3%B3n_Cathedral,_Nicaragua_(181123419).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ni-2.jpg",
+      "sha256": "d88a7f5b0bdd9a29f7da2ef6e8dde139fe6092c55b93116451b67193104f6fc8"
+    },
+    "prompt": "レオン大聖堂の建設は1747年に始まった。建設開始は何世紀？",
+    "choices": [
+      "18世紀",
+      "17世紀",
+      "19世紀",
+      "20世紀"
+    ],
+    "correctIndex": 0,
+    "explanation": "1701年から1800年までが18世紀である。",
+    "translations": {
+      "en": {
+        "prompt": "Construction of León Cathedral began in 1747. In which century was that?",
+        "choices": [
+          "18th century",
+          "17th century",
+          "19th century",
+          "20th century"
+        ],
+        "explanation": "The 18th century runs from 1701 through 1800."
+      }
+    },
+    "observationJa": "ニカラグアの景観（León Cathedral, Nicaragua (181123419)）",
+    "observationEn": "León Cathedral, Nicaragua (181123419)",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1236/",
+    "photoReview": {
+      "location": "León Cathedral, Nicaragua (181123419)",
+      "author": "Daniel Aufgang",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ad-e6",
+    "country": "ad",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Refuge_perafita_andorra.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ad.jpg",
+      "sha256": "b6907fb756d47915399dc153e8fa4074f51b1077410f615bfc15281bfe6c9ed5"
+    },
+    "prompt": "マドリウ渓谷には石屋根の小屋やチーズを作る施設が残る。チーズ作りは伝統的に何を保存しやすくする技術？",
+    "choices": [
+      "鉄鉱石",
+      "家畜の乳",
+      "収穫した羊毛",
+      "山から採った木材"
+    ],
+    "correctIndex": 1,
+    "explanation": "乳をチーズに加工すると、種類や保存条件によって生乳より長く保存できる。",
+    "translations": {
+      "en": {
+        "prompt": "Andorra's Madriu valley has stone huts and cheese dairies. Cheesemaking traditionally helps preserve which product?",
+        "choices": [
+          "Iron ore",
+          "Milk from livestock",
+          "Harvested wool",
+          "Timber from mountains"
+        ],
+        "explanation": "Turning milk into cheese can extend its storage life."
+      }
+    },
+    "observationJa": "マドリウ＝ペラフィタ＝クラロ渓谷",
+    "observationEn": "Madriu-Perafita-Claror Valley",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1160/",
+    "photoReview": {
+      "location": "Madriu-Perafita-Claror Valley",
+      "author": "Aliento Más Allá",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-mn-e7",
+    "country": "mn",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley_02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mn-1.jpg",
+      "sha256": "30b4efca9678c83450a35a5765d519d7a5231f4f42a5ab740d77738b17fcfb75"
+    },
+    "prompt": "モンゴルの遊牧地域を紹介する写真です。2021年に開港した、日本の円借款で建設された交通施設は？",
+    "choices": [
+      "モンゴル初の海上コンテナ港",
+      "カラコルム高速鉄道駅",
+      "チンギスハーン国際空港",
+      "ウランバートル地下鉄"
+    ],
+    "correctIndex": 2,
+    "explanation": "日本の円借款で建設されたチンギスハーン国際空港が2021年に開港した。写真は空港ではなくモンゴルの景観である。",
+    "translations": {
+      "en": {
+        "prompt": "This photo introduces rural Mongolia. Which transport facility, built with a Japanese ODA loan, opened in 2021?",
+        "choices": [
+          "Mongolia's first maritime container port",
+          "Karakorum high-speed rail station",
+          "Chinggis Khaan International Airport",
+          "Ulaanbaatar subway"
+        ],
+        "explanation": "Chinggis Khaan International Airport opened in 2021 with Japanese ODA financing. The photo shows rural Mongolia, not the airport."
+      }
+    },
+    "observationJa": "モンゴルの景観（Goats in Orkhon Valley 02）",
+    "observationEn": "Goats in Orkhon Valley 02",
+    "contentSourceUrl": "https://www.jica.go.jp/english/information/press/2026/20260925_11.html",
+    "photoReview": {
+      "location": "Goats in Orkhon Valley 02",
+      "author": "Bernard Gagnon",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-sr-e8",
+    "country": "sr",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Inner_City_of_Paramaribo-113545.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sr-1.jpg",
+      "sha256": "1a95297cc028669eb2da14f2efebf0d9d71d028cfc41c5f7db9cfe776fdf6736"
+    },
+    "prompt": "パラマリボ旧市街には、木造の大聖堂がある。ヨーロッパの建築様式と南米の材料・工芸技術が組み合わされたことは何を示す？",
+    "choices": [
+      "建築材料の世界的な統一",
+      "南米の木材利用の消滅",
+      "建築様式の完全な分離",
+      "建築文化の融合"
+    ],
+    "correctIndex": 3,
+    "explanation": "パラマリボの建築は、ヨーロッパの設計と地域の材料・技術が融合した例である。",
+    "translations": {
+      "en": {
+        "prompt": "Paramaribo has a wooden cathedral. What does combining European architectural styles with South American materials and craftsmanship illustrate?",
+        "choices": [
+          "Worldwide standardization of building materials",
+          "The disappearance of South American timber use",
+          "Complete separation of architectural styles",
+          "A blending of architectural cultures"
+        ],
+        "explanation": "Paramaribo illustrates the blending of European design with local materials and crafts."
+      }
+    },
+    "observationJa": "スリナムの景観（Historic Inner City of Paramaribo-113545）",
+    "observationEn": "Historic Inner City of Paramaribo-113545",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/940",
+    "photoReview": {
+      "location": "Historic Inner City of Paramaribo-113545",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-bb-e9",
+    "country": "bb",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Bridgetown_Barbados.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bb.jpg",
+      "sha256": "596ba1d5c50e5a8eac68cf99d611273aba95d8576e20bce1dac697f3017d1597"
+    },
+    "prompt": "ブリッジタウンの歴史を学ぶ際、商品の交易だけでなく強制的に移動させられた人々の経験も扱う理由は？",
+    "choices": [
+      "交易が経済と人権・社会の歴史の両方に関係するため",
+      "商品の価格だけが歴史研究の対象となるため",
+      "港の地形から個人の経験がすべて分かるため",
+      "植民地時代に人の移動がなかったため"
+    ],
+    "correctIndex": 0,
+    "explanation": "大西洋交易には奴隷化された人々の強制移動が含まれ、その経験は経済史と社会史の両面で重要である。",
+    "translations": {
+      "en": {
+        "prompt": "Why study the experiences of forcibly transported people as well as goods traded in historic Bridgetown?",
+        "choices": [
+          "Trade history involves economic, social and human-rights dimensions",
+          "Only commodity prices matter in history",
+          "The shape of a harbor reveals all personal experiences",
+          "There was no movement of people during colonial times"
+        ],
+        "explanation": "Atlantic commerce included forced movement of enslaved people, central to both social and economic history."
+      }
+    },
+    "observationJa": "歴史都市ブリッジタウンと軍事施設",
+    "observationEn": "Historic Bridgetown and its Garrison",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1376",
+    "photoReview": {
+      "location": "Historic Bridgetown and its Garrison",
+      "author": "Barry haynes",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-be-e10",
+    "country": "be",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_184-186_HDR.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/be-2.jpg",
+      "sha256": "7b78dc4513da52f667d1363c1ddeff425780390ee9d31586bedc012add84564c"
+    },
+    "prompt": "ブリュッセルのグラン・プラスは1695年の砲撃後に再建された。1700年はその出来事から何年後？",
+    "choices": [
+      "105年後",
+      "5年後",
+      "15年後",
+      "50年後"
+    ],
+    "correctIndex": 1,
+    "explanation": "1700−1695＝5年。グラン・プラスは砲撃後に再建された。",
+    "translations": {
+      "en": {
+        "prompt": "Brussels' Grand-Place was rebuilt after the bombardment of 1695. How many years later was 1700?",
+        "choices": [
+          "105 years",
+          "5 years",
+          "15 years",
+          "50 years"
+        ],
+        "explanation": "1700 minus 1695 equals five years."
+      }
+    },
+    "observationJa": "ベルギーの景観（Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR）",
+    "observationEn": "Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/857/",
+    "photoReview": {
+      "location": "Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-bw-e11",
+    "country": "bw",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bw-2.jpg",
+      "sha256": "47a931090fa4657cf6eecfd6aa2f1fbb1b3b6de47ae73572a3b7b6033512ed14"
+    },
+    "prompt": "オカバンゴ・デルタでは、ボツワナの乾季に洪水の水が到達する。草食動物の分布との関係を調べるにはどのデータが適切？",
+    "choices": [
+      "一日の動物の写真と年平均気温だけ",
+      "国の面積と首都の人口",
+      "浸水範囲と動物の位置を季節ごとに記録したデータ",
+      "公園の入場料と観光客の年齢"
+    ],
+    "correctIndex": 2,
+    "explanation": "浸水の広がりと動物の位置を同じ時期に測れば、季節的な生息地利用との関係を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "Floodwater reaches Botswana's Okavango Delta in the dry season. What data help study its relationship with grazing animals' distribution?",
+        "choices": [
+          "One day's animal photos and annual mean temperature only",
+          "National land area and capital population",
+          "Seasonal records of inundation and animal locations",
+          "Park admission prices and visitors' ages"
+        ],
+        "explanation": "Seasonally matched records help assess how animals use changing habitats."
+      }
+    },
+    "observationJa": "ボツワナの景観（Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30）",
+    "observationEn": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1432/",
+    "photoReview": {
+      "location": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-fm-e12",
+    "country": "fm",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nan_Madol_megalithic_site,_Pohnpei_(Federated_States_of_Micronesia)_5.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fm-1.jpg",
+      "sha256": "50c0d197c1a1e86c607ab4847681b83ac2b3d2ba2087a09bce045a28c749816e"
+    },
+    "prompt": "ナン・マドールの世界遺産保全について、2018年のユネスコ報告で日本などの国際協力国が提供した支援は？",
+    "choices": [
+      "遺跡を別の国へ全面移設する事業",
+      "遺跡の全域を住宅地に変える事業",
+      "遺跡を模した大型商業施設の建設",
+      "専門家による保全の助言"
+    ],
+    "correctIndex": 3,
+    "explanation": "ユネスコは、日本などの国際協力国が保全状態の改善に向け専門的な助言を提供したと報告している。",
+    "translations": {
+      "en": {
+        "prompt": "According to UNESCO in 2018, what support did Japan and other international partners provide for Nan Madol?",
+        "choices": [
+          "Relocating the entire site abroad",
+          "Converting the entire site into housing",
+          "Building a large shopping complex resembling the ruins",
+          "Expert conservation advice"
+        ],
+        "explanation": "UNESCO reported that international partners, including Japan, offered expert conservation advice."
+      }
+    },
+    "observationJa": "ミクロネシア連邦の景観（Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 5）",
+    "observationEn": "Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 5",
+    "contentSourceUrl": "https://whc.unesco.org/en/news/1899/",
+    "photoReview": {
+      "location": "Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 5",
+      "author": "Patrick Nunn",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ga-e13",
+    "country": "ga",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:La-lop%C3%A9-gabon.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ga-2.jpg",
+      "sha256": "2165b685ccd47165946de79ea2facbc8f25cdffff542a421efb8d75bafde60d0"
+    },
+    "prompt": "ガボンのロペ＝オカンダでは、石器時代・鉄器時代の遺跡や岩絵が残る。ユネスコが評価した人類史上の特徴は？",
+    "choices": [
+      "オゴウェ川流域を通る人々の移動の歴史",
+      "北極圏への遊牧民の移動の歴史",
+      "太平洋を横断する航海の歴史",
+      "アンデス山脈の都市国家の成立"
+    ],
+    "correctIndex": 0,
+    "explanation": "遺跡や岩絵は西アフリカからオゴウェ川流域を経た人々の移動を研究する資料である。",
+    "translations": {
+      "en": {
+        "prompt": "What aspect of human history is reflected in the archaeological sites and rock art of Lopé-Okanda in Gabon?",
+        "choices": [
+          "Migration along the Ogooué River valley",
+          "Nomadic migration into the Arctic",
+          "Voyages across the Pacific",
+          "The formation of Andean city-states"
+        ],
+        "explanation": "Archaeological evidence reflects historical migration routes through the Ogooué valley."
+      }
+    },
+    "observationJa": "ロペ＝オカンダの生態系と文化的景観",
+    "observationEn": "Ecosystem and Relict Cultural Landscape of Lopé-Okanda",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1147/",
+    "photoReview": {
+      "location": "Ecosystem and Relict Cultural Landscape of Lopé-Okanda",
+      "author": "Vincent.vaquin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-jo-e14",
+    "country": "jo",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_in_Jordan.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jo-2.jpg",
+      "sha256": "624e0f9dae5cabe15f17f769958a3696c8e54ef2f7f64e4d5260658a4f2041f5"
+    },
+    "prompt": "ワディ・ラムの乾燥した環境で、昔の人々が水を集める設備を作ったのはなぜ？",
+    "choices": [
+      "岩絵の色をすべて消すため",
+      "雨水などを確保して生活や農業に利用するため",
+      "砂を固めて金属を作るため",
+      "砂漠の気温を一年中一定にするため"
+    ],
+    "correctIndex": 1,
+    "explanation": "ワディ・ラムの集水施設は乾燥地域で水を得るための人々の適応を示す。",
+    "translations": {
+      "en": {
+        "prompt": "Why did earlier communities build water catchment systems in Jordan's arid Wadi Rum?",
+        "choices": [
+          "To remove all colors from rock art",
+          "To collect water for daily life and agriculture",
+          "To turn compacted sand into metal",
+          "To keep desert temperatures constant all year"
+        ],
+        "explanation": "Water catchment illustrates adaptation to an arid environment."
+      }
+    },
+    "observationJa": "ワディ・ラム保護区",
+    "observationEn": "Wadi Rum Protected Area",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1377",
+    "photoReview": {
+      "location": "Wadi Rum Protected Area",
+      "author": "High Contrast",
+      "license": "CC BY 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-lc-e15",
+    "country": "lc",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gros_and_Petit_Pitons_-_55375190535.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lc-2.jpg",
+      "sha256": "fe8c1e284f78513ba1eea3141074de0fe477230a71a8776ebee9d26445e86c8a"
+    },
+    "prompt": "セントルシアのピトン地域には、温泉や噴気が見られるサルファー・スプリングスがある。日本の温泉地域との自然科学上の共通点は？",
+    "choices": [
+      "地表の雪が熱源になる",
+      "風力発電で地下水を温める",
+      "地下の熱が地表の温水や蒸気に関係する",
+      "海の潮の満ち引きだけで温水ができる"
+    ],
+    "correctIndex": 2,
+    "explanation": "火山地域では地下の熱が温泉や噴気活動に関係する場合がある。",
+    "translations": {
+      "en": {
+        "prompt": "Saint Lucia's Pitons area includes hot springs and fumaroles at Sulphur Springs. What natural process does it share with many Japanese hot-spring areas?",
+        "choices": [
+          "Surface snow is the heat source",
+          "Wind turbines heat groundwater",
+          "Underground heat contributes to hot water or steam at the surface",
+          "Ocean tides alone heat the water"
+        ],
+        "explanation": "Geothermal heat can generate hot springs and fumaroles in volcanic areas."
+      }
+    },
+    "observationJa": "セントルシアの景観（Gros and Petit Pitons - 55375190535）",
+    "observationEn": "Gros and Petit Pitons - 55375190535",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1161/",
+    "photoReview": {
+      "location": "Gros and Petit Pitons - 55375190535",
+      "author": "xiquinhosilva",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-gn-e16",
+    "country": "gn",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landschaft_bei_Dalaba_263.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gn-2.jpg",
+      "sha256": "a3fce853adabfe9e49eb187d7dac42b71ed9c717b46d7278a9a6b42852dec355"
+    },
+    "prompt": "ギニアの ダラバの けしきを しょうかいします。『けしき』に あたる えいごは？",
+    "choices": [
+      "language",
+      "luggage",
+      "lunch",
+      "landscape"
+    ],
+    "correctIndex": 3,
+    "explanation": "landscape は しぜんや まちの けしきを あらわします。",
+    "translations": {
+      "en": {
+        "prompt": "Which word means the scenery of an area, such as around Dalaba in Guinea?",
+        "choices": [
+          "Language",
+          "Luggage",
+          "Lunch",
+          "Landscape"
+        ],
+        "explanation": "Landscape refers to the visible scenery of an area."
+      }
+    },
+    "observationJa": "ギニア・ダラバ周辺の高地",
+    "observationEn": "Landschaft bei Dalaba 263",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Landschaft_bei_Dalaba_263.jpg",
+    "photoReview": {
+      "location": "Landschaft bei Dalaba 263",
+      "author": "Flucco",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-cy-e17",
+    "country": "cy",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paphos_Cyprus_2015.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cy-1.jpg",
+      "sha256": "bd32789b3715f0604b12a7f411522eb3d5577163ff513ed7c86482c78906c8c2"
+    },
+    "prompt": "パフォスの遺跡を紹介する英語の archaeological site は、どのような場所？",
+    "choices": [
+      "過去の人間活動の物的な痕跡が残る場所",
+      "新しい製品を開発する工場",
+      "飛行機の離着陸を行う場所",
+      "気象予報を放送する施設"
+    ],
+    "correctIndex": 0,
+    "explanation": "archaeological site は考古学的な調査の対象となる遺跡を指す。",
+    "translations": {
+      "en": {
+        "prompt": "What is an archaeological site, such as the ruins at Paphos?",
+        "choices": [
+          "A place with physical evidence of past human activity",
+          "A factory developing new products",
+          "A place for aircraft to take off and land",
+          "A facility broadcasting weather forecasts"
+        ],
+        "explanation": "An archaeological site preserves material evidence of the human past."
+      }
+    },
+    "observationJa": "パフォスの考古遺跡",
+    "observationEn": "Archaeological Sites of Paphos",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Paphos_Cyprus_2015.jpg",
+    "photoReview": {
+      "location": "Archaeological Sites of Paphos",
+      "author": "Liilia Moroz",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-jm-e18",
+    "country": "jm",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dunn%27s_River_Falls,_Ocho_Rios,_Jamaica.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jm-2.jpg",
+      "sha256": "1455215d3b1370b32cb32a0d4b0a5fc4502ba3207998ac380ffec3428bc6eea4"
+    },
+    "prompt": "ジャマイカの ダンズリバーの たきです。water は なにを あらわす えいご？",
+    "choices": [
+      "き",
+      "みず",
+      "いわ",
+      "すな"
+    ],
+    "correctIndex": 1,
+    "explanation": "water は みずを あらわす えいごです。",
+    "translations": {
+      "en": {
+        "prompt": "What does the English word water mean in a description of Dunn's River Falls?",
+        "choices": [
+          "Wood",
+          "Water",
+          "Rock",
+          "Sand"
+        ],
+        "explanation": "Water is the liquid that flows in the waterfall."
+      }
+    },
+    "observationJa": "ダンズ・リバー・フォールズ",
+    "observationEn": "Dunn's River Falls",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Dunn%27s_River_Falls,_Ocho_Rios,_Jamaica.jpg",
+    "photoReview": {
+      "location": "Dunn's River Falls",
+      "author": "User: (WT-shared) Bz3rk at  wts wikivoyage",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-bn-e19",
+    "country": "bn",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bn-2.jpg",
+      "sha256": "b7ed0d1b2506759e0d36029a4ca4b7b40eab8ff6df2bc660dcc2bad9f9261667"
+    },
+    "prompt": "ブルネイの すいじょうの いえを しょうかいします。『いえ』は えいごで なんという？",
+    "choices": [
+      "harbor",
+      "hill",
+      "house",
+      "horse"
+    ],
+    "correctIndex": 2,
+    "explanation": "house は ひとが くらす いえを あらわす ことばです。",
+    "translations": {
+      "en": {
+        "prompt": "Which word means a home building like those in Kampong Ayer?",
+        "choices": [
+          "Harbor",
+          "Hill",
+          "House",
+          "Horse"
+        ],
+        "explanation": "A house is a building where people live."
+      }
+    },
+    "observationJa": "ブルネイの景観（Kampong Ayer, Brunei in January 2026 (DSCF1416)）",
+    "observationEn": "Kampong Ayer, Brunei in January 2026 (DSCF1416)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "photoReview": {
+      "location": "Kampong Ayer, Brunei in January 2026 (DSCF1416)",
+      "author": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-gw-e20",
+    "country": "gw",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_building_independence_Guinea-Bissau_Madina_de_Bo%C3%A9.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gw-2.jpg",
+      "sha256": "8d29ed46061d40c061da196c4d3339ff5c3fc68ebbe6215b4fc12696a7261bb8"
+    },
+    "prompt": "ギニアビサウが独立を宣言した1973年から、2023年までは何年間？",
+    "choices": [
+      "40年間",
+      "60年間",
+      "70年間",
+      "50年間"
+    ],
+    "correctIndex": 3,
+    "explanation": "2023から1973を引くと50年になる。写真は独立宣言を記念する建物である。",
+    "translations": {
+      "en": {
+        "prompt": "How many years passed between Guinea-Bissau's 1973 independence declaration and 2023?",
+        "choices": [
+          "40 years",
+          "60 years",
+          "70 years",
+          "50 years"
+        ],
+        "explanation": "2023 minus 1973 equals 50 years. The photograph shows a building commemorating the declaration."
+      }
+    },
+    "observationJa": "ギニアビサウ・マディナ・ド・ボエの建物",
+    "observationEn": "Bissau Guinea Bissau buildings",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_building_independence_Guinea-Bissau_Madina_de_Bo%C3%A9.jpg",
+    "photoReview": {
+      "location": "Bissau Guinea Bissau buildings",
+      "author": "Gadogado123",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-kw-e21",
+    "country": "kw",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Az_Zaur_(town)_on_Failaka_Island,_Kuwait.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kw-2.jpg",
+      "sha256": "3580c4d4f1cd0cc389f5a1582f9a97c28c7e3e05dfb0fe97f7103b779cd6b87b"
+    },
+    "prompt": "クウェートの ファイラカとうを しょうかいするとき、『しま』は えいごで なんという？",
+    "choices": [
+      "island",
+      "insect",
+      "inlet",
+      "iceberg"
+    ],
+    "correctIndex": 0,
+    "explanation": "island は みずに かこまれた しまを あらわします。",
+    "translations": {
+      "en": {
+        "prompt": "Which word means a piece of land surrounded by water, like Failaka?",
+        "choices": [
+          "Island",
+          "Insect",
+          "Inlet",
+          "Iceberg"
+        ],
+        "explanation": "An island is land surrounded by water."
+      }
+    },
+    "observationJa": "ファイラカ島のアズ・ザウル",
+    "observationEn": "Az Zaur on Failaka Island",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Az_Zaur_(town)_on_Failaka_Island,_Kuwait.jpg",
+    "photoReview": {
+      "location": "Az Zaur on Failaka Island",
+      "author": "Photographer: Mosbatho",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ls-e22",
+    "country": "ls",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:685_Thaba_Bosiu.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ls-1.jpg",
+      "sha256": "2adf523492d345083e036616cf9b7e402681631607ed6e5a86825180877237fb"
+    },
+    "prompt": "タバ・ボシウのように周囲より高い場所の地形図で、等高線の間隔が狭い部分は何を示す？",
+    "choices": [
+      "一年中雪が積もる部分",
+      "傾斜が急な部分",
+      "標高が必ずゼロの部分",
+      "地面が必ず水面である部分"
+    ],
+    "correctIndex": 1,
+    "explanation": "同じ等高線間隔の地図では、線が密なほど短い水平距離で標高が変化する。",
+    "translations": {
+      "en": {
+        "prompt": "On a contour map of elevated terrain such as Thaba Bosiu, what do closely spaced contour lines indicate?",
+        "choices": [
+          "An area covered in snow all year",
+          "A steep slope",
+          "An area necessarily at zero elevation",
+          "An area necessarily covered by water"
+        ],
+        "explanation": "Closely spaced contour lines indicate a rapid elevation change over a short horizontal distance."
+      }
+    },
+    "observationJa": "レソト・タバ・ボシウ",
+    "observationEn": "685 Thaba Bosiu",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:685_Thaba_Bosiu.jpg",
+    "photoReview": {
+      "location": "685 Thaba Bosiu",
+      "author": "Marduk",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Context photo for named country or place; linked source supports subject context; not necessarily visible in photo."
   }
 ]
