@@ -14,3 +14,7 @@ test('Journey uses native viewport layout, unified route controls and independen
  assert.match(css,/\.wj-review-showcase\{flex:1 1 0;min-height:0/);
  assert.match(css,/object-fit:contain/);
 });
+
+import {MASCOTS,mascotFor,validMascotId} from '../src/utils/journeyMascots.js';
+test('24 approved mascots have unique IDs and valid WebP assets',()=>{assert.equal(MASCOTS.length,24);assert.equal(new Set(MASCOTS.map(m=>m.id)).size,24);for(const m of MASCOTS){const bytes=readFileSync(new URL('../public/mascots/'+m.id+'.webp',import.meta.url));assert.equal(bytes.subarray(0,4).toString(),'RIFF');assert.equal(bytes.subarray(8,12).toString(),'WEBP');assert.equal(mascotFor(m.id).id,m.id);assert.equal(validMascotId(m.id),true);}assert.equal(mascotFor('panda').id,'piratto');assert.equal(validMascotId('bad-id'),false);});
+test('relay preserves all approved character selections',()=>{for(const m of MASCOTS){const h='a'.repeat(64),g='b'.repeat(64);const r=createRoom('123456',h,2,0,false,true);const x=roomRequest(r,{op:'join',token:g,name:m.label,mascot:m.id},1);assert.equal(x.data.people[0].mascot,m.id);}});

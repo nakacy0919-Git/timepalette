@@ -105,3 +105,12 @@
 }
 .wj-connection-banner{border:1px solid #e7bd56;background:#fff3bf;color:#714600;border-radius:8px;padding:5px 10px;font-weight:800;font-size:13px}
 @media(max-width:720px),(max-height:519px){.wg-arcade.wg-theme-journey .wg-quiz-overlay{overflow-y:auto!important;align-items:flex-start!important}.wg-arcade.wg-theme-journey .wg-question.wj-showcase-question{height:auto;max-height:none;overflow:visible!important}.wj-departure-art{display:none}.wg-shell .wg-journey-setup-v2 .wj-route-card,.wg-shell .wg-journey-setup-v2 .wj-route-goal{padding:8px 12px}.wj-route-card .wj-route-art{opacity:.25}.wg-shell .wg-journey-setup-v2 .wj-goal-setup{grid-template-columns:1fr}.wj-review-bonuses{display:flex;flex-direction:column;gap:5px}}
+
+/* 24 characters; retain compact setup height and original team colors. */
+.wj-mascot-options{max-height:clamp(150px,31dvh,262px);overflow-y:auto;overscroll-behavior:contain;padding:3px;scrollbar-gutter:stable;align-content:start}
+.wg-shell .wj-mascot-options button{min-height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.wj-mascot-options .wj-mascot-art{width:100%;height:46px;max-height:46px;aspect-ratio:1}
+.wg-shell .wj-mascot-options small,.wj-join-mascots small{font-size:clamp(9px,0.85vw,13px);line-height:1.15;white-space:normal;overflow-wrap:anywhere;text-align:center}
+.wj-mascot-hero .wj-mascot-art{aspect-ratio:1;max-height:clamp(96px,23dvh,220px)}
+.wj-join-mascots{grid-template-columns:repeat(4,minmax(0,1fr));max-height:min(36dvh,290px)}
+.wj-join-mascots button{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px}
