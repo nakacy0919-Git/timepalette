@@ -45091,5 +45091,1063 @@
       "reviewDate": "2026-12-10"
     },
     "editorialNote": "Context photo; self-contained learning task based on existing asset metadata."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-gq-h",
+    "country": "gq",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pico_Basil%C3%A9.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gq-1.jpg",
+      "sha256": "21da2499347475ba95916b6f91965208cfac910d5a17a4a3c76060ba96e790df"
+    },
+    "prompt": "せきどうギニアの ピコ・バシレの ような やまの いちばん たかい ところを えいごで なんという？",
+    "choices": [
+      "shore",
+      "root",
+      "peak",
+      "valley"
+    ],
+    "correctIndex": 2,
+    "explanation": "peak は やまの いただき。valley は たに、shore は みずぎわ。",
+    "translations": {
+      "en": {
+        "prompt": "What English word means the highest point of a mountain such as Pico Basilé?",
+        "choices": [
+          "Shore",
+          "Root",
+          "Peak",
+          "Valley"
+        ],
+        "explanation": "A peak is the highest point of a mountain."
+      }
+    },
+    "observationJa": "ピコ・バシレ",
+    "observationEn": "Pico Basilé",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Pico_Basil%C3%A9.jpg",
+    "photoReview": {
+      "location": "Pico Basilé",
+      "author": "Serge Moons",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-gw-h",
+    "country": "gw",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_building_independence_Guinea-Bissau_Madina_de_Bo%C3%A9.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gw-2.jpg",
+      "sha256": "8d29ed46061d40c061da196c4d3339ff5c3fc68ebbe6215b4fc12696a7261bb8"
+    },
+    "prompt": "ギニアビサウの首都ビサウで、公用語のポルトガル語を使って朝のあいさつをする。適切な表現は？",
+    "choices": [
+      "Boa noite",
+      "Até amanhã",
+      "Obrigado",
+      "Bom dia"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bom dia はおはよう。Boa noite はこんばんは、Até amanhã はまた明日、Obrigado は感謝の表現。",
+    "translations": {
+      "en": {
+        "prompt": "Which Portuguese expression is a morning greeting in Bissau, where Portuguese is the official language?",
+        "choices": [
+          "Boa noite",
+          "Até amanhã",
+          "Obrigado",
+          "Bom dia"
+        ],
+        "explanation": "Bom dia means good morning; the other phrases mean good evening, see you tomorrow, and thank you."
+      }
+    },
+    "observationJa": "ギニアビサウ・マディナ・ド・ボエの建物",
+    "observationEn": "Bissau Guinea Bissau buildings",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_building_independence_Guinea-Bissau_Madina_de_Bo%C3%A9.jpg",
+    "photoReview": {
+      "location": "Bissau Guinea Bissau buildings",
+      "author": "Gadogado123",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-lc-h",
+    "country": "lc",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gros_and_Petit_Pitons_-_55375190535.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lc-2.jpg",
+      "sha256": "fe8c1e284f78513ba1eea3141074de0fe477230a71a8776ebee9d26445e86c8a"
+    },
+    "prompt": "セントルシアの二つのピトンの形を写真で比べる際、実際の山の傾斜を比較するには何を利用する？",
+    "choices": [
+      "標高データから作成した地形断面図",
+      "異なる倍率の写真だけ",
+      "山の名前の長さ",
+      "写真の明度分布"
+    ],
+    "correctIndex": 0,
+    "explanation": "写真の見え方は撮影位置に左右される。地形断面図なら高さと水平距離の関係から傾斜を比較できる。",
+    "translations": {
+      "en": {
+        "prompt": "To compare the actual slopes of the two Pitons in Saint Lucia, rather than their apparent shapes in a photograph, what should you use?",
+        "choices": [
+          "Topographic cross-sections derived from elevation data",
+          "Only photos with different magnifications",
+          "Lengths of the mountain names",
+          "Image brightness distributions"
+        ],
+        "explanation": "Appearance depends on viewpoint. Topographic profiles let us compare vertical rise with horizontal distance."
+      }
+    },
+    "observationJa": "セントルシアの景観（Gros and Petit Pitons - 55375190535）",
+    "observationEn": "Gros and Petit Pitons - 55375190535",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Gros_and_Petit_Pitons_-_55375190535.jpg",
+    "photoReview": {
+      "location": "Gros and Petit Pitons - 55375190535",
+      "author": "xiquinhosilva",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-tm-h",
+    "country": "tm",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KonyeUrgenchMausoleum.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tm-2.jpg",
+      "sha256": "3c7562b4ab226f7f2ecc4c62c40dc39ccee9f24c3155eb840182dd05e74f832b"
+    },
+    "prompt": "クニャ・ウルゲンチの遺跡についてトルクメニスタンの学校と交流する。現地UTC+5、日本UTC+9とすると、現地の13:30から45分間の交流は日本の何時に終わる？",
+    "choices": [
+      "19:15",
+      "18:15",
+      "17:45",
+      "14:15"
+    ],
+    "correctIndex": 1,
+    "explanation": "現地の終了は14:15。日本は4時間先なので18:15。",
+    "translations": {
+      "en": {
+        "prompt": "An exchange about Kunya-Urgench starts in Turkmenistan at 13:30 and lasts 45 minutes. Given UTC+5 there and UTC+9 in Japan, when does it end in Japan?",
+        "choices": [
+          "19:15",
+          "18:15",
+          "17:45",
+          "14:15"
+        ],
+        "explanation": "The local ending time is 14:15. Japan is four hours ahead, giving 18:15."
+      }
+    },
+    "observationJa": "クニャ・ウルゲンチ",
+    "observationEn": "Kunya-Urgench",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:KonyeUrgenchMausoleum.jpg",
+    "photoReview": {
+      "location": "Kunya-Urgench",
+      "author": "Doron",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-pt-h",
+    "country": "pt",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belem_Tower.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pt-1.jpg",
+      "sha256": "9f9d11d5df42f31340f5d84e41166bd0304602a370d910614eac614300b65f1c"
+    },
+    "prompt": "リスボンのベレンの塔はポルトガルの海外航海の時代を伝える。1543年、ポルトガル人が到達し、日本との最初の接触の地となった島は？",
+    "choices": [
+      "対馬",
+      "奄美大島",
+      "種子島",
+      "佐渡島"
+    ],
+    "correctIndex": 2,
+    "explanation": "1543年、ポルトガル人が種子島に到達した。日本とポルトガルの交流の始まりとして知られる。写真は当時の海洋活動を伝えるポルトガルの遺産。",
+    "translations": {
+      "en": {
+        "prompt": "Belém Tower recalls Portugal's maritime expansion. Which Japanese island did Portuguese visitors reach in 1543, marking the first contact between the two countries?",
+        "choices": [
+          "Tsushima",
+          "Amami Oshima",
+          "Tanegashima",
+          "Sado Island"
+        ],
+        "explanation": "Portuguese visitors reached Tanegashima in 1543, marking the beginning of contact between Portugal and Japan. The photo shows Portuguese maritime heritage."
+      }
+    },
+    "observationJa": "ベレンの塔",
+    "observationEn": "Belém Tower",
+    "contentSourceUrl": "https://www.mofa.go.jp/region/europe/portugal/data.html",
+    "photoReview": {
+      "location": "Belém Tower",
+      "author": "César Torres",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-kg-h",
+    "country": "kg",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(42812885110).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kg-2.jpg",
+      "sha256": "e047fdd61a052ea6d648fc8edf07c0326aae5ca09ec140f435aca715eb82edda"
+    },
+    "prompt": "キルギスの イシク・クルこの ように、みずが たまって いる ひろい ばしょを えいごで いうと？",
+    "choices": [
+      "hill",
+      "path",
+      "cloud",
+      "lake"
+    ],
+    "correctIndex": 3,
+    "explanation": "lake は みずうみ。hill は おか、path は こみち、cloud は くも。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes a large inland body of water such as Issyk-Kul in Kyrgyzstan?",
+        "choices": [
+          "Hill",
+          "Path",
+          "Cloud",
+          "Lake"
+        ],
+        "explanation": "Lake means an inland body of water."
+      }
+    },
+    "observationJa": "イシク・クル湖",
+    "observationEn": "Lake Issyk-Kul",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(42812885110).jpg",
+    "photoReview": {
+      "location": "Lake Issyk-Kul",
+      "author": "Ninara from Helsinki, Finland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-mw-h",
+    "country": "mw",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_malawi_national_park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mw-2.jpg",
+      "sha256": "59c5745c29a23870d91e7bcd0d1b597e8df93c0905855681c334496878427ce5"
+    },
+    "prompt": "マラウイ湖と日本の琵琶湖を比較する。淡水湖で魚の固有種が多い理由を調べるために重要な資料は？",
+    "choices": [
+      "魚の系統関係と湖の地質・水域の隔離の歴史",
+      "両湖の観光船の料金",
+      "湖の名称の文字数",
+      "湖岸の道路の舗装色"
+    ],
+    "correctIndex": 0,
+    "explanation": "湖の隔離の歴史と魚の系統を合わせて調べると、独自の進化を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "Comparing Lake Malawi and Lake Biwa in Japan, what evidence helps explain why freshwater lakes can have many endemic fish species?",
+        "choices": [
+          "Fish evolutionary relationships and the geological and isolation history of each lake",
+          "Tour boat fares",
+          "Lengths of the lake names",
+          "Colors of roads along the shores"
+        ],
+        "explanation": "Isolation history and evolutionary relationships help explain the development of endemic species."
+      }
+    },
+    "observationJa": "マラウイ湖国立公園の湖畔と向こう岸の山並み",
+    "observationEn": "Shore and distant hills at Lake Malawi National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_malawi_national_park.jpg",
+    "photoReview": {
+      "location": "Lake Malawi National Park, Malawi",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Lake_malawi_national_park.jpg",
+      "author": "Kevin Walsh from Oxford, England",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-gt-h",
+    "country": "gt",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tikal_-_Guatemala,_Guatemala.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gt-1.jpg",
+      "sha256": "85e54219074abc7ba15d7167d523fe2d8c792adb37e3ce44c4fdc28345b895ee"
+    },
+    "prompt": "グアテマラの ティカルの いせきを けんがくする とき、れきしの ある たてものを まもるために、どんな こうどうが よい？",
+    "choices": [
+      "さくを こえて あるく",
+      "たちいりの きまりを まもる",
+      "いせきの いしを もちかえる",
+      "かべに なまえを ほる"
+    ],
+    "correctIndex": 1,
+    "explanation": "いせきは みんなの たいせつな しりょう。きまりを まもって けんがくしよう。",
+    "translations": {
+      "en": {
+        "prompt": "When visiting the ancient structures at Tikal in Guatemala, which action helps preserve them?",
+        "choices": [
+          "Walk beyond barriers",
+          "Follow rules on where visitors may enter",
+          "Take stones home",
+          "Carve your name into a wall"
+        ],
+        "explanation": "Ancient sites are shared historical evidence. Follow visitor rules to protect them."
+      }
+    },
+    "observationJa": "ティカル国立公園",
+    "observationEn": "Tikal National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tikal_-_Guatemala,_Guatemala.jpg",
+    "photoReview": {
+      "location": "Tikal National Park",
+      "author": "meg and rahul",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-il-h",
+    "country": "il",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masada_Israel.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/il-2.jpg",
+      "sha256": "13780d46eabf9fa3fddd23dc53e88b4ad5959969e13ee87d5b59415b88d8d48a"
+    },
+    "prompt": "マサダのような乾燥地域の遺跡で、古代の貯水施設の容量が住民の必要量を満たしたかを推定するには？",
+    "choices": [
+      "宮殿の壁の色だけ",
+      "現在の観光客の国籍",
+      "貯水容量、集水量、居住人数、推定使用量",
+      "遺跡の標高と名前だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "供給可能な水の量と住民の消費量を比較して、水の確保がどの程度可能だったか検討する。",
+    "translations": {
+      "en": {
+        "prompt": "To estimate whether ancient water storage at a dry-site settlement such as Masada could meet residents' needs, which data are most relevant?",
+        "choices": [
+          "Only palace wall colors",
+          "Current tourists' nationalities",
+          "Storage capacity, water collected, resident population and estimated consumption",
+          "Only the site's elevation and name"
+        ],
+        "explanation": "Comparing available water with estimated consumption helps assess whether supplies could meet demand."
+      }
+    },
+    "observationJa": "マサダ",
+    "observationEn": "Masada",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Masada_Israel.jpg",
+    "photoReview": {
+      "location": "Masada",
+      "author": "MotherForker",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-np-h",
+    "country": "np",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-1.jpg",
+      "sha256": "514d6eb113feda9855249fc5e3179d4056d209b9a66b58125cf501c27d420681"
+    },
+    "prompt": "写真のカトマンズを含むネパールと日本は1956年に外交関係を樹立した。同年、日本の登山隊が世界初登頂したネパールの8000m級の山は？",
+    "choices": [
+      "エベレスト",
+      "アンナプルナI峰",
+      "ダウラギリI峰",
+      "マナスル"
+    ],
+    "correctIndex": 3,
+    "explanation": "1956年、日本の登山隊がマナスルの初登頂に成功した。登山は両国の交流を伝える重要な事例である。写真はネパールの首都を紹介している。",
+    "translations": {
+      "en": {
+        "prompt": "Japan and Nepal established diplomatic relations in 1956. Which 8,000-metre peak in Nepal was first climbed by a Japanese expedition in that same year?",
+        "choices": [
+          "Mount Everest",
+          "Annapurna I",
+          "Dhaulagiri I",
+          "Manaslu"
+        ],
+        "explanation": "A Japanese expedition made the first ascent of Manaslu in 1956. Mountaineering is an important example of bilateral exchange. The photo provides Nepalese country context."
+      }
+    },
+    "observationJa": "ネパール・カトマンズのダルバール広場",
+    "observationEn": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+    "contentSourceUrl": "https://www.mofa.go.jp/s_sa/sw/np/pageite_000001_00004.html",
+    "photoReview": {
+      "location": "Kathmandu Durbar Square, Shiva Parvati Temple, Nepal (edit)",
+      "author": "Original:  Vyacheslav Argenberg\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-hn-h",
+    "country": "hn",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CopanRuins.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/hn-1.jpg",
+      "sha256": "af870c712c3bfd619d9ee69dfb7ac1a7cc9d46bd987c991ac1afb1e503206d60"
+    },
+    "prompt": "ホンジュラスのコパン遺跡の石碑を紹介する英文で「inscriptions」とある。何を意味する？",
+    "choices": [
+      "刻まれた文字や記号",
+      "建築物の屋根",
+      "石を運ぶ道具",
+      "見学者の入場券"
+    ],
+    "correctIndex": 0,
+    "explanation": "inscription は石碑などに刻まれた文字や記号を指す。文字資料として歴史研究に役立つ。",
+    "translations": {
+      "en": {
+        "prompt": "What does inscriptions mean in an English description of the stone monuments at Copán in Honduras?",
+        "choices": [
+          "Carved or written markings",
+          "Roofs of buildings",
+          "Tools for carrying stones",
+          "Visitor admission tickets"
+        ],
+        "explanation": "An inscription is writing or marking on a surface, useful as historical evidence."
+      }
+    },
+    "observationJa": "コパンのマヤ遺跡",
+    "observationEn": "Maya Site of Copán",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:CopanRuins.jpg",
+    "photoReview": {
+      "location": "Maya Site of Copán",
+      "author": "Odelotj at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-kh-h",
+    "country": "kh",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_in_Cambodia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kh-1.jpg",
+      "sha256": "c3d04c70b26c23dc640abdead6885197743cf08dce1d1c8515123528d9184a7a"
+    },
+    "prompt": "カンボジアの アンコール・ワットの しゃしんでは、たてものが みずに うつっています。みずの めんが なみで ゆれると、うつった かたちは どうなる？",
+    "choices": [
+      "たてものが じっさいに うごく",
+      "かたちが ゆがんで みえる",
+      "かならず もっと はっきりする",
+      "たてものの いろが なくなる"
+    ],
+    "correctIndex": 1,
+    "explanation": "みずの めんが ゆれると、ひかりが いろいろな ほうこうに はねかえり、うつった かたちが ゆがむ。",
+    "translations": {
+      "en": {
+        "prompt": "Angkor Wat in Cambodia is reflected in water. What usually happens to the reflection when the surface becomes rippled?",
+        "choices": [
+          "The actual building moves",
+          "It appears distorted",
+          "It always becomes clearer",
+          "The building loses its color"
+        ],
+        "explanation": "Ripples change the directions of reflected light, distorting the image."
+      }
+    },
+    "observationJa": "水面に姿を映すアンコール・ワット",
+    "observationEn": "Angkor Wat reflected in still water",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_in_Cambodia.jpg",
+    "photoReview": {
+      "location": "Angkor Wat, Cambodia",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Angkor_Wat_in_Cambodia.jpg",
+      "author": "Martaapue",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-bi-h",
+    "country": "bi",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bujumbura_%26_Lake_Tanganyika.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bi.jpg",
+      "sha256": "3e7afbd1c9ad5662836efafbd5f0e745e4a16b9c29ae0615b44717e4c787e7d9"
+    },
+    "prompt": "ブルンジのタンガニーカ湖について交流する。ブルンジUTC+2、日本UTC+9のとき、日本の18:10開始の50分間の交流は現地の何時に終了する？",
+    "choices": [
+      "13:00",
+      "02:00",
+      "12:00",
+      "11:10"
+    ],
+    "correctIndex": 2,
+    "explanation": "日本で19:00に終了。7時間引くと現地は12:00になる。",
+    "translations": {
+      "en": {
+        "prompt": "A 50-minute exchange about Lake Tanganyika starts in Japan at 18:10. Given Burundi UTC+2 and Japan UTC+9, when does it finish in Burundi?",
+        "choices": [
+          "13:00",
+          "02:00",
+          "12:00",
+          "11:10"
+        ],
+        "explanation": "It ends at 19:00 in Japan. Subtracting seven hours gives 12:00 in Burundi."
+      }
+    },
+    "observationJa": "ブルンジ、ブジュンブラとタンガニーカ湖",
+    "observationEn": "Bujumbura and Lake Tanganyika, Burundi",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bujumbura_%26_Lake_Tanganyika.JPG",
+    "photoReview": {
+      "location": "Bujumbura and Lake Tanganyika, Burundi",
+      "author": "Andreas31",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-rs-h",
+    "country": "rs",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Studenica_monastery_(Manastir_Studenica)_-_by_Pudelek.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/rs-1.jpg",
+      "sha256": "6c406e765472ea7aa16911c1287476212ab243a757a95c6abf9eb6ca8a4dec95"
+    },
+    "prompt": "セルビアの ストゥデニツァしゅうどういんの ような たてものを みて、『しろい かべ』を えいごで いうと？",
+    "choices": [
+      "a wide well",
+      "a white wave",
+      "a wet hill",
+      "a white wall"
+    ],
+    "correctIndex": 3,
+    "explanation": "white は しろい、wall は かべ。",
+    "translations": {
+      "en": {
+        "prompt": "Which phrase means a white wall when describing a building like Studenica Monastery in Serbia?",
+        "choices": [
+          "A wide well",
+          "A white wave",
+          "A wet hill",
+          "A white wall"
+        ],
+        "explanation": "White is a color and wall is part of a building."
+      }
+    },
+    "observationJa": "セルビアの景観（Studenica monastery (Manastir Studenica) - by Pudelek）",
+    "observationEn": "Studenica monastery (Manastir Studenica) - by Pudelek",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Studenica_monastery_(Manastir_Studenica)_-_by_Pudelek.jpg",
+    "photoReview": {
+      "location": "Studenica monastery (Manastir Studenica) - by Pudelek",
+      "author": "Pudelek (Marcin Szala)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-sk-h",
+    "country": "sk",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bansk%C3%A1_%C5%A0tiavnica_-_Nov%C3%BD_z%C3%A1mok1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sk-1.jpg",
+      "sha256": "0ee242893beb92113f77bd19cb8b7559836567eaf138c8864cb8669387099ba1"
+    },
+    "prompt": "スロバキアの歴史的鉱山都市と日本の鉱山地域を比較する。閉山後の水質への影響を評価するために適した方法は？",
+    "choices": [
+      "鉱山排水の流入地点の上流・下流でpHや金属濃度を継続測定する",
+      "鉱山の名前の長さを比較する",
+      "現在の観光客数だけ調べる",
+      "下流の写真一枚で水質を判断する"
+    ],
+    "correctIndex": 0,
+    "explanation": "上流と下流を比較し、長期的な測定を行うと、鉱山排水の影響を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing former mining regions in Slovakia and Japan, which method helps assess water-quality impacts after mine closure?",
+        "choices": [
+          "Repeatedly measure pH and metal concentrations upstream and downstream of mine-drainage entry points",
+          "Compare lengths of mine names",
+          "Study only visitor numbers",
+          "Judge water quality from one downstream photograph"
+        ],
+        "explanation": "Upstream–downstream comparisons and repeated measurements help assess possible effects of mine drainage."
+      }
+    },
+    "observationJa": "スロバキアの景観（Banská Štiavnica - Nový zámok1）",
+    "observationEn": "Banská Štiavnica - Nový zámok1",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bansk%C3%A1_%C5%A0tiavnica_-_Nov%C3%BD_z%C3%A1mok1.jpg",
+    "photoReview": {
+      "location": "Banská Štiavnica - Nový zámok1",
+      "author": "Pudelek (Marcin Szala)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-sn-h",
+    "country": "sn",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senegal_Gor%C3%A9e_island_harbor.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sn-2.jpg",
+      "sha256": "e3eb0aad4caae6220c8cddc3addb01b598e444b61831f32b5fe2751d4dce0e56"
+    },
+    "prompt": "ゴレ島を紹介するセネガルは1960年に独立した。日本との外交関係が樹立されたのはいつか？",
+    "choices": [
+      "2000年",
+      "独立した1960年",
+      "独立の10年前の1950年",
+      "独立の30年後の1990年"
+    ],
+    "correctIndex": 1,
+    "explanation": "日本とセネガルの外交関係は独立と同じ1960年に樹立された。写真はセネガルの歴史的な場所である。",
+    "translations": {
+      "en": {
+        "prompt": "Senegal, home to Gorée Island, gained independence in 1960. When were diplomatic relations with Japan established?",
+        "choices": [
+          "In 2000",
+          "In 1960, the year of independence",
+          "In 1950, ten years before independence",
+          "In 1990, thirty years after independence"
+        ],
+        "explanation": "Japan and Senegal established diplomatic relations in 1960, the year Senegal gained independence. The photo shows a historical site in Senegal."
+      }
+    },
+    "observationJa": "セネガルの景観（Senegal Gorée island harbor）",
+    "observationEn": "Senegal Gorée island harbor",
+    "contentSourceUrl": "https://www.mofa.go.jp/af/af1/sn/page3e_001082.html",
+    "photoReview": {
+      "location": "Senegal Gorée island harbor",
+      "author": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-us-h",
+    "country": "us",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_NYC,_USA.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/us-2.jpg",
+      "sha256": "5cb0c28a68bb53c3d28e16d7013013b5d23830a310df0121d76d6c01e9a2a794"
+    },
+    "prompt": "アメリカの じゆうの めがみが てに もっている たいまつを あらわす えいごは？",
+    "choices": [
+      "bell",
+      "key",
+      "torch",
+      "flag"
+    ],
+    "correctIndex": 2,
+    "explanation": "torch は たいまつ。flag は はた、bell は かね、key は かぎ。",
+    "translations": {
+      "en": {
+        "prompt": "What English word describes the torch held by the Statue of Liberty?",
+        "choices": [
+          "Bell",
+          "Key",
+          "Torch",
+          "Flag"
+        ],
+        "explanation": "A torch is a source of light held in the hand."
+      }
+    },
+    "observationJa": "自由の女神像",
+    "observationEn": "Statue of Liberty",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_NYC,_USA.jpg",
+    "photoReview": {
+      "location": "Statue of Liberty",
+      "author": "Carptrash at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-sl-h",
+    "country": "sl",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cotton_Tree_(Sierra_Leone).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sl-2.jpg",
+      "sha256": "ba7eed29dac402132380b832567602b2ef458c59e7bfc9c2d0456533c1055335"
+    },
+    "prompt": "フリータウンのコットン・ツリーの古い写真を保存する際、2023年に倒壊した木について現在の景観と混同しないために必要な情報は？",
+    "choices": [
+      "写真のファイル容量だけ",
+      "撮影者が好きな色",
+      "写真の人気ランキング",
+      "撮影日、撮影位置、出来事の記録"
+    ],
+    "correctIndex": 3,
+    "explanation": "撮影時期と出来事の記録を示すことで、写真が過去の景観を記録していることを明確にできる。",
+    "translations": {
+      "en": {
+        "prompt": "When preserving historical photographs of Freetown's Cotton Tree, which fell in 2023, what information helps avoid confusing past and present landscapes?",
+        "choices": [
+          "Only the image file size",
+          "The photographer's favorite color",
+          "The photo's popularity ranking",
+          "Date and location of the photograph and records of the event"
+        ],
+        "explanation": "Dates and event records identify the photograph as evidence of a past landscape."
+      }
+    },
+    "observationJa": "シエラレオネ・フリータウン",
+    "observationEn": "Freetown Sierra Leone Cotton tree",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Cotton_Tree_(Sierra_Leone).jpg",
+    "photoReview": {
+      "location": "Freetown Sierra Leone Cotton tree",
+      "author": "Christian Trede",
+      "license": "CC BY-SA 2.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-bd-h",
+    "country": "bd",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Somapura_Mahavihara.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bd-2.jpg",
+      "sha256": "972dafd41016100ab1f67fe6519d3d150c35aebae8b00b0f4183885f3d870098"
+    },
+    "prompt": "バングラデシュの パハルプールいせきの しゃしんを みる のに 10ぷん、はっぴょうの れんしゅうに 20ぷん つかいます。ぜんぶで なんぷん？",
+    "choices": [
+      "30ぷん",
+      "20ぷん",
+      "40ぷん",
+      "10ぷん"
+    ],
+    "correctIndex": 0,
+    "explanation": "10ぷんと20ぷんを たすと30ぷん。",
+    "translations": {
+      "en": {
+        "prompt": "You spend 10 minutes studying a photograph of Paharpur in Bangladesh and 20 minutes practicing a presentation. How much time is that?",
+        "choices": [
+          "30 minutes",
+          "20 minutes",
+          "40 minutes",
+          "10 minutes"
+        ],
+        "explanation": "Ten plus twenty equals thirty minutes."
+      }
+    },
+    "observationJa": "バングラデシュ・パハルプールの仏教遺跡",
+    "observationEn": "Paharpur Bangladesh",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Somapura_Mahavihara.jpg",
+    "photoReview": {
+      "location": "Paharpur Bangladesh",
+      "author": "Md. Ahsanul Haque Nayem",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-sg-h",
+    "country": "sg",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Singapore_Botanic_Gardens.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sg-1.jpg",
+      "sha256": "8e00e0461696bf36ed3eee455b53f2fb554fdf77b897a1e86b4c1bc54e04b835"
+    },
+    "prompt": "シンガポール植物園をきっかけに、日本とシンガポールの国際協力を調べる。1997年に始まったJSPP21の特徴は？",
+    "choices": [
+      "日本だけが費用を負担する二国間の文化祭である",
+      "両国が対等に費用を負担し、第三国への技術協力を共同で行う",
+      "両国が同じ通貨を導入する",
+      "植物園だけを対象にした観光計画である"
+    ],
+    "correctIndex": 1,
+    "explanation": "JSPP21は両国が対等なパートナーとして第三国に技術協力を行う枠組み。写真はシンガポールの代表的な文化・科学施設を紹介するもの。",
+    "translations": {
+      "en": {
+        "prompt": "Using Singapore Botanic Gardens as a starting point for studying Japan–Singapore cooperation, what characterizes the Japan–Singapore Partnership Programme for the 21st Century launched in 1997?",
+        "choices": [
+          "It is a bilateral festival paid for entirely by Japan",
+          "Both countries share costs equally and jointly provide technical cooperation to third countries",
+          "Both countries adopt a shared currency",
+          "It is a tourism plan only for botanic gardens"
+        ],
+        "explanation": "JSPP21 is a framework for equal partnership in technical cooperation with third countries. The photograph provides Singaporean country context."
+      }
+    },
+    "observationJa": "シンガポール植物園",
+    "observationEn": "Singapore Botanic Gardens",
+    "contentSourceUrl": "https://www.mofa.go.jp/mofaj/area/singapore/data.html",
+    "photoReview": {
+      "location": "Singapore Botanic Gardens",
+      "author": "Songpyeon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-th-h",
+    "country": "th",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%A8%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%83%E0%B8%99%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B9%82%E0%B8%9E%E0%B8%98%E0%B8%B4%E0%B9%8C.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/th-2.jpg",
+      "sha256": "b7f85892314dfe9c55acf0c2a2048a9226b18bf56c3fdaf94bcd16acfb9382b9"
+    },
+    "prompt": "アユタヤ遺跡の木の根に包まれた仏頭を見学するとき、宗教的な意味と文化財の保全を尊重する行動は？",
+    "choices": [
+      "仏頭に手を置いて記念撮影する",
+      "根の一部を持ち帰る",
+      "仏頭や根に触れず、現地の見学規則に従う",
+      "根を動かして仏頭の裏を撮影する"
+    ],
+    "correctIndex": 2,
+    "explanation": "仏像は信仰の対象でもあり、根や石の状態も文化財保全に関わる。現地の規則に従って見学する。",
+    "translations": {
+      "en": {
+        "prompt": "When viewing the Buddha head surrounded by tree roots at Ayutthaya, what behavior respects both religious significance and heritage conservation?",
+        "choices": [
+          "Rest a hand on the Buddha head for a photo",
+          "Take a piece of the roots home",
+          "Avoid touching the head or roots and follow local visitor rules",
+          "Move the roots to photograph the back"
+        ],
+        "explanation": "The image has religious significance, and the roots and stone are part of its conservation context. Follow local rules."
+      }
+    },
+    "observationJa": "タイの景観（เศียรพระพุทธรูปในรากโพธิ์）",
+    "observationEn": "เศียรพระพุทธรูปในรากโพธิ์",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%A8%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%83%E0%B8%99%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B9%82%E0%B8%9E%E0%B8%98%E0%B8%B4%E0%B9%8C.jpg",
+    "photoReview": {
+      "location": "เศียรพระพุทธรูปในรากโพธิ์",
+      "author": "Siripatwongpin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-bg-h",
+    "country": "bg",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rila_monastery_-_bulgaria.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bg.jpg",
+      "sha256": "bed10688f813ae2b276af184b53e85d280b99ad692365b7286ce433bd61ed44e"
+    },
+    "prompt": "ブルガリアの リラしゅうどういんを みつけるため、ブルガリアが ある たいりくを ちずで さがします。どこ？",
+    "choices": [
+      "アフリカ",
+      "オーストラリア",
+      "みなみアメリカ",
+      "ヨーロッパ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ブルガリアは ヨーロッパの なんとうぶに ある くに。",
+    "translations": {
+      "en": {
+        "prompt": "On which continent should you look for Bulgaria, home to Rila Monastery?",
+        "choices": [
+          "Africa",
+          "Australia",
+          "South America",
+          "Europe"
+        ],
+        "explanation": "Bulgaria is in southeastern Europe."
+      }
+    },
+    "observationJa": "リラ修道院",
+    "observationEn": "Rila Monastery",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Rila_monastery_-_bulgaria.JPG",
+    "photoReview": {
+      "location": "Rila Monastery",
+      "author": "Biso",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Rila_monastery_-_bulgaria.JPG",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-is-h",
+    "country": "is",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thingvellir,_Iceland_landscape.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/is-1.jpg",
+      "sha256": "79e5158bdeaac98423bf2f1501dd4fb28d530b795b995cf662f6393cb7761ab2"
+    },
+    "prompt": "アイスランドのシンクヴェトリルを題材に日本との交流を学ぶ。日本とアイスランドが外交関係を開設した年は？",
+    "choices": [
+      "1956年",
+      "1945年",
+      "1973年",
+      "1991年"
+    ],
+    "correctIndex": 0,
+    "explanation": "1956年12月8日に外交関係を開設した。2026年は70周年に当たる。写真はアイスランドの歴史と自然を紹介するもの。",
+    "translations": {
+      "en": {
+        "prompt": "When did Japan and Iceland, home to Þingvellir National Park, establish diplomatic relations?",
+        "choices": [
+          "1956",
+          "1945",
+          "1973",
+          "1991"
+        ],
+        "explanation": "Diplomatic relations began on December 8, 1956. The 70th anniversary falls in 2026. The photo shows Icelandic heritage."
+      }
+    },
+    "observationJa": "シンクヴェトリル国立公園",
+    "observationEn": "Þingvellir National Park",
+    "contentSourceUrl": "https://www.mofa.go.jp/mofaj/annai/honsho/shiryo/qa/sonota_01.html",
+    "photoReview": {
+      "location": "Þingvellir National Park",
+      "author": "Someone35",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ug-h",
+    "country": "ug",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rwenzori_Mountains_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ug-2.jpg",
+      "sha256": "e599b72ae5eff143ad0c99cc0fd7fb0fc271c57b98f6fcc4c7740ef5b56d30f3"
+    },
+    "prompt": "ウガンダのルウェンゾリ山地について現地の生徒と交流する。現地UTC+3、日本UTC+9とすると、現地の15:45に始まる30分の交流は日本の何時に終わる？",
+    "choices": [
+      "23:15",
+      "22:15",
+      "21:45",
+      "16:15"
+    ],
+    "correctIndex": 1,
+    "explanation": "現地の終了は16:15。6時間足すと日本の22:15。",
+    "translations": {
+      "en": {
+        "prompt": "A 30-minute exchange about Uganda's Rwenzori Mountains begins locally at 15:45. Given Uganda UTC+3 and Japan UTC+9, when does it end in Japan?",
+        "choices": [
+          "23:15",
+          "22:15",
+          "21:45",
+          "16:15"
+        ],
+        "explanation": "It ends locally at 16:15. Adding six hours gives 22:15 in Japan."
+      }
+    },
+    "observationJa": "ルウェンゾリ山地国立公園",
+    "observationEn": "Rwenzori Mountains National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Rwenzori_Mountains_National_Park.jpg",
+    "photoReview": {
+      "location": "Rwenzori Mountains National Park",
+      "author": "GarethBessant",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG and license metadata checked; contextual photos do not independently establish historical or diplomatic facts. Exchange schedules are hypothetical."
   }
 ]
