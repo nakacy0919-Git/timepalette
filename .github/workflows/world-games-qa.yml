@@ -9,6 +9,8 @@ on:
       - 'src/App.jsx'
       - 'scripts/qa-world-games-browser.mjs'
       - 'scripts/qa-world-battle-online.mjs'
+      - 'src/utils/battleSetup.js'
+      - 'tests/battleGuidedSetup.test.mjs'
       - 'lib/battle-rush-core.js'
       - 'tests/battleRush.test.mjs'
       - 'cloudflare/timepalette-battle-rush-api/**'
@@ -38,8 +40,6 @@ jobs:
           node-version: '24'
       - run: npm ci
       - run: node --test tests/worldGameEngine.test.mjs tests/worldBattleRoom.test.mjs tests/worldBattleService.test.mjs tests/worldGameLanguage.test.mjs tests/worldGameAiaAuthoring.test.mjs
-      - run: node --test tests/battleRush.test.mjs tests/battlePremium.test.mjs tests/battleRoleDashboard.test.mjs tests/battleGuidedSetup.test.mjs
-      - run: node --check cloudflare/timepalette-battle-rush-api/src/index.js
       - run: node --check cloudflare/timepalette-battle-api/src/index.js
       - run: node scripts/qa-aia-bilingual.mjs --plan
       - run: npx playwright install --with-deps chromium
@@ -52,3 +52,15 @@ jobs:
           path: artifacts/world-games-home/
           if-no-files-found: ignore
           retention-days: 7
+  battle-rush:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: node --test tests/battleRush.test.mjs tests/battlePremium.test.mjs tests/battleRoleDashboard.test.mjs tests/battleGuidedSetup.test.mjs
+      - run: node --check cloudflare/timepalette-battle-rush-api/src/index.js
