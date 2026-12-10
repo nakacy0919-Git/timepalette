@@ -65,7 +65,7 @@ function HostDashboard({view,now,busy,act,network}){
 function Question({view,act,busy,countryName,renderVisual,correctChoice}){
  const q=view.question,own=view.own;
  const [photoShape,setPhotoShape]=useState('landscape');
- const [started,setStarted]=useState(!view.local),[media,setMedia]=useState(q.photo?.url?'loading':'ready'),[sent,setSent]=useState(false);
+ const [started,setStarted]=useState(!view.local||correctChoice!=null),[media,setMedia]=useState(q.photo?.url?'loading':'ready'),[sent,setSent]=useState(false);
  useEffect(()=>{if(view.paused&&!own.ready)setSent(false);},[view.paused,own.ready]);
  useEffect(()=>{if(!started||media!=='loading')return;const t=setTimeout(()=>setMedia(m=>m==='loading'?'error':m),6500);return()=>clearTimeout(t);},[started,media]);
  useEffect(()=>{if(!started||busy||sent||own.ready||view.paused)return;if(media==='ready'||media==='error'){setSent(true);act(media==='error'?'skip':'ready');}},[started,media,busy,sent,own.ready,act,view.paused]);
@@ -145,7 +145,7 @@ export default function BattleRush({pool,bankLoading,grade,setGrade,language,set
  const back=()=>{if(view?.phase==='playing'&&!window.confirm('ゲームから退出しますか？'))return;if(session&&view?.role==='host')request({...session,type:'close'}).catch(()=>{});onBack();};
  const choose=r=>{setRole(r);setSetupStep(0);setScreen(r==='join'?'join':'settings');setError('');};
  const last=view?.local?view.event?.feedback:view?.own?.last;
- useEffect(()=>{const k=view?.local?String(view.event?.sequence||''):view?.own?view.own.slot+':'+view.own.cursor+':'+last?.kind+':'+last?.effect:'';if(last&&k!==lastSound.current){lastSound.current=k;const snapshot=answerSnapshot.current;answerSnapshot.current=null;playUiSound(last.kind==='answer'?(last.correct?'shuffleCorrect':'wrong'):last.kind==='chest'?'coin':'tap');if(last.kind==='answer'&&last.correct&&view?.phase==='playing'){setCelebration({key:k,points:last.points,view:snapshot?.view,index:snapshot?.index,english:snapshot?.view?.question?.language==='en',name:view.local?view.event?.name:null});}}},[last,view?.own?.cursor,view?.own?.slot,view?.event?.sequence,view?.phase,view?.local]);
+ useLayoutEffect(()=>{const k=view?.local?String(view.event?.sequence||''):view?.own?view.own.slot+':'+view.own.cursor+':'+last?.kind+':'+last?.effect:'';if(last&&k!==lastSound.current){lastSound.current=k;const snapshot=answerSnapshot.current;answerSnapshot.current=null;playUiSound(last.kind==='answer'?(last.correct?'shuffleCorrect':'wrong'):last.kind==='chest'?'coin':'tap');if(last.kind==='answer'&&last.correct&&view?.phase==='playing'){setCelebration({key:k,points:last.points,view:snapshot?.view,index:snapshot?.index,english:snapshot?.view?.question?.language==='en',name:view.local?view.event?.name:null});}}},[last,view?.own?.cursor,view?.own?.slot,view?.event?.sequence,view?.phase,view?.local]);
  useEffect(()=>{if(!celebration)return;const t=setTimeout(()=>setCelebration(null),1050);return()=>clearTimeout(t);},[celebration]);
  const shownView=celebration?.view||view;
  const end=!!view&&view.phase==='finished',host=view?.role==='host'||view?.local;
