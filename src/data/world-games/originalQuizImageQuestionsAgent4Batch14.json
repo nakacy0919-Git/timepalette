@@ -1,0 +1,518 @@
+[
+  {
+    "id": "tp-original-image-agent4-20261211-kn-229",
+    "country": "kn",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karibik,_St._Kitts_-_Brimstone_Hill_Fortress_National_Park_-_UNESCO_World_Heritage_Site_-_panoramio_(1).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kn-2.jpg",
+      "sha256": "e4632b9587d87a6013acc6377b7cff3b3811d689285efdbd44435b7d37a55cb9"
+    },
+    "prompt": "写真のような歴史的な要塞を地域の文化遺産として公開するとき、建築に関わった人々の生活も伝えるために展示したい資料は？",
+    "choices": [
+      "建設労働者の暮らしを伝える記録や生活道具",
+      "現代の船の広告だけ",
+      "世界の国旗の一覧だけ",
+      "今日の天気予報だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "建築物に加え、建設や維持に携わった人々の資料を紹介すると、地域の歴史を多面的に学べる。",
+    "translations": {
+      "en": {
+        "prompt": "When presenting a historic fortress like this as cultural heritage, which additional exhibits help explain the lives of the people who built it?",
+        "choices": [
+          "Records and everyday objects relating to construction workers",
+          "Only advertisements for modern ships",
+          "Only a list of national flags",
+          "Only today's weather forecast"
+        ],
+        "explanation": "Evidence about workers helps visitors understand the human history behind the buildings."
+      }
+    },
+    "observationJa": "ブリムストーン・ヒル要塞",
+    "observationEn": "Brimstone Hill Fortress",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Karibik,_St._Kitts_-_Brimstone_Hill_Fortress_National_Park_-_UNESCO_World_Heritage_Site_-_panoramio_(1).jpg",
+    "photoReview": {
+      "location": "Karibik, St. Kitts - Brimstone Hill Fortress National Park - UNESCO World Heritage Site - panoramio (1)",
+      "author": "giggel",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-ch-230",
+    "country": "ch",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City_and_the_Aare_river_-_Bern,_Switzerland_-_panoramio.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ch-2.jpg",
+      "sha256": "7456b76133a4572e0ff00a921802903ff29695113667298637791baa85f9de3a"
+    },
+    "prompt": "スイスの ベルンの まちなみと かわの しゃしんです。かわは まちの そばを どんな かたちで ながれて いますか？",
+    "choices": [
+      "まっすぐな せんだけ",
+      "まがりながら ながれている",
+      "しかくい いけに なっている",
+      "たきの ように まっすぐ おちている"
+    ],
+    "correctIndex": 1,
+    "explanation": "ベルンの きゅうしがいの まわりを アーレがわが おおきく まがって ながれている。",
+    "translations": {
+      "en": {
+        "prompt": "Look at the river beside the old city of Bern in Switzerland. What shape does its course take?",
+        "choices": [
+          "Only a straight line",
+          "A curving course",
+          "A square pond",
+          "A vertical waterfall"
+        ],
+        "explanation": "The Aare River curves around Bern's old town."
+      }
+    },
+    "observationJa": "スイスの景観（Old City and the Aare river - Bern, Switzerland - panoramio）",
+    "observationEn": "Old City and the Aare river - Bern, Switzerland - panoramio",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City_and_the_Aare_river_-_Bern,_Switzerland_-_panoramio.jpg",
+    "photoReview": {
+      "location": "Old City and the Aare river - Bern, Switzerland - panoramio",
+      "author": "Sergey Ashmarin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-sr-231",
+    "country": "sr",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Inner_City_of_Paramaribo-113545.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sr-1.jpg",
+      "sha256": "1a95297cc028669eb2da14f2efebf0d9d71d028cfc41c5f7db9cfe776fdf6736"
+    },
+    "prompt": "写真の歴史的街並みと日本の伝統的な木造街区の火災対策を比較する。延焼の危険を評価するため、どの資料が最も役立つ？",
+    "choices": [
+      "観光地の人気ランキング",
+      "建物名の由来だけ",
+      "建材・建物間の距離・消防設備の配置図",
+      "都市の人口順位だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "建材や建物の間隔、消火設備は、火災の広がりや対応を検討する重要な情報である。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing fire safety in this historic district and traditional wooden neighborhoods in Japan, which information best helps assess the risk of fire spreading?",
+        "choices": [
+          "Tourist popularity rankings",
+          "Only the origins of building names",
+          "Building materials, spacing and the locations of firefighting facilities",
+          "Only city population rankings"
+        ],
+        "explanation": "Materials, spacing and firefighting facilities help assess fire risk and response."
+      }
+    },
+    "observationJa": "パラマリボの歴史地区",
+    "observationEn": "Historic Inner City of Paramaribo",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Inner_City_of_Paramaribo-113545.jpg",
+    "photoReview": {
+      "location": "Historic Inner City of Paramaribo-113545",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-sm-232",
+    "country": "sm",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passo_delle_Streghe_-_Monte_Titano_-_San_Marino_-_GT_05_-_2024_04_30.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sm-1.jpg",
+      "sha256": "29d5764c79b69d0d24ab433c61288e591bb9d929e5c415f9694077c9860ffc66"
+    },
+    "prompt": "写真のような山の小道を歩くとき、相手に『足元に気をつけて』と伝える自然な英語は？",
+    "choices": [
+      "Take your time machine.",
+      "Close the sky.",
+      "Break the path.",
+      "Watch your step."
+    ],
+    "correctIndex": 3,
+    "explanation": "Watch your step. は段差や足元に注意するよう呼びかける表現。",
+    "translations": {
+      "en": {
+        "prompt": "Which English expression warns someone to be careful where they walk on a path like this?",
+        "choices": [
+          "Take your time machine.",
+          "Close the sky.",
+          "Break the path.",
+          "Watch your step."
+        ],
+        "explanation": "Watch your step is a natural warning about footing."
+      }
+    },
+    "observationJa": "ティターノ山の小道",
+    "observationEn": "Path on Mount Titano",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Passo_delle_Streghe_-_Monte_Titano_-_San_Marino_-_GT_05_-_2024_04_30.jpg",
+    "photoReview": {
+      "location": "Passo delle Streghe - Monte Titano - San Marino - GT 05 - 2024 04 30",
+      "author": "Terragio67",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-vc-233",
+    "country": "vc",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tobago_Cays.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vc-1.jpg",
+      "sha256": "7362ae33e7bc1c294811899e05a63a03ae77cdd8ca9e805da70e38f347eebe7b"
+    },
+    "prompt": "写真のような海洋公園で、保護区域の設定が魚の成長に役立っているかを調べる。適切な比較方法は？",
+    "choices": [
+      "保護区域の内外で同じ方法・季節に魚の体長分布を記録する",
+      "観光客の服装だけを調べる",
+      "魚の写真を拡大して見た目だけ比べる",
+      "保護区域の名前の文字数を数える"
+    ],
+    "correctIndex": 0,
+    "explanation": "調査条件をそろえて魚の体長分布を比較することで、保護区域と魚の成長の関係を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers investigate whether protected areas in a marine park like this support fish growth?",
+        "choices": [
+          "Record fish length distributions inside and outside protected areas using comparable methods and seasons",
+          "Record only tourists' clothing",
+          "Enlarge photographs and compare appearance alone",
+          "Count letters in the protected area's name"
+        ],
+        "explanation": "Standardized comparisons of fish length distributions help examine associations with protection."
+      }
+    },
+    "observationJa": "トバゴ・ケイズ海洋公園",
+    "observationEn": "Tobago Cays Marine Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tobago_Cays.jpg",
+    "photoReview": {
+      "location": "Tobago Cays Marine Park",
+      "author": "Kevin Gabbert - User: (WT-shared) Kevin James at  wts wikivoyage",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-tn-234",
+    "country": "tn",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sidi_Bou_Said_-_Tunisia.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tn-1.jpg",
+      "sha256": "ab58692dd605906fa9bc58fc5e5b2521fb3b403135c32c68fe8b0e13a0643101"
+    },
+    "prompt": "チュニジアの シディ・ブ・サイドは、あおと しろの まちなみで しられています。しゃしんを しょうかいする とき、『あお』を あらわす えいごは？",
+    "choices": [
+      "green",
+      "blue",
+      "brown",
+      "black"
+    ],
+    "correctIndex": 1,
+    "explanation": "blue は あおを あらわす えいご。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word means the blue color associated with the buildings in the photograph?",
+        "choices": [
+          "Green",
+          "Blue",
+          "Brown",
+          "Black"
+        ],
+        "explanation": "Blue is the English word for this color."
+      }
+    },
+    "observationJa": "シディ・ブ・サイドの まちなみ",
+    "observationEn": "Street scene in Sidi Bou Said",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sidi_Bou_Said_-_Tunisia.JPG",
+    "photoReview": {
+      "location": "Sidi Bou Said",
+      "author": "DrFO.Jr.Tn",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-pk-235",
+    "country": "pk",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohenjodaro.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pk-1.jpg",
+      "sha256": "b6ee01147751c2c52b5f9cb30cc242d1dafccb48b5dc1d2955bc6e56290b1884"
+    },
+    "prompt": "写真のような古代都市の遺跡から、住宅地と街路の配置を調べる。発掘地点を正確に関連付けるために最も役立つものは？",
+    "choices": [
+      "遺跡名の文字数",
+      "現代の住民の好物",
+      "位置と縮尺を記録した遺跡の平面図",
+      "その日の気温だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "位置と縮尺のある平面図を使えば、建物と街路の配置や相互の距離を比較できる。",
+    "translations": {
+      "en": {
+        "prompt": "When studying the layout of houses and streets in ancient urban ruins like these, which resource helps locate excavation areas accurately?",
+        "choices": [
+          "The number of letters in the site's name",
+          "Modern residents' favorite foods",
+          "A site plan with locations and scale",
+          "Only the day's temperature"
+        ],
+        "explanation": "A scaled site plan allows comparisons of building and street layouts."
+      }
+    },
+    "observationJa": "モヘンジョダロの都市遺跡",
+    "observationEn": "Urban ruins of Mohenjo-daro",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mohenjodaro.jpg",
+    "photoReview": {
+      "location": "Mohenjo-daro",
+      "author": "Noor-ul-Huda Arif",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-rw-236",
+    "country": "rw",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyungwe_National_Park,_Rwanda.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/rw-1.jpg",
+      "sha256": "478f93c14506d2494fdee08e7855c786d5a5b0e98bdc8128bc15b32958d5002e"
+    },
+    "prompt": "ルワンダの森林と日本の森林を対象に、雨水が土壌へしみ込む速さを共同研究する。比較のためにそろえるべき測定条件は？",
+    "choices": [
+      "森林の名前の長さ",
+      "調査員の服の色",
+      "国の面積だけ",
+      "水量・測定面積・測定手順"
+    ],
+    "correctIndex": 3,
+    "explanation": "水量や測定面積、測定手順をそろえ、土壌などの条件を記録すると浸透速度を比較しやすい。",
+    "translations": {
+      "en": {
+        "prompt": "Students in Rwanda and Japan compare how rapidly rainwater infiltrates forest soils. Which measurement conditions should be standardized?",
+        "choices": [
+          "The length of forest names",
+          "Researchers' clothing colors",
+          "Only national land areas",
+          "Water volume, test area and measurement procedure"
+        ],
+        "explanation": "Standardizing the procedure and recording soil conditions supports comparisons."
+      }
+    },
+    "observationJa": "ニュングウェ国立公園の森林",
+    "observationEn": "Forest in Nyungwe National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Nyungwe_National_Park,_Rwanda.jpg",
+    "photoReview": {
+      "location": "Nyungwe National Park",
+      "author": "travelmag.com",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-ae-237",
+    "country": "ae",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al_Ain_Oasis.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ae-1.jpg",
+      "sha256": "82b29556ceb2c7fb87859d026a4b4b091a357d7a02afcff216f1b04bc6d1139b"
+    },
+    "prompt": "写真のオアシスのようにナツメヤシを育てる地域で、農業と食文化の関係を学ぶ。収穫後の利用方法を調べるために適切な資料は？",
+    "choices": [
+      "農家や加工業者の聞き取りと地域の料理・保存方法の記録",
+      "ヤシの写真の解像度だけ",
+      "隣国の国旗の色",
+      "建物の高さの順位"
+    ],
+    "correctIndex": 0,
+    "explanation": "収穫物の加工・保存・食べ方を調べることで、農業と暮らしのつながりが分かる。",
+    "translations": {
+      "en": {
+        "prompt": "In an oasis region growing date palms like this, which sources help explain how the harvest is used in local food culture?",
+        "choices": [
+          "Interviews with growers and processors, and records of dishes and preservation methods",
+          "Only the resolution of palm photographs",
+          "The colors of neighboring countries' flags",
+          "Building height rankings"
+        ],
+        "explanation": "Processing, preservation and eating practices link agriculture to daily life."
+      }
+    },
+    "observationJa": "アル・アインのオアシス",
+    "observationEn": "Al Ain Oasis",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Al_Ain_Oasis.jpg",
+    "photoReview": {
+      "location": "Cultural Sites of Al Ain",
+      "author": "weirdweasel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-au-238",
+    "country": "au",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acanthurus_lineatus_Flynn_Reef.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/au-2.jpg",
+      "sha256": "7110ffa7532dd8f5512eac8ded562929c5c23d5fad06316aeb496a5dcfb87399"
+    },
+    "prompt": "しゃしんの さかなを うみの なかで みつけたら、さかなを まもりながら かんさつする ために どうする？",
+    "choices": [
+      "おいかけて つかまえる",
+      "すこし はなれて しずかに みる",
+      "さかなに たべものを たくさん あげる",
+      "さかなを すなに おく"
+    ],
+    "correctIndex": 1,
+    "explanation": "さかなを おどろかせない ように、はなれて しずかに かんさつする。",
+    "translations": {
+      "en": {
+        "prompt": "If you see a fish like this while swimming in the sea, how can you observe it with minimal disturbance?",
+        "choices": [
+          "Chase and catch it",
+          "Watch quietly from a distance",
+          "Feed it lots of food",
+          "Put it on the sand"
+        ],
+        "explanation": "Quiet observation from a distance reduces disturbance."
+      }
+    },
+    "observationJa": "グレート・バリア・リーフの しまのある さかな",
+    "observationEn": "Striped surgeonfish on the Great Barrier Reef",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Acanthurus_lineatus_Flynn_Reef.jpg",
+    "photoReview": {
+      "location": "Acanthurus lineatus Flynn Reef",
+      "author": "Toby Hudson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-at-239",
+    "country": "at",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palacio_de_Sch%C3%B6nbrunn,_Viena,_Austria,_2020-02-02,_DD_10.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/at-2.jpg",
+      "sha256": "65956aa879635915949c20b1c05755e256dc2586dadc4c0e472cc05ccaaaa4f0"
+    },
+    "prompt": "写真の庭園を紹介する日本とオーストリアの交流を計画する。ウィーンがUTC+2、日本がUTC+9の日に、両校の授業がそれぞれ現地9:00〜16:00だとすると、両校の授業時間が重なる長さは？",
+    "choices": [
+      "2時間",
+      "7時間",
+      "0分（16:00と9:00が境目で一致するだけ）",
+      "1時間"
+    ],
+    "correctIndex": 2,
+    "explanation": "日本が7時間進んでいるので、日本の9:00〜16:00はウィーンの2:00〜9:00に相当し、時間の幅としての重なりはない。",
+    "translations": {
+      "en": {
+        "prompt": "Students in Japan and Austria plan an exchange about the gardens shown. On a day when Vienna is UTC+2 and Japan is UTC+9, both schools have classes from 9:00 to 16:00 local time. How long do their class periods overlap?",
+        "choices": [
+          "2 hours",
+          "7 hours",
+          "0 minutes (only the endpoints meet)",
+          "1 hour"
+        ],
+        "explanation": "Japan is seven hours ahead; Japanese classes correspond to 2:00–9:00 in Vienna, so there is no interval of overlap."
+      }
+    },
+    "observationJa": "シェーンブルン宮殿の庭園",
+    "observationEn": "Kammergarten at Schönbrunn Palace",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Palacio_de_Sch%C3%B6nbrunn,_Viena,_Austria,_2020-02-02,_DD_10.jpg",
+    "photoReview": {
+      "location": "Palacio de Schönbrunn, Viena, Austria, 2020-02-02, DD 10",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261211-na-240",
+    "country": "na",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei,_Namibia,_2018-08-06,_DD_040.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/na-2.jpg",
+      "sha256": "1f8487dabc8c1808eb45928830ac339df5c09b4264bd265c6acbe896d2648f0b"
+    },
+    "prompt": "しゃしんの ような すなの おかを、はれた ひの あさと ひるに みます。たいようが いちばん たかく なる ころは、ふつう いつ？",
+    "choices": [
+      "よなか",
+      "あさ いちばん",
+      "よる おそく",
+      "ひるごろ"
+    ],
+    "correctIndex": 3,
+    "explanation": "たいようは ふつう ひるごろに いちばん たかく みえる。",
+    "translations": {
+      "en": {
+        "prompt": "When observing dunes like these on a sunny day, when is the Sun usually highest in the sky?",
+        "choices": [
+          "Midnight",
+          "Early morning",
+          "Late evening",
+          "Around midday"
+        ],
+        "explanation": "The Sun normally reaches its highest point around local solar noon."
+      }
+    },
+    "observationJa": "ソススフレイの すなの おか",
+    "observationEn": "Sossusvlei dunes and shadows",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei,_Namibia,_2018-08-06,_DD_040.jpg",
+    "photoReview": {
+      "location": "Sossusvlei, Namibia, 2018-08-06, DD 040",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-11"
+    }
+  }
+]

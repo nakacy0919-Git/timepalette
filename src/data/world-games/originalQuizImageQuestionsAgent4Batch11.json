@@ -1,0 +1,518 @@
+[
+  {
+    "id": "tp-original-image-agent4-20261210-ag-193",
+    "country": "ag",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson_Dockyard_-_55378739294.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ag-2.jpg",
+      "sha256": "bd606f3c22c776d8d453768ae4b9ccc940340aacead3752f4b41f2b83e6a4055"
+    },
+    "prompt": "写真のような船の修理や整備を行う施設を表す英語は？",
+    "choices": [
+      "dockyard",
+      "orchard",
+      "runway",
+      "greenhouse"
+    ],
+    "correctIndex": 0,
+    "explanation": "dockyard は船の建造・修理などを行う施設を指す。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes a place for building or repairing ships like the site shown?",
+        "choices": [
+          "dockyard",
+          "orchard",
+          "runway",
+          "greenhouse"
+        ],
+        "explanation": "A dockyard is a facility for building or repairing ships."
+      }
+    },
+    "observationJa": "ネルソン造船所",
+    "observationEn": "Nelson's Dockyard",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson_Dockyard_-_55378739294.jpg",
+    "photoReview": {
+      "location": "Nelson Dockyard - 55378739294",
+      "author": "xiquinhosilva",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-bb-194",
+    "country": "bb",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Bridgetown_and_its_Garrison-115159.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bb-2.jpg",
+      "sha256": "cec9308d2fa75c180c9eb53b8474ccb8ced2251c720e995bb5d8bb5da39e4c8b"
+    },
+    "prompt": "写真の歴史的建造物を活用しながら保存する計画を立てる。保存と利用の両立を評価するために適切な方法は？",
+    "choices": [
+      "観光客数だけを最大化する",
+      "建物の劣化状況と利用者・住民の意見を継続して記録する",
+      "建物の外観をすべて現代風に統一する",
+      "来訪者の年齢だけを記録する"
+    ],
+    "correctIndex": 1,
+    "explanation": "物理的な保存状態と地域の利用状況を合わせて評価する必要がある。",
+    "translations": {
+      "en": {
+        "prompt": "How should a plan to conserve and reuse the historic buildings shown be evaluated?",
+        "choices": [
+          "Maximize visitor numbers alone",
+          "Monitor building deterioration and collect feedback from users and residents",
+          "Modernize every facade to look identical",
+          "Record only visitors' ages"
+        ],
+        "explanation": "Both physical conservation and local use matter."
+      }
+    },
+    "observationJa": "ブリッジタウンの歴史地区",
+    "observationEn": "Historic Bridgetown and its Garrison",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Bridgetown_and_its_Garrison-115159.jpg",
+    "photoReview": {
+      "location": "Historic Bridgetown and its Garrison-115159",
+      "author": "Sachiko Haraguchi",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ba-195",
+    "country": "ba",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bridge_of_mostar.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ba.jpg",
+      "sha256": "d632fb96b6333c7beb1c82c6f2d5cf726d815d2d51e16e622cd7aaa2ff18165b"
+    },
+    "prompt": "しゃしんの はしの したの あきは、どんな かたち？",
+    "choices": [
+      "まっすぐな せん",
+      "しかく",
+      "アーチの ような まがった かたち",
+      "さんかく"
+    ],
+    "correctIndex": 2,
+    "explanation": "モスタルの はしには、まるく まがった アーチが ある。",
+    "translations": {
+      "en": {
+        "prompt": "What shape is the opening below the bridge?",
+        "choices": [
+          "A straight line",
+          "A square",
+          "A curved arch",
+          "A triangle"
+        ],
+        "explanation": "The bridge has a curved arch."
+      }
+    },
+    "observationJa": "モスタルの いしの はし",
+    "observationEn": "Old Bridge of Mostar",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bridge_of_mostar.JPG",
+    "photoReview": {
+      "location": "Old Bridge Area of Mostar",
+      "author": "Vikiçizer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-be-196",
+    "country": "be",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_184-186_HDR.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/be-2.jpg",
+      "sha256": "7b78dc4513da52f667d1363c1ddeff425780390ee9d31586bedc012add84564c"
+    },
+    "prompt": "しゃしんの ひろばは たてものに あかりが ついて います。この けしきは いつの ものに ちかい？",
+    "choices": [
+      "あさ",
+      "ひる",
+      "ごごの はやい じかん",
+      "よる"
+    ],
+    "correctIndex": 3,
+    "explanation": "たてものが あかりで てらされている よるの けしき。しゃしんだけでは せいかくな じこくは わからない。",
+    "translations": {
+      "en": {
+        "prompt": "The buildings in the square are illuminated. Which part of the day best fits the photograph?",
+        "choices": [
+          "Morning",
+          "Noon",
+          "Early afternoon",
+          "Night"
+        ],
+        "explanation": "This is a night view of illuminated buildings; the exact time cannot be determined from the photograph."
+      }
+    },
+    "observationJa": "ブリュッセルの よるの ひろば",
+    "observationEn": "Brussels Grand-Place at night",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_184-186_HDR.jpg",
+    "photoReview": {
+      "location": "Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-bf-197",
+    "country": "bf",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016.05-441-131ap_wall_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni(Poni_Prv.),BF_sun15may2016-1106h.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bf-2.jpg",
+      "sha256": "e6e87e0879864d12ed5e73e8fd3765f1ea66c2cbff03aae1d0963e555680b9fc"
+    },
+    "prompt": "写真のような石造の防御壁を建設した当時の人々にとって、壁の出入口を限ることにはどんな利点がある？",
+    "choices": [
+      "出入りする人を確認しやすい",
+      "石の重さがなくなる",
+      "すべての雨を止められる",
+      "壁が自動的に高くなる"
+    ],
+    "correctIndex": 0,
+    "explanation": "出入口を限ることで、内部に入る人や物の移動を管理しやすくなる。",
+    "translations": {
+      "en": {
+        "prompt": "What advantage could limiting the number of entrances through defensive walls like these provide?",
+        "choices": [
+          "It is easier to monitor entry and exit",
+          "The stones lose their weight",
+          "All rain is stopped",
+          "The wall becomes taller automatically"
+        ],
+        "explanation": "Fewer entrances make access easier to monitor."
+      }
+    },
+    "observationJa": "ロロペニ遺跡の防御壁",
+    "observationEn": "Defensive walls of Loropéni",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:2016.05-441-131ap_wall_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni(Poni_Prv.),BF_sun15may2016-1106h.jpg",
+    "photoReview": {
+      "location": "2016.05-441-131ap wall Loropéni Ruins nr.Loropéni(Poni Prv.),BF sun15may2016-1106h",
+      "author": "Rik Schuiling / TropCrop-TCS",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-bj-198",
+    "country": "bj",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Palaces_of_Abomey-133466.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bj-2.jpg",
+      "sha256": "40ba6d2feabae1cec55480443978850c499f2a8ae43479392bd7ccaac7d30a41"
+    },
+    "prompt": "ベナンの王宮群の写真と日本の歴史的な建物を使い、地域ごとの保存方法を比較する。材料に適した保存方法を選ぶには何を確認すべきか？",
+    "choices": [
+      "観光パンフレットの表紙の色",
+      "建材の種類、気候、劣化の原因",
+      "両国の人口の順位",
+      "建物の名称の文字数"
+    ],
+    "correctIndex": 1,
+    "explanation": "材料や気候によって劣化の仕方が異なるため、保存方法も地域の条件に合わせる必要がある。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing conservation of the palaces shown with historic buildings in Japan, what helps identify suitable conservation methods?",
+        "choices": [
+          "The color of tourism brochure covers",
+          "Building materials, climate and causes of deterioration",
+          "Population rankings",
+          "The length of building names"
+        ],
+        "explanation": "Materials and climate influence deterioration and appropriate conservation."
+      }
+    },
+    "observationJa": "アボメイの王宮群",
+    "observationEn": "Royal Palaces of Abomey",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Palaces_of_Abomey-133466.jpg",
+    "photoReview": {
+      "location": "Abomey royal palaces Benin",
+      "author": "Karalyn Monteil",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-bt-199",
+    "country": "bt",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bt-2.jpg",
+      "sha256": "c8e3389e15dc6a4da8f809626bdc44ca2911a7222cf757c991a151f1c7a48074"
+    },
+    "prompt": "写真のような急斜面にある建物で、大雨のとき地形に関係する危険として特に注意したいものは？",
+    "choices": [
+      "砂漠化だけ",
+      "海からの高潮",
+      "斜面の崩落や落石",
+      "海氷の衝突"
+    ],
+    "correctIndex": 2,
+    "explanation": "急斜面では降雨によって斜面の崩落や落石の危険が高まることがある。",
+    "translations": {
+      "en": {
+        "prompt": "Which terrain-related hazard deserves particular attention during heavy rain at a steep cliffside site like this?",
+        "choices": [
+          "Desertification alone",
+          "Storm surge from the sea",
+          "Slope failure or rockfall",
+          "Collision with sea ice"
+        ],
+        "explanation": "Heavy rain can increase the risk of slope failure and rockfall."
+      }
+    },
+    "observationJa": "崖のタクツァン僧院",
+    "observationEn": "Paro Taktsang cliffside monastery",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+    "photoReview": {
+      "location": "Paro Taktsang, Bhutan (edited)",
+      "author": "Original:  Nina R from Africa\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-by-200",
+    "country": "by",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mir-Castle.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/by.jpg",
+      "sha256": "33726a194ee06aa37c8370966ba52020a6e6d6de709aed2edba3bf8f2016a0d7"
+    },
+    "prompt": "しゃしんの しろを えいごで なんという？",
+    "choices": [
+      "station",
+      "hospital",
+      "factory",
+      "castle"
+    ],
+    "correctIndex": 3,
+    "explanation": "castle は しろを あらわす えいご。",
+    "translations": {
+      "en": {
+        "prompt": "What is the English word for the kind of building shown?",
+        "choices": [
+          "station",
+          "hospital",
+          "factory",
+          "castle"
+        ],
+        "explanation": "A castle is a fortified building."
+      }
+    },
+    "observationJa": "ミール城",
+    "observationEn": "Mir Castle",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mir-Castle.jpg",
+    "photoReview": {
+      "location": "Mir Castle Complex",
+      "author": "Torarne",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-bz-201",
+    "country": "bz",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bz-2.jpg",
+      "sha256": "da69592b9fefe8a3ebac33c1c244299c59097e7a88edcc454c2e19e5d9ba4174"
+    },
+    "prompt": "ベリーズの海の写真と日本の南西諸島の海の写真をもとに、海の透明度を公平に比較する調査を企画する。どの方法が適切？",
+    "choices": [
+      "同じ方法で透明度を測り、天候や波の条件も記録する",
+      "画像の青色を加工してそろえる",
+      "国旗の色で水質を推定する",
+      "写真のファイル容量を比較する"
+    ],
+    "correctIndex": 0,
+    "explanation": "海の透明度を比較するには、測定方法や観測条件をそろえて記録することが重要。",
+    "translations": {
+      "en": {
+        "prompt": "How could students fairly compare water clarity at this Belize marine site and in Japan's Nansei Islands?",
+        "choices": [
+          "Use the same clarity measurement method and record weather and wave conditions",
+          "Edit the images to match their blue colors",
+          "Estimate water quality from flags",
+          "Compare photo file sizes"
+        ],
+        "explanation": "Comparable methods and recorded conditions support meaningful water-clarity comparisons."
+      }
+    },
+    "observationJa": "グレート・ブルーホール",
+    "observationEn": "Great Blue Hole",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg",
+    "photoReview": {
+      "location": "Great Blue Hole",
+      "author": "U.S. Geological Survey (USGS)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-cl-202",
+    "country": "cl",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chile-03027_-_Rapa_Nui_National_Park_(49072873766).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cl-2.jpg",
+      "sha256": "8f184b6ef2988532d10722ab97857a9a154be05358ce0a8c932d98a7751d75fe"
+    },
+    "prompt": "写真ではモアイ像の頭が地面から出ているように見える。地中に胴体が続いているかを、遺跡を傷つけずに確かめるには？",
+    "choices": [
+      "地上部分の色だけで判断する",
+      "過去の発掘記録や非破壊の地下調査結果を確認する",
+      "像を無断で掘り出す",
+      "別の島の像の高さだけを調べる"
+    ],
+    "correctIndex": 1,
+    "explanation": "発掘記録や非破壊調査を利用すると、文化遺産を傷つけずに地中部分の情報を得られる。",
+    "translations": {
+      "en": {
+        "prompt": "Some moai heads appear above the ground in the photo. How could you investigate whether their bodies extend underground without damaging the site?",
+        "choices": [
+          "Judge only by the color above ground",
+          "Consult earlier excavation records or non-invasive subsurface surveys",
+          "Dig out the statues without permission",
+          "Measure only statues on another island"
+        ],
+        "explanation": "Earlier excavation records and non-invasive surveys can provide evidence without damaging heritage."
+      }
+    },
+    "observationJa": "ラノ・ララクのモアイ",
+    "observationEn": "Moai at Rano Raraku",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Chile-03027_-_Rapa_Nui_National_Park_(49072873766).jpg",
+    "photoReview": {
+      "location": "Chile-03027 - Rapa Nui National Park (49072873766)",
+      "author": "Dennis G. Jarvis",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ga-203",
+    "country": "ga",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loango_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ga-1.jpg",
+      "sha256": "f6400ac7e38cce08fb8628ae25899821ed9079f5a42ffa637616bbf4380b7411"
+    },
+    "prompt": "写真のような海岸に大型哺乳類が現れる地域で、動物への影響を抑えて観光を行うための対策として適切なのは？",
+    "choices": [
+      "動物に近づく競争を行う",
+      "餌をまいて必ず集める",
+      "観察距離を設け、接近時の動物の行動を記録する",
+      "動物を追いかけて撮影する"
+    ],
+    "correctIndex": 2,
+    "explanation": "距離を確保し、行動の変化を記録すると、観光が野生動物に与える影響を評価しやすい。",
+    "translations": {
+      "en": {
+        "prompt": "What is a suitable measure to reduce tourism disturbance where large mammals visit beaches like the one shown?",
+        "choices": [
+          "Hold contests to approach animals",
+          "Scatter food to attract them",
+          "Keep an observation distance and monitor animal responses",
+          "Chase animals to photograph them"
+        ],
+        "explanation": "Observation distances and behavioral monitoring help manage disturbance."
+      }
+    },
+    "observationJa": "ロアンゴ国立公園の海岸の動物",
+    "observationEn": "Wildlife on the beach in Loango National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Loango_National_Park.jpg",
+    "photoReview": {
+      "location": "Loango National Park",
+      "author": "Emailsson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-gq-204",
+    "country": "gq",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pico_Basil%C3%A9.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gq-1.jpg",
+      "sha256": "21da2499347475ba95916b6f91965208cfac910d5a17a4a3c76060ba96e790df"
+    },
+    "prompt": "しゃしんの ように そらが あかるく、やまの かたちが よく みえるのは、ふつう どの じかん？",
+    "choices": [
+      "よなかの 1じ",
+      "よるの 11じ",
+      "よなかの 3じ",
+      "ひるの 12じ"
+    ],
+    "correctIndex": 3,
+    "explanation": "たいようの ひかりで、ひるは やまや そらが よく みえる。",
+    "translations": {
+      "en": {
+        "prompt": "When would you normally see a bright sky and a clearly visible mountain like this?",
+        "choices": [
+          "1 a.m.",
+          "11 p.m.",
+          "3 a.m.",
+          "12 noon"
+        ],
+        "explanation": "Daylight normally makes the sky and mountains clearly visible; the photo does not establish an exact time."
+      }
+    },
+    "observationJa": "ピコ・バシレの ひるの けしき",
+    "observationEn": "Daytime view of Pico Basilé",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Pico_Basil%C3%A9.jpg",
+    "photoReview": {
+      "location": "Pico Basilé",
+      "author": "Serge Moons",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]

@@ -1,0 +1,174 @@
+[
+  {
+    "id": "tp-original-image-agent4-20261210-bn-008",
+    "country": "bn",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bn-2.jpg",
+      "sha256": "b7ed0d1b2506759e0d36029a4ca4b7b40eab8ff6df2bc660dcc2bad9f9261667"
+    },
+    "prompt": "カンポン・アイールの水上集落で、陸上の道路が直接つながっていない家同士を移動するのに適した交通手段は？",
+    "choices": [
+      "地下鉄",
+      "路面電車",
+      "大型の貨物列車",
+      "小型の船"
+    ],
+    "correctIndex": 3,
+    "explanation": "川の上に広がる集落では、小型船を利用して水路を移動できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which transport is suitable for traveling between homes in Kampong Ayer that lack a direct land-road connection?",
+        "choices": [
+          "Subway trains",
+          "Streetcars",
+          "Large freight trains",
+          "Small boats"
+        ],
+        "explanation": "Small boats can travel through waterways in the settlement."
+      }
+    },
+    "observationJa": "ブルネイの景観（Kampong Ayer, Brunei in January 2026 (DSCF1416)）",
+    "observationEn": "Kampong Ayer, Brunei in January 2026 (DSCF1416)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "photoReview": {
+      "location": "Kampong Ayer, Brunei in January 2026 (DSCF1416)",
+      "author": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-fm-009",
+    "country": "fm",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nan_Madol_megalithic_site,_Pohnpei_(Federated_States_of_Micronesia)_5.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fm-1.jpg",
+      "sha256": "50c0d197c1a1e86c607ab4847681b83ac2b3d2ba2087a09bce045a28c749816e"
+    },
+    "prompt": "ナン・マドールの石造遺構の修復前後に同じ角度から写真を撮る主な意義は？",
+    "choices": [
+      "石の位置や損傷の変化を比較できる",
+      "石の年代を写真だけで正確に決定できる",
+      "修復費用が写真だけで分かる",
+      "写真によって潮の満ち引きが止まる"
+    ],
+    "correctIndex": 0,
+    "explanation": "同じ視点の画像を比較することで、修復や経年変化を記録できます。",
+    "translations": {
+      "en": {
+        "prompt": "Why photograph the stone remains of Nan Madol from the same angle before and after conservation work?",
+        "choices": [
+          "To compare changes in stone positions and damage",
+          "To date the stones precisely from photographs alone",
+          "To determine conservation costs from photos alone",
+          "To stop tidal changes"
+        ],
+        "explanation": "Comparable photographs document conservation work and changes over time."
+      }
+    },
+    "observationJa": "ミクロネシア連邦の景観（Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 5）",
+    "observationEn": "Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 5",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1503/",
+    "photoReview": {
+      "location": "Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 5",
+      "author": "Patrick Nunn",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ls-010",
+    "country": "ls",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sehlabathebe_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ls-2.jpg",
+      "sha256": "503675420cc6fa05c5164fca0110622d6881c22c98f553f10aab3d5c7568d4ed"
+    },
+    "prompt": "セアラバセーベ国立公園のような高地で、同じ緯度の低地より気温が低くなりやすい主な要因は？",
+    "choices": [
+      "昼夜の長さが標高で大きく変わること",
+      "標高が高いこと",
+      "海からの距離が必ず短いこと",
+      "地球の自転速度が速いこと"
+    ],
+    "correctIndex": 1,
+    "explanation": "対流圏では一般に標高が高くなるほど気温が下がります。",
+    "translations": {
+      "en": {
+        "prompt": "Why are highlands such as Sehlabathebe National Park often cooler than lowlands at the same latitude?",
+        "choices": [
+          "A large change in day length with elevation",
+          "Their higher elevation",
+          "Their necessarily shorter distance from the sea",
+          "Faster rotation of Earth"
+        ],
+        "explanation": "In the troposphere, air temperature generally decreases with altitude."
+      }
+    },
+    "observationJa": "セアラバセベ国立公園",
+    "observationEn": "Sehlabathebe National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sehlabathebe_National_Park.jpg",
+    "photoReview": {
+      "location": "Sehlabathebe National Park",
+      "author": "Luke N. Vargas Dontexpect",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Sehlabathebe_National_Park.jpg",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-gy-011",
+    "country": "gy",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaieteur_Falls,_Guyana_(23294865279).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gy-1.jpg",
+      "sha256": "445ec259d2502c792e7b362004df221b2838721de89800c7e0689efc2e14b8e1"
+    },
+    "prompt": "カイエトゥール滝のような滝では、水が高い所から落ちる間に主にどのようなエネルギーの変化が起こる？",
+    "choices": [
+      "光エネルギーから核エネルギーへの変化",
+      "電気エネルギーから位置エネルギーへの変化",
+      "位置エネルギーから運動エネルギーへの変化",
+      "運動エネルギーから化学エネルギーへの変化"
+    ],
+    "correctIndex": 2,
+    "explanation": "水が落下すると重力による位置エネルギーが減少し、主に運動エネルギーへ変換されます。",
+    "translations": {
+      "en": {
+        "prompt": "What major energy transformation occurs as water falls from a height at Kaieteur Falls?",
+        "choices": [
+          "Light energy to nuclear energy",
+          "Electrical energy to gravitational potential energy",
+          "Gravitational potential energy to kinetic energy",
+          "Kinetic energy to chemical energy"
+        ],
+        "explanation": "Falling water loses gravitational potential energy, which is mainly converted into kinetic energy."
+      }
+    },
+    "observationJa": "カイエトゥール滝",
+    "observationEn": "Kaieteur Falls",
+    "contentSourceUrl": "https://www.iana.org/time-zones",
+    "photoReview": {
+      "location": "Kaieteur Falls",
+      "author": "Dan Sloan",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]
