@@ -167,7 +167,7 @@ function QuizDataVisual({data,english}){
  </svg><div className="wg-data-legend">{p.map(c=><span key={c.letter}><b>{c.letter}</b> {english?c.labelEn:c.labelJa}</span>)}</div></div>;
 }
 function QuizPhoto({photo,english,review,onPhotoReady,onPhotoError}){
- const [failed,setFailed]=useState(0);
+ const [failed,setFailed]=useState(0),[photoShape,setPhotoShape]=useState('unknown');
  const selected=failed===0?photo:null;
  const observation=english?photo?.observationEn:photo?.observationJa;
  if(!selected)return !review&&observation?<div className="wg-editorial-photo" role="status"><strong>{english?'Photo unavailable — observation clue':'写真が読み込めませんでした — 観察の手がかり'}</strong><p>{observation}</p></div>:null;
@@ -176,8 +176,8 @@ function QuizPhoto({photo,english,review,onPhotoReady,onPhotoError}){
  const caption=english?selected.altEn:selected.altJa;
  const context=selected.kind==='context';
  const place=selected.kind==='place';
- return <figure className="wg-editorial-photo">
-  <div className="wg-editorial-photo-frame"><img src={src} alt={!review&&observation?observation:caption} decoding="async" referrerPolicy="no-referrer" onLoad={onPhotoReady?async e=>{const img=e.currentTarget;try{if(typeof img.decode==='function')await img.decode();if(!img.naturalWidth)throw Error('empty photo');onPhotoReady();}catch{onPhotoError?.();}}:undefined} onError={()=>{setFailed(n=>n+1);onPhotoError?.();}}/></div>
+ return <figure className="wg-editorial-photo" data-photo-shape={photoShape}>
+  <div className="wg-editorial-photo-frame"><img src={src} alt={!review&&observation?observation:caption} decoding="async" referrerPolicy="no-referrer" onLoad={async e=>{const img=e.currentTarget;const w=img.naturalWidth,h=img.naturalHeight;if(w&&h)setPhotoShape(w/h<.9?'portrait':w/h>1.75?'wide':'standard');if(!onPhotoReady)return;try{if(typeof img.decode==='function')await img.decode();if(!img.naturalWidth)throw Error('empty photo');onPhotoReady();}catch{onPhotoError?.();}}} onError={()=>{setFailed(n=>n+1);onPhotoError?.();}}/></div>
   <figcaption><span className="wg-photo-type">{context?(english?'Country reference photo — not an answer illustration':'国・地域の参考写真（解答の写真ではありません）'):place?(english?'Photo of the named place':'問題に登場する場所の写真'):(english?'Topic reference photo':'問題に関連する写真')}</span>
    {(review||context)&&<span className="wg-photo-caption">{caption}</span>}
    <PhotoCredit photo={selected} english={english}/>
