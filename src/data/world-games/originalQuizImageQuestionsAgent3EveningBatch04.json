@@ -138,25 +138,25 @@
       "deliveryUrl": "/geography/photos197/no-2.jpg",
       "sha256": "18927cadaf08d445163f253816364eac7159357a82949cbfc620a45305c0c661"
     },
-    "prompt": "ノルウェーの しゃしんで、みずの りょうがわに ある ものは？",
+    "prompt": "ノルウェーの しゃしんで、ひだりの やまと みぎの やまを くらべると、みどりの きが おおく みえるのは どちら？",
     "choices": [
-      "ひろい すなはま",
-      "たくさんの たんぼ",
-      "まっすぐな てつどう",
-      "けわしい やまの しゃめん"
+      "ひだりの やま",
+      "どちらにも きは ない",
+      "どちらも ぜんぶ ゆき",
+      "みぎの やま"
     ],
     "correctIndex": 3,
-    "explanation": "みずを はさんで、けわしい やまが そびえています。",
+    "explanation": "みぎの しゃめんに みどりの きが ひろがり、ひだりには むきだしの いわが おおく みえます。",
     "translations": {
       "en": {
-        "prompt": "What rises on both sides of the water in this Norwegian photo?",
+        "prompt": "Comparing the mountains on the left and right in this Norwegian photo, which side appears more densely covered with green trees?",
         "choices": [
-          "Wide sandy beaches",
-          "Many rice fields",
-          "Straight railway tracks",
-          "Steep mountain slopes"
+          "The mountain on the left",
+          "Neither side has trees",
+          "Both sides are entirely snowy",
+          "The mountain on the right"
         ],
-        "explanation": "Steep mountains rise on either side of the water."
+        "explanation": "Green trees cover much of the right slope, while more exposed rock is visible on the left."
       }
     },
     "observationJa": "急な岩壁と森林の斜面の間に水面が広がる。",
@@ -654,25 +654,25 @@
       "deliveryUrl": "/geography/photos197/ae-1.jpg",
       "sha256": "82b29556ceb2c7fb87859d026a4b4b091a357d7a02afcff216f1b04bc6d1139b"
     },
-    "prompt": "UAEの しゃしんで、たてものの すぐ そばに はえている ものは？",
+    "prompt": "UAEの この いえのように、まどに すきまの ある こうしを つけると、まどを あけた ときに できる ことは？",
     "choices": [
-      "こおりの かたまり",
-      "さんごの むれ",
-      "きのこだけの はたけ",
-      "きや くさなどの しょくぶつ"
+      "ひかりも かぜも ぜったいに とおらない",
+      "まどが かならず おおきく なる",
+      "まどから みずが わいてくる",
+      "ひかりや かぜの いちぶが とおる"
     ],
     "correctIndex": 3,
-    "explanation": "たてものの まわりに みどりの きが みえます。",
+    "explanation": "すきまの ある こうしは、ひかりや かぜの いちぶを とおす ことが できます。",
     "translations": {
       "en": {
-        "prompt": "What grows immediately beside the building in this UAE photo?",
+        "prompt": "With a screen containing gaps like those visible on this UAE building, what can happen when a window is open?",
         "choices": [
-          "Blocks of ice",
-          "A group of corals",
-          "A field of mushrooms only",
-          "Trees and other plants"
+          "No light or air can ever pass through",
+          "The window always becomes larger",
+          "Water springs out of the window",
+          "Some light and air can pass through"
         ],
-        "explanation": "Green trees and other plants are visible around the building."
+        "explanation": "Openings in a screen can allow some light and air to pass through."
       }
     },
     "observationJa": "土色の建物に小さな開口部と植物質に見える屋根材がある。",
@@ -1299,25 +1299,25 @@
       "deliveryUrl": "/geography/photos197/be-2.jpg",
       "sha256": "7b78dc4513da52f667d1363c1ddeff425780390ee9d31586bedc012add84564c"
     },
-    "prompt": "ベルギーの この しゃしんでは、そらが くらく たてものが ライトで てらされています。どの じかんたいに ちかい？",
+    "prompt": "ベルギーの この ライトアップを 20じ10ぷんから 20じ40ぷんまで みる と、なんぷん みたことに なる？",
     "choices": [
-      "あさの あかるい じかん",
-      "ひるすぎの はれた じかん",
-      "よる",
-      "ひるまの まひる"
+      "40ぷん",
+      "50ぷん",
+      "30ぷん",
+      "20ぷん"
     ],
     "correctIndex": 2,
-    "explanation": "くらい そらと たてものの あかりから、よるの けしきと かんがえられます。",
+    "explanation": "40ぷんから10ぷんを ひくと30ぷんです。",
     "translations": {
       "en": {
-        "prompt": "The sky is dark and the buildings are lit up in this Belgian photo. Which time of day best fits the scene?",
+        "prompt": "If you watch this Belgian light display from 20:10 to 20:40, how many minutes do you watch?",
         "choices": [
-          "A bright morning",
-          "A sunny early afternoon",
-          "Night",
-          "Bright midday"
+          "40 minutes",
+          "50 minutes",
+          "30 minutes",
+          "20 minutes"
         ],
-        "explanation": "The dark sky and illuminated buildings suggest a nighttime scene."
+        "explanation": "Subtract 10 from 40 to get 30 minutes."
       }
     },
     "observationJa": "暗い空の下、装飾された建物が照明で照らされている。",
