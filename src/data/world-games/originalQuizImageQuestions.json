@@ -38555,5 +38555,1067 @@
       "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
     }
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ni-e",
+    "country": "ni",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le%C3%B3n_Cathedral,_Nicaragua_(181123419).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ni-2.jpg",
+      "sha256": "d88a7f5b0bdd9a29f7da2ef6e8dde139fe6092c55b93116451b67193104f6fc8"
+    },
+    "prompt": "ニカラグアのレオン大聖堂と日本の歴史的寺院を比較する際、宗教建築が地域の暮らしに果たしてきた役割を知るには？",
+    "choices": [
+      "地域の行事や参拝・礼拝の歴史を調べる",
+      "建物の高さだけを比べる",
+      "入場料だけを比べる",
+      "屋根の色だけを分類する"
+    ],
+    "correctIndex": 0,
+    "explanation": "建築の外観だけでなく、地域の人々がどのように利用してきたかを調べると、文化的役割が分かる。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing León Cathedral in Nicaragua with a historic Japanese temple, what best helps explain the role of religious buildings in local life?",
+        "choices": [
+          "Study the history of local ceremonies and worship",
+          "Compare only building heights",
+          "Compare only admission fees",
+          "Classify only roof colors"
+        ],
+        "explanation": "Studying how communities have used buildings reveals their cultural roles beyond their appearance."
+      }
+    },
+    "observationJa": "ニカラグアの景観（León Cathedral, Nicaragua (181123419)）",
+    "observationEn": "León Cathedral, Nicaragua (181123419)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Le%C3%B3n_Cathedral,_Nicaragua_(181123419).jpg",
+    "photoReview": {
+      "location": "León Cathedral, Nicaragua (181123419)",
+      "author": "Daniel Aufgang",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ad-e",
+    "country": "ad",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Refuge_perafita_andorra.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ad.jpg",
+      "sha256": "b6907fb756d47915399dc153e8fa4074f51b1077410f615bfc15281bfe6c9ed5"
+    },
+    "prompt": "アンドラのマドリウ渓谷と日本の山村の土地利用を比較する。山地の傾斜が農業に与える影響を調べるのに適した資料は？",
+    "choices": [
+      "山村の名称の文字数",
+      "傾斜分布と農地・牧草地の分布を示す地図",
+      "国旗と人口総数",
+      "観光施設の宿泊料金"
+    ],
+    "correctIndex": 1,
+    "explanation": "傾斜と農業利用を地図で照合することで、地形と土地利用の関係を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing land use in Andorra's Madriu Valley and Japanese mountain villages, which evidence helps assess how slope affects farming?",
+        "choices": [
+          "Lengths of village names",
+          "Maps of slope gradients and farmland or pasture distribution",
+          "National flags and total population",
+          "Hotel rates at tourist facilities"
+        ],
+        "explanation": "Overlaying slope and agricultural land-use data helps investigate their relationship."
+      }
+    },
+    "observationJa": "マドリウ＝ペラフィタ＝クラロ渓谷",
+    "observationEn": "Madriu-Perafita-Claror Valley",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Refuge_perafita_andorra.jpg",
+    "photoReview": {
+      "location": "Madriu-Perafita-Claror Valley",
+      "author": "Aliento Más Allá",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-mn-e",
+    "country": "mn",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mn-2.jpg",
+      "sha256": "4dffb22df4a624f9543031e1e5cc43f843799234434603c0ac2fc669ab2e1639"
+    },
+    "prompt": "モンゴルの ヤギの しゃしんを しょうかいします。ヤギが なんびきも いる とき、えいごで どう いう？",
+    "choices": [
+      "a goats",
+      "one goats",
+      "many goats",
+      "many goat"
+    ],
+    "correctIndex": 2,
+    "explanation": "goat は ヤギ。many の あとには、かぞえられる ものの ふくすうけいを つかうよ。",
+    "translations": {
+      "en": {
+        "prompt": "You are describing several goats in a photo from Mongolia. Which plural expression is correct?",
+        "choices": [
+          "A goats",
+          "One goats",
+          "Many goats",
+          "Many goat"
+        ],
+        "explanation": "Goat means a type of animal. Many is followed by a plural countable noun."
+      }
+    },
+    "observationJa": "モンゴルの景観（Goats in Orkhon Valley）",
+    "observationEn": "Goats in Orkhon Valley",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley.jpg",
+    "photoReview": {
+      "location": "Goats in Orkhon Valley",
+      "author": "Bernard Gagnon",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-sr-e",
+    "country": "sr",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Inner_City_of_Paramaribo-113555.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sr-2.jpg",
+      "sha256": "cd78993aebc8838ace598fa29a3cc23a112ca75d80483a61a0ea4320d030fdce"
+    },
+    "prompt": "パラマリボの街並みについてスリナムの生徒と交流する。スリナムUTC−3、日本UTC+9としたとき、日本の日曜日9時はスリナムのいつ？",
+    "choices": [
+      "日曜日21:00",
+      "土曜日09:00",
+      "日曜日06:00",
+      "土曜日21:00"
+    ],
+    "correctIndex": 3,
+    "explanation": "日本は12時間先。日曜日9時から12時間引くと土曜日21時になる。",
+    "translations": {
+      "en": {
+        "prompt": "Students discuss historic Paramaribo online. Given Suriname UTC−3 and Japan UTC+9, when is Sunday 09:00 in Japan in Suriname?",
+        "choices": [
+          "Sunday 21:00",
+          "Saturday 09:00",
+          "Sunday 06:00",
+          "Saturday 21:00"
+        ],
+        "explanation": "Japan is 12 hours ahead. Subtracting 12 hours from Sunday 09:00 gives Saturday 21:00."
+      }
+    },
+    "observationJa": "スリナムの景観（Historic Inner City of Paramaribo-113555）",
+    "observationEn": "Historic Inner City of Paramaribo-113555",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Inner_City_of_Paramaribo-113555.jpg",
+    "photoReview": {
+      "location": "Historic Inner City of Paramaribo-113555",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-jm-e",
+    "country": "jm",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Mountains,_Jamaica.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jm-1.jpg",
+      "sha256": "d9c28624a95b2b1def2ef65af46049788bcd09bce5ab9529a64e871abd31a7d6"
+    },
+    "prompt": "ジャマイカの山地を覆う雲の写真をもとに、標高と降水量の関係を検証したい。どの観測方法が適切？",
+    "choices": [
+      "異なる標高の地点で同期間の降水量を測定する",
+      "雲の写真一枚から年間降水量を算出する",
+      "山の名称と降水量を比べる",
+      "標高が同じ一地点だけで観測する"
+    ],
+    "correctIndex": 0,
+    "explanation": "同じ観測期間で標高の異なる地点を比較すると、季節差などの影響を抑えて関係を調べられる。",
+    "translations": {
+      "en": {
+        "prompt": "Using a photograph of cloud-covered mountains in Jamaica as a starting point, how could you test the relationship between elevation and rainfall?",
+        "choices": [
+          "Measure rainfall at several elevations over the same period",
+          "Calculate annual rainfall from one cloud photograph",
+          "Compare mountain names with rainfall",
+          "Observe only one location at one elevation"
+        ],
+        "explanation": "Comparing elevations over the same period helps reduce seasonal differences."
+      }
+    },
+    "observationJa": "木の枝の向こうに雲がかかる山の斜面",
+    "observationEn": "Cloud over mountain slopes beyond tree branches in Jamaica",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Mountains,_Jamaica.jpg",
+    "photoReview": {
+      "location": "Blue and John Crow Mountains, Jamaica",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Blue_Mountains%2C_Jamaica.jpg",
+      "author": "Wolmadrian",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Blue_Mountains,_Jamaica.jpg",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-af-e",
+    "country": "af",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monk_Caves_in_Bamiyan_Valley.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/af.jpg",
+      "sha256": "df439968336d1f82e0f1fe764de176148dc44a103235bcaebe0886cf43e90877"
+    },
+    "prompt": "バーミヤンの いわの いせきは、むかしの ひとびとの くらしを しる てがかりです。しゃしんと いっしょに しらべると よい ものは？",
+    "choices": [
+      "べつの まちの バスの きっぷ",
+      "いせきの れきしを せつめいする ほん",
+      "きょうの テレビばんぐみひょう",
+      "じぶんの すきな おかしの ねだん"
+    ],
+    "correctIndex": 1,
+    "explanation": "しゃしんと れきしの せつめいを あわせると、いせきの いみが より よく わかる。",
+    "translations": {
+      "en": {
+        "prompt": "The rock-cut heritage of Bamiyan tells us about people in the past. What would be useful to study alongside the photograph?",
+        "choices": [
+          "A bus ticket from an unrelated city",
+          "A book explaining the site's history",
+          "Today's television schedule",
+          "The price of your favorite snack"
+        ],
+        "explanation": "A photograph together with historical information helps explain the site's significance."
+      }
+    },
+    "observationJa": "岩の崖に彫られたいくつもの開口部",
+    "observationEn": "Several openings cut into the rock face in Bamiyan",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Monk_Caves_in_Bamiyan_Valley.jpg",
+    "photoReview": {
+      "location": "Bamiyan Valley, Afghanistan",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Monk_Caves_in_Bamiyan_Valley.jpg",
+      "author": "Tracy Hunter from Kabul, Afghanistan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ao-e",
+    "country": "ao",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalandula_waterfalls_of_the_Lucala-River_in_Malange,_Angola.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ao.jpg",
+      "sha256": "8da8636de6cdf1d308a0652d53b880aebf3afd8a021270085c72ddf1f837770e"
+    },
+    "prompt": "アンゴラのカランドゥーラ滝と日本の華厳の滝を比較するとき、落下する水が持つ位置エネルギーを見積もるために必要な量は？",
+    "choices": [
+      "滝の幅と観光客の人数だけ",
+      "滝の名称と岩の色",
+      "水の質量と落下する高さ",
+      "水の色と川の名前"
+    ],
+    "correctIndex": 2,
+    "explanation": "重力による位置エネルギーは質量と高さに比例する。水の量を一定時間で比較することもできる。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing Kalandula Falls in Angola with Kegon Falls in Japan, which quantities help estimate the gravitational potential energy of falling water?",
+        "choices": [
+          "Only waterfall width and visitor numbers",
+          "Waterfall name and rock color",
+          "Water mass and vertical drop",
+          "Water color and river name"
+        ],
+        "explanation": "Gravitational potential energy is proportional to mass and height. Water mass can also be compared over a fixed period."
+      }
+    },
+    "observationJa": "アンゴラのカランドゥーラ滝",
+    "observationEn": "Kalandula Falls, Angola",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kalandula_waterfalls_of_the_Lucala-River_in_Malange,_Angola.JPG",
+    "photoReview": {
+      "location": "Kalandula Falls, Angola",
+      "author": "Paulo César Santos",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ba-e",
+    "country": "ba",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bridge_of_mostar.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ba.jpg",
+      "sha256": "d632fb96b6333c7beb1c82c6f2d5cf726d815d2d51e16e622cd7aaa2ff18165b"
+    },
+    "prompt": "モスタルの いしの はしを えいごで しょうかいします。『はしの うえを わたる』に つかう ことばの くみあわせは？",
+    "choices": [
+      "climb the cloud",
+      "open the river",
+      "plant the road",
+      "cross the bridge"
+    ],
+    "correctIndex": 3,
+    "explanation": "cross は「わたる」、bridge は「はし」。cross the bridge で はしを わたる という いみ。",
+    "translations": {
+      "en": {
+        "prompt": "You are describing crossing the stone bridge in Mostar. Which phrase means to go across a bridge?",
+        "choices": [
+          "Climb the cloud",
+          "Open the river",
+          "Plant the road",
+          "Cross the bridge"
+        ],
+        "explanation": "Cross means go from one side to the other, and bridge is the structure over a gap."
+      }
+    },
+    "observationJa": "ネレトヴァ川に架かるモスタルの石造アーチ橋",
+    "observationEn": "Stone arch bridge over the Neretva River in Mostar",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bridge_of_mostar.JPG",
+    "photoReview": {
+      "location": "Mostar, Bosnia and Herzegovina",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Bridge_of_mostar.JPG",
+      "author": "Vikiçizer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-bb-e",
+    "country": "bb",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Bridgetown_Barbados.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bb.jpg",
+      "sha256": "596ba1d5c50e5a8eac68cf99d611273aba95d8576e20bce1dac697f3017d1597"
+    },
+    "prompt": "バルバドスのブリッジタウンと日本の横浜を歴史的な港町として比較する。海外との交易の変化を実証するために有用な資料は？",
+    "choices": [
+      "年代別の入出港記録と輸出入品目の統計",
+      "現在の観光客の服装だけ",
+      "港町の名前の長さ",
+      "現在の天気予報だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "船舶や輸出入の記録は、どの地域や品物との交易が変化したかを示す資料になる。",
+    "translations": {
+      "en": {
+        "prompt": "Comparing Bridgetown in Barbados and Yokohama in Japan as historic port cities, which sources best document changes in overseas trade?",
+        "choices": [
+          "Historical shipping records and import-export statistics by period",
+          "Only the clothing of present-day tourists",
+          "Lengths of the port cities' names",
+          "Only current weather forecasts"
+        ],
+        "explanation": "Shipping and customs records document changes in trade routes and commodities."
+      }
+    },
+    "observationJa": "歴史都市ブリッジタウンと軍事施設",
+    "observationEn": "Historic Bridgetown and its Garrison",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Bridgetown_Barbados.jpg",
+    "photoReview": {
+      "location": "Historic Bridgetown and its Garrison",
+      "author": "Barry haynes",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-bh-e",
+    "country": "bh",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qal%27at_al-Bahrain_1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bh.jpg",
+      "sha256": "92b0f0604282aa9090799ec19211408b8526ff88e9f9e42773432ea8e98ca3e1"
+    },
+    "prompt": "バーレーンの いせきを しゃしんで しらべます。10じ55ふんから 15ふん たつと、なんじ なんぷん？",
+    "choices": [
+      "11じ05ふん",
+      "11じ10ぷん",
+      "11じ15ふん",
+      "10じ10ぷん"
+    ],
+    "correctIndex": 1,
+    "explanation": "11じまで5ふん、のこり10ぷんで11じ10ぷん。",
+    "translations": {
+      "en": {
+        "prompt": "You start studying Bahrain's archaeological site at 10:55. What time is it 15 minutes later?",
+        "choices": [
+          "11:05",
+          "11:10",
+          "11:15",
+          "10:10"
+        ],
+        "explanation": "Five minutes takes you to 11:00, and ten more minutes gives 11:10."
+      }
+    },
+    "observationJa": "バーレーンの発掘区に残る土と石の遺構",
+    "observationEn": "Excavated remains of earth and stone at Qal’at al-Bahrain",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Qal%27at_al-Bahrain_1.jpg",
+    "photoReview": {
+      "location": "Qal’at al-Bahrain, Bahrain",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Qal%27at_al-Bahrain_1.jpg",
+      "author": "Beireke1",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-bn-e",
+    "country": "bn",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KAMPONG_AYER,_BRUNEI.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bn.jpg",
+      "sha256": "7e5f7eeb6005f8034e10b35ce04e10da183fd0602e6d3963b3e9bb936b47cca2"
+    },
+    "prompt": "ブルネイのカンポン・アイールの水上住宅では、建物の間を移動する方法を考えるとき何を確認するとよい？",
+    "choices": [
+      "住民の誕生日",
+      "家の名前の文字数",
+      "歩道や橋、船の乗降場所の位置",
+      "住宅の壁の色だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "水上集落では陸上の街と異なる移動経路がある。歩道や船着き場などを確認すると生活の工夫が理解できる。",
+    "translations": {
+      "en": {
+        "prompt": "In Brunei's water village of Kampong Ayer, what should you check when planning how to travel between homes?",
+        "choices": [
+          "Residents' birthdays",
+          "The length of each house name",
+          "Locations of walkways, bridges and boat landing points",
+          "Only the colors of house walls"
+        ],
+        "explanation": "Water settlements have distinctive transport routes; walkways and boat landings help explain everyday mobility."
+      }
+    },
+    "observationJa": "カンポン・アイール",
+    "observationEn": "Kampong Ayer",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:KAMPONG_AYER,_BRUNEI.jpg",
+    "photoReview": {
+      "location": "Kampong Ayer",
+      "author": "JERRYE AND ROY KLOTZ MD",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-bw-e",
+    "country": "bw",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bw-2.jpg",
+      "sha256": "47a931090fa4657cf6eecfd6aa2f1fbb1b3b6de47ae73572a3b7b6033512ed14"
+    },
+    "prompt": "ボツワナのオカバンゴ・デルタのシマウマを撮影した空中写真から、個体数を推定する際に避けるべき方法は？",
+    "choices": [
+      "撮影範囲を地図に記録する",
+      "観測できなかった区域を記録する",
+      "複数の観測者の数え方をそろえる",
+      "重複する撮影範囲で同じ群れをそのまま二重に数える"
+    ],
+    "correctIndex": 3,
+    "explanation": "重複計数は個体数を過大評価する原因になる。撮影範囲と調査方法を統一することが重要。",
+    "translations": {
+      "en": {
+        "prompt": "When estimating zebra population in Botswana's Okavango Delta using aerial photographs, which method should be avoided?",
+        "choices": [
+          "Map the areas covered by photographs",
+          "Record areas that could not be observed",
+          "Standardize counting methods among observers",
+          "Count the same herd twice in overlapping image areas"
+        ],
+        "explanation": "Double counting can overestimate population size. Consistent survey coverage and methods are essential."
+      }
+    },
+    "observationJa": "ボツワナの景観（Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30）",
+    "observationEn": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+    "photoReview": {
+      "location": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-dj-e",
+    "country": "dj",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lac_Abbe.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dj-2.jpg",
+      "sha256": "6f8f1f0aecb96ad53227b88d9fe964dd3a02360ab2dd679d88fce6ddef3b0510"
+    },
+    "prompt": "ジブチの アッベこを しょうかいする えいごで、あめが すくなく かわいている ことを あらわす ことばは？",
+    "choices": [
+      "dry",
+      "wet",
+      "deep",
+      "wide"
+    ],
+    "correctIndex": 0,
+    "explanation": "dry は「かわいた」。wet は「ぬれた」という いみ。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes conditions with little moisture, such as a dry landscape around Lake Abbé?",
+        "choices": [
+          "Dry",
+          "Wet",
+          "Deep",
+          "Wide"
+        ],
+        "explanation": "Dry means having little moisture; wet means covered or soaked with water."
+      }
+    },
+    "observationJa": "アッベ湖",
+    "observationEn": "Lake Abbé",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lac_Abbe.JPG",
+    "photoReview": {
+      "location": "Lake Abbé",
+      "author": "Cjulien21",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-fm-e",
+    "country": "fm",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nan_Madol_megalithic_site,_Pohnpei_(Federated_States_of_Micronesia)_5.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fm-1.jpg",
+      "sha256": "50c0d197c1a1e86c607ab4847681b83ac2b3d2ba2087a09bce045a28c749816e"
+    },
+    "prompt": "ミクロネシア連邦のナン・マドールの人工島と日本の人工島を比較する。建設された目的が同じだったかを確かめるには？",
+    "choices": [
+      "島の写真の色だけを比べる",
+      "それぞれの建設時期・用途・社会的背景を調べる",
+      "人工島という名称だけで目的が同じと判断する",
+      "面積が近ければ目的も同じとする"
+    ],
+    "correctIndex": 1,
+    "explanation": "人工的に造られた島でも時代や社会によって用途は異なる。個別の史料や考古資料から検討する必要がある。",
+    "translations": {
+      "en": {
+        "prompt": "Comparing Nan Madol's artificial islets in the Federated States of Micronesia with artificial islands in Japan, how can you test whether they served the same purpose?",
+        "choices": [
+          "Compare only the colors of island photographs",
+          "Study construction dates, uses and social contexts for each site",
+          "Assume the purpose was identical because both are artificial islands",
+          "Assume similar area means identical purpose"
+        ],
+        "explanation": "Artificial islands can have different purposes in different societies and periods. Site-specific evidence is necessary."
+      }
+    },
+    "observationJa": "ミクロネシア連邦の景観（Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 5）",
+    "observationEn": "Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 5",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Nan_Madol_megalithic_site,_Pohnpei_(Federated_States_of_Micronesia)_5.jpg",
+    "photoReview": {
+      "location": "Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 5",
+      "author": "Patrick Nunn",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-jo-e",
+    "country": "jo",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petra_-_The_Treasury.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jo-1.jpg",
+      "sha256": "c37ec3302fb47b2bb8a39ecd4156e57a3b0d6123096fd2fefd0a88faa258e992"
+    },
+    "prompt": "ヨルダンのペトラの遺跡を案内する英文で「carved into the rock」と説明されている。どのような意味？",
+    "choices": [
+      "岩を布で覆った",
+      "岩を水に浮かべた",
+      "岩を彫って造られた",
+      "岩の上に置かれた"
+    ],
+    "correctIndex": 2,
+    "explanation": "carve は彫るという意味。ペトラの岩窟建築を説明するときに使える表現である。",
+    "translations": {
+      "en": {
+        "prompt": "A guide to Petra in Jordan uses the phrase 'carved into the rock.' What does it mean?",
+        "choices": [
+          "Covered the rock with cloth",
+          "Floated the rock on water",
+          "Cut or shaped into the rock",
+          "Placed on top of the rock"
+        ],
+        "explanation": "Carve means cut or shape a material. The phrase describes rock-cut architecture."
+      }
+    },
+    "observationJa": "ペトラ",
+    "observationEn": "Petra",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Petra_-_The_Treasury.JPG",
+    "photoReview": {
+      "location": "Petra",
+      "author": "LiAnna Davis",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-km-e",
+    "country": "km",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Karthala_(11000398163).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/km-1.jpg",
+      "sha256": "811858aff36fcee65ab86e3327da07391b2adcf57c89d9168552b6912fe1ef7e"
+    },
+    "prompt": "コモロのカルタラ火山について現地の生徒と45分間交流する。コモロUTC+3、日本UTC+9とし、日本19:15終了なら現地の開始時刻は？",
+    "choices": [
+      "13:15",
+      "13:45",
+      "12:15",
+      "12:30"
+    ],
+    "correctIndex": 3,
+    "explanation": "現地の終了は13時15分。45分引くと12時30分になる。",
+    "translations": {
+      "en": {
+        "prompt": "A 45-minute exchange about Mount Karthala ends at 19:15 in Japan. Given Comoros UTC+3 and Japan UTC+9, when does it begin in Comoros?",
+        "choices": [
+          "13:15",
+          "13:45",
+          "12:15",
+          "12:30"
+        ],
+        "explanation": "The local ending time is 13:15. Subtracting 45 minutes gives 12:30."
+      }
+    },
+    "observationJa": "カルタラ山",
+    "observationEn": "Mount Karthala",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Karthala_(11000398163).jpg",
+    "photoReview": {
+      "location": "Mount Karthala",
+      "author": "David Stanley from Nanaimo, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-kn-e",
+    "country": "kn",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brimstone_Hill_Fortress_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kn-1.jpg",
+      "sha256": "a231c9b31cc53afa751887c58f4052d221cb14a676bf4702b72bbad8fc66326a"
+    },
+    "prompt": "セントクリストファー・ネービスの ようさいの しゃしんに ある かねを えいごで なんと いう？",
+    "choices": [
+      "bell",
+      "belt",
+      "ball",
+      "bowl"
+    ],
+    "correctIndex": 0,
+    "explanation": "bell は「かね」。belt は ベルト、ball は ボール、bowl は うつわ。",
+    "translations": {
+      "en": {
+        "prompt": "What is the English word for the bell shown at Brimstone Hill Fortress?",
+        "choices": [
+          "Bell",
+          "Belt",
+          "Ball",
+          "Bowl"
+        ],
+        "explanation": "Bell is the object that rings. Belt, ball and bowl have different meanings."
+      }
+    },
+    "observationJa": "要塞の石のアーチの下に下がる鐘",
+    "observationEn": "Bell hanging under a stone arch at Brimstone Hill Fortress",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Brimstone_Hill_Fortress_National_Park.jpg",
+    "photoReview": {
+      "location": "Brimstone Hill, Saint Kitts",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Brimstone_Hill_Fortress_National_Park.jpg",
+      "author": "Thank You (23 Millions+) views",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-kw-e",
+    "country": "kw",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Az_Zaur_(town)_on_Failaka_Island,_Kuwait.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kw-2.jpg",
+      "sha256": "3580c4d4f1cd0cc389f5a1582f9a97c28c7e3e05dfb0fe97f7103b779cd6b87b"
+    },
+    "prompt": "クウェートのファイラカ島と日本の離島で、生活物資を安定して届けるための海上交通を比較する。物流の安定性を判断する資料は？",
+    "choices": [
+      "船の外装色の一覧",
+      "定期船の運航頻度、欠航日数、貨物輸送量",
+      "島の名前の文字数と旗の色",
+      "観光客が撮った夕日の写真だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "運航頻度や欠航、貨物量から、生活物資が継続して届くかを評価する手掛かりが得られる。",
+    "translations": {
+      "en": {
+        "prompt": "Comparing maritime supply transport to Failaka Island in Kuwait and remote Japanese islands, what data help assess reliability?",
+        "choices": [
+          "A list of vessel paint colors",
+          "Ferry frequency, cancellation days and cargo volumes",
+          "Island-name lengths and flag colors",
+          "Only tourists' sunset photographs"
+        ],
+        "explanation": "Frequency, cancellations and cargo data help assess continuity of supplies."
+      }
+    },
+    "observationJa": "ファイラカ島のアズ・ザウル",
+    "observationEn": "Az Zaur on Failaka Island",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Az_Zaur_(town)_on_Failaka_Island,_Kuwait.jpg",
+    "photoReview": {
+      "location": "Az Zaur on Failaka Island",
+      "author": "Photographer: Mosbatho",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ly-e",
+    "country": "ly",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leptis_Magna,_Libya.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ly-1.jpg",
+      "sha256": "9b8b308e580b5de94ecfcbfb1ea1af08f2c715fdfb7e5aaccf42b34a1929f324"
+    },
+    "prompt": "リビアのレプティス・マグナのような古代都市を地図で調べる。海との交易に適した立地だったか判断するにはどの情報が重要？",
+    "choices": [
+      "現在の航空券の価格",
+      "遺跡名の文字数",
+      "当時の海岸線と港湾施設の位置",
+      "現在の国旗の配色"
+    ],
+    "correctIndex": 2,
+    "explanation": "海岸線や港の位置は、船の発着や交易のしやすさを考えるための地理的資料になる。",
+    "translations": {
+      "en": {
+        "prompt": "When mapping an ancient city such as Leptis Magna in Libya, what information helps assess its suitability for maritime trade?",
+        "choices": [
+          "Current airline ticket prices",
+          "The length of the site's name",
+          "The historical coastline and harbor locations",
+          "The colors of the current national flag"
+        ],
+        "explanation": "Historical shorelines and harbor locations help evaluate access for vessels and trade."
+      }
+    },
+    "observationJa": "レプティス・マグナ",
+    "observationEn": "Leptis Magna",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Leptis_Magna,_Libya.jpg",
+    "photoReview": {
+      "location": "Leptis Magna",
+      "author": "AbdAlrhman Abdulrasol",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-me-e",
+    "country": "me",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kotor_Montenegro.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/me-1.jpg",
+      "sha256": "ad319c42c4162f4777d84810a363afcf625be59756a7c8a1b1558271fcee472e"
+    },
+    "prompt": "モンテネグロの コトルを しょうかいする はっぴょうが 1じ40ぷんに はじまり、30ぷん つづきます。おわるのは？",
+    "choices": [
+      "2じ30ぷん",
+      "1じ10ぷん",
+      "2じ20ぷん",
+      "2じ10ぷん"
+    ],
+    "correctIndex": 3,
+    "explanation": "2じまで20ぷん、のこり10ぷんで2じ10ぷん。",
+    "translations": {
+      "en": {
+        "prompt": "A classroom presentation about Kotor in Montenegro starts at 1:40 and lasts 30 minutes. When does it end?",
+        "choices": [
+          "2:30",
+          "1:10",
+          "2:20",
+          "2:10"
+        ],
+        "explanation": "Twenty minutes takes you to 2:00, and ten more minutes gives 2:10."
+      }
+    },
+    "observationJa": "コトルの自然と文化歴史地域",
+    "observationEn": "Natural and Culturo-Historical Region of Kotor",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kotor_Montenegro.jpg",
+    "photoReview": {
+      "location": "Natural and Culturo-Historical Region of Kotor",
+      "author": "Jason Rogers",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-nr-e",
+    "country": "nr",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Living_on_a_Blue_Planet_-_Nauru.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nr-2.jpg",
+      "sha256": "91c2026a5508de3166608c5fdaf4b76a935cfd9ba5f3628b5eaa7a311a020dff"
+    },
+    "prompt": "ナウルのアニバレ湾の海岸を調べる。海岸のごみが季節によって変化するかを検証する方法は？",
+    "choices": [
+      "同じ長さの海岸区間を決め、複数季節に同じ方法でごみを数える",
+      "季節ごとに調査する海岸の長さを変え、総数だけ比べる",
+      "ごみが多い写真だけを選ぶ",
+      "海水の色からごみの個数を推定する"
+    ],
+    "correctIndex": 0,
+    "explanation": "調査範囲と方法をそろえることで、季節間の違いを公平に比較できる。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers test whether litter on the shore of Anibare Bay in Nauru changes with the seasons?",
+        "choices": [
+          "Survey a fixed-length shore segment across seasons using the same counting method",
+          "Change survey length each season and compare only totals",
+          "Select only photographs containing much litter",
+          "Estimate the number of litter items from water color"
+        ],
+        "explanation": "Consistent coverage and methods make seasonal comparisons fairer."
+      }
+    },
+    "observationJa": "ナオエロ（旧称ナウル）の海岸",
+    "observationEn": "Anibare Bay Nauru",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Living_on_a_Blue_Planet_-_Nauru.jpg",
+    "photoReview": {
+      "location": "Anibare Bay Nauru",
+      "author": "Hadi Zaher from Melbourne, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-sd-e",
+    "country": "sd",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archaeological_Sites_of_the_Island_of_Meroe-114977.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sd-1.jpg",
+      "sha256": "0a5bf3181cbdba677cda62247680e19609d0b0346f0bf3305c831a4c4c46eda4"
+    },
+    "prompt": "スーダンのメロエのピラミッドのような墓の文化遺産を見学する際、異なる死生観や宗教文化を尊重する行動は？",
+    "choices": [
+      "説明を読まずに信仰を決めつける",
+      "墓の意味や見学規則を学び、敬意をもって行動する",
+      "自分の文化の習慣だけを基準に評価する",
+      "墓の上に登って自由に遊ぶ"
+    ],
+    "correctIndex": 1,
+    "explanation": "墓は人々の信仰や記憶に関わる場所でもある。背景を学び、遺産を尊重する姿勢が大切。",
+    "translations": {
+      "en": {
+        "prompt": "When visiting funerary heritage such as the pyramids at Meroe in Sudan, which action respects different beliefs about death and religion?",
+        "choices": [
+          "Assume people's beliefs without reading explanations",
+          "Learn the site's significance and visitor rules, and act respectfully",
+          "Judge the site only by your own culture's customs",
+          "Climb on tombs for recreation"
+        ],
+        "explanation": "Burial sites can hold religious and commemorative significance. Learning their context and acting respectfully matter."
+      }
+    },
+    "observationJa": "砂に囲まれたメロエの急勾配のピラミッド",
+    "observationEn": "Steep-sided pyramid surrounded by sand at Meroe",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Archaeological_Sites_of_the_Island_of_Meroe-114977.jpg",
+    "photoReview": {
+      "location": "Meroe, Sudan",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Archaeological_Sites_of_the_Island_of_Meroe-114977.jpg",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-si-e",
+    "country": "si",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Bled_Slovenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/si-1.jpg",
+      "sha256": "cf1df0422066388b15eda30589bd14eff18d6a8b68fa3cabdab53c9e30985f28"
+    },
+    "prompt": "スロベニアの ブレッドこに ある しまへ みずの うえを わたって いく とき、つかえる のりものは？",
+    "choices": [
+      "バス",
+      "でんしゃ",
+      "ボート",
+      "じてんしゃ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ボートは みずの うえを すすむ のりもの。しまへの いどうに つかえる。",
+    "translations": {
+      "en": {
+        "prompt": "Which vehicle could take you across the water to the island in Lake Bled, Slovenia?",
+        "choices": [
+          "A bus",
+          "A train",
+          "A boat",
+          "A bicycle"
+        ],
+        "explanation": "A boat travels on water and can carry people to islands."
+      }
+    },
+    "observationJa": "ブレッド湖",
+    "observationEn": "Lake Bled",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Bled_Slovenia.jpg",
+    "photoReview": {
+      "location": "Lake Bled",
+      "author": "Booyabazooka",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
+  },
+  {
+    "id": "tp-original-image-agent1-20261210-ss-e",
+    "country": "ss",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fishing_in_Sudd_wetland_-_by_CPWF_Basin_Focal_Project.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ss-1.jpg",
+      "sha256": "fce96a908239f94725786c216c0d4364dad5ee5ce13c35c295f963787c549ef5"
+    },
+    "prompt": "南スーダンのスッド湿地の漁業についてオンライン交流する。南スーダンUTC+2、日本UTC+9とすると、現地の10:40から50分間の交流は日本の何時に終了？",
+    "choices": [
+      "17:30",
+      "18:40",
+      "19:30",
+      "18:30"
+    ],
+    "correctIndex": 3,
+    "explanation": "現地の終了は11時30分。日本は7時間先なので18時30分となる。",
+    "translations": {
+      "en": {
+        "prompt": "A 50-minute exchange about fishing in South Sudan's Sudd wetland starts locally at 10:40. Given South Sudan UTC+2 and Japan UTC+9, when does it end in Japan?",
+        "choices": [
+          "17:30",
+          "18:40",
+          "19:30",
+          "18:30"
+        ],
+        "explanation": "The local ending time is 11:30. Japan is seven hours ahead, so it is 18:30."
+      }
+    },
+    "observationJa": "南スーダンの景観（Fishing in Sudd wetland - by CPWF Basin Focal Project）",
+    "observationEn": "Fishing in Sudd wetland - by CPWF Basin Focal Project",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Fishing_in_Sudd_wetland_-_by_CPWF_Basin_Focal_Project.jpg",
+    "photoReview": {
+      "location": "Fishing in Sudd wetland - by CPWF Basin Focal Project",
+      "author": "Water, food and livelihoods in River Basins, Photographer: Karen Conniff",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Agent 1: repository JPEG existence and license metadata checked; contextual photograph, not necessarily evidence of answer. Comparison, scheduling, and research-design tasks are hypothetical."
   }
 ]
