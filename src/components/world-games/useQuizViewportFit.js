@@ -2,13 +2,14 @@ import {useLayoutEffect,useRef} from 'react';
 
 // Fit the actual content (including ruby, long translated answers and image credits)
 // into the visible browser viewport instead of assuming a desktop aspect ratio.
-export function useQuizViewportFit(){
+export function useQuizViewportFit({nativeLayout=false}={}){
  const ref=useRef(null);
  useLayoutEffect(()=>{
   const el=ref.current,parent=el?.parentElement;if(!el||!parent)return;
   let frame=0;
   const fit=()=>{
    el.style.zoom='1';
+   if(nativeLayout){el.style.removeProperty('zoom');return;}
    const css=getComputedStyle(parent);
    const gap=parseFloat(css.rowGap)||0;
    const siblings=[...parent.children].filter(n=>n!==el);
