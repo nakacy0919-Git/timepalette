@@ -1,0 +1,518 @@
+[
+  {
+    "id": "tp-original-image-agent3-evening-20261210-ma-013",
+    "country": "ma",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kasbah_ait_ben_haddou.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ma-2.jpg",
+      "sha256": "62b1c3aa4d87e5f0e6a9c84bcfb5ff9ad3fb110f529e97e6919ce2e945b46487"
+    },
+    "prompt": "モロッコの建物が水面に映っています。季節による水面の広さの変化を比較するには、どの写真記録が最適？",
+    "choices": [
+      "毎月建物の屋内だけを撮影する",
+      "同じ地点から毎月撮影し、降水量も記録する",
+      "雨の日だけ別々の地点で撮影する",
+      "同じ日の写真を明るさだけ変えて保存する"
+    ],
+    "correctIndex": 1,
+    "explanation": "同じ視点の定期的な記録と降水量があれば、季節変化を比較しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "Buildings in Morocco are reflected in water. Which photo record would best reveal seasonal changes in the water surface area?",
+        "choices": [
+          "Photograph only building interiors each month",
+          "Photograph the same viewpoint monthly and record rainfall",
+          "Photograph different viewpoints only on rainy days",
+          "Save brightness-adjusted versions of one day’s photo"
+        ],
+        "explanation": "Regular records from one viewpoint and rainfall data help compare seasonal changes."
+      }
+    },
+    "observationJa": "水面に土色の建物が映っている。",
+    "observationEn": "Earthen-colored buildings are reflected in water.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kasbah_ait_ben_haddou.jpg",
+    "photoReview": {
+      "location": "Kasbah ait ben haddou",
+      "author": "hossienour",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-mv-014",
+    "country": "mv",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baa_atoll_islands.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mv-2.jpg",
+      "sha256": "a9a1c6f02d72f51694c220bd21be2503eadbf6e6e4b789d3bedafbf47beb141a"
+    },
+    "prompt": "モルディブの浅い海と沖縄のサンゴ礁を比較する学習で、船の利用時に共通して注意すべきことは？",
+    "choices": [
+      "サンゴの上を歩いて船を誘導する",
+      "海底の地形を確認せずに進む",
+      "サンゴを傷つけない係留場所を選ぶ",
+      "浅瀬ではどこでも船を固定してよい"
+    ],
+    "correctIndex": 2,
+    "explanation": "サンゴ礁では船体やいかりでサンゴを傷つけないようにします。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing shallow waters in the Maldives with Okinawan coral reefs, what precaution applies to boat use in both places?",
+        "choices": [
+          "Walk on coral to guide boats",
+          "Proceed without checking the seabed",
+          "Choose mooring locations that do not damage coral",
+          "Moor anywhere in shallow water"
+        ],
+        "explanation": "Boats and anchors should avoid damaging coral reefs."
+      }
+    },
+    "observationJa": "青い海に明るい浅瀬と小さな島が見える。",
+    "observationEn": "Light-colored shallows and small islands are visible in the blue sea.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Baa_atoll_islands.JPG",
+    "photoReview": {
+      "location": "Baa atoll islands",
+      "author": "Frédéric Ducarme",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-om-015",
+    "country": "om",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahla_Fort.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/om-1.jpg",
+      "sha256": "69553dd800c4eedb70dd4ff0effc78df7671fb20629443c5d6018944f3e6b768"
+    },
+    "prompt": "オマーンの しゃしんで、まるくて たかい たてものの かたちを あらわす えいごは？",
+    "choices": [
+      "A low flat roof",
+      "A narrow wooden bridge",
+      "A wide square window",
+      "A tall round tower"
+    ],
+    "correctIndex": 3,
+    "explanation": "たかく まるい とうが みえます。",
+    "translations": {
+      "en": {
+        "prompt": "Which English phrase describes the shape of the tall round structure in this Omani photo?",
+        "choices": [
+          "A low flat roof",
+          "A narrow wooden bridge",
+          "A wide square window",
+          "A tall round tower"
+        ],
+        "explanation": "A tall round tower is visible."
+      }
+    },
+    "observationJa": "たてものの ひだりに まるい とうが ある。",
+    "observationEn": "A round tower stands on the left.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bahla_Fort.jpg",
+    "photoReview": {
+      "location": "Bahla Fort",
+      "author": "Francisco Anzola",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-qa-016",
+    "country": "qa",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khor_Al_Adaid_Inland_Sea_and_desert_in_Katar.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/qa-2.jpg",
+      "sha256": "257106bc11254b8f976c5b47b76a9d12a297f7d022fb4f09a732d12bbec62ef5"
+    },
+    "prompt": "カタールの砂地に多数の車輪の跡が見える。車の走行が地表に与える影響を調べるには？",
+    "choices": [
+      "走行の多い区域と少ない区域の地表を同じ方法で比較する",
+      "走行跡の多い区域だけを一度撮影する",
+      "車の色と海の色を比較する",
+      "異なる国の道路の長さだけを比較する"
+    ],
+    "correctIndex": 0,
+    "explanation": "条件の近い区域で走行頻度と地表の状態を比較すれば、影響を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "Numerous tire tracks are visible on this sandy landscape in Qatar. How could you study the effect of vehicles on the surface?",
+        "choices": [
+          "Compare heavily and lightly driven areas using the same method",
+          "Photograph a heavily driven area only once",
+          "Compare vehicle colors with sea colors",
+          "Compare only road lengths in different countries"
+        ],
+        "explanation": "Comparing surface conditions in similar areas with different traffic levels helps assess impacts."
+      }
+    },
+    "observationJa": "砂地に交差する車輪の跡が多数ある。",
+    "observationEn": "Many intersecting tire tracks mark the sandy ground.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Khor_Al_Adaid_Inland_Sea_and_desert_in_Katar.jpg",
+    "photoReview": {
+      "location": "Khor Al Adaid",
+      "author": "FLASHPACKER TRAVELGUIDE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-sc-017",
+    "country": "sc",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_Mai_Nature_Reserve,_Praslin_(38960447954).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sc-2.jpg",
+      "sha256": "d1ab73ed6602ec8e34c92475059c40d7f869e720a4c7977f66d1bb88a9ac5eb9"
+    },
+    "prompt": "セーシェルの もりの いりぐちで、あるく みちを しらべる ために つかえる ものは？",
+    "choices": [
+      "あしもとの すな",
+      "みちが かいてある あんないばん",
+      "やねの かれた はっぱ",
+      "きの えだ"
+    ],
+    "correctIndex": 1,
+    "explanation": "いりぐちの あんないばんには、もりの なかの みちが しめされています。",
+    "translations": {
+      "en": {
+        "prompt": "What can visitors use at this Seychelles forest entrance to plan their walking route?",
+        "choices": [
+          "Sand underfoot",
+          "The information board with a map",
+          "Dry leaves on the roof",
+          "Tree branches"
+        ],
+        "explanation": "The entrance information board shows paths through the forest."
+      }
+    },
+    "observationJa": "いりぐちの みぎに ちずの ある あんないばんが ある。",
+    "observationEn": "A map board stands to the right of the entrance.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_Mai_Nature_Reserve,_Praslin_(38960447954).jpg",
+    "photoReview": {
+      "location": "Vallée de Mai Nature Reserve, Praslin (38960447954)",
+      "author": "dronepicr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-st-018",
+    "country": "st",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A3o_Grande_et_C%C3%A3o_Pequeno_%C3%A0_S%C3%A3o_Tom%C3%A9_(1).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/st-2.jpg",
+      "sha256": "13cc2832d093bdea0f00cb34f456b05a6fb32b3bb6bdf3eb7c77379e4502c85d"
+    },
+    "prompt": "サントメ・プリンシペの海から見た写真で、山の稜線に見える特徴は？",
+    "choices": [
+      "連続する高層ビル",
+      "砂浜に並ぶ防波堤",
+      "細長く突き出した岩峰",
+      "平らな氷床"
+    ],
+    "correctIndex": 2,
+    "explanation": "森に覆われた山の上に細長い岩峰が突き出しています。",
+    "translations": {
+      "en": {
+        "prompt": "What distinctive feature can you see along the mountain skyline in this view from the sea in São Tomé and Príncipe?",
+        "choices": [
+          "A row of skyscrapers",
+          "Breakwaters lining a beach",
+          "Narrow rock peaks projecting upward",
+          "A flat ice sheet"
+        ],
+        "explanation": "Narrow rock peaks rise above the forested slopes."
+      }
+    },
+    "observationJa": "海の向こうに二つの細長い岩峰が見える。",
+    "observationEn": "Two narrow rock peaks are visible beyond the sea.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A3o_Grande_et_C%C3%A3o_Pequeno_%C3%A0_S%C3%A3o_Tom%C3%A9_(1).jpg",
+    "photoReview": {
+      "location": "Cão Grande et Cão Pequeno à São Tomé (1)",
+      "author": "Ji-Elle",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-uz-019",
+    "country": "uz",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Centre_of_Bukhara_2023.9.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/uz-2.jpg",
+      "sha256": "76b926fd185f22aed981087620e722fa07bfa518a4881713daef1a1992f55968"
+    },
+    "prompt": "ウズベキスタンのブハラの写真を説明する英文で、塔が周囲の建物より高いことを正しく表すのは？",
+    "choices": [
+      "The tower is lower than all the surrounding roofs.",
+      "The tower is as flat as the square.",
+      "The tower is behind every building in the photo.",
+      "The tower is taller than the surrounding buildings."
+    ],
+    "correctIndex": 3,
+    "explanation": "taller than は「〜より高い」という比較表現です。写真では塔が周囲より高く伸びています。",
+    "translations": {
+      "en": {
+        "prompt": "Which sentence correctly describes the tower’s height relative to the surrounding buildings in this Bukhara photograph?",
+        "choices": [
+          "The tower is lower than all the surrounding roofs.",
+          "The tower is as flat as the square.",
+          "The tower is behind every building in the photo.",
+          "The tower is taller than the surrounding buildings."
+        ],
+        "explanation": "Taller than is a comparative expression. The tower rises above the nearby buildings."
+      }
+    },
+    "observationJa": "広場の奥に高い塔と低い建物がある。",
+    "observationEn": "A tall tower and lower buildings stand beyond the square.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Centre_of_Bukhara_2023.9.jpg",
+    "photoReview": {
+      "location": "Historic Centre of Bukhara",
+      "author": "ほっきー",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-mw-020",
+    "country": "mw",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_malawi_national_park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mw-2.jpg",
+      "sha256": "59c5745c29a23870d91e7bcd0d1b597e8df93c0905855681c334496878427ce5"
+    },
+    "prompt": "マラウイの みずべの しゃしんで、ちいさな たてものの やねに つかわれている ように みえる ものは？",
+    "choices": [
+      "かわいた くさや わら",
+      "あおい ガラス",
+      "あかい きんぞくの いた",
+      "しろい プラスチックの いた"
+    ],
+    "correctIndex": 0,
+    "explanation": "やねは かわいた くさの ような ざいりょうで おおわれて います。",
+    "translations": {
+      "en": {
+        "prompt": "What appears to cover the roof of the small building in this Malawi lakeside photo?",
+        "choices": [
+          "Dried grass or straw",
+          "Blue glass",
+          "Red metal sheets",
+          "White plastic sheets"
+        ],
+        "explanation": "The roof appears to be covered with dried plant material."
+      }
+    },
+    "observationJa": "みずべに くさぶきの ような やねが みえる。",
+    "observationEn": "A thatch-like roof is visible beside the water.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_malawi_national_park.jpg",
+    "photoReview": {
+      "location": "Lake malawi national park",
+      "author": "Kevin Walsh from Oxford, England",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-sn-021",
+    "country": "sn",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senegal_Gor%C3%A9e_island_harbor.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sn-2.jpg",
+      "sha256": "e3eb0aad4caae6220c8cddc3addb01b598e444b61831f32b5fe2751d4dce0e56"
+    },
+    "prompt": "セネガルの この しゃしんで、ふねに のる ときに つかう ことが できそうな ばしょは？",
+    "choices": [
+      "やしの きの てっぺん",
+      "みずの うえに のびた さんばし",
+      "やまの うえの とう",
+      "おくの たてものの やね"
+    ],
+    "correctIndex": 1,
+    "explanation": "さんばしは ふねに のったり おりたり する ために つかわれます。",
+    "translations": {
+      "en": {
+        "prompt": "Which visible structure in this Senegal harbor could be used to board a boat?",
+        "choices": [
+          "The top of the palm tree",
+          "The pier extending over the water",
+          "The tower on the hill",
+          "The roof of the distant building"
+        ],
+        "explanation": "A pier can be used for boarding and leaving boats."
+      }
+    },
+    "observationJa": "みずの うえに さんばしが のび、ふねが うかぶ。",
+    "observationEn": "A pier extends into the water and boats float nearby.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Senegal_Gor%C3%A9e_island_harbor.jpg",
+    "photoReview": {
+      "location": "Senegal Gorée island harbor",
+      "author": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-tn-022",
+    "country": "tn",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sidi_Bou_Said_-_Tunisia.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tn-1.jpg",
+      "sha256": "ab58692dd605906fa9bc58fc5e5b2521fb3b403135c32c68fe8b0e13a0643101"
+    },
+    "prompt": "チュニジアの街路の写真と日本の街路を暑さ対策の視点で比較するとき、写真から考えられる共通の工夫は？",
+    "choices": [
+      "日陰のない場所だけにベンチを置く",
+      "日差しを受ける舗装面を増やす",
+      "街路樹によって歩行者に日陰をつくる",
+      "歩道の木をすべて取り除く"
+    ],
+    "correctIndex": 2,
+    "explanation": "街路樹は日陰をつくり、日射による暑さを和らげる工夫になります。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing this Tunisian street with Japanese streets for heat mitigation, what shared design idea is suggested by the photo?",
+        "choices": [
+          "Place benches only in unshaded locations",
+          "Increase the area of paving exposed to sunlight",
+          "Use street trees to provide shade for pedestrians",
+          "Remove every tree along sidewalks"
+        ],
+        "explanation": "Street trees provide shade and can reduce exposure to direct sunlight."
+      }
+    },
+    "observationJa": "道路の両側に木が並び、日陰ができている。",
+    "observationEn": "Trees line the road and cast shade.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sidi_Bou_Said_-_Tunisia.JPG",
+    "photoReview": {
+      "location": "Sidi Bou Said",
+      "author": "DrFO.Jr.Tn",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-md-023",
+    "country": "md",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_Orheiul_Vechi,_Orhei,_Moldavia,_2023-11-02,_DD_23.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/md-2.jpg",
+      "sha256": "d46ec97b1d6627a29fc9dd520f0b2b908c9d4449fde33a3145372dc6f553ad06"
+    },
+    "prompt": "モルドバの谷の写真では木々に葉が少ない。撮影季節を確かめるために最も直接役立つ情報は？",
+    "choices": [
+      "写真を保存した端末の色",
+      "写真を見た人の誕生日",
+      "画像を表示した画面の大きさ",
+      "写真の撮影日と現地の季節"
+    ],
+    "correctIndex": 3,
+    "explanation": "葉の状態だけでは季節を断定できません。撮影日を現地の季節と照合します。",
+    "translations": {
+      "en": {
+        "prompt": "Many trees have few leaves in this Moldovan valley photo. Which information would most directly establish the season when it was taken?",
+        "choices": [
+          "The color of the device storing the photo",
+          "The viewer’s birthday",
+          "The size of the display",
+          "The capture date and local season"
+        ],
+        "explanation": "Leaf conditions alone cannot establish the season. Compare the capture date with the local season."
+      }
+    },
+    "observationJa": "谷の斜面の木々に葉が少なく、草地が見える。",
+    "observationEn": "Many trees on the valley slopes have few leaves.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_Orheiul_Vechi,_Orhei,_Moldavia,_2023-11-02,_DD_23.jpg",
+    "photoReview": {
+      "location": "Monasterio Orheiul Vechi, Orhei, Moldavia, 2023-11-02, DD 23",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-mg-024",
+    "country": "mg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mg-1.jpg",
+      "sha256": "9428d47a73faed9d0cfcd04cdd59cc61dc8dd08953995c7d4c446d50520786a3"
+    },
+    "prompt": "マダガスカルの鋭い岩峰の間に植物が育っている。植物の分布と地形の関係を調べるために比較するべき条件は？",
+    "choices": [
+      "岩の割れ目の土壌の深さ・水分と植物の有無",
+      "写真の明るさとファイル形式だけ",
+      "岩の名前の文字数と観光客の人数",
+      "撮影者の年齢とカメラの価格"
+    ],
+    "correctIndex": 0,
+    "explanation": "割れ目にたまる土壌や水分は植物の生育に関係し得るため、複数箇所で測定します。",
+    "translations": {
+      "en": {
+        "prompt": "Plants grow between sharp rock pinnacles in Madagascar. Which conditions should be compared to investigate how terrain relates to plant distribution?",
+        "choices": [
+          "Soil depth and moisture in rock crevices and the presence of plants",
+          "Only photo brightness and file format",
+          "The lengths of rock names and tourist numbers",
+          "The photographer’s age and camera price"
+        ],
+        "explanation": "Soil and moisture in crevices may affect plant growth, so measure them at multiple locations."
+      }
+    },
+    "observationJa": "岩峰の間に緑の植物がまとまって見える。",
+    "observationEn": "Clusters of green plants appear between rock pinnacles.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha.jpg",
+    "photoReview": {
+      "location": "Tsingy de Bemaraha Strict Nature Reserve",
+      "author": "My father (who approves of its use)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]
