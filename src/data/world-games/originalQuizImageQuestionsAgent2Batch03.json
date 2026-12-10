@@ -1,0 +1,779 @@
+[
+  {
+    "id": "tp-original-image-agent2-b03-ag-001",
+    "country": "ag",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson_Dockyard_-_55378739294.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ag-2.jpg",
+      "sha256": "bd606f3c22c776d8d453768ae4b9ccc940340aacead3752f4b41f2b83e6a4055"
+    },
+    "prompt": "アンティグアの ぞうせんじょが ある みなとで、ふねが いかりを おろします。えいごの anchor は なに？",
+    "choices": [
+      "ほ",
+      "いかり",
+      "かじ",
+      "オール"
+    ],
+    "correctIndex": 1,
+    "explanation": "いかりは ふねが ながされないように する ための どうぐです。",
+    "translations": {
+      "en": {
+        "prompt": "At the harbor of Nelson's Dockyard, a ship lowers its anchor. What is an anchor?",
+        "choices": [
+          "A sail",
+          "A device that holds a ship in place",
+          "A rudder",
+          "An oar"
+        ],
+        "explanation": "An anchor helps keep a vessel from drifting."
+      }
+    },
+    "observationJa": "アンティグア・バーブーダの景観（Nelson Dockyard - 55378739294）",
+    "observationEn": "Nelson Dockyard - 55378739294",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1499/",
+    "photoReview": {
+      "location": "Nelson Dockyard - 55378739294",
+      "author": "xiquinhosilva",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b03-bf-002",
+    "country": "bf",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016.05-441-131ap_wall_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni(Poni_Prv.),BF_sun15may2016-1106h.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bf-2.jpg",
+      "sha256": "e6e87e0879864d12ed5e73e8fd3765f1ea66c2cbff03aae1d0963e555680b9fc"
+    },
+    "prompt": "ロロペニの いしの かべに ひびが でき、そこに くさの ねが はいって ふとくなると、ひびは どうなることが ある？",
+    "choices": [
+      "ひろがる",
+      "いしが とうめいに なる",
+      "いしが みずに なる",
+      "かべが かるく うく"
+    ],
+    "correctIndex": 0,
+    "explanation": "ねが ふとくなると、ひびを おしひろげる ことが あります。",
+    "translations": {
+      "en": {
+        "prompt": "If plant roots grow thicker inside a crack in a stone wall at Loropéni, what can happen to the crack?",
+        "choices": [
+          "It widens",
+          "The stone becomes transparent",
+          "The stone turns into water",
+          "The wall floats"
+        ],
+        "explanation": "Growing roots can widen cracks in masonry."
+      }
+    },
+    "observationJa": "ブルキナファソの景観（2016.05-441-131ap wall Loropéni Ruins nr.Loropéni(Poni Prv.),BF sun15may2016-1106h）",
+    "observationEn": "2016.05-441-131ap wall Loropéni Ruins nr.Loropéni(Poni Prv.),BF sun15may2016-1106h",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1225/",
+    "photoReview": {
+      "location": "2016.05-441-131ap wall Loropéni Ruins nr.Loropéni(Poni Prv.),BF sun15may2016-1106h",
+      "author": "Rik Schuiling / TropCrop-TCS",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent2-b03-bd-003",
+    "country": "bd",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SUNDARBAN.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bd.jpg",
+      "sha256": "132164a5638fbf357def1566a95f91f203f1cd3461e5d222c599a1aef4b41e11"
+    },
+    "prompt": "シュンドルボンの マングローブの もりには、ベンガルトラも すんでいます。トラは どの なかま？",
+    "choices": [
+      "ウマの なかま",
+      "サルの なかま",
+      "ペンギンの なかま",
+      "ネコの なかま"
+    ],
+    "correctIndex": 3,
+    "explanation": "トラは ネコの なかまの おおきな どうぶつです。",
+    "translations": {
+      "en": {
+        "prompt": "Bengal tigers live in the Sundarbans mangrove forest. Which animal family do tigers belong to?",
+        "choices": [
+          "The horse family",
+          "The monkey family",
+          "The penguin family",
+          "The cat family"
+        ],
+        "explanation": "Tigers are large members of the cat family."
+      }
+    },
+    "observationJa": "シュンドルボン",
+    "observationEn": "The Sundarbans",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/798/",
+    "photoReview": {
+      "location": "The Sundarbans",
+      "author": "Shahid BDWiki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b03-et-004",
+    "country": "et",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rock-Hewn_Churches,_Lalibela_Ethiopia_(1).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/et-1.jpg",
+      "sha256": "4d3fb435422fad36dc69ab36db3bba81ab1602b13eb3a3acecb2b21d7abc0619"
+    },
+    "prompt": "ラリベラの いわの きょうかいの まわりには、あめの みずを ながす みぞも つくられました。みぞを つくった りゆうは？",
+    "choices": [
+      "いわを かるく うかせるため",
+      "たいようの ひかりを とめるため",
+      "あめの みずが たまりにくく するため",
+      "きょうかいを うごかすため"
+    ],
+    "correctIndex": 2,
+    "explanation": "みぞが あると、あめの みずを ほかの ばしょへ ながせます。",
+    "translations": {
+      "en": {
+        "prompt": "Drainage channels were made around the rock churches of Lalibela. Why?",
+        "choices": [
+          "To make rocks float",
+          "To block sunlight",
+          "To help rainwater drain away",
+          "To move the churches"
+        ],
+        "explanation": "Channels allow rainwater to flow away."
+      }
+    },
+    "observationJa": "ラリベラの岩窟教会群",
+    "observationEn": "Rock-Hewn Churches of Lalibela",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/18/",
+    "photoReview": {
+      "location": "Rock-Hewn Churches of Lalibela",
+      "author": "Radosław Botev",
+      "license": "CC BY 3.0 pl",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b03-bb-005",
+    "country": "bb",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Bridgetown_Barbados.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bb.jpg",
+      "sha256": "596ba1d5c50e5a8eac68cf99d611273aba95d8576e20bce1dac697f3017d1597"
+    },
+    "prompt": "バルバドスの ブリッジタウンと にほんの ひらいずみは、2011ねんに おなじ リストに のりました。なんの リスト？",
+    "choices": [
+      "オリンピックの せんしゅ",
+      "せかいいさん",
+      "せかいの おおきな くるま",
+      "うちゅうの ほし"
+    ],
+    "correctIndex": 1,
+    "explanation": "どちらも たいせつな ぶんかを みらいに のこす ための せかいいさんです。",
+    "translations": {
+      "en": {
+        "prompt": "Bridgetown in Barbados and Hiraizumi in Japan were added to the same list in 2011. Which list?",
+        "choices": [
+          "A list of Olympic athletes",
+          "The World Heritage List",
+          "A list of large cars",
+          "A list of stars"
+        ],
+        "explanation": "Both are World Heritage sites recognized in 2011."
+      }
+    },
+    "observationJa": "歴史都市ブリッジタウンと軍事施設",
+    "observationEn": "Historic Bridgetown and its Garrison",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1376/",
+    "photoReview": {
+      "location": "Historic Bridgetown and its Garrison",
+      "author": "Barry haynes",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b03-cy-006",
+    "country": "cy",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paphos_Cyprus_2015.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cy-1.jpg",
+      "sha256": "bd32789b3715f0604b12a7f411522eb3d5577163ff513ed7c86482c78906c8c2"
+    },
+    "prompt": "パフォスの いせきを みる かりの よていで、あさ9じから 30ぷん みます。つぎに 15ふん やすみます。やすみが おわるのは？",
+    "choices": [
+      "9じ45ふん",
+      "9じ15ふん",
+      "10じ15ふん",
+      "10じ45ふん"
+    ],
+    "correctIndex": 0,
+    "explanation": "30ぷんと15ふんを あわせると45ふんです。",
+    "translations": {
+      "en": {
+        "prompt": "On a planned visit to Paphos, you start at 9:00, look around for 30 minutes and rest for 15 minutes. When does the break end?",
+        "choices": [
+          "9:45",
+          "9:15",
+          "10:15",
+          "10:45"
+        ],
+        "explanation": "The visit and break total 45 minutes."
+      }
+    },
+    "observationJa": "パフォスの考古遺跡",
+    "observationEn": "Archaeological Sites of Paphos",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/79/",
+    "photoReview": {
+      "location": "Archaeological Sites of Paphos",
+      "author": "Liilia Moroz",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b03-cy-007",
+    "country": "cy",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paphos_Cyprus_2015.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cy-1.jpg",
+      "sha256": "bd32789b3715f0604b12a7f411522eb3d5577163ff513ed7c86482c78906c8c2"
+    },
+    "prompt": "パフォスは古代ギリシャ神話の愛と美の女神に深く結びつく場所です。この女神は？",
+    "choices": [
+      "アテナ",
+      "アルテミス",
+      "ヘラ",
+      "アフロディテ"
+    ],
+    "correctIndex": 3,
+    "explanation": "パフォスはアフロディテ信仰の中心地の一つとして知られています。",
+    "translations": {
+      "en": {
+        "prompt": "Paphos is closely associated with the ancient Greek goddess of love and beauty. Who is she?",
+        "choices": [
+          "Athena",
+          "Artemis",
+          "Hera",
+          "Aphrodite"
+        ],
+        "explanation": "Paphos was a center of the worship of Aphrodite."
+      }
+    },
+    "observationJa": "パフォスの考古遺跡",
+    "observationEn": "Archaeological Sites of Paphos",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/79/",
+    "photoReview": {
+      "location": "Archaeological Sites of Paphos",
+      "author": "Liilia Moroz",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b03-cv-008",
+    "country": "cv",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cidade_Velha_0082.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cv-1.jpg",
+      "sha256": "44793dd20debe89a9f7b9603b234b38c3d5f843223c8e4807b000cd9e0d91232"
+    },
+    "prompt": "カーボベルデの歴史都市 Cidade Velha のポルトガル語名の Cidade は何を意味する？",
+    "choices": [
+      "山",
+      "川",
+      "都市",
+      "橋"
+    ],
+    "correctIndex": 2,
+    "explanation": "cidade はポルトガル語で都市・町を意味します。",
+    "translations": {
+      "en": {
+        "prompt": "What does the Portuguese word Cidade in the name Cidade Velha mean?",
+        "choices": [
+          "Mountain",
+          "River",
+          "City",
+          "Bridge"
+        ],
+        "explanation": "Cidade means city or town in Portuguese."
+      }
+    },
+    "observationJa": "シダーデ・ヴェーリャ",
+    "observationEn": "Cidade Velha",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1310/",
+    "photoReview": {
+      "location": "Cidade Velha",
+      "author": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b03-sb-009",
+    "country": "sb",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_Rennell-112649.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sb-1.jpg",
+      "sha256": "630ec7fdd96b67c813a649c91648a57f5f1f11f5be588abb10511b7704cb7a71"
+    },
+    "prompt": "東レンネルのテガノ湖の水は汽水です。汽水とはどのような水？",
+    "choices": [
+      "純粋な蒸留水",
+      "淡水と海水が混ざった水",
+      "温泉水だけ",
+      "氷を溶かしただけの水"
+    ],
+    "correctIndex": 1,
+    "explanation": "汽水は淡水と海水が混ざり、塩分がある水を指します。",
+    "translations": {
+      "en": {
+        "prompt": "Lake Tegano in East Rennell contains brackish water. What is brackish water?",
+        "choices": [
+          "Pure distilled water",
+          "A mixture of fresh water and seawater",
+          "Only hot spring water",
+          "Only melted ice"
+        ],
+        "explanation": "Brackish water contains a mixture of fresh water and seawater."
+      }
+    },
+    "observationJa": "ソロモン諸島の景観（East Rennell-112649）",
+    "observationEn": "East Rennell-112649",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/854/",
+    "photoReview": {
+      "location": "East Rennell-112649",
+      "author": "S. A. Tabbasum",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b03-al-010",
+    "country": "al",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gjirokast%D1%91r_-_roofs.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/al-2.jpg",
+      "sha256": "1d482d3557270484a3dcba4d3aa85cca58e05f4d74ea1d11ec8c82581348ecaf"
+    },
+    "prompt": "ジロカストラにはクレ（kule）と呼ばれる伝統的な住居形式が残ります。どの建物に近い形？",
+    "choices": [
+      "塔のような家",
+      "水上のいかだの家",
+      "地下だけの家",
+      "テント型の家"
+    ],
+    "correctIndex": 0,
+    "explanation": "クレは塔状の住居形式で、ジロカストラの建築の特徴の一つです。",
+    "translations": {
+      "en": {
+        "prompt": "Gjirokastra preserves traditional dwellings known as kule. What form do they take?",
+        "choices": [
+          "Tower houses",
+          "Raft houses",
+          "Entirely underground houses",
+          "Tent houses"
+        ],
+        "explanation": "Kule are tower-like dwellings."
+      }
+    },
+    "observationJa": "アルバニア・ジロカストラの街並み",
+    "observationEn": "Gjirokaster Albania",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/569/",
+    "photoReview": {
+      "location": "Gjirokaster Albania",
+      "author": "Pudelek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b03-az-011",
+    "country": "az",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baku_Maiden_Tower.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/az-2.jpg",
+      "sha256": "2ad9ffa704a101bcdf3209e28f21a1f4fe5c83c1568d6bc594080b427be30e8a"
+    },
+    "prompt": "バクーの乙女の塔は12世紀、シルヴァンシャー宮殿は15世紀の建築として知られます。世紀の番号の差は？",
+    "choices": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "15から12を引くと3です。建設年の正確な差ではなく、世紀の番号の差です。",
+    "translations": {
+      "en": {
+        "prompt": "Baku's Maiden Tower dates to the 12th century and the Shirvanshah's Palace to the 15th. What is the difference between these century numbers?",
+        "choices": [
+          "2",
+          "4",
+          "5",
+          "3"
+        ],
+        "explanation": "15 minus 12 equals 3; this is not an exact difference in construction dates."
+      }
+    },
+    "observationJa": "アゼルバイジャンの景観（Baku Maiden Tower）",
+    "observationEn": "Baku Maiden Tower",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/958/",
+    "photoReview": {
+      "location": "Baku Maiden Tower",
+      "author": "Derek Jones, uploaded by Jacobolus 09:16, 17 Jan 2005 (UTC)",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b03-hn-012",
+    "country": "hn",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CopanRuins.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/hn-1.jpg",
+      "sha256": "af870c712c3bfd619d9ee69dfb7ac1a7cc9d46bd987c991ac1afb1e503206d60"
+    },
+    "prompt": "2023年にホンジュラスのコパン遺跡で日本の資金協力により始まった事業は、ユネスコとともに何をつくることを目指した？",
+    "choices": [
+      "新しい国境線",
+      "国際空港の設計",
+      "遺跡の管理計画",
+      "石油採掘の計画"
+    ],
+    "correctIndex": 2,
+    "explanation": "遺跡を持続的に保全・活用するため、管理計画の更新を支援しました。",
+    "translations": {
+      "en": {
+        "prompt": "What did a Japanese-funded project launched in 2023 at the Maya Site of Copán aim to develop with UNESCO?",
+        "choices": [
+          "New national borders",
+          "An international airport design",
+          "A site management plan",
+          "An oil extraction plan"
+        ],
+        "explanation": "The project supported an updated plan for sustainable management of the archaeological site."
+      }
+    },
+    "observationJa": "コパンのマヤ遺跡",
+    "observationEn": "Maya Site of Copán",
+    "contentSourceUrl": "https://whc.unesco.org/en/news/2567",
+    "photoReview": {
+      "location": "Maya Site of Copán",
+      "author": "Odelotj at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:CopanRuins.jpg",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b03-ag-013",
+    "country": "ag",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson%27s_Dockyard_Antigua.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ag.jpg",
+      "sha256": "3c33e88892d5c22441a912966c5f6d82656d8a06e5b55663948ac78888b5c57c"
+    },
+    "prompt": "アンティグア海軍造船所の建設と運営を支えた労働の歴史を理解する上で、ユネスコが特に重視している人々は？",
+    "choices": [
+      "北極圏の狩猟民",
+      "奴隷化されたアフリカ出身の人々",
+      "南米のインカ王族",
+      "日本の幕府の役人"
+    ],
+    "correctIndex": 1,
+    "explanation": "奴隷化されたアフリカ出身の人々の労働と技能は、造船所の建設と運営を支えました。",
+    "translations": {
+      "en": {
+        "prompt": "Whose labor and skills does UNESCO emphasize in the history of the Antigua Naval Dockyard?",
+        "choices": [
+          "Arctic hunters",
+          "Enslaved Africans",
+          "Inca royalty",
+          "Japanese shogunate officials"
+        ],
+        "explanation": "The construction and operation depended on the labor and skills of enslaved Africans."
+      }
+    },
+    "observationJa": "アンティグア海軍造船所",
+    "observationEn": "Antigua Naval Dockyard",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1499/",
+    "photoReview": {
+      "location": "Antigua Naval Dockyard",
+      "author": "Kognos",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b03-ls-014",
+    "country": "ls",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sehlabathebe_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ls-2.jpg",
+      "sha256": "503675420cc6fa05c5164fca0110622d6881c22c98f553f10aab3d5c7568d4ed"
+    },
+    "prompt": "セアラバセベ国立公園を含むマロティ・ドラケンスバーグ南部の河川は、センキュ川・オレンジ川の水系に入り、最終的にどの大洋へ流れ込む？",
+    "choices": [
+      "大西洋",
+      "太平洋",
+      "インド洋",
+      "北極海"
+    ],
+    "correctIndex": 0,
+    "explanation": "オレンジ川水系は西へ流れて大西洋に注ぎます。",
+    "translations": {
+      "en": {
+        "prompt": "Rivers in the southern Maloti-Drakensberg region, including Sehlabathebe, feed the Senqu-Orange River. Into which ocean does it ultimately flow?",
+        "choices": [
+          "Atlantic Ocean",
+          "Pacific Ocean",
+          "Indian Ocean",
+          "Arctic Ocean"
+        ],
+        "explanation": "The Orange River flows westward into the Atlantic."
+      }
+    },
+    "observationJa": "セアラバセベ国立公園",
+    "observationEn": "Sehlabathebe National Park",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/985/",
+    "photoReview": {
+      "location": "Sehlabathebe National Park",
+      "author": "Luke N. Vargas Dontexpect",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Sehlabathebe_National_Park.jpg",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b03-hn-015",
+    "country": "hn",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CopanRuins.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/hn-1.jpg",
+      "sha256": "af870c712c3bfd619d9ee69dfb7ac1a7cc9d46bd987c991ac1afb1e503206d60"
+    },
+    "prompt": "コパン遺跡では保存のため一部の石造記念物を博物館に移し、現地には複製を置きました。この措置によって減らせる原物への負担は？",
+    "choices": [
+      "地球の引力",
+      "石の形成時の地圧",
+      "過去の彫刻に必要だった時間",
+      "屋外の風雨による劣化"
+    ],
+    "correctIndex": 3,
+    "explanation": "原物を屋内に置くことで、屋外の風雨にさらされ続けることによる劣化を抑えられます。",
+    "translations": {
+      "en": {
+        "prompt": "At Copán, some original monuments were moved to a museum and replicas placed on site. What risk to the originals does this reduce?",
+        "choices": [
+          "Earth's gravity",
+          "Pressure when the rock formed",
+          "Time originally needed for carving",
+          "Weathering from outdoor exposure"
+        ],
+        "explanation": "Sheltering the original monuments can reduce weather-related deterioration."
+      }
+    },
+    "observationJa": "コパンのマヤ遺跡",
+    "observationEn": "Maya Site of Copán",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/129/",
+    "photoReview": {
+      "location": "Maya Site of Copán",
+      "author": "Odelotj at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:CopanRuins.jpg",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent2-b03-bd-016",
+    "country": "bd",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SUNDARBAN.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bd.jpg",
+      "sha256": "132164a5638fbf357def1566a95f91f203f1cd3461e5d222c599a1aef4b41e11"
+    },
+    "prompt": "シュンドルボンの潮汐水路で、干潮時の水面の高さから満潮時の水面の高さを引いた値が負になるのはなぜ？",
+    "choices": [
+      "干潮時の海水がすべて蒸発するため",
+      "満潮時に重力がなくなるため",
+      "干潮時の水位が満潮時より低いため",
+      "満潮時に水が凍結するため"
+    ],
+    "correctIndex": 2,
+    "explanation": "小さい値から大きい値を引くと負になります。潮の満ち引きで水位が変わります。",
+    "translations": {
+      "en": {
+        "prompt": "In a tidal channel of the Sundarbans, why is low-tide water level minus high-tide water level negative?",
+        "choices": [
+          "All seawater evaporates at low tide",
+          "Gravity disappears at high tide",
+          "Low tide is lower than high tide",
+          "Water freezes at high tide"
+        ],
+        "explanation": "Subtracting a larger water level from a smaller one gives a negative value."
+      }
+    },
+    "observationJa": "シュンドルボン",
+    "observationEn": "The Sundarbans",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/798/",
+    "photoReview": {
+      "location": "The Sundarbans",
+      "author": "Shahid BDWiki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent2-b03-sb-017",
+    "country": "sb",
+    "gradeBand": "high",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_Rennell-112633.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sb-2.jpg",
+      "sha256": "7f4f9d0056a5afe3648bc58433a185a21c4aaf29830927bfaf9f73d6630221d1"
+    },
+    "prompt": "テガノ湖に見られる固有種を説明する生態学の英語 endemic species の endemic は何を意味する？",
+    "choices": [
+      "世界中に同じ密度で分布する",
+      "特定の地域に自然分布が限られる",
+      "人工的に作られた",
+      "毎年別の種に変化する"
+    ],
+    "correctIndex": 1,
+    "explanation": "固有種は自然の分布域が特定の地域に限られている種です。",
+    "translations": {
+      "en": {
+        "prompt": "What does endemic mean in the ecological phrase endemic species, used for Lake Tegano's wildlife?",
+        "choices": [
+          "Equally abundant worldwide",
+          "Naturally restricted to a particular region",
+          "Artificially created",
+          "Changing into another species every year"
+        ],
+        "explanation": "Endemic species occur naturally in a limited geographic region."
+      }
+    },
+    "observationJa": "ソロモン諸島の景観（East Rennell-112633）",
+    "observationEn": "East Rennell-112633",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/854/",
+    "photoReview": {
+      "location": "East Rennell-112633",
+      "author": "S. A. Tabbasum",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent2-b03-et-018",
+    "country": "et",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rock-Hewn_Churches,_Lalibela_Ethiopia_(1).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/et-1.jpg",
+      "sha256": "4d3fb435422fad36dc69ab36db3bba81ab1602b13eb3a3acecb2b21d7abc0619"
+    },
+    "prompt": "ラリベラの岩窟教会群を建設したとされる王ラリベラが、宗教上の目標として目指した都市の呼称は？",
+    "choices": [
+      "新しいエルサレム",
+      "新しいローマ",
+      "新しいバビロン",
+      "新しいアテネ"
+    ],
+    "correctIndex": 0,
+    "explanation": "王ラリベラは聖地巡礼が困難な時代に、新しいエルサレムを建設しようとしたと伝えられます。",
+    "translations": {
+      "en": {
+        "prompt": "What symbolic city did King Lalibela seek to create through the rock-hewn churches?",
+        "choices": [
+          "A New Jerusalem",
+          "A New Rome",
+          "A New Babylon",
+          "A New Athens"
+        ],
+        "explanation": "The churches were intended to evoke the Holy Land when pilgrimage was difficult."
+      }
+    },
+    "observationJa": "ラリベラの岩窟教会群",
+    "observationEn": "Rock-Hewn Churches of Lalibela",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/18/",
+    "photoReview": {
+      "location": "Rock-Hewn Churches of Lalibela",
+      "author": "Radosław Botev",
+      "license": "CC BY 3.0 pl",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]
