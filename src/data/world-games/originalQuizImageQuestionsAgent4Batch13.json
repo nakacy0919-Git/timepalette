@@ -1,0 +1,518 @@
+[
+  {
+    "id": "tp-original-image-agent4-20261210-ro-217",
+    "country": "ro",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danube_Delta,_fisherman.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ro-2.jpg",
+      "sha256": "ffcdee7577a21629333654288ac7ac0cdf1f83ea4265ef2619c5e96f3557e39c"
+    },
+    "prompt": "写真のような水辺で漁をする人の生活を支えるため、魚が捕れる場所を選ぶ際に役立つ地域の知識は？",
+    "choices": [
+      "魚が集まりやすい水域や季節ごとの水位",
+      "近隣国の国旗の色",
+      "山岳道路の制限速度",
+      "街の建物の高さ"
+    ],
+    "correctIndex": 0,
+    "explanation": "水位や魚の生息環境は季節で変わるため、地域の水辺に関する知識が役立つ。",
+    "translations": {
+      "en": {
+        "prompt": "What local knowledge helps fishers like the person in this photograph choose fishing grounds?",
+        "choices": [
+          "Where fish tend to gather and how water levels change by season",
+          "The colors of neighboring countries' flags",
+          "Mountain road speed limits",
+          "The heights of city buildings"
+        ],
+        "explanation": "Knowledge of fish habitats and seasonal water conditions supports fishing."
+      }
+    },
+    "observationJa": "ドナウ川デルタで漁をする人",
+    "observationEn": "Fisherman in the Danube Delta",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Danube_Delta,_fisherman.jpg",
+    "photoReview": {
+      "location": "Danube Delta",
+      "author": "Raff",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-pa-218",
+    "country": "pa",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Panama_Canal.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pa-1.jpg",
+      "sha256": "9d3b04a6eef2dbaccd3908f8ec9dbd29ed3c29ce62fc653b2aa91eb2fec37df0"
+    },
+    "prompt": "写真のように海と海をつなぐパナマ運河について、日本から大西洋側へ貨物を運ぶ航路を比較する。輸送費を検討するには航海距離のほかに何が必要？",
+    "choices": [
+      "船名の文字数",
+      "燃料費・運河通航料・待ち時間",
+      "乗組員の制服の色",
+      "運河周辺の観光地の数"
+    ],
+    "correctIndex": 1,
+    "explanation": "短い航路でも通航料や待ち時間が生じるため、総費用を比較する必要がある。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing routes for cargo from Japan to the Atlantic using the canal shown, what besides distance is needed to estimate shipping costs?",
+        "choices": [
+          "The length of the ship's name",
+          "Fuel costs, canal tolls and waiting time",
+          "The color of crew uniforms",
+          "The number of nearby tourist sites"
+        ],
+        "explanation": "A shorter route can still involve tolls and delays, so total costs matter."
+      }
+    },
+    "observationJa": "パナマ運河の衛星写真",
+    "observationEn": "Satellite image of the Panama Canal",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Panama_Canal.jpg",
+    "photoReview": {
+      "location": "Panama Canal",
+      "author": "Envisat satellite",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-qa-219",
+    "country": "qa",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khor_Al_Adaid_Inland_Sea_and_desert_in_Katar.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/qa-2.jpg",
+      "sha256": "257106bc11254b8f976c5b47b76a9d12a297f7d022fb4f09a732d12bbec62ef5"
+    },
+    "prompt": "しゃしんの すなで できた もりあがりは、どんな ちけい？",
+    "choices": [
+      "こおりの やま",
+      "かわの たき",
+      "すなの おか",
+      "いわの どうくつ"
+    ],
+    "correctIndex": 2,
+    "explanation": "かぜで すなが あつまって できた おかを、さきゅうと いう。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of landform is the raised area of sand in this photograph?",
+        "choices": [
+          "A mountain of ice",
+          "A waterfall",
+          "A sand dune",
+          "A rocky cave"
+        ],
+        "explanation": "A sand dune is a mound of sand shaped by wind."
+      }
+    },
+    "observationJa": "ホール・アル・ウデイドの さばくと うみ",
+    "observationEn": "Desert and inland sea at Khor Al Adaid",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Khor_Al_Adaid_Inland_Sea_and_desert_in_Katar.jpg",
+    "photoReview": {
+      "location": "Khor Al Adaid",
+      "author": "FLASHPACKER TRAVELGUIDE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-tj-220",
+    "country": "tj",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tajikistan._Iskander-Kul.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tj-1.jpg",
+      "sha256": "ad0bf0dc3f58f698b159ccf6d4a54c563fa37b070ba361bb1a74235198a99ccb"
+    },
+    "prompt": "写真の湖と、その向こうに見える山々を説明する英語として適切なのは？",
+    "choices": [
+      "Mountains are inside the lake.",
+      "The lake is above the clouds.",
+      "The mountains are under the water.",
+      "Mountains rise behind the lake."
+    ],
+    "correctIndex": 3,
+    "explanation": "behind は「〜の後ろに」を表す。写真の前景と背景の関係を説明できる。",
+    "translations": {
+      "en": {
+        "prompt": "Which sentence describes the position of the mountains relative to the lake in this photo?",
+        "choices": [
+          "Mountains are inside the lake.",
+          "The lake is above the clouds.",
+          "The mountains are under the water.",
+          "Mountains rise behind the lake."
+        ],
+        "explanation": "Behind describes the position of the mountains in the background."
+      }
+    },
+    "observationJa": "イスカンデルクル湖と山々",
+    "observationEn": "Iskanderkul Lake and surrounding mountains",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tajikistan._Iskander-Kul.jpg",
+    "photoReview": {
+      "location": "Iskanderkul Lake",
+      "author": "Dan Lundberg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-to-221",
+    "country": "to",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Scence_In_And_Around_Nuku%27alofa_%3D_%E3%83%8C%E3%82%AF%E3%82%A2%E3%83%AD%E3%83%95%E3%82%A1%E3%81%AE%E9%A2%A8%E6%99%AF_(36585556941).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/to-2.jpg",
+      "sha256": "bada9947fc404c4c24a904255a98e9698e5fdde48357f18622b02635ab1130a2"
+    },
+    "prompt": "トンガの潮吹き穴と日本の岩礁海岸の潮吹き現象を比較する。海水が岩の穴から吹き上がる仕組みを調べるとき、どの組み合わせが重要？",
+    "choices": [
+      "波の高さ・岩の空洞や開口部の形",
+      "海岸の地名の長さ・国旗の色",
+      "観光客の人数・服装",
+      "周辺の店の営業時間・商品価格"
+    ],
+    "correctIndex": 0,
+    "explanation": "波が岩の空洞に入り、圧力によって水や空気が開口部から押し出されることがある。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing Tonga's blowholes with similar rocky coastal features in Japan, which factors help explain the upward jet of seawater?",
+        "choices": [
+          "Wave height and the shape of rock cavities and openings",
+          "Place-name length and flag colors",
+          "Visitor numbers and clothing",
+          "Shop hours and prices"
+        ],
+        "explanation": "Waves entering cavities can force water and air out through openings."
+      }
+    },
+    "observationJa": "トンガの潮吹き穴",
+    "observationEn": "Mapu'a 'a Vaea blowholes",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Scence_In_And_Around_Nuku%27alofa_%3D_%E3%83%8C%E3%82%AF%E3%82%A2%E3%83%AD%E3%83%95%E3%82%A1%E3%81%AE%E9%A2%A8%E6%99%AF_(36585556941).jpg",
+    "photoReview": {
+      "location": "Mapuʻa ʻa Vaea Blowholes",
+      "author": "JIRCAS Library from Tsukuba, Japan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-sz-222",
+    "country": "sz",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Granite_monolith.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sz-2.jpg",
+      "sha256": "7825d692d70ccf2fad13e9799f430dc3d1909d7657ffb499815d796660f25b07"
+    },
+    "prompt": "写真のような大きな岩の斜面を歩く行事を計画する。雨の後に安全な経路を判断する際に優先すべきことは？",
+    "choices": [
+      "参加者の服の色を統一する",
+      "岩の表面が滑りやすくなっていないかと経路の勾配を確認する",
+      "登山の写真を加工する",
+      "参加人数だけで安全性を決める"
+    ],
+    "correctIndex": 1,
+    "explanation": "岩の斜面は濡れると滑りやすい場合があり、勾配や足場を事前に確認することが大切。",
+    "translations": {
+      "en": {
+        "prompt": "When planning a group walk on a rocky slope like this, what should be prioritized after rain?",
+        "choices": [
+          "Match participants' clothing colors",
+          "Check surface slipperiness and route gradient",
+          "Edit hiking photographs",
+          "Judge safety only by group size"
+        ],
+        "explanation": "Wet rock can become slippery, so check slope and footing."
+      }
+    },
+    "observationJa": "シベベ・ロックを登る人々",
+    "observationEn": "Walkers climbing Sibebe Rock",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Granite_monolith.jpg",
+    "photoReview": {
+      "location": "Sibebe Rock",
+      "author": "theswazigirl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-hr-223",
+    "country": "hr",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/hr-2.jpg",
+      "sha256": "5e625ba3bc791ae3964c9f7846e9a96bbbb49321e11a5dbad600828825eded6a"
+    },
+    "prompt": "しゃしんは あさの ドゥブロヴニクです。同じ ばしょを あさと ひるに とって くらべると、たいようの いちが かわる ことで かわりやすい ものは？",
+    "choices": [
+      "まちの なまえ",
+      "たてものの かず",
+      "たてものの かげの ながさ",
+      "くにの ばしょ"
+    ],
+    "correctIndex": 2,
+    "explanation": "たいようの たかさが かわると、たてものの かげの ながさも かわる。",
+    "translations": {
+      "en": {
+        "prompt": "This is an early morning photo of Dubrovnik. What is likely to change when the same view is photographed around noon because the Sun's position changes?",
+        "choices": [
+          "The town's name",
+          "The number of buildings",
+          "The length of building shadows",
+          "The country's location"
+        ],
+        "explanation": "Shadow length changes as the Sun's elevation changes."
+      }
+    },
+    "observationJa": "ドゥブロヴニクの あさの まち",
+    "observationEn": "Early morning view of Dubrovnik",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG",
+    "photoReview": {
+      "location": "Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 07",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-mm-224",
+    "country": "mm",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bagan,_Myanmar,_Htilominlo_Temple_and_other_Buddhist_stupas_in_Bagan_plain.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mm-2.jpg",
+      "sha256": "270b5d13a36c46ede607ed0988be25a0ba87eb90d5f1f0469ad23c0202d293ff"
+    },
+    "prompt": "しゃしんの ような たてものの うえの さきが とがっている ところを あらわす えいごは？",
+    "choices": [
+      "round",
+      "flat",
+      "empty",
+      "pointed"
+    ],
+    "correctIndex": 3,
+    "explanation": "pointed は さきが とがった という いみ。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes a top that narrows to a point, as on buildings in this photograph?",
+        "choices": [
+          "Round",
+          "Flat",
+          "Empty",
+          "Pointed"
+        ],
+        "explanation": "Pointed means ending in a sharp or narrow point."
+      }
+    },
+    "observationJa": "バガンの ぶっきょうの たてもの",
+    "observationEn": "Buddhist temples and stupas in Bagan",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bagan,_Myanmar,_Htilominlo_Temple_and_other_Buddhist_stupas_in_Bagan_plain.jpg",
+    "photoReview": {
+      "location": "Bagan, Myanmar, Htilominlo Temple and other Buddhist stupas in Bagan plain",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-tv-225",
+    "country": "tv",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Funafuti_Atoll_from_the_Airplane.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tv-2.jpg",
+      "sha256": "20a5173af8b75d6d25ff81ef5eed77f1d3789f5ff307ac5bbceaa2f2918a7285"
+    },
+    "prompt": "写真のような細長い環礁で、住民が安全に使える雨水貯留設備を計画する。屋根で集められる水の量を推定するために必要な情報は？",
+    "choices": [
+      "屋根の集水面積・降水量・回収効率",
+      "屋根の色の人気・国旗の大きさ",
+      "島の名前の文字数・航空写真の容量",
+      "道路の名前と店舗数だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "集水面積と降水量に回収効率を掛けると、おおよその回収量を推定できる。",
+    "translations": {
+      "en": {
+        "prompt": "When planning rainwater storage on a narrow atoll like the one shown, what helps estimate the water collected from roofs?",
+        "choices": [
+          "Roof catchment area, rainfall and collection efficiency",
+          "Roof-color popularity and flag size",
+          "Island-name length and photo file size",
+          "Only road names and shop counts"
+        ],
+        "explanation": "Collection volume can be estimated from catchment area, rainfall and efficiency."
+      }
+    },
+    "observationJa": "フナフティ環礁の航空写真",
+    "observationEn": "Aerial view of Funafuti Atoll",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Funafuti_Atoll_from_the_Airplane.jpg",
+    "photoReview": {
+      "location": "Tuvalu Funafuti Atoll from the Airplane",
+      "author": "Rosodo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ye-226",
+    "country": "ye",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shibam,_Yemen_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ye-2.jpg",
+      "sha256": "fbf07daa959212a418b8a2265368855e6f80cd9aac0ff33ca911266fd8b5a7a3"
+    },
+    "prompt": "写真のように住宅が高層化し、密集する街で、住民の生活を知るために建物の外観に加えて調べたいことは？",
+    "choices": [
+      "住民全員の趣味を推測する",
+      "各階の用途と家族の生活空間の使い分け",
+      "屋根の色から収入を決める",
+      "写真の枚数で人口を判断する"
+    ],
+    "correctIndex": 1,
+    "explanation": "各階の用途を聞き取ることで、地域の建築と日常生活の関係を理解できる。",
+    "translations": {
+      "en": {
+        "prompt": "To understand daily life in a town with tall, closely spaced houses like those shown, what should be investigated besides the exterior?",
+        "choices": [
+          "Guess every resident's hobbies",
+          "How floors are used and how households organize living spaces",
+          "Determine income from roof colors",
+          "Estimate population from the number of photographs"
+        ],
+        "explanation": "Floor uses reveal connections between architecture and daily life."
+      }
+    },
+    "observationJa": "シバームの土造高層住宅",
+    "observationEn": "Traditional tall buildings in Shibam",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Shibam,_Yemen_01.jpg",
+    "photoReview": {
+      "location": "Old Walled City of Shibam",
+      "author": "Hasso Hohmann",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-kw-227",
+    "country": "kw",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archeological_site_of_Failaka,Kuwait.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kw-1.jpg",
+      "sha256": "612edc1f3a51ecc8db1c2e7740ee0927d085d5f639075fac9909267e82d066f9"
+    },
+    "prompt": "しゃしんの ような むかしの たてものの あとを しらべる とき、いしを うごかさずに どこに あるかを きろくするには？",
+    "choices": [
+      "いしを ぜんぶ もちかえる",
+      "いしを すべて うめる",
+      "しゃしんや ちずに ばしょを のこす",
+      "いしを こなごなに する"
+    ],
+    "correctIndex": 2,
+    "explanation": "しゃしんや ちずで ばしょを きろくすると、いせきを こわさずに しらべられる。",
+    "translations": {
+      "en": {
+        "prompt": "How can you record where stones are at ruins like these without moving them?",
+        "choices": [
+          "Take all the stones home",
+          "Bury all the stones",
+          "Record their locations in photos or on a map",
+          "Break the stones into pieces"
+        ],
+        "explanation": "Photos and maps preserve location information without damaging ruins."
+      }
+    },
+    "observationJa": "ファイラカ島の いせき",
+    "observationEn": "Archaeological site on Failaka Island",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Archeological_site_of_Failaka,Kuwait.jpg",
+    "photoReview": {
+      "location": "Archaeological Sites of Failaka Island",
+      "author": "Kishore R Sudarsan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-tw-228",
+    "country": "tw",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taipei_101.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tw-2.jpg",
+      "sha256": "8372c867a6f751bb823016c8ee0666b73c1cceebd56fca7aee3e0b85eb0b428e"
+    },
+    "prompt": "写真のような夕景を台湾と日本の生徒が同時に観察する。日本はUTC+9、台湾はUTC+8である。同時刻の空の明るさが異なる理由を検討するには、時差のほか何を比較すべきか？",
+    "choices": [
+      "国旗の大きさ",
+      "建物の名称",
+      "カメラのメーカーだけ",
+      "観察地点の緯度・経度、日付と天候"
+    ],
+    "correctIndex": 3,
+    "explanation": "日の入り時刻や空の明るさは標準時だけでなく、緯度・経度、季節、雲などにも左右される。",
+    "translations": {
+      "en": {
+        "prompt": "Students in Taiwan and Japan observe the evening sky at the same instant. Taiwan uses UTC+8 and Japan UTC+9. What else should they compare to explain differences in sky brightness?",
+        "choices": [
+          "Flag size",
+          "Building names",
+          "Only camera brands",
+          "Latitude, longitude, date and weather"
+        ],
+        "explanation": "Sunset timing and sky brightness depend on location, season and weather as well as clock time."
+      }
+    },
+    "observationJa": "台北101の夕景",
+    "observationEn": "Taipei 101 at dusk",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Taipei_101.JPG",
+    "photoReview": {
+      "location": "Taipei 101",
+      "author": "The original uploader was Firelam at Chinese Wikipedia.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]
