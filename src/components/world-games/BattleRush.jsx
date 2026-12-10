@@ -95,7 +95,40 @@ function Question({view,act,busy,countryName,renderVisual,correctChoice}){
  useEffect(()=>{if(!started||busy||sent||own.ready||view.paused)return;if(media==='ready'||media==='error'){setSent(true);act(media==='error'?'skip':'ready');}},[started,media,busy,sent,own.ready,act,view.paused]);
  const read=text=>q.language!=='en'&&q.gradeBand==='elementary'&&q.readings?rubySegments(text,q.readings).map((p,i)=>p.reading?<ruby key={i}>{p.text}<rt>{p.reading}</rt></ruby>:p.text):text;
  const src=q.photo?.url?.startsWith('/')?import.meta.env.BASE_URL+q.photo.url.replace(/^\/+/,''):q.photo?.url;
- if(!started)return <section className="br-question br-handoff"><h2>{own.name} の番！</h2><p>端末を次のチームに渡してください。</p><button className="br-primary" disabled={view.paused} onClick={()=>setStarted(true)}>回答を始める →</button></section>;
+ if(!started)return <section className="br-question br-handoff br-handoff-stage" aria-labelledby="br-handoff-title">
+  <div className="br-handoff-content">
+   <svg className="br-handoff-art" viewBox="0 0 400 140" aria-hidden="true" focusable="false">
+    <defs>
+     <linearGradient id="br-pass-blue" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#78c8ff"/><stop offset="1" stopColor="#2456bf"/></linearGradient>
+     <linearGradient id="br-pass-purple" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#deabff"/><stop offset="1" stopColor="#6739b6"/></linearGradient>
+     <linearGradient id="br-pass-gold" x1="0" y1="0" x2="0" y2="1"><stop stopColor="#fff4af"/><stop offset=".5" stopColor="#ffd272"/><stop offset="1" stopColor="#bc741b"/></linearGradient>
+     <linearGradient id="br-pass-skin" x1="0" y1="0" x2="0" y2="1"><stop stopColor="#ffecd0"/><stop offset="1" stopColor="#e8a76b"/></linearGradient>
+    </defs>
+    <g stroke="#25204f" strokeWidth="2.4" strokeLinejoin="round">
+     <path d="M0 37 69 56 58 105 0 89Z" fill="url(#br-pass-blue)"/>
+     <path d="M64 66 83 69 105 55 Q115 50 118 56 Q120 61 110 69 L102 76 137 84 Q144 87 140 91 Q138 94 131 92 L108 88 139 99 Q145 103 140 107 Q137 109 130 107 L104 99 130 112 Q135 116 130 119 Q126 121 119 117 L96 108 114 119 Q119 123 114 126 Q110 128 103 124 L78 113 56 100Z" fill="url(#br-pass-skin)"/>
+     <circle cx="48" cy="96" r="3" fill="#c3dfff" stroke="none"/>
+     <g transform="translate(400 0) scale(-1 1)"><path d="M0 37 69 56 58 105 0 89Z" fill="url(#br-pass-purple)"/><path d="M64 66 83 69 105 55 Q115 50 118 56 Q120 61 110 69 L102 76 137 84 Q144 87 140 91 Q138 94 131 92 L108 88 139 99 Q145 103 140 107 Q137 109 130 107 L104 99 130 112 Q135 116 130 119 Q126 121 119 117 L96 108 114 119 Q119 123 114 126 Q110 128 103 124 L78 113 56 100Z" fill="url(#br-pass-skin)"/><circle cx="48" cy="96" r="3" fill="#f1d5ff" stroke="none"/></g>
+    </g>
+    <g transform="translate(200 62) rotate(6) translate(-200 -62)">
+     <rect x="133" y="17" width="134" height="90" rx="10" fill="#aca9d9" stroke="#161333" strokeWidth="3"/>
+     <rect x="136" y="18" width="128" height="85" rx="9" fill="#f3edff" stroke="#b7a8ef" strokeWidth="2"/>
+     <rect x="144" y="25" width="112" height="70" rx="4" fill="#29215d"/>
+     <circle cx="139.5" cy="61" r="1.6" fill="#7b75ae"/>
+     <path d="M183 39 H217 L214 56 Q212 68 203 70 V78 H214 V83 H186 V78 H197 V70 Q188 68 186 56Z" fill="url(#br-pass-gold)" stroke="#ffeaaa" strokeWidth="1"/>
+     <path d="M184 43 H175 V49 Q175 60 190 62 M216 43 H225 V49 Q225 60 210 62" fill="none" stroke="#ffdb7c" strokeWidth="3"/>
+     <path d="M181 76 Q162 65 166 45 M219 76 Q238 65 234 45" fill="none" stroke="#eab956" strokeWidth="2.3"/>
+     {Array.from({length:4},(_,i)=><g key={i} fill="#f3c663"><ellipse cx={169+i*2.7} cy={51+i*6} rx="2.8" ry="5" transform={`rotate(-35 ${169+i*2.7} ${51+i*6})`}/><ellipse cx={231-i*2.7} cy={51+i*6} rx="2.8" ry="5" transform={`rotate(35 ${231-i*2.7} ${51+i*6})`}/></g>)}
+    </g>
+    <path d="M154 112 Q195 136 239 114" fill="none" stroke="url(#br-pass-gold)" strokeWidth="5" strokeLinecap="round"/><path d="m228 108 17 3-11 13Z" fill="url(#br-pass-gold)"/>
+    <path d="m213 7-4 8 M231 3-6 12 M244 10-8 8" fill="none" stroke="#ffdf84" strokeWidth="4" strokeLinecap="round"/>
+   </svg>
+   <h2 id="br-handoff-title" className="br-handoff-title"><span aria-hidden="true">❦</span><strong>{own.name} の番！</strong><span aria-hidden="true">❦</span></h2>
+   <p className="br-handoff-instruction">この端末を次のチームに渡してください</p>
+   <p className="br-handoff-guide">準備ができたら「回答を始める」を押してください</p>
+   <button className="br-primary br-handoff-start" disabled={view.paused||busy} onClick={()=>{prepareUiSound();setStarted(true);}}>{view.paused?'一時停止中':'回答を始める'} <span aria-hidden="true">→</span></button>
+  </div>
+ </section>;
  return <section ref={questionRef} className={'br-question'+(q.photo?.url&&!q.dataVisual?' br-has-photo br-adaptive-'+(layout?.mode||'stack'):'')} style={layout?{'--br-fit-width':`${layout.width}px`}:undefined} lang={q.language==='en'?'en':'ja'}>
   <div className="br-question-title" ref={titleRef}><header className="br-country"><img src={'https://flagcdn.com/w160/'+q.country+'.png'} alt="" onError={e=>{e.currentTarget.style.display='none';}}/><div><small>WORLD CHALLENGE · QUESTION {String(own.cursor+1).padStart(2,'0')}</small><h2>{countryName(q.country,q.language)}</h2></div><div className="br-question-score"><small>YOUR SCORE</small><strong>⚡ {own.score.toLocaleString()} <span>pts</span></strong></div></header>
   <h2 className="br-prompt">{read(q.prompt)}</h2></div>
