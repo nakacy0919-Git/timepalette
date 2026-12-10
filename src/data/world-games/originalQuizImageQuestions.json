@@ -50886,5 +50886,1056 @@
     },
     "editorialNote": "Existing local photograph visually inspected; contextual questions identify the location and do not imply an unpictured subject is shown.",
     "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-ca-001",
+    "country": "ca",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Louise,_Canada,_Banff.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ca-1.jpg",
+      "sha256": "dc34518f6563e7cccb4a2d022fd8231ed470ca75cfaf7d4a478b0ad974986141"
+    },
+    "prompt": "レイク・ルイーズの みずが こおる とき、みずは どんな じょうたいに かわりますか？",
+    "choices": [
+      "こたい",
+      "えきたい",
+      "きたい",
+      "すいじょうき"
+    ],
+    "correctIndex": 0,
+    "explanation": "みずが こおると、こたいの こおりに かわります。",
+    "translations": {
+      "en": {
+        "prompt": "When water freezes at Lake Louise, what state does it change into?",
+        "choices": [
+          "Solid",
+          "Liquid",
+          "Gas",
+          "Water vapor"
+        ],
+        "explanation": "Freezing changes liquid water into solid ice."
+      }
+    },
+    "observationJa": "カナディアン・ロッキーとレイク・ルイーズ",
+    "observationEn": "Canadian Rockies and Lake Louise",
+    "contentSourceUrl": "https://parks.canada.ca/pn-np/ab/banff/activ/raquette-snowshoeing/lakelouise",
+    "photoReview": {
+      "location": "Canadian Rockies and Lake Louise",
+      "author": "Vlunyak",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-ca-002",
+    "country": "ca",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Louise,_Canada,_Banff.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ca-1.jpg",
+      "sha256": "dc34518f6563e7cccb4a2d022fd8231ed470ca75cfaf7d4a478b0ad974986141"
+    },
+    "prompt": "カナダの ふゆの やまみちで、ゆきの うえを あるく ときに つかう、あしが ゆきに しずみにくくなる どうぐは？",
+    "choices": [
+      "サンダル",
+      "スノーシュー",
+      "スケートぐつ",
+      "ながぐつ"
+    ],
+    "correctIndex": 1,
+    "explanation": "スノーシューは あしの うらより ひろく、ゆきに しずむのを へらします。",
+    "translations": {
+      "en": {
+        "prompt": "Which equipment spreads your weight to help you walk on deep snow in the Canadian mountains?",
+        "choices": [
+          "Sandals",
+          "Snowshoes",
+          "Ice skates",
+          "Rain boots"
+        ],
+        "explanation": "Snowshoes spread your weight across a larger surface."
+      }
+    },
+    "observationJa": "カナディアン・ロッキーとレイク・ルイーズ",
+    "observationEn": "Canadian Rockies and Lake Louise",
+    "contentSourceUrl": "https://parks.canada.ca/pn-np/ab/banff/activ/raquette-snowshoeing/lakelouise",
+    "photoReview": {
+      "location": "Canadian Rockies and Lake Louise",
+      "author": "Vlunyak",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-ca-003",
+    "country": "ca",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banff_National_Park_(AB,_Canada),_Lake_Louise_--_2022_--_2211.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ca-2.jpg",
+      "sha256": "da4e44a00f297ba5804ad044315e2c3fe2483cad319729f19ffc6d1facad4cd9"
+    },
+    "prompt": "バンフ国立公園の成立のきっかけになった、サルファー山の自然資源は？",
+    "choices": [
+      "岩塩鉱床",
+      "天然ガス田",
+      "温泉",
+      "石炭層"
+    ],
+    "correctIndex": 2,
+    "explanation": "温泉の保護を目的とした保護区域が、カナダ最初の国立公園へ発展しました。",
+    "translations": {
+      "en": {
+        "prompt": "Which natural resource on Sulphur Mountain helped lead to the establishment of Banff National Park?",
+        "choices": [
+          "Rock salt deposits",
+          "Natural gas fields",
+          "Hot springs",
+          "Coal seams"
+        ],
+        "explanation": "A protected reserve around hot springs developed into Canada's first national park."
+      }
+    },
+    "observationJa": "カナダの景観（Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211）",
+    "observationEn": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+    "contentSourceUrl": "https://www.parks.canada.ca/lhn-nhs/ab/caveandbasin/culture/heritage-legacy",
+    "photoReview": {
+      "location": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-ca-004",
+    "country": "ca",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banff_National_Park_(AB,_Canada),_Lake_Louise_--_2022_--_2211.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ca-2.jpg",
+      "sha256": "da4e44a00f297ba5804ad044315e2c3fe2483cad319729f19ffc6d1facad4cd9"
+    },
+    "prompt": "バンフのような温泉のある国立公園と、日本の温泉地を比較します。温泉の水が地表に出るまでに温まる主な仕組みは？",
+    "choices": [
+      "太陽光が地表の水だけを温める",
+      "風が湖面の水を温める",
+      "海水が凍ると熱湯になる",
+      "地下の熱によって水が温められる"
+    ],
+    "correctIndex": 3,
+    "explanation": "温泉には、地下で地熱によって温められた水が湧き出すものがあります。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing hot springs in Banff and Japan, what mainly heats naturally occurring thermal groundwater?",
+        "choices": [
+          "Sunlight heating only surface water",
+          "Wind warming lake water",
+          "Seawater freezing into hot water",
+          "Heat from within the Earth"
+        ],
+        "explanation": "Geothermal heat can warm groundwater that emerges at the surface."
+      }
+    },
+    "observationJa": "カナダの景観（Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211）",
+    "observationEn": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+    "contentSourceUrl": "https://www.parks.canada.ca/lhn-nhs/ab/caveandbasin/culture/heritage-legacy",
+    "photoReview": {
+      "location": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-ca-005",
+    "country": "ca",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banff_National_Park_(AB,_Canada),_Lake_Louise_--_2022_--_2211.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ca-2.jpg",
+      "sha256": "da4e44a00f297ba5804ad044315e2c3fe2483cad319729f19ffc6d1facad4cd9"
+    },
+    "prompt": "バンフ国立公園の成立以前から温泉を利用していた先住民の歴史を学ぶには、政府の記録に加えて何を重視すべきか？",
+    "choices": [
+      "先住民自身が伝える歴史と文化的知識",
+      "現代の宿泊施設の価格一覧",
+      "現在の鉄道路線図だけ",
+      "観光客向けの広告だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "先住民自身の語りや文化的知識を尊重することで、国立公園の成立以前も含めた歴史を理解できます。",
+    "translations": {
+      "en": {
+        "prompt": "What should be considered alongside government records when learning about Indigenous use of Banff's hot springs before the park was established?",
+        "choices": [
+          "Histories and cultural knowledge shared by Indigenous peoples",
+          "Modern hotel price lists",
+          "Only current railway maps",
+          "Only tourist advertisements"
+        ],
+        "explanation": "Respecting Indigenous histories helps explain experiences before and after the park's establishment."
+      }
+    },
+    "observationJa": "カナダの景観（Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211）",
+    "observationEn": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+    "contentSourceUrl": "https://www.parks.canada.ca/lhn-nhs/ab/caveandbasin/info/gestion-management-2020",
+    "photoReview": {
+      "location": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-ca-006",
+    "country": "ca",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banff_National_Park_(AB,_Canada),_Lake_Louise_--_2022_--_2211.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ca-2.jpg",
+      "sha256": "da4e44a00f297ba5804ad044315e2c3fe2483cad319729f19ffc6d1facad4cd9"
+    },
+    "prompt": "バンフ国立公園の道路に野生動物専用の橋や地下通路を設ける目的は？",
+    "choices": [
+      "森林の樹木を均一に植える",
+      "車との衝突を減らし生息地をつなぐ",
+      "自動車の駐車場所を増やす",
+      "観光客の登山時間を短くする"
+    ],
+    "correctIndex": 1,
+    "explanation": "野生動物が道路を安全に横断できる通路は、生息地の分断を緩和します。",
+    "translations": {
+      "en": {
+        "prompt": "Why are wildlife overpasses and underpasses built along highways in Banff National Park?",
+        "choices": [
+          "To plant forest trees uniformly",
+          "To reduce collisions and connect habitats",
+          "To add parking spaces for cars",
+          "To shorten tourists' hiking times"
+        ],
+        "explanation": "Safe crossings help animals move between habitats separated by roads."
+      }
+    },
+    "observationJa": "カナダの景観（Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211）",
+    "observationEn": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+    "contentSourceUrl": "https://parks.canada.ca/pn-np/ab/banff/nature/conservation/transport/tch-rtc/passages-crossings",
+    "photoReview": {
+      "location": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-ca-007",
+    "country": "ca",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banff_National_Park_(AB,_Canada),_Lake_Louise_--_2022_--_2211.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ca-2.jpg",
+      "sha256": "da4e44a00f297ba5804ad044315e2c3fe2483cad319729f19ffc6d1facad4cd9"
+    },
+    "prompt": "バンフの野生動物専用通路と、日本の道路での動物事故対策の効果を比較するなら、どの共通指標が適切か？",
+    "choices": [
+      "国全体の動物園の数",
+      "観光客が撮った写真の枚数",
+      "対策前後の交通量あたりの動物との衝突件数",
+      "道路の舗装の色と橋の長さ"
+    ],
+    "correctIndex": 2,
+    "explanation": "交通量で調整した衝突件数を比較すれば、交通条件の違いを考慮して対策を評価できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which common indicator would help compare wildlife road-safety measures in Banff and Japan?",
+        "choices": [
+          "The total number of zoos in each country",
+          "The number of photographs taken by tourists",
+          "Animal collisions per unit of traffic before and after the measures",
+          "Pavement color and bridge length"
+        ],
+        "explanation": "Collision rates adjusted for traffic volume help compare the effects of interventions."
+      }
+    },
+    "observationJa": "カナダの景観（Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211）",
+    "observationEn": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+    "contentSourceUrl": "https://parks.canada.ca/pn-np/ab/banff/nature/conservation/transport/tch-rtc/passages-crossings",
+    "photoReview": {
+      "location": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-ca-008",
+    "country": "ca",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banff_National_Park_(AB,_Canada),_Lake_Louise_--_2022_--_2211.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ca-2.jpg",
+      "sha256": "da4e44a00f297ba5804ad044315e2c3fe2483cad319729f19ffc6d1facad4cd9"
+    },
+    "prompt": "レイク・ルイーズへの自家用車の集中を減らすため、公共交通の利用を促す政策を評価します。最も適切な指標の組合せは？",
+    "choices": [
+      "バスの外装色と車体の長さ",
+      "湖の面積と水深",
+      "登山道の名前と標識の数",
+      "自家用車の流入台数と公共交通の利用者数"
+    ],
+    "correctIndex": 3,
+    "explanation": "自家用車と公共交通の利用実態を比較すれば、移動手段の転換を評価できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which measures best evaluate a policy encouraging public transportation to Lake Louise instead of private cars?",
+        "choices": [
+          "Bus colors and lengths",
+          "Lake area and depth",
+          "Trail names and sign counts",
+          "Private vehicle arrivals and public transport passenger counts"
+        ],
+        "explanation": "Travel counts reveal whether visitors are switching transport modes."
+      }
+    },
+    "observationJa": "カナダの景観（Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211）",
+    "observationEn": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+    "contentSourceUrl": "https://parks.canada.ca/pn-np/ab/banff/visit/les10-top10/itineraries",
+    "photoReview": {
+      "location": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2211",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-ca-009",
+    "country": "ca",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bilingualstopsign.jpg",
+    "parentId": "tp-editorial-v1-ca-languages",
+    "prompt": "オタワの ひょうしきの STOP と ARRÊT は、おなじ いみです。どんな いみ？",
+    "choices": [
+      "とまれ",
+      "すすめ",
+      "まがれ",
+      "わたれ"
+    ],
+    "correctIndex": 0,
+    "explanation": "STOP は えいご、ARRÊT は フランスごで、どちらも とまれを いみします。",
+    "translations": {
+      "en": {
+        "prompt": "STOP and ARRÊT appear on a sign in Ottawa. What do both words instruct drivers to do?",
+        "choices": [
+          "Stop",
+          "Continue",
+          "Turn",
+          "Cross"
+        ],
+        "explanation": "STOP is English and ARRÊT is French; both instruct drivers to stop."
+      }
+    },
+    "observationJa": "オタワの英語・フランス語併記の一時停止標識",
+    "observationEn": "English–French bilingual stop sign in Ottawa",
+    "contentSourceUrl": "https://www.canada.ca/en/treasury-board-secretariat/services/values-ethics/official-languages/public-services/bilingual-offices-facilities.html",
+    "photoReview": {
+      "location": "English–French bilingual stop sign in Ottawa",
+      "author": "Ibagli (Steven Spell)",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Bilingualstopsign.jpg",
+      "review": "existing-visual-review-parent-reused",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-ca-010",
+    "country": "ca",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bilingualstopsign.jpg",
+    "parentId": "tp-editorial-v1-ca-languages",
+    "prompt": "オタワの標識のように、一つの案内に二つの言語を併記することを表す英単語は？",
+    "choices": [
+      "binomial",
+      "bilingual",
+      "biannual",
+      "bilateral"
+    ],
+    "correctIndex": 1,
+    "explanation": "bilingual は二つの言語を使用することを意味します。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes a sign using two languages, like this sign in Ottawa?",
+        "choices": [
+          "binomial",
+          "bilingual",
+          "biannual",
+          "bilateral"
+        ],
+        "explanation": "Bilingual means using two languages."
+      }
+    },
+    "observationJa": "オタワの英語・フランス語併記の一時停止標識",
+    "observationEn": "English–French bilingual stop sign in Ottawa",
+    "contentSourceUrl": "https://www.canada.ca/en/treasury-board-secretariat/services/values-ethics/official-languages/public-services/bilingual-offices-facilities.html",
+    "photoReview": {
+      "location": "English–French bilingual stop sign in Ottawa",
+      "author": "Ibagli (Steven Spell)",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Bilingualstopsign.jpg",
+      "review": "existing-visual-review-parent-reused",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-ca-011",
+    "country": "ca",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bilingualstopsign.jpg",
+    "parentId": "tp-editorial-v1-ca-languages",
+    "prompt": "オタワの二言語標識と日本の駅の多言語案内を比較する場合、利用者にとっての分かりやすさを評価する方法は？",
+    "choices": [
+      "標識の設置年だけを比較する",
+      "翻訳に使用した予算だけを比較する",
+      "異なる言語背景の利用者に案内を読み取る課題を行ってもらう",
+      "文字の総数だけで優劣を決める"
+    ],
+    "correctIndex": 2,
+    "explanation": "利用者が必要な情報を正しく理解できるかを調べることで、案内の実用性を評価できます。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers evaluate the clarity of bilingual signs in Ottawa and multilingual railway signs in Japan?",
+        "choices": [
+          "Compare only installation years",
+          "Compare only translation budgets",
+          "Ask users from different language backgrounds to interpret the signs",
+          "Rank signs only by character count"
+        ],
+        "explanation": "Testing actual comprehension assesses how useful the signs are."
+      }
+    },
+    "observationJa": "オタワの英語・フランス語併記の一時停止標識",
+    "observationEn": "English–French bilingual stop sign in Ottawa",
+    "contentSourceUrl": "https://www.canada.ca/en/treasury-board-secretariat/services/values-ethics/official-languages/public-services/bilingual-offices-facilities.html",
+    "photoReview": {
+      "location": "English–French bilingual stop sign in Ottawa",
+      "author": "Ibagli (Steven Spell)",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Bilingualstopsign.jpg",
+      "review": "existing-visual-review-parent-reused",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-ca-012",
+    "country": "ca",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bilingualstopsign.jpg",
+    "parentId": "tp-editorial-v1-ca-languages",
+    "prompt": "カナダの連邦機関の二言語対応には、どのような目的がありますか？",
+    "choices": [
+      "国内のすべての住民に同じ母語を使わせる",
+      "学校で他の言語を学ぶことを禁止する",
+      "すべての州で話される言語を一種類にする",
+      "利用者が制度に応じて英語・フランス語でサービスを受けられるようにする"
+    ],
+    "correctIndex": 3,
+    "explanation": "連邦政府の公用語制度は、定められた条件において公用語を選んでサービスを受ける権利を支えます。",
+    "translations": {
+      "en": {
+        "prompt": "What is a purpose of bilingual services in Canadian federal institutions?",
+        "choices": [
+          "Require everyone to have the same first language",
+          "Ban learning other languages at school",
+          "Make all provinces use only one language",
+          "Enable people to receive services in English or French as provided by law"
+        ],
+        "explanation": "Federal official-language rules support access to services in either official language in specified circumstances."
+      }
+    },
+    "observationJa": "オタワの英語・フランス語併記の一時停止標識",
+    "observationEn": "English–French bilingual stop sign in Ottawa",
+    "contentSourceUrl": "https://www.canada.ca/en/treasury-board-secretariat/services/values-ethics/official-languages/public-services/bilingual-offices-facilities.html",
+    "photoReview": {
+      "location": "English–French bilingual stop sign in Ottawa",
+      "author": "Ibagli (Steven Spell)",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Bilingualstopsign.jpg",
+      "review": "existing-visual-review-parent-reused",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-us-013",
+    "country": "us",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_USA.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/us-1.jpg",
+      "sha256": "02fce71796ce64727da658cbddde85cf5c7d478251234332f16028dbef13e9b5"
+    },
+    "prompt": "グランドキャニオンの いわには、いくつもの しまの ような そうが あります。つみかさなった いわの そうを なんと よびますか？",
+    "choices": [
+      "ちそう",
+      "ひょうが",
+      "さきゅう",
+      "さんごしょう"
+    ],
+    "correctIndex": 0,
+    "explanation": "ちそうは、いわや すななどが かさなって できた そうです。",
+    "translations": {
+      "en": {
+        "prompt": "Grand Canyon rock walls have bands of material stacked on one another. What are these layers called?",
+        "choices": [
+          "Rock strata",
+          "Glaciers",
+          "Sand dunes",
+          "Coral reefs"
+        ],
+        "explanation": "Rock strata are layers of rock formed over time."
+      }
+    },
+    "observationJa": "グランド・キャニオン国立公園",
+    "observationEn": "Grand Canyon National Park",
+    "contentSourceUrl": "https://www.nps.gov/grca/learn/nature/grca-geology.htm",
+    "photoReview": {
+      "location": "Grand Canyon National Park",
+      "author": "Yourusernamewillbepublic2",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-us-014",
+    "country": "us",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_USA.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/us-1.jpg",
+      "sha256": "02fce71796ce64727da658cbddde85cf5c7d478251234332f16028dbef13e9b5"
+    },
+    "prompt": "グランドキャニオンの上部にあるカイバブ石灰岩から海の生物の化石が見つかることは、何を示す証拠ですか？",
+    "choices": [
+      "現在も峡谷の上部は海面より低い",
+      "その地層が形成された時代には海の環境があった",
+      "峡谷の形成後に海の生物が岩の中で育った",
+      "石灰岩は必ず火山の溶岩からできる"
+    ],
+    "correctIndex": 1,
+    "explanation": "海洋生物の化石は、その地層が形成された当時の海洋環境を推定する証拠です。",
+    "translations": {
+      "en": {
+        "prompt": "Marine fossils in the Kaibab Limestone near the top of Grand Canyon provide evidence of what?",
+        "choices": [
+          "The canyon rim currently being below sea level",
+          "A marine environment when the rock layer formed",
+          "Marine organisms growing inside rocks after the canyon formed",
+          "Limestone always forming from volcanic lava"
+        ],
+        "explanation": "Marine fossils provide clues to the environment in which a rock layer formed."
+      }
+    },
+    "observationJa": "グランド・キャニオン国立公園",
+    "observationEn": "Grand Canyon National Park",
+    "contentSourceUrl": "https://www.nps.gov/grca/learn/nature/fossils.htm",
+    "photoReview": {
+      "location": "Grand Canyon National Park",
+      "author": "Yourusernamewillbepublic2",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-us-015",
+    "country": "us",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_USA.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/us-1.jpg",
+      "sha256": "02fce71796ce64727da658cbddde85cf5c7d478251234332f16028dbef13e9b5"
+    },
+    "prompt": "グランドキャニオンの岩の割れ目で水が凍結・融解を繰り返すと、岩石が崩れやすくなる理由は？",
+    "choices": [
+      "融解時に岩がすべて溶岩になるため",
+      "水の凍結で重力が弱くなるため",
+      "凍結時に水が膨張して割れ目を広げるため",
+      "凍結時に水が蒸発して岩を溶かすため"
+    ],
+    "correctIndex": 2,
+    "explanation": "割れ目に入った水が凍って膨張することで、岩が物理的に風化する場合があります。",
+    "translations": {
+      "en": {
+        "prompt": "Why can repeated freezing and thawing of water in Grand Canyon rock cracks break the rock apart?",
+        "choices": [
+          "All rock turns into lava during thawing",
+          "Freezing water weakens gravity",
+          "Water expands when it freezes, widening cracks",
+          "Water evaporates when it freezes and dissolves the rock"
+        ],
+        "explanation": "Expanding ice can widen cracks and contribute to physical weathering."
+      }
+    },
+    "observationJa": "グランド・キャニオン国立公園",
+    "observationEn": "Grand Canyon National Park",
+    "contentSourceUrl": "https://www.nps.gov/grca/learn/nature/grca-geology.htm",
+    "photoReview": {
+      "location": "Grand Canyon National Park",
+      "author": "Yourusernamewillbepublic2",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-us-016",
+    "country": "us",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_USA.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/us-1.jpg",
+      "sha256": "02fce71796ce64727da658cbddde85cf5c7d478251234332f16028dbef13e9b5"
+    },
+    "prompt": "グランドキャニオンの縁と谷底で同じ日の気温を比較する場合、標高による違いを調べるためにそろえるべき条件は？",
+    "choices": [
+      "測定者の出身地と靴の種類",
+      "観光客の人数と入場料",
+      "測定地点の名前の長さ",
+      "測定時刻と温度計の設置条件"
+    ],
+    "correctIndex": 3,
+    "explanation": "時刻や日射の影響などの測定条件をそろえることで、標高差による気温の違いを検討しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing temperatures at Grand Canyon's rim and bottom, which conditions should be standardized to study elevation effects?",
+        "choices": [
+          "Observers' hometowns and shoe types",
+          "Visitor numbers and admission prices",
+          "The lengths of site names",
+          "Measurement time and thermometer placement conditions"
+        ],
+        "explanation": "Comparable measurement conditions help isolate elevation-related temperature differences."
+      }
+    },
+    "observationJa": "グランド・キャニオン国立公園",
+    "observationEn": "Grand Canyon National Park",
+    "contentSourceUrl": "https://www.nps.gov/grca/learn/nature/weather.htm",
+    "photoReview": {
+      "location": "Grand Canyon National Park",
+      "author": "Yourusernamewillbepublic2",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-us-017",
+    "country": "us",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_USA.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/us-1.jpg",
+      "sha256": "02fce71796ce64727da658cbddde85cf5c7d478251234332f16028dbef13e9b5"
+    },
+    "prompt": "グランドキャニオンと日本の渓谷の地形形成を比較する場合、河川の浸食作用を検討するための共通資料は？",
+    "choices": [
+      "河川の勾配・流量と岩石の性質",
+      "観光地の入場料・宿泊料金",
+      "地名の文字数・観光地の宣伝費",
+      "周辺都市の人口と学校数"
+    ],
+    "correctIndex": 0,
+    "explanation": "河川の流れや岩石の性質は、浸食の速度や形態を考えるために重要です。",
+    "translations": {
+      "en": {
+        "prompt": "Which shared information helps compare river erosion at Grand Canyon and Japanese gorges?",
+        "choices": [
+          "River gradients, discharge and rock properties",
+          "Admission fees and hotel prices",
+          "Lengths of place names and advertising costs",
+          "Nearby urban population and school counts"
+        ],
+        "explanation": "Water flow and rock properties help explain patterns of erosion."
+      }
+    },
+    "observationJa": "グランド・キャニオン国立公園",
+    "observationEn": "Grand Canyon National Park",
+    "contentSourceUrl": "https://www.nps.gov/grca/learn/nature/grca-geology.htm",
+    "photoReview": {
+      "location": "Grand Canyon National Park",
+      "author": "Yourusernamewillbepublic2",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-us-018",
+    "country": "us",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_NYC,_USA.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/us-2.jpg",
+      "sha256": "5cb0c28a68bb53c3d28e16d7013013b5d23830a310df0121d76d6c01e9a2a794"
+    },
+    "prompt": "じゆうの めがみが もつ いたには、アメリカの どくりつに かかわる ひづけが かかれています。どの ひ？",
+    "choices": [
+      "12がつ25にち",
+      "7がつ4か",
+      "1がつ1にち",
+      "10がつ31にち"
+    ],
+    "correctIndex": 1,
+    "explanation": "7がつ4かは アメリカの どくりつを きねんする ひです。",
+    "translations": {
+      "en": {
+        "prompt": "The Statue of Liberty holds a tablet with the date associated with American independence. Which date?",
+        "choices": [
+          "December 25",
+          "July 4",
+          "January 1",
+          "October 31"
+        ],
+        "explanation": "July 4 commemorates American independence."
+      }
+    },
+    "observationJa": "自由の女神像",
+    "observationEn": "Statue of Liberty",
+    "contentSourceUrl": "https://www.nps.gov/stli/learn/statue-of-liberty-facts.htm",
+    "photoReview": {
+      "location": "Statue of Liberty",
+      "author": "Carptrash at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-us-019",
+    "country": "us",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_NYC,_USA.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/us-2.jpg",
+      "sha256": "5cb0c28a68bb53c3d28e16d7013013b5d23830a310df0121d76d6c01e9a2a794"
+    },
+    "prompt": "自由の女神像の足元にある壊れた鎖や足かせが象徴するものは？",
+    "choices": [
+      "鉄道網の整備",
+      "植民地の領土拡大",
+      "奴隷制からの解放",
+      "海上貿易の拡大"
+    ],
+    "correctIndex": 2,
+    "explanation": "壊れた鎖や足かせは、奴隷制の廃止や自由を象徴しています。",
+    "translations": {
+      "en": {
+        "prompt": "What do the broken chains and shackles at the feet of the Statue of Liberty symbolize?",
+        "choices": [
+          "Development of railway networks",
+          "Expansion of colonial territory",
+          "Emancipation from slavery",
+          "Expansion of maritime trade"
+        ],
+        "explanation": "Broken chains symbolize emancipation and freedom."
+      }
+    },
+    "observationJa": "自由の女神像",
+    "observationEn": "Statue of Liberty",
+    "contentSourceUrl": "https://www.nps.gov/stli/learn/statue-of-liberty-facts.htm",
+    "photoReview": {
+      "location": "Statue of Liberty",
+      "author": "Carptrash at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-us-020",
+    "country": "us",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_NYC,_USA.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/us-2.jpg",
+      "sha256": "5cb0c28a68bb53c3d28e16d7013013b5d23830a310df0121d76d6c01e9a2a794"
+    },
+    "prompt": "自由の女神像の近くにあるエリス島が、19世紀末から20世紀半ばのアメリカ史で担った主な役割は？",
+    "choices": [
+      "連邦議会の開催",
+      "大統領選挙の投票集計",
+      "海軍艦艇の建造",
+      "移民の入国手続き"
+    ],
+    "correctIndex": 3,
+    "explanation": "エリス島には、多くの移民が入国手続きを行った施設がありました。",
+    "translations": {
+      "en": {
+        "prompt": "What was a major role of Ellis Island near the Statue of Liberty from the late nineteenth to the mid-twentieth century?",
+        "choices": [
+          "Hosting the federal legislature",
+          "Counting presidential election votes",
+          "Building naval ships",
+          "Processing arriving immigrants"
+        ],
+        "explanation": "Ellis Island served as an immigration processing station."
+      }
+    },
+    "observationJa": "自由の女神像",
+    "observationEn": "Statue of Liberty",
+    "contentSourceUrl": "https://www.nps.gov/articles/000/stli-liberty-island-650003.htm",
+    "photoReview": {
+      "location": "Statue of Liberty",
+      "author": "Carptrash at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-us-021",
+    "country": "us",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_NYC,_USA.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/us-2.jpg",
+      "sha256": "5cb0c28a68bb53c3d28e16d7013013b5d23830a310df0121d76d6c01e9a2a794"
+    },
+    "prompt": "自由の女神像を見た移民の経験を歴史的に研究するとき、同じ時代でも受け止め方が異なったかを調べる方法は？",
+    "choices": [
+      "異なる背景の移民の手紙・日記・証言を比較する",
+      "一人の旅行者の記録を全員の経験とみなす",
+      "像の高さだけから感情を推定する",
+      "現在の観光パンフレットだけで判断する"
+    ],
+    "correctIndex": 0,
+    "explanation": "複数の当事者の資料を比較することで、経験や視点の多様性を理解できます。",
+    "translations": {
+      "en": {
+        "prompt": "How could historians investigate whether immigrants who saw the Statue of Liberty experienced it differently?",
+        "choices": [
+          "Compare letters, diaries and testimonies from people of different backgrounds",
+          "Treat one traveler's account as everyone's experience",
+          "Infer feelings solely from the statue's height",
+          "Rely only on modern tourism brochures"
+        ],
+        "explanation": "Multiple first-person sources reveal different experiences and perspectives."
+      }
+    },
+    "observationJa": "自由の女神像",
+    "observationEn": "Statue of Liberty",
+    "contentSourceUrl": "https://www.nps.gov/articles/000/stli-liberty-island-650003.htm",
+    "photoReview": {
+      "location": "Statue of Liberty",
+      "author": "Carptrash at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-us-022",
+    "country": "us",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jean_Lafitte_National_Historical_Park_-_Jazz_Band_at_French_Market%2C_New_Orleans.jpg",
+    "parentId": "tp-original-hand-v1-us-primary",
+    "prompt": "ニューオーリンズの ジャズバンドの ように、なんにんかで おんがくを えんそうするとき、みんなで そろえると よい ものは？",
+    "choices": [
+      "がっきの おもさ",
+      "リズム",
+      "ふくの いろ",
+      "くつの おおきさ"
+    ],
+    "correctIndex": 1,
+    "explanation": "リズムを ききあうと、いろいろな がっきで いっしょに えんそうしやすく なります。",
+    "translations": {
+      "en": {
+        "prompt": "When musicians play together in a jazz band, what should they coordinate?",
+        "choices": [
+          "Instrument weights",
+          "Rhythm",
+          "Clothing colors",
+          "Shoe sizes"
+        ],
+        "explanation": "Listening to a shared rhythm helps different musicians perform together."
+      }
+    },
+    "observationJa": "ニューオーリンズのフレンチマーケットのジャズバンド",
+    "observationEn": "Jazz band at the French Market in New Orleans",
+    "contentSourceUrl": "https://www.nps.gov/jazz/learn/historyculture/jazz_history.htm",
+    "photoReview": {
+      "location": "Jazz band at the French Market in New Orleans",
+      "author": "Uncredited for U.S. National Park Service",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "review": "existing-visual-review-parent-reused",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-us-023",
+    "country": "us",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jean_Lafitte_National_Historical_Park_-_Jazz_Band_at_French_Market%2C_New_Orleans.jpg",
+    "parentId": "tp-original-hand-v1-us-primary",
+    "prompt": "ニューオーリンズのジャズの発展と深い関係がある音楽文化の組合せは？",
+    "choices": [
+      "日本の雅楽と中国の宮廷音楽だけ",
+      "中央アジアの遊牧音楽だけ",
+      "西アフリカ・カリブ海地域・アフリカ系アメリカ人の音楽",
+      "北欧の民謡とアルプスのヨーデルだけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ニューオーリンズでは多様な文化が交流し、アフリカ系の音楽的伝統などがジャズの発展に大きく寄与しました。",
+    "translations": {
+      "en": {
+        "prompt": "Which traditions contributed significantly to the development of New Orleans jazz?",
+        "choices": [
+          "Only Japanese and Chinese court music",
+          "Only Central Asian nomadic music",
+          "West African, Caribbean and African American music",
+          "Only Nordic folk songs and Alpine yodeling"
+        ],
+        "explanation": "Musical interaction in New Orleans included important African-derived traditions."
+      }
+    },
+    "observationJa": "ニューオーリンズのフレンチマーケットのジャズバンド",
+    "observationEn": "Jazz band at the French Market in New Orleans",
+    "contentSourceUrl": "https://www.nps.gov/articles/jazz.htm",
+    "photoReview": {
+      "location": "Jazz band at the French Market in New Orleans",
+      "author": "Uncredited for U.S. National Park Service",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "review": "existing-visual-review-parent-reused",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-us-024",
+    "country": "us",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jean_Lafitte_National_Historical_Park_-_Jazz_Band_at_French_Market%2C_New_Orleans.jpg",
+    "parentId": "tp-original-hand-v1-us-primary",
+    "prompt": "ジャズバンドで rhythm section とは、主にどのような役割を担う楽器のグループですか？",
+    "choices": [
+      "曲名を客席に読み上げる",
+      "楽器を舞台に運び入れる",
+      "演奏会の入場券を販売する",
+      "拍や和音を支え、演奏の土台を作る"
+    ],
+    "correctIndex": 3,
+    "explanation": "ドラムやベースなどのリズム・セクションは、演奏の拍や伴奏を支えます。",
+    "translations": {
+      "en": {
+        "prompt": "What is the main role of the rhythm section in a jazz band?",
+        "choices": [
+          "Reading song titles to the audience",
+          "Carrying instruments onto the stage",
+          "Selling concert tickets",
+          "Supporting the beat and harmonic foundation"
+        ],
+        "explanation": "Instruments such as drums and bass help support the beat and accompaniment."
+      }
+    },
+    "observationJa": "ニューオーリンズのフレンチマーケットのジャズバンド",
+    "observationEn": "Jazz band at the French Market in New Orleans",
+    "contentSourceUrl": "https://www.nps.gov/jazz/learn/historyculture/jazz_history.htm",
+    "photoReview": {
+      "location": "Jazz band at the French Market in New Orleans",
+      "author": "Uncredited for U.S. National Park Service",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "review": "existing-visual-review-parent-reused",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02h-20261210-us-025",
+    "country": "us",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jean_Lafitte_National_Historical_Park_-_Jazz_Band_at_French_Market%2C_New_Orleans.jpg",
+    "parentId": "tp-original-hand-v1-us-primary",
+    "prompt": "ニューオーリンズのジャズと日本のジャズ演奏を比較する交流授業で、音楽的な特徴を検討するのに適した方法は？",
+    "choices": [
+      "同じ曲の演奏を聴き、リズム・編成・即興の違いを比較する",
+      "演奏者の国籍だけから演奏技術を判断する",
+      "会場の広さだけを比較する",
+      "演奏者の人数だけから音楽の優劣を決める"
+    ],
+    "correctIndex": 0,
+    "explanation": "同じ曲の演奏を比較すると、音楽の共通点や演奏による解釈の違いを考察できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which method best supports a classroom comparison of New Orleans jazz and Japanese jazz performances?",
+        "choices": [
+          "Listen to versions of the same piece and compare rhythm, instrumentation and improvisation",
+          "Judge skill solely from musicians' nationality",
+          "Compare only venue size",
+          "Rank music solely by number of performers"
+        ],
+        "explanation": "Comparing performances of the same piece highlights shared and distinctive musical interpretations."
+      }
+    },
+    "observationJa": "ニューオーリンズのフレンチマーケットのジャズバンド",
+    "observationEn": "Jazz band at the French Market in New Orleans",
+    "contentSourceUrl": "https://www.nps.gov/jazz/learn/historyculture/jazz_history.htm",
+    "photoReview": {
+      "location": "Jazz band at the French Market in New Orleans",
+      "author": "Uncredited for U.S. National Park Service",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "review": "existing-visual-review-parent-reused",
+      "reviewDate": "2026-12-10"
+    }
   }
 ]
