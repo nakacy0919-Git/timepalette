@@ -19,6 +19,7 @@ import {TRAVEL_MODES,souvenirsForCountry,territoryChoices,regionalCollections,jo
 import './worldGameHub.css';
 import OnlineBattle from './OnlineBattle.jsx';
 import BattleRush from './BattleRush.jsx';
+import {battleQuestionDifficulty} from '../../utils/battleSetup.js';
 import JourneyMascot,{MASCOTS,mascotFor} from './JourneyMascot.jsx';
 import './journeySetupRedesign.css';
 import JourneyBoard from './JourneyBoard.jsx';
@@ -236,7 +237,7 @@ export default function WorldGameHub({onBackHome,initialMode}){
  const [questionLanguage,setQuestionLanguage]=useState(preset.questionLanguage==='en'?'en':'ja');
  const regions=useMemo(()=>[...new Set(countries.map(c=>c.region))].sort(),[]);
  const rawPool=useMemo(()=>questionPool(bank,selected,domains),[bank,selected,domains]);
- const pool=useMemo(()=>rawPool.map(q=>localizeQuestion(q,questionLanguage)).filter(Boolean),[rawPool,questionLanguage]);
+ const pool=useMemo(()=>rawPool.map(q=>localizeQuestion(mode==='battle'?{...q,knowledgeDifficulty:battleQuestionDifficulty(q)}:q,questionLanguage)).filter(Boolean),[rawPool,questionLanguage,mode]);
  const selectedSet=new Set(selected);
  const filteredCountries=countries.filter(c=>(c.nameJa+' '+c.nameEn+' '+c.iso).toLowerCase().includes(search.toLowerCase()));
  const pageSize=12, maxPage=Math.max(0,Math.ceil(filteredCountries.length/pageSize)-1), shownPage=Math.min(countryPage,maxPage);
