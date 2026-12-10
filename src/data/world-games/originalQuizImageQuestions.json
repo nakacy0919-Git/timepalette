@@ -69888,5 +69888,758 @@
       "reviewDate": "2026-12-10"
     },
     "editorialNote": "Existing context photograph; JPEG presence confirmed, not newly visually reviewed."
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-bo-01",
+    "country": "bo",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reflection_Salar_de_Uyuni.jpg",
+    "parentId": "tp-original-photo-v2-bo",
+    "prompt": "しゃしんの そらと みずの さかいに みえる せんを なんと いいますか？",
+    "choices": [
+      "ちへいせん",
+      "せきどう",
+      "せんろ",
+      "こっきょう"
+    ],
+    "correctIndex": 0,
+    "explanation": "ひろい だいちと そらが であうように みえる せんが ちへいせんです。",
+    "translations": {
+      "en": {
+        "prompt": "What is the distant line where the sky appears to meet the flat landscape called?",
+        "choices": [
+          "Horizon",
+          "Equator",
+          "Railway",
+          "National border"
+        ],
+        "explanation": "The horizon is the apparent line where the land and sky meet."
+      }
+    },
+    "observationJa": "水面に空と雲が映るウユニ塩原",
+    "observationEn": "Sky and clouds reflected at Salar de Uyuni",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Reflection_Salar_de_Uyuni.jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-bo-02",
+    "country": "bo",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bo-2.jpg",
+      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+    },
+    "prompt": "しゃしんの しおを ふくろに つめるとき、じめんの すなや ごみが はいらないように するには？",
+    "choices": [
+      "どろを かける",
+      "きれいな どうぐを つかう",
+      "じめんに まぜる",
+      "ごみを いれる"
+    ],
+    "correctIndex": 1,
+    "explanation": "きれいな どうぐや いれものを つかうと、よごれを ふせげます。",
+    "translations": {
+      "en": {
+        "prompt": "When bagging the salt shown, how can workers keep dirt out?",
+        "choices": [
+          "Cover it with mud",
+          "Use clean tools",
+          "Mix it with soil",
+          "Add rubbish"
+        ],
+        "explanation": "Clean tools and containers help prevent contamination."
+      }
+    },
+    "observationJa": "ウユニ塩原の塩の山",
+    "observationEn": "Salt mounds at Salar de Uyuni",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-bo-03",
+    "country": "bo",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reflection_Salar_de_Uyuni.jpg",
+    "parentId": "tp-original-photo-v2-bo",
+    "prompt": "しゃしんに うつる くもを スペインごで いうと？",
+    "choices": [
+      "silla",
+      "leche",
+      "nube",
+      "puerta"
+    ],
+    "correctIndex": 2,
+    "explanation": "nube は くも という いみです。",
+    "translations": {
+      "en": {
+        "prompt": "Which Spanish word means a cloud, like those in the photo?",
+        "choices": [
+          "silla",
+          "leche",
+          "nube",
+          "puerta"
+        ],
+        "explanation": "Nube means cloud."
+      }
+    },
+    "observationJa": "水面に空と雲が映るウユニ塩原",
+    "observationEn": "Sky and clouds reflected at Salar de Uyuni",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Reflection_Salar_de_Uyuni.jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-bo-04",
+    "country": "bo",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reflection_Salar_de_Uyuni.jpg",
+    "parentId": "tp-original-photo-v2-bo",
+    "prompt": "しゃしんの ように みずに そらが うつっています。みずの ひょうめんを かぜで ゆらすと、うつった けしきは どう なりやすい？",
+    "choices": [
+      "かならず おおきくなる",
+      "いろが すべて きえる",
+      "まったく かわらない",
+      "ゆがむ"
+    ],
+    "correctIndex": 3,
+    "explanation": "みずの ひょうめんが ゆれると、ひかりの はねかえる むきが かわります。",
+    "translations": {
+      "en": {
+        "prompt": "If wind makes ripples on the water in this mirror-like scene, what is likely to happen to the reflection?",
+        "choices": [
+          "It always grows larger",
+          "All colours disappear",
+          "It remains exactly the same",
+          "It becomes distorted"
+        ],
+        "explanation": "Ripples change the direction in which light reflects."
+      }
+    },
+    "observationJa": "水面に空と雲が映るウユニ塩原",
+    "observationEn": "Sky and clouds reflected at Salar de Uyuni",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Reflection_Salar_de_Uyuni.jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-bo-05",
+    "country": "bo",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reflection_Salar_de_Uyuni.jpg",
+    "parentId": "tp-original-photo-v2-bo",
+    "prompt": "写真のように空が水面に映る塩原を訪れる。鏡のような景観が最も期待できる条件は？",
+    "choices": [
+      "浅い水があり風が弱い",
+      "乾いた地面に強風が吹く",
+      "厚い雪が積もっている",
+      "水面に大きな波が立つ"
+    ],
+    "correctIndex": 0,
+    "explanation": "浅く静かな水面は空の像を反射しやすい。",
+    "translations": {
+      "en": {
+        "prompt": "Which conditions are most likely to produce the mirror-like landscape shown?",
+        "choices": [
+          "Shallow water and light wind",
+          "Dry ground and strong wind",
+          "Thick snow cover",
+          "Large waves on the water"
+        ],
+        "explanation": "A shallow, calm water surface can reflect a clear image of the sky."
+      }
+    },
+    "observationJa": "水面に空と雲が映るウユニ塩原",
+    "observationEn": "Sky and clouds reflected at Salar de Uyuni",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Reflection_Salar_de_Uyuni.jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-bo-06",
+    "country": "bo",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bo-2.jpg",
+      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+    },
+    "prompt": "写真のような塩の山を同じ場所で午前と正午に撮影した。晴天で太陽が正午により高い場合、正午の影はどうなる？",
+    "choices": [
+      "二つに分かれる",
+      "短くなる",
+      "長くなる",
+      "必ず北を向く"
+    ],
+    "correctIndex": 1,
+    "explanation": "太陽の高度が高いほど、同じ高さの物体の影は短くなる。",
+    "translations": {
+      "en": {
+        "prompt": "The same salt mound is photographed in the morning and at noon. If the Sun is higher at noon, how does the shadow change?",
+        "choices": [
+          "It splits in two",
+          "It becomes shorter",
+          "It becomes longer",
+          "It must point north"
+        ],
+        "explanation": "A higher Sun produces a shorter shadow for an object of fixed height."
+      }
+    },
+    "observationJa": "ウユニ塩原の塩の山",
+    "observationEn": "Salt mounds at Salar de Uyuni",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-bo-07",
+    "country": "bo",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bo-2.jpg",
+      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+    },
+    "prompt": "写真の塩原での製塩と、日本で海水を濃縮して塩を作る方法に共通する原理は？",
+    "choices": [
+      "空気を塩に変える",
+      "塩を燃やす",
+      "水と塩を分ける",
+      "砂を塩に変える"
+    ],
+    "correctIndex": 2,
+    "explanation": "水分を取り除いて塩を回収するという考え方が共通する。",
+    "translations": {
+      "en": {
+        "prompt": "What principle is shared by salt production at the pictured salt flat and salt-making from seawater in Japan?",
+        "choices": [
+          "Turning air into salt",
+          "Burning salt",
+          "Separating water from salt",
+          "Turning sand into salt"
+        ],
+        "explanation": "Both involve removing water to recover salt."
+      }
+    },
+    "observationJa": "ウユニ塩原の塩の山",
+    "observationEn": "Salt mounds at Salar de Uyuni",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-bo-08",
+    "country": "bo",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bo-2.jpg",
+      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+    },
+    "prompt": "写真のような塩の山を見て、スペイン語で「小さい」を表す男性形はどれ？",
+    "choices": [
+      "dulce",
+      "rápido",
+      "nuevo",
+      "pequeño"
+    ],
+    "correctIndex": 3,
+    "explanation": "pequeño は男性名詞を修飾するときの「小さい」です。",
+    "translations": {
+      "en": {
+        "prompt": "Which masculine Spanish adjective means small, as in a small pile of salt?",
+        "choices": [
+          "dulce",
+          "rápido",
+          "nuevo",
+          "pequeño"
+        ],
+        "explanation": "Pequeño is the masculine form of the adjective meaning small."
+      }
+    },
+    "observationJa": "ウユニ塩原の塩の山",
+    "observationEn": "Salt mounds at Salar de Uyuni",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-bo-09",
+    "country": "bo",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bo-2.jpg",
+      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+    },
+    "prompt": "写真の塩の山を地域産業として調べる。生産者の手取りを比較するために最も必要な資料は？",
+    "choices": [
+      "販売価格と生産・輸送費",
+      "塩の写真の解像度",
+      "観光客の服の色",
+      "雲の形の記録"
+    ],
+    "correctIndex": 0,
+    "explanation": "売上と費用が分かれば利益の比較ができる。写真だけでは所得は分からない。",
+    "translations": {
+      "en": {
+        "prompt": "Which data are most useful for comparing producers' net earnings in the salt industry shown?",
+        "choices": [
+          "Sales revenue and production and transport costs",
+          "Photo resolution",
+          "Tourists' clothing colours",
+          "Cloud shape records"
+        ],
+        "explanation": "Revenue and costs allow profit comparisons; the image alone cannot establish income."
+      }
+    },
+    "observationJa": "ウユニ塩原の塩の山",
+    "observationEn": "Salt mounds at Salar de Uyuni",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-bo-11",
+    "country": "bo",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bo-2.jpg",
+      "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
+    },
+    "prompt": "写真のような塩の生産地と日本の製塩地域の環境負荷を比較する。生産規模が違っても比較しやすい指標は？",
+    "choices": [
+      "写真の枚数",
+      "国土の面積だけ",
+      "製品1kg当たりの使用エネルギー",
+      "工場の数だけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "同じ製品重量当たりのエネルギーで比較すれば、規模の違いを調整できる。",
+    "translations": {
+      "en": {
+        "prompt": "Which indicator best compares the energy impacts of the pictured salt production site and a Japanese salt-making region of a different scale?",
+        "choices": [
+          "Number of photographs",
+          "National land area alone",
+          "Energy used per kilogram of product",
+          "Number of factories alone"
+        ],
+        "explanation": "Energy per unit of product adjusts for differences in production scale."
+      }
+    },
+    "observationJa": "ウユニ塩原の塩の山",
+    "observationEn": "Salt mounds at Salar de Uyuni",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-bo-12",
+    "country": "bo",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reflection_Salar_de_Uyuni.jpg",
+    "parentId": "tp-original-photo-v2-bo",
+    "prompt": "写真の水面が空を映している。水平な静止水面で、入射光線が水面の法線に対して35度なら反射角は？",
+    "choices": [
+      "55度",
+      "70度",
+      "90度",
+      "35度"
+    ],
+    "correctIndex": 3,
+    "explanation": "反射の法則により法線から測る入射角と反射角は等しい。",
+    "translations": {
+      "en": {
+        "prompt": "The pictured water reflects the sky. If a ray strikes the calm horizontal surface at 35 degrees to the normal, what is its reflection angle?",
+        "choices": [
+          "55 degrees",
+          "70 degrees",
+          "90 degrees",
+          "35 degrees"
+        ],
+        "explanation": "The law of reflection states that incidence and reflection angles measured from the normal are equal."
+      }
+    },
+    "observationJa": "水面に空と雲が映るウユニ塩原",
+    "observationEn": "Sky and clouds reflected at Salar de Uyuni",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Reflection_Salar_de_Uyuni.jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-np-14",
+    "country": "np",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Momo_2.jpg",
+    "parentId": "tp-original-hand-v1-np-primary",
+    "prompt": "しゃしんの モモを むすとき、ねつを はこぶ ものは？",
+    "choices": [
+      "こおった みず",
+      "あつい ゆげ",
+      "つめたい ゆき",
+      "かわいた すな"
+    ],
+    "correctIndex": 1,
+    "explanation": "むしりょうりでは あつい ゆげで たべものを あたためます。",
+    "translations": {
+      "en": {
+        "prompt": "When momo like those pictured are steamed, what carries the heat to the food?",
+        "choices": [
+          "Frozen water",
+          "Hot steam",
+          "Cold snow",
+          "Dry sand"
+        ],
+        "explanation": "Steaming uses hot water vapour to cook food."
+      }
+    },
+    "observationJa": "ネパールのモモ",
+    "observationEn": "Nepalese momo dumplings",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Momo_2.jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-np-15",
+    "country": "np",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-2.jpg",
+      "sha256": "6b0050924b70e9bec0db39c7a8ce4f18839378e33e7519398b1e371f7ad98c88"
+    },
+    "prompt": "しゃしんの ような やまを えいごで なんと いいますか？",
+    "choices": [
+      "ocean",
+      "desert",
+      "mountain",
+      "island"
+    ],
+    "correctIndex": 2,
+    "explanation": "mountain は やま という いみです。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word names the high natural feature behind the town?",
+        "choices": [
+          "ocean",
+          "desert",
+          "mountain",
+          "island"
+        ],
+        "explanation": "Mountain means a large natural elevation of land."
+      }
+    },
+    "observationJa": "ナムチェ・バザールと背景の山々",
+    "observationEn": "Namche Bazaar and mountains",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-np-16",
+    "country": "np",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-1.jpg",
+      "sha256": "514d6eb113feda9855249fc5e3179d4056d209b9a66b58125cf501c27d420681"
+    },
+    "prompt": "しゃしんの たてものの やねの ように、ななめの やねを つくると、あめの みずは どう なりやすい？",
+    "choices": [
+      "うえへ のぼる",
+      "いろが かわる",
+      "かならず こおる",
+      "したへ ながれる"
+    ],
+    "correctIndex": 3,
+    "explanation": "ななめの やねでは、みずは したへ ながれやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "How does rainwater usually move on a sloping roof like those shown?",
+        "choices": [
+          "It climbs upwards",
+          "It changes colour",
+          "It always freezes",
+          "It flows downwards"
+        ],
+        "explanation": "Gravity makes rainwater run down a sloping roof."
+      }
+    },
+    "observationJa": "カトマンズのダルバール広場の寺院建築",
+    "observationEn": "Temple architecture at Kathmandu Durbar Square",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-np-17",
+    "country": "np",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-2.jpg",
+      "sha256": "6b0050924b70e9bec0db39c7a8ce4f18839378e33e7519398b1e371f7ad98c88"
+    },
+    "prompt": "写真の山地の集落で新しい建物の敷地を選ぶ。斜面の急な場所と緩やかな場所がある場合、造成量を減らすには一般にどちらが適している？",
+    "choices": [
+      "緩やかな斜面",
+      "急な崖",
+      "垂直な岩壁",
+      "不安定な崩落地"
+    ],
+    "correctIndex": 0,
+    "explanation": "ほかの条件が同じなら緩い斜面は平らな敷地を作るための造成量を減らしやすい。",
+    "translations": {
+      "en": {
+        "prompt": "In the mountain settlement shown, which site generally needs less earthmoving for a new building, other conditions being equal?",
+        "choices": [
+          "A gentle slope",
+          "A steep cliff",
+          "A vertical rock face",
+          "An unstable landslide area"
+        ],
+        "explanation": "Gentle slopes generally require less excavation and filling to create a level site."
+      }
+    },
+    "observationJa": "ナムチェ・バザールと背景の山々",
+    "observationEn": "Namche Bazaar and mountains",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-np-18",
+    "country": "np",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-1.jpg",
+      "sha256": "514d6eb113feda9855249fc5e3179d4056d209b9a66b58125cf501c27d420681"
+    },
+    "prompt": "写真の寺院の屋根が日光で影を作っている。異なる時刻に影の向きが変わる主な理由は？",
+    "choices": [
+      "空気の重さがなくなる",
+      "太陽の見かけの位置が変わる",
+      "建物が毎日回転する",
+      "屋根の色が変わる"
+    ],
+    "correctIndex": 1,
+    "explanation": "地球の自転により太陽の見かけの位置が時刻とともに変化する。",
+    "translations": {
+      "en": {
+        "prompt": "Why does a temple roof like the one pictured cast shadows in different directions during the day?",
+        "choices": [
+          "Air loses its weight",
+          "The apparent position of the Sun changes",
+          "The building rotates every day",
+          "The roof changes colour"
+        ],
+        "explanation": "Earth's rotation changes the apparent position of the Sun throughout the day."
+      }
+    },
+    "observationJa": "カトマンズのダルバール広場の寺院建築",
+    "observationEn": "Temple architecture at Kathmandu Durbar Square",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-np-19",
+    "country": "np",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Momo_2.jpg",
+    "parentId": "tp-original-hand-v1-np-primary",
+    "prompt": "写真のネパールのモモと日本で親しまれるギョーザに共通する作り方は？",
+    "choices": [
+      "魚を丸ごと干す",
+      "具を使わず焼き固める",
+      "皮で具を包む",
+      "米をすりつぶして飲む"
+    ],
+    "correctIndex": 2,
+    "explanation": "どちらも具を生地の皮で包む料理で、調理方法にはさまざまな種類がある。",
+    "translations": {
+      "en": {
+        "prompt": "What preparation technique is shared by the Nepalese momo shown and gyoza popular in Japan?",
+        "choices": [
+          "Drying a whole fish",
+          "Baking without a filling",
+          "Wrapping a filling in dough",
+          "Grinding rice into a drink"
+        ],
+        "explanation": "Both wrap a filling in dough, although cooking methods vary."
+      }
+    },
+    "observationJa": "ネパールのモモ",
+    "observationEn": "Nepalese momo dumplings",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Momo_2.jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-np-20",
+    "country": "np",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-1.jpg",
+      "sha256": "514d6eb113feda9855249fc5e3179d4056d209b9a66b58125cf501c27d420681"
+    },
+    "prompt": "写真の広場の案内を英語で作る。歴史的な建物を表す historic building の historic の意味は？",
+    "choices": [
+      "未来の",
+      "地下の",
+      "透明な",
+      "歴史的な"
+    ],
+    "correctIndex": 3,
+    "explanation": "historic は歴史上重要な、歴史的なという意味。",
+    "translations": {
+      "en": {
+        "prompt": "In an English guide to the pictured square, what does historic mean in historic building?",
+        "choices": [
+          "From the future",
+          "Underground",
+          "Transparent",
+          "Historically important"
+        ],
+        "explanation": "Historic describes something important in history."
+      }
+    },
+    "observationJa": "カトマンズのダルバール広場の寺院建築",
+    "observationEn": "Temple architecture at Kathmandu Durbar Square",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-np-21",
+    "country": "np",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Momo_2.jpg",
+    "parentId": "tp-original-hand-v1-np-primary",
+    "prompt": "写真のモモを文化交流で紹介する。宗教や食習慣の違う参加者に配慮して最も適切な提供方法は？",
+    "choices": [
+      "具材と調理法を明示して選択肢を用意する",
+      "全員に同じ具を強制する",
+      "具材を知らせない",
+      "一種類を全員の伝統食と決めつける"
+    ],
+    "correctIndex": 0,
+    "explanation": "食材の表示と選択肢は食習慣の違いに配慮する具体的な方法である。",
+    "translations": {
+      "en": {
+        "prompt": "How should the pictured momo be offered at an intercultural event with participants who have different dietary practices?",
+        "choices": [
+          "Label ingredients and preparation and offer options",
+          "Require everyone to eat the same filling",
+          "Hide the ingredients",
+          "Assume one variety represents everyone's tradition"
+        ],
+        "explanation": "Clear labels and options help accommodate differing dietary practices."
+      }
+    },
+    "observationJa": "ネパールのモモ",
+    "observationEn": "Nepalese momo dumplings",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Momo_2.jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-np-23",
+    "country": "np",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-1.jpg",
+      "sha256": "514d6eb113feda9855249fc5e3179d4056d209b9a66b58125cf501c27d420681"
+    },
+    "prompt": "写真のネパールの歴史的な建物と日本の歴史的な木造建築を比較する。耐震対策を検討するとき、共通して最優先で確認すべき資料は？",
+    "choices": [
+      "屋根の写真の枚数",
+      "建物の名称の長さ",
+      "構造と材料の調査・損傷状況",
+      "観光パンフレットの色"
+    ],
+    "correctIndex": 2,
+    "explanation": "建物の構造や材料、劣化や損傷を調べることが適切な対策の前提となる。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing earthquake protection for the pictured Nepalese heritage building and Japanese historic timber buildings, which evidence is most important first?",
+        "choices": [
+          "Number of roof photos",
+          "Length of building names",
+          "Structural and material surveys and damage assessments",
+          "Brochure colours"
+        ],
+        "explanation": "Understanding structure, materials and damage is essential before choosing appropriate protection."
+      }
+    },
+    "observationJa": "カトマンズのダルバール広場の寺院建築",
+    "observationEn": "Temple architecture at Kathmandu Durbar Square",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square,_Shiva_Parvati_Temple,_Nepal_(edit).jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-1945-d-np-24",
+    "country": "np",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/np-2.jpg",
+      "sha256": "6b0050924b70e9bec0db39c7a8ce4f18839378e33e7519398b1e371f7ad98c88"
+    },
+    "prompt": "写真のような雪のある山を遠くから観察する。温暖化による積雪範囲の変化を調べるため、最も妥当な写真の比較方法は？",
+    "choices": [
+      "夏と冬の写真を一枚ずつ比べる",
+      "違う山の写真を比べる",
+      "画面の明るさだけで判断する",
+      "同じ季節・地点の長期記録を比較する"
+    ],
+    "correctIndex": 3,
+    "explanation": "季節と地点をそろえた長期記録なら、季節変化などの影響を抑えやすい。",
+    "translations": {
+      "en": {
+        "prompt": "How should photographs be compared to investigate long-term warming-related changes in snow cover on mountains like those shown?",
+        "choices": [
+          "Compare one summer image with one winter image",
+          "Compare different mountains",
+          "Judge only screen brightness",
+          "Compare long-term records from the same place and season"
+        ],
+        "explanation": "Long-term records controlling for place and season reduce seasonal and location-related confounding."
+      }
+    },
+    "observationJa": "ナムチェ・バザールと背景の山々",
+    "observationEn": "Namche Bazaar and mountains",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_facing_Kongde_Ri_towards_west.jpg",
+    "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
+    "objectivePhotoReasoning": true
   }
 ]
