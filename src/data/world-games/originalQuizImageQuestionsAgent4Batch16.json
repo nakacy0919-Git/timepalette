@@ -9,25 +9,25 @@
       "deliveryUrl": "/geography/photos197/bo-2.jpg",
       "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
     },
-    "prompt": "しゃしんの ウユニえんげんでは、しおを あつめて じめんに おいて います。あつめた しおは どんな かたちに なっていますか？",
+    "prompt": "ウユニえんげんの しおの やまを くらべる とき、とおくの やまが ちいさく みえました。ほんとうの おおきさを くらべるには？",
     "choices": [
-      "まるい あな",
-      "やまの ような かたち",
-      "ながい みぞ",
-      "たいらな しかく"
+      "とおい やまは いつも ちいさいと きめる",
+      "それぞれの やまの おおきさを はかる",
+      "しゃしんの うえでの おおきさだけを くらべる",
+      "しおの いろだけを くらべる"
     ],
     "correctIndex": 1,
-    "explanation": "しおを ひとところに あつめると、ちいさな やまの ような かたちに なる。",
+    "explanation": "とおくの ものは しゃしんで ちいさく みえる ことが ある。ほんとうの おおきさは はかって くらべる。",
     "translations": {
       "en": {
-        "prompt": "Look at the salt collected on the ground at Salar de Uyuni. What shape do the piles resemble?",
+        "prompt": "A distant salt mound in the Uyuni photo appears small. How could you compare the actual sizes of the mounds?",
         "choices": [
-          "Round holes",
-          "Small hills",
-          "Long trenches",
-          "Flat squares"
+          "Assume distant mounds are always smaller",
+          "Measure each mound",
+          "Compare only their apparent sizes in the image",
+          "Compare only their color"
         ],
-        "explanation": "Collected salt forms small mound-like shapes."
+        "explanation": "Distant objects can appear smaller; actual measurements allow comparison."
       }
     },
     "observationJa": "ボリビアの景観（Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a）",
@@ -138,25 +138,25 @@
       "deliveryUrl": "/geography/photos197/gh-2.jpg",
       "sha256": "0993609f46ab98bf186ab0bc4bf9f316f5521fc70450b668322682c79d3685db"
     },
-    "prompt": "ガーナの もりには、きの たかい ところを あるける つりばしが あります。そこから みやすいのは どちら？",
+    "prompt": "ガーナの もりの つりばしは、じめんより たかい ところに あります。じめんの みちと つりばしが ちずで かさなる とき、ちがいを しめすには？",
     "choices": [
-      "うみの そこ",
-      "じめんの したの いわ",
-      "きの うえの ほうの はや えだ",
-      "つちの ふかい ところ"
+      "どちらの みちも けす",
+      "もりの なまえだけを かく",
+      "ちがう しるしで あらわす",
+      "おなじ しるしだけで あらわす"
     ],
     "correctIndex": 2,
-    "explanation": "たかい つりばしでは、きの うえの ほうを ちかくから みられる。",
+    "explanation": "じめんの みちと たかい ところの みちを ちがう しるしで あらわすと、わかりやすい。",
     "translations": {
       "en": {
-        "prompt": "What can visitors observe more closely from the high canopy walkway in Ghana's Kakum forest?",
+        "prompt": "This walkway is high above the forest floor in Ghana. If it overlaps a ground-level path on a map, how could a map show the difference?",
         "choices": [
-          "The seabed",
-          "Rock beneath the ground",
-          "Leaves and branches high in the trees",
-          "Deep soil underground"
+          "Remove both paths",
+          "Write only the forest name",
+          "Use different symbols for the two paths",
+          "Use only one identical symbol"
         ],
-        "explanation": "A canopy walkway gives a closer view of the upper parts of trees."
+        "explanation": "Different map symbols can distinguish elevated and ground-level paths."
       }
     },
     "observationJa": "カクム国立公園",
@@ -525,25 +525,25 @@
       "deliveryUrl": "/geography/photos197/cz-2.jpg",
       "sha256": "2e67b9d6226051d84ee319dc5b1b11c5827edd036631714e909a77bc93a97417"
     },
-    "prompt": "プラハじょうの もんの まえに いる ひとは、おしろを まもる しごとを しています。『けいびの ひと』を あらわす えいごは？",
+    "prompt": "プラハじょうの しゃしんで、けいびの ひとが たっている いりぐちの もんを えいごで いうと？",
     "choices": [
-      "pilot",
-      "guard",
-      "baker",
-      "farmer"
+      "stairs",
+      "gate",
+      "roof",
+      "window"
     ],
     "correctIndex": 1,
-    "explanation": "guard は ひとや ばしょを まもる ひとを いう。",
+    "explanation": "gate は もんを あらわす えいご。",
     "translations": {
       "en": {
-        "prompt": "Which English word describes the person protecting the castle gate in the photograph?",
+        "prompt": "Which English word names the entrance structure where the guard is standing in the photo of Prague Castle?",
         "choices": [
-          "Pilot",
-          "Guard",
-          "Baker",
-          "Farmer"
+          "Stairs",
+          "Gate",
+          "Roof",
+          "Window"
         ],
-        "explanation": "A guard protects a person or place."
+        "explanation": "A gate is an entrance structure that can control access."
       }
     },
     "observationJa": "チェコの景観（A Prague Castle guard）",
@@ -1017,39 +1017,39 @@
     }
   },
   {
-    "id": "tp-original-image-agent4-20261211-az-301",
-    "country": "az",
+    "id": "tp-original-image-agent4-20261211-br-301",
+    "country": "br",
     "gradeBand": "elementary",
     "domain": "japanConnection",
-    "parentId": "tp-original-hand-v1-az-primary",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azerbaijani_plov.JPG",
-    "prompt": "アゼルバイジャンの プロフと にほんの ごはんを くらべます。しゃしんの プロフに みえる こめは、にほんの ごはんでも どの ぶぶんを たべている？",
+    "parentId": "tp-original-hand-v1-br-primary",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feijoada.JPG",
+    "prompt": "ブラジルの フェイジョアーダと にほんの にまめを くらべます。しゃしんの ような まめを やわらかく する ために、どちらでも つかえる りょうりの しかたは？",
     "choices": [
-      "いねの くき",
-      "こめの つぶ",
-      "いねの は",
-      "いねの ね"
+      "かわかす だけ",
+      "みずで にる",
+      "そのまま こおらせる",
+      "すなで まぜる"
     ],
     "correctIndex": 1,
-    "explanation": "どちらも いねの たねである こめを たべている。",
+    "explanation": "かたい まめは みずで にると やわらかく なる。ブラジルにも にほんにも まめを にる りょうりが ある。",
     "translations": {
       "en": {
-        "prompt": "Compare Azerbaijani plov in the photo with Japanese rice dishes. Which part of the rice plant is eaten in both?",
+        "prompt": "Compare the beans in this Brazilian feijoada with Japanese simmered beans. Which cooking method can soften the beans in both?",
         "choices": [
-          "The stems",
-          "The grains",
-          "The leaves",
-          "The roots"
+          "Only dry them",
+          "Simmer them in water",
+          "Freeze them as they are",
+          "Mix them with sand"
         ],
-        "explanation": "Both use rice grains, the seeds of the plant."
+        "explanation": "Simmering in water softens beans; both countries have simmered bean dishes."
       }
     },
-    "observationJa": "米を使ったアゼルバイジャンのプロフ",
-    "observationEn": "Azerbaijani rice plov",
-    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Azerbaijani_plov.JPG",
+    "observationJa": "黒豆と肉を煮込むフェイジョアーダ",
+    "observationEn": "Brazilian black bean stew",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Feijoada.JPG",
     "photoReview": {
-      "location": "Azerbaijani rice plov",
-      "author": "Urek Meniashvili",
+      "location": "Brazilian black bean stew",
+      "author": "Chris.urs-o",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "review": "prior-actual-image-viewed",
