@@ -9,25 +9,25 @@
       "deliveryUrl": "/geography/photos197/bi-2.jpg",
       "sha256": "814439646ed5fd2e4be2feda766e32c300d85da23d819409c9e6bfd7c79bdee2"
     },
-    "prompt": "ブルンジの ちかくを うつした この しゃしんで、まんなかの こい あおの ほそながい ばしょは？",
+    "prompt": "ブルンジの ちかくを うつした この しゃしんを ちずと くらべます。しゃしんだけでは すぐに わからない ものは？",
     "choices": [
-      "みずうみ",
-      "まちの どうろ",
-      "ゆきの やま",
-      "さばくの すなおか"
+      "どちらが きたか",
+      "しろい くもが あるか",
+      "あおい みずが あるか",
+      "りくが あるか"
     ],
     "correctIndex": 0,
-    "explanation": "陸地に囲まれた大きな水域が見えます。",
+    "explanation": "しゃしんに きたを しめす やじるしが ないので、ちずなどで たしかめます。",
     "translations": {
       "en": {
-        "prompt": "What is the long dark-blue feature in the center of this image of the area near Burundi?",
+        "prompt": "When comparing this space photograph near Burundi with a map, what is not immediately clear from the photo alone?",
         "choices": [
-          "A lake",
-          "A city road",
-          "A snowy mountain",
-          "A desert dune"
+          "Which direction is north",
+          "Whether white clouds are visible",
+          "Whether blue water is visible",
+          "Whether land is visible"
         ],
-        "explanation": "A large body of water surrounded by land is visible."
+        "explanation": "There is no north arrow, so a map or other reference is needed."
       }
     },
     "observationJa": "宇宙から見た地表に細長い湖と雲が見える。",
@@ -89,31 +89,31 @@
     "id": "tp-original-image-agent3-evening-20261210-bn-075",
     "country": "bn",
     "gradeBand": "middle",
-    "domain": "lifeCulture",
+    "domain": "place",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
     "localPhotoPin": {
       "deliveryUrl": "/geography/photos197/bn-2.jpg",
       "sha256": "b7ed0d1b2506759e0d36029a4ca4b7b40eab8ff6df2bc660dcc2bad9f9261667"
     },
-    "prompt": "ブルネイの水辺に浮かぶ小舟の屋根は、乗る人にどのような利点をもたらす？",
+    "prompt": "ブルネイの水辺の写真で、建物の前を横方向につなぐ細長い構造物は、水面とどのような位置関係にある？",
     "choices": [
-      "水深を自動的に測れる",
-      "船の重さがゼロになる",
-      "日差しや雨をある程度避けられる",
-      "船のエンジンを使わずに必ず進める"
+      "山の頂上だけにある",
+      "水面から離れた空中に浮かぶ",
+      "水面より上にあり、岸に沿って伸びる",
+      "水面より下に沈み、川底を通る"
     ],
     "correctIndex": 2,
-    "explanation": "屋根は日差しや雨を直接受けにくくします。",
+    "explanation": "対岸に、水面より高い位置で建物の前をつなぐ細長い通路状の構造が見えます。",
     "translations": {
       "en": {
-        "prompt": "What benefit do the roofs of the small boats in this Brunei photo offer passengers?",
+        "prompt": "In this Brunei waterfront photograph, where is the long narrow structure connecting the fronts of buildings in relation to the water?",
         "choices": [
-          "Automatic measurement of water depth",
-          "The boat becomes weightless",
-          "Some protection from sunlight and rain",
-          "Guaranteed movement without an engine"
+          "Only on top of a mountain",
+          "Floating in the air far above the water",
+          "Above the water, extending along the waterfront",
+          "Submerged below the water along the riverbed"
         ],
-        "explanation": "A roof offers some shelter from direct sunlight and rain."
+        "explanation": "A long walkway-like structure is visible above the water in front of the buildings."
       }
     },
     "observationJa": "水面に屋根付きの小舟が浮かび、対岸に建物と桟橋がある。",
@@ -218,31 +218,31 @@
     "id": "tp-original-image-agent3-evening-20261210-bo-078",
     "country": "bo",
     "gradeBand": "middle",
-    "domain": "japanConnection",
+    "domain": "thinkConnect",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
     "localPhotoPin": {
       "deliveryUrl": "/geography/photos197/bo-2.jpg",
       "sha256": "5f6963438af6833c4a748078440abe7fdc23bc24f65a8c2205fe52b5f52234a4"
     },
-    "prompt": "ボリビアの塩の山と日本の海水を利用した製塩を比べる。水に溶けた塩を得る両方に関わる物理的な過程は？",
+    "prompt": "ボリビアの塩の山は大きさが異なって見える。実際の大きさの差と遠近による見かけの差を区別するために有効な測定は？",
     "choices": [
-      "水を加えて塩を分解すること",
-      "水分の蒸発に伴う塩の結晶化",
-      "塩を磁石で引き寄せること",
-      "塩を燃やして気体にすること"
+      "反射の明るさを山の高さとして扱う",
+      "それぞれの塩の山の底面の幅を現地で同じ単位で測る",
+      "写真の中で一番白い山を最大と決める",
+      "写真上の幅だけを距離の補正なしで比較する"
     ],
     "correctIndex": 1,
-    "explanation": "水が蒸発すると溶液が濃くなり、条件が整うと塩の結晶が生じます。",
+    "explanation": "遠くにある物は小さく写るため、実際の寸法を同じ単位で測ると区別できます。",
     "translations": {
       "en": {
-        "prompt": "Comparing these salt piles in Bolivia with Japanese salt production from seawater, what physical process can help recover dissolved salt in both settings?",
+        "prompt": "The salt piles in this Bolivian photo appear to differ in size. What measurement would distinguish actual size differences from perspective effects?",
         "choices": [
-          "Breaking salt down by adding water",
-          "Salt crystallization as water evaporates",
-          "Attracting salt with a magnet",
-          "Burning salt into a gas"
+          "Treat reflection brightness as pile height",
+          "Measure the actual base width of each pile on site using the same unit",
+          "Assume the whitest pile is the largest",
+          "Compare image widths without correcting for distance"
         ],
-        "explanation": "Evaporation concentrates a solution, allowing salt crystals to form under suitable conditions."
+        "explanation": "Distant objects appear smaller, so measuring actual dimensions in a common unit separates size from perspective."
       }
     },
     "observationJa": "白い塩の山が浅い水面に並び、一部が反射している。",
@@ -525,25 +525,25 @@
       "deliveryUrl": "/geography/photos197/bz-2.jpg",
       "sha256": "da69592b9fefe8a3ebac33c1c244299c59097e7a88edcc454c2e19e5d9ba4174"
     },
-    "prompt": "ベリーズの うみの しゃしんで、まんなかの こい あおの ばしょの かたちは？",
+    "prompt": "ベリーズの しゃしんで、ふねが つくった しろい すじは、まるく みえる こい あおの ばしょから どこへ のびていますか？",
     "choices": [
-      "まるに ちかい",
-      "さんかく",
-      "ほそながい しかく",
-      "ほしの かたち"
+      "したの ほうの あかるい みずの ばしょへ",
+      "うえの ほうの くもの なかへ",
+      "みぎの ほうの りくの みちへ",
+      "ひだりの ほうの ゆきやまへ"
     ],
     "correctIndex": 0,
-    "explanation": "まわりの あかるい みずに かこまれた まるい けしきが みえます。",
+    "explanation": "しろい すじは、こい あおの ばしょから しゃしんの したの あかるい みずへ のびています。",
     "translations": {
       "en": {
-        "prompt": "What is the general shape of the dark-blue area in the center of this Belize marine photo?",
+        "prompt": "In this Belize photo, where do the white boat wakes extend from the dark, round area?",
         "choices": [
-          "Nearly circular",
-          "Triangular",
-          "A long rectangle",
-          "Star-shaped"
+          "Toward the lighter water below",
+          "Into the clouds above",
+          "Onto a land road to the right",
+          "Toward a snowy mountain to the left"
         ],
-        "explanation": "The dark area is approximately round and surrounded by lighter water."
+        "explanation": "The wakes extend from the dark area toward lighter water at the bottom of the image."
       }
     },
     "observationJa": "海中に円形の暗い水域があり、船の航跡が見える。",
@@ -1514,25 +1514,25 @@
       "deliveryUrl": "/geography/photos197/cr-2.jpg",
       "sha256": "6feb04f1cabb915b0064b1b509f7c69dd5855b7c810ffb6a29db7d014074eaea"
     },
-    "prompt": "コスタリカの火山周辺の自然景観を訪れる観光客に、現地の案内所が伝えるべき情報は？",
+    "prompt": "コスタリカの火山を望む写真から、観光客が自然景観を楽しむための展望場所を選ぶ際、現地の案内人に確認するべきことは？",
     "choices": [
-      "写真の色を変更する方法だけ",
-      "どの場所も自由に入れるという説明",
-      "火山の活動情報を無視するよう勧めること",
-      "利用できる歩道、立入制限、現地ガイドの案内"
+      "最も高い場所なら立入制限を無視できるか",
+      "私有地に入っても許可は不要か",
+      "森林を切り開けば展望が良くなるか",
+      "山と森林が見渡せる指定展望場所への行き方"
     ],
     "correctIndex": 3,
-    "explanation": "自然景観の保全と安全のため、現地の通行情報や規則を確認することが大切です。",
+    "explanation": "指定された展望場所を利用することで、自然景観を尊重しながら見学できます。",
     "translations": {
       "en": {
-        "prompt": "What should a local visitor center communicate to tourists exploring this volcanic landscape in Costa Rica?",
+        "prompt": "When choosing a viewpoint to enjoy this Costa Rican volcanic landscape, what should tourists confirm with a local guide?",
         "choices": [
-          "Only how to change photo colors",
-          "An assurance that every area is freely accessible",
-          "Advice to ignore volcanic activity information",
-          "Available trails, access restrictions and local guide information"
+          "Whether access restrictions can be ignored at the highest point",
+          "Whether entering private land requires no permission",
+          "Whether clearing forest would improve the view",
+          "How to reach designated viewpoints overlooking the mountain and forest"
         ],
-        "explanation": "Local access information and rules help protect visitors and the landscape."
+        "explanation": "Using designated viewpoints helps visitors enjoy the landscape while respecting it."
       }
     },
     "observationJa": "森林の向こうに円錐状の山がそびえる。",
