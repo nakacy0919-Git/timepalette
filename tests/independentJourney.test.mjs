@@ -24,3 +24,9 @@ test('relay permits separate team actions and guest sees only own lane',()=>{
  assert.equal(req(b,'action',{id:'action-b1',action:{type:'roll',round:0,phase:'select',travel:'standard'}}).status,200);
  const s=req(b,'poll').data.snapshot;assert.equal(s.game.turn,1);assert.equal(s.game.race,undefined);assert.equal(s.roll,null);
 });
+
+test('parallel Journey shares pass rule and stops at goal without affecting the other team',()=>{
+ let g=createIndependentRace({...createGame({mode:'journey',pool,limit:8,teamCount:2,journeyGoalRule:'pass',random:()=>.5}),goalIndex:1});
+ const plan={id:12,round:0,values:[5],steps:1,travel:'standard'};g=setRaceRoll(g,0,plan,'pass-action');g=finishRaceRoll(g,0,plan,()=>.5);
+ assert.equal(g.teams[0].position,1);assert.equal(g.teams[0].arrivalRank,1);assert.equal(g.teams[1].position,0);assert.equal(g.teams[1].arrivalRank,undefined);assert.deepEqual(g.arrivals,[0]);assert.equal(raceLane(g,0).journeyGoalRule,'pass');assert.equal(publicGame(g).journeyGoalRule,'pass');
+});
