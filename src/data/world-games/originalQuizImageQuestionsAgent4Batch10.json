@@ -1,0 +1,518 @@
+[
+  {
+    "id": "tp-original-image-agent4-20261210-al-181",
+    "country": "al",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gjirokast%D1%91r_-_roofs.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/al-2.jpg",
+      "sha256": "1d482d3557270484a3dcba4d3aa85cca58e05f4d74ea1d11ec8c82581348ecaf"
+    },
+    "prompt": "しゃしんの いえの やねは、どの ぶぶんを みると かたちを くらべられる？",
+    "choices": [
+      "やねの そとの せん",
+      "いえの なかの かぐ",
+      "いえの ひとの なまえ",
+      "まちの でんわばんごう"
+    ],
+    "correctIndex": 0,
+    "explanation": "やねの そとの せんを みると、かたちや かたむきが わかる。",
+    "translations": {
+      "en": {
+        "prompt": "Which part of the houses lets you compare the shapes of their roofs?",
+        "choices": [
+          "The outlines of the roofs",
+          "The furniture inside",
+          "The residents' names",
+          "The town's phone numbers"
+        ],
+        "explanation": "Roof outlines reveal their shapes and slopes."
+      }
+    },
+    "observationJa": "ジロカストラの やね",
+    "observationEn": "Roofs in Gjirokastër",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Gjirokast%D1%91r_-_roofs.JPG",
+    "photoReview": {
+      "location": "Gjirokaster Albania",
+      "author": "Pudelek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ao-182",
+    "country": "ao",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desfile_Provincial_do_Carnaval_em_Mbanza_Kongo.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ao-2.jpg",
+      "sha256": "60feb5e9ca6dc160cb54d700e100ae7f0dd21b334a9ffe8d9d1b73da2cfd4f49"
+    },
+    "prompt": "写真のようなカーニバルの行列を地域の文化として記録する際、写真と一緒に残すとよい情報は？",
+    "choices": [
+      "参加者全員の銀行口座",
+      "衣装や演目の意味を参加者に聞いた記録",
+      "撮影者の好きな色だけ",
+      "外国の祭りの名前だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "参加者の説明を合わせると、衣装や演目の地域での意味を理解しやすくなる。",
+    "translations": {
+      "en": {
+        "prompt": "What should accompany a photograph of a carnival parade when documenting its local culture?",
+        "choices": [
+          "All participants' bank details",
+          "Participants' explanations of the costumes and performances",
+          "Only the photographer's favorite color",
+          "Only names of foreign festivals"
+        ],
+        "explanation": "Participants' accounts help explain the local meaning of costumes and performances."
+      }
+    },
+    "observationJa": "ンバンザ・コンゴのカーニバル",
+    "observationEn": "Carnival parade in Mbanza Kongo",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Desfile_Provincial_do_Carnaval_em_Mbanza_Kongo.jpg",
+    "photoReview": {
+      "location": "Mbanza Kongo",
+      "author": "André Semeador",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-bn-183",
+    "country": "bn",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bn-2.jpg",
+      "sha256": "b7ed0d1b2506759e0d36029a4ca4b7b40eab8ff6df2bc660dcc2bad9f9261667"
+    },
+    "prompt": "写真の水上集落と日本の陸上住宅地の防災計画を比較する。水上集落で特に調べたい情報は？",
+    "choices": [
+      "家の表札の文字数",
+      "屋根の色の人気順位",
+      "水上の通路や船着き場から安全な場所へ移動する経路",
+      "住民が好きな音楽"
+    ],
+    "correctIndex": 2,
+    "explanation": "水上集落では水上の移動経路を考慮した避難計画が重要になる。日本の住宅地と条件の違いを比較できる。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing disaster plans for this water settlement and a land-based neighborhood in Japan, what is especially important to investigate here?",
+        "choices": [
+          "The number of letters on nameplates",
+          "Roof-color popularity",
+          "Evacuation routes via water walkways or boat landings",
+          "Residents' favorite music"
+        ],
+        "explanation": "Evacuation planning must account for the settlement's water-based transport routes."
+      }
+    },
+    "observationJa": "カンポン・アイールの水上集落",
+    "observationEn": "Kampong Ayer water settlement",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+    "photoReview": {
+      "location": "Kampong Ayer, Brunei in January 2026 (DSCF1416)",
+      "author": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-bw-184",
+    "country": "bw",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bw-2.jpg",
+      "sha256": "47a931090fa4657cf6eecfd6aa2f1fbb1b3b6de47ae73572a3b7b6033512ed14"
+    },
+    "prompt": "しゃしんの どうぶつの からだに ある しまの もようを えいごで なんという？",
+    "choices": [
+      "spots",
+      "scales",
+      "feathers",
+      "stripes"
+    ],
+    "correctIndex": 3,
+    "explanation": "stripes は しまの もよう。シマウマの からだに みられる。",
+    "translations": {
+      "en": {
+        "prompt": "What English word describes the bands on these animals' bodies?",
+        "choices": [
+          "Spots",
+          "Scales",
+          "Feathers",
+          "Stripes"
+        ],
+        "explanation": "Stripes are the bands seen on zebras."
+      }
+    },
+    "observationJa": "オカバンゴ・デルタのシマウマの群れ",
+    "observationEn": "A group of zebras in the Okavango Delta",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+    "photoReview": {
+      "location": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-cg-185",
+    "country": "cg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loxodonta_cyclotis,_Odzala-Kokoua_National_Park,_Republic_of_the_Congo_53146541.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cg-2.jpg",
+      "sha256": "400057ee27cab161b6086f58400c44990ab7fc46ee231bf1b2206c3b06703f91"
+    },
+    "prompt": "写真のゾウのような野生動物が森林内を移動する経路を、動物に近づかずに調べたい。適切な方法は？",
+    "choices": [
+      "複数地点の自動撮影カメラで通過を記録する",
+      "一枚の写真からすべての経路を決める",
+      "森林の外で音楽を流す",
+      "ゾウの体の色だけを比較する"
+    ],
+    "correctIndex": 0,
+    "explanation": "複数地点で時刻付きの画像を集めれば、観察地点間の移動を推定する材料になる。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers investigate the movements of forest elephants like this one without approaching them?",
+        "choices": [
+          "Record passages using camera traps at multiple locations",
+          "Infer every route from a single photograph",
+          "Play music outside the forest",
+          "Compare only body colors"
+        ],
+        "explanation": "Time-stamped camera-trap records can help infer movements between observation points."
+      }
+    },
+    "observationJa": "森林のマルミミゾウ",
+    "observationEn": "Forest elephant in Odzala-Kokoua",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Loxodonta_cyclotis,_Odzala-Kokoua_National_Park,_Republic_of_the_Congo_53146541.jpg",
+    "photoReview": {
+      "location": "Loxodonta cyclotis, Odzala-Kokoua National Park, Republic of the Congo 53146541",
+      "author": "(c) John P Friel, some rights reserved (CC BY)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-cm-186",
+    "country": "cm",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_herd_of_Camels_off_the_Northern_part_of_the_Waza_National_Park_03.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cm-2.jpg",
+      "sha256": "7cd3f08bda24939fd7d085b17bd22b468c8e761411d815abe9c41201a4f02d59"
+    },
+    "prompt": "写真のようなラクダの群れを紹介する英語の表現として適切なのは？",
+    "choices": [
+      "a flock of fish",
+      "a herd of camels",
+      "a school of trees",
+      "a pair of clouds"
+    ],
+    "correctIndex": 1,
+    "explanation": "herd はラクダや牛などの動物の群れを表す。",
+    "translations": {
+      "en": {
+        "prompt": "Which English phrase describes the group of animals in the photograph?",
+        "choices": [
+          "A flock of fish",
+          "A herd of camels",
+          "A school of trees",
+          "A pair of clouds"
+        ],
+        "explanation": "A herd is a group of animals such as camels or cattle."
+      }
+    },
+    "observationJa": "カメルーン北部のラクダの群れ",
+    "observationEn": "A herd of camels near Waza National Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:A_herd_of_Camels_off_the_Northern_part_of_the_Waza_National_Park_03.jpg",
+    "photoReview": {
+      "location": "A herd of Camels off the Northern part of the Waza National Park 03",
+      "author": "Adesolive",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-ci-187",
+    "country": "ci",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Restaurant_in_Yamoussoukro_C%C3%B4te_d%27Ivoire_(5).JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ci-2.jpg",
+      "sha256": "c17f2cbcddce57706a7efa1e59333079bd617ab64f3a4f2ab4d53ceaeeaa50d5"
+    },
+    "prompt": "写真の料理について、現地の生徒に食文化を尋ねる質問として適切なのは？",
+    "choices": [
+      "誰でも毎日これを食べるよね？",
+      "日本の料理のほうが良いよね？",
+      "この料理の材料や、よく食べる場面を教えてくれますか？",
+      "この写真だけで国全体の食事が分かるよね？"
+    ],
+    "correctIndex": 2,
+    "explanation": "材料や食べる場面を尋ねると、決めつけずに生活文化を学べる。",
+    "translations": {
+      "en": {
+        "prompt": "Which question would help you learn about this photographed meal from a local student?",
+        "choices": [
+          "Everyone eats this every day, right?",
+          "Japanese food is better, right?",
+          "Could you tell me its ingredients and when people often eat it?",
+          "This one photo tells us everything about national diets, right?"
+        ],
+        "explanation": "Asking about ingredients and occasions supports learning without stereotypes."
+      }
+    },
+    "observationJa": "ヤムスクロの飲食店の料理",
+    "observationEn": "Food in a restaurant in Yamoussoukro",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Restaurant_in_Yamoussoukro_C%C3%B4te_d%27Ivoire_(5).JPG",
+    "photoReview": {
+      "location": "Restaurant in Yamoussoukro Côte d'Ivoire (5)",
+      "author": "Hanay",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-cv-188",
+    "country": "cv",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Football_on_a_beach_in_Cidade_Velha,_Cabo_Verde.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cv-2.jpg",
+      "sha256": "a297b98cce9dcf06a61018c344aea62c8c8e015dc1e9e6933a08820eb02ca852"
+    },
+    "prompt": "しゃしんの はまべの すなの いろは、どれに ちかい？",
+    "choices": [
+      "まっしろ",
+      "あかるい ピンク",
+      "あお",
+      "くろっぽい いろ"
+    ],
+    "correctIndex": 3,
+    "explanation": "この はまべには くろっぽい すなが みられる。",
+    "translations": {
+      "en": {
+        "prompt": "What color is the sand on this beach closest to?",
+        "choices": [
+          "Pure white",
+          "Bright pink",
+          "Blue",
+          "Dark or blackish"
+        ],
+        "explanation": "The photograph shows a dark-sand beach."
+      }
+    },
+    "observationJa": "シダーデ・ヴェーリャの黒い砂浜",
+    "observationEn": "Black-sand beach in Cidade Velha",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Football_on_a_beach_in_Cidade_Velha,_Cabo_Verde.jpg",
+    "photoReview": {
+      "location": "Football on a beach in Cidade Velha, Cabo Verde",
+      "author": "Loulesanggg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-dm-189",
+    "country": "dm",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trafalgar_Falls_at_Morne_Trois_Pitons_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dm-2.jpg",
+      "sha256": "09daf3290fb868c982a982cafe5a51207d887235ec6a28667ddacc66dea9bedb"
+    },
+    "prompt": "写真のような滝の下で、流れ落ちる水が岩を削り続けると、長い時間のうちにどんな地形ができることがある？",
+    "choices": [
+      "滝つぼ",
+      "砂漠の砂丘",
+      "サンゴ礁",
+      "氷河の表面"
+    ],
+    "correctIndex": 0,
+    "explanation": "落下する水や流される石による侵食で滝つぼが形成されることがある。",
+    "translations": {
+      "en": {
+        "prompt": "What landform can develop over time where falling water erodes rock below a waterfall?",
+        "choices": [
+          "A plunge pool",
+          "A desert dune",
+          "A coral reef",
+          "A glacier surface"
+        ],
+        "explanation": "Falling water and carried sediment can erode a plunge pool."
+      }
+    },
+    "observationJa": "トラファルガー滝",
+    "observationEn": "Trafalgar Falls",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Trafalgar_Falls_at_Morne_Trois_Pitons_National_Park.jpg",
+    "photoReview": {
+      "location": "Trafalgar Falls",
+      "author": "Nelro (talk)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-do-190",
+    "country": "do",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahia_de_las_Aguilas.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/do-2.jpg",
+      "sha256": "457a23a6233667ade69ae6f05ade0672bd397747dffb20a7804adcb0736ea87e"
+    },
+    "prompt": "写真の海岸と日本の沖縄の海岸について、海洋ごみがどこから来るか共同研究する。どの調査を共通にすると比較しやすい？",
+    "choices": [
+      "各自が好きな写真だけを選ぶ",
+      "同じ長さの海岸でごみの種類と個数を記録する",
+      "国の面積だけを調べる",
+      "旅行者の国籍だけを記録する"
+    ],
+    "correctIndex": 1,
+    "explanation": "調査区間と記録方法をそろえると、海岸間のごみの種類や量を比較できる。",
+    "translations": {
+      "en": {
+        "prompt": "Students compare marine litter on this coast and a beach in Okinawa, Japan. Which shared method supports comparison?",
+        "choices": [
+          "Choose only favorite photographs",
+          "Record litter types and counts along equal lengths of shore",
+          "Look up only national land areas",
+          "Record only tourists' nationalities"
+        ],
+        "explanation": "Standardized survey lengths and recording methods make comparisons more meaningful."
+      }
+    },
+    "observationJa": "バイア・デ・ラス・アギラスの海岸",
+    "observationEn": "Bahía de las Águilas coast",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bahia_de_las_Aguilas.jpg",
+    "photoReview": {
+      "location": "Bahía de las Águilas",
+      "author": "Scmjht",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-er-191",
+    "country": "er",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Massawa_Eritrea.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/er-2.jpg",
+      "sha256": "fc111d5065ecfe4864cdd801f9997fd1f40da5ab5eafd2d88ada7e6ea8796d49"
+    },
+    "prompt": "しゃしんは マッサワの ゆうがたの うみです。ゆうがたの あとに くるのは いつ？",
+    "choices": [
+      "あさ",
+      "ひる",
+      "よる",
+      "ひるまえ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ゆうがたの あとは よるに なる。",
+    "translations": {
+      "en": {
+        "prompt": "This is an evening photograph of the sea in Massawa. What comes after evening?",
+        "choices": [
+          "Morning",
+          "Noon",
+          "Night",
+          "Late morning"
+        ],
+        "explanation": "Night follows evening."
+      }
+    },
+    "observationJa": "マッサワの夕方の海岸",
+    "observationEn": "Evening on the Red Sea shore in Massawa",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Massawa_Eritrea.jpg",
+    "photoReview": {
+      "location": "Historic Massawa",
+      "author": "Clay Gilliland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent4-20261210-gy-192",
+    "country": "gy",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iwokrama_Rainforest,_Guyana_(12178909973).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gy-2.jpg",
+      "sha256": "a1488d470edf8907d09517b33f4f03649ea26df06c0a7e5cc0fab68a6f3bf377"
+    },
+    "prompt": "写真のような森林で、樹冠に暮らす動物と地面近くに暮らす動物を比較する。観察方法として最も適切なのは？",
+    "choices": [
+      "地面だけを観察する",
+      "昼間の一枚の写真だけで判断する",
+      "樹木の名前だけを調べる",
+      "高さの異なる地点で同じ時間帯・同じ観察努力で記録する"
+    ],
+    "correctIndex": 3,
+    "explanation": "森林の垂直方向の違いを比較するには、異なる高さで条件をそろえた観察が必要になる。",
+    "translations": {
+      "en": {
+        "prompt": "How should researchers compare canopy animals with animals near the forest floor in a rainforest like this?",
+        "choices": [
+          "Observe only the ground",
+          "Use just one daytime photograph",
+          "List only tree names",
+          "Record at different heights with comparable timing and survey effort"
+        ],
+        "explanation": "Standardized observations at different heights support comparisons of forest layers."
+      }
+    },
+    "observationJa": "イウォクラマの熱帯雨林",
+    "observationEn": "Iwokrama rainforest",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Iwokrama_Rainforest,_Guyana_(12178909973).jpg",
+    "photoReview": {
+      "location": "Iwokrama Forest",
+      "author": "M M from Switzerland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]
