@@ -1,0 +1,518 @@
+[
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bh-025",
+    "country": "bh",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_March_2015.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bh-2.jpg",
+      "sha256": "762e3777f2b392bfbb34d3558934b45302c5b86ab07482e016a114a47e335ace"
+    },
+    "prompt": "バーレーンの写真では古い城壁の向こうに現代的な高層建物が見える。高層建物がいつ増えたのかを調べるには、どの資料が最適？",
+    "choices": [
+      "現在の高層建物の外壁の色一覧",
+      "撮影日不明の街並み写真一枚",
+      "年代が分かる同じ方向の街並み写真",
+      "現在の城壁の高さの測定値"
+    ],
+    "correctIndex": 2,
+    "explanation": "年代の明らかな写真を時系列で比較すると、街並みの変化を確認できます。",
+    "translations": {
+      "en": {
+        "prompt": "Modern high-rise buildings appear beyond the old fort walls in this Bahrain photo. Which evidence would best establish when the skyline grew?",
+        "choices": [
+          "A list of current high-rise exterior colors",
+          "One undated cityscape photograph",
+          "Dated cityscape photographs facing the same direction",
+          "Current measurements of the fort walls"
+        ],
+        "explanation": "Comparing dated photographs chronologically helps establish how the skyline changed."
+      }
+    },
+    "observationJa": "城壁の右奥に現代的な高層建物が見える。",
+    "observationEn": "Modern high-rise buildings appear behind the fort on the right.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_March_2015.JPG",
+    "photoReview": {
+      "location": "Bahrain Fort March 2015",
+      "author": "Martin Falbisoner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bj-026",
+    "country": "bj",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Palaces_of_Abomey-133466.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bj-2.jpg",
+      "sha256": "40ba6d2feabae1cec55480443978850c499f2a8ae43479392bd7ccaac7d30a41"
+    },
+    "prompt": "ベナンの この しゃしんで、ひだりの ふたりの ふくに みられる とくちょうは？",
+    "choices": [
+      "おなじ しろい シャツ",
+      "むじの あおい ジーンズ",
+      "おなじ くろい コート",
+      "いろや もようの ある ぬの"
+    ],
+    "correctIndex": 3,
+    "explanation": "ふたりは それぞれ ちがう いろや もようの ふくを きています。",
+    "translations": {
+      "en": {
+        "prompt": "What feature do the clothes of the two people on the left in this Benin photo share?",
+        "choices": [
+          "Matching white shirts",
+          "Plain blue jeans",
+          "Matching black coats",
+          "Colorful patterned fabric"
+        ],
+        "explanation": "The two people wear clothing with different colorful patterns."
+      }
+    },
+    "observationJa": "ひだりの ふたりの ふくに いろいろな もようが ある。",
+    "observationEn": "The clothing of the two people on the left has colorful patterns.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Palaces_of_Abomey-133466.jpg",
+    "photoReview": {
+      "location": "Abomey royal palaces Benin",
+      "author": "Karalyn Monteil",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bt-027",
+    "country": "bt",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bt-2.jpg",
+      "sha256": "c8e3389e15dc6a4da8f809626bdc44ca2911a7222cf757c991a151f1c7a48074"
+    },
+    "prompt": "ブータンの寺院の写真で、右奥の山の斜面と寺院のすぐ背後の斜面を比べると、地表の特徴はどう違う？",
+    "choices": [
+      "右奥は森林が広がり、寺院の背後は岩肌が目立つ",
+      "右奥は岩肌が広がり、寺院の背後は一面の森林",
+      "両方とも砂丘で覆われている",
+      "両方とも建物が密集している"
+    ],
+    "correctIndex": 0,
+    "explanation": "右奥には木々が密集する斜面があり、寺院の背後にはむき出しの岩壁が見えます。",
+    "translations": {
+      "en": {
+        "prompt": "How does the slope on the far right of this Bhutanese monastery photo differ from the slope directly behind the buildings?",
+        "choices": [
+          "The far slope is forested, while exposed rock dominates behind the buildings",
+          "The far slope is bare rock, while dense forest covers the area behind the buildings",
+          "Both slopes are covered in sand dunes",
+          "Both slopes are densely built up"
+        ],
+        "explanation": "Dense trees cover the distant slope, while an exposed rock face rises behind the monastery."
+      }
+    },
+    "observationJa": "右奥の山には森林があり、寺院の背後には岩壁がある。",
+    "observationEn": "Forest covers the distant slope, and a rock face rises behind the monastery.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+    "photoReview": {
+      "location": "Paro Taktsang, Bhutan (edited)",
+      "author": "Original:  Nina R from Africa\n\nDerivative work:  UnpetitproleX",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-ga-028",
+    "country": "ga",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loango_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ga-1.jpg",
+      "sha256": "f6400ac7e38cce08fb8628ae25899821ed9079f5a42ffa637616bbf4380b7411"
+    },
+    "prompt": "ガボンの この しゃしんで、どうぶつたちの すぐ そばに ある ふたつの しぜんの ばしょは？",
+    "choices": [
+      "さばくの すなおかと かれた かわ",
+      "みどりの くさちと すなはま",
+      "ゆきの やまと こおった みずうみ",
+      "かわの なかと いわの どうくつ"
+    ],
+    "correctIndex": 1,
+    "explanation": "くさの ある ばしょと、なみが くる すなはまが となりあっています。",
+    "translations": {
+      "en": {
+        "prompt": "Which two natural areas are next to the animals in this Gabon photograph?",
+        "choices": [
+          "A desert dune and a dry riverbed",
+          "Green grassland and a sandy beach",
+          "A snowy mountain and a frozen lake",
+          "A river and a rocky cave"
+        ],
+        "explanation": "Grassy ground lies next to a sandy beach where waves reach the shore."
+      }
+    },
+    "observationJa": "どうぶつの そばに くさと すなはまと うみが ある。",
+    "observationEn": "Grass, a sandy beach and the sea are visible beside the animals.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Loango_National_Park.jpg",
+    "photoReview": {
+      "location": "Loango National Park",
+      "author": "Emailsson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-gm-029",
+    "country": "gm",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gambia_abuko_004.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gm-2.jpg",
+      "sha256": "94224a34e20d9436f77853e2544b4e0c10160d6c28fe614d48e285e62bbb7979"
+    },
+    "prompt": "ガンビアの保護区の写真で、浅い水たまりの近くに植物が生えています。土壌の水分と植物の分布の関係を調べるとき、最も適切な調査は？",
+    "choices": [
+      "乾いた地点だけで気温を一回測る",
+      "水面の色だけを複数回撮影する",
+      "水際から異なる距離の複数地点で土壌水分と植物の種類を記録する",
+      "水際の一地点で植物の名前だけを記録する"
+    ],
+    "correctIndex": 2,
+    "explanation": "水際からの距離が異なる地点で両方の情報を記録すると、関連を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "In this Gambian reserve, plants grow near a shallow pool. Which study would best examine the relationship between soil moisture and plant distribution?",
+        "choices": [
+          "Measure air temperature once at a dry site only",
+          "Photograph only the color of the water several times",
+          "Record soil moisture and plant types at several distances from the water",
+          "Record plant names at just one point beside the water"
+        ],
+        "explanation": "Recording both variables at points at different distances helps investigate their relationship."
+      }
+    },
+    "observationJa": "浅い水たまりと周辺の緑の植物が見える。",
+    "observationEn": "A shallow pool and green vegetation around it are visible.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Gambia_abuko_004.jpg",
+    "photoReview": {
+      "location": "Abuko Nature Reserve",
+      "author": "Atamari",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-kg-030",
+    "country": "kg",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(42812885110).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kg-2.jpg",
+      "sha256": "e047fdd61a052ea6d648fc8edf07c0326aae5ca09ec140f435aca715eb82edda"
+    },
+    "prompt": "キルギスの湖の写真を英語で説明するとき、木と山の位置関係に合う文は？",
+    "choices": [
+      "The mountains are in the foreground, and the trees are across the lake.",
+      "The trees are growing on the mountain peaks.",
+      "The mountains are hidden behind the trees completely.",
+      "The trees are in the foreground, and the mountains are in the distance."
+    ],
+    "correctIndex": 3,
+    "explanation": "in the foreground は手前、in the distance は遠くを表します。",
+    "translations": {
+      "en": {
+        "prompt": "Which English sentence matches the positions of the trees and mountains in this Kyrgyz lake photo?",
+        "choices": [
+          "The mountains are in the foreground, and the trees are across the lake.",
+          "The trees are growing on the mountain peaks.",
+          "The mountains are hidden behind the trees completely.",
+          "The trees are in the foreground, and the mountains are in the distance."
+        ],
+        "explanation": "In the foreground means near the viewer; in the distance means far away."
+      }
+    },
+    "observationJa": "手前に木、湖の向こうに山が見える。",
+    "observationEn": "Trees are near the viewer, and mountains appear beyond the lake.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(42812885110).jpg",
+    "photoReview": {
+      "location": "Lake Issyk-Kul",
+      "author": "Ninara from Helsinki, Finland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-kz-031",
+    "country": "kz",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petroglyphs_in_Tamgaly,_Kazakhstan_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kz-2.jpg",
+      "sha256": "adb541f40c170d6e60984fd59e634fb4415dd75188bedf66070540a44e84b8cc"
+    },
+    "prompt": "カザフスタンの岩面に残る動物の図像を歴史資料として使う場合、この写真だけからは判断できないことは？",
+    "choices": [
+      "図像を作った人々の正確な意図",
+      "岩面に描かれた動物の輪郭",
+      "図像が岩の表面にあること",
+      "頭部に角のような線があること"
+    ],
+    "correctIndex": 0,
+    "explanation": "図像の意味や制作者の意図を確かめるには、考古学的な資料や比較研究が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "When using the animal image on this Kazakh rock surface as historical evidence, what cannot be established from this photo alone?",
+        "choices": [
+          "The exact intentions of the people who made the image",
+          "The outline of an animal on the rock",
+          "That the image is on a rock surface",
+          "That horn-like lines appear near the head"
+        ],
+        "explanation": "Establishing meaning or intent requires archaeological evidence and comparative research."
+      }
+    },
+    "observationJa": "岩の表面に角のような線のある動物の図像が残る。",
+    "observationEn": "An animal image with horn-like lines remains on a rock surface.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Petroglyphs_in_Tamgaly,_Kazakhstan_01.jpg",
+    "photoReview": {
+      "location": "Petroglyphs of Tamgaly",
+      "author": "Ninaras",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-lk-032",
+    "country": "lk",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160124_Sri_Lanka_3805_Sigiriya_sRGB_(25144199213).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lk-2.jpg",
+      "sha256": "2d05be3a312a8f0553b1085165c196741ff18a925514ee232ba0dccbde21a89f"
+    },
+    "prompt": "スリランカの史跡の細い階段に多くの見学者がいる。日本の山城跡などでも共通して有効な混雑対策は？",
+    "choices": [
+      "狭い区間に集合写真の撮影場所を設ける",
+      "混雑時の入場人数を調整し、安全な通行方法を案内する",
+      "階段の途中で全員に長時間立ち止まるよう案内する",
+      "上り下りの人数を把握せず入場を続ける"
+    ],
+    "correctIndex": 1,
+    "explanation": "狭い通路では混雑を調整し、安全な通行を促すことが文化財保護と見学者の安全につながります。",
+    "translations": {
+      "en": {
+        "prompt": "Many visitors are using a narrow staircase at this Sri Lankan historic site. Which crowd-management measure would also be useful at Japanese mountain castle ruins?",
+        "choices": [
+          "Place a group-photo spot in the narrow section",
+          "Manage admission during busy periods and guide visitors on safe passage",
+          "Ask everyone to stop for a long time halfway up the stairs",
+          "Continue admission without monitoring ascending and descending visitors"
+        ],
+        "explanation": "Managing congestion and guiding safe passage help protect both visitors and heritage sites."
+      }
+    },
+    "observationJa": "狭い階段に多くの見学者が並んでいる。",
+    "observationEn": "Many visitors line a narrow staircase.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:20160124_Sri_Lanka_3805_Sigiriya_sRGB_(25144199213).jpg",
+    "photoReview": {
+      "location": "20160124 Sri Lanka 3805 Sigiriya sRGB (25144199213)",
+      "author": "Dan Lundberg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-lv-033",
+    "country": "lv",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Riga_panorama.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lv-2.jpg",
+      "sha256": "e6437e8ff859ca1004554a011a05519d49f69177fc90f5ec9e5cc88b0db88176"
+    },
+    "prompt": "ラトビアのリガの写真に見える橋で、平日の朝夕の交通量を公平に比較する方法は？",
+    "choices": [
+      "朝はこの橋、夕方は別の橋で数える",
+      "最も混雑した朝と最も空いた夕方だけを選ぶ",
+      "複数の平日に朝夕それぞれ同じ長さの時間で車両を数える",
+      "朝は1時間、夕方は5分だけ数えて台数をそのまま比べる"
+    ],
+    "correctIndex": 2,
+    "explanation": "観測する橋、時間の長さ、曜日の条件をそろえると、時間帯による差を比較しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "How could you fairly compare weekday morning and evening traffic on the bridge visible in this Riga photograph?",
+        "choices": [
+          "Count on this bridge in the morning and a different bridge in the evening",
+          "Select only the busiest morning and quietest evening",
+          "Count vehicles for equal periods in the morning and evening on several weekdays",
+          "Count for an hour in the morning and five minutes in the evening and compare raw totals"
+        ],
+        "explanation": "Using the same bridge, observation duration and comparable days improves the time-of-day comparison."
+      }
+    },
+    "observationJa": "川を渡る橋の上に車両が見える。",
+    "observationEn": "Vehicles are visible on a bridge crossing the river.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Riga_panorama.jpg",
+    "photoReview": {
+      "location": "Old Riga panorama",
+      "author": "Kārlis Kalviškis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-mu-034",
+    "country": "mu",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Morne_Brabant_Mauritius_with_Car_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mu-2.jpg",
+      "sha256": "ab64f4f51a4047eec012c820539a3c75c6628387be692f3fa55827c088f67acf"
+    },
+    "prompt": "モーリシャスの山のふもとに車が並んでいる。日本の人気登山口でも、車の集中を減らすために考えられる方法は？",
+    "choices": [
+      "すべての車を登山口のすぐ前に集める",
+      "公共交通の案内を取り除く",
+      "車の到着時刻を全員同じに指定する",
+      "離れた駐車場と登山口を結ぶ乗合交通を用意する"
+    ],
+    "correctIndex": 3,
+    "explanation": "乗合交通を活用すれば、登山口付近に入る車を減らすことができます。",
+    "translations": {
+      "en": {
+        "prompt": "Cars are parked at the foot of this mountain in Mauritius. Which measure could also reduce car congestion at popular Japanese trailheads?",
+        "choices": [
+          "Direct every car to the immediate trailhead",
+          "Remove information about public transport",
+          "Require every vehicle to arrive at the same time",
+          "Provide shared transport linking a remote parking area to the trailhead"
+        ],
+        "explanation": "Shared transport can reduce the number of cars arriving directly at a trailhead."
+      }
+    },
+    "observationJa": "岩山のふもとに多くの車が駐車している。",
+    "observationEn": "Many cars are parked at the foot of a rocky mountain.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Morne_Brabant_Mauritius_with_Car_Park.jpg",
+    "photoReview": {
+      "location": "Le Morne Brabant Mauritius with Car Park",
+      "author": "AmyAbroad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-sk-035",
+    "country": "sk",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bansk%C3%A1_%C5%A0tiavnica_(Bansk%C3%A1_%C5%A0tiavnica_(Schemnitz,_Selmecb%C3%A1nya)_-_old_synagogue.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sk-2.jpg",
+      "sha256": "f29055c90a37e7be73113faaa69e4087b9a5cabc133850071001428f0dcf99c0"
+    },
+    "prompt": "スロバキアの この たてものの いりぐちに はいる まえに、あしもとで のぼる ものは？",
+    "choices": [
+      "いしの だん",
+      "きの はし",
+      "すなの さか",
+      "てつの はしご"
+    ],
+    "correctIndex": 0,
+    "explanation": "とびらの まえには いしの だんが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What do people step up onto before entering this building in Slovakia?",
+        "choices": [
+          "Stone steps",
+          "A wooden bridge",
+          "A sandy slope",
+          "A metal ladder"
+        ],
+        "explanation": "There are stone steps in front of the door."
+      }
+    },
+    "observationJa": "とびらの したに いしの だんが ある。",
+    "observationEn": "Stone steps are visible below the door.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bansk%C3%A1_%C5%A0tiavnica_(Bansk%C3%A1_%C5%A0tiavnica_(Schemnitz,_Selmecb%C3%A1nya)_-_old_synagogue.jpg",
+    "photoReview": {
+      "location": "Banská Štiavnica (Banská Štiavnica (Schemnitz, Selmecbánya) - old synagogue",
+      "author": "Pudelek (Marcin Szala)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-tj-036",
+    "country": "tj",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iskander-kul,_Tajikistan.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tj-2.jpg",
+      "sha256": "013c90f640016f733c9ea7024ba3422bdadde92f8be15f0724a0bcb60e7bd2da"
+    },
+    "prompt": "タジキスタンの しゃしんで、みずうみの まわりの けしきを えいごで いうと？",
+    "choices": [
+      "Snow-covered streets and shops",
+      "High mountains and green trees",
+      "Tall buildings and busy roads",
+      "Flat fields and windmills"
+    ],
+    "correctIndex": 1,
+    "explanation": "みずうみの おくに たかい やま、てまえに みどりの きが みえます。",
+    "translations": {
+      "en": {
+        "prompt": "Which English phrase describes the landscape around the lake in this Tajikistan photo?",
+        "choices": [
+          "Snow-covered streets and shops",
+          "High mountains and green trees",
+          "Tall buildings and busy roads",
+          "Flat fields and windmills"
+        ],
+        "explanation": "High mountains are behind the lake, with green trees in the foreground."
+      }
+    },
+    "observationJa": "みずうみの まわりに やまや きが ある。",
+    "observationEn": "Mountains and trees surround the lake.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Iskander-kul,_Tajikistan.JPG",
+    "photoReview": {
+      "location": "Iskander-kul, Tajikistan",
+      "author": "Rjruiziii",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]

@@ -1,0 +1,1550 @@
+[
+  {
+    "id": "tp-original-image-agent3-evening-20261210-is-037",
+    "country": "is",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vatnaj%C3%B6kull_Iceland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/is-2.jpg",
+      "sha256": "7438ac9ce12f75a35f86cdedbddd68ef112fb34e994b049d111bf517f9f49fec"
+    },
+    "prompt": "アイスランドの しゃしんの ひとが きている ふくに あう えいごは？",
+    "choices": [
+      "Warm winter clothes",
+      "A light summer dress",
+      "A swimming costume",
+      "A short-sleeved shirt"
+    ],
+    "correctIndex": 0,
+    "explanation": "ゆきの ある ばしょで、からだを おおう あたたかそうな ふくを きています。",
+    "translations": {
+      "en": {
+        "prompt": "Which English phrase matches the person's clothing in this Icelandic photo?",
+        "choices": [
+          "Warm winter clothes",
+          "A light summer dress",
+          "A swimming costume",
+          "A short-sleeved shirt"
+        ],
+        "explanation": "The person wears clothing that covers the body in snowy surroundings."
+      }
+    },
+    "observationJa": "雪の斜面に防寒着を着た人が立つ。",
+    "observationEn": "A person in cold-weather clothing stands on a snowy slope.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Vatnaj%C3%B6kull_Iceland.jpg",
+    "photoReview": {
+      "location": "Vatnajökull National Park",
+      "author": "Juhászlegeny",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-is-038",
+    "country": "is",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vatnaj%C3%B6kull_Iceland.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/is-2.jpg",
+      "sha256": "7438ac9ce12f75a35f86cdedbddd68ef112fb34e994b049d111bf517f9f49fec"
+    },
+    "prompt": "この雪山で一日の雪面温度の変化を調べるとき、どの記録が最も役立つ？",
+    "choices": [
+      "午後の風景写真一枚",
+      "同じ地点で一定間隔に測った雪面温度",
+      "朝の気温一回だけ",
+      "異なる山の標高一覧"
+    ],
+    "correctIndex": 1,
+    "explanation": "地点と測定方法をそろえ、時刻ごとに記録すると変化を比較できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which record would best show how the snow surface temperature changes during a day here?",
+        "choices": [
+          "One afternoon landscape photo",
+          "Snow surface temperatures measured at regular intervals at one site",
+          "One morning air temperature reading",
+          "A list of elevations of different mountains"
+        ],
+        "explanation": "Regular measurements at a fixed site allow changes over time to be compared."
+      }
+    },
+    "observationJa": "雪の斜面に防寒着を着た人が立つ。",
+    "observationEn": "A person in cold-weather clothing stands on a snowy slope.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Vatnaj%C3%B6kull_Iceland.jpg",
+    "photoReview": {
+      "location": "Vatnajökull National Park",
+      "author": "Juhászlegeny",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-no-039",
+    "country": "no",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_Norwegian_Fjords_%E2%80%93_Geirangerfjord_and_N%C3%A6r%C3%B8yfjord-113748.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/no-2.jpg",
+      "sha256": "18927cadaf08d445163f253816364eac7159357a82949cbfc620a45305c0c661"
+    },
+    "prompt": "ノルウェーのフィヨルドの写真から水深を正確に決められない理由は？",
+    "choices": [
+      "水面の色で水深が完全に決まるから",
+      "写真に雲があると水深が一定になるから",
+      "水中の地形と距離の尺度が見えないため",
+      "岩壁が急であれば必ず水深も同じだから"
+    ],
+    "correctIndex": 2,
+    "explanation": "水深の測定には測深データなどが必要で、景観写真だけでは判断できません。",
+    "translations": {
+      "en": {
+        "prompt": "Why can the water depth of this Norwegian fjord not be determined accurately from the photograph?",
+        "choices": [
+          "Water color completely determines depth",
+          "Clouds make water depth constant",
+          "The underwater terrain and a depth scale are not visible",
+          "Steep cliffs always have the same depth below them"
+        ],
+        "explanation": "Depth measurements require bathymetric data or similar evidence, not just a landscape photograph."
+      }
+    },
+    "observationJa": "急な岩壁と森林の斜面の間に水面が広がる。",
+    "observationEn": "Water extends between steep rock faces and wooded slopes.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:West_Norwegian_Fjords_%E2%80%93_Geirangerfjord_and_N%C3%A6r%C3%B8yfjord-113748.jpg",
+    "photoReview": {
+      "location": "West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113748",
+      "author": "Vesna Vujicic-Lugassy",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-no-040",
+    "country": "no",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_Norwegian_Fjords_%E2%80%93_Geirangerfjord_and_N%C3%A6r%C3%B8yfjord-113748.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/no-2.jpg",
+      "sha256": "18927cadaf08d445163f253816364eac7159357a82949cbfc620a45305c0c661"
+    },
+    "prompt": "ノルウェーの しゃしんで、ひだりの やまと みぎの やまを くらべると、みどりの きが おおく みえるのは どちら？",
+    "choices": [
+      "ひだりの やま",
+      "どちらにも きは ない",
+      "どちらも ぜんぶ ゆき",
+      "みぎの やま"
+    ],
+    "correctIndex": 3,
+    "explanation": "みぎの しゃめんに みどりの きが ひろがり、ひだりには むきだしの いわが おおく みえます。",
+    "translations": {
+      "en": {
+        "prompt": "Comparing the mountains on the left and right in this Norwegian photo, which side appears more densely covered with green trees?",
+        "choices": [
+          "The mountain on the left",
+          "Neither side has trees",
+          "Both sides are entirely snowy",
+          "The mountain on the right"
+        ],
+        "explanation": "Green trees cover much of the right slope, while more exposed rock is visible on the left."
+      }
+    },
+    "observationJa": "急な岩壁と森林の斜面の間に水面が広がる。",
+    "observationEn": "Water extends between steep rock faces and wooded slopes.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:West_Norwegian_Fjords_%E2%80%93_Geirangerfjord_and_N%C3%A6r%C3%B8yfjord-113748.jpg",
+    "photoReview": {
+      "location": "West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113748",
+      "author": "Vesna Vujicic-Lugassy",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-rw-041",
+    "country": "rw",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyungwe_National_Park,_Rwanda.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/rw-1.jpg",
+      "sha256": "478f93c14506d2494fdee08e7855c786d5a5b0e98bdc8128bc15b32958d5002e"
+    },
+    "prompt": "ルワンダの森林を訪れる学習旅行で、現地ガイドから森と地域の暮らしの関係を学ぶために適した質問は？",
+    "choices": [
+      "地域の人は森の保全にどのように関わっていますか",
+      "この国の人は全員同じ仕事ですか",
+      "この写真だけで全住民の生活が分かりますか",
+      "森の名前を知らなくても説明は不要ですか"
+    ],
+    "correctIndex": 0,
+    "explanation": "地域の人の具体的な役割を聞くことで、保全と生活の関係を学べます。",
+    "translations": {
+      "en": {
+        "prompt": "Which question would help students learn from a local guide about how this Rwandan forest relates to community life?",
+        "choices": [
+          "How do local people take part in forest conservation?",
+          "Does everyone in this country do the same job?",
+          "Can this photo tell us everything about local life?",
+          "Is there no need to explain the forest if we do not know its name?"
+        ],
+        "explanation": "Asking about specific local roles helps connect conservation with community life."
+      }
+    },
+    "observationJa": "森林が幾重もの山の斜面を覆っている。",
+    "observationEn": "Forest covers successive mountain slopes.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Nyungwe_National_Park,_Rwanda.jpg",
+    "photoReview": {
+      "location": "Nyungwe National Park",
+      "author": "travelmag.com",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-rw-042",
+    "country": "rw",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyungwe_National_Park,_Rwanda.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/rw-1.jpg",
+      "sha256": "478f93c14506d2494fdee08e7855c786d5a5b0e98bdc8128bc15b32958d5002e"
+    },
+    "prompt": "ルワンダの森林と日本の山地の森林で、降雨後の土砂流出を比較する共同研究を行う。比較条件として重要なのは？",
+    "choices": [
+      "面積を記録せず土砂の総量だけを比べる",
+      "降雨量・斜面の傾斜・植生を記録する",
+      "国旗の色をそろえる",
+      "森林の名称の長さをそろえる"
+    ],
+    "correctIndex": 1,
+    "explanation": "土砂流出には降雨、斜面、植生などが関係するので条件を記録します。",
+    "translations": {
+      "en": {
+        "prompt": "For a joint study of sediment runoff after rain in Rwandan and Japanese mountain forests, which comparison conditions matter most?",
+        "choices": [
+          "Compare total sediment without recording area",
+          "Record rainfall, slope gradient and vegetation",
+          "Match national flag colors",
+          "Match forest name lengths"
+        ],
+        "explanation": "Rainfall, slope and vegetation affect runoff, so these conditions should be recorded."
+      }
+    },
+    "observationJa": "森林が幾重もの山の斜面を覆っている。",
+    "observationEn": "Forest covers successive mountain slopes.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Nyungwe_National_Park,_Rwanda.jpg",
+    "photoReview": {
+      "location": "Nyungwe National Park",
+      "author": "travelmag.com",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-ug-043",
+    "country": "ug",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rwenzori_Mountains_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ug-2.jpg",
+      "sha256": "e599b72ae5eff143ad0c99cc0fd7fb0fc271c57b98f6fcc4c7740ef5b56d30f3"
+    },
+    "prompt": "ウガンダの この しゃしんで、やまと やまの あいだの ひくく なった ところは なに？",
+    "choices": [
+      "しま",
+      "すなはま",
+      "たに",
+      "みさき"
+    ],
+    "correctIndex": 2,
+    "explanation": "やまと やまの あいだの ひくい ところを たに と いいます。",
+    "translations": {
+      "en": {
+        "prompt": "What is the low area between the mountains in this Ugandan photograph called?",
+        "choices": [
+          "An island",
+          "A beach",
+          "A valley",
+          "A cape"
+        ],
+        "explanation": "A low area between mountains is called a valley."
+      }
+    },
+    "observationJa": "険しい山々と岩の斜面、谷の植生が見える。",
+    "observationEn": "Rugged mountains, rocky slopes and valley vegetation are visible.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Rwenzori_Mountains_National_Park.jpg",
+    "photoReview": {
+      "location": "Rwenzori Mountains National Park",
+      "author": "GarethBessant",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-ug-044",
+    "country": "ug",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rwenzori_Mountains_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ug-2.jpg",
+      "sha256": "e599b72ae5eff143ad0c99cc0fd7fb0fc271c57b98f6fcc4c7740ef5b56d30f3"
+    },
+    "prompt": "この山で朝と午後に雲が山頂を覆う割合を比較するには、どの方法がよい？",
+    "choices": [
+      "朝だけ別の山を撮る",
+      "晴れた午後の写真だけ選ぶ",
+      "撮影時刻を記録せず写真を集める",
+      "同じ山頂を同じ構図で数日間朝と午後に撮る"
+    ],
+    "correctIndex": 3,
+    "explanation": "同じ対象を複数日にわたり撮影すると時間帯の違いを比較しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "How could you compare morning and afternoon cloud cover over these mountain peaks?",
+        "choices": [
+          "Photograph a different mountain only in the morning",
+          "Select only clear afternoon photos",
+          "Collect photographs without recording times",
+          "Photograph the same peaks from the same viewpoint morning and afternoon over several days"
+        ],
+        "explanation": "Repeated photographs of the same peaks make time-of-day comparisons more reliable."
+      }
+    },
+    "observationJa": "険しい山々と岩の斜面、谷の植生が見える。",
+    "observationEn": "Rugged mountains, rocky slopes and valley vegetation are visible.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Rwenzori_Mountains_National_Park.jpg",
+    "photoReview": {
+      "location": "Rwenzori Mountains National Park",
+      "author": "GarethBessant",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-si-045",
+    "country": "si",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Bled_Slovenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/si-1.jpg",
+      "sha256": "cf1df0422066388b15eda30589bd14eff18d6a8b68fa3cabdab53c9e30985f28"
+    },
+    "prompt": "スロベニアの湖の島にある歴史的建物の見学ルートを改善する。水際から続く長い階段を踏まえ、まず検討すべき課題は？",
+    "choices": [
+      "移動に制約のある人のアクセスと歴史的景観の両立",
+      "階段を使える人だけに案内を提供すること",
+      "建物の歴史を説明せず通過させること",
+      "全員が同じ速さで階段を上ること"
+    ],
+    "correctIndex": 0,
+    "explanation": "歴史的な構造を尊重しながら、多様な人の見学機会を考える必要があります。",
+    "translations": {
+      "en": {
+        "prompt": "When improving visitor access to the historic island building in Slovenia, what should be considered given the long staircase from the water?",
+        "choices": [
+          "Balancing accessibility for visitors with mobility limitations and preservation of the historic setting",
+          "Providing information only to people who can use the stairs",
+          "Moving visitors through without explaining the building's history",
+          "Making everyone climb at the same speed"
+        ],
+        "explanation": "Visitor access should accommodate diverse needs while respecting historic structures."
+      }
+    },
+    "observationJa": "湖の島に建物と塔があり、水際から階段が伸びる。",
+    "observationEn": "An island building and tower stand above steps rising from the lakeshore.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Bled_Slovenia.jpg",
+    "photoReview": {
+      "location": "Lake Bled",
+      "author": "Booyabazooka",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-si-046",
+    "country": "si",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Bled_Slovenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/si-1.jpg",
+      "sha256": "cf1df0422066388b15eda30589bd14eff18d6a8b68fa3cabdab53c9e30985f28"
+    },
+    "prompt": "スロベニアの しゃしんに あう えいごの ぶんは？",
+    "choices": [
+      "The building is inside a cave.",
+      "The building is on an island.",
+      "The building is under the water.",
+      "The building is on a train."
+    ],
+    "correctIndex": 1,
+    "explanation": "みずに かこまれた しまの うえに たてものが あります。",
+    "translations": {
+      "en": {
+        "prompt": "Which English sentence matches this Slovenian photo?",
+        "choices": [
+          "The building is inside a cave.",
+          "The building is on an island.",
+          "The building is under the water.",
+          "The building is on a train."
+        ],
+        "explanation": "The building stands on an island surrounded by water."
+      }
+    },
+    "observationJa": "湖の島に建物と塔があり、水際から階段が伸びる。",
+    "observationEn": "An island building and tower stand above steps rising from the lakeshore.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Bled_Slovenia.jpg",
+    "photoReview": {
+      "location": "Lake Bled",
+      "author": "Booyabazooka",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-hr-047",
+    "country": "hr",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dubrovnik,_Croatia_(31087351785).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/hr-1.jpg",
+      "sha256": "5a1e2d9f3f4b930a3af2ed66aec78ab529a89ec424945329f4a384730edad2e2"
+    },
+    "prompt": "クロアチアの写真と日本の山の観光地に共通する、斜面を移動するための交通手段は？",
+    "choices": [
+      "水上バス",
+      "地下鉄",
+      "ロープウェー",
+      "路面電車"
+    ],
+    "correctIndex": 2,
+    "explanation": "右側にケーブルで吊られた車両が見えます。日本でも山の観光地で使われます。",
+    "translations": {
+      "en": {
+        "prompt": "Which means of transport for moving along slopes is visible in this Croatian photo and also used at Japanese mountain destinations?",
+        "choices": [
+          "A water bus",
+          "A subway",
+          "A cable car",
+          "A streetcar"
+        ],
+        "explanation": "A suspended cable car appears on the right. Cable cars are also used at mountain destinations in Japan."
+      }
+    },
+    "observationJa": "斜面にロープウェーの車両、手前に白い日よけ、下方に海と市街地が見える。",
+    "observationEn": "A cable car, white sunshades, a coastal city and the sea are visible.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Dubrovnik,_Croatia_(31087351785).jpg",
+    "photoReview": {
+      "location": "Old City of Dubrovnik",
+      "author": "Mustang Joe",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-hr-048",
+    "country": "hr",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dubrovnik,_Croatia_(31087351785).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/hr-1.jpg",
+      "sha256": "5a1e2d9f3f4b930a3af2ed66aec78ab529a89ec424945329f4a384730edad2e2"
+    },
+    "prompt": "この写真の白い日よけの下と日向の体感環境を比較する実験で、気温以外に記録するとよい値は？",
+    "choices": [
+      "日よけの販売価格",
+      "市街地の人口だけ",
+      "写真の画素数",
+      "日射の強さや風速"
+    ],
+    "correctIndex": 3,
+    "explanation": "体感温度は日射や風にも影響されるため、それらを記録すると比較が改善します。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing thermal comfort under these white sunshades with exposed areas, which additional measurement would be useful besides air temperature?",
+        "choices": [
+          "The retail price of the sunshades",
+          "Only the city population",
+          "The photo's pixel count",
+          "Solar radiation and wind speed"
+        ],
+        "explanation": "Thermal comfort is also influenced by solar radiation and wind, so recording them improves the comparison."
+      }
+    },
+    "observationJa": "斜面にロープウェーの車両、手前に白い日よけ、下方に海と市街地が見える。",
+    "observationEn": "A cable car, white sunshades, a coastal city and the sea are visible.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Dubrovnik,_Croatia_(31087351785).jpg",
+    "photoReview": {
+      "location": "Old City of Dubrovnik",
+      "author": "Mustang Joe",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-ad-049",
+    "country": "ad",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vall_del_Madriu-Perafita-Claror_-_52.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ad-2.jpg",
+      "sha256": "a02b47c24c5f5732d3c596f41db3a655564c16b45151bdefedcabad1e9c5026c"
+    },
+    "prompt": "アンドラの しゃしんで、ちいさな たてものの まわりの じめんは どう なっている？",
+    "choices": [
+      "くさと いわが ある",
+      "ぜんぶ アスファルトだ",
+      "ぜんぶ ゆきで おおわれている",
+      "ぜんぶ すなだけだ"
+    ],
+    "correctIndex": 0,
+    "explanation": "くさの ある じめんに いわが いくつも みえます。",
+    "translations": {
+      "en": {
+        "prompt": "What is the ground around the small building in this Andorran photo like?",
+        "choices": [
+          "There is grass and rock",
+          "It is all asphalt",
+          "It is entirely covered in snow",
+          "It consists only of sand"
+        ],
+        "explanation": "Several rocks are visible on grassy ground."
+      }
+    },
+    "observationJa": "岩の散らばる草地と小さな建物、谷の水面が見える。",
+    "observationEn": "Rocky grassland, a small building and water in a valley are visible.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Vall_del_Madriu-Perafita-Claror_-_52.jpg",
+    "photoReview": {
+      "location": "Vall del Madriu-Perafita-Claror - 52",
+      "author": "Ferran Llorens",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-ad-050",
+    "country": "ad",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vall_del_Madriu-Perafita-Claror_-_52.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ad-2.jpg",
+      "sha256": "a02b47c24c5f5732d3c596f41db3a655564c16b45151bdefedcabad1e9c5026c"
+    },
+    "prompt": "この谷の写真を使い、山道を歩くグループが地形の安全性を検討する。写真に加えて必要な資料は？",
+    "choices": [
+      "撮影者の好みの音楽",
+      "登山道の地図と最新の天候・通行情報",
+      "建物の壁の色の一覧",
+      "別の国の街の人口"
+    ],
+    "correctIndex": 1,
+    "explanation": "写真だけでは道の状態や天候の変化は判断できないため、最新の情報を確認します。",
+    "translations": {
+      "en": {
+        "prompt": "A walking group uses this valley photo to assess terrain safety. What additional information is needed?",
+        "choices": [
+          "The photographer's favorite music",
+          "A trail map and current weather and access information",
+          "A list of building wall colors",
+          "A city population in another country"
+        ],
+        "explanation": "A photograph alone cannot establish trail conditions or changing weather."
+      }
+    },
+    "observationJa": "岩の散らばる草地と小さな建物、谷の水面が見える。",
+    "observationEn": "Rocky grassland, a small building and water in a valley are visible.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Vall_del_Madriu-Perafita-Claror_-_52.jpg",
+    "photoReview": {
+      "location": "Vall del Madriu-Perafita-Claror - 52",
+      "author": "Ferran Llorens",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-ae-051",
+    "country": "ae",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al_Ain_Oasis.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ae-1.jpg",
+      "sha256": "82b29556ceb2c7fb87859d026a4b4b091a357d7a02afcff216f1b04bc6d1139b"
+    },
+    "prompt": "UAEのこの建物の壁が日中に熱を蓄え、夜間に放熱するか調べたい。適した測定は？",
+    "choices": [
+      "夜間だけ室外の風速を一回測る",
+      "別の建物の屋根の面積だけを測る",
+      "壁の表面温度と周囲の気温を昼夜連続で測る",
+      "正午に壁の色だけを記録する"
+    ],
+    "correctIndex": 2,
+    "explanation": "昼夜の温度の時系列を比較すると、壁の温度変化と周囲への熱移動を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers test whether the walls of this UAE building store heat during the day and release it at night?",
+        "choices": [
+          "Measure outdoor wind speed once at night",
+          "Measure only the roof area of another building",
+          "Continuously measure wall surface and ambient air temperatures day and night",
+          "Record only the wall color at noon"
+        ],
+        "explanation": "Day-and-night temperature records help investigate wall temperature changes and heat exchange."
+      }
+    },
+    "observationJa": "土色の建物に小さな開口部と植物質に見える屋根材がある。",
+    "observationEn": "An earthen-colored building has small openings and plant-like roofing material.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Al_Ain_Oasis.jpg",
+    "photoReview": {
+      "location": "Cultural Sites of Al Ain",
+      "author": "weirdweasel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-ae-052",
+    "country": "ae",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al_Ain_Oasis.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ae-1.jpg",
+      "sha256": "82b29556ceb2c7fb87859d026a4b4b091a357d7a02afcff216f1b04bc6d1139b"
+    },
+    "prompt": "UAEの この いえのように、まどに すきまの ある こうしを つけると、まどを あけた ときに できる ことは？",
+    "choices": [
+      "ひかりも かぜも ぜったいに とおらない",
+      "まどが かならず おおきく なる",
+      "まどから みずが わいてくる",
+      "ひかりや かぜの いちぶが とおる"
+    ],
+    "correctIndex": 3,
+    "explanation": "すきまの ある こうしは、ひかりや かぜの いちぶを とおす ことが できます。",
+    "translations": {
+      "en": {
+        "prompt": "With a screen containing gaps like those visible on this UAE building, what can happen when a window is open?",
+        "choices": [
+          "No light or air can ever pass through",
+          "The window always becomes larger",
+          "Water springs out of the window",
+          "Some light and air can pass through"
+        ],
+        "explanation": "Openings in a screen can allow some light and air to pass through."
+      }
+    },
+    "observationJa": "土色の建物に小さな開口部と植物質に見える屋根材がある。",
+    "observationEn": "An earthen-colored building has small openings and plant-like roofing material.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Al_Ain_Oasis.jpg",
+    "photoReview": {
+      "location": "Cultural Sites of Al Ain",
+      "author": "weirdweasel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-am-053",
+    "country": "am",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Gavit,_Armenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/am-2.jpg",
+      "sha256": "95a392384be4376ee5ca3e5cd8b0e7999d4c16008c1252672c053f59725c85c5"
+    },
+    "prompt": "アルメニアの建物の内部写真を説明する英文で、窓から光が入ることを表す文は？",
+    "choices": [
+      "Light comes in through the windows.",
+      "Light is blocked by every window.",
+      "The windows are below the floor.",
+      "The room is lit only by streetlights."
+    ],
+    "correctIndex": 0,
+    "explanation": "through は「〜を通って」の意味で、窓から差し込む光を表します。",
+    "translations": {
+      "en": {
+        "prompt": "Which English sentence describes light entering through the windows in this Armenian interior?",
+        "choices": [
+          "Light comes in through the windows.",
+          "Light is blocked by every window.",
+          "The windows are below the floor.",
+          "The room is lit only by streetlights."
+        ],
+        "explanation": "Through describes movement across an opening; here light enters through windows."
+      }
+    },
+    "observationJa": "石造りの室内に窓からの光とろうそくの明かりがある。",
+    "observationEn": "Window light and candlelight illuminate a stone interior.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Gavit,_Armenia.jpg",
+    "photoReview": {
+      "location": "Monastery of Geghard and the Upper Azat Valley",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-am-054",
+    "country": "am",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Gavit,_Armenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/am-2.jpg",
+      "sha256": "95a392384be4376ee5ca3e5cd8b0e7999d4c16008c1252672c053f59725c85c5"
+    },
+    "prompt": "アルメニアの宗教建築の内部と日本の寺院の内部を比較するとき、ろうそくや明かりの意味を誤解しないために必要な姿勢は？",
+    "choices": [
+      "自分の習慣だけを基準にする",
+      "それぞれの宗教的文脈を現地の説明や資料で確かめる",
+      "どの宗教でも全く同じ意味だと決める",
+      "明かりの色だけで信仰を判断する"
+    ],
+    "correctIndex": 1,
+    "explanation": "同じように見える物でも文化的な意味が異なることがあるため、個別の文脈を調べます。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing this Armenian religious interior with a Japanese temple, what approach helps avoid misunderstanding the significance of candles and light?",
+        "choices": [
+          "Use only one's own customs as the standard",
+          "Check each religious context using local explanations and sources",
+          "Assume light has exactly the same meaning in all religions",
+          "Judge beliefs from the color of the light alone"
+        ],
+        "explanation": "Similar-looking objects may carry different meanings, so each context should be investigated."
+      }
+    },
+    "observationJa": "石造りの室内に窓からの光とろうそくの明かりがある。",
+    "observationEn": "Window light and candlelight illuminate a stone interior.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Gavit,_Armenia.jpg",
+    "photoReview": {
+      "location": "Monastery of Geghard and the Upper Azat Valley",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-at-055",
+    "country": "at",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palacio_de_Sch%C3%B6nbrunn,_Viena,_Austria,_2020-02-02,_DD_10.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/at-2.jpg",
+      "sha256": "65956aa879635915949c20b1c05755e256dc2586dadc4c0e472cc05ccaaaa4f0"
+    },
+    "prompt": "オーストリアの もんの まんなかの まるく なった かたちを えいごで いうと？",
+    "choices": [
+      "cone",
+      "ladder",
+      "arch",
+      "cube"
+    ],
+    "correctIndex": 2,
+    "explanation": "うえが まるく なった いりぐちを arch と いいます。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes the curved opening in the center of this Austrian gate?",
+        "choices": [
+          "cone",
+          "ladder",
+          "arch",
+          "cube"
+        ],
+        "explanation": "An opening with a curved top is called an arch."
+      }
+    },
+    "observationJa": "左右に装飾のある柱と中央のアーチを備えた門。",
+    "observationEn": "An ornate gate with decorated columns and a central arch.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Palacio_de_Sch%C3%B6nbrunn,_Viena,_Austria,_2020-02-02,_DD_10.jpg",
+    "photoReview": {
+      "location": "Palacio de Schönbrunn, Viena, Austria, 2020-02-02, DD 10",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-at-056",
+    "country": "at",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palacio_de_Sch%C3%B6nbrunn,_Viena,_Austria,_2020-02-02,_DD_10.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/at-2.jpg",
+      "sha256": "65956aa879635915949c20b1c05755e256dc2586dadc4c0e472cc05ccaaaa4f0"
+    },
+    "prompt": "この門を正面から見た写真で、建築の配置について確認できる特徴は？",
+    "choices": [
+      "左側だけに柱があり右側にはない",
+      "通路が右端だけにある",
+      "すべての装飾が中央の下に集まる",
+      "中央の通路の左右にほぼ対応する柱や装飾がある"
+    ],
+    "correctIndex": 3,
+    "explanation": "中央を軸に左右が対応する配置が見られます。",
+    "translations": {
+      "en": {
+        "prompt": "Which feature of the architectural layout is visible in this front view of the gate?",
+        "choices": [
+          "Columns are only on the left",
+          "The passage is only at the far right",
+          "All decorations are grouped below the center",
+          "Columns and decorations roughly correspond on both sides of the central passage"
+        ],
+        "explanation": "The design has corresponding elements on either side of a central axis."
+      }
+    },
+    "observationJa": "左右に装飾のある柱と中央のアーチを備えた門。",
+    "observationEn": "An ornate gate with decorated columns and a central arch.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Palacio_de_Sch%C3%B6nbrunn,_Viena,_Austria,_2020-02-02,_DD_10.jpg",
+    "photoReview": {
+      "location": "Palacio de Schönbrunn, Viena, Austria, 2020-02-02, DD 10",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-au-057",
+    "country": "au",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acanthurus_lineatus_Flynn_Reef.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/au-2.jpg",
+      "sha256": "7110ffa7532dd8f5512eac8ded562929c5c23d5fad06316aeb496a5dcfb87399"
+    },
+    "prompt": "オーストラリアの海中写真のような魚の縞模様が捕食者から見つかりにくくするか調べる。実験で比較する条件は？",
+    "choices": [
+      "同じ形と大きさの模型で縞の有無を変え、同じ背景で検出率を比べる",
+      "異なる大きさの魚を別の海で比べる",
+      "縞模様の魚だけを一回観察する",
+      "水温を変えて模様を記録しない"
+    ],
+    "correctIndex": 0,
+    "explanation": "形や大きさなどをそろえて模様だけを変えると、縞の効果を検討しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "To test whether stripes like those of this Australian reef fish reduce detection by predators, which conditions should be compared?",
+        "choices": [
+          "Compare detection rates of equally sized and shaped striped and unstriped models against the same background",
+          "Compare differently sized fish in different seas",
+          "Observe striped fish once only",
+          "Change water temperature without recording patterns"
+        ],
+        "explanation": "Holding shape, size and background constant helps isolate the effect of stripes."
+      }
+    },
+    "observationJa": "青と黄の縞模様の魚が岩やサンゴのある水中を泳ぐ。",
+    "observationEn": "A blue-and-yellow striped fish swims among rocks and coral.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Acanthurus_lineatus_Flynn_Reef.jpg",
+    "photoReview": {
+      "location": "Acanthurus lineatus Flynn Reef",
+      "author": "Toby Hudson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-au-058",
+    "country": "au",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acanthurus_lineatus_Flynn_Reef.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/au-2.jpg",
+      "sha256": "7110ffa7532dd8f5512eac8ded562929c5c23d5fad06316aeb496a5dcfb87399"
+    },
+    "prompt": "オーストラリアの しゃしんのような うみの さかなを、おきなわの うみでも みる ときに たいせつな ことは？",
+    "choices": [
+      "えさを むやみに まく",
+      "さかなを おいかけず、はなれて みる",
+      "さかなを つかんで しゃしんを とる",
+      "すみかの いわを うごかす"
+    ],
+    "correctIndex": 1,
+    "explanation": "さかなや すみかを きずつけずに かんさつする ことが たいせつです。",
+    "translations": {
+      "en": {
+        "prompt": "When watching sea fish like this Australian reef fish in Okinawan waters, what is a good practice?",
+        "choices": [
+          "Scatter food indiscriminately",
+          "Watch from a distance without chasing the fish",
+          "Grab fish to take photographs",
+          "Move rocks in their habitat"
+        ],
+        "explanation": "Observe fish without disturbing them or their habitat."
+      }
+    },
+    "observationJa": "青と黄の縞模様の魚が岩やサンゴのある水中を泳ぐ。",
+    "observationEn": "A blue-and-yellow striped fish swims among rocks and coral.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Acanthurus_lineatus_Flynn_Reef.jpg",
+    "photoReview": {
+      "location": "Acanthurus lineatus Flynn Reef",
+      "author": "Toby Hudson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-az-059",
+    "country": "az",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baku_Maiden_Tower.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/az-2.jpg",
+      "sha256": "2ad9ffa704a101bcdf3209e28f21a1f4fe5c83c1568d6bc594080b427be30e8a"
+    },
+    "prompt": "アゼルバイジャンの歴史的建築の前で、観光客と日常の交通が共存するために写真に見える工夫は？",
+    "choices": [
+      "建物上部の展望窓",
+      "塔の周りの花だけ",
+      "道路を横断するための白い横断歩道",
+      "道路中央の露店"
+    ],
+    "correctIndex": 2,
+    "explanation": "手前の道路に横断歩道があり、歩行者の横断場所を示しています。",
+    "translations": {
+      "en": {
+        "prompt": "Which visible feature helps visitors and everyday traffic coexist in front of this historic Azerbaijani building?",
+        "choices": [
+          "A viewing window near the tower top",
+          "Only flowers around the tower",
+          "A marked pedestrian crossing",
+          "A market stall in the middle of the road"
+        ],
+        "explanation": "The marked crossing indicates where pedestrians can cross the road."
+      }
+    },
+    "observationJa": "古い石造りの塔の前に道路と横断歩道がある。",
+    "observationEn": "A road and zebra crossing lie in front of an old stone tower.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Baku_Maiden_Tower.jpg",
+    "photoReview": {
+      "location": "Baku Maiden Tower",
+      "author": "Derek Jones, uploaded by Jacobolus 09:16, 17 Jan 2005 (UTC)",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-az-060",
+    "country": "az",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baku_Maiden_Tower.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/az-2.jpg",
+      "sha256": "2ad9ffa704a101bcdf3209e28f21a1f4fe5c83c1568d6bc594080b427be30e8a"
+    },
+    "prompt": "写真の塔の石壁が10年間でどう劣化したか評価するには、どの記録をそろえるとよい？",
+    "choices": [
+      "10年後の観光客数だけ",
+      "別の塔の写真を毎年一枚",
+      "撮影日不明の壁の写真二枚",
+      "同じ壁面を同じ尺度で撮った年代別写真と損傷記録"
+    ],
+    "correctIndex": 3,
+    "explanation": "同一箇所を一定の方法で記録し続けることで変化を追跡できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which records would help assess changes in the stone tower's deterioration over ten years?",
+        "choices": [
+          "Only visitor numbers ten years later",
+          "One photo of a different tower each year",
+          "Two undated wall photos",
+          "Dated photographs of the same wall at the same scale and records of damage"
+        ],
+        "explanation": "Consistent records of the same wall area allow changes to be tracked."
+      }
+    },
+    "observationJa": "古い石造りの塔の前に道路と横断歩道がある。",
+    "observationEn": "A road and zebra crossing lie in front of an old stone tower.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Baku_Maiden_Tower.jpg",
+    "photoReview": {
+      "location": "Baku Maiden Tower",
+      "author": "Derek Jones, uploaded by Jacobolus 09:16, 17 Jan 2005 (UTC)",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-ba-061",
+    "country": "ba",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mostar_BW_2024-10-01_11-42-02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ba-2.jpg",
+      "sha256": "0bba015816e7716f64c4ccdc1443ee521a3c694841d857a9067a85bb1d296086"
+    },
+    "prompt": "ボスニア・ヘルツェゴビナの しゃしんで、そとで すわる ために おいて ある ものは？",
+    "choices": [
+      "いすや ベンチ",
+      "はしご",
+      "ふね",
+      "じてんしゃ"
+    ],
+    "correctIndex": 0,
+    "explanation": "たてものの まえに きの いすや ベンチが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What is placed outside for people to sit on in this Bosnia and Herzegovina photo?",
+        "choices": [
+          "Chairs and benches",
+          "Ladders",
+          "Boats",
+          "Bicycles"
+        ],
+        "explanation": "Wooden seating is visible in front of the building."
+      }
+    },
+    "observationJa": "石を重ねた屋根と石造りの壁、屋外の椅子やテーブル。",
+    "observationEn": "A roof of overlapping stone-like slabs, stone walls and outdoor seating.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mostar_BW_2024-10-01_11-42-02.jpg",
+    "photoReview": {
+      "location": "Mostar BW 2024-10-01 11-42-02",
+      "author": "Berthold Werner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-ba-062",
+    "country": "ba",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mostar_BW_2024-10-01_11-42-02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ba-2.jpg",
+      "sha256": "0bba015816e7716f64c4ccdc1443ee521a3c694841d857a9067a85bb1d296086"
+    },
+    "prompt": "この屋根の様子を説明する英文のうち、overlap の使い方が写真に合うのは？",
+    "choices": [
+      "The roof slabs stand vertically in a row.",
+      "The roof slabs overlap one another.",
+      "The roof slabs float above one another.",
+      "The roof slabs never touch one another."
+    ],
+    "correctIndex": 1,
+    "explanation": "overlap は「一部が重なり合う」。屋根材の一部が互いに重なっています。",
+    "translations": {
+      "en": {
+        "prompt": "Which use of overlap fits the roof visible in this photograph?",
+        "choices": [
+          "The roof slabs stand vertically in a row.",
+          "The roof slabs overlap one another.",
+          "The roof slabs float above one another.",
+          "The roof slabs never touch one another."
+        ],
+        "explanation": "Overlap means partly cover one another, as the roof slabs do."
+      }
+    },
+    "observationJa": "石を重ねた屋根と石造りの壁、屋外の椅子やテーブル。",
+    "observationEn": "A roof of overlapping stone-like slabs, stone walls and outdoor seating.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mostar_BW_2024-10-01_11-42-02.jpg",
+    "photoReview": {
+      "location": "Mostar BW 2024-10-01 11-42-02",
+      "author": "Berthold Werner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bb-063",
+    "country": "bb",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Bridgetown_and_its_Garrison-115159.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bb-2.jpg",
+      "sha256": "cec9308d2fa75c180c9eb53b8474ccb8ced2251c720e995bb5d8bb5da39e4c8b"
+    },
+    "prompt": "バルバドスの写真のような樹木の多い敷地で、雨水の地面への浸透を研究する。公平な比較のためにそろえるべき条件は？",
+    "choices": [
+      "木の名前だけをそろえる",
+      "撮影した写真の枚数だけをそろえる",
+      "同じ量の水、測定面積、測定時間",
+      "水量を毎回変え、面積を記録しない"
+    ],
+    "correctIndex": 2,
+    "explanation": "水量や面積、時間をそろえると、表面の違いによる浸透の差を比較しやすくなります。",
+    "translations": {
+      "en": {
+        "prompt": "To study rainwater infiltration on a tree-rich site like this in Barbados, which conditions should be controlled when comparing surfaces?",
+        "choices": [
+          "Match only the tree names",
+          "Match only the number of photographs",
+          "The amount of water, measurement area and measurement duration",
+          "Vary the water amount and omit area records"
+        ],
+        "explanation": "Controlling water amount, area and time helps compare infiltration across surface types."
+      }
+    },
+    "observationJa": "大きな木々の間に建物と日陰のある道が見える。",
+    "observationEn": "A building and shaded path are visible among large trees.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Bridgetown_and_its_Garrison-115159.jpg",
+    "photoReview": {
+      "location": "Historic Bridgetown and its Garrison-115159",
+      "author": "Sachiko Haraguchi",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bb-064",
+    "country": "bb",
+    "gradeBand": "elementary",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Bridgetown_and_its_Garrison-115159.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bb-2.jpg",
+      "sha256": "cec9308d2fa75c180c9eb53b8474ccb8ced2251c720e995bb5d8bb5da39e4c8b"
+    },
+    "prompt": "バルバドスの しゃしんの きの したの みちと、にほんの がっこうの きの したの みちに きょうつうする よい ところは？",
+    "choices": [
+      "いつでも ゆきを ふらせる",
+      "みちを かならず ぬらす",
+      "かぜを ぜんぶ なくす",
+      "ひかりを さえぎり、ひかげを つくる"
+    ],
+    "correctIndex": 3,
+    "explanation": "きの はや えだが ひかりを さえぎり、ひかげが できます。",
+    "translations": {
+      "en": {
+        "prompt": "What benefit can the tree-covered path in this Barbados photo share with a tree-covered path at a Japanese school?",
+        "choices": [
+          "Trees make it snow at any time",
+          "Trees always make paths wet",
+          "Trees stop all wind",
+          "Trees block sunlight and create shade"
+        ],
+        "explanation": "Leaves and branches block some sunlight and create shade."
+      }
+    },
+    "observationJa": "大きな木々の間に建物と日陰のある道が見える。",
+    "observationEn": "A building and shaded path are visible among large trees.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Bridgetown_and_its_Garrison-115159.jpg",
+    "photoReview": {
+      "location": "Historic Bridgetown and its Garrison-115159",
+      "author": "Sachiko Haraguchi",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bd-065",
+    "country": "bd",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Somapura_Mahavihara.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bd-2.jpg",
+      "sha256": "972dafd41016100ab1f67fe6519d3d150c35aebae8b00b0f4183885f3d870098"
+    },
+    "prompt": "バングラデシュの遺跡の航空写真で、地面から撮る写真より読み取りやすい情報は？",
+    "choices": [
+      "建物全体の平面配置",
+      "室内の会話の内容",
+      "れんが一個の重さ",
+      "壁を作った人の名前"
+    ],
+    "correctIndex": 0,
+    "explanation": "上空からは遺構全体の広がりと位置関係を把握できます。",
+    "translations": {
+      "en": {
+        "prompt": "What is easier to identify in this aerial photograph of ruins in Bangladesh than in a ground-level photo?",
+        "choices": [
+          "The overall floor-plan layout",
+          "The content of indoor conversations",
+          "The weight of one brick",
+          "The names of the builders"
+        ],
+        "explanation": "An overhead view reveals the overall extent and spatial relationships of the ruins."
+      }
+    },
+    "observationJa": "上から見たれんがの遺跡には中心から四方向に伸びる構造がある。",
+    "observationEn": "An overhead view shows brick ruins extending in four directions from a central structure.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Somapura_Mahavihara.jpg",
+    "photoReview": {
+      "location": "Paharpur Bangladesh",
+      "author": "Md. Ahsanul Haque Nayem",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bd-066",
+    "country": "bd",
+    "gradeBand": "high",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Somapura_Mahavihara.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bd-2.jpg",
+      "sha256": "972dafd41016100ab1f67fe6519d3d150c35aebae8b00b0f4183885f3d870098"
+    },
+    "prompt": "この遺跡のれんがの欠損が数年間で増えたかを確かめる航空撮影の方法は？",
+    "choices": [
+      "れんがが見えない高さからだけ撮る",
+      "同じ範囲を同程度の解像度・縮尺で定期撮影する",
+      "毎年異なる遺跡を撮影する",
+      "撮影日を削除して保存する"
+    ],
+    "correctIndex": 1,
+    "explanation": "撮影条件をそろえた時系列画像で、同じ箇所の変化を比較できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which aerial-photography method would help determine whether brick losses at these ruins increased over several years?",
+        "choices": [
+          "Photograph only from heights where individual damage cannot be seen",
+          "Regularly photograph the same area at comparable resolution and scale",
+          "Photograph a different ruin each year",
+          "Remove capture dates before storing photos"
+        ],
+        "explanation": "Time-series imagery with consistent conditions allows changes at the same location to be compared."
+      }
+    },
+    "observationJa": "上から見たれんがの遺跡には中心から四方向に伸びる構造がある。",
+    "observationEn": "An overhead view shows brick ruins extending in four directions from a central structure.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Somapura_Mahavihara.jpg",
+    "photoReview": {
+      "location": "Paharpur Bangladesh",
+      "author": "Md. Ahsanul Haque Nayem",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-be-067",
+    "country": "be",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_184-186_HDR.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/be-2.jpg",
+      "sha256": "7b78dc4513da52f667d1363c1ddeff425780390ee9d31586bedc012add84564c"
+    },
+    "prompt": "ベルギーの この ライトアップを 20じ10ぷんから 20じ40ぷんまで みる と、なんぷん みたことに なる？",
+    "choices": [
+      "40ぷん",
+      "50ぷん",
+      "30ぷん",
+      "20ぷん"
+    ],
+    "correctIndex": 2,
+    "explanation": "40ぷんから10ぷんを ひくと30ぷんです。",
+    "translations": {
+      "en": {
+        "prompt": "If you watch this Belgian light display from 20:10 to 20:40, how many minutes do you watch?",
+        "choices": [
+          "40 minutes",
+          "50 minutes",
+          "30 minutes",
+          "20 minutes"
+        ],
+        "explanation": "Subtract 10 from 40 to get 30 minutes."
+      }
+    },
+    "observationJa": "暗い空の下、装飾された建物が照明で照らされている。",
+    "observationEn": "Ornate buildings are illuminated beneath a dark sky.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_184-186_HDR.jpg",
+    "photoReview": {
+      "location": "Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-be-068",
+    "country": "be",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_184-186_HDR.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/be-2.jpg",
+      "sha256": "7b78dc4513da52f667d1363c1ddeff425780390ee9d31586bedc012add84564c"
+    },
+    "prompt": "ベルギーの歴史的な広場の夜間照明で、建物の景観と周辺住民の生活を両立させる工夫は？",
+    "choices": [
+      "全ての窓に強い光を向ける",
+      "必要のない時間も最大の明るさにする",
+      "照明をすべて空へ向ける",
+      "建物を照らす方向と時間を調整する"
+    ],
+    "correctIndex": 3,
+    "explanation": "必要な範囲と時間に照明を限定することで、景観と光の影響を調整できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which lighting practice could balance the appearance of this historic Belgian square with nearby residents' needs?",
+        "choices": [
+          "Aim strong light at every window",
+          "Keep all lighting at maximum brightness even when unnecessary",
+          "Point all lights into the sky",
+          "Adjust the direction and operating hours of building lighting"
+        ],
+        "explanation": "Limiting lighting to appropriate areas and times can balance visual appeal and light impacts."
+      }
+    },
+    "observationJa": "暗い空の下、装飾された建物が照明で照らされている。",
+    "observationEn": "Ornate buildings are illuminated beneath a dark sky.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_184-186_HDR.jpg",
+    "photoReview": {
+      "location": "Edificios en la Grand-Place, Bruselas, Bélgica, 2021-12-15, DD 184-186 HDR",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bf-069",
+    "country": "bf",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016.05-441-131ap_wall_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni(Poni_Prv.),BF_sun15may2016-1106h.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bf-2.jpg",
+      "sha256": "e6e87e0879864d12ed5e73e8fd3765f1ea66c2cbff03aae1d0963e555680b9fc"
+    },
+    "prompt": "ブルキナファソの石壁の保存状態を評価するとき、植物の根が壁に与える影響を調べるための非破壊的な記録は？",
+    "choices": [
+      "根の位置と石のずれ・ひびの位置を定期的に記録する",
+      "壁を取り壊して根を全て抜く",
+      "石を無作為に持ち帰る",
+      "壁の長さだけを一度記録する"
+    ],
+    "correctIndex": 0,
+    "explanation": "位置を対応させた定期観測で変化を追跡でき、遺構を壊す必要がありません。",
+    "translations": {
+      "en": {
+        "prompt": "Which non-destructive record would help assess how plant roots affect these stone walls in Burkina Faso?",
+        "choices": [
+          "Regularly map root locations and the positions of cracks or displaced stones",
+          "Dismantle the wall and remove all roots",
+          "Take random stones away",
+          "Record wall length once only"
+        ],
+        "explanation": "Repeated spatial records can track changes without damaging the ruins."
+      }
+    },
+    "observationJa": "樹木の間に不規則な石を積んだ壁が残る。",
+    "observationEn": "Walls of irregularly stacked stones remain among trees.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:2016.05-441-131ap_wall_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni(Poni_Prv.),BF_sun15may2016-1106h.jpg",
+    "photoReview": {
+      "location": "2016.05-441-131ap wall Loropéni Ruins nr.Loropéni(Poni Prv.),BF sun15may2016-1106h",
+      "author": "Rik Schuiling / TropCrop-TCS",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bf-070",
+    "country": "bf",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016.05-441-131ap_wall_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni(Poni_Prv.),BF_sun15may2016-1106h.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bf-2.jpg",
+      "sha256": "e6e87e0879864d12ed5e73e8fd3765f1ea66c2cbff03aae1d0963e555680b9fc"
+    },
+    "prompt": "ブルキナファソの この しゃしんで、かべの すぐ そばに ある しぜんの ものは？",
+    "choices": [
+      "しろい ゆきやま",
+      "きや くさ",
+      "こおった うみ",
+      "おおきな ひょうが"
+    ],
+    "correctIndex": 1,
+    "explanation": "かべの ちかくに きや くさが はえています。",
+    "translations": {
+      "en": {
+        "prompt": "What natural features are right beside the walls in this Burkina Faso photo?",
+        "choices": [
+          "A snowy mountain",
+          "Trees and grass",
+          "A frozen sea",
+          "A large glacier"
+        ],
+        "explanation": "Trees and grass grow near the walls."
+      }
+    },
+    "observationJa": "樹木の間に不規則な石を積んだ壁が残る。",
+    "observationEn": "Walls of irregularly stacked stones remain among trees.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:2016.05-441-131ap_wall_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni(Poni_Prv.),BF_sun15may2016-1106h.jpg",
+    "photoReview": {
+      "location": "2016.05-441-131ap wall Loropéni Ruins nr.Loropéni(Poni Prv.),BF sun15may2016-1106h",
+      "author": "Rik Schuiling / TropCrop-TCS",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bg-071",
+    "country": "bg",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rila_Monastery_(%D0%A0%D0%B8%D0%BB%D1%81%D0%BA%D0%B8_%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80)_-_fresco_2.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bg-2.jpg",
+      "sha256": "169da50ab5b73b99e21ab37f0271c24ae656b6d56575a205d99259fb94dcb45d"
+    },
+    "prompt": "ブルガリアの絵画の構成を説明する英文で、中央の人物の周りに複数の場面があることを表すのは？",
+    "choices": [
+      "The central figure is outside the painting.",
+      "The scenes are arranged in one straight line.",
+      "Several scenes surround the central figure.",
+      "All the scenes are below the central figure."
+    ],
+    "correctIndex": 2,
+    "explanation": "surround は「取り囲む」。中央の人物の周囲に複数の場面があります。",
+    "translations": {
+      "en": {
+        "prompt": "Which English sentence describes the arrangement of scenes in this Bulgarian painting?",
+        "choices": [
+          "The central figure is outside the painting.",
+          "The scenes are arranged in one straight line.",
+          "Several scenes surround the central figure.",
+          "All the scenes are below the central figure."
+        ],
+        "explanation": "Surround means to be around something. Several scenes appear around the central figure."
+      }
+    },
+    "observationJa": "中央の人物像を囲むように複数の場面が描かれた装飾画。",
+    "observationEn": "A decorative painting has several scenes surrounding a central figure.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Rila_Monastery_(%D0%A0%D0%B8%D0%BB%D1%81%D0%BA%D0%B8_%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80)_-_fresco_2.JPG",
+    "photoReview": {
+      "location": "Rila Monastery (Рилски манастир) - fresco 2",
+      "author": "Pudelek (Marcin Szala)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bg-072",
+    "country": "bg",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rila_Monastery_(%D0%A0%D0%B8%D0%BB%D1%81%D0%BA%D0%B8_%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80)_-_fresco_2.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bg-2.jpg",
+      "sha256": "169da50ab5b73b99e21ab37f0271c24ae656b6d56575a205d99259fb94dcb45d"
+    },
+    "prompt": "ブルガリアの宗教的な装飾画と日本の寺院の絵画を比較する授業で、描かれた場面の意味を確かめるために最も適切な資料は？",
+    "choices": [
+      "使われた色の数だけ",
+      "作品を撮影したカメラの価格",
+      "自分が最初に感じた印象だけ",
+      "各作品の制作背景や図像についての専門的解説"
+    ],
+    "correctIndex": 3,
+    "explanation": "宗教画の図像には固有の背景があるため、作品ごとの専門的な資料で確かめます。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing Bulgarian religious paintings with Japanese temple paintings, which sources would best help establish the meanings of the scenes?",
+        "choices": [
+          "Only the number of colors used",
+          "The price of the camera used to photograph the work",
+          "Only one's first impression",
+          "Expert explanations of each work's historical context and imagery"
+        ],
+        "explanation": "Religious imagery has particular contexts, so expert sources for each work are important."
+      }
+    },
+    "observationJa": "中央の人物像を囲むように複数の場面が描かれた装飾画。",
+    "observationEn": "A decorative painting has several scenes surrounding a central figure.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Rila_Monastery_(%D0%A0%D0%B8%D0%BB%D1%81%D0%BA%D0%B8_%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80)_-_fresco_2.JPG",
+    "photoReview": {
+      "location": "Rila Monastery (Рилски манастир) - fresco 2",
+      "author": "Pudelek (Marcin Szala)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-11"
+    }
+  }
+]

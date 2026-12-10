@@ -1,0 +1,518 @@
+[
+  {
+    "id": "tp-original-image-agent3-evening-20261210-bw-001",
+    "country": "bw",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bw-2.jpg",
+      "sha256": "47a931090fa4657cf6eecfd6aa2f1fbb1b3b6de47ae73572a3b7b6033512ed14"
+    },
+    "prompt": "この写真からオカバンゴ全域のシマウマの個体数を推定したい。何が不足している？",
+    "choices": [
+      "調査範囲と代表性のある追加観測",
+      "写真のファイル名",
+      "シマウマの英語のつづり",
+      "撮影者の好きな色"
+    ],
+    "correctIndex": 0,
+    "explanation": "一つの水辺の群れだけでは地域全体を代表するとは限りません。",
+    "translations": {
+      "en": {
+        "prompt": "What is missing if we want to estimate the total zebra population of the Okavango from this photo alone?",
+        "choices": [
+          "Survey area and additional representative observations",
+          "The photo filename",
+          "The English spelling of zebra",
+          "The photographer’s favorite color"
+        ],
+        "explanation": "A herd at one watering site may not represent the whole population."
+      }
+    },
+    "observationJa": "水辺に多数のシマウマが集まる。",
+    "observationEn": "Many zebras gather in shallow water.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+    "photoReview": {
+      "location": "Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 30",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-cv-002",
+    "country": "cv",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Football_on_a_beach_in_Cidade_Velha,_Cabo_Verde.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cv-2.jpg",
+      "sha256": "a297b98cce9dcf06a61018c344aea62c8c8e015dc1e9e6933a08820eb02ca852"
+    },
+    "prompt": "この海岸で潮の満ち引きによる水際の変化を調べるには、どの観測がよい？",
+    "choices": [
+      "時刻を記録せず別の海岸を撮る",
+      "同じ目印を基準に複数時刻の水際を記録する",
+      "空だけを撮影する",
+      "一度だけ砂の色を記録する"
+    ],
+    "correctIndex": 1,
+    "explanation": "同じ目印と撮影時刻で水際の変化を比較します。波による短期変動も考慮します。",
+    "translations": {
+      "en": {
+        "prompt": "How could you study tidal changes in the waterline at this beach?",
+        "choices": [
+          "Photograph other beaches without recording times",
+          "Record the waterline at multiple times using a fixed landmark",
+          "Photograph only the sky",
+          "Record the sand color just once"
+        ],
+        "explanation": "Fixed landmarks and recorded times allow waterline comparisons; short-term wave movements also matter."
+      }
+    },
+    "observationJa": "波の白い線と砂浜が見える。",
+    "observationEn": "Breaking waves and a sandy beach are visible.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Football_on_a_beach_in_Cidade_Velha,_Cabo_Verde.jpg",
+    "photoReview": {
+      "location": "Football on a beach in Cidade Velha, Cabo Verde",
+      "author": "Loulesanggg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-ee-003",
+    "country": "ee",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lahemaa_010.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ee-2.jpg",
+      "sha256": "8bee9dd4dc71f9575f1a1f0c87053eeee1701d21b50d6becd30e8968d0a342f4"
+    },
+    "prompt": "エストニアの森林写真から読み取れる、地面の特徴はどれ？",
+    "choices": [
+      "地面全体が氷で覆われている",
+      "全面が舗装されている",
+      "地表に大きな岩が露出している",
+      "砂丘だけが広がっている"
+    ],
+    "correctIndex": 2,
+    "explanation": "手前に大きな岩の表面が見えます。",
+    "translations": {
+      "en": {
+        "prompt": "What ground feature can you identify in this Estonian forest photograph?",
+        "choices": [
+          "The entire ground is covered by ice",
+          "The whole area is paved",
+          "Large rock is exposed at the surface",
+          "Only sand dunes extend across the ground"
+        ],
+        "explanation": "A large exposed rock surface is visible in the foreground."
+      }
+    },
+    "observationJa": "手前に大きな岩、奥に高い木々がある。",
+    "observationEn": "A large rock is in the foreground, with tall trees behind it.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lahemaa_010.JPG",
+    "photoReview": {
+      "location": "Lahemaa National Park",
+      "author": "Dmitry G",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-fi-004",
+    "country": "fi",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wanhaa_Raumaa_Old_Rauma.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/fi-2.jpg",
+      "sha256": "1de0dd78ada553af79c56f81af9090ee66a27fd91e38fb1e38c18cb6713214ad"
+    },
+    "prompt": "フィンランドの木造街並みと日本の歴史的な木造地区を防災の視点で比較すると、共通して検討すべき課題は？",
+    "choices": [
+      "砂漠でのラクダの移動経路",
+      "氷河の内部の温度測定",
+      "外洋の波の高さだけ",
+      "建物が近接する地区での延焼防止と避難経路"
+    ],
+    "correctIndex": 3,
+    "explanation": "木造建物が近接する歴史地区では、景観を守りつつ延焼防止や避難を考えることが重要です。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing this Finnish wooden townscape with historic wooden districts in Japan, which shared disaster-prevention issue should be considered?",
+        "choices": [
+          "Camel travel routes in deserts",
+          "Measuring temperatures inside glaciers",
+          "Only measuring wave heights in the open ocean",
+          "Limiting fire spread and planning evacuation routes where buildings are close together"
+        ],
+        "explanation": "Historic areas with closely spaced wooden buildings need fire-spread prevention and evacuation planning while preserving their character."
+      }
+    },
+    "observationJa": "木造の建物が石畳の道に面して並ぶ。",
+    "observationEn": "Wooden buildings line a cobblestone street.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Wanhaa_Raumaa_Old_Rauma.JPG",
+    "photoReview": {
+      "location": "Old Rauma",
+      "author": "Pöllö",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-ge-005",
+    "country": "ge",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ushguli_towers_in_Svaneti,_Georgia.png",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ge-2.jpg",
+      "sha256": "1b141d7ab86aadff45689b3a693fddcc3dee09a51b2260ef7063654f425f6164"
+    },
+    "prompt": "ジョージアの山村の写真で、集落を取り囲んでいる地形はどれ？",
+    "choices": [
+      "両側に山が迫る谷",
+      "海に浮かぶサンゴ礁",
+      "広い平坦な三角州",
+      "砂漠の砂丘群"
+    ],
+    "correctIndex": 0,
+    "explanation": "山の斜面が両側にあり、その間に集落や道が見えます。",
+    "translations": {
+      "en": {
+        "prompt": "What type of terrain surrounds the Georgian village in this photograph?",
+        "choices": [
+          "A valley flanked by mountains",
+          "A coral reef surrounded by sea",
+          "A broad flat river delta",
+          "A field of desert sand dunes"
+        ],
+        "explanation": "Mountain slopes rise on both sides, with settlements and roads between them."
+      }
+    },
+    "observationJa": "石造りの塔の奥に山々と谷が見える。",
+    "observationEn": "Mountains and a valley are visible behind stone towers.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Ushguli_towers_in_Svaneti,_Georgia.png",
+    "photoReview": {
+      "location": "Upper Svaneti",
+      "author": "Dito1993",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-hr-006",
+    "country": "hr",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/hr-2.jpg",
+      "sha256": "5e625ba3bc791ae3964c9f7846e9a96bbbb49321e11a5dbad600828825eded6a"
+    },
+    "prompt": "クロアチアの この まちを つつむように のびている ものは なに？",
+    "choices": [
+      "やさいの ビニールハウス",
+      "いしの まちの かべ",
+      "ながい くうこうの かっそうろ",
+      "おおきな かんらんしゃ"
+    ],
+    "correctIndex": 1,
+    "explanation": "たてものの まわりを いしの かべが かこんでいます。",
+    "translations": {
+      "en": {
+        "prompt": "What structure stretches around this Croatian old town?",
+        "choices": [
+          "Vegetable greenhouses",
+          "Stone city walls",
+          "A long airport runway",
+          "A large Ferris wheel"
+        ],
+        "explanation": "Stone walls enclose the buildings of the old town."
+      }
+    },
+    "observationJa": "あかい やねの まちの まわりに いしの かべが ある。",
+    "observationEn": "Stone walls surround the red-roofed town.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG",
+    "photoReview": {
+      "location": "Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 07",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-jo-007",
+    "country": "jo",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_in_Jordan.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/jo-2.jpg",
+      "sha256": "624e0f9dae5cabe15f17f769958a3696c8e54ef2f7f64e4d5260658a4f2041f5"
+    },
+    "prompt": "ワディ・ラムの写真で、植物の生育と乾燥の関係を調べるために追加すべき測定は？",
+    "choices": [
+      "撮影者の靴のサイズ",
+      "観光案内板の文字数",
+      "複数地点の土壌水分と植物の被覆率",
+      "岩山の写真のファイル容量"
+    ],
+    "correctIndex": 2,
+    "explanation": "土壌水分と植物の被覆率を複数地点で比較します。",
+    "translations": {
+      "en": {
+        "prompt": "Which additional measurement would help investigate how aridity affects plant growth in this Wadi Rum scene?",
+        "choices": [
+          "The photographer’s shoe size",
+          "The number of letters on a tourist sign",
+          "Soil moisture and vegetation cover at multiple sites",
+          "The file size of the rock photograph"
+        ],
+        "explanation": "Comparing soil moisture and vegetation cover across sites helps investigate the relationship."
+      }
+    },
+    "observationJa": "赤い砂地にまばらな植物と岩山が見える。",
+    "observationEn": "Sparse vegetation and rock mountains appear in reddish sandy terrain.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_in_Jordan.JPG",
+    "photoReview": {
+      "location": "Wadi Rum Protected Area",
+      "author": "High Contrast",
+      "license": "CC BY 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-lt-008",
+    "country": "lt",
+    "gradeBand": "high",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Curonian_spit,_Lithuania.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lt-2.jpg",
+      "sha256": "909cdf3e96ca7f720e787a711d13b3e8747c5aa2d1d3bd011853539bd720cbfe"
+    },
+    "prompt": "リトアニアの海岸写真で、砂浜から森林までの地表の変化を表した順序は？",
+    "choices": [
+      "水面→森林→氷河→砂浜",
+      "森林→水面→市街地→火口",
+      "水面→舗装道路→高層ビル→森林",
+      "水面→砂浜→砂地・草地→森林"
+    ],
+    "correctIndex": 3,
+    "explanation": "海側から砂浜、植生の少ない砂地、森林へ移る景観が見えます。",
+    "translations": {
+      "en": {
+        "prompt": "Which sequence describes the visible change in land cover from the water toward the forest in this Lithuanian coastal scene?",
+        "choices": [
+          "Water → forest → glacier → beach",
+          "Forest → water → city → crater",
+          "Water → paved road → skyscrapers → forest",
+          "Water → beach → sandy and grassy ground → forest"
+        ],
+        "explanation": "The photo shows a progression from beach through sparsely vegetated sand to forest."
+      }
+    },
+    "observationJa": "海岸線に沿って砂浜と森林が帯状に並ぶ。",
+    "observationEn": "A beach and forest form bands along the shoreline.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Curonian_spit,_Lithuania.jpg",
+    "photoReview": {
+      "location": "Curonian Spit",
+      "author": "Baltictrails",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-mn-009",
+    "country": "mn",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley_02.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mn-1.jpg",
+      "sha256": "30b4efca9678c83450a35a5765d519d7a5231f4f42a5ab740d77738b17fcfb75"
+    },
+    "prompt": "モンゴルの この しゃしんで、うまに のった ひとたちは なにを している ように みえる？",
+    "choices": [
+      "かちくの むれを みている",
+      "でんしゃを うんてんしている",
+      "うみで さかなを とっている",
+      "おみせで りょうりしている"
+    ],
+    "correctIndex": 0,
+    "explanation": "そうげんで うまに のり、かちくの むれの そばに います。",
+    "translations": {
+      "en": {
+        "prompt": "What do the people on horseback appear to be doing in this Mongolian photograph?",
+        "choices": [
+          "Tending a herd of livestock",
+          "Driving a train",
+          "Fishing at sea",
+          "Cooking in a shop"
+        ],
+        "explanation": "They ride horses on grassland near a herd of livestock."
+      }
+    },
+    "observationJa": "そうげんに かちくの むれと うまに のる ひとが いる。",
+    "observationEn": "A livestock herd and riders are visible on grassland.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_Orkhon_Valley_02.jpg",
+    "photoReview": {
+      "location": "Goats in Orkhon Valley 02",
+      "author": "Bernard Gagnon",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-na-010",
+    "country": "na",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei,_Namibia,_2018-08-06,_DD_040.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/na-2.jpg",
+      "sha256": "1f8487dabc8c1808eb45928830ac339df5c09b4264bd265c6acbe896d2648f0b"
+    },
+    "prompt": "ナミビアの砂丘に見える影が一日の中でどう変わるかを調べたい。どの撮影方法が適切？",
+    "choices": [
+      "砂丘が写らない方向だけ撮る",
+      "同じ場所・向きから朝・昼・夕方に撮る",
+      "毎回別の国の砂丘を撮る",
+      "すべての写真を同時に撮る"
+    ],
+    "correctIndex": 1,
+    "explanation": "同じ構図で時刻を変えると太陽による影の変化を比べられます。",
+    "translations": {
+      "en": {
+        "prompt": "How should you photograph these Namibian dunes to study how their shadows change during a day?",
+        "choices": [
+          "Only photograph in directions away from the dunes",
+          "Photograph from the same spot and direction in the morning, at noon and in the evening",
+          "Photograph dunes in a different country each time",
+          "Take every photo at the same moment"
+        ],
+        "explanation": "Keeping the viewpoint fixed while changing the time makes solar-shadow changes easier to compare."
+      }
+    },
+    "observationJa": "砂丘の斜面に明暗の境目がある。",
+    "observationEn": "Light and shadow form boundaries on the dune slopes.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei,_Namibia,_2018-08-06,_DD_040.jpg",
+    "photoReview": {
+      "location": "Sossusvlei, Namibia, 2018-08-06, DD 040",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-tg-011",
+    "country": "tg",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waterfalls_from_Akwapim-Togo_range.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tg-2.jpg",
+      "sha256": "e760415d7d41620bbf2fd7f6e95e1e3bc2b4e91dcb0a8f8607c63563a206c297"
+    },
+    "prompt": "トーゴの しゃしんを えいごで せつめいするとき、いちばん あう ぶんは？",
+    "choices": [
+      "Cars cross a wide desert.",
+      "Boats fill a frozen lake.",
+      "Water falls down a green hillside.",
+      "Snow covers a busy street."
+    ],
+    "correctIndex": 2,
+    "explanation": "みどりの やまの なかで、みずが たかい ところから ながれおちています。",
+    "translations": {
+      "en": {
+        "prompt": "Which English phrase best describes this photograph from Togo?",
+        "choices": [
+          "Cars cross a wide desert.",
+          "Boats fill a frozen lake.",
+          "Water falls down a green hillside.",
+          "Snow covers a busy street."
+        ],
+        "explanation": "Water is falling from a high point among green hills."
+      }
+    },
+    "observationJa": "みどりの やまに ほそい たきが みえる。",
+    "observationEn": "A narrow waterfall is visible on a green hillside.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Waterfalls_from_Akwapim-Togo_range.JPG",
+    "photoReview": {
+      "location": "Waterfalls near Kpalimé",
+      "author": "Akiwumi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent3-evening-20261210-zm-012",
+    "country": "zm",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lower_Zambezi,_Zambia_(2518067857).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zm-2.jpg",
+      "sha256": "12576e0e4751972c81612d5455667e9c6a4f659a8db825b1ff8f642306f22794"
+    },
+    "prompt": "ザンビアの ゾウの しゃしんに あう えいごの ぶんは？",
+    "choices": [
+      "It has two wings.",
+      "It has six legs.",
+      "It has a shell.",
+      "It has a long trunk."
+    ],
+    "correctIndex": 3,
+    "explanation": "ゾウには ながい はなが あります。えいごで trunk と いいます。",
+    "translations": {
+      "en": {
+        "prompt": "Which English sentence matches the elephant in this Zambian photo?",
+        "choices": [
+          "It has two wings.",
+          "It has six legs.",
+          "It has a shell.",
+          "It has a long trunk."
+        ],
+        "explanation": "An elephant has a long trunk."
+      }
+    },
+    "observationJa": "ゾウの ながい はなが みえる。",
+    "observationEn": "The elephant’s long trunk is visible.",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Lower_Zambezi,_Zambia_(2518067857).jpg",
+    "photoReview": {
+      "location": "Lower Zambezi National Park",
+      "author": "Joachim Huber from Switzerland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-visually-inspected",
+      "reviewDate": "2026-12-10"
+    }
+  }
+]
