@@ -48753,5 +48753,1061 @@
       "review": "existing-local-asset-metadata-matched",
       "reviewDate": "2026-12-10"
     }
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ru-h1",
+    "country": "ru",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20170306_Lake_Baikal_Russia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ru-2.jpg",
+      "sha256": "b415dbf3fc67f315b62fd2b8d6ce51728a1879518711d59c7e141229e33463ad"
+    },
+    "prompt": "ユネスコによればバイカル湖は世界の凍結していない淡水の貯蔵量の約20%を占める。この割合について正しい読み取りは？",
+    "choices": [
+      "地球上の降水量に対する割合",
+      "世界の湖の個数に対する割合",
+      "海水や氷床を除いた淡水の貯蔵量に対する割合",
+      "世界の海水の貯蔵量に対する割合"
+    ],
+    "correctIndex": 2,
+    "explanation": "この割合は凍結していない淡水の貯蔵量を基準とする。地球上の全水量の20%という意味ではない。",
+    "translations": {
+      "en": {
+        "prompt": "UNESCO reports that Lake Baikal contains about 20% of the world's unfrozen freshwater reserves. What is the denominator of this percentage?",
+        "choices": [
+          "Global precipitation",
+          "The number of lakes worldwide",
+          "Unfrozen freshwater reserves",
+          "Global seawater reserves"
+        ],
+        "explanation": "The figure refers to unfrozen freshwater, not all water on Earth."
+      }
+    },
+    "observationJa": "バイカル湖",
+    "observationEn": "Lake Baikal",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/754/",
+    "photoReview": {
+      "location": "Lake Baikal",
+      "author": "Екатерина Васягина",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source consulted for factual context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-gh-h2",
+    "country": "gh",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cape_Coast_castle.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/gh-1.jpg",
+      "sha256": "ccd7d5588d1f0e831a970565d55309e43998cba2a418fc72819187de0902734b"
+    },
+    "prompt": "ガーナの歴史的な城を紹介する写真です。日本が長年協力してきた野口記念医学研究所の主な研究分野は？",
+    "choices": [
+      "感染症などの医学研究",
+      "熱帯林の樹木育種",
+      "鉱山の地質調査",
+      "古代建築の修復技術"
+    ],
+    "correctIndex": 0,
+    "explanation": "野口記念医学研究所は感染症対策などを担う西アフリカの研究拠点である。写真は研究所ではなくガーナの文化遺産である。",
+    "translations": {
+      "en": {
+        "prompt": "This photograph introduces a historic castle in Ghana. What is the main field of the Noguchi Memorial Institute, long supported by Japan?",
+        "choices": [
+          "Medical research including infectious diseases",
+          "Tropical tree breeding",
+          "Mining geology",
+          "Historic building restoration"
+        ],
+        "explanation": "The institute is a regional hub for infectious disease research. The photograph shows a Ghanaian heritage site, not the institute."
+      }
+    },
+    "observationJa": "ケープ・コースト城",
+    "observationEn": "Cape Coast Castle",
+    "contentSourceUrl": "https://www.mofa.go.jp/af/af1/gh/page1e_000655.html",
+    "photoReview": {
+      "location": "Cape Coast Castle",
+      "author": "Kodex",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source consulted for factual context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-nr-h3",
+    "country": "nr",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buada_Lagoon,_Nauru_2007.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nr-1.jpg",
+      "sha256": "dd5fed1d7071786c5fddd54868acb0c0d3fbaf0e68e1412a93c464a904ac5410"
+    },
+    "prompt": "2024年、日本がナウルへの供与を決めた巡視艇は、主にどのような能力の強化を目指す？",
+    "choices": [
+      "国内の農業用水の管理",
+      "航空機の運航管理",
+      "鉱山の地下探査",
+      "海上の法執行や監視"
+    ],
+    "correctIndex": 3,
+    "explanation": "巡視艇の協力は海上法執行能力の強化を目的とする。写真はナウルの景観であり、巡視艇ではない。",
+    "translations": {
+      "en": {
+        "prompt": "In 2024, Japan agreed to provide Nauru with a patrol boat. Which capability was this intended to strengthen?",
+        "choices": [
+          "Agricultural irrigation management",
+          "Air traffic control",
+          "Underground mineral exploration",
+          "Maritime law enforcement and monitoring"
+        ],
+        "explanation": "The cooperation aims to strengthen maritime law enforcement. The image shows Nauru, not the patrol boat."
+      }
+    },
+    "observationJa": "ナオエロ（旧称ナウル）の景観（Buada Lagoon, Nauru 2007）",
+    "observationEn": "Buada Lagoon, Nauru 2007",
+    "contentSourceUrl": "https://www.mofa.go.jp/press/release/pressite_000001_00724.html",
+    "photoReview": {
+      "location": "Buada Lagoon, Nauru 2007",
+      "author": "Lorrie Graham/AusAID",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source consulted for factual context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-bh-h4",
+    "country": "bh",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_March_2015.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bh-2.jpg",
+      "sha256": "762e3777f2b392bfbb34d3558934b45302c5b86ab07482e016a114a47e335ace"
+    },
+    "prompt": "バーレーン要塞の古代港に関する遺構から、ディルムンの交易を研究する。海上交易の実態を示す資料として最も直接的なものは？",
+    "choices": [
+      "現在の観光施設の入場券",
+      "遠隔地産の工芸品と港湾施設の遺構",
+      "周囲の農地の土壌の色だけ",
+      "近代の道路の舗装材料"
+    ],
+    "correctIndex": 1,
+    "explanation": "遠隔地由来の物品と港湾施設は、商品の移動や海上輸送を研究する手掛かりになる。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence most directly helps investigate maritime trade at ancient Dilmun's harbor in Bahrain?",
+        "choices": [
+          "Today's visitor admission tickets",
+          "Artifacts from distant regions and harbor remains",
+          "Only soil colors of nearby fields",
+          "Modern road paving materials"
+        ],
+        "explanation": "Imported artifacts and harbor remains provide evidence of maritime exchange."
+      }
+    },
+    "observationJa": "バーレーンの景観（Bahrain Fort March 2015）",
+    "observationEn": "Bahrain Fort March 2015",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1192/",
+    "photoReview": {
+      "location": "Bahrain Fort March 2015",
+      "author": "Martin Falbisoner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source consulted for factual context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-sd-h5",
+    "country": "sd",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archaeological_Sites_of_the_Island_of_Meroe-114977.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sd-1.jpg",
+      "sha256": "0a5bf3181cbdba677cda62247680e19609d0b0346f0bf3305c831a4c4c46eda4"
+    },
+    "prompt": "メロエ遺跡群にはハフィールと呼ばれる大きな貯水施設が残る。乾燥地域でこの施設が果たした役割は？",
+    "choices": [
+      "家畜の毛を織って布にする",
+      "水を集めて必要な時期に利用する",
+      "穀物を挽いて粉にする",
+      "鉄を溶かして道具を作る"
+    ],
+    "correctIndex": 1,
+    "explanation": "ハフィールは水を確保するための貯水施設である。写真はメロエ遺跡群を紹介するもので、貯水施設そのものとは限らない。",
+    "translations": {
+      "en": {
+        "prompt": "Large reservoirs called hafirs survive at the archaeological sites of Meroe. What was their role in an arid region?",
+        "choices": [
+          "Weave animal fibers into cloth",
+          "Collect water for use when needed",
+          "Grind grain into flour",
+          "Smelt iron for tools"
+        ],
+        "explanation": "Hafirs stored water. The photograph introduces the archaeological sites, not necessarily a reservoir."
+      }
+    },
+    "observationJa": "スーダンの景観（Archaeological Sites of the Island of Meroe-114977）",
+    "observationEn": "Archaeological Sites of the Island of Meroe-114977",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1336",
+    "photoReview": {
+      "location": "Archaeological Sites of the Island of Meroe-114977",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source consulted for factual context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-se-h6",
+    "country": "se",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholm_Sweden_Royal-Domain-of_Drottningholm-03.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/se-1.jpg",
+      "sha256": "7835a8bca3a1d440aaf3f74d01be092f18a9f37277a7051cd11fa35ab0ec64da"
+    },
+    "prompt": "ドロットニングホルム宮殿の劇場では、当時の様式の楽器を使うオペラ公演が行われる。こうした活動が伝える文化遺産の側面は？",
+    "choices": [
+      "楽器の製造年代だけを保存すること",
+      "現代の演奏技術を禁止すること",
+      "宮殿の外観だけを復元すること",
+      "建物だけでなく演奏技法や舞台芸術も伝えること"
+    ],
+    "correctIndex": 3,
+    "explanation": "歴史的劇場の活用は、建築に加えて演奏や舞台芸術の伝統を伝えることにもつながる。",
+    "translations": {
+      "en": {
+        "prompt": "At Drottningholm's theatre, operas are performed using period instruments. What aspect of heritage does this practice convey?",
+        "choices": [
+          "Only the dates instruments were manufactured",
+          "A ban on modern performance techniques",
+          "Restoration of the palace exterior alone",
+          "Performance traditions as well as architecture"
+        ],
+        "explanation": "Living performances can transmit theatrical and musical traditions as well as architectural heritage."
+      }
+    },
+    "observationJa": "スウェーデンの景観（Stockholm Sweden Royal-Domain-of Drottningholm-03）",
+    "observationEn": "Stockholm Sweden Royal-Domain-of Drottningholm-03",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/559",
+    "photoReview": {
+      "location": "Stockholm Sweden Royal-Domain-of Drottningholm-03",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source consulted for factual context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-tn-h7",
+    "country": "tn",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archaeological_Site_of_Carthage-130237.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tn-2.jpg",
+      "sha256": "dda8d10879b0ef2f403fc3d7f82767d94a6af365450dd01a9347f90e64989a3b"
+    },
+    "prompt": "カルタゴの遺跡群には古代の港、劇場、浴場などが残る。港の遺構は特にどの活動を研究するのに役立つ？",
+    "choices": [
+      "船による交易",
+      "劇場での演劇",
+      "浴場での入浴",
+      "住宅での調理"
+    ],
+    "correctIndex": 0,
+    "explanation": "カルタゴの古代港は地中海の海上交通や交易の歴史を研究する資料である。",
+    "translations": {
+      "en": {
+        "prompt": "Ancient Carthage contains harbor, theatre and bath remains. Which activity is best studied through the harbor remains?",
+        "choices": [
+          "Trade by ship",
+          "Theatrical performances",
+          "Bathing customs",
+          "Cooking in homes"
+        ],
+        "explanation": "The ancient ports provide evidence of Mediterranean maritime transport and commerce."
+      }
+    },
+    "observationJa": "チュニジアの景観（Archaeological Site of Carthage-130237）",
+    "observationEn": "Archaeological Site of Carthage-130237",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/37",
+    "photoReview": {
+      "location": "Archaeological Site of Carthage-130237",
+      "author": "Christian Manhart",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source consulted for factual context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-me-h8",
+    "country": "me",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Durmitor_Montenegro.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/me-2.jpg",
+      "sha256": "6afe970391262fd64d5917ec8e6f76b9ada346a7f5188a9130beb560bbd7920c"
+    },
+    "prompt": "ドゥルミトル国立公園に関わるタラ川渓谷では、過去にダム計画が保全上の課題となった。生態系への影響を評価するには何を比較するべきか？",
+    "choices": [
+      "ダムの名称と国立公園の名称",
+      "観光パンフレットの発行部数",
+      "建設前と計画後の水流・魚類の移動経路",
+      "建設会社の所在地と社員数"
+    ],
+    "correctIndex": 2,
+    "explanation": "流量や水生生物の移動経路の変化は、ダムが河川の生態系に与える影響を評価する重要な情報である。",
+    "translations": {
+      "en": {
+        "prompt": "A proposed dam once raised conservation concerns for the Tara River Canyon near Durmitor. Which comparison is relevant to ecosystem impact?",
+        "choices": [
+          "Names of the dam and national park",
+          "Number of tourist brochures",
+          "Water flow and fish migration routes before and under the proposal",
+          "Company location and staffing"
+        ],
+        "explanation": "Flow and aquatic connectivity help evaluate ecological consequences of river infrastructure."
+      }
+    },
+    "observationJa": "ドゥルミトル国立公園",
+    "observationEn": "Durmitor National Park",
+    "contentSourceUrl": "https://whc.unesco.org/en/news/124/",
+    "photoReview": {
+      "location": "Durmitor National Park",
+      "author": "Maju603",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source consulted for factual context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ye-h9",
+    "country": "ye",
+    "gradeBand": "middle",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shibam,_Yemen_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ye-2.jpg",
+      "sha256": "fbf07daa959212a418b8a2265368855e6f80cd9aac0ff33ca911266fd8b5a7a3"
+    },
+    "prompt": "シバーム旧市街には直線的に配置された街路と広場がある。格子状の街路を地図で表すとき、最も近い形は？",
+    "choices": [
+      "一本の円形の道路",
+      "曲線だけでできた道路",
+      "縦横に交わる道路の網",
+      "中心から外へ伸びる放射状の道路"
+    ],
+    "correctIndex": 2,
+    "explanation": "格子状の街路は縦横に交差する道路の配置である。シバームの旧市街は長方形の格子状都市計画で知られる。",
+    "translations": {
+      "en": {
+        "prompt": "Shibam's old city has a rectangular grid of streets and squares. Which map pattern best represents a grid?",
+        "choices": [
+          "A single circular road",
+          "A network made entirely of curves",
+          "A network of intersecting streets",
+          "Streets radiating from a central point"
+        ],
+        "explanation": "A grid has intersecting streets arranged in a roughly rectangular pattern."
+      }
+    },
+    "observationJa": "城壁都市シバーム",
+    "observationEn": "Old Walled City of Shibam",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/192",
+    "photoReview": {
+      "location": "Old Walled City of Shibam",
+      "author": "Hasso Hohmann",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; institutional source consulted for factual context; not necessarily visible in photo."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-md-h10",
+    "country": "md",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orheiul_Vechi_Moldova.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/md-1.jpg",
+      "sha256": "f84f2043e38cd0a3c9cb5cccd62ffd31bcce601ad8957e9de4e279ee0e590a82"
+    },
+    "prompt": "モルドバの いせきの けしきを ともだちに しょうかいします。しゃしんを みて わかった ことと、まだ わからない ことを どう すると よい？",
+    "choices": [
+      "わかった ことと しりたい ことを わけて かく",
+      "しりたい ことも ぜんぶ じじつとして かく",
+      "しゃしんの いろだけで ぜんぶ きめる",
+      "ともだちの かんそうを じじつと きめる"
+    ],
+    "correctIndex": 0,
+    "explanation": "みえた ことと まだ しらない ことを わけると、つぎに なにを しらべるか が わかります。",
+    "translations": {
+      "en": {
+        "prompt": "When introducing a heritage landscape in Moldova, how should you organize what the photo tells you and what you still want to learn?",
+        "choices": [
+          "Separate observations from questions",
+          "Write all questions as facts",
+          "Decide everything from colors",
+          "Treat a friend's impressions as facts"
+        ],
+        "explanation": "Separating observations and questions helps guide further inquiry."
+      }
+    },
+    "observationJa": "オルヘイ・ヴェキ",
+    "observationEn": "Orheiul Vechi",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Orheiul_Vechi_Moldova.jpg",
+    "photoReview": {
+      "location": "Orheiul Vechi",
+      "author": "Anna Stavenskaya",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained educational application."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-eh-h11",
+    "country": "eh",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smara,Zawiya.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/eh-2.jpg",
+      "sha256": "6b962183b3a9ad07c7da371fc23ea552a59d26d5df804e15754707436944e0a2"
+    },
+    "prompt": "スマラの たてものを しょうかいするとき、building は なにを あらわす ことば？",
+    "choices": [
+      "のりもの",
+      "たべもの",
+      "のみもの",
+      "たてもの"
+    ],
+    "correctIndex": 3,
+    "explanation": "building は たてものを あらわす えいごです。",
+    "translations": {
+      "en": {
+        "prompt": "What does building mean when describing a structure in Smara?",
+        "choices": [
+          "A vehicle",
+          "Food",
+          "A drink",
+          "A building"
+        ],
+        "explanation": "A building is a constructed structure."
+      }
+    },
+    "observationJa": "スマラのザーウィヤ",
+    "observationEn": "Zawiya of Smara",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Smara,Zawiya.jpg",
+    "photoReview": {
+      "location": "Zawiya of Smara",
+      "author": "Bertramz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained educational application."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ir-h12",
+    "country": "ir",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Persepolis,1.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ir-1.jpg",
+      "sha256": "53688e8ddd8157f6c20104153e5e2a14a70c005fb83732483925f39059107e1a"
+    },
+    "prompt": "ペルセポリスの石造遺跡について英語で ancient と説明する場合、最も適切な意味は？",
+    "choices": [
+      "建設予定の",
+      "遠い昔の",
+      "最近の",
+      "修復中の"
+    ],
+    "correctIndex": 1,
+    "explanation": "ancient は遠い過去に属するものを表す。",
+    "translations": {
+      "en": {
+        "prompt": "What does ancient mean when describing the ruins at Persepolis?",
+        "choices": [
+          "Planned for construction",
+          "From the distant past",
+          "Recent",
+          "Under restoration"
+        ],
+        "explanation": "Ancient describes something belonging to the distant past."
+      }
+    },
+    "observationJa": "ペルセポリス",
+    "observationEn": "Persepolis",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Persepolis,1.jpg",
+    "photoReview": {
+      "location": "Persepolis",
+      "author": "Sima Heshmati",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained educational application."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-km-h13",
+    "country": "km",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Karthala_banner.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/km-2.jpg",
+      "sha256": "bec391e2f1947871484531b90b601e87743ecc6de7fd9222e11386330d03baaf"
+    },
+    "prompt": "カルタラ火山の紹介で volcanic crater とある。crater は何を指す？",
+    "choices": [
+      "火山のふもとの集落",
+      "火山の火口などのくぼみ",
+      "火山の周囲に広がる森林",
+      "火山に降る雨の量"
+    ],
+    "correctIndex": 1,
+    "explanation": "crater は火口や衝突などでできたくぼみを表す。",
+    "translations": {
+      "en": {
+        "prompt": "What does crater refer to in the phrase volcanic crater at Mount Karthala?",
+        "choices": [
+          "A settlement at its foot",
+          "A depression such as a volcanic vent",
+          "The forest surrounding a volcano",
+          "Rainfall on a volcano"
+        ],
+        "explanation": "A crater is a depression formed by volcanic activity or other processes."
+      }
+    },
+    "observationJa": "コモロの景観（Mount Karthala banner）",
+    "observationEn": "Mount Karthala banner",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Karthala_banner.jpg",
+    "photoReview": {
+      "location": "Mount Karthala banner",
+      "author": "ZcarstvnzAuthor of original photo: Rokaso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained educational application."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-kn-h14",
+    "country": "kn",
+    "gradeBand": "middle",
+    "domain": "time",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karibik,_St._Kitts_-_Brimstone_Hill_Fortress_National_Park_-_UNESCO_World_Heritage_Site_-_panoramio_(1).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kn-2.jpg",
+      "sha256": "e4632b9587d87a6013acc6377b7cff3b3811d689285efdbd44435b7d37a55cb9"
+    },
+    "prompt": "要塞の見学を午前10時35分に始め、建物を40分、展示を25分見学する。移動時間を含まない場合、終了時刻は？",
+    "choices": [
+      "午前11時15分",
+      "午前11時25分",
+      "午前11時50分",
+      "午前11時40分"
+    ],
+    "correctIndex": 3,
+    "explanation": "40分と25分で65分。10時35分に加えると11時40分になる。",
+    "translations": {
+      "en": {
+        "prompt": "A fortress tour begins at 10:35 a.m. and includes 40 minutes visiting buildings and 25 minutes viewing exhibits. When does it end without travel time?",
+        "choices": [
+          "11:15 a.m.",
+          "11:25 a.m.",
+          "11:50 a.m.",
+          "11:40 a.m."
+        ],
+        "explanation": "The total is 65 minutes, ending at 11:40 a.m."
+      }
+    },
+    "observationJa": "セントクリストファー・ネービスの景観（Karibik, St. Kitts - Brimstone Hill Fortress National Park - UNESCO World Heritage Site - panoramio (1)）",
+    "observationEn": "Karibik, St. Kitts - Brimstone Hill Fortress National Park - UNESCO World Heritage Site - panoramio (1)",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Karibik,_St._Kitts_-_Brimstone_Hill_Fortress_National_Park_-_UNESCO_World_Heritage_Site_-_panoramio_(1).jpg",
+    "photoReview": {
+      "location": "Karibik, St. Kitts - Brimstone Hill Fortress National Park - UNESCO World Heritage Site - panoramio (1)",
+      "author": "giggel",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained educational application."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-lu-h15",
+    "country": "lu",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vianden_Castle_in_Luxembourg_-_51129171857.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lu-1.jpg",
+      "sha256": "86a496067d2f8cda0faa89ccd4e13d7519500585f45136b4a1c489ac306e0378"
+    },
+    "prompt": "ルクセンブルクの おしろの しょうかいで、stone は なにを あらわす ことば？",
+    "choices": [
+      "いし",
+      "き",
+      "ぬの",
+      "かみ"
+    ],
+    "correctIndex": 0,
+    "explanation": "stone は いしを あらわす えいごです。",
+    "translations": {
+      "en": {
+        "prompt": "What does stone mean when describing a castle in Luxembourg?",
+        "choices": [
+          "Stone",
+          "Wood",
+          "Cloth",
+          "Paper"
+        ],
+        "explanation": "Stone means a piece of rock."
+      }
+    },
+    "observationJa": "ヴィアンデン城",
+    "observationEn": "Vianden Castle",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Vianden_Castle_in_Luxembourg_-_51129171857.jpg",
+    "photoReview": {
+      "location": "Vianden Castle",
+      "author": "TimeTravelRome",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained educational application."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-na-h16",
+    "country": "na",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei,_Namibia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/na-1.jpg",
+      "sha256": "8f947b7cc1abed2019653976f6410ec31db2ce67dd842bfe30edabec56041884"
+    },
+    "prompt": "ソススフレイの砂丘を同じカメラで撮影した2枚の写真で、一方の砂丘が大きく見える。高さの違いを判断する前に確認したい条件は？",
+    "choices": [
+      "撮影者の使用言語",
+      "画像の保存形式だけ",
+      "撮影距離とレンズの画角",
+      "画像ファイルの名前"
+    ],
+    "correctIndex": 2,
+    "explanation": "見かけの大きさは撮影距離や画角にも左右されるため、高さを直接比較するには条件の確認が必要である。",
+    "translations": {
+      "en": {
+        "prompt": "A dune appears larger in one of two photographs from Sossusvlei. What should be checked before concluding it is taller?",
+        "choices": [
+          "Photographers' languages",
+          "Only the file format",
+          "Camera distance and lens field of view",
+          "Image filenames"
+        ],
+        "explanation": "Apparent size depends on distance and field of view, not only actual height."
+      }
+    },
+    "observationJa": "ソススフレイ",
+    "observationEn": "Sossusvlei",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei,_Namibia.jpg",
+    "photoReview": {
+      "location": "Sossusvlei",
+      "author": "Christoph Strässler",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained educational application."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-no-h17",
+    "country": "no",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_Norwegian_Fjords_%E2%80%93_Geirangerfjord_and_N%C3%A6r%C3%B8yfjord-113748.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/no-2.jpg",
+      "sha256": "18927cadaf08d445163f253816364eac7159357a82949cbfc620a45305c0c661"
+    },
+    "prompt": "ノルウェーの フィヨルドでは、うみの みずが やまの あいだに はいりこんで います。この けしきで りくと うみの さかいを なんと いう？",
+    "choices": [
+      "かわかみ",
+      "ちへいせん",
+      "かいがん",
+      "さんちょう"
+    ],
+    "correctIndex": 2,
+    "explanation": "かいがんは りくと うみの さかいに ある ばしょです。",
+    "translations": {
+      "en": {
+        "prompt": "What do we call the boundary between land and sea in a Norwegian fjord landscape?",
+        "choices": [
+          "Upstream",
+          "Land horizon",
+          "Coast",
+          "Mountain summit"
+        ],
+        "explanation": "The coast is where land meets the sea."
+      }
+    },
+    "observationJa": "ノルウェーの景観（West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113748）",
+    "observationEn": "West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113748",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:West_Norwegian_Fjords_%E2%80%93_Geirangerfjord_and_N%C3%A6r%C3%B8yfjord-113748.jpg",
+    "photoReview": {
+      "location": "West Norwegian Fjords – Geirangerfjord and Nærøyfjord-113748",
+      "author": "Vesna Vujicic-Lugassy",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained educational application."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-sm-h18",
+    "country": "sm",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_della_Libert%C3%A0_-_San_Marino_-_2024_02_13_-_GT_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sm-2.jpg",
+      "sha256": "d5c3f0fb06a17e7bb892071411197ee049f49771074d92a099f5092e3dd6b052"
+    },
+    "prompt": "サンマリノの ひろばの なまえ、Piazza della Libertà の Piazza は どんな ばしょ？",
+    "choices": [
+      "ひろば",
+      "えき",
+      "はし",
+      "こうえんの いりぐち"
+    ],
+    "correctIndex": 0,
+    "explanation": "イタリアごの piazza は まちの ひろばを あらわします。",
+    "translations": {
+      "en": {
+        "prompt": "What kind of place is a piazza, as in San Marino's Piazza della Libertà?",
+        "choices": [
+          "A public square",
+          "A station",
+          "A bridge",
+          "A park entrance"
+        ],
+        "explanation": "Piazza is Italian for a public square."
+      }
+    },
+    "observationJa": "サンマリノの景観（Piazza della Libertà - San Marino - 2024 02 13 - GT 01）",
+    "observationEn": "Piazza della Libertà - San Marino - 2024 02 13 - GT 01",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_della_Libert%C3%A0_-_San_Marino_-_2024_02_13_-_GT_01.jpg",
+    "photoReview": {
+      "location": "Piazza della Libertà - San Marino - 2024 02 13 - GT 01",
+      "author": "Terragio67",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained educational application."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ss-h19",
+    "country": "ss",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fishing_in_Sudd_wetland_-_by_CPWF_Basin_Focal_Project.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ss-1.jpg",
+      "sha256": "fce96a908239f94725786c216c0d4364dad5ee5ce13c35c295f963787c549ef5"
+    },
+    "prompt": "みずべで さかなを とる しごとを する ひとが います。とった さかなを いたみにくく する ために、つかえる ほうほうは？",
+    "choices": [
+      "ひなたで なまの まま おく",
+      "ぬるい みずに いれる",
+      "あたたかい はこに いれる",
+      "こおりで ひやす"
+    ],
+    "correctIndex": 3,
+    "explanation": "さかなを ひやすと、いたみが すすむ はやさを おそく できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which method can help keep freshly caught fish from spoiling quickly in a fishing community?",
+        "choices": [
+          "Leave them raw in the sun",
+          "Put them in lukewarm water",
+          "Keep them in a warm box",
+          "Cool them with ice"
+        ],
+        "explanation": "Cooling slows the spoilage of fresh fish."
+      }
+    },
+    "observationJa": "南スーダンの景観（Fishing in Sudd wetland - by CPWF Basin Focal Project）",
+    "observationEn": "Fishing in Sudd wetland - by CPWF Basin Focal Project",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Fishing_in_Sudd_wetland_-_by_CPWF_Basin_Focal_Project.jpg",
+    "photoReview": {
+      "location": "Fishing in Sudd wetland - by CPWF Basin Focal Project",
+      "author": "Water, food and livelihoods in River Basins, Photographer: Karen Conniff",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained educational application."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-sz-h20",
+    "country": "sz",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mlilwane_Wildlife_Sanctuary_in_Eswatini_01.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sz-1.jpg",
+      "sha256": "f57765c538aefdeb8792de1058c0e813da1365774f9702e02174140df16ed021"
+    },
+    "prompt": "ムリルワネの どうぶつを まもる ばしょで、ある どうぶつの かずが ふえたかを しらべます。どんな きろくが やくだつ？",
+    "choices": [
+      "きのうの しゃしんの まいすう",
+      "おなじ しゅるいの どうぶつを まいとし かぞえた きろく",
+      "ことしの かんばんの いろ",
+      "どうぶつの なまえの ながさ"
+    ],
+    "correctIndex": 1,
+    "explanation": "まいとし おなじ しゅるいを かぞえると、かずの へんかを くらべられます。",
+    "translations": {
+      "en": {
+        "prompt": "What records help determine whether an animal population in Mlilwane has increased?",
+        "choices": [
+          "Number of photographs taken yesterday",
+          "Annual counts of the same species",
+          "This year's sign colors",
+          "Length of animal names"
+        ],
+        "explanation": "Repeated counts of the same species help compare population changes."
+      }
+    },
+    "observationJa": "ムリルワネ野生生物保護区",
+    "observationEn": "Mlilwane Wildlife Sanctuary",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mlilwane_Wildlife_Sanctuary_in_Eswatini_01.jpg",
+    "photoReview": {
+      "location": "Mlilwane Wildlife Sanctuary",
+      "author": "Bernard Gagnon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained educational application."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-to-h21",
+    "country": "to",
+    "gradeBand": "elementary",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Scence_In_And_Around_Nuku%27alofa_%3D_%E3%83%8C%E3%82%AF%E3%82%A2%E3%83%AD%E3%83%95%E3%82%A1%E3%81%AE%E9%A2%A8%E6%99%AF_(36585556941).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/to-2.jpg",
+      "sha256": "bada9947fc404c4c24a904255a98e9698e5fdde48357f18622b02635ab1130a2"
+    },
+    "prompt": "トンガの うみべでは、なみが いわの あなから ふきあがる ことが あります。なみの たかさが ちがうときの ようすを くらべたい。どうする？",
+    "choices": [
+      "ちがう うみの しゃしんだけを みる",
+      "あんぜんな ばしょから なみの たかさと ふきあがりを きろくする",
+      "あなに はいって みずを さわる",
+      "いわの なまえだけを しらべる"
+    ],
+    "correctIndex": 1,
+    "explanation": "あんぜんな ばしょから かんさつして、なみと ふきあがりの かんけいを しらべます。",
+    "translations": {
+      "en": {
+        "prompt": "How could you compare wave height and water spouts at Tonga's coastal blowholes?",
+        "choices": [
+          "Use only photographs of a different sea",
+          "Record wave height and spouts from a safe location",
+          "Climb into the opening to touch the water",
+          "Look up only the rock's name"
+        ],
+        "explanation": "Safe observations can reveal relationships between waves and water spouts."
+      }
+    },
+    "observationJa": "マプア・ア・バエアの潮吹き穴",
+    "observationEn": "Mapuʻa ʻa Vaea Blowholes",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Scence_In_And_Around_Nuku%27alofa_%3D_%E3%83%8C%E3%82%AF%E3%82%A2%E3%83%AD%E3%83%95%E3%82%A1%E3%81%AE%E9%A2%A8%E6%99%AF_(36585556941).jpg",
+    "photoReview": {
+      "location": "Mapuʻa ʻa Vaea Blowholes",
+      "author": "JIRCAS Library from Tsukuba, Japan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained educational application."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-vc-h22",
+    "country": "vc",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tobago_Cays.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/vc-1.jpg",
+      "sha256": "7362ae33e7bc1c294811899e05a63a03ae77cdd8ca9e805da70e38f347eebe7b"
+    },
+    "prompt": "トバゴ・ケイズのようなサンゴ礁の海では、魚類の生息場所としてサンゴの複雑な構造が役立つ。主な理由は？",
+    "choices": [
+      "魚がすべて同じ深さに集まる",
+      "海水中の酸素が不要になる",
+      "波の動きが完全になくなる",
+      "小さな魚が身を隠せる空間が多い"
+    ],
+    "correctIndex": 3,
+    "explanation": "サンゴ礁の立体的な構造は多様な生き物に隠れ場所や生活空間を提供する。",
+    "translations": {
+      "en": {
+        "prompt": "Why can the complex structure of coral reefs, such as those at Tobago Cays, support fish habitats?",
+        "choices": [
+          "It gathers all fish at one depth",
+          "It removes the need for oxygen",
+          "It eliminates all wave motion",
+          "It offers many small hiding spaces"
+        ],
+        "explanation": "Complex reefs provide shelter and living spaces for many organisms."
+      }
+    },
+    "observationJa": "トバゴ・ケイズ海洋公園",
+    "observationEn": "Tobago Cays Marine Park",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Tobago_Cays.jpg",
+    "photoReview": {
+      "location": "Tobago Cays Marine Park",
+      "author": "Kevin Gabbert - User: (WT-shared) Kevin James at  wts wikivoyage",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained educational application."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-am-h23",
+    "country": "am",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Gavit,_Armenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/am-2.jpg",
+      "sha256": "95a392384be4376ee5ca3e5cd8b0e7999d4c16008c1252672c053f59725c85c5"
+    },
+    "prompt": "ゲガルド修道院の紹介で rock-cut chapel とある。rock-cut はどのような作り方を表す？",
+    "choices": [
+      "岩を掘って造る",
+      "木材を組んで造る",
+      "土を焼いて造る",
+      "金属板を曲げて造る"
+    ],
+    "correctIndex": 0,
+    "explanation": "rock-cut は岩を掘削して造ったものを表す。",
+    "translations": {
+      "en": {
+        "prompt": "What does rock-cut mean in a description of a chapel at Geghard?",
+        "choices": [
+          "Carved into rock",
+          "Assembled from timber",
+          "Made from fired clay",
+          "Shaped from metal sheets"
+        ],
+        "explanation": "Rock-cut architecture is carved into solid rock."
+      }
+    },
+    "observationJa": "ゲガルド修道院とアザト川上流域",
+    "observationEn": "Monastery of Geghard and the Upper Azat Valley",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Gavit,_Armenia.jpg",
+    "photoReview": {
+      "location": "Monastery of Geghard and the Upper Azat Valley",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained educational application."
+  },
+  {
+    "id": "tp-original-image-agent2-20261210-ch-h24",
+    "country": "ch",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City_and_the_Aare_river_-_Bern,_Switzerland_-_panoramio.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ch-2.jpg",
+      "sha256": "7456b76133a4572e0ff00a921802903ff29695113667298637791baa85f9de3a"
+    },
+    "prompt": "ベルン旧市街とアーレ川の写真から、増水時に影響を受けやすい建物を調べる。どの資料を追加すると有用か？",
+    "choices": [
+      "街の住民の使用言語",
+      "観光地の入場料金表",
+      "河川の水位記録と建物周辺の標高図",
+      "建物の外壁の色一覧"
+    ],
+    "correctIndex": 2,
+    "explanation": "水位と土地の標高を組み合わせると浸水の可能性を検討できる。",
+    "translations": {
+      "en": {
+        "prompt": "Which additional data help assess potential flooding around buildings near Bern's Aare River?",
+        "choices": [
+          "Languages spoken by residents",
+          "Tourist admission prices",
+          "River level records and local elevation maps",
+          "A list of wall colors"
+        ],
+        "explanation": "River levels and land elevation together help assess possible inundation."
+      }
+    },
+    "observationJa": "スイスの景観（Old City and the Aare river - Bern, Switzerland - panoramio）",
+    "observationEn": "Old City and the Aare river - Bern, Switzerland - panoramio",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Old_City_and_the_Aare_river_-_Bern,_Switzerland_-_panoramio.jpg",
+    "photoReview": {
+      "location": "Old City and the Aare river - Bern, Switzerland - panoramio",
+      "author": "Sergey Ashmarin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    },
+    "editorialNote": "Existing location context photo; self-contained educational application."
   }
 ]
