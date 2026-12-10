@@ -37867,5 +37867,693 @@
       "reviewDate": "2026-12-10"
     },
     "editorialNote": "Location or subject context photo; existing photo metadata matched. Educational questions distinguish contextual knowledge from directly observable features."
+  },
+  {
+    "id": "tp-original-image-agent02c-20261210-si-001",
+    "country": "si",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Bled_Slovenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/si-1.jpg",
+      "sha256": "cf1df0422066388b15eda30589bd14eff18d6a8b68fa3cabdab53c9e30985f28"
+    },
+    "prompt": "スロベニアの ブレッドこでは、プレトナという でんとうてきな のりものが つかわれています。どんな のりもの？",
+    "choices": [
+      "きで できた ふね",
+      "やまを のぼる でんしゃ",
+      "うまが ひく くるま",
+      "そらを とぶ ききゅう"
+    ],
+    "correctIndex": 0,
+    "explanation": "プレトナは ブレッドこの しまなどへ わたるための きの ふねです。",
+    "translations": {
+      "en": {
+        "prompt": "A traditional vehicle called a pletna is used on Lake Bled in Slovenia. What is it?",
+        "choices": [
+          "A wooden boat",
+          "A mountain train",
+          "A horse-drawn carriage",
+          "A hot-air balloon"
+        ],
+        "explanation": "A pletna is a traditional wooden boat used to reach Bled Island and other points on the lake."
+      }
+    },
+    "observationJa": "ブレッド湖",
+    "observationEn": "Lake Bled",
+    "contentSourceUrl": "https://www.bled.si/en/what-to-see-do/attractions/38/pletna-boat/",
+    "photoReview": {
+      "location": "Lake Bled",
+      "author": "Booyabazooka",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02c-20261210-si-002",
+    "country": "si",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Bled_Slovenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/si-1.jpg",
+      "sha256": "cf1df0422066388b15eda30589bd14eff18d6a8b68fa3cabdab53c9e30985f28"
+    },
+    "prompt": "ブレッド湖の船の乗り場で、英語で「この船は島へ行きますか」と尋ねるには？",
+    "choices": [
+      "Did the island move here?",
+      "Does this boat go to the island?",
+      "Where did you build this island?",
+      "How deep is the boat?"
+    ],
+    "correctIndex": 1,
+    "explanation": "Does this boat go to the island? は目的地を確認する自然な質問です。",
+    "translations": {
+      "en": {
+        "prompt": "At a boat dock on Lake Bled, which question checks whether a boat travels to the island?",
+        "choices": [
+          "Did the island move here?",
+          "Does this boat go to the island?",
+          "Where did you build this island?",
+          "How deep is the boat?"
+        ],
+        "explanation": "This question checks the destination of the boat."
+      }
+    },
+    "observationJa": "ブレッド湖",
+    "observationEn": "Lake Bled",
+    "contentSourceUrl": "https://www.bled.si/en/what-to-see-do/attractions/38/pletna-boat/",
+    "photoReview": {
+      "location": "Lake Bled",
+      "author": "Booyabazooka",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02c-20261210-sl-003",
+    "country": "sl",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunce_Island_Beach.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sl-1.jpg",
+      "sha256": "a720673c71d1ab000b6281e8f09b2e3b944782e0ccd0febd2909ad0f8799a6c6"
+    },
+    "prompt": "シエラレオネのバンス島が大西洋を越える奴隷貿易の歴史を研究する上で重要なのはなぜか？",
+    "choices": [
+      "大西洋横断の蒸気船が初めて建造されたため",
+      "アフリカとアジアを結ぶ陸上交易の中心だったため",
+      "アフリカから強制移送された人々の歴史と結び付くため",
+      "欧州からアフリカへの自由移住の中心地だったため"
+    ],
+    "correctIndex": 2,
+    "explanation": "バンス島は奴隷貿易に関係した場所で、強制移送とその歴史的影響を学ぶ手がかりになります。",
+    "translations": {
+      "en": {
+        "prompt": "Why is Bunce Island in Sierra Leone important for studying the transatlantic slave trade?",
+        "choices": [
+          "It was the first place to build transatlantic steamships",
+          "It was a center of overland trade between Africa and Asia",
+          "It is linked to the forced transportation of people from Africa",
+          "It was the main center of voluntary migration from Europe to Africa"
+        ],
+        "explanation": "Bunce Island helps researchers understand forced displacement and its historical consequences."
+      }
+    },
+    "observationJa": "シエラレオネ・バンス島の海岸",
+    "observationEn": "Bunce Island Beach",
+    "contentSourceUrl": "https://whc.unesco.org/en/tentativelists/5745/",
+    "photoReview": {
+      "location": "Bunce Island Beach",
+      "author": "Pierre Chrzanowski",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02c-20261210-sl-004",
+    "country": "sl",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunce_Island_Beach.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sl-1.jpg",
+      "sha256": "a720673c71d1ab000b6281e8f09b2e3b944782e0ccd0febd2909ad0f8799a6c6"
+    },
+    "prompt": "バンス島の歴史を紹介する展示で、奴隷貿易の被害を受けた人々の尊厳を尊重する表現は？",
+    "choices": [
+      "移送を本人が選んだ旅行として紹介する",
+      "取引の利益だけを成功物語として伝える",
+      "被害を受けた人々を人数だけで表す",
+      "強制された行為と人々の経験を区別して伝える"
+    ],
+    "correctIndex": 3,
+    "explanation": "強制性や個人の経験を伝え、被害を受けた人々を主体のある人間として扱うことが大切です。",
+    "translations": {
+      "en": {
+        "prompt": "Which approach respects the dignity of people harmed by the slave trade in an exhibition about Bunce Island?",
+        "choices": [
+          "Present forced transport as a voluntary holiday",
+          "Celebrate only the profits of trading",
+          "Represent victims solely as numbers",
+          "Explain coercion and the experiences of individuals"
+        ],
+        "explanation": "Exhibitions should recognize coercion and people's individual experiences and dignity."
+      }
+    },
+    "observationJa": "シエラレオネ・バンス島の海岸",
+    "observationEn": "Bunce Island Beach",
+    "contentSourceUrl": "https://whc.unesco.org/en/tentativelists/5745/",
+    "photoReview": {
+      "location": "Bunce Island Beach",
+      "author": "Pierre Chrzanowski",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02c-20261210-pg-005",
+    "country": "pg",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kuk_New_Guinea_2002.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pg-1.jpg",
+      "sha256": "af5f73c5694c2a28a69fb2b690bdad7b0e6034e02ba701fdd9fd8ffb3fd738c1"
+    },
+    "prompt": "パプアニューギニアの クックでは、ぬれた とちに みぞを ほって はたけを つくりました。みぞの やくわりは？",
+    "choices": [
+      "よぶんな みずを ながす",
+      "つちを すべて なくす",
+      "くさを みずに かえる",
+      "たいようの ひかりを ふせぐ"
+    ],
+    "correctIndex": 0,
+    "explanation": "みぞで よぶんな みずを ながし、さくもつを そだてる くふうを しました。",
+    "translations": {
+      "en": {
+        "prompt": "At Kuk in Papua New Guinea, people dug ditches in wet land to farm. What did the ditches do?",
+        "choices": [
+          "Drain excess water",
+          "Remove all the soil",
+          "Turn grass into water",
+          "Block sunlight"
+        ],
+        "explanation": "Ditches drained excess water to help people grow crops."
+      }
+    },
+    "observationJa": "クックの初期農耕遺跡",
+    "observationEn": "Kuk Early Agricultural Site",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/887/",
+    "photoReview": {
+      "location": "Kuk Early Agricultural Site",
+      "author": "NASA: JPL",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02c-20261210-pg-006",
+    "country": "pg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kuk_New_Guinea_2002.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pg-1.jpg",
+      "sha256": "af5f73c5694c2a28a69fb2b690bdad7b0e6034e02ba701fdd9fd8ffb3fd738c1"
+    },
+    "prompt": "クックの農業遺跡で、排水溝の形が時代とともに変化したことを検討するには、どの証拠が有用か？",
+    "choices": [
+      "発掘地点の現代の住所だけ",
+      "年代が異なる地層の溝の配置と断面",
+      "現代の作物の販売価格だけ",
+      "現在の農地の総面積だけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "異なる時期の遺構の配置・断面を比較すると、排水技術がどのように変化したかを調べられます。",
+    "translations": {
+      "en": {
+        "prompt": "Which evidence could reveal how drainage ditches at Kuk changed over time?",
+        "choices": [
+          "Only the modern address of the excavation",
+          "Layouts and cross-sections of ditches in dated layers",
+          "Only current crop prices",
+          "Only the total area of modern farmland"
+        ],
+        "explanation": "Comparing ditch structures from different periods helps reveal changes in drainage technology."
+      }
+    },
+    "observationJa": "クックの初期農耕遺跡",
+    "observationEn": "Kuk Early Agricultural Site",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/887/",
+    "photoReview": {
+      "location": "Kuk Early Agricultural Site",
+      "author": "NASA: JPL",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02c-20261210-ad-007",
+    "country": "ad",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Refuge_perafita_andorra.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ad.jpg",
+      "sha256": "b6907fb756d47915399dc153e8fa4074f51b1077410f615bfc15281bfe6c9ed5"
+    },
+    "prompt": "アンドラの マドリウけいこくには、ひつじかいが つかった いしの こやが あります。こやは なにに やくだつ？",
+    "choices": [
+      "かわの みずを しおに する",
+      "やまを うみに かえる",
+      "あめや かぜを しのぐ",
+      "ひつじを そらへ とばす"
+    ],
+    "correctIndex": 2,
+    "explanation": "こやは やまで はたらく ひとが きゅうけいしたり、てんこうから みを まもったり する ばしょです。",
+    "translations": {
+      "en": {
+        "prompt": "The Madriu valley in Andorra contains stone huts used by shepherds. What can a hut provide?",
+        "choices": [
+          "A way to turn river water into salt",
+          "A way to turn mountains into seas",
+          "Shelter from rain and wind",
+          "A way to fly sheep"
+        ],
+        "explanation": "Huts offer places to rest and shelter from the weather."
+      }
+    },
+    "observationJa": "マドリウ＝ペラフィタ＝クラロ渓谷",
+    "observationEn": "Madriu-Perafita-Claror Valley",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1160/",
+    "photoReview": {
+      "location": "Madriu-Perafita-Claror Valley",
+      "author": "Aliento Más Allá",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02c-20261210-ad-008",
+    "country": "ad",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vall_del_Madriu-Perafita-Claror_-_52.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ad-2.jpg",
+      "sha256": "a02b47c24c5f5732d3c596f41db3a655564c16b45151bdefedcabad1e9c5026c"
+    },
+    "prompt": "マドリウ渓谷に残る石積みの小屋や石壁を造る伝統技術「ドライストーン」の特徴は？",
+    "choices": [
+      "鉄骨だけを組み立てる",
+      "石を溶かして型に流し込む",
+      "木の板を釘だけでつなぐ",
+      "モルタルに頼らず石を組み合わせる"
+    ],
+    "correctIndex": 3,
+    "explanation": "ドライストーンは石の形や重なりを工夫して積む技術です。",
+    "translations": {
+      "en": {
+        "prompt": "What characterizes the dry-stone construction tradition found in the Madriu valley?",
+        "choices": [
+          "Assembling only steel frames",
+          "Melting stone and pouring it into molds",
+          "Joining wooden boards only with nails",
+          "Fitting stones together without relying on mortar"
+        ],
+        "explanation": "Dry-stone construction relies on the careful selection and arrangement of stones."
+      }
+    },
+    "observationJa": "アンドラの景観（Vall del Madriu-Perafita-Claror - 52）",
+    "observationEn": "Vall del Madriu-Perafita-Claror - 52",
+    "contentSourceUrl": "https://www.madriu-perafita-claror.ad/en/dry-stone-construction/",
+    "photoReview": {
+      "location": "Vall del Madriu-Perafita-Claror - 52",
+      "author": "Ferran Llorens",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02c-20261210-ad-009",
+    "country": "ad",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Refuge_perafita_andorra.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/ad.jpg",
+      "sha256": "b6907fb756d47915399dc153e8fa4074f51b1077410f615bfc15281bfe6c9ed5"
+    },
+    "prompt": "アンドラのマドリウ渓谷と日本の山村を比較する探究で、山地の暮らしと土地利用の歴史を調べるのに共通して役立つ資料は？",
+    "choices": [
+      "旧道・牧草地・耕地の分布と土地利用記録",
+      "現在の航空券の価格だけ",
+      "都市の人口ランキングだけ",
+      "国旗の意匠の変化だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "道や農地などの配置と土地利用記録を照合すると、山の資源を活用した暮らしを比較できます。",
+    "translations": {
+      "en": {
+        "prompt": "Which common evidence would help compare historical mountain livelihoods in Andorra's Madriu valley and rural mountain communities in Japan?",
+        "choices": [
+          "Old paths, pasture and field distribution, and land-use records",
+          "Only current airfares",
+          "Only urban population rankings",
+          "Only changes in flag designs"
+        ],
+        "explanation": "These records reveal how people used mountain environments for livelihoods."
+      }
+    },
+    "observationJa": "マドリウ＝ペラフィタ＝クラロ渓谷",
+    "observationEn": "Madriu-Perafita-Claror Valley",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/1160/",
+    "photoReview": {
+      "location": "Madriu-Perafita-Claror Valley",
+      "author": "Aliento Más Allá",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02c-20261210-mz-010",
+    "country": "mz",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Island_of_Mozambique.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mz-1.jpg",
+      "sha256": "d44c982fe65a05fa8dac4293b71813068797976f889da8a07cba462870443515"
+    },
+    "prompt": "モザンビーク島の歴史的建築の特徴として、UNESCOが評価しているものは？",
+    "choices": [
+      "全建物が近代の鉄骨建築であること",
+      "現地とポルトガル・インド・アラブなどの建築文化の融合",
+      "一つの建築様式が外部との交流なく続いたこと",
+      "すべての建物が同じ年代に建てられたこと"
+    ],
+    "correctIndex": 1,
+    "explanation": "モザンビーク島の街並みには複数の地域の建築文化の影響が見られます。",
+    "translations": {
+      "en": {
+        "prompt": "What architectural feature does UNESCO recognize on the Island of Mozambique?",
+        "choices": [
+          "All buildings made with modern steel frames",
+          "A blend of local, Portuguese, Indian and Arab influences",
+          "One style developed without outside contact",
+          "All buildings constructed in the same period"
+        ],
+        "explanation": "The island's architecture reflects interaction among several cultures."
+      }
+    },
+    "observationJa": "モザンビーク島",
+    "observationEn": "Island of Mozambique",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/599/",
+    "photoReview": {
+      "location": "Island of Mozambique",
+      "author": "Stig Nygaard from Copenhagen, Denmark",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02c-20261210-mz-011",
+    "country": "mz",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Island_of_Mozambique.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mz-1.jpg",
+      "sha256": "d44c982fe65a05fa8dac4293b71813068797976f889da8a07cba462870443515"
+    },
+    "prompt": "モザンビーク島の街並みから、異なる建築文化が融合したことを調べるとき、最も適切な方法は？",
+    "choices": [
+      "現在の観光案内の言語数を建築様式の数とみなす",
+      "現代の道路幅だけで建築の起源を判断する",
+      "建物の構造や装飾を他地域の建築・歴史資料と比較する",
+      "建物の数だけから文化の数を推定する"
+    ],
+    "correctIndex": 2,
+    "explanation": "建築の特徴を比較し、歴史資料と照合すると、文化的影響を検討できます。",
+    "translations": {
+      "en": {
+        "prompt": "How could researchers investigate the blending of architectural traditions on the Island of Mozambique?",
+        "choices": [
+          "Equate tourist-guide languages with architectural styles",
+          "Determine architectural origins solely by modern road widths",
+          "Compare structures and decorations with other regions and historical records",
+          "Infer the number of cultures solely from building counts"
+        ],
+        "explanation": "Comparative architectural analysis and historical records help identify cultural influences."
+      }
+    },
+    "observationJa": "モザンビーク島",
+    "observationEn": "Island of Mozambique",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/599/",
+    "photoReview": {
+      "location": "Island of Mozambique",
+      "author": "Stig Nygaard from Copenhagen, Denmark",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02c-20261210-mz-012",
+    "country": "mz",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mozambique_-_traditional_sailboat.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mz-2.jpg",
+      "sha256": "5a2ddeb9882025443bb8b299721c2dd2b5d137b06e016e31d8741bf37e3466ee"
+    },
+    "prompt": "モザンビークの でんとうてきな ほの ある ふねを しょうかいします。『かぜ』を えいごで いうと？",
+    "choices": [
+      "rain",
+      "snow",
+      "sand",
+      "wind"
+    ],
+    "correctIndex": 3,
+    "explanation": "wind は かぜです。ほの ある ふねは かぜの ちからで すすむ ことが できます。",
+    "translations": {
+      "en": {
+        "prompt": "You are introducing a traditional sailing boat in Mozambique. Which English word means moving air?",
+        "choices": [
+          "rain",
+          "snow",
+          "sand",
+          "wind"
+        ],
+        "explanation": "Wind is moving air, which can propel a sailing boat."
+      }
+    },
+    "observationJa": "モザンビークの景観（Mozambique - traditional sailboat）",
+    "observationEn": "Mozambique - traditional sailboat",
+    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/english/wind",
+    "photoReview": {
+      "location": "Mozambique - traditional sailboat",
+      "author": "Steve Evans from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02c-20261210-dj-013",
+    "country": "dj",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Assal_1-Djibouti.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dj-1.jpg",
+      "sha256": "b05347014b1187eba53e0e74dd6083ed7d24b8db86dc112e38c3b6ba9143fd38"
+    },
+    "prompt": "ジブチの アッサルこは しおが おおい みずうみです。『しお』を えいごで いうと？",
+    "choices": [
+      "salt",
+      "sugar",
+      "flour",
+      "rice"
+    ],
+    "correctIndex": 0,
+    "explanation": "salt は しお、sugar は さとう、flour は こむぎこ、rice は こめを いみします。",
+    "translations": {
+      "en": {
+        "prompt": "Lake Assal in Djibouti is very salty. Which English word means the mineral used to season food?",
+        "choices": [
+          "salt",
+          "sugar",
+          "flour",
+          "rice"
+        ],
+        "explanation": "Salt is the mineral used to season food."
+      }
+    },
+    "observationJa": "アッサル湖",
+    "observationEn": "Lake Assal",
+    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/english/salt",
+    "photoReview": {
+      "location": "Lake Assal",
+      "author": "Fishercd",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02c-20261210-dj-014",
+    "country": "dj",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Assal_1-Djibouti.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/dj-1.jpg",
+      "sha256": "b05347014b1187eba53e0e74dd6083ed7d24b8db86dc112e38c3b6ba9143fd38"
+    },
+    "prompt": "ジブチのアッサル湖と日本の塩づくりを比べるとき、塩水から塩を取り出す方法に共通して利用できる現象は？",
+    "choices": [
+      "水の電気分解と塩の融解",
+      "水の蒸発と塩の結晶化",
+      "水の凝固と塩の燃焼",
+      "塩の蒸発と水の結晶化"
+    ],
+    "correctIndex": 1,
+    "explanation": "水を蒸発させると塩水の濃度が上がり、条件によって塩が結晶になります。",
+    "translations": {
+      "en": {
+        "prompt": "When comparing Lake Assal in Djibouti and salt making in Japan, which process can be used to obtain salt from salty water?",
+        "choices": [
+          "Water electrolysis and salt melting",
+          "Water evaporation and salt crystallization",
+          "Water freezing and salt combustion",
+          "Salt evaporation and water crystallization"
+        ],
+        "explanation": "As water evaporates, dissolved salt becomes more concentrated and can crystallize."
+      }
+    },
+    "observationJa": "アッサル湖",
+    "observationEn": "Lake Assal",
+    "contentSourceUrl": "https://en.wikipedia.org/wiki/Lake_Assal_(Djibouti)",
+    "photoReview": {
+      "location": "Lake Assal",
+      "author": "Fishercd",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02c-20261210-si-015",
+    "country": "si",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Bled_Slovenia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/si-1.jpg",
+      "sha256": "cf1df0422066388b15eda30589bd14eff18d6a8b68fa3cabdab53c9e30985f28"
+    },
+    "prompt": "ブレッドこで ふねを まちます。『ふね』を あらわす えいごは？",
+    "choices": [
+      "bus",
+      "bike",
+      "boat",
+      "train"
+    ],
+    "correctIndex": 2,
+    "explanation": "boat は ふね、train は でんしゃ、bus は バス、bike は じてんしゃを いみします。",
+    "translations": {
+      "en": {
+        "prompt": "You are waiting for a small vessel at Lake Bled. Which word means a vehicle that travels on water?",
+        "choices": [
+          "bus",
+          "bike",
+          "boat",
+          "train"
+        ],
+        "explanation": "A boat travels on water."
+      }
+    },
+    "observationJa": "ブレッド湖",
+    "observationEn": "Lake Bled",
+    "contentSourceUrl": "https://dictionary.cambridge.org/dictionary/english/boat",
+    "photoReview": {
+      "location": "Lake Bled",
+      "author": "Booyabazooka",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
+  },
+  {
+    "id": "tp-original-image-agent02c-20261210-pg-016",
+    "country": "pg",
+    "gradeBand": "middle",
+    "domain": "language",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kuk_New_Guinea_2002.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pg-1.jpg",
+      "sha256": "af5f73c5694c2a28a69fb2b690bdad7b0e6034e02ba701fdd9fd8ffb3fd738c1"
+    },
+    "prompt": "クックの農業遺跡を紹介する英語の説明に drainage ditch とあります。どのような設備を意味する？",
+    "choices": [
+      "貯蔵庫",
+      "農道",
+      "石垣",
+      "排水溝"
+    ],
+    "correctIndex": 3,
+    "explanation": "drainage は排水、ditch は溝を意味します。",
+    "translations": {
+      "en": {
+        "prompt": "An English description of Kuk refers to a drainage ditch. What does it mean?",
+        "choices": [
+          "A storage shed",
+          "A farm road",
+          "A stone wall",
+          "A channel for draining water"
+        ],
+        "explanation": "A drainage ditch is a channel that carries excess water away."
+      }
+    },
+    "observationJa": "クックの初期農耕遺跡",
+    "observationEn": "Kuk Early Agricultural Site",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/887/",
+    "photoReview": {
+      "location": "Kuk Early Agricultural Site",
+      "author": "NASA: JPL",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "review": "existing-local-asset-metadata-matched",
+      "reviewDate": "2026-12-10"
+    }
   }
 ]
