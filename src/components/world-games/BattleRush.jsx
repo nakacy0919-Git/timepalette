@@ -64,21 +64,45 @@ function HostDashboard({view,now,busy,act,network}){
 
 function Question({view,act,busy,countryName,renderVisual,correctChoice}){
  const q=view.question,own=view.own;
- const [photoShape,setPhotoShape]=useState('landscape');
+ const [photoRatio,setPhotoRatio]=useState(1.5),[layout,setLayout]=useState(null);
+ const questionRef=useRef(null),titleRef=useRef(null);
+
  const [started,setStarted]=useState(!view.local||correctChoice!=null),[media,setMedia]=useState(q.photo?.url?'loading':'ready'),[sent,setSent]=useState(false);
+ useLayoutEffect(()=>{
+  if(!started||!q.photo?.url||q.dataVisual||!questionRef.current||!titleRef.current)return;
+  const node=questionRef.current,title=titleRef.current;
+  const measure=()=>{
+   if(window.innerWidth<761||window.innerHeight<480){setLayout(null);return;}
+   const css=getComputedStyle(node),gap=parseFloat(css.rowGap)||6;
+   const width=node.clientWidth-(parseFloat(css.paddingLeft)||0)-(parseFloat(css.paddingRight)||0);
+   const height=node.clientHeight-(parseFloat(css.paddingTop)||0)-(parseFloat(css.paddingBottom)||0)-title.offsetHeight-gap;
+   if(width<200||height<100)return;
+   const credit=20,answerMin=Math.min(width*.49,Math.max(280,width*.32)),answerRows=Math.max(116,Math.min(160,height*.30));
+   const sideWidth=Math.min(width-answerMin-gap,Math.max(1,(height-credit)*photoRatio));
+   const sideHeight=Math.min(height-credit,sideWidth/photoRatio);
+   const stackHeight=Math.max(1,height-answerRows-gap-credit);
+   const stackWidth=Math.min(width,stackHeight*photoRatio);
+   const sideArea=sideWidth*sideHeight,stackArea=stackWidth*Math.min(stackHeight,stackWidth/photoRatio);
+   const side=height>=184&&sideWidth>=100&&(sideArea>stackArea*.96||stackWidth<width*.84);
+   const next=side?{mode:'side',width:Math.round(sideWidth)}:{mode:'stack',width:Math.round(stackWidth)};
+   setLayout(old=>old?.mode===next.mode&&old?.width===next.width?old:next);
+  };
+  measure();const observer=typeof ResizeObserver==='function'?new ResizeObserver(measure):null;observer?.observe(node);observer?.observe(title);window.addEventListener('resize',measure);
+  return()=>{observer?.disconnect();window.removeEventListener('resize',measure);};
+ },[started,photoRatio,q.photo?.url,q.dataVisual]);
  useEffect(()=>{if(view.paused&&!own.ready)setSent(false);},[view.paused,own.ready]);
  useEffect(()=>{if(!started||media!=='loading')return;const t=setTimeout(()=>setMedia(m=>m==='loading'?'error':m),6500);return()=>clearTimeout(t);},[started,media]);
  useEffect(()=>{if(!started||busy||sent||own.ready||view.paused)return;if(media==='ready'||media==='error'){setSent(true);act(media==='error'?'skip':'ready');}},[started,media,busy,sent,own.ready,act,view.paused]);
  const read=text=>q.language!=='en'&&q.gradeBand==='elementary'&&q.readings?rubySegments(text,q.readings).map((p,i)=>p.reading?<ruby key={i}>{p.text}<rt>{p.reading}</rt></ruby>:p.text):text;
  const src=q.photo?.url?.startsWith('/')?import.meta.env.BASE_URL+q.photo.url.replace(/^\/+/,''):q.photo?.url;
  if(!started)return <section className="br-question br-handoff"><h2>{own.name} の番！</h2><p>端末を次のチームに渡してください。</p><button className="br-primary" disabled={view.paused} onClick={()=>setStarted(true)}>回答を始める →</button></section>;
- return <section className={'br-question'+(q.photo?.url&&!q.dataVisual?' br-has-photo br-photo-'+photoShape:'')} lang={q.language==='en'?'en':'ja'}>
-  <div className="br-question-title"><header className="br-country"><img src={'https://flagcdn.com/w160/'+q.country+'.png'} alt="" onError={e=>{e.currentTarget.style.display='none';}}/><div><small>WORLD CHALLENGE · QUESTION {String(own.cursor+1).padStart(2,'0')}</small><h2>{countryName(q.country,q.language)}</h2></div><div className="br-question-score"><small>YOUR SCORE</small><strong>⚡ {own.score.toLocaleString()} <span>pts</span></strong></div></header>
+ return <section ref={questionRef} className={'br-question'+(q.photo?.url&&!q.dataVisual?' br-has-photo br-adaptive-'+(layout?.mode||'stack'):'')} style={layout?{'--br-fit-width':`${layout.width}px`}:undefined} lang={q.language==='en'?'en':'ja'}>
+  <div className="br-question-title" ref={titleRef}><header className="br-country"><img src={'https://flagcdn.com/w160/'+q.country+'.png'} alt="" onError={e=>{e.currentTarget.style.display='none';}}/><div><small>WORLD CHALLENGE · QUESTION {String(own.cursor+1).padStart(2,'0')}</small><h2>{countryName(q.country,q.language)}</h2></div><div className="br-question-score"><small>YOUR SCORE</small><strong>⚡ {own.score.toLocaleString()} <span>pts</span></strong></div></header>
   <h2 className="br-prompt">{read(q.prompt)}</h2></div>
   {q.dataVisual&&renderVisual(q.dataVisual,q.language==='en')}
-  {q.photo?.url&&<figure className="br-photo" style={{'--br-photo-bg':`url(${JSON.stringify(src)})`}}><div className="br-photo-stage"><img src={src} alt={q.language==='en'?'Question photo':'問題の写真'} referrerPolicy="no-referrer" onLoad={e=>{const {naturalWidth:w,naturalHeight:h}=e.currentTarget;if(w&&h){setPhotoShape(w/h<.92?'portrait':w/h>1.8?'wide':'landscape');setMedia(m=>m==='error'?m:'ready');}}} onError={()=>setMedia('error')}/></div><figcaption><PhotoCredit photo={q.photo} english={q.language==='en'}/></figcaption></figure>}
+  {q.photo?.url&&<figure className="br-photo"><div className="br-photo-stage"><img src={src} alt={q.language==='en'?'Question photo':'問題の写真'} referrerPolicy="no-referrer" onLoad={e=>{const {naturalWidth:w,naturalHeight:h}=e.currentTarget;if(w&&h){setPhotoRatio(w/h);setMedia(m=>m==='error'?m:'ready');}}} onError={()=>setMedia('error')}/></div><figcaption><PhotoCredit photo={q.photo} english={q.language==='en'}/></figcaption></figure>}
   {media==='loading'&&<p role="status">写真を読み込み中…</p>}{media==='error'&&<p role="status">写真が表示できないため次の問題へ移動します。</p>}
-  <div className="br-options" aria-label="回答を選択">{q.choices.map((v,i)=><button key={i} className={correctChoice===i?'br-answer-glow':undefined} disabled={busy||view.paused||!own.ready||media!=='ready'} onClick={()=>act('answer',{index:i})}><b>{'ABCD'[i]}</b><span>{read(v)}</span><i>›</i></button>)}</div>
+  <div className="br-options" aria-label="回答を選択">{q.choices.map((v,i)=><button key={i} className={correctChoice===i?'br-answer-glow':undefined} disabled={busy||view.paused||!own.ready||media!=='ready'} onClick={()=>act('answer',{index:i})}><b>{'ABCD'[i]}</b><span className={v.length>80?'br-answer-long':v.length>40?'br-answer-medium':undefined}>{read(v)}</span><i>›</i></button>)}</div>
   {!own.ready&&sent&&!busy&&<button className="br-subtle" onClick={()=>setSent(false)}>準備・通信を再試行</button>}
  </section>;
 }
