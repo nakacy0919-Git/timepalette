@@ -11,9 +11,9 @@ test('karaoke starts at top and centers later cues, with stable highlight even w
 import {existsSync} from 'node:fs';
 import {promoCountries,photoFiles,globeTiles,spotlightMs} from '../src/components/theme-song/themeSongPromoData.js';
 test('promotion uses real local photos, true perspective and country spotlight without changing karaoke',()=>{
- assert.equal(promoCountries.length,20);assert.equal(new Set(photoFiles).size,43);
+ assert.equal(promoCountries.length,197);assert.equal(new Set(promoCountries.map(c=>c[0])).size,197);for(const c of promoCountries)assert.ok(existsSync(new URL('../public'+c[3],import.meta.url)),c[0]);assert.equal(new Set(photoFiles).size,43);
  for(const file of photoFiles)assert.ok(existsSync(new URL('../public/geography/photos197/'+file,import.meta.url)),file);
- assert.equal(globeTiles(false).length,68);assert.equal(globeTiles(true).length,32);assert.equal(spotlightMs,6800);
+ assert.equal(globeTiles(false).length,46);assert.equal(globeTiles(true).length,30);assert.equal(spotlightMs,6800);
  assert.match(jsx,/<PromoPhotoGlobe\/>/);assert.match(jsx,/<PromoCountrySpotlight\/>/);assert.match(jsx,/data-language="both"/);assert.doesNotMatch(jsx,/setLanguage|tp-song-language/);assert.match(jsx,/\[loop,setLoop\]=useState\(true\)/);
  assert.match(css,/transform-style:preserve-3d/);assert.match(css,/rotateY\(360deg\)/);assert.match(css,/tp-country-fly/);
 });
