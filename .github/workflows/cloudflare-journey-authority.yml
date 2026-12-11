@@ -1,0 +1,51 @@
+name: Cloudflare World Journey authority deployment
+on:
+  push:
+    branches: [feat/journey-cloudflare-authority-20261211]
+permissions:
+  contents: read
+concurrency:
+  group: journey-cloudflare-production
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: node --check cloudflare/timepalette-journey-api/src/index.js
+      - run: node --test tests/cloudflareJourneyTransport.test.mjs tests/independentJourney.test.mjs tests/journeyRelay.test.mjs tests/journeyRoomProtocol.test.mjs tests/journeyBroadcast.test.mjs tests/journeySetupRedesign.test.mjs tests/battleRush.test.mjs
+      - run: npx --yes wrangler@4.172.1 deploy --dry-run --config cloudflare/timepalette-journey-api/wrangler.toml --outdir "$RUNNER_TEMP/journey-worker"
+  deploy:
+    needs: verify
+    if: github.event.head_commit.message == 'Deploy approved World Journey Cloudflare Worker'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: cloudflare-staging
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: npm ci
+      - name: Deploy only Journey Worker
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          npx --yes wrangler@4.172.1 deploy --config cloudflare/timepalette-journey-api/wrangler.toml | tee "$RUNNER_TEMP/journey-deploy.log"
+      - name: Verify live independent players
+        run: |
+          set -euo pipefail
+          endpoint=$(grep -Eo 'https://timepalette-journey-api\.[a-z0-9-]+\.workers\.dev' "$RUNNER_TEMP/journey-deploy.log" | head -n1)
+          test -n "$endpoint"
+          node scripts/smoke-journey-cloudflare.mjs "$endpoint"
