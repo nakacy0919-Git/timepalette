@@ -198,7 +198,7 @@ export const domesticCityMedia={
     }
   }
 };
-export function photoInfo(photo){if(!photo)return null;const name=encodeURIComponent(photo.filename),licensePath=photo.license.includes('BY-SA')?'by-sa':'by',version=photo.license.split(' ').at(-1);return {...photo,sourceUrl:'https://commons.wikimedia.org/wiki/File:'+name,remoteUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/'+photo.hash[0]+'/'+photo.hash+'/'+name+'/'+photo.width+'px-'+name,licenseUrl:'https://creativecommons.org/licenses/'+licensePath+'/'+version+'/',localPath:'journey-city-media/'+photo.hash+'-'+name};}
+export function photoInfo(photo){if(!photo)return null;const name=encodeURIComponent(photo.filename),licensePath=photo.license.includes('BY-SA')?'by-sa':'by',version=photo.license.split(' ').at(-1);return {...photo,sourceUrl:'https://commons.wikimedia.org/wiki/File:'+name,remoteUrl:'https://upload.wikimedia.org/wikipedia/commons/'+photo.hash[0]+'/'+photo.hash+'/'+name,thumbUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/'+photo.hash[0]+'/'+photo.hash+'/'+name+'/960px-'+name,licenseUrl:'https://creativecommons.org/licenses/'+licensePath+'/'+version+'/',localPath:'journey-city-media/'+photo.hash+'-'+name};}
 export function cityMediaFor(stop){const m=domesticCityMedia[stop?.id];return m?{...m,photo:photoInfo(m.photo)}:null;}
 export function cityVideoUrl(v){return 'https://www.youtube.com/watch?v='+v.id+(v.start?'&t='+v.start+'s':'');}
 export function cityEmbedUrl(v){return 'https://www.youtube-nocookie.com/embed/'+v.id+'?rel=0'+(v.start?'&start='+v.start:'')+(v.end?'&end='+v.end:'');}
