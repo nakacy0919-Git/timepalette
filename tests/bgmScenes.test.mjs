@@ -50,7 +50,15 @@ test('Battle uses quiet Morning Coffee throughout settings, lobby and play',()=>
  assert.equal(song.title,'Morning Coffee');assert.equal(song.license,'CC0-1.0');
  assert.equal(readFileSync(new URL('../public/audio/bgm/world_quiz_battle.mp3',import.meta.url)).length,2304044);
  const provider=readFileSync(new URL('../src/components/audio/BgmProvider.jsx',import.meta.url),'utf8');
- assert.match(provider,/battle:\{src:root\+'world_quiz_battle\.mp3\?v=morning-coffee',label:'World Quiz Battle · Morning Coffee',volume:\.09,loop:true\}/);
+ assert.ok(provider.includes("const lofi=root+'world_quiz_battle.mp3?v=morning-coffee'"));
+ for(const scene of ['menu','shuffle','battle','journey','learning','explore','lobby','results']){
+  const line=provider.split('\n').find(l=>l.trim().startsWith(scene+':{'));
+  assert.ok(line&&line.includes('src:lofi'),scene+' should use the licensed lo-fi track');
+  assert.ok(Number(line.match(/volume:([.\d]+)/)?.[1])<=.05,scene+' volume');
+ }
+ assert.ok(provider.includes("'journey-intro':{src:lofi"));
+ assert.ok(provider.includes("opening:{src:theme"));
+ assert.ok(provider.includes('TRACKS[target.current]?.src===track.src'));
  for(const name of ['BattleRush','OnlineBattle']){
   const source=readFileSync(new URL('../src/components/world-games/'+name+'.jsx',import.meta.url),'utf8');
   assert.match(source,/useBgmScene\([^\n]+\?'results':'battle',20\)/);
