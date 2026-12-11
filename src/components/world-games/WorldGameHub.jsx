@@ -233,18 +233,17 @@ export default function WorldGameHub({onBackHome,initialMode}){
  const saveQuizLists=next=>{writeQuizLists(next);setQuizLists(next);};
  const [mode,setMode]=useState(MODES.some(m=>m.id===initialMode)?initialMode:MODES.some(m=>m.id===preset.mode)?preset.mode:'shuffle'),[selected,setSelected]=useState(()=>Array.isArray(preset.selected)?preset.selected.filter(iso=>byIso[iso]):countries.map(c=>c.iso)),[domains,setDomains]=useState(()=>Array.isArray(preset.domains)?preset.domains.filter(id=>DOMAINS.some(d=>d[0]===id)):DOMAINS.map(d=>d[0]));
  const [photoPreference,setPhotoOnly]=useState(preset.photoOnly===true);
- const strictPhoto=['shuffle','journey','battle'].includes(mode);
+ const strictPhoto=showLibrary||['shuffle','journey','battle'].includes(mode);
  const photoOnly=strictPhoto||photoPreference;
  const [grade,setGrade]=useState(SCHOOL_LEVELS.some(([id])=>id!=='all'&&id===preset.grade)?preset.grade:'middle');
  const [school,setSchool]=useState({questions:[],index:{}}),[schoolStatus,setSchoolStatus]=useState('loading');
  const [schoolRetry,setSchoolRetry]=useState(0);
- useEffect(()=>{if(strictPhoto&&!showLibrary)return;let active=true;setSchoolStatus('loading');loadSchoolQuestionBank().then(data=>{if(active){setSchool(data);setSchoolStatus('ready');}}).catch(()=>{if(active)setSchoolStatus('error');});return()=>{active=false;};},[schoolRetry,strictPhoto,showLibrary]);
+ useEffect(()=>{if(strictPhoto)return;let active=true;setSchoolStatus('loading');loadSchoolQuestionBank().then(data=>{if(active){setSchool(data);setSchoolStatus('ready');}}).catch(()=>{if(active)setSchoolStatus('error');});return()=>{active=false;};},[schoolRetry,strictPhoto,showLibrary]);
  const [practice,setPractice]=useState([]),[practiceStatus,setPracticeStatus]=useState('loading');
  const [practiceRetry,setPracticeRetry]=useState(0);
- useEffect(()=>{if(strictPhoto&&!showLibrary)return;let active=true;setPracticeStatus('loading');loadAiaPracticeBank().then(items=>{if(active){setPractice(items);setPracticeStatus('ready');}}).catch(()=>{if(active)setPracticeStatus('error');});return()=>{active=false;};},[practiceRetry,strictPhoto,showLibrary]);
- const allBank=useMemo(()=>uniqueQuestions(strictPhoto?originalImageBank.filter(isQualityPhotoQuestion):photoOnly?originalImageBank:[...baseBank,...school.questions,...practice,...originalImageBank]).map(q=>provisionalGrade(q,school.index)).filter(isWorldGameQuestion),[practice,school,photoOnly,strictPhoto]);
- const libraryBank=useMemo(()=>showLibrary?uniqueQuestions([...baseBank,...school.questions,...practice,...originalImageBank]).map(q=>provisionalGrade(q,school.index)).filter(q=>isWorldGameQuestion(q)||q.practiceDraft&&q.photoReviewCategory&&q.gameEligible===false):[],[showLibrary,school,practice]);
- const libraryPlayableIds=useMemo(()=>showLibrary?new Set(originalImageBank.filter(isQualityPhotoQuestion).map(q=>q.id)):new Set(),[showLibrary]);
+ useEffect(()=>{if(strictPhoto)return;let active=true;setPracticeStatus('loading');loadAiaPracticeBank().then(items=>{if(active){setPractice(items);setPracticeStatus('ready');}}).catch(()=>{if(active)setPracticeStatus('error');});return()=>{active=false;};},[practiceRetry,strictPhoto,showLibrary]);
+ const photoGameBank=useMemo(()=>uniqueQuestions(originalImageBank.filter(isQualityPhotoQuestion)).map(q=>provisionalGrade(q,{})).filter(isQualityPhotoQuestion),[]);
+ const allBank=useMemo(()=>strictPhoto?photoGameBank:uniqueQuestions(photoOnly?originalImageBank:[...baseBank,...school.questions,...practice,...originalImageBank]).map(q=>provisionalGrade(q,school.index)).filter(isWorldGameQuestion),[practice,school,photoOnly,strictPhoto,photoGameBank]);
  const sourceBank=useMemo(()=>restrictQuizPool(allBank,activeList),[allBank,activeList]);
  const bank=useMemo(()=>sourceBank.filter(q=>grade==='all'||q.gradeBand===grade),[sourceBank,grade]);
  const [online,setOnline]=useState(false);
@@ -302,7 +301,7 @@ export default function WorldGameHub({onBackHome,initialMode}){
  const exit=()=>{if(!game||game.phase==='finished'||window.confirm('現在のゲームを終了しますか？')){session.close();setRoomLobby(false);setGame(null);setStep(0);resetPlay();}};
  const chooseQuizSource=id=>{setSourceId(id);if(id){setSelected(countries.map(c=>c.iso));setDomains(DOMAINS.map(d=>d[0]));setGrade('all');}else if(grade==='all')setGrade('middle');};
  const launchQuizList=(nextMode,list)=>{chooseQuizSource(list.id);setQuestionLanguage('ja');setMode(nextMode);setStep(0);setOnline(false);setGame(null);resetPlay();setShowLibrary(false);};
- if(showLibrary)return <MyQuizLibrary bank={libraryBank} playableIds={libraryPlayableIds} countries={countries} domains={DOMAINS} regionLabels={regionLabels} lists={quizLists} onSave={saveQuizLists} onLaunch={launchQuizList} onBack={onBackHome} loading={schoolStatus==='loading'||practiceStatus==='loading'} error={schoolStatus==='error'||practiceStatus==='error'} onRetry={()=>{setSchoolRetry(x=>x+1);setPracticeRetry(x=>x+1);}}/>;
+ if(showLibrary)return <MyQuizLibrary bank={photoGameBank} countries={countries} domains={DOMAINS} regionLabels={regionLabels} lists={quizLists} onSave={saveQuizLists} onLaunch={launchQuizList} onBack={onBackHome}/>;
  if(online&&ONLINE_ENDPOINT&&!sourceId)return <OnlineBattle endpoint={ONLINE_ENDPOINT} config={{teamNames:Array.from({length:teams},(_,i)=>String(teamNames[i]||"").trim()||"TEAM "+(i+1)),limit,seconds:timer,language:questionLanguage,countries:selected,domains,grade,photoOnly,japanQuestionIds:pool.filter(q=>q.country==='jp'&&q.photoQuestion&&q.image?.url).map(q=>q.id)}} loading={bankLoading} onBack={()=>setOnline(false)}/>;
  if(mode==='battle'&&!game)return <BattleRush pool={pool} listMode={!!activeList} quizSource={<QuizSourceSelect lists={quizLists} sourceId={sourceId} onChange={chooseQuizSource} poolCount={pool.length}/>} bankLoading={bankLoading} grade={grade} setGrade={setGrade} language={questionLanguage} setLanguage={setQuestionLanguage} selected={selected} setSelected={setSelected} regions={regions} domains={domains} setDomains={setDomains} domainOptions={DOMAINS} countries={countries} regionLabels={regionLabels} photoOnly={photoOnly} setPhotoOnly={setPhotoOnly} countryName={(iso,lang)=>lang==='en'?(byIso[iso]?.nameEn||iso):name(iso)} renderVisual={(data,english)=><QuizDataVisual data={data} english={english}/>} onBack={onBackHome}/>;
  return <main className={"wg-shell wg-bright wg-arcade wg-theme-"+(game?.mode||mode)+(game?" wg-playing":" wg-setup")+(game?.mode==='journey'?' wj-full-map':'')}>
