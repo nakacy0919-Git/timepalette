@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {validateQuizLists,encodeQuizBackup,decodeQuizBackup,restrictQuizPool,moveQuizId,searchQuizCatalog,writeQuizLists,readQuizLists} from '../src/utils/myQuizLists.js';
+const list={id:'a',name:'授業',questionIds:['q1','q2','q1']};
+test('local storage and backup preserve names, stable IDs, order and deduplicate',()=>{const data=new Map(),storage={getItem:k=>data.get(k),setItem:(k,v)=>data.set(k,v)};writeQuizLists([list],storage);assert.deepEqual(readQuizLists(storage),[{...list,questionIds:['q1','q2']}]);assert.deepEqual(decodeQuizBackup(encodeQuizBackup([list])),readQuizLists(storage));assert.throws(()=>decodeQuizBackup('{}'));assert.throws(()=>validateQuizLists([list,list]));assert.throws(()=>writeQuizLists([list],{setItem(){throw Error('quota');}}));});
+test('list filtering never falls back to outside questions, including empty and stale IDs',()=>{const pool=[{id:'q1'},{id:'q3'}];assert.deepEqual(restrictQuizPool(pool,list),[pool[0]]);assert.deepEqual(restrictQuizPool(pool,{questionIds:['missing']}),[]);assert.deepEqual(restrictQuizPool(pool,{questionIds:[]}),[]);assert.equal(restrictQuizPool(pool,null),pool);assert.deepEqual(moveQuizId(['a','b','c'],0,2),['b','c','a']);});
+test('combined country, genre, grade, English, registered and photo filters',()=>{const a={id:'q1',country:'np',domain:'place',gradeBand:'high',prompt:'山',choices:['A'],translations:{en:{prompt:'Mountain'}}},b={...a,id:'q2',country:'jp'};assert.deepEqual(searchQuizCatalog([a,b],{query:'ＮＥＰＡＬ mountain',countries:['np'],domains:['place'],grade:'high',language:'en',registration:'saved',photo:'playable'},{np:{nameEn:'Nepal'}},['q1'],()=>true),[a]);});
+
+import {createGame} from '../src/utils/worldGameEngine.js';
+test('registered order is retained in Shuffle without changing correct answers',()=>{const qs=['q1','q2','q3'].map(id=>({id,country:'jp',domain:'place',prompt:id,choices:['A','B','C','D'],correctIndex:0}));const pool=restrictQuizPool(qs,{questionIds:['q3','q1']});const game=createGame({mode:'shuffle',pool,limit:2,preserveOrder:true,preferPhotos:true,random:()=>.3});assert.deepEqual(game.deck.map(q=>q.id),['q3','q1']);assert.ok(game.deck.every(q=>q.choices[q.correctIndex]==='A'));});
+
+import {setupCanAdvance} from '../src/utils/battleSetup.js';
+test('mixed grades are permitted only when a custom list is selected',()=>{const base={step:1,grade:'all',language:'ja',duration:300,selected:['jp'],domains:['place'],eligibleCount:5,bankLoading:false,role:'single',names:['A','B']};assert.equal(setupCanAdvance(base),false);assert.equal(setupCanAdvance({...base,listMode:true}),true);});

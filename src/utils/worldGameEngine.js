@@ -55,7 +55,7 @@ export function playableLimit(mode,requested,available,teams){
  const max=Math.max(0,Math.min(requested,available));
  return ['territory','journey'].includes(mode)?Math.floor(max/teams)*teams:max;
 }
-export function createGame({mode,pool,limit,teamCount=2,teamNames=[],teamMascots=[],geo={},strategy=false,travelEconomy=false,diceCount=1,journeyHeading='auto',journeyStartId='',journeyGoalId='',journeyGoalRule='exact',random=Math.random,preferPhotos=false}){
+export function createGame({mode,pool,limit,teamCount=2,teamNames=[],teamMascots=[],geo={},strategy=false,travelEconomy=false,diceCount=1,journeyHeading='auto',journeyStartId='',journeyGoalId='',journeyGoalRule='exact',random=Math.random,preferPhotos=false,preserveOrder=false}){
  pool=pool.filter(isWorldGameQuestion);
  if(!GAME_MODES.includes(mode)||!Number.isInteger(limit)||limit<1||!pool.length)throw Error('出題可能な問題がありません。');
  const teamMode=mode!=='shuffle';
@@ -66,7 +66,7 @@ export function createGame({mode,pool,limit,teamCount=2,teamNames=[],teamMascots
  const ids=shuffled([...new Set(pool.map(q=>q.country))],random);
  journeyHeading=normalizeJourneyHeading(journeyHeading);
  const route=mode==='journey'?buildJourneyRoute(ids,geo,ids.includes('jp')?'jp':undefined,journeyHeading):ids;
- const deck=preferPhotos&&['shuffle','battle'].includes(mode)?photoPriorityDeck(pool,actualLimit,random):balancedDeck(pool,actualLimit,random);
+ const deck=mode==='shuffle'&&preserveOrder?pool.slice(0,actualLimit).map(q=>shuffleOptions(q,random)):preferPhotos&&['shuffle','battle'].includes(mode)?photoPriorityDeck(pool,actualLimit,random):balancedDeck(pool,actualLimit,random);
  const stops=mode==='journey'?buildJourneyStops(route,journeyHeading):null;
  const startIndex=stops?Math.max(0,stops.findIndex(s=>s.id===journeyStartId)):0;
  const chosenGoal=stops?.findIndex(s=>s.id===journeyGoalId)??-1;

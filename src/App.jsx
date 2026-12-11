@@ -196,6 +196,7 @@ export default function App() {
         'tap'
       );
 
+      if(toolId==='myQuizList'){setInitialGameMode('library');navigateTo('worldGames');return;}
       if(toolId==='worldGames')setInitialGameMode(null);
       navigateTo(
         toolId

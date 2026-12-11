@@ -145,7 +145,7 @@ function Question({view,act,busy,countryName,renderVisual,correctChoice}){
  </section>;
 }
 function CorrectBurst({result}){return <div className="br-correct-burst" role="status" aria-live="polite"><div className="br-burst-rays" aria-hidden="true"/><div className="br-burst-ring" aria-hidden="true"/>{Array.from({length:28},(_,i)=><i className="br-burst-confetti" aria-hidden="true" key={i} style={{'--angle':`${i*360/28}deg`,'--distance':`${100+(i%5)*29}px`,'--hue':(i*53)%360,'--delay':`${(i%4)*.025}s`}}/>)}<div className="br-burst-medal" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M15 33 27 45 49 20" fill="none" stroke="currentColor" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round"/></svg></div><div className="br-burst-ribbon"><span aria-hidden="true">❦</span> {result.english?'Correct!':'正解！'} <strong>+{result.points} pt</strong> <span aria-hidden="true">❦</span></div>{result.name&&<small>{result.name}</small>}</div>;}
-export default function BattleRush({pool,bankLoading,grade,setGrade,language,setLanguage,selected,setSelected,regions,domains,setDomains,domainOptions,countries,regionLabels,photoOnly,setPhotoOnly,countryName,renderVisual,onBack}){
+export default function BattleRush({pool,listMode,quizSource,bankLoading,grade,setGrade,language,setLanguage,selected,setSelected,regions,domains,setDomains,domainOptions,countries,regionLabels,photoOnly,setPhotoOnly,countryName,renderVisual,onBack}){
  const [role,setRole]=useState(null),[screen,setScreen]=useState('mode'),[duration,setDuration]=useState(180),[names,setNames]=useState(['TEAM 1','TEAM 2']),[code,setCode]=useState(''),[team,setTeam]=useState(''),[session,setSession]=useState(null);
  const [setupStep,setSetupStep]=useState(0),[face,setFace]=useState(null);
  const [local,setLocal]=useState(null),[remote,setRemote]=useState(null),[offset,setOffset]=useState(0),[now,setNow]=useState(clock),[busy,setBusy]=useState(false),[error,setError]=useState(''),[network,setNetwork]=useState(true);
@@ -199,7 +199,7 @@ export default function BattleRush({pool,bankLoading,grade,setGrade,language,set
  };
  const enter=async()=>{
   if(bankLoading||!pool.length||busyRef.current)return;
-  if(!setupCanAdvance({step:2,grade,language,duration,selected,domains,eligibleCount,bankLoading,role,names}))return;
+  if(!setupCanAdvance({listMode,step:2,grade,language,duration,selected,domains,eligibleCount,bankLoading,role,names}))return;
   const deck=deckFor(pool,role==='face');if(!deck.length){setError('利用できる問題がありません。');return;}
   if(role==='face'){try{setFace(createFaceBattle(deck,names,duration));}catch(e){setError('対面バトルには2問以上の写真付き問題が必要です。');}return;}
   if(role==='single'){try{setLocal(makeBattle({deck,duration,hostToken:'local-host',localNames:names}));setScreen('room');}catch(e){setError('設定を確認してください。');}return;}
@@ -217,11 +217,11 @@ export default function BattleRush({pool,bankLoading,grade,setGrade,language,set
  const eligibleCount=useMemo(()=>pool.filter(q=>isQualityPhotoQuestion(q)&&quizPhotoForPhase(q,false)?.url&&q.prompt.length<=2000&&q.choices.every(x=>x.length<=500)).length,[pool]);
  const allIds=useMemo(()=>countries.map(c=>c.iso),[countries]);
  const allSelected=allIds.length>0&&allIds.every(id=>selected.includes(id));
- const settingsReady=setupCanAdvance({step:setupStep,grade,language,duration,selected,domains,eligibleCount,bankLoading,role,names});
+ const settingsReady=setupCanAdvance({listMode,step:setupStep,grade,language,duration,selected,domains,eligibleCount,bankLoading,role,names});
  const headings=['基本設定','出題内容','最終確認'];
  const goSetup=step=>{setSetupStep(step);setError('');};
  const stepBack=()=>{if(screen==='settings'&&setupStep>0){goSetup(setupStep-1);return;}setScreen(screen==='roles'?'mode':screen==='join'||role==='host'?'roles':'mode');setError('');};
- const summary=[['遊び方',role==='face'?'対面バトル（2人同時）':role==='single'?'1台・交代制':'複数端末・ホスト'],['学年',({elementary:'小学校',middle:'中学校',high:'高校'})[grade]||grade],['言語',language==='en'?'English':'日本語'],['制限時間',duration/60+'分'],['出題形式','写真クイズのみ'],['地域',allSelected?'全世界':selected.length+'か国・地域'],['カテゴリー',domainOptions.filter(([id])=>domains.includes(id)).map(([,label])=>label).join('・')],['参加チーム',role==='face'?'2人（固定）':role==='single'?names.length+'チーム':'2〜40チーム（入室時に確定）']];
+ const summary=[['遊び方',role==='face'?'対面バトル（2人同時）':role==='single'?'1台・交代制':'複数端末・ホスト'],['学年',({all:'全学年',elementary:'小学校',middle:'中学校',high:'高校'})[grade]||grade],['言語',language==='en'?'English':'日本語'],['制限時間',duration/60+'分'],['出題形式','写真クイズのみ'],['地域',allSelected?'全世界':selected.length+'か国・地域'],['カテゴリー',domainOptions.filter(([id])=>domains.includes(id)).map(([,label])=>label).join('・')],['参加チーム',role==='face'?'2人（固定）':role==='single'?names.length+'チーム':'2〜40チーム（入室時に確定）']];
  const showRules=<div className="br-rule-strip">{role==='face'?<><span>✓ 正解数で勝負</span><span>⏱ 2人同時・共通タイマー</span><span>📷 異なる写真問題</span></>:<><span>⚡ 正解 50〜100 pts</span><span>💡 不正解 +10 pts</span><span>🎁 3正解で宝箱</span></>}</div>;
  if(face)return <FaceBattle initial={face} countryName={countryName} renderVisual={renderVisual} onExit={onBack}/>;
  return <main className={'br-arena'+(view?.phase==='playing'?' br-in-play':'')+(view?.phase==='playing'&&!isRemoteHost?' br-player-arena':'')+(!view||view.phase==='lobby'?' br-guided-arena':'')}><div className="br-bg" aria-hidden="true"/><div className="br-sparks" aria-hidden="true">{Array.from({length:12},(_,i)=><i key={i} style={{'--i':i}}/>)}</div><div className="br-wrap">
@@ -236,7 +236,8 @@ export default function BattleRush({pool,bankLoading,grade,setGrade,language,set
    {screen==='join'&&<form className="br-wizard-panel br-join-form" onSubmit={e=>{e.preventDefault();join();}}><label className="br-join-line"><span><i>STEP 1</i> 🔑 ルームコード</span><div className="br-code-entry"><div className="br-code-digits" aria-hidden="true">{Array.from({length:6},(_,i)=><b key={i} className={i===code.length?'br-digit-next':''}>{code[i]||'·'}</b>)}</div><input aria-label="6桁のルームコード" value={code} onChange={e=>setCode(e.target.value.replace(/[０-９]/g,c=>String(c.charCodeAt(0)-65296)).replace(/\D/g,'').slice(0,6))} inputMode="numeric" autoComplete="one-time-code" maxLength={6}/></div></label><label className="br-join-line"><span><i>STEP 2</i> 👥 チーム名</span><input aria-label="チーム名" value={team} onChange={e=>setTeam(e.target.value)} maxLength={24} placeholder="例：3年1組、チームサクラ"/></label><div className="br-join-line"><span><i>STEP 3</i> ▶ 参加</span><button type="submit" className="br-primary br-join-primary" disabled={busy||code.length!==6||!team.trim()}>{busy?'参加中…':'参加する →'}</button></div><p className="br-wizard-hint">ⓘ コードがわからない場合はホストに確認してください。</p></form>}
    {screen==='settings'&&<>
     {setupStep===0&&<div className="br-wizard-panel br-basic-settings">
-     <section className="br-wizard-group"><h3>🎓 学年</h3><div className="br-wizard-choices br-cols-3">{[['elementary','小学校'],['middle','中学校'],['high','高校']].map(([id,label])=><button type="button" key={id} aria-pressed={grade===id} onClick={()=>setGrade(id)}>{label}</button>)}</div></section>
+     {quizSource}
+     <section className="br-wizard-group"><h3>🎓 学年</h3><div className="br-wizard-choices br-cols-3">{[...(listMode?[['all','全学年']]:[]),['elementary','小学校'],['middle','中学校'],['high','高校']].map(([id,label])=><button type="button" key={id} aria-pressed={grade===id} onClick={()=>setGrade(id)}>{label}</button>)}</div></section>
      <section className="br-wizard-group"><h3>🌐 言語</h3><div className="br-wizard-choices br-cols-2">{[['ja','日本語'],['en','English']].map(([id,label])=><button type="button" key={id} aria-pressed={language===id} onClick={()=>setLanguage(id)}>{label}</button>)}</div></section>
      <section className="br-wizard-group"><h3>⏱ 制限時間</h3><div className="br-wizard-choices br-cols-6">{[60,120,180,300,600,900].map(n=><button type="button" key={n} aria-pressed={duration===n} onClick={()=>setDuration(n)}>{n/60}分</button>)}</div></section>
      <section className="br-wizard-group"><h3>🖼 出題形式</h3><div className="br-wizard-choices br-cols-2"><button type="button" aria-pressed={true} disabled>📷 写真クイズのみ</button><p className="br-wizard-hint">写真がある一次選別済みの問題で対戦します。</p></div></section>
