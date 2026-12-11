@@ -589,6 +589,204 @@ export const domesticCityMedia={
       "date": "2023-04-18",
       "caption": "ティワナクの町の歴史的な教会正面。"
     }
+  },
+  "np-dom-mahendranagar": {
+    "photo": {
+      "filename": "Mahendranagar_Bazaar,_Bhimdatta_10400,_Nepal_-_panoramio.jpg",
+      "hash": "e0",
+      "width": 960,
+      "credit": "Harish Awasthi",
+      "license": "CC BY 3.0",
+      "date": "2011-03-23",
+      "caption": "ネパール西端のマヘンドラナガル（ビムダッタ）の市場。2011年撮影。"
+    }
+  },
+  "np-dom-bharatpur": {
+    "photo": {
+      "filename": "Indreni,_Bharatpur.JPG",
+      "hash": "fe",
+      "width": 960,
+      "credit": "Rajivkilanashrestha",
+      "license": "CC BY-SA 3.0",
+      "date": "2014-02-14",
+      "caption": "チトワン郡バラトプル市のインドレニ地区。"
+    }
+  },
+  "np-dom-nagarkot": {
+    "photo": {
+      "filename": "Nagarkot_Top_Nepal.jpg",
+      "hash": "87",
+      "width": 960,
+      "credit": "सरोज कुमार ढकाल",
+      "license": "CC BY-SA 3.0",
+      "date": "2011-10-28",
+      "caption": "ナガルコットの高台の風景。"
+    }
+  },
+  "np-dom-dhulikhel": {
+    "photo": {
+      "filename": "Dhulikhel_from_bhattidanda.jpg",
+      "hash": "56",
+      "width": 960,
+      "credit": "Lusifor, manoj shrestha",
+      "license": "CC BY-SA 4.0",
+      "date": "2016-06-09",
+      "caption": "バッティダンダから見たドゥリケルの風景。"
+    }
+  },
+  "jp-dom-sapporo": {
+    "photo": {
+      "filename": "20240923_Sapporo_Odori_Park.jpg",
+      "hash": "0a",
+      "width": 960,
+      "credit": "ノボホショコロトソ",
+      "license": "CC BY 4.0",
+      "date": "2024-09-23",
+      "caption": "北海道札幌市の大通公園。"
+    }
+  },
+  "jp-dom-aomori": {
+    "photo": {
+      "filename": "Shinmachi_Street_in_Aomori_City_20250112a.jpg",
+      "hash": "26",
+      "width": 960,
+      "credit": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "date": "2025-01-12",
+      "caption": "青森駅前から東に延びる新町通り。"
+    }
+  },
+  "jp-dom-sendai": {
+    "photo": {
+      "filename": "CLIS_ROAD_2023-07-26.jpg",
+      "hash": "9f",
+      "width": 960,
+      "credit": "七厩拓",
+      "license": "CC BY-SA 4.0",
+      "date": "2023-07-26",
+      "caption": "宮城県仙台市青葉区のクリスロード商店街。"
+    }
+  },
+  "jp-dom-kanazawa": {
+    "photo": {
+      "filename": "ひがし茶屋街_01.jpg",
+      "hash": "a0",
+      "width": 960,
+      "credit": "くろふね",
+      "license": "CC BY-SA 4.0",
+      "date": "2015-03-14",
+      "caption": "金沢市のひがし茶屋街。"
+    }
+  },
+  "jp-dom-nagoya": {
+    "photo": {
+      "filename": "Osu_Higashi_Niomon_Street_shop_2021-07_ac_(4).jpg",
+      "hash": "04",
+      "width": 960,
+      "credit": "Asturio Cantabrio",
+      "license": "CC BY-SA 4.0",
+      "date": "2021-07",
+      "caption": "名古屋市中区大須の東仁王門通商店街。"
+    }
+  },
+  "jp-dom-kyoto": {
+    "photo": {
+      "filename": "Street_in_Gion,_Kyoto,_2024.jpg",
+      "hash": "97",
+      "width": 960,
+      "credit": "Smiley.toerist",
+      "license": "CC BY-SA 4.0",
+      "date": "2024-05-30",
+      "caption": "京都・祇園の街並み。"
+    }
+  },
+  "jp-dom-kurashiki": {
+    "photo": {
+      "filename": "Kurashiki_City_Bikan-chiku.JPG",
+      "hash": "2a",
+      "width": 960,
+      "credit": "ToshiJapon",
+      "license": "CC BY-SA 4.0",
+      "date": "2016-01-08（登録日）",
+      "caption": "岡山県倉敷市の美観地区。"
+    }
+  },
+  "bo-dom-oruro": {
+    "photo": {
+      "filename": "Plaza_Tiahuanacu_Oruro.jpg",
+      "hash": "b5",
+      "width": 960,
+      "credit": "Parallelepiped09",
+      "license": "CC BY-SA 4.0",
+      "date": "2024-12-29（EXIF）",
+      "caption": "オルロのティアワナク広場。"
+    }
+  },
+  "bo-dom-cochabamba": {
+    "photo": {
+      "filename": "Cochabamba_ciudad.jpg",
+      "hash": "a5",
+      "width": 960,
+      "credit": "Parallelepiped09",
+      "license": "CC BY-SA 4.0",
+      "date": "2025-09-05（EXIF）",
+      "caption": "コチャバンバの市街地。"
+    }
+  },
+  "bo-dom-tarata": {
+    "photo": {
+      "filename": "Plaza_de_tarata.jpg",
+      "hash": "c6",
+      "width": 960,
+      "credit": "Noelia Yulisa Perez Cayo",
+      "license": "CC BY-SA 4.0",
+      "date": "2018-05-19",
+      "caption": "タラタの中心広場。"
+    }
+  },
+  "bo-dom-tupiza": {
+    "photo": {
+      "filename": "Cerro_la_Cruz.jpg",
+      "hash": "1f",
+      "width": 960,
+      "credit": "Xxunil",
+      "license": "CC BY-SA 4.0",
+      "date": "2016-03-03",
+      "caption": "セロ・デ・ラ・クルスから見たトゥピサの町の全景。"
+    }
+  },
+  "bo-dom-tarija": {
+    "photo": {
+      "filename": "La_Ciudad_de_Tarija,_Bolivia.jpg",
+      "hash": "8c",
+      "width": 960,
+      "credit": "Parallelepiped09",
+      "license": "CC BY-SA 4.0",
+      "date": "2025-10-04（EXIF）",
+      "caption": "ボリビア南部のタリハ市街。"
+    }
+  },
+  "bo-dom-santacruz": {
+    "photo": {
+      "filename": "The_central_plaza_in_Santa_Cruz_de_la_Sierra.jpg",
+      "hash": "95",
+      "width": 960,
+      "credit": "Jim McIntosh",
+      "license": "CC BY 2.0",
+      "date": "2016-09-28",
+      "caption": "サンタクルスの9月24日広場とサン・ロレンソ大聖堂。"
+    }
+  },
+  "bo-dom-sanxavier": {
+    "photo": {
+      "filename": "San_Javier_church_interior.JPG",
+      "hash": "09",
+      "width": 960,
+      "credit": "Bamse（ZooFariによる明るさ補正）",
+      "license": "CC BY-SA 2.5",
+      "date": "2009-02-17",
+      "caption": "サン・ハビエルの歴史的な教会内部。"
+    }
   }
 };
 export function photoInfo(photo){if(!photo)return null;const name=encodeURIComponent(photo.filename),licensePath=photo.license.includes('BY-SA')?'by-sa':'by',version=photo.license.split(' ').at(-1);return {...photo,sourceUrl:'https://commons.wikimedia.org/wiki/File:'+name,remoteUrl:'https://upload.wikimedia.org/wikipedia/commons/'+photo.hash[0]+'/'+photo.hash+'/'+name,thumbUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/'+photo.hash[0]+'/'+photo.hash+'/'+name+'/960px-'+name,licenseUrl:'https://creativecommons.org/licenses/'+licensePath+'/'+version+'/',localPath:'journey-city-media/'+photo.hash+'-'+name};}
