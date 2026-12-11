@@ -1,3 +1,4 @@
+import {useBgmScene} from '../audio/BgmProvider.jsx';
 import PhotoCredit from './PhotoCredit.jsx';
 import {useEffect,useLayoutEffect,useMemo,useRef,useState} from 'react';
 import JourneyMascot,{mascotFor} from './JourneyMascot.jsx';
@@ -89,6 +90,7 @@ export default function BattleRush({pool,bankLoading,grade,setGrade,language,set
  useEffect(()=>{alive.current=true;return()=>{alive.current=false;controller.current?.abort();};},[]);
  useEffect(()=>{const t=setInterval(()=>setNow(clock()),250);return()=>clearInterval(t);},[]);
  const view=local?battleView(local,'local-host',now):remote;
+ useBgmScene(role==='join'||(view&&!view.local&&view.role!=='host')?'silent':view?.phase==='finished'?'results':view?.phase==='playing'?'battle':view?.phase==='lobby'?'lobby':'menu',20);
  const accept=v=>{if(!v)return;setRemote(old=>!old||v.revision>=old.revision?v:old);setOffset(v.serverTime-clock());setNetwork(true);};
  useEffect(()=>{
   if(!session)return;let stopped=false,timer,abort,socket,reconnect,connected=false,polling=false,queued=false,lastPoll=0;

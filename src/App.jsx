@@ -1,7 +1,6 @@
 import {
   lazy,
   Suspense,
-  useRef,
   useState,
 } from 'react';
 
@@ -23,8 +22,7 @@ import LanguagePractice
 import OpeningSplash
   from './components/opening/OpeningSplash';
 
-import ThemeMusicController
-  from './components/audio/ThemeMusicController';
+import BgmProvider from './components/audio/BgmProvider.jsx';
 
 import MainHeader
   from './components/navigation/MainHeader';
@@ -83,8 +81,6 @@ function hasMeetingLink() {
 export default function App() {
   const [initialGameMode,setInitialGameMode]=useState(null);
   const [initialShowJourney,setInitialShowJourney]=useState(false);
-  const themeMusicRef =
-    useRef(null);
 
   const [
     showOpening,
@@ -123,19 +119,6 @@ export default function App() {
 
   const navigateTo =
     (nextTab) => {
-      if (
-        activeTab ===
-          'home' &&
-        nextTab !==
-          'home'
-      ) {
-        themeMusicRef.current
-          ?.fadeOut({
-            duration: 800,
-            reset: true,
-          });
-      }
-
       setActiveTab(
         nextTab
       );
@@ -293,20 +276,10 @@ export default function App() {
     activeTab ===
       'explore';
 
-  const showThemeControl =
-    showOpening ||
-    activeTab === 'home';
+  const baseMusic = showOpening ? 'opening' : activeTab==='home'||activeTab==='worldGames' ? 'menu' : activeTab==='explore'||activeTab==='worldExplorer3D' ? 'explore' : 'silent';
 
   return (
-    <>
-      <ThemeMusicController
-        ref={
-          themeMusicRef
-        }
-        visible={
-          showThemeControl
-        }
-      />
+    <BgmProvider baseScene={baseMusic} opening={showOpening}>
 
       {showOpening && (
         <OpeningSplash
@@ -347,6 +320,6 @@ export default function App() {
         </main>
 
       </div>
-    </>
+    </BgmProvider>
   );
 }

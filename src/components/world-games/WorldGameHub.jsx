@@ -1,3 +1,4 @@
+import {useBgmScene} from '../audio/BgmProvider.jsx';
 import {DOMESTIC_JOURNEYS,normalizeJourneyCountry} from '../../utils/domesticJourney.js';
 import {JOURNEY_HEADINGS,normalizeJourneyHeading,headingMatches} from '../../utils/worldJourneyRoute.js';
 import {buildJourneyRoute} from '../../utils/worldGameStrategy.js';
@@ -270,6 +271,7 @@ export default function WorldGameHub({onBackHome,initialMode}){
  const choosePlay=kind=>{setPlayMode(kind);setStep(0);if(kind==='join')setRoomLobby(true);};
  const resetPlay=()=>{setPlayMode(null);setPlayStage('mode');};
  const session=useJourneyRoom({game,setGame,config:{speed:journeySpeed,teacher,timer},onGuestGame:(state,cfg)=>{setJourneySpeed(cfg.speed);setTeacher(cfg.teacher);setTimer(cfg.timer);setGame(state);setRoomLobby(false);}});
+ useBgmScene(session.room?.role==='guest'||playMode==='join'?'silent':game?.phase==='finished'?'results':game?.mode==='journey'?'journey':game?.mode==='shuffle'?(voiceMode?'silent':'shuffle'):game?.mode==='battle'?'battle':roomLobby?'lobby':'menu',10);
  const wizardSteps=[{id:'region',title:mode==='journey'?'旅のエリアを選ぼう':'冒険する地域・国',icon:'🌍',desc:mode==='journey'?'世界を旅するか、ひとつの国をじっくり巡るか選択。':'好きな地域・国を選ぼう。最初は全世界！'},{id:'learning',title:'出題内容を選ぼう',icon:'📚',desc:'学年・出題言語・出題カテゴリーを選択。'},{id:'rules',title:mode==='journey'?'プレイ設定 ①':'プレイ設定',icon:'🎮',desc:'ゲームの基本的な設定を行います。'},...(mode==='journey'?[{id:'travel',title:'プレイ設定 ②',icon:'🎮',desc:'出発地、目的地、旅のルールを設定します。'}]:[]),{id:'confirm',title:'出発の準備',icon:'🚀',desc:mode==='journey'?'キャラクターを選んで冒険へ！':'チーム名と設定を確認して、ゲームを始めよう！'}];
  const currentStep=wizardSteps[Math.min(step,wizardSteps.length-1)],stepId=currentStep.id,lastStep=stepId==='confirm';
  const bankLoading=!photoOnly&&(schoolStatus==='loading'||practiceStatus==='loading');

@@ -1,16 +1,3 @@
-# TimePalette BGM candidates — CC0
+# TimePalette soundtrack
 
-Imported 2026-12-11. These are candidate instrumental soundtracks for the corresponding game scenes. No playback integration or listening review is included in this asset-only change. The original opening theme and regional Journey assets are unchanged. The MP3 bytes are copied unchanged from the listed mirrors; Git blob IDs matched the source. CC0 applies to these third-party tracks, not the entire TimePalette application.
-
-License: [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Source and mirror provenance retained for every track. The Anvil mirror documents the audio licenses [here](https://github.com/7etsuo/anvil/blob/main/anvil/assets/audio/LICENSES.md); the OpenGameArt CC0 mirror documents them [here](https://github.com/zuujis-cc0/opengameart-music-19/blob/main/README.md).
-
-| Filename | Original title | Author | License | Source | MP3 mirror | Git blob SHA |
-| --- | --- | --- | --- | --- | --- | --- |
-| `menu_main.mp3` | Main Menu Music (Loop) | Pro Sensory | CC0 | [Original](https://opengameart.org/content/main-menu-music-loop) | [Mirror](https://github.com/zuujis-cc0/opengameart-music-19/blob/main/main-menu-music-loop/main_menu_music_mastered_0.mp3) | `fcd031f312755b435d81468e91446a6117f0b0cf` |
-| `world_shuffle.mp3` | 5 Chiptunes (Action) – Level 1 | Juhani Junkala | CC0 | [Original](https://opengameart.org/content/5-chiptunes-action) | [Mirror](https://github.com/7etsuo/anvil/blob/main/anvil/assets/audio/music/chiptune_level1.mp3) | `48720097bdf0e27fe1c7cb9a0d8133c7c8598031` |
-| `world_quiz_battle.mp3` | 5 Chiptunes (Action) – Level 3 | Juhani Junkala | CC0 | [Original](https://opengameart.org/content/5-chiptunes-action) | [Mirror](https://github.com/7etsuo/anvil/blob/main/anvil/assets/audio/music/chiptune_level3.mp3) | `7a11dea3a9fe28dbfe22d0c442744a00750f89aa` |
-| `world_journey.mp3` | Laugo's Journey | Grapestar | CC0 | [Original](https://opengameart.org/content/laugos-journey) | [Mirror](https://github.com/zuujis-cc0/opengameart-music-19/blob/main/laugos-journey/laugos_journey.mp3) | `e5155b98d5fbf24f595f795bba90773064fc6a4f` |
-| `learning_mode.mp3` | A New Town (RPG Theme) | Josepharaoh99 | CC0 | [Original](https://opengameart.org/content/a-new-town-rpg-theme) | [Mirror](https://github.com/7etsuo/anvil/blob/main/anvil/assets/audio/music/town_new.mp3) | `8d5b4c9e1eec3e793c19063437714143116273c2` |
-| `explore_world.mp3` | Song 21 (mysterious ambient) | See original source | CC0 | [Original](https://opengameart.org/content/mysterious-ambience-song21) | [Mirror](https://github.com/7etsuo/anvil/blob/main/anvil/assets/audio/music/mysterious_ambient.mp3) | `9de82b2aba74fd2dc60514dc726ffe40d18ebcec` |
-| `multiplayer_lobby.mp3` | Town Theme RPG | cynicmusic | CC0 | [Original](https://opengameart.org/content/town-theme-rpg) | [Mirror](https://github.com/7etsuo/anvil/blob/main/anvil/assets/audio/music/town_theme.mp3) | `9ef5ef428001c4fd640b4c8f18c4644c03465add` |
-| `game_complete.mp3` | 5 Chiptunes (Action) – Ending | Juhani Junkala | CC0 | [Original](https://opengameart.org/content/5-chiptunes-action) | [Mirror](https://github.com/7etsuo/anvil/blob/main/anvil/assets/audio/music/chiptune_ending.mp3) | `20c08eb1b18096f407b0ca38bfc544f9184affd7` |
+Eight CC0 tracks, byte-for-byte copies from the catalog in LICENSES.json. Original opening theme remains separate. Replace tracks only with licensed instrumental audio and update the license ledger. The result track is a short one-shot jingle. BGM is controlled by the app-level player; guest and voice-answer scenes are silent. Region-specific journey assets remain separate for future selection.

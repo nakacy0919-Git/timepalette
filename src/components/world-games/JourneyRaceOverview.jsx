@@ -3,12 +3,12 @@ import JourneyAtlas from './JourneyAtlas.jsx';
 import {raceDisplayTeams} from '../../utils/independentJourney.js';
 import {journeyRemaining} from '../../utils/journeyRace.js';
 import JourneyMascot,{mascotFor} from './JourneyMascot.jsx';
-import useJourneyMusic from '../audio/useJourneyMusic.js';
+import {useBgmControls} from '../audio/BgmProvider.jsx';
 export default function JourneyRaceOverview({game,countryName,countryFlag,speed,onExit,roomLabel}){
  const [now,setNow]=useState(Date.now);
  const moving=game.race.some(l=>l.roll);
  useEffect(()=>{if(!moving)return;const id=setInterval(()=>setNow(Date.now()),500);return()=>clearInterval(id);},[moving]);
- const teams=raceDisplayTeams(game,now,speed),start=game.journeyStops[game.startIndex||0],goal=game.journeyStops[game.goalIndex],bgm=useJourneyMusic();
+ const teams=raceDisplayTeams(game,now,speed),start=game.journeyStops[game.startIndex||0],goal=game.journeyStops[game.goalIndex],bgm=useBgmControls();
  const statuses={select:'出発準備',moving:'移動中',question:'クイズ中',review:'解説中',finished:'旅終了'};
  return <section className="wj-board" aria-label="全チームの現在地">
   <JourneyAtlas overview game={{...game,teams}} cursor={game.startIndex||0} countryName={countryName} countryFlag={countryFlag} bgm={bgm}/>
