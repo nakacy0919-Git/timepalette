@@ -10,7 +10,9 @@ test('public snapshot strips question bank and reconstructs identical route',()=
  assert.ok(!('pool' in snapshot));assert.ok(!('deck' in snapshot));
  assert.deepEqual(restoreGame(JSON.parse(JSON.stringify(snapshot))).journeyStops,g.journeyStops);
 });
-test('host accepts only current team, round and phase; duplicate answer cannot score',()=>{
+test('host accepts only current team, round and phase; duplicate answer cannot score',t=>{
+ // Reward cards are random in production; keep this duplicate-answer test deterministic.
+ t.mock.method(Math,'random',()=>.5);
  let g=rollJourney(game(),1,()=>.4),action={type:'answer',round:0,phase:'question',index:g.question.correctIndex};
  assert.equal(acceptsJourneyAction(g,action,1),false);
  assert.equal(applyJourneyAction(g,action,1),g);
