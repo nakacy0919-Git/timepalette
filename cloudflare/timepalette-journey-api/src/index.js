@@ -18,9 +18,9 @@ async function readBody(request){
 }
 const allowedActor=(record,actor)=>!!record&&!record.closed&&record.expires>Date.now()&&(record.host===actor||record.people.some(p=>p.hash===actor));
 export class JourneyRoom extends DurableObject{
- constructor(ctx,env){super(ctx,env);this.bank=null;this.bankId=null;}
+ constructor(ctx,env){super(ctx,env);this.bank=null;this.bankId=null;this.alarmAt=undefined;}
  async loadBank(r){const upload=r?.bankUpload;if(!upload||upload.next!==upload.count)return null;if(this.bankId===upload.id&&this.bank)return this.bank;const keys=Array.from({length:upload.count},(_,i)=>'bank:'+upload.id+':'+i),data=await this.ctx.storage.get(keys);const bank=keys.flatMap(k=>data.get(k)||[]);if(keys.some(k=>!data.has(k)))throw Error('bank incomplete');this.bankId=upload.id;this.bank=bank;return bank;}
- async schedule(r){const due=nextRollDeadline(r);await this.ctx.storage.setAlarm(Math.min(r.expires,due??r.expires));}
+ async schedule(r){const due=nextRollDeadline(r),at=Math.min(r.expires,due??r.expires);if(this.alarmAt===undefined)this.alarmAt=await this.ctx.storage.getAlarm();if(this.alarmAt!==at){await this.ctx.storage.setAlarm(at);this.alarmAt=at;}}
  async save(r){await this.ctx.storage.put('room',r);await this.schedule(r);if(r.authority!==AUTHORITY){notifyRoom(this.ctx,actor=>allowedActor(r,actor));return;}for(const ws of this.ctx.getWebSockets()){try{const data=roomViewForActorHash(r,ws.deserializeAttachment()?.actor);if(!data){ws.close(1008,'room unavailable');continue;}ws.send(JSON.stringify(data));}catch{try{ws.close(1011,'connection lost');}catch{}}}}
  async fetch(request){
   const url=new URL(request.url),code=url.pathname.slice(1);
@@ -51,15 +51,15 @@ export class JourneyRoom extends DurableObject{
    if(old?.authority===AUTHORITY&&((body.op==='start'&&isHost(old,body)&&live(old,now))||(body.op==='action'&&body.action?.type==='roll'&&allowedActor(old,hashToken(body.token)))))bank=await this.loadBank(old);
    const out=journeyRequest(old,code,body,now,bank);
    if(out.record){
-    if(out.record.closed){await this.ctx.storage.deleteAll();await this.ctx.storage.deleteAlarm();this.bank=null;this.bankId=null;notifyRoom(this.ctx,()=>false);}
-    else if(body.op==='create'){await this.ctx.storage.deleteAll();this.bank=null;this.bankId=null;await this.save(out.record);}
+    if(out.record.closed){await this.ctx.storage.deleteAll();await this.ctx.storage.deleteAlarm();this.alarmAt=null;this.bank=null;this.bankId=null;notifyRoom(this.ctx,()=>false);}
+    else if(body.op==='create'){await this.ctx.storage.deleteAll();this.alarmAt=undefined;this.bank=null;this.bankId=null;await this.save(out.record);}
     else await this.save(out.record);
    }
    return json(out.data,out.status);
   });
  }
  webSocketMessage(socket,message){rejectUnexpectedMessage(socket,message);}
- async alarm(){await this.ctx.blockConcurrencyWhile(async()=>{
+ async alarm(){this.alarmAt=null;await this.ctx.blockConcurrencyWhile(async()=>{
   const room=await this.ctx.storage.get('room');
   if(!room||room.expires<=Date.now()){await this.ctx.storage.deleteAll();this.bank=null;this.bankId=null;notifyRoom(this.ctx,()=>false);}
   else if(room.authority===AUTHORITY&&nextRollDeadline(room)!==null&&nextRollDeadline(room)<=Date.now()){const next=settleAuthority(room,await this.loadBank(room),Date.now());await this.save(next);}
