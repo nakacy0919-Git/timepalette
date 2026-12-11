@@ -8,7 +8,7 @@ import {playUiSound} from '../../utils/uiSound.js';
 import flags from '../../data/exploreCountryFlags.json';
 import {journeyDiceCount,journeyRemaining,journeyDirection,journeyPositionAt,journeyAnimationSteps} from '../../utils/journeyRace.js';
 import './journeyRace.css';
-import {journeyStepMs} from '../../utils/independentJourney.js';
+import {journeyPlanStepMs} from '../../utils/independentJourney.js';
 import {journeyPresentationTiming,journeyPlanTiming,journeyMovementStartAt} from '../../utils/journeyPresentationTiming.js';
 import useJourneyMusic from '../audio/useJourneyMusic.js';
 
@@ -27,9 +27,8 @@ function MapDice({value,rolling,origin,index,count,spacing}){
 export default function JourneyBoard({game,onRoll,countryName,countryFlag,speed='slow',scoreboard,onExit,sound,onToggleSound,full,onFullscreen,onSpeedChange,canControl=true,remoteRoll,onRequestRoll,roomLabel,requestPending=false,preparingNext=false}){
  const team=game.teams[game.turn],stops=game.journeyStops;
  const goal=stops[game.goalIndex],diceCount=journeyDiceCount(game);
- const [goalOpen,setGoalOpen]=useState(()=>!!goal&&game.round===0&&!game.goalExplicit&&!game.parallelJourney),[rouletteTick,setRouletteTick]=useState(0),[goalReady,setGoalReady]=useState(false);
- useEffect(()=>{if(!goalOpen)return;let tick=0;const id=setInterval(()=>{tick++;setRouletteTick(tick);if(tick>=22){clearInterval(id);setGoalReady(true);playUiSound('diceReveal');}},115);return()=>clearInterval(id);},[goalOpen]);
- useEffect(()=>{if(!onRequestRoll||!goalReady||!goalOpen)return;const id=setTimeout(()=>setGoalOpen(false),650);return()=>clearTimeout(id);},[goalReady,goalOpen,!!onRequestRoll]);
+ const [goalOpen,setGoalOpen]=useState(()=>!!goal&&game.round===0&&game.phase==='select'&&(game.parallelJourney||!game.goalExplicit)&&!remoteRoll),[rouletteTick,setRouletteTick]=useState(0),[goalReady,setGoalReady]=useState(!!game.goalExplicit);
+ useEffect(()=>{if(!goalOpen||goalReady)return;let tick=0;const id=setInterval(()=>{tick++;setRouletteTick(tick);if(tick>=22){clearInterval(id);setGoalReady(true);playUiSound('diceReveal');}},115);return()=>clearInterval(id);},[goalOpen,goalReady]);
  const rouletteStop=goalReady?goal:stops[(rouletteTick*7+game.goalIndex)%stops.length];
  const [settingsOpen,setSettingsOpen]=useState(false);
  const [vehicles,setVehicles]=useState(()=>{try{return JSON.parse(localStorage.getItem('timepalette-journey-vehicles')||'{}')||{};}catch{return {};}});
@@ -44,7 +43,7 @@ export default function JourneyBoard({game,onRoll,countryName,countryFlag,speed=
  const stop=journeyStop(game,cursor),{chapter,next}=journeyPage(game,cursor);
  const bgm=useJourneyMusic(stop);
  const kana={'東京':'とうきょう','大阪':'おおさか','福岡':'ふくおか','釜山':'プサン','済州':'チェジュ','北京':'ペキン','上海':'シャンハイ','西安':'シーアン','咸興':'ハムフン','南浦':'ナムポ','新北市':'しんほくし','台中':'たいちゅう'};
- const stepMs=journeyStepMs(speed);
+ const stepMs=journeyPlanStepMs(remoteRoll,speed);
  const speedLocked=!!onRequestRoll||moving||popup||settingsOpen||goalOpen||game.phase!=='select'||requestPending;
  const timing=remoteRoll?journeyPlanTiming(remoteRoll,speed):journeyPresentationTiming(speed,!!onRequestRoll);
  const later=(fn,ms)=>{const t=setTimeout(fn,ms);timers.current.push(t);};
