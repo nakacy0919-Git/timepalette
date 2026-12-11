@@ -267,3 +267,38 @@
 @media(max-width:650px){.tp-promo-stage{left:20%;top:27%;--diameter:clamp(440px,125vw,650px)}.tp-song-promo .tp-song-title{gap:8px}.tp-song-promo .tp-song-title>.tp-song-logo{width:clamp(92px,27vw,140px);height:65px}.tp-song-promo .tp-song-title>.tp-promo-title-copy{padding-left:8px;text-align:left}.tp-song-promo .tp-song-title h1{font-size:clamp(23px,5.8vw,36px)}.tp-promo-kicker{font-size:9px;letter-spacing:.035em;justify-content:flex-start}.tp-song-promo .tp-song-title p{letter-spacing:.02em}.tp-song-promo .tp-song-line p[lang=en]{font-size:18px}.tp-song-promo .tp-song-line p[lang=ja]{font-size:13px}.tp-promo-credit{font-size:7px}}
 @media(max-height:560px) and (min-width:651px){.tp-song-promo .tp-song-title>.tp-song-logo{height:58px}.tp-song-promo .tp-song-title h1{font-size:36px}}
 @media(max-width:650px) and (max-height:650px){.tp-song-promo .tp-song-title>.tp-song-logo{height:45px}}
+
+/* DELUXE — daylight blue atmosphere, five flowing photo bands and fine gold starlight. */
+.tp-song-promo{
+ background:radial-gradient(ellipse at 12% 30%,#70cfff72 0,transparent 51%),radial-gradient(ellipse at 83% 0%,#89dbf653 0,transparent 42%),radial-gradient(ellipse at 35% 105%,#8edbff70 0,transparent 47%),linear-gradient(125deg,#286d9cce,#327ba6d9 47%,#1b547bdc),var(--tp-song-bg) center/cover no-repeat;
+}
+.tp-promo-stage{--radius:calc(var(--diameter)*.46);perspective:calc(var(--diameter)*2.7)}
+.tp-promo-earth{box-shadow:inset -35px -25px 86px #061e4880,inset 12px 5px 45px #c1ebff50,0 0 15px #edfcff,0 0 56px #9aeaffd0,0 0 130px #66c9fa90}
+.tp-promo-atmosphere{background:radial-gradient(circle,transparent 60%,#b0eaff27 65%,#c2f3ffc2 68%,transparent 73%);box-shadow:0 0 110px #c2f1ff54}
+.tp-promo-photo-globe{animation-duration:58s}
+.tp-promo-tile{height:calc(var(--diameter)*.123);margin-top:calc(var(--diameter)*-.0615);border:1px solid #fff0c8ee;border-radius:4px;box-shadow:0 0 7px #ffe4a386,0 0 2px #fff}
+.tp-promo-tile img{filter:saturate(1.06) contrast(1.015)}
+.tp-promo-orbit{opacity:.84;border-color:#e9f8ffb0;box-shadow:0 0 11px var(--glow),inset 0 0 5px var(--glow)}
+.tp-promo-orbit-a{--tilt:-18deg;--flat:.34;--glow:#ffdda5}
+.tp-promo-orbit-b{--tilt:-18deg;--flat:.66;--glow:#fff2c8}
+.tp-promo-orbit-c{--tilt:-18deg;--flat:.86;--glow:#b9f3ff}
+.tp-promo-orbit-d{--tilt:24deg;--flat:.53;--glow:#b5f1ff;width:112%;height:112%;opacity:.46}
+.tp-promo-orbit-d::after{animation-duration:29s;animation-direction:reverse}
+.tp-promo-stars{z-index:3}
+.tp-promo-stars i{background:#fffdf1;box-shadow:0 0 6px 1px #e9f9ffcc,0 0 13px #c3f3ff;animation:tp-deluxe-twinkle var(--t,5s) ease-in-out var(--d) infinite}
+.tp-promo-stars i:nth-child(7n){border-radius:0;box-shadow:none;background:linear-gradient(90deg,transparent 42%,#fff 49%,#fff 51%,transparent 58%),linear-gradient(0deg,transparent 42%,#fff 49%,#fff 51%,transparent 58%);width:calc(var(--s)*3);height:calc(var(--s)*3)}
+@keyframes tp-deluxe-twinkle{0%,100%{opacity:.18;transform:scale(.72)}44%{opacity:.92;transform:scale(1.25)}66%{opacity:.54;transform:scale(.98)}}
+.tp-promo-meteors{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:4}
+.tp-promo-meteors i{position:absolute;left:var(--x);top:var(--y);width:clamp(100px,14vw,230px);height:2px;transform-origin:right center;border-radius:50%;background:linear-gradient(90deg,transparent,#b7edff90 58%,#fffcdf 100%);box-shadow:0 0 7px #e3f9ff;opacity:0;animation:tp-deluxe-meteor var(--t) linear var(--d) infinite}
+.tp-promo-meteors i::after{content:'';position:absolute;right:0;top:-2px;width:6px;height:6px;border-radius:50%;background:#fffbea;box-shadow:0 0 9px 2px #fff1bc}
+@keyframes tp-deluxe-meteor{0%,72%{opacity:0;transform:translate3d(-15vw,-8vh,0) rotate(29deg)}74%{opacity:.85}82%{opacity:.8}85%,100%{opacity:0;transform:translate3d(40vw,30vh,0) rotate(29deg)}}
+.tp-promo-world.is-hidden .tp-promo-meteors i{animation-play-state:paused}
+.tp-promo-country{animation-duration:var(--spotlight-duration,3400ms)}
+@keyframes tp-country-fly{0%{opacity:0;transform:translate3d(-22%,9%,-350px) rotateY(-21deg) scale(.36)}15%{opacity:1;transform:translate3d(0,0,0) rotateY(0) scale(1)}87%{opacity:1;transform:translate3d(0,0,0) rotateY(0) scale(1)}100%{opacity:0;transform:translate3d(9%,-4%,-140px) rotateY(12deg) scale(.74)}}
+.tp-song-promo .tp-song-player,.tp-song-promo .tp-song-lyrics{background:linear-gradient(155deg,#123e5deF,#09243cef 68%,#173b57ee);border-color:#c2eaffbb;box-shadow:inset 0 1px 0 #fff4,inset 0 0 30px #5ac7ee12,0 10px 32px #07243c60,0 0 17px #b1eeff3b}
+.tp-song-promo .tp-song-player{border-color:#ffe2b2c2}
+.tp-promo-world-message{bottom:clamp(22px,6vh,70px)}
+.tp-promo-world-message strong{color:#fff4cd;text-shadow:0 2px 0 #b89155,0 0 27px #ffdf9970,0 4px 16px #173b5c}
+.tp-promo-world-message b{font-weight:800;color:#fff0bd}
+@media(max-width:650px){.tp-promo-stars i:nth-child(n+34){display:none}.tp-promo-meteors i:nth-child(n+3){display:none}.tp-promo-orbit-d{display:none}}
+@media(prefers-reduced-motion:reduce){.tp-promo-meteors i,.tp-promo-stars i{animation:none!important}.tp-promo-meteors i{display:none}}

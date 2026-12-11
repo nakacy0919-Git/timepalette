@@ -1,10 +1,28 @@
-// All photos are the existing TimePalette geography photographs, not external placeholders.
+// Use the verified local 197-country photo catalog for both the rotating globe and spotlights.
 import {worldSpotlights} from './themeSongWorld197.js';
-export const promoCountries=worldSpotlights;
-export const photoFiles=["bo-2.jpg","fr-2.jpg","np-1.jpg","jp-2.jpg","ke-1.jpg","br-2.jpg","ca-1.jpg","it-1.jpg","eg-2.jpg","au-2.jpg","in-1.jpg","pe-2.jpg","is-2.jpg","th-1.jpg","ma-1.jpg","nz-2.jpg","kr-1.jpg","mx-1.jpg","za-1.jpg","es-2.jpg","us-2.jpg","ar-2.jpg","cl-1.jpg","gb-1.jpg","gr-2.jpg","no-2.jpg","tz-2.jpg","vn-1.jpg","id-1.jpg","ph-1.jpg","fj-2.jpg","ae-2.jpg","tr-2.jpg","jo-2.jpg","mn-1.jpg","bt-2.jpg","de-1.jpg","ch-1.jpg","pt-1.jpg","se-2.jpg","fi-2.jpg","et-1.jpg","ge-1.jpg"];
-export const spotlightMs=6800;
-export function globeTiles(compact){
- const bands=compact?[[-32,10],[12,12],[47,8]]:[[-36,14],[6,18],[42,14]];
+
+// Alternate familiar destinations with the rest of the world, then keep cycling
+// through every country exactly once. No country is excluded from the showcase.
+const familiar=worldSpotlights.slice(0,20);
+const others=worldSpotlights.slice(20);
+// 37 is coprime to 177: deterministic spread instead of long alphabetical runs.
+const mixedOthers=others.map((_,i)=>others[(i*37)%others.length]);
+const ordered=[];
+for(let i=0;i<mixedOthers.length;i++){
+ if(i<familiar.length)ordered.push(familiar[i]);
+ ordered.push(mixedOthers[i]);
+}
+export const promoCountries=ordered;
+export const photoFiles=promoCountries.map(c=>c[3]);
+export const spotlightMs=3400;
+export const photoWaveMs=18000;
+export function globeTiles(compact,wave=0){
+ const bands=compact?[[-52,6],[-26,10],[0,12],[26,10],[52,6]]:[[-52,10],[-26,16],[0,18],[26,16],[52,10]];
+ const count=bands.reduce((sum,[,n])=>sum+n,0);
  let k=0;
- return bands.flatMap(([lat,count],band)=>Array.from({length:count},(_,i)=>({lat,lon:i*360/count+(band%2?180/count:0),width:2*Math.PI*.46*Math.cos(lat*Math.PI/180)/count*.985,src:photoFiles[(k++*11)%photoFiles.length]})));
+ return bands.flatMap(([lat,n],band)=>Array.from({length:n},(_,i)=>({
+  lat,lon:i*360/n+(band%2?180/n:0),
+  width:2*Math.PI*.46*Math.cos(lat*Math.PI/180)/n*.97,
+  src:photoFiles[((wave*count+k++)%photoFiles.length+photoFiles.length)%photoFiles.length]
+ })));
 }
