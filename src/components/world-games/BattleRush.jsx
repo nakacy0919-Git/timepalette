@@ -81,7 +81,7 @@ function Question({view,act,busy,countryName,renderVisual}){
   {!own.ready&&sent&&!busy&&<button className="br-subtle" onClick={()=>setSent(false)}>準備・通信を再試行</button>}
  </section>;
 }
-export default function BattleRush({pool,bankLoading,grade,setGrade,language,setLanguage,selected,setSelected,regions,domains,setDomains,domainOptions,countries,regionLabels,photoOnly,setPhotoOnly,countryName,renderVisual,onBack}){
+export default function BattleRush({pool,quizSource,bankLoading,grade,setGrade,language,setLanguage,selected,setSelected,regions,domains,setDomains,domainOptions,countries,regionLabels,photoOnly,setPhotoOnly,countryName,renderVisual,onBack}){
  const [role,setRole]=useState(null),[screen,setScreen]=useState('mode'),[duration,setDuration]=useState(180),[names,setNames]=useState(['TEAM 1','TEAM 2']),[code,setCode]=useState(''),[team,setTeam]=useState(''),[session,setSession]=useState(null);
  const [setupStep,setSetupStep]=useState(0);
  const [local,setLocal]=useState(null),[remote,setRemote]=useState(null),[offset,setOffset]=useState(0),[now,setNow]=useState(clock),[busy,setBusy]=useState(false),[error,setError]=useState(''),[network,setNetwork]=useState(true);
@@ -165,6 +165,7 @@ export default function BattleRush({pool,bankLoading,grade,setGrade,language,set
    {screen==='join'&&<form className="br-wizard-panel br-join-form" onSubmit={e=>{e.preventDefault();join();}}><label className="br-join-line"><span><i>STEP 1</i> 🔑 ルームコード</span><div className="br-code-entry"><div className="br-code-digits" aria-hidden="true">{Array.from({length:6},(_,i)=><b key={i} className={i===code.length?'br-digit-next':''}>{code[i]||'·'}</b>)}</div><input aria-label="6桁のルームコード" value={code} onChange={e=>setCode(e.target.value.replace(/[０-９]/g,c=>String(c.charCodeAt(0)-65296)).replace(/\D/g,'').slice(0,6))} inputMode="numeric" autoComplete="one-time-code" maxLength={6}/></div></label><label className="br-join-line"><span><i>STEP 2</i> 👥 チーム名</span><input aria-label="チーム名" value={team} onChange={e=>setTeam(e.target.value)} maxLength={24} placeholder="例：3年1組、チームサクラ"/></label><div className="br-join-line"><span><i>STEP 3</i> ▶ 参加</span><button type="submit" className="br-primary br-join-primary" disabled={busy||code.length!==6||!team.trim()}>{busy?'参加中…':'参加する →'}</button></div><p className="br-wizard-hint">ⓘ コードがわからない場合はホストに確認してください。</p></form>}
    {screen==='settings'&&<>
     {setupStep===0&&<div className="br-wizard-panel br-basic-settings">
+     {quizSource}
      <section className="br-wizard-group"><h3>🎓 学年</h3><div className="br-wizard-choices br-cols-3">{[['elementary','小学校'],['middle','中学校'],['high','高校']].map(([id,label])=><button type="button" key={id} aria-pressed={grade===id} onClick={()=>setGrade(id)}>{label}</button>)}</div></section>
      <section className="br-wizard-group"><h3>🌐 言語</h3><div className="br-wizard-choices br-cols-2">{[['ja','日本語'],['en','English']].map(([id,label])=><button type="button" key={id} aria-pressed={language===id} onClick={()=>setLanguage(id)}>{label}</button>)}</div></section>
      <section className="br-wizard-group"><h3>⏱ 制限時間</h3><div className="br-wizard-choices br-cols-6">{[60,120,180,300,600,900].map(n=><button type="button" key={n} aria-pressed={duration===n} onClick={()=>setDuration(n)}>{n/60}分</button>)}</div></section>
