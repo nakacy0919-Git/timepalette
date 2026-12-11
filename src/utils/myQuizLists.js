@@ -14,7 +14,7 @@ export function writeQuizLists(lists,storage){(storage??globalThis.localStorage)
 export function decodeQuizBackup(text){const data=JSON.parse(text);if(data?.format!=='timepalette-my-quiz-list'||data.version!==1)throw Error('TimePaletteのバックアップファイルを指定してください。');return validateQuizLists(data.lists);}
 export function encodeQuizBackup(lists){return JSON.stringify({format:'timepalette-my-quiz-list',version:1,lists:validateQuizLists(lists)},null,2);}
 export function newQuizList(name,questionIds=[]){return {id:globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2),name:name.trim().slice(0,100),questionIds:[...new Set(questionIds)]};}
-export function restrictQuizPool(pool,list){if(!list)return pool;const ids=new Set(list.questionIds);return pool.filter(q=>ids.has(q.id));}
+export function restrictQuizPool(pool,list){if(!list)return pool;const byId=new Map(pool.map(q=>[q.id,q]));return [...new Set(list.questionIds)].map(id=>byId.get(id)).filter(Boolean);}
 export function moveQuizId(ids,from,to){if(!Number.isInteger(from)||!Number.isInteger(to)||from<0||to<0||from>=ids.length||to>=ids.length)return ids;const next=ids.slice();next.splice(to,0,next.splice(from,1)[0]);return next;}
 export function searchQuizCatalog(bank,{query='',countries=[],regions=[],domains=[],grade='all',language='all',photo='all',registration='all',sort='catalog'}={},countryMap={},registeredIds=[],isPlayable=()=>false){
  const norm=s=>String(s??'').normalize('NFKC').toLowerCase();
