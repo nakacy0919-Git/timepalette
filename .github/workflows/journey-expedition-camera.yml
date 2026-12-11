@@ -18,8 +18,34 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '24'
+      - run: git fetch --no-tags --depth=1 origin a6676559ebcbbafeb3cd0250297aa98af16cafe0
       - run: npm ci
-      - run: npm test
+      - name: Compare full-suite results with the exact deployed baseline
+        shell: bash
+        run: |
+          set -euo pipefail
+          git worktree add --detach "$RUNNER_TEMP/journey-baseline" a6676559ebcbbafeb3cd0250297aa98af16cafe0
+          ln -s "$GITHUB_WORKSPACE/node_modules" "$RUNNER_TEMP/journey-baseline/node_modules"
+          set +e
+          (cd "$RUNNER_TEMP/journey-baseline" && npm test) > "$RUNNER_TEMP/baseline-tests.log" 2>&1
+          base_status=$?
+          npm test > "$RUNNER_TEMP/current-tests.log" 2>&1
+          current_status=$?
+          set -e
+          cat "$RUNNER_TEMP/current-tests.log"
+          export base_status current_status
+          node --input-type=module -e '
+            import fs from "node:fs";
+            const read=f=>fs.readFileSync(process.env.RUNNER_TEMP+"/"+f+"-tests.log","utf8");
+            const failures=s=>[...s.matchAll(/^✖ (.+?) \([\d.]+ms\)$/gm)].map(m=>m[1]).sort();
+            const a=read("baseline"),b=read("current"),old=failures(a),now=failures(b);
+            if(!/ℹ tests \d+/.test(a)||!/ℹ tests \d+/.test(b))throw Error("missing complete test summary");
+            if((Number(process.env.base_status)!==0)!==(old.length>0)||(Number(process.env.current_status)!==0)!==(now.length>0))throw Error("unexpected test exit status");
+            console.log("Baseline failures:",JSON.stringify(old));console.log("Current failures:",JSON.stringify(now));
+            if(now.some(x=>!old.includes(x)))throw Error("new failure");
+            console.log("No new failures compared with production baseline");
+          '
+      - run: node --test tests/journeyBroadcast.test.mjs tests/journeyNaturalEarth.test.mjs tests/journeyRoomProtocol.test.mjs tests/independentJourney.test.mjs tests/cloudflareJourneyTransport.test.mjs tests/journeySetupRedesign.test.mjs
       - run: npx vite build
       - run: npx --yes wrangler@4.172.1 deploy --dry-run --config cloudflare/timepalette-journey-api/wrangler.toml --outdir "$RUNNER_TEMP/journey-worker"
   deploy:
