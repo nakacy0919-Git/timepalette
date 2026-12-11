@@ -1,8 +1,9 @@
 import {sections} from './themeSongData.js';
 import {audioAlignment} from './themeSongAlignment.js';
 export const lyricLines=sections.flatMap(section=>section.lines.map(([en,ja])=>({en,ja,section:section.id})));
-export function recordingCues(duration){
- if(!Number.isFinite(duration)||Math.abs(duration-audioAlignment.duration)>.35||audioAlignment.lines.length!==lyricLines.length)return [];
+export function recordingCues(){
+ const duration=audioAlignment.duration;
+ if(!Number.isFinite(duration)||audioAlignment.lines.length!==lyricLines.length)return [];
  return audioAlignment.lines.every((r,i)=>r.line===lyricLines[i].en&&Number.isFinite(r.start)&&Number.isFinite(r.end)&&r.start>=0&&r.end>r.start&&r.end<=duration&&(i===0||r.start>audioAlignment.lines[i-1].start))?audioAlignment.lines:[];
 }
 export function lyricAt(cues,time){
