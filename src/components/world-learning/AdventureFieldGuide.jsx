@@ -88,7 +88,7 @@ export default function AdventureFieldGuide({countryCode,countryName,level}){
     {stage==='check'&&<div className="space-y-4">
      <p className="text-xs font-bold tracking-widest text-teal-800">03 · KNOWLEDGE CHECK</p>
      {photo&&!imageFailed&&<figure className="overflow-hidden rounded-xl border border-slate-200 bg-white"><img src={photoUrl(photo)} alt={photo.captionJa} width={photo.width} height={photo.height} className="max-h-64 w-full object-contain bg-slate-100" onError={()=>setImageFailed(true)}/><figcaption className="p-2 text-xs text-slate-600">{photo.captionJa} · <a href={photo.sourceUrl} target="_blank" rel="noreferrer" className="underline">{photo.credit} / {photo.license}</a>{photo.licenseUrl&&<> · <a href={photo.licenseUrl} target="_blank" rel="noreferrer" className="underline">ライセンス</a></>}</figcaption></figure>}
-     {chapter.questions.map((original,i)=>{
+     {chapter.questions.map((_,i)=>{
       const q=textbookQuestion(chapter,i,readingLanguage==='en'?'en':'ja');
       const en=textbookQuestion(chapter,i,'en');
       return <fieldset key={i} className="rounded-2xl border border-slate-200 bg-white p-4"><legend className="px-1 font-bold text-slate-900" style={{fontSize:size}}>{i+1}. {q.prompt}{readingLanguage==='both'&&<span lang="en" className="block text-sm font-normal text-slate-600">{en.prompt}</span>}</legend>
