@@ -27,6 +27,20 @@ try{
   assert.equal(await page.locator('.tp-promo-world-message small').count(),0);
   assert.equal(await page.locator('.tp-promo-stars i').count(),70);
   assert.equal(await page.locator('.tp-promo-world-message strong').textContent(),'197');
+  const geometry=await page.evaluate(()=>{
+   const q=s=>document.querySelector(s).getBoundingClientRect();
+   const p=q('.tp-song-player'),b=q('.tp-song-play'),home=q('.tp-song-back'),full=q('.tp-song-fullscreen'),lyrics=q('.tp-song-lyrics'),title=q('.tp-song-title');
+   return {playCenterError:Math.abs((p.left+p.right-b.left-b.right)/2),homeLeft:home.left,fullRight:innerWidth-full.right,lyricsRight:lyrics.right,viewport:innerWidth,titleTop:title.top,headerHeight:q('.tp-song-header').height};
+  });
+  assert.ok(geometry.playCenterError<2,JSON.stringify(geometry));
+  assert.ok(geometry.homeLeft<30&&geometry.fullRight<30&&geometry.headerHeight===0,JSON.stringify(geometry));
+  assert.ok(geometry.lyricsRight<=geometry.viewport+.5,JSON.stringify(geometry));
+  assert.ok(geometry.titleTop<30,JSON.stringify(geometry));
+  await page.getByRole('button',{name:'全画面',exact:true}).click();
+  await page.getByRole('button',{name:'全画面を終了',exact:true}).waitFor();
+  assert.equal(await page.getByRole('button',{name:'ホーム',exact:true}).count(),0);
+  await page.getByRole('button',{name:'全画面を終了',exact:true}).click();
+  await page.getByRole('button',{name:'ホーム',exact:true}).waitFor();
   const initial=await panel.evaluate(p=>({top:p.scrollTop,first:p.querySelector('.tp-song-karaoke-line').getBoundingClientRect().top-p.getBoundingClientRect().top}));
   assert.ok(initial.top<2&&initial.first<12,JSON.stringify(initial));
   await page.getByRole('button',{name:'再生',exact:true}).click();
@@ -55,7 +69,7 @@ try{
   await page.locator('.tp-song-player audio').evaluate(a=>{a.currentTime=0;});
   await page.waitForFunction(()=>document.querySelector('.tp-song-lines').scrollTop<2);
   assert.deepEqual(errors,[]);
-  report.push({name,actualDuration,initial,mid,expanded,errors,initialCountry,spotlightChanged:true,photoTiles:mobile?44:70});
+  report.push({name,actualDuration,initial,mid,expanded,errors,initialCountry,spotlightChanged:true,photoTiles:mobile?44:70,geometry,fullscreenHomeHidden:true});
   await page.close();
  }
  console.log('KARAOKE_BROWSER_QA='+JSON.stringify(report));

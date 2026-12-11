@@ -1,5 +1,5 @@
 import {useEffect,useLayoutEffect,useMemo,useRef,useState} from 'react';
-import {ArrowLeft,Music2,Repeat,RotateCcw,Play,Pause,Volume2,Globe2,Maximize,Minimize} from 'lucide-react';
+import {House,Music2,Repeat,RotateCcw,Play,Pause,Volume2,Globe2,Maximize,Minimize} from 'lucide-react';
 import logo from '../../assets/branding/timepalette_global_adventure_logo.png';
 import background from '../../assets/opening/timepalette_opening_background.png';
 import theme from '../../assets/audio/timepalette_theme.mp3';
@@ -73,10 +73,10 @@ export default function ThemeSongPage({onBackHome}){
  return <div ref={stage} className={"tp-song tp-song-promo"+(full?" is-promo-full":"")} style={{'--tp-song-bg':'url('+background+')'}}>
   <PromoPhotoGlobe/>
   <div className="tp-promo-world-message"><span>EXPLORE WITHOUT BORDERS</span><strong>197</strong><b>COUNTRIES · ONE WORLD</b></div>
-  <header className="tp-song-header">
-   <button type="button" onClick={onBackHome} className="tp-song-back"><ArrowLeft size={19}/> ホーム</button>
-   <button type="button" className="tp-song-fullscreen" onClick={toggleFullscreen} aria-label={full?'全画面を終了':'全画面'}>{full?<Minimize size={17}/>:<Maximize size={17}/>}<span>{full?'全画面を終了':'全画面'}</span></button>
-  </header>
+  {!large&&<header className="tp-song-header" aria-label="画面操作">
+   {!full&&<button type="button" onClick={onBackHome} className="tp-song-back" aria-label="ホーム" title="ホーム"><House size={21} strokeWidth={1.8}/></button>}
+   <button type="button" className="tp-song-fullscreen" onClick={toggleFullscreen} aria-label={full?'全画面を終了':'全画面'} title={full?'全画面を終了':'全画面'}>{full?<Minimize size={21} strokeWidth={1.8}/>:<Maximize size={21} strokeWidth={1.8}/>}</button>
+  </header>}
   <div className="tp-song-title"><img src={logo} alt="TimePalette" className="tp-song-logo"/><div className="tp-promo-title-copy"><div className="tp-promo-kicker"><Globe2 size={15}/> TimePalette Official Theme Song</div><h1>Color Your World</h1><p>世界を彩る、ぼくらの歌</p></div></div>
   <div className="tp-song-layout">
    <aside className="tp-song-player">
