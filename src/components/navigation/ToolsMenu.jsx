@@ -16,6 +16,7 @@ import {
 } from '../../utils/uiSound';
 
 const tools = [
+  {id:'myQuizList', label:'My Quiz List', description:'全問題を検索し、授業用リストを作成', icon: GraduationCap},
   {id: 'worldExplorer3D', label: 'World Explorer 3D', description: '地球儀を回して世界を学ぶ', icon: Globe},
   {
     id: 'timer',
@@ -84,7 +85,8 @@ export default function ToolsMenu({
         top-[calc(100%+12px)]
         z-50
         w-[min(380px,calc(100vw-24px))]
-        overflow-hidden
+        max-h-[min(80vh,720px)]
+        overflow-y-auto
         border
         border-slate-200
         bg-white
