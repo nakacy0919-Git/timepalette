@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 import {activityMusic,gameMusic,resolveMusic,advanceJourneyIntro} from '../src/components/audio/bgmScenes.js';
 test('activity selection starts each dedicated instrumental',()=>{
  for(const mode of ['journey','shuffle','battle'])assert.equal(activityMusic(mode),mode);
@@ -18,4 +19,13 @@ test('guest and voice answer protections remain active',()=>{
  assert.equal(gameMusic({guest:true,game:{mode:'journey'}}),'silent');
  assert.equal(gameMusic({game:{mode:'shuffle'},voiceMode:true}),'silent');
  assert.equal(gameMusic({mode:'journey',roomLobby:true}),'lobby');
+});
+
+test('BGM defaults ON for every fresh page and retries on a click',()=>{
+ const source=readFileSync(new URL('../src/components/audio/BgmProvider.jsx',import.meta.url),'utf8');
+ assert.match(source,/\[enabled,setEnabled\]=useState\(true\)/);
+ assert.doesNotMatch(source,/localStorage/);
+ assert.match(source,/addEventListener\('click',unlock\)/);
+ assert.match(source,/removeEventListener\('click',unlock\)/);
+ assert.match(source,/BGM ON · TAP/);
 });

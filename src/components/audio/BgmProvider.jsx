@@ -16,7 +16,6 @@ export const TRACKS={
  lobby:{src:root+'multiplayer_lobby.mp3',label:'Lobby',volume:.10,loop:true},
  results:{src:root+'game_complete.mp3',label:'Game Complete',volume:.20,loop:false}
 };
-const KEY='timepalette-bgm-enabled';
 const empty={register:()=>{},remove:()=>{},enabled:false,toggle:()=>{},label:'BGM OFF'};
 const BgmContext=createContext(empty);
 export function useBgmScene(scene,priority=10){
@@ -26,7 +25,8 @@ export function useBgmScene(scene,priority=10){
 export function useBgmControls(){return useContext(BgmContext);}
 export default function BgmProvider({baseScene,opening,children}){
  const [overrides,setOverrides]=useState({});
- const [enabled,setEnabled]=useState(()=>{try{return localStorage.getItem(KEY)!=='false';}catch{return true;}});
+ // A fresh page always starts with BGM enabled; mute is scoped to this page.
+ const [enabled,setEnabled]=useState(true);
  const [blocked,setBlocked]=useState(false),[failed,setFailed]=useState(false);
  const register=useCallback((id,scene,priority)=>setOverrides(old=>({...old,[id]:{scene,priority}})),[]);
  const remove=useCallback(id=>setOverrides(old=>{if(!Object.hasOwn(old,id))return old;const next={...old};delete next[id];return next;}),[]);
@@ -49,8 +49,8 @@ export default function BgmProvider({baseScene,opening,children}){
   audio.addEventListener('ended',finishIntro);audio.addEventListener('error',onError);
   const unlock=()=>{if(!document.hidden)play();};
   const visibility=()=>{if(document.hidden)audio.pause();else play();};
-  window.addEventListener('pointerdown',unlock);window.addEventListener('keydown',unlock);document.addEventListener('visibilitychange',visibility);
-  return()=>{generation.current++;clear();audio.pause();audio.removeEventListener('ended',finishIntro);audio.removeEventListener('error',onError);audio.removeAttribute('src');audio.load();audioRef.current=null;target.current=null;window.removeEventListener('pointerdown',unlock);window.removeEventListener('keydown',unlock);document.removeEventListener('visibilitychange',visibility);};
+  window.addEventListener('click',unlock);window.addEventListener('keydown',unlock);document.addEventListener('visibilitychange',visibility);
+  return()=>{generation.current++;clear();audio.pause();audio.removeEventListener('ended',finishIntro);audio.removeEventListener('error',onError);audio.removeAttribute('src');audio.load();audioRef.current=null;target.current=null;window.removeEventListener('click',unlock);window.removeEventListener('keydown',unlock);document.removeEventListener('visibilitychange',visibility);};
  },[clear,play]);
  useEffect(()=>{
   enabledRef.current=enabled;sceneRef.current=scene;const audio=audioRef.current;if(!audio)return;
@@ -66,8 +66,8 @@ export default function BgmProvider({baseScene,opening,children}){
  const toggle=useCallback(()=>{
   if(!TRACKS[sceneRef.current])return;
   if(enabledRef.current&&audioRef.current?.paused&&!audioRef.current?.ended&&!failedRef.current){play();return;}
-  const next=!enabledRef.current;enabledRef.current=next;setEnabled(next);if(!next)audioRef.current?.pause();try{localStorage.setItem(KEY,String(next));}catch{}
+  const next=!enabledRef.current;enabledRef.current=next;setEnabled(next);if(!next)audioRef.current?.pause();
  },[play]);
  const context=useMemo(()=>({register,remove,enabled:enabled&&!!track&&!failed,toggle,label:track?.label||'Host only',blocked}),[register,remove,enabled,track,failed,toggle,blocked]);
- return <BgmContext.Provider value={context}>{children}{track&&requested!=='journey-start'&&<button type="button" onClick={toggle} aria-label={enabled?'BGMを停止':'BGMを再生'} aria-pressed={context.enabled} title={failed?'音源を読み込めませんでした':track.label} className="fixed bottom-5 right-5 z-[1000000] flex items-center gap-2 rounded-full border border-white/30 bg-slate-950/80 px-3 py-2 text-xs font-bold text-white shadow-lg backdrop-blur">{context.enabled?<Volume2 size={17}/>:<VolumeX size={17}/>}<span>{failed?'BGM ERROR':blocked?'PLAY BGM':enabled?'BGM ON':'BGM OFF'}</span></button>}</BgmContext.Provider>;
+ return <BgmContext.Provider value={context}>{children}{track&&requested!=='journey-start'&&<button type="button" onClick={toggle} aria-label={enabled?'BGMを停止':'BGMを再生'} aria-pressed={context.enabled} title={failed?'音源を読み込めませんでした':blocked?'BGMはONです。画面をタップして再生してください':track.label} className="fixed bottom-5 right-5 z-[1000000] flex items-center gap-2 rounded-full border border-white/30 bg-slate-950/80 px-3 py-2 text-xs font-bold text-white shadow-lg backdrop-blur">{context.enabled?<Volume2 size={17}/>:<VolumeX size={17}/>}<span>{failed?'BGM ERROR':blocked&&enabled?'BGM ON · TAP':enabled?'BGM ON':'BGM OFF'}</span></button>}</BgmContext.Provider>;
 }
