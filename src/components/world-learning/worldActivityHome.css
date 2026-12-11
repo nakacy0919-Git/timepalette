@@ -40,3 +40,43 @@
 @media(max-width:899px){.tp-home-content{gap:17px;padding-bottom:58px}.tp-home-grid{grid-template-columns:repeat(4,minmax(0,1fr));max-width:740px;gap:17px}.tp-home-tile{grid-column:span 2;min-height:290px}.tp-home-tile-territory{grid-column:2/span 2}.tp-home-tile-copy{margin-top:135px}.tp-home-tile-copy strong{font-size:clamp(20px,3vw,28px)}.tp-home-tile-copy small{font-size:12px}}
 @media(max-width:600px){.tp-home-content{padding:12px 16px 65px;gap:14px;justify-content:flex-start}.tp-home-brand img{width:225px;max-width:66%;max-height:20vh}.tp-home-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tp-home-tile,.tp-home-tile-territory{grid-column:auto;min-height:218px}.tp-home-tile-journey{grid-column:auto;max-width:none;width:100%}.tp-home-tile-copy{margin-top:95px;padding:0 10px 12px;gap:4px}.tp-home-tile-copy strong{font-size:19px}.tp-home-tile-copy small{font-size:10px;padding-right:22px}.tp-home-tile-arrow{width:25px;height:25px;right:8px;bottom:8px}.tp-home-copy h1{font-size:clamp(27px,7vw,35px)}.tp-home-copy p{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.tp-home-tile{transition:none}.tp-home-tile:hover{transform:none}}
+
+
+/* Living World — atmospheric motion behind fixed, readable activity controls. */
+.tp-home-background{animation:tpHomeWorldDrift 32s ease-in-out infinite alternate;transform-origin:58% 32%}
+.tp-home-living-world{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.tp-home-sunrise{position:absolute;left:31%;top:-24%;width:65%;height:73%;background:radial-gradient(ellipse,#fff4d58c 0%,#89edff3d 22%,transparent 65%);animation:tpHomeSunrise 13s ease-in-out infinite alternate}
+.tp-home-atmosphere{position:absolute;inset:-12%;background:radial-gradient(ellipse at 77% 18%,#69ecff36,transparent 36%),radial-gradient(ellipse at 10% 54%,#ffc66c26,transparent 34%);animation:tpHomeAtmosphere 18s ease-in-out infinite alternate}
+.tp-home-flightpaths{position:absolute;inset:0;width:100%;height:100%;opacity:.73}
+.tp-home-flightpaths>g:first-of-type{opacity:.34}
+.tp-home-flight-comets path{stroke-dasharray:8 92;stroke-dashoffset:100;animation:tpHomeFlight 13s linear infinite}
+.tp-home-flight-comets path:nth-child(2){animation-delay:-5s;animation-duration:17s}
+.tp-home-flight-comets path:nth-child(3){animation-delay:-9s;animation-duration:19s}
+.tp-home-flight-beacons>g{animation:tpHomeBeacon 5s var(--beacon-delay) ease-in-out infinite}
+.tp-home-stardust{position:absolute;inset:0}
+.tp-home-stardust i{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff7ce;box-shadow:0 0 8px #b9f7ff;animation:tpHomeDust 8s var(--spark-delay) ease-in-out infinite}
+.tp-home-tile{--motion-delay:0s}
+.tp-home-tile-shuffle{--motion-delay:-3s}
+.tp-home-tile-battle{--motion-delay:-6s}
+.tp-home-tile-adventure{--motion-delay:-9s}
+.tp-home-card-image{animation:tpHomeCardFloat 12s var(--motion-delay) ease-in-out infinite alternate;transform-origin:50% 25%}
+.tp-home-card-light{position:absolute;inset:-20%;pointer-events:none;background:linear-gradient(115deg,transparent 36%,#fff0bd15 44%,#ffffff65 49%,#fff7da18 54%,transparent 63%);transform:translateX(-95%);animation:tpHomeCardShine 11s var(--motion-delay) ease-in-out infinite}
+.tp-home-card-spark{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 75% 22%,#fff8dba0 0%,#fff3b52a 7%,transparent 19%),radial-gradient(circle at 22% 48%,color-mix(in srgb,var(--accent) 55%,transparent),transparent 16%);animation:tpHomeCardSpark 6s var(--motion-delay) ease-in-out infinite alternate}
+.tp-home-tile-edge{position:absolute;inset:0;z-index:2;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 12px var(--edge),inset 0 0 1px 1px #fff;opacity:.13;animation:tpHomeEdge 5s var(--motion-delay) ease-in-out infinite alternate}
+.tp-home-tile-arrow{transition:transform .2s,background .2s}
+.tp-home-tile:hover .tp-home-tile-arrow{transform:translateX(2px);background:color-mix(in srgb,var(--accent) 55%,transparent)}
+.tp-home-motion-toggle{position:absolute;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:6;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid #a9eaff99;background:#092b50d9;color:#e5faff;font-size:16px;cursor:pointer}
+.tp-home-motion-toggle:focus-visible{outline:3px solid #e2f9ff;outline-offset:3px}
+.tp-activity-home[data-motion-paused=true] :is(.tp-home-background,.tp-home-living-world *, .tp-home-card-image,.tp-home-card-light,.tp-home-card-spark,.tp-home-tile-edge),body:has(.tp-opening:not(.tp-opening--exit)) .tp-activity-home :is(.tp-home-background,.tp-home-living-world *, .tp-home-card-image,.tp-home-card-light,.tp-home-card-spark,.tp-home-tile-edge){animation-play-state:paused!important}
+@keyframes tpHomeWorldDrift{from{transform:scale(1.015) translate(0,0)}to{transform:scale(1.075) translate(-.6%,.4%)}}
+@keyframes tpHomeSunrise{from{opacity:.28;transform:translateX(-2%) scale(.96)}to{opacity:.9;transform:translateX(3%) scale(1.08)}}
+@keyframes tpHomeAtmosphere{from{opacity:.4;transform:translateX(-1%)}to{opacity:.9;transform:translateX(2%)}}
+@keyframes tpHomeFlight{to{stroke-dashoffset:0}}
+@keyframes tpHomeBeacon{0%,100%{opacity:.22}50%{opacity:.95}}
+@keyframes tpHomeDust{0%,100%{opacity:.16;transform:translateY(8px) scale(.7)}50%{opacity:.85;transform:translateY(-12px) scale(var(--spark-scale))}}
+@keyframes tpHomeCardFloat{from{transform:scale(1.015)}to{transform:scale(1.085) translateY(1%)}}
+@keyframes tpHomeCardShine{0%,45%{transform:translateX(-95%);opacity:0}53%{opacity:.85}68%,100%{transform:translateX(95%);opacity:0}}
+@keyframes tpHomeCardSpark{from{opacity:.18}to{opacity:.75}}
+@keyframes tpHomeEdge{from{opacity:.1}to{opacity:.44}}
+@media(max-width:600px){.tp-home-stardust i:nth-child(n+8){display:none}.tp-home-flightpaths{opacity:.4}.tp-home-motion-toggle{width:36px;height:36px;bottom:12px;right:10px}.tp-home-card-image{animation-duration:18s}}
+@media(prefers-reduced-motion:reduce){.tp-activity-home :is(.tp-home-background,.tp-home-living-world *,.tp-home-card-image,.tp-home-card-light,.tp-home-card-spark,.tp-home-tile-edge){animation:none!important}.tp-home-card-light{opacity:0}.tp-home-motion-toggle{display:none}.tp-home-tile-arrow{transition:none}.tp-home-tile:hover .tp-home-tile-arrow{transform:none}}
