@@ -98,7 +98,7 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
    const wait=submitted.current;
    if(data.role==='guest'&&wait&&!acting.current&&Date.now()-wait.sentAt>8000){
     wait.sentAt=Date.now();setNotice('回答を同期中です。再接続しています…');
-    try{const reply=await request('action',s,{id:wait.id,action:wait.action});if(id===epoch.current&&reply.authority===SERVER_AUTHORITY)applyView(reply);}catch(err){if(id!==epoch.current)return;if(err.status===400||err.status===403||err.status===404){submitted.current=null;setBusy(false);setNotice(err.message);}}
+    try{const reply=await request('action',s,{id:wait.id,action:wait.action});if(id===epoch.current&&reply.authority===SERVER_AUTHORITY)applyView(reply);}catch(err){if(id!==epoch.current)return;if(err.status===400||err.status===403||err.status===404||roomRef.current?.authority===SERVER_AUTHORITY&&err.status===409){submitted.current=null;setBusy(false);setNotice(err.message);}}
    }
    if(data.role==='host'&&data.authority!==SERVER_AUTHORITY){
     for(const a of data.actions||[]){if(!seen.current.has(a.id)){actHost(a.action,a.team,a.id);seen.current.set(a.id,seq.current);}}
