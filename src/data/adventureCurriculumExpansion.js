@@ -122,7 +122,7 @@ const rows=[
  terms:[['公用語','こうようご','official language','公的な場で用いる言語。','A language used for official purposes.'],['母語','ぼご','mother tongue','幼いころから身につけた言語。','A language acquired in early childhood.'],['文字','もじ','script','言葉を書き表す記号の体系。','A system of symbols for writing.']],
  diagram:[['नमस्ते','Namaste'],['あいさつ','Greeting'],['相手を尊重','Respect others']],
  inquiry:['自分の母語以外のあいさつを覚えると交流はどう変わる？','How might learning a greeting in another language change an exchange?'],
- source:['Nepal Law Commission · Constitution','https://repository.lawcommission.gov.np/np/category/documents/prevailing-law/constitution-of-nepal/'],
+ source:['Nepal Tourism Board · People and languages','https://ntb.gov.np/plan-your-trip/about-nepal/people'],
  q:[
  ['ナマステは何に使う？','What is Namaste used for?',['値段を数える','地図を描く','あいさつ','時間を測る'],['Counting prices','Drawing maps','Greeting','Measuring time'],2,'ナマステはあいさつの言葉です。','Namaste is a greeting.'],
  ['公用語について適切な説明は？','Which statement about an official language is accurate?',['全員の母語と必ず同じ','ほかの言語は禁止','文字が存在しない','ほかの母語もあり得る'],['It is always everyone’s mother tongue','Other languages are banned','It has no writing system','Other mother tongues can coexist'],3,'公用語と母語は同じとは限りません。','Official languages and mother tongues need not be the same.']]
