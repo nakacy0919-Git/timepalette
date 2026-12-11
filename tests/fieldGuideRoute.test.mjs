@@ -20,7 +20,7 @@ test('existing Journey coordinates are reused; same-location chapters share one 
  assert.deepEqual(np[0].coordinates,domesticJourneyStops('np').find(s=>s.id==='np-dom-kathmandu').coordinates);
  assert.deepEqual(np[1].coordinates,domesticJourneyStops('np').find(s=>s.id==='np-dom-namche').coordinates);
  const chapters=getFieldGuide('bo'),stops=fieldGuideStops('bo',chapters);
- assert.equal(stops.length,1);assert.deepEqual(stops[0].indices,[0,1]);
+ assert.equal(stops.length,3);assert.deepEqual(stops[0].indices,[0,1,5]);
  assert.equal(fieldGuideStopChapter(stops[0],chapters,[],-1),0);
  assert.equal(fieldGuideStopChapter(stops[0],chapters,[chapters[0].id],-1),1);
  assert.equal(fieldGuideStopChapter(stops[0],chapters,[],1),1);
