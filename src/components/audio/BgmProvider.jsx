@@ -1,5 +1,6 @@
 import {createContext,useCallback,useContext,useEffect,useId,useMemo,useRef,useState} from 'react';
 import {Volume2,VolumeX} from 'lucide-react';
+import {createPortal} from 'react-dom';
 import theme from '../../assets/audio/timepalette_theme.mp3';
 import {resolveMusic,advanceJourneyIntro} from './bgmScenes.js';
 
@@ -16,7 +17,7 @@ export const TRACKS={
  lobby:{src:root+'multiplayer_lobby.mp3',label:'Lobby',volume:.10,loop:true},
  results:{src:root+'game_complete.mp3',label:'Game Complete',volume:.20,loop:false}
 };
-const empty={register:()=>{},remove:()=>{},enabled:false,toggle:()=>{},label:'BGM OFF'};
+const empty={register:()=>{},remove:()=>{},enabled:false,toggle:()=>{},label:'BGM OFF',setControlHost:()=>{}};
 const BgmContext=createContext(empty);
 export function useBgmScene(scene,priority=10){
  const {register,remove}=useContext(BgmContext),id=useId();
@@ -25,6 +26,7 @@ export function useBgmScene(scene,priority=10){
 export function useBgmControls(){return useContext(BgmContext);}
 export default function BgmProvider({baseScene,opening,children}){
  const [overrides,setOverrides]=useState({});
+ const [controlHost,setControlHost]=useState(null);
  // A fresh page always starts with BGM enabled; mute is scoped to this page.
  const [enabled,setEnabled]=useState(true);
  const [blocked,setBlocked]=useState(false),[failed,setFailed]=useState(false);
@@ -68,6 +70,7 @@ export default function BgmProvider({baseScene,opening,children}){
   if(enabledRef.current&&audioRef.current?.paused&&!audioRef.current?.ended&&!failedRef.current){play();return;}
   const next=!enabledRef.current;enabledRef.current=next;setEnabled(next);if(!next)audioRef.current?.pause();
  },[play]);
- const context=useMemo(()=>({register,remove,enabled:enabled&&!!track&&!failed,toggle,label:track?.label||'Host only',blocked}),[register,remove,enabled,track,failed,toggle,blocked]);
- return <BgmContext.Provider value={context}>{children}{track&&requested!=='journey-start'&&<button type="button" onClick={toggle} aria-label={enabled?'BGMを停止':'BGMを再生'} aria-pressed={context.enabled} title={failed?'音源を読み込めませんでした':blocked?'BGMはONです。画面をタップして再生してください':track.label} className="fixed bottom-5 right-5 z-[1000000] flex items-center gap-2 rounded-full border border-white/30 bg-slate-950/80 px-3 py-2 text-xs font-bold text-white shadow-lg backdrop-blur">{context.enabled?<Volume2 size={17}/>:<VolumeX size={17}/>}<span>{failed?'BGM ERROR':blocked&&enabled?'BGM ON · TAP':enabled?'BGM ON':'BGM OFF'}</span></button>}</BgmContext.Provider>;
+ const context=useMemo(()=>({register,remove,enabled:enabled&&!!track&&!failed,toggle,label:track?.label||'Host only',blocked,setControlHost}),[register,remove,enabled,track,failed,toggle,blocked]);
+ const control=track&&requested!=='journey-start'&&<button type="button" onClick={toggle} aria-label={enabled?'BGMを停止':'BGMを再生'} aria-pressed={context.enabled} title={failed?'音源を読み込めませんでした':blocked?'BGMはONです。画面をタップして再生してください':track.label} className={controlHost?"inline-flex shrink-0 items-center justify-center gap-1 whitespace-nowrap":"fixed bottom-5 right-5 z-[1000000] flex items-center gap-2 rounded-full border border-white/30 bg-slate-950/80 px-3 py-2 text-xs font-bold text-white shadow-lg backdrop-blur"} style={controlHost?{minHeight:26,height:26,padding:"0 8px",fontSize:11,background:context.enabled?"#164c50":"#302051",borderColor:context.enabled?"#67d8c2":"#9d8cdb"}:undefined}>{context.enabled?<Volume2 size={17}/>:<VolumeX size={17}/>}<span>{failed?'BGM ERROR':blocked&&enabled?'BGM ON · TAP':enabled?'BGM ON':'BGM OFF'}</span></button>;
+ return <BgmContext.Provider value={context}>{children}{controlHost?createPortal(control,controlHost):control}</BgmContext.Provider>;
 }
