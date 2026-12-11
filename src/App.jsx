@@ -2,6 +2,8 @@ import {
   lazy,
   Suspense,
   useState,
+  useEffect,
+  useRef,
 } from 'react';
 
 import Timer
@@ -50,6 +52,24 @@ const WorldExplorer3D = lazy(() => import('./components/world-learning/WorldExpl
 const ThemeSongPage = lazy(() => import('./components/theme-song/ThemeSongPage.jsx'));
 const WorldGameHub = lazy(() => import('./components/world-games/WorldGameHub.jsx'));
 
+// Keep the learning implementation intact until the public launch is approved.
+const ADVENTURE_PUBLIC = false;
+
+function AdventureComingSoon({onClose}) {
+  const ref=useRef(null);
+  useEffect(()=>{const dialog=ref.current;if(dialog&&!dialog.open)dialog.showModal();return()=>{if(dialog?.open)dialog.close();};},[]);
+  return <dialog ref={ref} aria-labelledby="tp-adventure-soon-title" aria-describedby="tp-adventure-soon-description" onCancel={e=>{e.preventDefault();onClose();}} onClick={e=>{if(e.target===e.currentTarget)onClose();}} className="fixed inset-0 m-auto w-[calc(100%-32px)] max-w-[460px] rounded-3xl border border-[#d8bd83]/70 bg-[#112d46] p-0 text-white shadow-2xl backdrop:bg-slate-950/70 backdrop:backdrop-blur-sm">
+    <div className="px-7 py-9 text-center sm:px-10" onClick={e=>e.stopPropagation()}>
+      <div aria-hidden="true" className="mx-auto mb-5 grid h-20 w-20 place-items-center rounded-full border border-[#e2c88d] text-[#f3dba7]"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" strokeWidth="1.5"><circle cx="24" cy="24" r="20"/><path d="M24 7v4m0 26v4M7 24h4m26 0h4M32 16l-5 11-11 5 5-11z"/><circle cx="24" cy="24" r="2" fill="currentColor"/></svg></div>
+      <p className="mb-3 text-xs font-bold tracking-[0.25em] text-[#efd69e]">COMING SOON</p>
+      <h2 id="tp-adventure-soon-title" className="text-3xl font-bold tracking-tight">World Adventure</h2>
+      <p className="mt-4 text-xl font-bold text-[#f1d9a4]">近日公開</p>
+      <p id="tp-adventure-soon-description" className="mt-3 text-sm leading-relaxed text-slate-200">現在開発中です。<br/>世界を冒険しながら、もっと深く学べる新しい学習体験を準備しています。</p>
+      <button type="button" autoFocus onClick={onClose} className="mt-7 min-h-12 w-full rounded-xl bg-[#e8d09a] px-5 py-3 text-sm font-bold text-[#112d46] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">閉じる</button>
+    </div>
+  </dialog>;
+}
+
 const Placeholder = ({
   title,
 }) => (
@@ -81,6 +101,7 @@ function hasMeetingLink() {
 }
 
 export default function App() {
+  const [showAdventureNotice,setShowAdventureNotice]=useState(false);
   const [initialGameMode,setInitialGameMode]=useState(null);
   const [hasLeftHome,setHasLeftHome]=useState(false);
   const [initialShowJourney,setInitialShowJourney]=useState(false);
@@ -122,6 +143,7 @@ export default function App() {
 
   const navigateTo =
     (nextTab) => {
+      if(nextTab==='explore'&&!ADVENTURE_PUBLIC){setShowAdventureNotice(true);return;}
       if(nextTab!=='home')setHasLeftHome(true);
       setActiveTab(
         nextTab
@@ -327,6 +349,7 @@ export default function App() {
           {renderContent()}
         </main>
 
+        {showAdventureNotice&&<AdventureComingSoon onClose={()=>setShowAdventureNotice(false)}/>}
       </div>
     </BgmProvider>
   );
