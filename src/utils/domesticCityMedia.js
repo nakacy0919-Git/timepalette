@@ -156,6 +156,16 @@ export const domesticCityMedia={
         "license": "CC BY-SA 4.0",
         "date": "2017-04-26",
         "caption": "カトマンズのダルバール広場。"
+      },
+      {
+        "filename": "Paropakar_adarsha_high_school.jpg",
+        "hash": "ed",
+        "width": 960,
+        "credit": "Kamal Ratna Tuladhar",
+        "license": "CC BY-SA 3.0",
+        "date": "2013-10-21（原資料記載）",
+        "caption": "カトマンズのパロパカル・アダルシャ高等学校の校舎。1952年設立。",
+        "theme": "education"
       }
     ],
     "extraVideos": [
@@ -261,6 +271,37 @@ export const domesticCityMedia={
         "license": "CC BY-SA 4.0",
         "date": "2013年（原ファイル名）",
         "caption": "ガンドルック村の別の風景。"
+      },
+      {
+        "filename": "Terraced_fields,_Ghandruk_(4525287425).jpg",
+        "hash": "ec",
+        "width": 960,
+        "credit": "Greg Willis",
+        "license": "CC BY-SA 2.0",
+        "date": "2010-04-01",
+        "caption": "ガンドルックの段々畑。傾斜地の農業を観察できる。",
+        "theme": "agriculture"
+      },
+      {
+        "filename": "Typical_rural_Nepali_house_with_Mt._Fistail_in_backfround.JPG",
+        "hash": "2b",
+        "width": 960,
+        "credit": "Smnbhattarai",
+        "license": "CC BY-SA 4.0",
+        "date": "2011-10-19",
+        "caption": "ガンドルックからナヤプルへ向かう途中の農村住宅。村の中心部ではない。",
+        "theme": "life"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "AoO9a9iUKRM",
+        "title": "ガンドルックへの村旅",
+        "creator": "Parikrama",
+        "description": "ネパールの制作者によるガンドルックへの旅。村や田畑、グルン文化を紹介する動画。",
+        "start": 0,
+        "end": 0,
+        "theme": "agriculture"
       }
     ]
   },
@@ -420,6 +461,15 @@ export const domesticCityMedia={
         "start": 377,
         "end": 559,
         "theme": "transport"
+      },
+      {
+        "id": "XDwuhs3UIvo",
+        "title": "ラパスの食文化とロープウェイ",
+        "creator": "The Near & Away",
+        "description": "ラパスのレストランとロープウェイを紹介する旅行動画。",
+        "start": 0,
+        "end": 0,
+        "theme": "transport"
       }
     ]
   },
@@ -485,6 +535,16 @@ export const domesticCityMedia={
         "date": "2011-06-15",
         "caption": "ウユニ鉄道駅の記録写真。",
         "theme": "transport"
+      },
+      {
+        "filename": "Quinoa_diversity,_Uyuni,_Bolivia.JPG",
+        "hash": "fc",
+        "width": 960,
+        "credit": "Michael Hermann",
+        "license": "CC BY-SA 4.0",
+        "date": "2014-02-27",
+        "caption": "ウユニ付近の標高3800mで撮影されたキヌアの品種の多様性。",
+        "theme": "agriculture"
       }
     ]
   },
@@ -638,7 +698,30 @@ export const domesticCityMedia={
       "description": "ラマナンド広場からジャナキ寺院へ向かう市場と街路の4K散策映像。",
       "start": 0,
       "end": 0
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Nepal_railway_train_is_standing_at_Janakpur_Dham_railway_station.jpg",
+        "hash": "1f",
+        "width": 960,
+        "credit": "Suyash.dwivedi",
+        "license": "CC BY-SA 4.0",
+        "date": "2023-10-13",
+        "caption": "ジャナクプル・ダム駅に停車するネパール鉄道の車両。",
+        "theme": "transport"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "3D4VFJLiPbM",
+        "title": "インドからジャナクプルへ鉄道で",
+        "creator": "JAYDEB VLOGS",
+        "description": "ジャイナガルからジャナクプル・ダムへの鉄道旅行。駅と車窓の風景。",
+        "start": 0,
+        "end": 0,
+        "theme": "transport"
+      }
+    ]
   },
   "np-dom-lukla": {
     "photo": {
@@ -649,7 +732,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2007-08-09",
       "caption": "ヒマラヤ登山の玄関口の一つ、ルクラの町。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Lukla_Airport,_Runway,_Helicopter,_Nepal.jpg",
+        "hash": "5c",
+        "width": 960,
+        "credit": "Vyacheslav Argenberg / www.vascoplanet.com",
+        "license": "CC BY 4.0",
+        "date": "2009-10-10",
+        "caption": "ルクラのテンジン・ヒラリー空港とヘリコプター。",
+        "theme": "transport"
+      }
+    ]
   },
   "bo-dom-sajama": {
     "photo": {
@@ -671,7 +766,29 @@ export const domesticCityMedia={
       "license": "CC BY-SA 2.0",
       "date": "1999-03-23",
       "caption": "コルチャニ村の塩工場で、ろうそくの熱を使って塩の袋を閉じる作業（1999年撮影）。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Freight_Train_Colchani_2013.jpg",
+        "hash": "ac",
+        "width": 960,
+        "credit": "Albert Backer",
+        "license": "CC BY-SA 3.0",
+        "date": "2013-06-07",
+        "caption": "コルチャニの貨物列車。地域の物流を考える資料。",
+        "theme": "industry"
+      },
+      {
+        "filename": "Productive_quinoa_field,_Uyuni,_Bolivia.JPG",
+        "hash": "d2",
+        "width": 960,
+        "credit": "Michael Hermann",
+        "license": "CC BY-SA 4.0",
+        "date": "2014-02-27",
+        "caption": "コルチャニ付近の標高約3800mのキヌア畑。",
+        "theme": "agriculture"
+      }
+    ]
   },
   "bo-dom-tarabuco": {
     "photo": {
@@ -753,7 +870,39 @@ export const domesticCityMedia={
       "description": "海沿いの鉄道、鶴岡八幡宮、小町通り、大仏を巡る4K映像。",
       "start": 94,
       "end": 447
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Enoden_Hase_Series300.jpg",
+        "hash": "6e",
+        "width": 960,
+        "credit": "MaedaAkihiko",
+        "license": "CC BY-SA 4.0",
+        "date": "2019-07-03",
+        "caption": "鎌倉市坂ノ下の住宅街を走る江ノ電。",
+        "theme": "transport"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "lS-aSHu0uo8",
+        "title": "江ノ電と線路沿いのカフェ",
+        "creator": "yang and yang",
+        "description": "江ノ電の乗車と線路沿いのカフェ。投稿者の章情報で区間を設定。",
+        "start": 590,
+        "end": 739,
+        "theme": "transport"
+      },
+      {
+        "id": "JZ2a1TvUZIk",
+        "title": "鎌倉野菜の昼食と江ノ電",
+        "creator": "Japan Travel Vlog with Japanese couple",
+        "description": "鎌倉の野菜を使った昼食と江ノ電の章。",
+        "start": 780,
+        "end": 1011,
+        "theme": "food"
+      }
+    ]
   },
   "jp-dom-matsumoto": {
     "video": {
@@ -763,7 +912,19 @@ export const domesticCityMedia={
       "description": "地元住民による松本駅、中町通り、縄手通り、松本城、旧開智学校の紹介。",
       "start": 893,
       "end": 1285
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Kaichi_School_Present_and_Former.JPG",
+        "hash": "b7",
+        "width": 960,
+        "credit": "Reggaeman",
+        "license": "CC BY-SA 3.0",
+        "date": "2007-08-19",
+        "caption": "松本市立開智小学校と旧開智学校の遠景。2007年の記録。",
+        "theme": "education"
+      }
+    ]
   },
   "jp-dom-fujikawaguchiko": {
     "video": {
@@ -915,7 +1076,29 @@ export const domesticCityMedia={
       "license": "CC BY 4.0",
       "date": "2025-05-29",
       "caption": "エル・アルトのシウダ・サテリテ地区の街路。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Teleférico_morado_El_Alto.jpg",
+        "hash": "f1",
+        "width": 960,
+        "credit": "JoacoMCh",
+        "license": "CC BY 4.0",
+        "date": "2025-01-26",
+        "caption": "紫色路線のロープウェイ、ファロ・ムリーリョ駅。",
+        "theme": "transport"
+      },
+      {
+        "filename": "Teleférico_Azul_-_El_Alto.jpg",
+        "hash": "d2",
+        "width": 960,
+        "credit": "Dxnnise",
+        "license": "CC BY-SA 4.0",
+        "date": "2025-06-17",
+        "caption": "エル・アルトの7月16日市場付近を通る青色路線のロープウェイ。",
+        "theme": "transport"
+      }
+    ]
   },
   "bo-dom-tiwanaku": {
     "photo": {
@@ -1091,6 +1274,18 @@ export const domesticCityMedia={
         "start": 249,
         "end": 912,
         "theme": "life"
+      }
+    ],
+    "extraPhotos": [
+      {
+        "filename": "COLEGIO_LUIS_QUINTIN_VILA_N.-2.jpg",
+        "hash": "52",
+        "width": 960,
+        "credit": "Fernando Jose Espinoza Rocha",
+        "license": "CC BY-SA 4.0",
+        "date": "2019-09-22",
+        "caption": "コチャバンバのルイス・キンティン・ビラ学校。",
+        "theme": "education"
       }
     ]
   },
