@@ -5,6 +5,7 @@ import timePaletteLogo from '../../assets/branding/timepalette_global_adventure_
 import openingBackground from '../../assets/opening/timepalette_opening_background.png';
 import { playUiSound } from '../../utils/uiSound';
 import './worldActivityHome.css';
+import CinematicGlobe from '../opening/CinematicGlobe.jsx';
 
 const ACTIVITIES=[
  {id:'journey',name:'Journey',ja:'世界旅行すごろく',description:'旅をしてTimePalette Moneyを集めよう',Icon:Dices},
@@ -16,6 +17,15 @@ const homeSparks=Array.from({length:14},(_,i)=>({x:7+(i*31%87),y:9+(i*43%77),del
 function LivingWorld(){return <div className="tp-home-living-world" aria-hidden="true">
  <div className="tp-home-sunrise"/><div className="tp-home-atmosphere"/>
  <div className="tp-home-celestial-depth"/>
+ <div className="tp-home-premiere-space">
+  <div className="tp-home-premiere-glow"/>
+  <CinematicGlobe className="tp-home-premiere-globe"/>
+  <svg className="tp-home-premiere-orbits" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+   <defs><linearGradient id="tp-home-premiere-trail"><stop stopColor="#e4b765" stopOpacity="0"/><stop offset=".36" stopColor="#ffe7a5"/><stop offset=".65" stopColor="#a2f5ff"/><stop offset="1" stopColor="#78d8fa" stopOpacity="0"/></linearGradient></defs>
+   <g fill="none" stroke="url(#tp-home-premiere-trail)" strokeWidth="1.6"><path d="M20 760Q470 155 1570 180"/><path d="M400 920Q820 305 1600 66"/></g>
+   <g className="tp-home-premiere-travel" fill="none" stroke="url(#tp-home-premiere-trail)" strokeWidth="3" strokeLinecap="round"><path pathLength="100" d="M20 760Q470 155 1570 180"/><path pathLength="100" d="M400 920Q820 305 1600 66"/></g>
+  </svg>
+ </div>
  <svg className="tp-home-grand-atlas" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
   <defs>
    <linearGradient id="tp-home-atlas-gold" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#a77c3d" stopOpacity=".2"/><stop offset=".35" stopColor="#ffe6a8"/><stop offset=".65" stopColor="#e7b05c"/><stop offset="1" stopColor="#80e3ff" stopOpacity=".25"/></linearGradient>
