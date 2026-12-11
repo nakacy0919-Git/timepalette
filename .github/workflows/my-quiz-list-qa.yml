@@ -21,3 +21,10 @@ jobs:
       - run: npx vite build
       - run: npx playwright install chromium
       - run: node scripts/qa-my-quiz-list.mjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: my-quiz-list-screenshots
+          path: artifacts/my-quiz-list/
+          retention-days: 7
+          if-no-files-found: ignore

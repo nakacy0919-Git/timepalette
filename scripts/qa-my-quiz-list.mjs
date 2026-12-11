@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import {mkdir} from 'node:fs/promises';
+await mkdir('artifacts/my-quiz-list',{recursive:true});
 import {createServer} from 'vite';
 import {chromium} from '@playwright/test';
 const server=await createServer({server:{host:'127.0.0.1',port:4193,strictPort:true}});
@@ -13,6 +15,14 @@ try{
   await page.goto('http://127.0.0.1:4193/',{waitUntil:'domcontentloaded'});
   const open=async()=>{await page.getByRole('button',{name:'ツール',exact:true}).click();await page.getByRole('button',{name:/My Quiz List/}).click();await page.locator('.mql-shell').waitFor();};
   await open();
+  assert.ok(await page.getByPlaceholder('問題文・国名・選択肢・解説・ID').isVisible());
+  await page.getByRole('button',{name:'国を指定'}).click();await page.getByLabel('国・地域名を検索').fill('ネパール');
+  await page.getByLabel('国・地域',{exact:true}).selectOption('np');
+  await page.getByRole('button',{name:/ネパール.*を解除/}).click();
+  await page.getByRole('button',{name:'カード表示'}).click();assert.ok(await page.locator('.mql-card').count()>0);
+  await page.getByRole('button',{name:'一覧表示'}).click();assert.ok(await page.locator('.mql-view-list').isVisible());
+  await page.getByRole('button',{name:'カード表示'}).click();
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'catalog no page horizontal overflow');
   await page.getByPlaceholder('例：ネパール国際理解').fill('QA list');await page.getByRole('button',{name:'＋ 作成',exact:true}).click();
   await page.getByLabel('写真・出題可否').selectOption('playable');
   await page.getByRole('button',{name:'表示中を選択',exact:true}).click();
@@ -21,6 +31,8 @@ try{
   const data=await page.evaluate(()=>JSON.parse(localStorage.getItem('timepalette.myQuizLists.v1')));
   assert.equal(data.length,1);assert.ok(data[0].questionIds.length>0);assert.equal(new Set(data[0].questionIds).size,data[0].questionIds.length);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'no page horizontal overflow');
+  await page.getByRole('button',{name:'全問題一覧',exact:true}).click();
+  await page.screenshot({path:'artifacts/my-quiz-list/catalog-'+viewport.width+'.png',fullPage:false});
   await page.reload({waitUntil:'domcontentloaded'});await open();
   await page.getByRole('button',{name:'マイリスト',exact:true}).click();
   assert.ok(await page.getByRole('heading',{name:'QA list',exact:true}).isVisible());
