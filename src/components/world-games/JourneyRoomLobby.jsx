@@ -3,6 +3,7 @@ import {playUiSound} from '../../utils/uiSound.js';
 import JourneyMascot,{MASCOTS,mascotFor} from './JourneyMascot.jsx';
 import './journeyRoom.css';
 import './journeyCheckin.css';
+import {collectCheckins} from '../../utils/journeyCheckin.js';
 
 export function JourneyPlayMode({stage,onSingle,onMulti,onHost,onJoin,onBack,onClose}){
  const roles=stage==='roles';
@@ -27,10 +28,11 @@ function HostDepartureLobby({session,teamNames,onStart,onClose}){
  const signature=approved.map(p=>p.id).join(','),seen=useRef({code:null,ids:new Set()});
  const [arrival,setArrival]=useState(null);
  useEffect(()=>{
-  if(seen.current.code!==room.code){seen.current={code:room.code,ids:new Set()};setArrival(null);}
-  const fresh=approved.filter(p=>!seen.current.ids.has(p.id));
+  const changedRoom=seen.current.code!==room.code;
+  const {seen:nextSeen,fresh}=collectCheckins(seen.current,room.code,approved);
+  seen.current=nextSeen;
+  if(changedRoom)setArrival(null);
   if(!fresh.length)return;
-  fresh.forEach(p=>seen.current.ids.add(p.id));
   setArrival({key:room.code+':'+fresh.map(p=>p.id).join(','),people:fresh});
  },[room.code,signature]);
  const slots=Array.from({length:Math.min(8,capacity)},(_,team)=>({team,p:hostPlays&&team===0?{id:'host',name:teamNames[0]||'ホスト',mascot:null}:approved.find(p=>p.team===team)}));
