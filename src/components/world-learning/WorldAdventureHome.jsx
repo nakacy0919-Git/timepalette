@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ArrowRight, Compass, Globe2, Shuffle, Trophy, Dices } from 'lucide-react';
 import HomeToolsButton from '../navigation/HomeToolsButton';
 import timePaletteLogo from '../../assets/branding/timepalette_global_adventure_logo.png';
@@ -12,14 +12,26 @@ const ACTIVITIES=[
  {id:'battle',name:'Quiz Battle',ja:'世界クイズ対抗戦',description:'みんなで答えるチーム対抗戦',Icon:Trophy},
  {id:'adventure',name:'Adventure',ja:'世界の冒険学習',description:'世界の国をめぐり、6つの分野で学ぶ',Icon:Compass},
 ];
+const homeSparks=Array.from({length:14},(_,i)=>({x:7+(i*31%87),y:9+(i*43%77),delay:-(i%7)*1.6,scale:i%4===0?1.6:1}));
+function LivingWorld(){return <div className="tp-home-living-world" aria-hidden="true">
+ <div className="tp-home-sunrise"/><div className="tp-home-atmosphere"/>
+ <svg className="tp-home-flightpaths" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs><linearGradient id="tp-home-flight-gold"><stop stopColor="#66d9ff"/><stop offset=".48" stopColor="#fff6cf"/><stop offset="1" stopColor="#ffd26e"/></linearGradient></defs>
+  <g fill="none" stroke="url(#tp-home-flight-gold)" strokeWidth="1.6"><path d="M65 460Q380 115 840 220T1515 390"/><path d="M310 655Q570 250 1030 330T1560 165"/><path d="M20 265Q485 30 890 160T1470 590"/></g>
+  <g className="tp-home-flight-comets" fill="none" stroke="url(#tp-home-flight-gold)" strokeWidth="3.2" strokeLinecap="round"><path pathLength="100" d="M65 460Q380 115 840 220T1515 390"/><path pathLength="100" d="M310 655Q570 250 1030 330T1560 165"/><path pathLength="100" d="M20 265Q485 30 890 160T1470 590"/></g>
+  <g className="tp-home-flight-beacons" fill="#fff5ca">{[[310,655],[840,220],[1030,330],[1470,590],[1515,390]].map(([x,y],i)=><g key={i} style={{'--beacon-delay':(-i*1.1)+'s'}}><circle cx={x} cy={y} r="4"/><circle cx={x} cy={y} r="12" fill="none" stroke="#c7efff" opacity=".6"/></g>)}</g>
+ </svg>
+ <div className="tp-home-stardust">{homeSparks.map((p,i)=><i key={i} style={{left:p.x+'%',top:p.y+'%','--spark-delay':p.delay+'s','--spark-scale':p.scale}}/>)}</div>
+ </div>;}
 function ActivityTile({activity,onSelect}){
  const {id,name,ja,description,Icon}=activity;
  const [artFailed,setArtFailed]=useState(false);
  return <button type="button" data-activity={id} className={'tp-home-tile tp-home-tile-'+id} onClick={()=>onSelect(id)}>
   <span className="tp-home-tile-art" aria-hidden="true">
    {!artFailed?<img className="tp-home-card-image" src={import.meta.env.BASE_URL+'world-activities/'+id+'.webp'} alt="" onError={()=>setArtFailed(true)} draggable="false" width={800} height={600}/>:<><Globe2 className="tp-tile-orbit"/><Icon className="tp-tile-icon" strokeWidth={1.7}/></>}
-   <span className="tp-home-card-shade"/>
+   <span className="tp-home-card-shade"/><span className="tp-home-card-light"/><span className="tp-home-card-spark"/>
   </span>
+  <span className="tp-home-tile-edge" aria-hidden="true"/>
   <span className="tp-home-tile-copy"><strong>World <span>{name}</span></strong><span className="tp-home-tile-ja">{ja}</span><small>{description}</small></span>
   <span className="tp-home-tile-arrow" aria-hidden="true"><ArrowRight size={19}/></span>
  </button>;
@@ -52,12 +64,16 @@ function WorkshopSurvey(){
 }
 
 export default function WorldAdventureHome({onExploreWorld,onOpenTool,onOpenGame}){
+ const [motionPaused,setMotionPaused]=useState(false),[hidden,setHidden]=useState(()=>document.hidden);
+ useEffect(()=>{const update=()=>setHidden(document.hidden);document.addEventListener("visibilitychange",update);return()=>document.removeEventListener("visibilitychange",update);},[]);
  const select=id=>{if(id==='adventure'){playUiSound('open');onExploreWorld?.();}else onOpenGame?.(id);};
- return <div className="tp-activity-home">
+ return <div className="tp-activity-home" data-motion-paused={motionPaused||hidden}>
   <HomeToolsButton onSelectTool={onOpenTool}/>
   <WorkshopSurvey/>
   <img src={openingBackground} alt="" aria-hidden="true" className="tp-home-background"/>
+  <LivingWorld/>
   <div className="tp-home-shade" aria-hidden="true"/>
+  <button type="button" className="tp-home-motion-toggle" aria-label={motionPaused?"背景アニメーションを再開":"背景アニメーションを停止"} aria-pressed={motionPaused} onClick={()=>setMotionPaused(v=>!v)}><span aria-hidden="true">{motionPaused?"▶":"Ⅱ"}</span></button>
   <div className="tp-home-content">
    <div className="tp-home-brand"><img src={timePaletteLogo} alt="TimePalette 世界の冒険学習"/></div>
    <section className="tp-home-hero">
