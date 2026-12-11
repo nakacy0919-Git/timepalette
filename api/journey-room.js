@@ -1,5 +1,5 @@
 import {get,put,BlobPreconditionFailedError} from '@vercel/blob';
-import {createRoom,newCode,validCode,validToken,roomRequest} from '../lib/journey-relay-core.js';
+import {createRoom,newCode,validCode,validToken,roomRequest,hashToken} from '../lib/journey-relay-core.js';
 
 const path=code=>'journey-rooms/v3/'+code+'.json';
 const snapshotPath=(code,room)=>'journey-rooms/v3-state/'+code+'-'+room.host+'.json';
@@ -39,7 +39,9 @@ export default async function handler(req,res){
    if(!record||record.closed||record.expires<=Date.now())return res.status(404).json({ok:false,error:'room_unavailable'});
    // State has one writer (the host); roster and action queue retain conditional writes.
    // Avoid conflicting state writes with guest join/answer traffic.
-   const state=await readPath(snapshotPath(b.code,record));
+   // Host polls and queue acknowledgements need only the authenticated roster/action record.
+   const rosterOnly=(b.op==='poll'||b.op==='ack')&&hashToken(b.token)===record.host;
+   const state=rosterOnly?null:await readPath(snapshotPath(b.code,record));
    const current={...record,snapshot:state?.record??null};
    const out=roomRequest(current,b);
    if(!out.record)return res.status(out.status).json(out.data);
