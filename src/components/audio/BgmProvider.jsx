@@ -5,17 +5,20 @@ import theme from '../../assets/audio/timepalette_theme.mp3';
 import {resolveMusic,advanceJourneyIntro} from './bgmScenes.js';
 
 const root='/audio/bgm/';
+// Morning Coffee is the existing licensed CC0 lo-fi instrumental.
+// Keep one quiet sound bed across activities, without downloading extra audio.
+const lofi=root+'world_quiz_battle.mp3?v=morning-coffee';
 export const TRACKS={
- opening:{src:theme,label:'TimePalette Theme',volume:.42,loop:true},
- 'journey-intro':{src:theme,label:'Journey · TimePalette Theme',volume:.32,loop:false},
- menu:{src:root+'menu_main.mp3',label:'Main Menu',volume:.15,loop:true},
- shuffle:{src:root+'world_shuffle.mp3',label:'World Shuffle',volume:.12,loop:true},
- battle:{src:root+'world_quiz_battle.mp3?v=morning-coffee',label:'World Quiz Battle · Morning Coffee',volume:.09,loop:true},
- journey:{src:root+'world_journey.mp3',label:'World Journey',volume:.12,loop:true},
- learning:{src:root+'learning_mode.mp3',label:'Learning',volume:.07,loop:true},
- explore:{src:root+'explore_world.mp3',label:'Explore World',volume:.10,loop:true},
- lobby:{src:root+'multiplayer_lobby.mp3',label:'Lobby',volume:.10,loop:true},
- results:{src:root+'game_complete.mp3',label:'Game Complete',volume:.20,loop:false}
+ opening:{src:theme,label:'TimePalette Theme',volume:.24,loop:true},
+ 'journey-intro':{src:lofi,label:'Journey · Morning Coffee',volume:.05,loop:false},
+ menu:{src:lofi,label:'Main Menu · Morning Coffee',volume:.05,loop:true},
+ shuffle:{src:lofi,label:'World Shuffle · Morning Coffee',volume:.05,loop:true},
+ battle:{src:lofi,label:'World Quiz Battle · Morning Coffee',volume:.05,loop:true},
+ journey:{src:lofi,label:'World Journey · Morning Coffee',volume:.05,loop:true},
+ learning:{src:lofi,label:'Learning · Morning Coffee',volume:.035,loop:true},
+ explore:{src:lofi,label:'Explore World · Morning Coffee',volume:.05,loop:true},
+ lobby:{src:lofi,label:'Lobby · Morning Coffee',volume:.04,loop:true},
+ results:{src:lofi,label:'Game Complete · Morning Coffee',volume:.05,loop:false}
 };
 const empty={register:()=>{},remove:()=>{},enabled:false,toggle:()=>{},label:'BGM OFF',setControlHost:()=>{}};
 const BgmContext=createContext(empty);
@@ -59,6 +62,10 @@ export default function BgmProvider({baseScene,opening,children}){
   clear();generation.current++;setBlocked(false);
   if(!track||!enabled){audio.pause();if(!track){target.current=null;audio.removeAttribute('src');audio.load();}return;}
   if(target.current===scene){audio.volume=track.volume;if(!document.hidden)play();return;}
+  // Do not restart the same instrumental when switching between looping scenes.
+  if(!failedRef.current&&target.current&&TRACKS[target.current]?.src===track.src&&audio.loop&&track.loop&&!audio.ended){
+   target.current=scene;audio.volume=track.volume;if(!document.hidden)play();return;
+  }
   failedRef.current=false;setFailed(false);
   const load=()=>{clear();audio.pause();target.current=scene;audio.src=track.src;audio.loop=track.loop;audio.volume=track.volume;if(!document.hidden)play();};
   if(audio.paused||!target.current){load();return;}
