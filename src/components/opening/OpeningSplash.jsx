@@ -11,6 +11,8 @@ import openingBackground
 import timePaletteLogo
   from '../../assets/branding/timepalette_global_adventure_logo.png';
 
+import CinematicGlobe from './CinematicGlobe.jsx';
+
 const OPENING_DURATION = 6500;
 const openingParticles = Array.from({length:22},(_,i)=>({x:5+(i*37%90),y:8+(i*23%82),delay:(i%9)*.19,size:i%5===0?5:2,tone:i%3===0?'#ffe3a0':i%3===1?'#9ceaff':'#fff7db'}));
 const routePaths = ['M 270 380 C 480 230 650 260 790 330 S 1110 500 1310 315','M 450 600 C 650 430 900 430 1190 620','M 790 330 C 900 190 1120 200 1290 350'];
@@ -158,6 +160,12 @@ export default function OpeningSplash({
       {/* Dark cinematic overlays */}
       <div className="tp-opening__shade" />
       <div className="tp-opening__vignette" />
+      <div className="tp-opening__premiere-scene" aria-hidden="true">
+        <div className="tp-opening__premiere-space"/>
+        <CinematicGlobe className="tp-opening__premiere-globe"/>
+        <div className="tp-opening__premiere-flare"/>
+        <div className="tp-opening__premiere-caption"><span/> THE WORLD IS WAITING <span/></div>
+      </div>
 
       {/* Cinematic gold frame and original vector navigation instruments */}
       <div className="tp-opening__deluxe-frame" aria-hidden="true">
@@ -310,6 +318,8 @@ export default function OpeningSplash({
       </div>
 
       <div className="tp-opening__ultra-finale" aria-hidden="true"/>
+      <div className="tp-opening__premiere-halo" aria-hidden="true"/>
+      <div className="tp-opening__premiere-letterbox" aria-hidden="true"><i/><i/></div>
       {/* Start message */}
       <div className="tp-opening__start">
         <span className="tp-opening__start-line" />
@@ -1647,6 +1657,32 @@ export default function OpeningSplash({
         @keyframes tpFirstHorizon{0%,47%{opacity:0;transform:translate(-50%,-50%) scale(.76)}76%{opacity:.72;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.02)}}
         .tp-opening--exit .tp-opening__first-light{animation:none;visibility:hidden}
         @media(prefers-reduced-motion:reduce){.tp-opening__first-light{display:none}}
+
+
+        /* CELESTIAL PREMIERE: an actual geographic globe emerges from first light,
+           then recedes into the existing logo sequence. Finite, composited transitions. */
+        .tp-opening__premiere-scene{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden;animation:tpPremiereScene 4.25s ease-out both}
+        .tp-opening__premiere-space{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,#0a3358 0%,#04132b 47%,#00040f 100%);opacity:.88}
+        .tp-opening__premiere-globe{position:absolute;left:50%;top:44%;width:min(83vw,90vh,840px);height:auto;animation:tpPremiereGlobe 4.1s cubic-bezier(.2,.7,.22,1) both}
+        .tp-opening__premiere-flare{position:absolute;left:50%;top:44%;width:100%;height:46%;background:radial-gradient(ellipse at center,#fff0bd36 0%,#72dfff18 24%,transparent 60%);animation:tpPremiereFlare 3.9s ease-out both}
+        .tp-opening__premiere-caption{position:absolute;left:50%;bottom:13%;display:flex;align-items:center;justify-content:center;gap:12px;white-space:nowrap;color:#fff0c1;font:700 clamp(10px,1.15vw,16px)/1.2 Georgia,serif;letter-spacing:.28em;animation:tpPremiereCaption 3.65s ease both}
+        .tp-opening__premiere-caption span{width:clamp(15px,5vw,65px);height:1px;background:linear-gradient(90deg,transparent,#f5d48b,transparent)}
+        .tp-opening__content{z-index:3}
+        .tp-opening__premiere-halo{position:absolute;inset:0;z-index:3;pointer-events:none;background:radial-gradient(ellipse at 50% 43%,transparent 24%,#f9db8812 43%,transparent 70%);animation:tpPremiereHalo 2s 3.1s ease-out both}
+        .tp-opening__premiere-letterbox{position:absolute;inset:0;z-index:16;pointer-events:none}
+        .tp-opening__premiere-letterbox i{position:absolute;left:0;right:0;height:clamp(12px,5vh,54px);background:#00040b;animation:tpPremiereWidescreen 2.8s ease-out both}
+        .tp-opening__premiere-letterbox i:first-child{top:0;transform-origin:top}.tp-opening__premiere-letterbox i:last-child{bottom:0;transform-origin:bottom}
+        .tp-opening__logo-wrap{animation:tpUltraLogo 1.55s 2.65s cubic-bezier(.16,1,.3,1) forwards}
+        .tp-opening__ultra-logo-shine{animation-delay:3.38s}
+        .tp-opening__start{font-weight:900;letter-spacing:.26em}
+        @keyframes tpPremiereScene{0%,16%{opacity:0}38%,56%{opacity:1}82%{opacity:.24}100%{opacity:0;visibility:hidden}}
+        @keyframes tpPremiereGlobe{0%,17%{opacity:0;transform:translate(-50%,-50%) scale(.5) rotate(-12deg)}43%{opacity:1;transform:translate(-50%,-50%) scale(.88) rotate(-3deg)}65%{opacity:.85;transform:translate(-50%,-50%) scale(1) rotate(0)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.28) rotate(3deg)}}
+        @keyframes tpPremiereFlare{0%,20%{opacity:0;transform:translate(-50%,-50%) scale(.4)}46%{opacity:.75;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.3)}}
+        @keyframes tpPremiereCaption{0%,46%{opacity:0;transform:translate(-50%,6px)}58%,76%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,0)}}
+        @keyframes tpPremiereHalo{0%{opacity:0;transform:scale(.8)}45%{opacity:.8}100%{opacity:.35;transform:scale(1.1)}}
+        @keyframes tpPremiereWidescreen{0%,50%{transform:scaleY(1)}100%{transform:scaleY(0)}}
+        @media(max-width:640px){.tp-opening__premiere-globe{width:min(104vw,85vh)}.tp-opening__premiere-caption{letter-spacing:.14em}}
+        @media(prefers-reduced-motion:reduce){.tp-opening__premiere-scene,.tp-opening__premiere-halo,.tp-opening__premiere-letterbox{display:none}.tp-opening__logo-wrap{animation:none!important;transform:none;opacity:1}}
 
       `}</style>
     </div>
