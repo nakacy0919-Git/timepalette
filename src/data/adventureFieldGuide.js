@@ -1,5 +1,6 @@
+import {EXPANDED_GUIDES} from './adventureCurriculumExpansion.js';
 // Field guide v1: chapter IDs are stable and separate from existing mission IDs.
-export const FIELD_GUIDES = {
+const ORIGINAL_GUIDES = {
  jp: [
   {id:'jp-guide-himeji', domain:'lifeCulture', place:'姫路', placeEn:'Himeji', photo:0, title:'城の形から歴史を読む', titleEn:'Reading history through a castle',
    observe:'白い壁、重なった屋根、建物の配置に注目しよう。',
@@ -44,6 +45,7 @@ export const FIELD_GUIDES = {
    questions:[{prompt:'写真に写る小さな山は何を集めたもの？',options:['木材','塩','石炭','氷'],correct:1,explanation:'塩を集めた山が写っています。'},{prompt:'写真だけでは判断できないことは？',options:['山の形','地面の色','塩の山が複数あること','産業全体の環境への影響'],correct:3,explanation:'環境への影響には測定や調査など、別の資料が必要です。'}]}
  ]
 };
+export const FIELD_GUIDES = Object.fromEntries(Object.entries(ORIGINAL_GUIDES).map(([code,chapters])=>[code,[...chapters,...EXPANDED_GUIDES[code]]]));
 export const getFieldGuide = code => FIELD_GUIDES[String(code||'').toLowerCase()] || [];
 export const getNextFieldChapter = (chapters, completed) => chapters.findIndex(c=>!completed.includes(c.id));
 export const isFieldChapterComplete = (chapter, answers) => chapter.questions.every((q,i)=>answers[i]===q.correct);
