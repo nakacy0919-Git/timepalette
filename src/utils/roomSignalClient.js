@@ -10,7 +10,7 @@ export function roomSignalUrl(endpoint,code){
   return url.href;
  }catch{return null;}
 }
-export function connectRoomSignal(endpoint,session,wake){
+export function connectRoomSignal(endpoint,session,wake,onView){
  const url=roomSignalUrl(endpoint,session.code);
  if(!url||typeof WebSocket==='undefined')return {connected:()=>false,close(){}};
  let socket=null,timer=null,stopped=false,ready=false,attempt=0;
@@ -19,7 +19,7 @@ export function connectRoomSignal(endpoint,session,wake){
   try{socket=new WebSocket(url,['timepalette-v1','auth.'+session.token]);}catch{retry();return;}
   const current=socket;
   current.onopen=()=>{if(stopped||socket!==current)return;ready=true;attempt=0;wake();};
-  current.onmessage=e=>{if(!stopped&&socket===current&&e.data==='changed')wake();};
+  current.onmessage=e=>{if(stopped||socket!==current)return;if(e.data==='changed'){wake();return;}if(onView&&typeof e.data==='string'){try{const data=JSON.parse(e.data);if(data?.ok&&data.code===session.code)onView(data);}catch{wake();}}};
   current.onerror=()=>{try{current.close();}catch{}};
   current.onclose=()=>{if(stopped||socket!==current)return;ready=false;wake();retry();};
  }
