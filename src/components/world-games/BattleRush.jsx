@@ -155,7 +155,7 @@ export default function BattleRush({pool,listMode,quizSource,bankLoading,grade,s
  useEffect(()=>{alive.current=true;return()=>{alive.current=false;controller.current?.abort();};},[]);
  useEffect(()=>{const t=setInterval(()=>setNow(clock()),250);return()=>clearInterval(t);},[]);
  const view=local?battleView(local,'local-host',now):remote;
- useBgmScene(role==='join'||(view&&!view.local&&view.role!=='host')?'silent':view?.phase==='finished'?'results':view?.phase==='playing'?'battle':view?.phase==='lobby'?'lobby':'menu',20);
+ useBgmScene(role==='join'||(view&&!view.local&&view.role!=='host')?'silent':view?.phase==='finished'?'results':view?.phase==='playing'?'battle':view?.phase==='lobby'?'lobby':'battle',20);
  const setupFitRef=useSetupViewportFit('battle',screen+'-'+setupStep+'-'+String(!!view));
  const accept=v=>{if(!v)return;setRemote(old=>!old||v.revision>=old.revision?v:old);setOffset(v.serverTime-clock());setNetwork(true);};
  useEffect(()=>{

@@ -15,7 +15,7 @@ export default function OnlineBattle({endpoint,config,loading=false,onBack}){
  const client=useMemo(()=>{try{return createBattleClient(endpoint);}catch{return null;}},[endpoint]);
  const [screen,setScreen]=useState('entry'),[code,setCode]=useState(''),[key,setKey]=useState(''),[teamToken,setTeamToken]=useState('');
  const [session,setSession]=useState(null),[view,setView]=useState(null),[invites,setInvites]=useState([]),[inviteId,setInviteId]=useState(null);
- useBgmScene(screen==='team'||(view&&view.role!=='host')?'silent':view?.phase==='finished'?'results':view?.phase==='lobby'?'lobby':view?'battle':'menu',20);
+ useBgmScene(screen==='team'||(view&&view.role!=='host')?'silent':view?.phase==='finished'?'results':view?.phase==='lobby'?'lobby':'battle',20);
  const [busy,setBusy]=useState(false),[error,setError]=useState(''),[notice,setNotice]=useState(''),[network,setNetwork]=useState('connecting');
  const [offset,setOffset]=useState(0),[now,setNow]=useState(clock),[choice,setChoice]=useState(null);
  const lock=useRef(false),active=useRef(null),epoch=useRef(0),mounted=useRef(false);

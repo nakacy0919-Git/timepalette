@@ -1,4 +1,5 @@
 import {useBgmScene} from '../audio/BgmProvider.jsx';
+import {gameMusic} from '../audio/bgmScenes.js';
 import {JOURNEY_STYLES,journeyStyleValid,journeyAreaReady,journeyMacroStep} from '../../utils/journeyWizard.js';
 import {JourneyWizardProgress,JourneyStyleChoices,JourneyAreaChoices} from './JourneyStyleWizard.jsx';
 import {normalizeJourneyCountry} from '../../utils/domesticJourney.js';
@@ -306,7 +307,7 @@ export default function WorldGameHub({onBackHome,initialMode}){
  const choosePlay=kind=>{setPlayMode(kind);setStep(0);if(kind==='join')setRoomLobby(true);};
  const resetPlay=()=>{setPlayMode(null);setPlayStage('mode');};
  const session=useJourneyRoom({game,setGame,config:{speed:journeySpeed,teacher,timer},onGuestGame:(state,cfg)=>{setJourneySpeed(cfg.speed);setTeacher(cfg.teacher);setTimer(cfg.timer);setGame(state);setRoomLobby(false);}});
- useBgmScene(session.room?.role==='guest'||playMode==='join'?'silent':game?.phase==='finished'?'results':game?.mode==='journey'?'journey':game?.mode==='shuffle'?(voiceMode?'silent':'shuffle'):game?.mode==='battle'?'battle':roomLobby?'lobby':'menu',10);
+ useBgmScene(gameMusic({guest:session.room?.role==='guest'||playMode==='join',game,mode,voiceMode,roomLobby,showLibrary:typeof showLibrary!=='undefined'&&showLibrary}),10);
  const wizardSteps=[...(mode==='journey'?[{id:'style',title:'旅のスタイルを選ぼう',icon:'🌍',desc:'まずは、どんな旅をしたいかを選びます。'}]:[]),{id:'region',title:mode==='journey'?'旅のエリアを選ぼう':'冒険する地域・国',icon:'🌍',desc:mode==='journey'?'世界を旅するか、ひとつの国をじっくり巡るか選択。':'好きな地域・国を選ぼう。最初は全世界！'},{id:'learning',title:'出題内容を選ぼう',icon:'📚',desc:'学年・出題言語・出題カテゴリーを選択。'},{id:'rules',title:mode==='journey'?'プレイ設定 ①':'プレイ設定',icon:'🎮',desc:'ゲームの基本的な設定を行います。'},...(mode==='journey'?[{id:'travel',title:'プレイ設定 ②',icon:'🎮',desc:'出発地、目的地、旅のルールを設定します。'}]:[]),{id:'confirm',title:'出発の準備',icon:'🚀',desc:mode==='journey'?'キャラクターを選んで冒険へ！':'チーム名と設定を確認して、ゲームを始めよう！'}];
  const currentStep=wizardSteps[Math.min(step,wizardSteps.length-1)],stepId=currentStep.id,lastStep=stepId==='confirm';
  const scopePopup=mode==='journey'&&['style','region'].includes(stepId);

@@ -1,0 +1,21 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {activityMusic,gameMusic,resolveMusic,advanceJourneyIntro} from '../src/components/audio/bgmScenes.js';
+test('activity selection starts each dedicated instrumental',()=>{
+ for(const mode of ['journey','shuffle','battle'])assert.equal(activityMusic(mode),mode);
+ assert.equal(activityMusic('adventure'),'explore');
+});
+test('Journey intro is requested throughout active play, not per question',()=>{
+ for(const phase of ['select','moving','question','review'])assert.equal(gameMusic({game:{mode:'journey',phase}}),'journey-start');
+ assert.equal(resolveMusic('journey-start',false),'journey-intro');
+ assert.equal(resolveMusic('journey-start',true),'journey');
+ assert.equal(advanceJourneyIntro('journey-intro','journey-intro'),true);
+ assert.equal(advanceJourneyIntro('journey-intro','results'),false);
+ assert.equal(gameMusic({game:{mode:'journey',phase:'finished'}}),'results');
+ assert.equal(gameMusic({mode:'journey'}),'journey');
+});
+test('guest and voice answer protections remain active',()=>{
+ assert.equal(gameMusic({guest:true,game:{mode:'journey'}}),'silent');
+ assert.equal(gameMusic({game:{mode:'shuffle'},voiceMode:true}),'silent');
+ assert.equal(gameMusic({mode:'journey',roomLobby:true}),'lobby');
+});

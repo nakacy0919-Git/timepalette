@@ -23,6 +23,7 @@ import OpeningSplash
   from './components/opening/OpeningSplash';
 
 import BgmProvider from './components/audio/BgmProvider.jsx';
+import {activityMusic} from './components/audio/bgmScenes.js';
 
 import MainHeader
   from './components/navigation/MainHeader';
@@ -277,7 +278,7 @@ export default function App() {
     activeTab ===
       'explore';
 
-  const baseMusic = showOpening ? 'opening' : activeTab==='home'||activeTab==='worldGames' ? 'menu' : activeTab==='explore'||activeTab==='worldExplorer3D' ? 'explore' : 'silent';
+  const baseMusic = showOpening||activeTab==='home' ? 'opening' : activeTab==='worldGames' ? activityMusic(initialGameMode) : activeTab==='explore'||activeTab==='worldExplorer3D' ? 'explore' : 'silent';
 
   return (
     <BgmProvider baseScene={baseMusic} opening={showOpening}>
