@@ -34,7 +34,8 @@ export function startAuthority(r,b,bank,now){
  if(r.snapshot)return authorityView(r,b,now);
  const s=b.snapshot,g=s?.game,ids=g?.journeyStopIds,stops=b.stops,upload=r.bankUpload;
  if(!upload||upload.id!==b.uploadId||upload.next!==upload.count||!Array.isArray(bank)||!bank.length||new Set(bank.map(q=>q.id)).size!==bank.length)return bad(400,'invalid_questions');
- if(!g?.parallelJourney||g.phase!=='select'||g.round!==0||!Array.isArray(g.race)||g.race.length!==r.teamCount||!Array.isArray(g.teams)||g.teams.length!==r.teamCount||!g.teams.every((t,i)=>t.id===i)||!g.race.every(l=>l.phase==='select'&&l.round===0&&!l.roll&&Number.isInteger(l.limit)&&l.limit>=1&&l.limit<=50)||!Array.isArray(g.route)||!g.route.length||g.route.length>197||!Number.isInteger(g.goalIndex)||!Number.isInteger(g.startIndex)||!Array.isArray(ids)||!Array.isArray(stops)||stops.length!==ids.length||stops.length<2||stops.length>1500||g.goalIndex<0||g.goalIndex>=stops.length||g.startIndex<0||g.startIndex>=stops.length||!stops.every((p,i)=>p.id===ids[i]&&g.route.includes(p.country))||!g.route.every(c=>bank.some(q=>q.country===c)))return bad(400,'invalid_snapshot');
+ const countries=new Set(bank.map(q=>q.country));
+ if(!g?.parallelJourney||g.phase!=='select'||g.round!==0||!Array.isArray(g.race)||g.race.length!==r.teamCount||!Array.isArray(g.teams)||g.teams.length!==r.teamCount||!g.teams.every((t,i)=>t.id===i)||!g.race.every(l=>l.phase==='select'&&l.round===0&&!l.roll&&Number.isInteger(l.limit)&&l.limit>=1&&l.limit<=50)||!Array.isArray(g.route)||!g.route.length||g.route.length>197||!Number.isInteger(g.goalIndex)||!Number.isInteger(g.startIndex)||!Array.isArray(ids)||!Array.isArray(stops)||stops.length!==ids.length||stops.length<2||stops.length>1500||g.goalIndex<0||g.goalIndex>=stops.length||g.startIndex<0||g.startIndex>=stops.length||!stops.every((p,i)=>p.id===ids[i]&&g.route.includes(p.country))||!g.route.every(c=>countries.has(c)))return bad(400,'invalid_snapshot');
  if(g.teams.some(t=>t.position!==g.startIndex)||!s.config||!['fast','slow'].includes(s.config.speed))return bad(400,'invalid_snapshot');
  const initial=roomRequest(r,{op:'publish',token:b.token,snapshot:{...s,seq:1,roll:null}},now);
  if(initial.status!==200||!initial.record)return initial;
@@ -65,7 +66,7 @@ export function authorityAction(r,b,bank,now,random=Math.random){
  if(r.actionLog?.some(x=>x.id===b.id&&x.team===actor.team))return authorityView(r,b,now);
  const accepted=roomRequest(r,b,now);
  if(accepted.status!==200||!accepted.record)return accepted.status===200?authorityView(r,b,now):accepted;
- const g=fullGame(r,bank),lane=raceLane(g,actor.team),a=b.action;
+ const g=fullGame(r,bank),lane=raceLane(g,actor.team),a=accepted.record.actions.at(-1).action;
  let next=g;
  if(a.type==='roll'){
   const travel=lane.travelEconomy?a.travel:'standard',ticket=TRAVEL_MODES[travel];
