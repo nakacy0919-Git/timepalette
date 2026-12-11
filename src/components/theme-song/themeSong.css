@@ -116,7 +116,7 @@
 .tp-song-karaoke-line.is-new-stanza{margin-top:16px}
 .tp-song-karaoke-line.is-current{background:linear-gradient(100deg,#5d492b95,#23517150);border-color:#d9b66888;border-left-color:#ffdc7d;box-shadow:0 0 15px #ffd16c22}
 .tp-song-karaoke-line.is-current p[lang=en]{color:#fff3c7}
-.tp-song-karaoke-line.is-current p[lang=en] span{background:linear-gradient(90deg,#ffe378 0%,#ffe378 var(--lyric-fill),#f8fbff var(--lyric-fill),#f8fbff 100%);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+
 .tp-song-karaoke-line.is-current p[lang=ja]{color:#ffe9b3}
 .tp-song-karaoke-line.is-past p[lang=en]{color:#a0cbdc}
 .tp-song-karaoke-line.is-past p[lang=ja]{color:#9bb9ca}
@@ -124,8 +124,14 @@
 @media(max-width:650px){.tp-song-karaoke-line{padding:6px 7px}.tp-song-karaoke-line.is-new-stanza{margin-top:10px}}
 @media(prefers-reduced-motion:reduce){.tp-song-karaoke-line{transition:none}}
 
-/* Keep the sung line centered from the first cue through the final cue. */
+/* Begin flush at the top; only trailing space is needed to center the final lyric. */
 .tp-song-lines{overflow-anchor:none;scroll-behavior:auto}
 .tp-song-edge-space{display:block;width:100%;pointer-events:none;user-select:none;flex:none}
-.tp-song-edge-start{height:var(--song-leading-space,0px)}
 .tp-song-edge-end{height:var(--song-trailing-space,0px)}
+
+/* The active text is always visible; the gold sweep is a separate overlay. */
+.tp-song-karaoke-line.is-current{background:linear-gradient(100deg,#745921b3,#23517170);border-color:#ffd278b8;border-left-color:#ffe37b}
+.tp-song-karaoke-line.is-current p[lang=en]{color:#fff4cb}
+.tp-song-lyric-text{position:relative;display:inline-block;max-width:100%;color:inherit;white-space:normal;overflow-wrap:break-word}
+.tp-song-lyric-gold{position:absolute;inset:0;display:block;color:#ffda60;pointer-events:none;user-select:none;clip-path:inset(0 calc(100% - var(--lyric-fill,0%)) 0 0)}
+@supports not (clip-path:inset(0 50% 0 0)){.tp-song-lyric-gold{display:none}.tp-song-karaoke-line.is-current p[lang=en]{color:#ffda60}}

@@ -13,10 +13,12 @@ export default function ThemeSongPage({onBackHome}){
  const [playing,setPlaying]=useState(false),[position,setPosition]=useState(0),[duration,setDuration]=useState(0);
  const [loop,setLoop]=useState(false),[speed,setSpeed]=useState(1),[volume,setVolume]=useState(.8);
  const [language,setLanguage]=useState('both'),[large,setLarge]=useState(false),[error,setError]=useState('');
- const cues=useMemo(()=>recordingCues(duration),[duration]);
- const {index:active,progress,singing}=lyricAt(cues,position);
+ // The bundled MP3 and cue sheet are hash-verified at build time. Browser duration estimates must not disable lyrics.
+ const cues=useMemo(()=>recordingCues(),[]);
+ const {index:active,progress}=lyricAt(cues,position);
  const focusIndex=Math.max(0,Math.min(active,lyricLines.length-1));
  const [centerRequest,setCenterRequest]=useState(0);
+ const lastCentered=useRef({index:-1,top:0});
  useEffect(()=>{const a=audio.current;return()=>a?.pause();},[]);
  useEffect(()=>{
   if(!playing)return;
@@ -24,22 +26,27 @@ export default function ThemeSongPage({onBackHome}){
   const tick=now=>{if(now-last>=40){last=now;if(audio.current)setPosition(audio.current.currentTime);}frame=requestAnimationFrame(tick);};
   frame=requestAnimationFrame(tick);return()=>cancelAnimationFrame(frame);
  },[playing]);
- // Center each lyric at its audio cue, not just when it approaches the viewport edge.
- // The edge spacers make the very first and last lyric centerable as well.
+ // Start at the top. Once the current lyric reaches the midpoint, keep it there.
+ // Geometry is independent from the playback clock, so a layout change cannot disable highlighting.
  useLayoutEffect(()=>{
-  const scroller=panel.current,row=lineRefs.current[focusIndex],first=lineRefs.current[0],last=lineRefs.current[lyricLines.length-1];
-  if(!scroller||!row||!first||!last)return;
-  const size=()=>[scroller.clientWidth,scroller.clientHeight,first.offsetHeight,last.offsetHeight,row.offsetHeight].join(':');
+  const scroller=panel.current,row=lineRefs.current[focusIndex],last=lineRefs.current[lyricLines.length-1];
+  if(!scroller||!row||!last)return;
+  const size=()=>[scroller.clientWidth,scroller.clientHeight,last.offsetHeight,row.offsetHeight].join(':');
   let geometry=size();
   const center=animate=>{
    const height=scroller.clientHeight;
    if(height<=0)return;
-   scroller.style.setProperty('--song-leading-space',edgeSpacerHeight(height,first.offsetHeight)+'px');
    scroller.style.setProperty('--song-trailing-space',edgeSpacerHeight(height,last.offsetHeight)+'px');
    const r=row.getBoundingClientRect(),p=scroller.getBoundingClientRect();
-   const top=centeredScrollTarget(scroller.scrollTop,r.top-p.top-scroller.clientTop,r.height,height,scroller.scrollHeight);
-   const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-   if(Math.abs(scroller.scrollTop-top)>.5)scroller.scrollTo({top,behavior:animate&&!reduced?'smooth':'instant'});
+   const top=focusIndex===0?0:centeredScrollTarget(scroller.scrollTop,r.top-p.top-scroller.clientTop,r.height,height,scroller.scrollHeight);
+   const reduced=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+   const backwards=focusIndex<lastCentered.current.index;
+   lastCentered.current={index:focusIndex,top};
+   if(Math.abs(scroller.scrollTop-top)>.5){
+    if(animate&&!reduced&&!backwards&&typeof scroller.scrollTo==='function'){
+     try{scroller.scrollTo({top,behavior:'smooth'});}catch{scroller.scrollTop=top;}
+    }else{scroller.scrollTop=top;}
+   }
   };
   center(playing&&!instantCenter.current);
   instantCenter.current=false;
@@ -48,7 +55,6 @@ export default function ThemeSongPage({onBackHome}){
    if(next!==geometry){geometry=next;center(false);}
   });
   observer?.observe(scroller);
-  observer?.observe(first);
   observer?.observe(last);
   observer?.observe(row);
   const onResize=()=>{geometry=size();center(false);};
@@ -75,7 +81,7 @@ export default function ThemeSongPage({onBackHome}){
      <div className="tp-song-cover-title"><img src="/timepalette-favicon.png" alt=""/><strong>TimePalette</strong><em>Color Your World</em></div>
     </div>
     <div className="tp-song-track"><Music2 size={23}/><div><strong>Color Your World</strong><small>TimePalette 公式主題歌</small></div></div>
-    <audio ref={audio} src={theme} preload="metadata" loop={loop} onLoadedMetadata={e=>{setDuration(e.currentTarget.duration);e.currentTarget.volume=volume;}} onDurationChange={e=>setDuration(Number.isFinite(e.currentTarget.duration)?e.currentTarget.duration:0)} onTimeUpdate={e=>setPosition(e.currentTarget.currentTime)} onSeeked={e=>setPosition(e.currentTarget.currentTime)} onPlay={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)} onError={()=>setError('音源を読み込めませんでした。')}/>
+    <audio ref={audio} src={theme} preload="metadata" loop={loop} onLoadedMetadata={e=>{setDuration(e.currentTarget.duration);e.currentTarget.volume=volume;}} onDurationChange={e=>setDuration(Number.isFinite(e.currentTarget.duration)?e.currentTarget.duration:0)} onTimeUpdate={e=>setPosition(e.currentTarget.currentTime)} onSeeked={e=>setPosition(e.currentTarget.currentTime)} onPlay={()=>setPlaying(true)} onPlaying={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)} onError={()=>setError('音源を読み込めませんでした。')}/>
     <div className="tp-song-progress"><input className="tp-song-range" type="range" aria-label="再生位置" min="0" max={duration||0} step=".1" value={Math.min(position,duration||0)} onChange={e=>seek(Number(e.target.value))} disabled={!duration}/>
     <div className="tp-song-times"><span>{timeText(position)}</span><span>{timeText(duration)}</span></div></div>
     <div className="tp-song-controls">
@@ -91,13 +97,12 @@ export default function ThemeSongPage({onBackHome}){
     <div className="tp-song-lyrics-head"><h2><Music2 size={22}/> Lyrics <small>歌詞</small></h2><button type="button" onClick={()=>setLarge(v=>!v)} aria-label={large?'通常表示':'歌詞を拡大'}>{large?<Minimize size={19}/>:<Maximize size={19}/>}<span>{large?'戻る':'拡大'}</span></button></div>
     <div className="tp-song-language" aria-label="歌詞の表示言語">{[['both','EN + 日本語'],['en','English'],['ja','日本語']].map(([id,label])=><button type="button" key={id} aria-pressed={language===id} onClick={()=>setLanguage(id)}>{label}</button>)}</div>
     <div ref={panel} className="tp-song-lines" tabIndex={0} aria-label="歌詞を上下にスクロール" data-language={language}>
-     <div className="tp-song-edge-space tp-song-edge-start" aria-hidden="true"/>
      {lyricLines.map(({en,ja,section},i)=>{
-      const current=i===active&&singing;
-      const past=i<active||(i===active&&!singing);
+      const current=i===active&&(playing||position>0);
+      const past=i<active;
       const fill=current?progress:past?1:0;
       return <div ref={el=>{lineRefs.current[i]=el;}} className={'tp-song-line tp-song-karaoke-line'+(current?' is-current':'')+(past?' is-past':'')+(i>0&&section!==lyricLines[i-1].section?' is-new-stanza':'')} key={i} aria-current={current?'true':undefined} style={{'--lyric-fill':(fill*100).toFixed(2)+'%'}}>
-       {language!=='ja'&&<p lang="en"><span>{en}</span></p>}{language!=='en'&&<p lang="ja">{ja}</p>}
+       {language!=='ja'&&<p lang="en"><span className="tp-song-lyric-text">{en}{current&&<span className="tp-song-lyric-gold" aria-hidden="true">{en}</span>}</span></p>}{language!=='en'&&<p lang="ja">{ja}</p>}
       </div>;
      })}
      <div className="tp-song-edge-space tp-song-edge-end" aria-hidden="true"/>
