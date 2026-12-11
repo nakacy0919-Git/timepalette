@@ -1,8 +1,10 @@
+import {EXPANDED_ANCHORS} from '../data/adventureCurriculumExpansion.js';
 import {domesticJourneyStops} from './domesticJourney.js';
 
 // Share the existing domestic Journey coordinates where a matching stop exists.
 // Landmark coordinates are rounded educational reference points, not camera positions.
 const anchors={
+ ...EXPANDED_ANCHORS,
  'jp-guide-himeji':{id:'himeji',coordinates:[134.694,34.839],source:'https://mapcarta.com/24994764'},
  'jp-guide-itsukushima':{id:'miyajima',stop:'miyajima'},
  'np-guide-kathmandu':{id:'kathmandu',stop:'kathmandu'},
