@@ -9,7 +9,7 @@ import flags from '../../data/exploreCountryFlags.json';
 import {journeyDiceCount,journeyRemaining,journeyDirection,journeyPositionAt,journeyAnimationSteps} from '../../utils/journeyRace.js';
 import './journeyRace.css';
 import {journeyStepMs} from '../../utils/independentJourney.js';
-import {journeyPresentationTiming} from '../../utils/journeyPresentationTiming.js';
+import {journeyPresentationTiming,journeyPlanTiming,journeyMovementStartAt} from '../../utils/journeyPresentationTiming.js';
 import useJourneyMusic from '../audio/useJourneyMusic.js';
 
 const patterns=[[],[4],[0,8],[0,4,8],[0,2,6,8],[0,2,4,6,8],[0,2,3,5,6,8]];
@@ -24,7 +24,7 @@ function MapDice({value,rolling,origin,index,count,spacing}){
  <div className="wj-map-die-shadow"/><div className="wj-map-die-flight"><div className="wj-dice-cube"><DiceFaces/></div></div>
  </div>;
 }
-export default function JourneyBoard({game,onRoll,countryName,countryFlag,speed='slow',scoreboard,onExit,sound,onToggleSound,full,onFullscreen,onSpeedChange,canControl=true,remoteRoll,onRequestRoll,roomLabel,requestPending=false}){
+export default function JourneyBoard({game,onRoll,countryName,countryFlag,speed='slow',scoreboard,onExit,sound,onToggleSound,full,onFullscreen,onSpeedChange,canControl=true,remoteRoll,onRequestRoll,roomLabel,requestPending=false,preparingNext=false}){
  const team=game.teams[game.turn],stops=game.journeyStops;
  const goal=stops[game.goalIndex],diceCount=journeyDiceCount(game);
  const [goalOpen,setGoalOpen]=useState(()=>!!goal&&game.round===0&&!game.goalExplicit&&!game.parallelJourney),[rouletteTick,setRouletteTick]=useState(0),[goalReady,setGoalReady]=useState(false);
@@ -46,7 +46,7 @@ export default function JourneyBoard({game,onRoll,countryName,countryFlag,speed=
  const kana={'東京':'とうきょう','大阪':'おおさか','福岡':'ふくおか','釜山':'プサン','済州':'チェジュ','北京':'ペキン','上海':'シャンハイ','西安':'シーアン','咸興':'ハムフン','南浦':'ナムポ','新北市':'しんほくし','台中':'たいちゅう'};
  const stepMs=journeyStepMs(speed);
  const speedLocked=!!onRequestRoll||moving||popup||settingsOpen||goalOpen||game.phase!=='select'||requestPending;
- const timing=journeyPresentationTiming(speed,!!onRequestRoll);
+ const timing=remoteRoll?journeyPlanTiming(remoteRoll,speed):journeyPresentationTiming(speed,!!onRequestRoll);
  const later=(fn,ms)=>{const t=setTimeout(fn,ms);timers.current.push(t);};
  const roll=(plan=null)=>{
   if(rollRef.current||game.phase!=='select'||(!plan&&(goalOpen||settingsOpen||!canControl)))return;
@@ -56,16 +56,21 @@ export default function JourneyBoard({game,onRoll,countryName,countryFlag,speed=
   const selectedTravel=plan?.travel||travel,values=plan?.values||Array.from({length:diceCount},()=>1+Math.floor(Math.random()*6)),value=values.reduce((a,b)=>a+b,0),extra=TRAVEL_MODES[selectedTravel].extra;
   const reduced=!plan&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const board=boardRef.current?.getBoundingClientRect(),button=buttonRef.current?.getBoundingClientRect();if(board&&button)setThrowOrigin({x:button.left+button.width*.18-board.left-board.width/2,y:button.top+button.height/2-board.top-board.height*.50,spacing:Math.min(172,Math.max(76,board.width*.21))});
+  const animation=plan?journeyPlanTiming(plan,speed):timing,moveAt=plan?journeyMovementStartAt(plan):0;
+  const until=at=>Math.max(0,at-Date.now());
   playUiSound('diceRoll');setDice(values);setMoving(true);setPopup(true);setRolling(true);
   later(()=>{
    setRolling(false);playUiSound('diceReveal');
    later(()=>{
     setPopup(false);
     const count=plan?.steps??journeyAnimationSteps(game,value,extra);
-    for(let i=1;i<=count;i++)later(()=>{const from=journeyPositionAt(game,team,i-1),to=journeyPositionAt(game,team,i);setSeaMoving(crossesSea(stops[from],stops[to]));setCursor(to);},(i-1)*(reduced?0:stepMs));
-    later(()=>{rollRef.current=false;setMoving(false);setSeaMoving(false);if(!plan)callback.current(selectedTravel,values);},count*(reduced?0:stepMs)+120);
-   },reduced?0:timing.revealMs);
-  },reduced?0:timing.rollMs);
+    const move=i=>{const from=journeyPositionAt(game,team,i-1),to=journeyPositionAt(game,team,i);setSeaMoving(crossesSea(stops[from],stops[to]));setCursor(to);};
+    const already=plan?Math.min(count,Math.max(0,Math.floor((Date.now()-moveAt)/stepMs)+1)):0;
+    if(already)move(already);
+    for(let i=already+1;i<=count;i++)later(()=>move(i),plan?until(moveAt+(i-1)*stepMs):(i-1)*(reduced?0:stepMs));
+    later(()=>{rollRef.current=false;setMoving(false);setSeaMoving(false);if(!plan)callback.current(selectedTravel,values);},plan?until(moveAt+count*stepMs+120):count*(reduced?0:stepMs)+120);
+   },plan?until(moveAt):reduced?0:animation.revealMs);
+  },plan?until(moveAt-animation.revealMs):reduced?0:animation.rollMs);
  };
  
  useEffect(()=>{
@@ -85,7 +90,7 @@ export default function JourneyBoard({game,onRoll,countryName,countryFlag,speed=
    {roomLabel&&<div className="wj-room-badge" role="status" style={{position:'static',transform:'none',maxWidth:'100%',overflowWrap:'anywhere',alignSelf:'flex-start'}}>{roomLabel}</div>}
   </div>
   <button className="wj-stage-settings" type="button" aria-label="ゲーム設定" aria-expanded={settingsOpen} disabled={moving||popup||game.phase!=='select'} onClick={()=>setSettingsOpen(v=>!v)}>⚙️ <span>設定</span></button>
-  <div className="wj-stage-footer"><div className="wj-stage-turn" style={{'--turn-color':team.color}}><span className="wj-turn-dot"/><div><b>{team.name}{game.parallelJourney?' の旅':' のターン'}</b>{game.skipped?.length>0&&<small>☕ {game.skipped.join('・')} はお休み</small>}<small>{moving?(seaMoving?'✈️ 空の旅へ！':'移動中…'):game.phase==='select'?(canControl?(journeyDirection(game,team)<0?'目的地へ戻ろう！':'サイコロを振って出発！'):game.parallelJourney?'同期待ち…':'ほかのチームのターンです'):'クイズに挑戦！'}</small></div></div><div className="wj-stage-actions">{game.phase==='select'&&<><button type="button" className={'wj-travel-speed'+(speed==='fast'?' is-fast':'')} aria-label="高速移動モード" aria-pressed={speed==='fast'} disabled={speedLocked} title={onRequestRoll?'複数端末対戦では開始前に移動速度を設定します':speed==='fast'?'通常の移動速度に戻す':'高速移動に切り替える'} onClick={()=>onSpeedChange(speed==='fast'?'slow':'fast')}><span aria-hidden="true">{speed==='fast'?'⚡':'🐢'}</span><div><small>移動速度</small><strong>{speed==='fast'?'高速 5×':'通常 1×'}</strong></div></button>{game.travelEconomy&&<select aria-label="移動パス" value={travel} disabled={!canControl||moving||popup||settingsOpen} onChange={e=>setTravel(e.target.value)}>{Object.entries(TRAVEL_MODES).map(([id,o])=><option key={id} value={id} disabled={team.money<o.cost}>{o.icon} {o.label} · {o.cost} TPM</option>)}</select>}<button ref={buttonRef} className="wg-primary wj-roll" disabled={!canControl||moving||popup||settingsOpen||goalOpen} onClick={()=>roll()}><DicePreview/><span><small>{moving?'移動中':team.extraDice?'🚄 特急カード発動！':'タップして出発！'}</small><strong>{requestPending?'送信・同期待ち…':!canControl?(game.parallelJourney?'同期待ち…':'観戦中'):'サイコロを振る'}</strong></span><b>{diceCount}個</b></button></>}{game.phase!=='select'&&game.dice!==null&&<strong className="wj-last-roll">🎲 {game.dice} → {journeyStop(game,team.position).label}</strong>}</div></div>
+  <div className="wj-stage-footer"><div className="wj-stage-turn" style={{'--turn-color':team.color}}><span className="wj-turn-dot"/><div><b>{team.name}{game.parallelJourney?' の旅':' のターン'}</b>{game.skipped?.length>0&&<small>☕ {game.skipped.join('・')} はお休み</small>}<small>{moving?(seaMoving?'✈️ 空の旅へ！':'移動中…'):game.phase==='select'?(canControl?(journeyDirection(game,team)<0?'目的地へ戻ろう！':'サイコロを振って出発！'):game.parallelJourney?'同期待ち…':'ほかのチームのターンです'):'クイズに挑戦！'}</small></div></div><div className="wj-stage-actions">{(game.phase==='select'||preparingNext)&&<><button type="button" className={'wj-travel-speed'+(speed==='fast'?' is-fast':'')} aria-label="高速移動モード" aria-pressed={speed==='fast'} disabled={speedLocked} title={onRequestRoll?'複数端末対戦では開始前に移動速度を設定します':speed==='fast'?'通常の移動速度に戻す':'高速移動に切り替える'} onClick={()=>onSpeedChange(speed==='fast'?'slow':'fast')}><span aria-hidden="true">{speed==='fast'?'⚡':'🐢'}</span><div><small>移動速度</small><strong>{speed==='fast'?'高速 5×':'通常 1×'}</strong></div></button>{game.travelEconomy&&<select aria-label="移動パス" value={travel} disabled={!canControl||moving||popup||settingsOpen} onChange={e=>setTravel(e.target.value)}>{Object.entries(TRAVEL_MODES).map(([id,o])=><option key={id} value={id} disabled={team.money<o.cost}>{o.icon} {o.label} · {o.cost} TPM</option>)}</select>}<button ref={buttonRef} className="wg-primary wj-roll" disabled={preparingNext||!canControl||moving||popup||settingsOpen||goalOpen} onClick={()=>roll()}><DicePreview/><span><small>{moving?'移動中':team.extraDice?'🚄 特急カード発動！':'タップして出発！'}</small><strong>{preparingNext?'サイコロを準備中…':requestPending?'送信・同期待ち…':!canControl?(game.parallelJourney?'同期待ち…':'観戦中'):'サイコロを振る'}</strong></span><b>{diceCount}個</b></button></>}{!preparingNext&&game.phase!=='select'&&game.dice!==null&&<strong className="wj-last-roll">🎲 {game.dice} → {journeyStop(game,team.position).label}</strong>}</div></div>
   {goalOpen&&goal&&<div className="wj-goal-overlay" role="dialog" aria-modal="true" aria-label="目的地ルーレット"><section className="wj-goal-roulette"><div className="wj-roulette-kicker">WORLD JOURNEY · DESTINATION</div><h2>{goalReady?'目的地 決定！':'次の冒険先は…？'}</h2><div className={'wj-roulette-window '+(goalReady?'revealed':'')}><div className="wj-roulette-glow"/><img src={flags.flags[rouletteStop.country]} alt=""/><div><small>{countryName(rouletteStop.country)}</small><strong>{rouletteStop.label}</strong></div></div><p>{goalReady?`出発地：${stops[game.startIndex||0].label}　🏁 ${(game.goalIndex-(game.startIndex||0)+stops.length)%stops.length}マス先`:'世界をめぐるルーレット！'}</p><small>{game.journeyGoalRule==='pass'?'残りマス以上の出目で到着！目的地を通過する場合もゴールになります。':'ぴったりの出目で到着！通り過ぎたら次のターンで戻ります。'}</small><button className="wg-primary" disabled={!goalReady} onClick={()=>setGoalOpen(false)}>🚀 出発！</button></section></div>}
   {popup&&<div className="wj-dice-map-overlay" role="dialog" aria-modal="true" aria-label="サイコロ">
    {!rolling&&<div className="wj-dice-map-result wj-dice-landed-title" role="status"><small>{team.name} のターン</small><div><span>合計</span><b>{dice.reduce((sum,n)=>sum+n,0)}</b><span>マス！</span></div></div>}
