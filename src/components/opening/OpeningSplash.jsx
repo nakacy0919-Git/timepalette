@@ -134,6 +134,18 @@ export default function OpeningSplash({
       }`}
       role="presentation"
     >
+      {/* First light: a single golden seam opens the darkness before the existing world reveal. */}
+      <div className="tp-opening__first-light" aria-hidden="true">
+        <div className="tp-opening__first-black"/>
+        <div className="tp-opening__first-bloom"/>
+        <div className="tp-opening__first-beam"/>
+        <div className="tp-opening__first-core"/>
+        <svg className="tp-opening__first-horizon" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid meet">
+          <defs><linearGradient id="tp-first-horizon-gold"><stop stopColor="#f5c778" stopOpacity="0"/><stop offset=".32" stopColor="#d9a550" stopOpacity=".6"/><stop offset=".5" stopColor="#fff3cc"/><stop offset=".68" stopColor="#d9a550" stopOpacity=".6"/><stop offset="1" stopColor="#f5c778" stopOpacity="0"/></linearGradient></defs>
+          <path d="M30 270Q600 25 1170 270" fill="none" stroke="url(#tp-first-horizon-gold)" strokeWidth="1.5"/>
+          <path d="M140 288Q600 80 1060 288" fill="none" stroke="url(#tp-first-horizon-gold)" strokeWidth=".65" opacity=".55"/>
+        </svg>
+      </div>
       {/* Background */}
       <div
         className="tp-opening__background"
@@ -1618,6 +1630,23 @@ export default function OpeningSplash({
         @media(max-width:640px){.tp-opening__logo-wrap{width:92vw}.tp-opening__navigation{width:min(112vw,80vh)}.tp-opening__ultra-orbits{opacity:.46}.tp-opening__ultra-rays{opacity:.35}.tp-opening__jp{letter-spacing:.14em}.tp-opening__frame-caption{max-width:65%}}
         @media(max-height:480px) and (min-width:641px){.tp-opening__logo-wrap{width:min(74vw,100vh,840px)}.tp-opening__jp{font-size:15px}}
         @media(prefers-reduced-motion:reduce){.tp-opening__ultra-space,.tp-opening__ultra-halo,.tp-opening__ultra-logo-shine,.tp-opening__ultra-finale{display:none}.tp-opening__logo-wrap{transform:none;opacity:1}}
+
+
+        /* FIRST LIGHT — no repeated flashes; reveal the original sequence without extending it. */
+        .tp-opening__first-light{position:absolute;inset:0;z-index:15;pointer-events:none;overflow:hidden;isolation:isolate;animation:tpFirstLeave 1.95s linear both}
+        .tp-opening__first-black{position:absolute;inset:0;background:#000207;animation:tpFirstDark 1.95s cubic-bezier(.35,0,.3,1) both}
+        .tp-opening__first-beam{position:absolute;left:50%;top:44%;width:min(88vw,1250px);height:2px;border-radius:50%;background:linear-gradient(90deg,transparent,#a8792c20 7%,#edbe6a 30%,#fff7dc 50%,#edbe6a 70%,#a8792c20 93%,transparent);box-shadow:0 0 9px #f9d78b80,0 0 24px #e3ac5366;animation:tpFirstBeam 1.65s cubic-bezier(.16,1,.3,1) both}
+        .tp-opening__first-core{position:absolute;left:50%;top:44%;width:clamp(28px,9vw,140px);height:clamp(12px,3vw,40px);background:radial-gradient(ellipse,#fff4c8a6, #f3b94c40 22%,transparent 70%);animation:tpFirstCore 1.8s ease-out both}
+        .tp-opening__first-bloom{position:absolute;left:50%;top:44%;width:min(105vw,1600px);height:60%;background:radial-gradient(ellipse,#f5d18b24 0%,#b8874520 20%,#3876ad19 40%,transparent 69%);animation:tpFirstBloom 1.95s ease-out both}
+        .tp-opening__first-horizon{position:absolute;left:50%;top:44%;width:min(112vw,1600px);height:auto;animation:tpFirstHorizon 1.9s ease-out both}
+        @keyframes tpFirstLeave{0%,82%{opacity:1;visibility:visible}100%{opacity:0;visibility:hidden}}
+        @keyframes tpFirstDark{0%,32%{opacity:1}62%{opacity:.87}100%{opacity:0}}
+        @keyframes tpFirstBeam{0%,13%{opacity:0;transform:translate(-50%,-50%) scaleX(.003)}20%{opacity:.75;transform:translate(-50%,-50%) scaleX(.025)}63%{opacity:1;transform:translate(-50%,-50%) scaleX(.86)}88%{opacity:.8;transform:translate(-50%,-50%) scaleX(1)}100%{opacity:0;transform:translate(-50%,-50%) scaleX(1.04)}}
+        @keyframes tpFirstCore{0%,14%{opacity:0;transform:translate(-50%,-50%) scale(.1)}35%{opacity:.8;transform:translate(-50%,-50%) scale(.5)}70%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.25)}}
+        @keyframes tpFirstBloom{0%,24%{opacity:0;transform:translate(-50%,-50%) scale(.12)}65%{opacity:.78;transform:translate(-50%,-50%) scale(.85)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.1)}}
+        @keyframes tpFirstHorizon{0%,47%{opacity:0;transform:translate(-50%,-50%) scale(.76)}76%{opacity:.72;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.02)}}
+        .tp-opening--exit .tp-opening__first-light{animation:none;visibility:hidden}
+        @media(prefers-reduced-motion:reduce){.tp-opening__first-light{display:none}}
 
       `}</style>
     </div>
