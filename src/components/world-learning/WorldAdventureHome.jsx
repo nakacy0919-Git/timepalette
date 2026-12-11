@@ -5,7 +5,6 @@ import timePaletteLogo from '../../assets/branding/timepalette_global_adventure_
 import openingBackground from '../../assets/opening/timepalette_opening_background.png';
 import { playUiSound } from '../../utils/uiSound';
 import './worldActivityHome.css';
-import CinematicGlobe from '../opening/CinematicGlobe.jsx';
 
 const ACTIVITIES=[
  {id:'journey',name:'Journey',ja:'世界旅行すごろく',description:'旅をしてTimePalette Moneyを集めよう',Icon:Dices},
@@ -19,7 +18,6 @@ function LivingWorld(){return <div className="tp-home-living-world" aria-hidden=
  <div className="tp-home-celestial-depth"/>
  <div className="tp-home-premiere-space">
   <div className="tp-home-premiere-glow"/>
-  <CinematicGlobe className="tp-home-premiere-globe"/>
   <svg className="tp-home-premiere-orbits" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
    <defs><linearGradient id="tp-home-premiere-trail"><stop stopColor="#e4b765" stopOpacity="0"/><stop offset=".36" stopColor="#ffe7a5"/><stop offset=".65" stopColor="#a2f5ff"/><stop offset="1" stopColor="#78d8fa" stopOpacity="0"/></linearGradient></defs>
    <g fill="none" stroke="url(#tp-home-premiere-trail)" strokeWidth="1.6"><path d="M20 760Q470 155 1570 180"/><path d="M400 920Q820 305 1600 66"/></g>
