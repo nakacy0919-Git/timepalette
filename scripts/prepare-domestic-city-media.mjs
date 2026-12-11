@@ -1,0 +1,4 @@
+import {mkdir,writeFile} from 'node:fs/promises';
+import {domesticCityMedia,photoInfo} from '../src/utils/domesticCityMedia.js';
+await mkdir('public/journey-city-media',{recursive:true});
+for(const [id,m] of Object.entries(domesticCityMedia)){const p=photoInfo(m.photo);if(!p)continue;try{const r=await fetch(p.remoteUrl,{signal:AbortSignal.timeout(10000),headers:{'User-Agent':'TimePalette-Education/1.0 (https://timepalette.pic-speak-story.com)'}});if(!r.ok||!r.headers.get('content-type')?.startsWith('image/'))throw Error('HTTP '+r.status);const bytes=Buffer.from(await r.arrayBuffer());if(bytes.length<1024||bytes.length>5*1024*1024||bytes[0]!==255||bytes[1]!==216)throw Error('invalid JPEG');await writeFile('public/'+decodeURIComponent(p.localPath),bytes);console.log('Domestic city photo cached: '+id+' ('+bytes.length+' bytes)');}catch(e){console.warn('Domestic city photo fallback: '+id+' '+e.message);}}
