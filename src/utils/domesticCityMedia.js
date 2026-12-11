@@ -1694,7 +1694,30 @@ export const domesticCityMedia={
       "license": "CC BY 3.0",
       "date": "2011-03-23",
       "caption": "ネパール西端のマヘンドラナガル（ビムダッタ）の市場。2011年撮影。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Mahendranagar_Bazaar,_Bhimdatta_10400,_Nepal_-_panoramio_(1).jpg",
+        "hash": "70",
+        "width": 960,
+        "credit": "Harish Awasthi",
+        "license": "CC BY 3.0",
+        "date": "2011-03-23",
+        "caption": "ビムダッタの市場の別写真。2011年の地域商業の記録。",
+        "theme": "life"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "NSErC3I6810",
+        "title": "マヘンドラナガルの市場と道路",
+        "creator": "Indian Tadka Vlogs",
+        "description": "国境近くの市場や街路をバイクで巡る映像。投稿者の説明による。",
+        "start": 0,
+        "end": 0,
+        "theme": "life"
+      }
+    ]
   },
   "np-dom-bharatpur": {
     "photo": {
@@ -1728,7 +1751,29 @@ export const domesticCityMedia={
       "license": "CC BY-SA 3.0",
       "date": "2011-10-28",
       "caption": "ナガルコットの高台の風景。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Nagarkot_crops_and_houses.jpg",
+        "hash": "9a",
+        "width": 960,
+        "credit": "www.viajar24h.com",
+        "license": "CC BY 2.0",
+        "date": "2003-11-13",
+        "caption": "ナガルコットの農地と住宅。2003年撮影の記録。",
+        "theme": "agriculture"
+      },
+      {
+        "filename": "Nagarkot_house_and_cattle.jpg",
+        "hash": "84",
+        "width": 960,
+        "credit": "www.viajar24h.com",
+        "license": "CC BY 2.0",
+        "date": "2003-11-14",
+        "caption": "ナガルコットの住宅と家畜。2003年当時の農村生活の資料。",
+        "theme": "life"
+      }
+    ]
   },
   "np-dom-dhulikhel": {
     "photo": {
@@ -1762,7 +1807,19 @@ export const domesticCityMedia={
       "license": "CC BY 4.0",
       "date": "2024-09-23",
       "caption": "北海道札幌市の大通公園。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Nijo_fish_Market_2014.jpg",
+        "hash": "fc",
+        "width": 960,
+        "credit": "Wing1990hk",
+        "license": "CC BY 3.0",
+        "date": "2014-06-27",
+        "caption": "札幌の二条市場。2014年の記録写真。",
+        "theme": "food"
+      }
+    ]
   },
   "jp-dom-aomori": {
     "photo": {
@@ -1773,7 +1830,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2025-01-12",
       "caption": "青森駅前から東に延びる新町通り。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Hakkoda-maru_zenkei.JPG",
+        "hash": "9f",
+        "width": 960,
+        "credit": "Saigen Jiro",
+        "license": "CC0 1.0",
+        "date": "2014-09-21",
+        "caption": "青森港に保存されている青函連絡船八甲田丸。過去の交通を学ぶ資料。",
+        "theme": "transport"
+      }
+    ]
   },
   "jp-dom-sendai": {
     "photo": {
@@ -1784,7 +1853,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2023-07-26",
       "caption": "宮城県仙台市青葉区のクリスロード商店街。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Sendai_Asaichi_01.jpg",
+        "hash": "6f",
+        "width": 960,
+        "credit": "Neuropower",
+        "license": "CC BY-SA 3.0",
+        "date": "2011-12-30",
+        "caption": "北東側から見た仙台朝市と周辺。2011年の商業の記録。",
+        "theme": "life"
+      }
+    ]
   },
   "jp-dom-kanazawa": {
     "photo": {
@@ -1795,7 +1876,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2015-03-14",
       "caption": "金沢市のひがし茶屋街。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Omicho_Market.JPG",
+        "hash": "8c",
+        "width": 960,
+        "credit": "(WT-shared) Jpatokal at wts wikivoyage",
+        "license": "CC BY-SA 4.0",
+        "date": "2007-04-15（原掲載日）",
+        "caption": "金沢の近江町市場。2007年当時の商業の記録。",
+        "theme": "food"
+      }
+    ]
   },
   "jp-dom-nagoya": {
     "photo": {
@@ -1806,7 +1899,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2021-07",
       "caption": "名古屋市中区大須の東仁王門通商店街。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Miso_katsu,_tsukemono_and_miso_soup_by_shibainu_in_Nagoya.jpg",
+        "hash": "e7",
+        "width": 960,
+        "credit": "shibainu",
+        "license": "CC BY 2.0",
+        "date": "2006-06-21",
+        "caption": "名古屋の味噌カツ定食。家庭内の食事ではなく地域料理の例。",
+        "theme": "food"
+      }
+    ]
   },
   "jp-dom-kyoto": {
     "photo": {
@@ -1817,7 +1922,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2024-05-30",
       "caption": "京都・祇園の街並み。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Nishiki_ichiba_kyoto.jpg",
+        "hash": "c7",
+        "width": 960,
+        "credit": "Pitan",
+        "license": "CC BY-SA 3.0",
+        "date": "2010-05-29",
+        "caption": "京都の錦市場。地域の食材を扱う商店街。",
+        "theme": "food"
+      }
+    ]
   },
   "jp-dom-kurashiki": {
     "photo": {
@@ -2031,7 +2148,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 2.5",
       "date": "2009-02-17",
       "caption": "サン・ハビエルの歴史的な教会内部。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Queso_San_Javier.JPG",
+        "hash": "bf",
+        "width": 960,
+        "credit": "Ferbr1",
+        "license": "CC BY-SA 3.0",
+        "date": "2012年公開（撮影日未確認）",
+        "caption": "サン・ハビエルのチーズの資料。撮影地点は未確認であり、地域産品として紹介。",
+        "theme": "food"
+      }
+    ]
   },
   "jp-dom-tokyo": {
     "photo": {
@@ -2053,7 +2182,18 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2025-11-09",
       "caption": "大阪・道頓堀の街路。"
-    }
+    },
+    "extraVideos": [
+      {
+        "id": "U-KACvYCk0w",
+        "title": "大阪の黒門市場から道頓堀へ",
+        "creator": "THE JAPAN WALK",
+        "description": "黒門市場、難波の商店街、道頓堀を歩く4K映像。",
+        "start": 0,
+        "end": 0,
+        "theme": "food"
+      }
+    ]
   },
   "jp-dom-hiroshima": {
     "photo": {
@@ -2064,7 +2204,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2018-09-22",
       "caption": "広島市の本通商店街。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Prepared_okonomiyaki_in_Hiroshima.jpg",
+        "hash": "3a",
+        "width": 960,
+        "credit": "EllieBellie25",
+        "license": "CC BY-SA 4.0",
+        "date": "2016-02-13",
+        "caption": "広島で撮影されたお好み焼き。地域料理の比較資料。",
+        "theme": "food"
+      }
+    ]
   },
   "jp-dom-miyajima": {
     "photo": {
@@ -2098,7 +2250,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 2.0",
       "date": "2006-08-23",
       "caption": "愛媛県松山市の道後温泉駅。2006年撮影の記録写真。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Matsuyamashieki-STA_Platforms.jpg",
+        "hash": "e9",
+        "width": 960,
+        "credit": "MaedaAkihiko",
+        "license": "CC0 1.0",
+        "date": "2026-10-12",
+        "caption": "改修後の伊予鉄道松山市駅停留場のプラットホーム。",
+        "theme": "transport"
+      }
+    ]
   },
   "jp-dom-fukuoka": {
     "photo": {
@@ -2109,7 +2273,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2017-07-25",
       "caption": "福岡市の博多駅へ続く駅前通り。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Hakata_yatai_and_yatai_food_-_2024_Sept_24_various_11_28_56_889000.jpeg",
+        "hash": "a2",
+        "width": 960,
+        "credit": "Nesnad",
+        "license": "CC BY 4.0",
+        "date": "2024-09-24",
+        "caption": "博多区中洲の清流公園の屋台街。",
+        "theme": "food"
+      }
+    ]
   },
   "jp-dom-nagasaki": {
     "photo": {
@@ -2120,7 +2296,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2024-05-26",
       "caption": "長崎市の路面電車。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Dejima_and_trams_of_Nagasaki.jpg",
+        "hash": "28",
+        "width": 960,
+        "credit": "Houjyou-Minori",
+        "license": "CC0 1.0",
+        "date": "2016-08-07",
+        "caption": "史跡出島と路面電車。歴史と公共交通を観察する資料。",
+        "theme": "transport"
+      }
+    ]
   },
   "jp-dom-kagoshima": {
     "photo": {
@@ -2131,7 +2319,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2015-01-17",
       "caption": "城山から眺めた鹿児島市街と桜島。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "KagoshimaSakurajimaFerry.JPG",
+        "hash": "f0",
+        "width": 960,
+        "credit": "Robert Neild",
+        "license": "CC BY-SA 3.0",
+        "date": "2006-10",
+        "caption": "桜島フェリー。2006年の交通の記録。",
+        "theme": "transport"
+      }
+    ]
   },
   "jp-dom-naha": {
     "photo": {
@@ -2142,7 +2342,19 @@ export const domesticCityMedia={
       "license": "CC BY 4.0",
       "date": "2024-08-12",
       "caption": "沖縄県那覇市の国際通りの夏の街並み。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Okinawa-Monorail_Series1000_Asahimachi.jpg",
+        "hash": "e0",
+        "width": 960,
+        "credit": "MaedaAkihiko",
+        "license": "CC0 1.0",
+        "date": "2024-06-27",
+        "caption": "那覇市旭町付近を走る沖縄都市モノレール。",
+        "theme": "transport"
+      }
+    ]
   },
   "jp-dom-ishigaki": {
     "photo": {
