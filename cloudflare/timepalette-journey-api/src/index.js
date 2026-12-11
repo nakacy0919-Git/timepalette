@@ -1,5 +1,5 @@
 import {DurableObject} from 'cloudflare:workers';
-import {newCode,validCode,validToken,hashToken,roomRequest} from '../../../lib/journey-relay-core.js';
+import {newCode,validCode,validToken,hashToken,roomRequest,roomViewForActorHash} from '../../../lib/journey-relay-core.js';
 import {journeyRequest} from './service.js';
 import {AUTHORITY,checkBankChunk,isHost,live,nextRollDeadline,settleAuthority} from './authority.js';
 import {socketCredential,acceptRoomSocket,notifyRoom,rejectUnexpectedMessage} from '../../shared/roomSignals.js';
@@ -21,7 +21,7 @@ export class JourneyRoom extends DurableObject{
  constructor(ctx,env){super(ctx,env);this.bank=null;this.bankId=null;}
  async loadBank(r){const upload=r?.bankUpload;if(!upload||upload.next!==upload.count)return null;if(this.bankId===upload.id&&this.bank)return this.bank;const keys=Array.from({length:upload.count},(_,i)=>'bank:'+upload.id+':'+i),data=await this.ctx.storage.get(keys);const bank=keys.flatMap(k=>data.get(k)||[]);if(keys.some(k=>!data.has(k)))throw Error('bank incomplete');this.bankId=upload.id;this.bank=bank;return bank;}
  async schedule(r){const due=nextRollDeadline(r);await this.ctx.storage.setAlarm(Math.min(r.expires,due??r.expires));}
- async save(r){await this.ctx.storage.put('room',r);await this.schedule(r);notifyRoom(this.ctx,actor=>allowedActor(r,actor));}
+ async save(r){await this.ctx.storage.put('room',r);await this.schedule(r);if(r.authority!==AUTHORITY){notifyRoom(this.ctx,actor=>allowedActor(r,actor));return;}for(const ws of this.ctx.getWebSockets()){try{const data=roomViewForActorHash(r,ws.deserializeAttachment()?.actor);if(!data){ws.close(1008,'room unavailable');continue;}ws.send(JSON.stringify(data));}catch{try{ws.close(1011,'connection lost');}catch{}}}}
  async fetch(request){
   const url=new URL(request.url),code=url.pathname.slice(1);
   if(!validCode(code))return fail(400,'invalid_code');
