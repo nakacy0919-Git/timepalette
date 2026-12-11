@@ -7,7 +7,7 @@ export function publicGame(game){
  const {pool,deck,geo,journeyStops,...state}=game;
  return {...state,...(journeyStops?{journeyStopIds:journeyStops.map(s=>s.id)}:{})};
 }
-export function restoreGame(state){if(!state)return null;const generated=buildJourneyStops(state.route,state.journeyHeading),byId=new Map(generated.map(s=>[s.id,s])),ids=state.journeyStopIds;const exact=Array.isArray(ids)&&ids.length===generated.length&&new Set(ids).size===ids.length&&ids.every(id=>byId.has(id));return {...state,journeyStops:exact?ids.map(id=>byId.get(id)):generated};}
+export function restoreGame(state){if(!state)return null;const generated=buildJourneyStops(state.route,state.journeyHeading,state.journeyCountry),byId=new Map(generated.map(s=>[s.id,s])),ids=state.journeyStopIds;const exact=Array.isArray(ids)&&ids.length===generated.length&&new Set(ids).size===ids.length&&ids.every(id=>byId.has(id));return {...state,journeyStops:exact?ids.map(id=>byId.get(id)):generated};}
 export function acceptsJourneyAction(game,action,team=null){
  return !!game&&!!action&&game.mode==='journey'&&action.round===game.round&&action.phase===game.phase&&(team===null||team===game.turn);
 }
