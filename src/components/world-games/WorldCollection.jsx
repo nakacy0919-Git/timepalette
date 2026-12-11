@@ -9,10 +9,32 @@ function Flag({country}){
  const fallback=countryFlags.flags[country.iso]||country.flagUrl;
  return <div className="wc-flag"><img loading="lazy" decoding="async" src={'https://flagcdn.com/w320/'+country.iso+'.png'} alt="" onError={e=>{if(fallback&&e.currentTarget.getAttribute('src')!==fallback)e.currentTarget.src=fallback;}}/></div>;
 }
-export default function WorldCollectionLauncher({countries,onApply}){
+export default function WorldCollectionLauncher({countries,selected,onApply}){
  const [open,setOpen]=useState(false);
  const [sets,setSets]=useState(()=>readCollections(countries));
- return <div className="wc-launch"><button type="button" className="wc-launch-button" onClick={()=>{setSets(readCollections(countries));setOpen(true);playUiSound('open');}}><span className="wc-launch-icon" aria-hidden="true">✦</span><span><strong>My World Collection</strong><small>国旗を集めて、自分だけの世界をつくろう</small></span><b aria-hidden="true">＋</b></button>{sets.length>0&&<div className="wc-quick"><label>保存したコレクション <select value="" onChange={e=>{const item=sets.find(s=>s.id===e.target.value);if(item){onApply(item.ids);playUiSound('open');}}}><option value="">選択して適用</option>{sets.map(s=><option key={s.id} value={s.id}>{s.name} · {s.ids.length}か国・地域</option>)}</select></label></div>}{open&&createPortal(<Collection countries={countries} initialSets={sets} onChange={setSets} onApply={ids=>{onApply(ids);setOpen(false);}} onClose={()=>setOpen(false)}/>,document.fullscreenElement||document.body)}</div>;
+ const [lastApplied,setLastApplied]=useState('');
+ const selectedIds=new Set(selected||[]);
+ const matches=item=>item.ids.length===selectedIds.size&&item.ids.every(id=>selectedIds.has(id));
+ const current=sets.find(item=>item.id===lastApplied&&matches(item))||sets.find(matches);
+ const apply=item=>{setLastApplied(item.id);onApply(item.ids);playUiSound('open');};
+ const launch=()=>{setSets(readCollections(countries));setOpen(true);playUiSound('open');};
+ return <div className="wc-launch wc-compact-launch" data-testid="world-collection-launcher">
+  <button type="button" className="wc-launch-button" aria-haspopup="dialog" onClick={launch}>
+   <span className="wc-launch-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M5 21V4m0 1c5-4 9 3 14-1v11c-5 4-9-3-14 1"/><path d="m9 10 2 2 4-4"/></svg></span>
+   <span className="wc-launch-copy"><strong>My World Collection</strong><small>好きな国を選んで、自分だけの出題範囲を作る</small></span>
+   <span className="wc-launch-action"><span aria-hidden="true">＋</span> コレクションを作成</span>
+  </button>
+  <div className="wc-quick">
+   <label className="wc-quick-label">
+    <span className="wc-saved-caption"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M3 7h7l2 2h9v11H3z"/><path d="M3 7V4h7l2 3h7v2"/></svg><span>保存済み <b>{sets.length}</b></span></span>
+    <select aria-label="保存済みコレクションを出題範囲に適用" value={current?.id||''} disabled={!sets.length} onChange={e=>{const item=sets.find(s=>s.id===e.target.value);if(item)apply(item);}}>
+     <option value="">{sets.length?'保存済みから選ぶ':'まだありません'}</option>
+     {sets.map(s=><option key={s.id} value={s.id}>{s.name} · {s.ids.length}か国・地域</option>)}
+    </select>
+   </label>
+  </div>
+  {open&&createPortal(<Collection countries={countries} initialSets={sets} onChange={setSets} onApply={ids=>{onApply(ids);setOpen(false);}} onClose={()=>setOpen(false)}/>,document.fullscreenElement||document.body)}
+ </div>;
 }
 function Collection({countries,initialSets,onChange,onApply,onClose}){
  const [sets,setSets]=useState(initialSets),[ids,setIds]=useState([]),[name,setName]=useState(''),[naming,setNaming]=useState(false),[completed,setCompleted]=useState(false),[dimensions,setDimensions]=useState({width:0,height:0}),[sort,setSort]=useState('ja'),[query,setQuery]=useState(''),[language,setLanguage]=useState('ja'),[listening,setListening]=useState(false),[transcript,setTranscript]=useState(''),[notice,setNotice]=useState(''),[recent,setRecent]=useState([]);
