@@ -12,6 +12,16 @@ try{
   const panel=page.locator('.tp-song-lines');
   const rows=page.locator('.tp-song-karaoke-line');
   await rows.first().waitFor();
+  assert.equal(await rows.count(),28);
+  assert.equal(await rows.first().locator('[lang=en]').count(),1);
+  assert.equal(await rows.first().locator('[lang=ja]').count(),1);
+  assert.equal(await page.locator('.tp-song-language').count(),0);
+  assert.equal(await page.getByRole('button',{name:'リピート'}).getAttribute('aria-pressed'),'true');
+  const globe=page.getByTestId('theme-photo-globe');
+  assert.equal(await globe.locator('img').count(),mobile?32:68);
+  await page.waitForFunction(()=>[...document.querySelectorAll('.tp-promo-tile img')].every(i=>i.complete&&i.naturalWidth>0),{},{timeout:25000});
+  const spot=page.getByTestId('theme-country-spotlight');
+  assert.equal(await spot.getAttribute('data-country'),'bo');
   const initial=await panel.evaluate(p=>({top:p.scrollTop,first:p.querySelector('.tp-song-karaoke-line').getBoundingClientRect().top-p.getBoundingClientRect().top}));
   assert.ok(initial.top<2&&initial.first<12,JSON.stringify(initial));
   await page.getByRole('button',{name:'再生',exact:true}).click();
@@ -27,6 +37,9 @@ try{
    return out;
   };
   const mid=await check(43.5,'TimePalette');
+  await page.waitForFunction(()=>document.querySelector('[data-testid="theme-country-spotlight"]')?.dataset.country==='fr',{},{timeout:12000});
+  assert.ok(await spot.locator('.tp-promo-country-photo').evaluate(i=>i.complete&&i.naturalWidth>0));
+  assert.equal(await spot.locator('.tp-promo-flag img').getAttribute('alt'),'フランスの国旗');
   await page.getByRole('button',{name:'歌詞を拡大'}).click();
   const expanded=await check(55.8,'Side by side');
   await page.getByRole('button',{name:'通常表示'}).click();
