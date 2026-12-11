@@ -1,7 +1,6 @@
-import {JOURNEY_STYLES,journeyStyleValid,journeyAreaReady} from '../../utils/journeyWizard.js';
+import {JOURNEY_STYLES,journeyStyleValid,journeyAreaReady,journeyMacroStep} from '../../utils/journeyWizard.js';
 import {JourneyWizardProgress,JourneyStyleChoices,JourneyAreaChoices} from './JourneyStyleWizard.jsx';
-import './journeyStyleWizard.css';
-import {DOMESTIC_JOURNEYS,normalizeJourneyCountry} from '../../utils/domesticJourney.js';
+import {normalizeJourneyCountry} from '../../utils/domesticJourney.js';
 import {JOURNEY_HEADINGS,normalizeJourneyHeading,headingMatches} from '../../utils/worldJourneyRoute.js';
 import {buildJourneyRoute} from '../../utils/worldGameStrategy.js';
 import {useEffect,useMemo,useState} from 'react';
@@ -55,6 +54,7 @@ import './journeyShowcase.css';
 import {useSetupViewportFit,useJourneyPromptFit} from './useWorldViewportFit.js';
 import './worldViewportFit.css';
 import JourneyCitySelect from './JourneyCitySelect.jsx';
+import './journeyStyleWizard.css';
 const ONLINE_ENDPOINT=import.meta.env.VITE_WORLD_BATTLE_API_URL||'';
 
 const MODES=[
@@ -332,8 +332,8 @@ export default function WorldGameHub({onBackHome,initialMode}){
  {(!game||game.mode!=='journey')&&<header className="wg-top"><button className="wg-back" onClick={game?exit:onBackHome}>← {game?'ゲーム設定':'ホーム'}</button><span>TIMEPALETTE / WORLD GAMES</span><div className="wg-top-actions"><button className="wg-back" onClick={fullscreen}>{full?'全画面解除':'⛶ 全画面'}</button><button className="wg-back" aria-pressed={sound} onClick={()=>{setUiSoundEnabled(!sound);setSound(!sound);}}> {sound?'🔊 効果音 ON':'🔇 効果音 OFF'}</button></div></header>}{fullNotice&&<div className="wg-full-notice" role="status" onClick={()=>setFullNotice('')}>{fullNotice}</div>}
  {!game?<><div className="wg-mode-splash"><img src={import.meta.env.BASE_URL+'world-activities/'+mode+'.webp'} alt=""/><div><span>LET'S PLAY</span><h1>{selectedMode.name}</h1><p>{selectedMode.desc}</p></div></div>
  
- {(mode!=='journey'||(playMode&&playMode!=='join'&&!roomLobby))&&<div className={"wg-overlay wg-setup-overlay"+(scopePopup?" jgw-overlay":"")}><section ref={setupFitRef} className={"wg-settings wg-wizard wg-guided-wizard wg-quick-wizard wg-quick-"+stepId+(mode==='journey'?' wg-journey-setup-v2':'')+(scopePopup?' jgw-popup':'')} role="dialog" aria-modal="true" aria-label={selectedMode.name+' の設定'}><header className="wg-wizard-head">{scopePopup?<><div className="jgw-brand"><span aria-hidden="true">🌐</span> World Journey 設定</div><button className="jgw-close" type="button" aria-label="設定を閉じる" onClick={onBackHome}>×</button></>:<><div><small>{selectedMode.name} · STEP {step+1} / {wizardSteps.length}</small><h2>{currentStep.icon} {currentStep.title}</h2><p className="ws-step-description">{currentStep.desc}</p></div>{mode==='journey'&&lastStep&&<div className="wj-departure-art"><JourneyDepartureArt/><JourneyMascot id="globie" hero/><JourneyMascot id="piratto" hero/><JourneyMascot id="moai" hero/></div>}{mode==='journey'&&['rules','travel'].includes(stepId)&&<span className="wj-setup-page">設定ページ {stepId==='rules'?1:2} / 2</span>}<button className="wg-back" onClick={onBackHome}>× ホーム</button></>}</header>
- {mode==='journey'&&<JourneyWizardProgress stepId={stepId}/>}<div className="wg-guided-progress" role="progressbar" aria-label="設定の進み具合" aria-valuenow={step+1} aria-valuemin={1} aria-valuemax={wizardSteps.length}><i style={{width:(step+1)/wizardSteps.length*100+'%'}}/></div>
+ {(mode!=='journey'||(playMode&&playMode!=='join'&&!roomLobby))&&<div className={"wg-overlay wg-setup-overlay"+(scopePopup?" jgw-overlay":"")}><section ref={setupFitRef} className={"wg-settings wg-wizard wg-guided-wizard wg-quick-wizard wg-quick-"+stepId+(mode==='journey'?' wg-journey-setup-v2':'')+(scopePopup?' jgw-popup':'')} role="dialog" aria-modal="true" aria-label={selectedMode.name+' の設定'}><header className="wg-wizard-head">{scopePopup?<><div className="jgw-brand"><span aria-hidden="true">🌐</span> World Journey 設定</div><button className="jgw-close" type="button" aria-label="設定を閉じる" onClick={onBackHome}>×</button></>:<><div><small>{selectedMode.name} · STEP {mode==='journey'?journeyMacroStep(stepId):step+1} / {mode==='journey'?4:wizardSteps.length}</small><h2>{currentStep.icon} {currentStep.title}</h2><p className="ws-step-description">{currentStep.desc}</p></div>{mode==='journey'&&lastStep&&<div className="wj-departure-art"><JourneyDepartureArt/><JourneyMascot id="globie" hero/><JourneyMascot id="piratto" hero/><JourneyMascot id="moai" hero/></div>}{mode==='journey'&&['rules','travel'].includes(stepId)&&<span className="wj-setup-page">設定ページ {stepId==='rules'?1:2} / 2</span>}<button className="wg-back" onClick={onBackHome}>× ホーム</button></>}</header>
+ {mode==='journey'?<JourneyWizardProgress stepId={stepId}/>:<div className="wg-guided-progress" role="progressbar" aria-label="設定の進み具合" aria-valuenow={step+1} aria-valuemin={1} aria-valuemax={wizardSteps.length}><i style={{width:(step+1)/wizardSteps.length*100+'%'}}/></div>}
  <div className="wg-wizard-body wg-guided-body" key={stepId}>
  {stepId==='region'&&mode!=='journey'&&<><QuizSourceSelect lists={quizLists} sourceId={sourceId} onChange={chooseQuizSource} poolCount={pool.length}/>{sourceId&&mode==='shuffle'&&<label className="mql-source">出題順<select value={quizOrder} onChange={e=>setQuizOrder(e.target.value)}><option value="random">ランダム</option><option value="registered">リストの登録順</option></select></label>}</>}
  {!initialMode&&stepId==='region'&&<label className="wg-label">ゲーム<select value={mode} onChange={e=>setMode(e.target.value)}>{MODES.map(m=><option key={m.id} value={m.id}>{m.name}</option>)}</select></label>}
