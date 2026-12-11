@@ -196,6 +196,208 @@ export const domesticCityMedia={
       "date": "2006-06-13",
       "caption": "チチカカ湖畔に広がるコパカバーナの町。"
     }
+  },
+  "jp-dom-furano": {
+    "video": {
+      "id": "CHlhpwMIR7M",
+      "title": "富良野の農産物と食文化",
+      "creator": "函館食べ歩き【北海道旅グルメ】",
+      "description": "富良野チーズ工房、フラノマルシェ、周辺の農園と美瑛を巡る旅行Vlog。",
+      "start": 0,
+      "end": 0
+    }
+  },
+  "jp-dom-hakodate": {
+    "video": {
+      "id": "T0PoQSwJadA",
+      "title": "函館の歴史と港町の風景",
+      "creator": "Yoshitabi",
+      "description": "五稜郭公園、八幡坂、金森赤レンガ倉庫、函館山展望台の章。",
+      "start": 51,
+      "end": 128
+    }
+  },
+  "jp-dom-hiraisumi": {
+    "photo": {
+      "filename": "Chusonji_temple_-_panoramio.jpg",
+      "hash": "e1",
+      "width": 960,
+      "credit": "MAKIKO OMOKAWA",
+      "license": "CC BY-SA 3.0",
+      "date": "2009-05-04",
+      "caption": "岩手県平泉町の中尊寺。"
+    }
+  },
+  "jp-dom-okazaki": {
+    "photo": {
+      "filename": "Okazaki-Castle.jpg",
+      "hash": "ba",
+      "width": 960,
+      "credit": "Bruno Ramos Uehara",
+      "license": "CC BY-SA 4.0",
+      "date": "2021-03-02",
+      "caption": "愛知県岡崎市の岡崎城の裏側から見た天守。"
+    }
+  },
+  "jp-dom-takachiho": {
+    "photo": {
+      "filename": "Takachiho-gorge.jpg",
+      "hash": "2b",
+      "width": 960,
+      "credit": "Takasunrise0921",
+      "license": "CC BY 2.5",
+      "date": "2005-12-27",
+      "caption": "宮崎県高千穂町の高千穂峡と真名井の滝。"
+    }
+  },
+  "jp-dom-yakushima": {
+    "photo": {
+      "filename": "Port_of_Miyanoura,_Yakushima.jpg",
+      "hash": "4c",
+      "width": 960,
+      "credit": "Yasu",
+      "license": "CC BY-SA 3.0",
+      "date": "2010-09-03",
+      "caption": "鹿児島県屋久島町の宮之浦港。島と本土を結ぶ海の玄関口。"
+    }
+  },
+  "np-dom-jumla": {
+    "photo": {
+      "filename": "Welcome_to_Jumla._This_is_the_main_street._Right_Airport._-_panoramio.jpg",
+      "hash": "79",
+      "width": 960,
+      "credit": "Sergey Pashko",
+      "license": "CC BY 3.0",
+      "date": "2014-07-31",
+      "caption": "ジュムラ（チャンダンナート）の中心街。右手に空港がある通り。"
+    }
+  },
+  "np-dom-tansen": {
+    "photo": {
+      "filename": "Tansen_2,_Palpa,_Nepal.jpg",
+      "hash": "b9",
+      "width": 960,
+      "credit": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "date": "2007-11-21",
+      "caption": "ネパール・パルパ郡のタンセンの風景。"
+    }
+  },
+  "np-dom-gorkha": {
+    "photo": {
+      "filename": "Gorkha_town_-_panoramio.jpg",
+      "hash": "a1",
+      "width": 960,
+      "credit": "Nirmal Raj Joshi",
+      "license": "CC BY-SA 3.0",
+      "date": "2009-04-25",
+      "caption": "ゴルカの町の風景。"
+    }
+  },
+  "np-dom-sauraha": {
+    "video": {
+      "id": "1bYoozWM4Vw",
+      "title": "サウラハの街歩き（2025）",
+      "creator": "Walking Firiri",
+      "description": "チトワン国立公園に近いサウラハの道路や町並みを巡る4K映像。",
+      "start": 0,
+      "end": 0
+    }
+  },
+  "np-dom-janakpur": {
+    "video": {
+      "id": "2_aQftGkfdw",
+      "title": "ジャナクプルの市場と寺院への道",
+      "creator": "Walking Firiri",
+      "description": "ラマナンド広場からジャナキ寺院へ向かう市場と街路の4K散策映像。",
+      "start": 0,
+      "end": 0
+    }
+  },
+  "np-dom-lukla": {
+    "photo": {
+      "filename": "Lukla_town.jpg",
+      "hash": "74",
+      "width": 960,
+      "credit": "Sgroey",
+      "license": "CC BY-SA 4.0",
+      "date": "2007-08-09",
+      "caption": "ヒマラヤ登山の玄関口の一つ、ルクラの町。"
+    }
+  },
+  "bo-dom-sajama": {
+    "photo": {
+      "filename": "Pueblo_Sajama.jpg",
+      "hash": "b7",
+      "width": 960,
+      "credit": "Rubí Y. Oliver Salazar",
+      "license": "CC BY-SA 4.0",
+      "date": "2016-01-20",
+      "caption": "サハマ村の小広場と背後の雪をいただくサハマ山。"
+    }
+  },
+  "bo-dom-colchani": {
+    "photo": {
+      "filename": "Colchani_salt_factory_-_3388695726.jpg",
+      "hash": "2b",
+      "width": 960,
+      "credit": "wallygrom",
+      "license": "CC BY-SA 2.0",
+      "date": "1999-03-23",
+      "caption": "コルチャニ村の塩工場で、ろうそくの熱を使って塩の袋を閉じる作業（1999年撮影）。"
+    }
+  },
+  "bo-dom-tarabuco": {
+    "photo": {
+      "filename": "Tarabuco_market.jpg",
+      "hash": "3e",
+      "width": 960,
+      "credit": "Jenni Frog（原写真）",
+      "license": "CC BY 2.0",
+      "date": "2010-04-26",
+      "caption": "タラブコの市場。日付は派生画像の登録情報による。"
+    }
+  },
+  "bo-dom-samaipata": {
+    "photo": {
+      "filename": "Samaipata,_Bolivia.jpg",
+      "hash": "40",
+      "width": 960,
+      "credit": "Madereugeneandrew",
+      "license": "CC BY-SA 4.0",
+      "date": "2016-03-16",
+      "caption": "エル・サウセの山から見下ろすサマイパタの町。"
+    }
+  },
+  "bo-dom-torotoro": {
+    "photo": {
+      "filename": "Geoparque_Torotoro_Potosi-Bolivia.jpg",
+      "hash": "2b",
+      "width": 960,
+      "credit": "Freddy Jhonny Contreras Huanca",
+      "license": "CC BY-SA 4.0",
+      "date": "2020-04-26",
+      "caption": "トロトロ周辺のジオパークの地形。市街地ではなく周辺の自然景観。"
+    },
+    "video": {
+      "id": "JUhlY0vscOk",
+      "title": "トロトロ国立公園の渓谷を巡る",
+      "creator": "TheBolivianTraveler",
+      "description": "ボリビアの制作者によるトロトロ国立公園の旅行Vlog。",
+      "start": 0,
+      "end": 0
+    }
+  },
+  "bo-dom-rurrenabaque": {
+    "photo": {
+      "filename": "Rurrenabaque_ciudad.jpg",
+      "hash": "18",
+      "width": 960,
+      "credit": "Rodrigo Mariaca",
+      "license": "CC BY-SA 4.0",
+      "date": "2017-03-04",
+      "caption": "ラ・クルス展望台から見たルレナバケとベニ川。対岸はサン・ブエナベントゥラ。"
+    }
   }
 };
 export function photoInfo(photo){if(!photo)return null;const name=encodeURIComponent(photo.filename),licensePath=photo.license.includes('BY-SA')?'by-sa':'by',version=photo.license.split(' ').at(-1);return {...photo,sourceUrl:'https://commons.wikimedia.org/wiki/File:'+name,remoteUrl:'https://upload.wikimedia.org/wikipedia/commons/'+photo.hash[0]+'/'+photo.hash+'/'+name,thumbUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/'+photo.hash[0]+'/'+photo.hash+'/'+name+'/960px-'+name,licenseUrl:'https://creativecommons.org/licenses/'+licensePath+'/'+version+'/',localPath:'journey-city-media/'+photo.hash+'-'+name};}
