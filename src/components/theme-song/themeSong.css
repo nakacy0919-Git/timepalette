@@ -121,4 +121,5 @@
 .tp-song-karaoke-line.is-past p[lang=en]{color:#a0cbdc}
 .tp-song-karaoke-line.is-past p[lang=ja]{color:#9bb9ca}
 .tp-song-lines[data-language=ja] .tp-song-karaoke-line.is-current p[lang=ja]{font-weight:750}
-@media(max-width:650px){.tp-song-karaoke-line{padding:6px 7px}@media(prefers-reduced-motion:reduce){.tp-song-karaoke-line{transition:none}}
+@media(max-width:650px){.tp-song-karaoke-line{padding:6px 7px}.tp-song-karaoke-line.is-new-stanza{margin-top:10px}}
+@media(prefers-reduced-motion:reduce){.tp-song-karaoke-line{transition:none}}
