@@ -16,6 +16,13 @@ try{
   const open=async()=>{await page.getByRole('button',{name:'ツール',exact:true}).click();await page.getByRole('button',{name:/My Quiz List/}).click();await page.locator('.mql-shell').waitFor();};
   await open();
   assert.ok(await page.getByPlaceholder('問題文・国名・選択肢・解説・ID').isVisible());
+  await page.getByRole('group',{name:'対象学年',exact:true}).getByRole('button',{name:'小学生',exact:true}).click();
+  await page.getByRole('group',{name:'小学校の学年区分'}).getByRole('button',{name:'小1〜3年'}).click();
+  assert.ok(await page.locator('.mql-card').count()>0,'lower primary pool');
+  assert.ok(await page.locator('.mql-card-prompt ruby').count()>0,'mixed script with actual ruby');
+  await page.getByRole('group',{name:'小学校の学年区分'}).getByRole('button',{name:'小4〜6年'}).click();
+  assert.ok(await page.locator('.mql-card').count()>0,'upper primary pool');
+  await page.getByRole('group',{name:'対象学年',exact:true}).getByRole('button',{name:'すべて',exact:true}).click();
   await page.getByRole('button',{name:'国を指定'}).click();await page.getByLabel('国・地域名を検索').fill('ネパール');
   await page.getByLabel('国・地域',{exact:true}).selectOption('np');
   await page.getByRole('button',{name:/ネパール.*を解除/}).click();
