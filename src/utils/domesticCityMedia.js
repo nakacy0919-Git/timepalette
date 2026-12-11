@@ -713,6 +713,17 @@ export const domesticCityMedia={
         "caption": "旧高千穂鉄道の高千穂駅。観光鉄道として活用される旧路線の学習資料。",
         "theme": "transport"
       }
+    ],
+    "extraVideos": [
+      {
+        "id": "ZjHTRGc-zzs",
+        "title": "高千穂の観光鉄道と流しそうめん",
+        "creator": "linyi",
+        "description": "高千穂のあまてらす鉄道と流しそうめんの章。投稿者の章情報に基づく。",
+        "start": 1315,
+        "end": 1444,
+        "theme": "food"
+      }
     ]
   },
   "jp-dom-yakushima": {
@@ -734,6 +745,28 @@ export const domesticCityMedia={
         "start": 384,
         "end": 684,
         "theme": "transport"
+      }
+    ],
+    "extraPhotos": [
+      {
+        "filename": "Fried_flying_fish.jpg",
+        "hash": "ca",
+        "width": 960,
+        "credit": "Josh Berglund",
+        "license": "CC BY 2.0",
+        "date": "2009-06-15",
+        "caption": "屋久島の旅館で提供されたトビウオの揚げ物。家庭料理そのものではなく、地域の食材と調理の例。",
+        "theme": "food"
+      },
+      {
+        "filename": "Flying_fish_sashimi_at_JR_Hotel_Yakushima.jpg",
+        "hash": "9d",
+        "width": 960,
+        "credit": "Grendelkhan",
+        "license": "CC BY-SA 3.0",
+        "date": "2018-04-23（EXIF）",
+        "caption": "屋久島のホテルで提供されたトビウオの刺身。島の食文化を考える資料。",
+        "theme": "food"
       }
     ]
   },
@@ -833,7 +866,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 3.0",
       "date": "2009-04-25",
       "caption": "ゴルカの町の風景。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Gorkha,_St_Joseph_School_and_statium.JPG",
+        "hash": "38",
+        "width": 960,
+        "credit": "Grentidez",
+        "license": "CC BY-SA 4.0",
+        "date": "2017年",
+        "caption": "ゴルカの町の入口より手前に位置するセント・ジョセフ学校と運動場。",
+        "theme": "education"
+      }
+    ]
   },
   "np-dom-sauraha": {
     "video": {
@@ -843,7 +888,40 @@ export const domesticCityMedia={
       "description": "チトワン国立公園に近いサウラハの道路や町並みを巡る4K映像。",
       "start": 0,
       "end": 0
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Village_Scene_with_Cattle_Pen_-_Sauraha_(Chitwan_National_Park)_-_Nepal_(13911709293).jpg",
+        "hash": "93",
+        "width": 960,
+        "credit": "Adam Jones",
+        "license": "CC BY-SA 2.0",
+        "date": "2014-04-16",
+        "caption": "サウラハの牛の囲いがある村の風景。住居と家畜の関係を観察しよう。",
+        "theme": "agriculture"
+      },
+      {
+        "filename": "Sauraha-036.JPG",
+        "hash": "8c",
+        "width": 960,
+        "credit": "Sigismund von Dobschütz (Seeteufel)",
+        "license": "CC BY-SA 3.0",
+        "date": "2007-03",
+        "caption": "サウラハのタルーの村。2007年の歴史記録。",
+        "theme": "life"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "qxeRfnZCaX0",
+        "title": "サウラハの村を歩く",
+        "creator": "Regarde où on est",
+        "description": "投稿者の説明によると、田んぼ、タルーの伝統住宅、村の通りを散策する映像。",
+        "start": 0,
+        "end": 0,
+        "theme": "life"
+      }
+    ]
   },
   "np-dom-janakpur": {
     "video": {
@@ -1011,7 +1089,39 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2016-03-16",
       "caption": "エル・サウセの山から見下ろすサマイパタの町。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "The_Market_(El_Mercado),_Samaipata,_Bolivia.jpg",
+        "hash": "93",
+        "width": 960,
+        "credit": "Madereugeneandrew",
+        "license": "CC BY-SA 4.0",
+        "date": "2016-03-13",
+        "caption": "サマイパタの市場と通りに並ぶ店。地域の商業を学ぶ資料。",
+        "theme": "life"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "aZMVpE4f0hA",
+        "title": "山間の町サマイパタを訪ねる",
+        "creator": "Caminando el Mundo",
+        "description": "2023年9月撮影。サンタクルスからサマイパタを訪問する旅行Vlog。",
+        "start": 0,
+        "end": 0,
+        "theme": "life"
+      },
+      {
+        "id": "fhi63slpBS4",
+        "title": "サマイパタの街路から",
+        "creator": "Roberto Viajero Vlogs",
+        "description": "2024年12月公開の街路からのライブ配信アーカイブ。授業前の内容確認が必要。",
+        "start": 0,
+        "end": 0,
+        "theme": "life"
+      }
+    ]
   },
   "bo-dom-torotoro": {
     "photo": {
@@ -1074,7 +1184,40 @@ export const domesticCityMedia={
       "description": "鶴ヶ城、御薬園、飯盛山、武家屋敷を歩く4K映像。",
       "start": 20,
       "end": 1347
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Aizuwakamatsu_Station_01.jpg",
+        "hash": "42",
+        "width": 960,
+        "credit": "ノボホショコロトソ",
+        "license": "CC BY 4.0",
+        "date": "2026-08-21",
+        "caption": "JR会津若松駅の駅舎。地方都市の鉄道交通を観察する資料。",
+        "theme": "transport"
+      },
+      {
+        "filename": "Platform_of_Aizuwakamatsu_Station_01.jpg",
+        "hash": "18",
+        "width": 960,
+        "credit": "ノボホショコロトソ",
+        "license": "CC BY 4.0",
+        "date": "2026-08-21",
+        "caption": "会津若松駅のプラットホーム。通学・通勤を支える交通設備を考えよう。",
+        "theme": "transport"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "gMQh7nQIHGw",
+        "title": "会津若松のソースカツ丼",
+        "creator": "A 40s Man's Life in Japan",
+        "description": "会津の郷土料理ソースカツ丼の章。投稿者の章情報に基づく。",
+        "start": 876,
+        "end": 977,
+        "theme": "food"
+      }
+    ]
   },
   "jp-dom-nikko": {
     "video": {
@@ -1084,7 +1227,19 @@ export const domesticCityMedia={
       "description": "東武日光駅から神橋、輪王寺、東照宮を巡る街歩き。",
       "start": 539,
       "end": 1288
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Tobu-Nikko_station,_Nikko_Town,_Japan.jpg",
+        "hash": "d1",
+        "width": 960,
+        "credit": "Joli Rumi",
+        "license": "CC BY-SA 4.0",
+        "date": "2025-11-02",
+        "caption": "東武日光駅。山間地域と都市を結ぶ鉄道の玄関口。",
+        "theme": "transport"
+      }
+    ]
   },
   "jp-dom-kamakura": {
     "video": {
@@ -1158,7 +1313,19 @@ export const domesticCityMedia={
       "description": "河口湖駅から湖と町の裏通りを歩き、ロープウェイ付近へ向かう映像。",
       "start": 0,
       "end": 0
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Kawaguchiko_Station_20140310.JPG",
+        "hash": "d3",
+        "width": 960,
+        "credit": "そらみみ",
+        "license": "CC BY-SA 3.0",
+        "date": "2014-03-10",
+        "caption": "河口湖駅の駅舎。2014年撮影の記録。",
+        "theme": "transport"
+      }
+    ]
   },
   "jp-dom-koyasan": {
     "photo": {
@@ -1192,7 +1359,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 3.0",
       "date": "2011-07-19",
       "caption": "ネパール西部カイラリ郡、ダンガディの風景。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Rana_Tharu_House.jpg",
+        "hash": "9d",
+        "width": 960,
+        "credit": "Gaurav Dhwaj Khadka",
+        "license": "CC BY-SA 4.0",
+        "date": "2022-12-10",
+        "caption": "西部タライ平原のラナ・タルーの伝統住宅。撮影地点はダンガディ北西の周辺地域（28.787303, 80.374676）で、市街地ではない。",
+        "theme": "life"
+      }
+    ]
   },
   "np-dom-nepalgunj": {
     "photo": {
@@ -1569,7 +1748,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2016-03-03",
       "caption": "セロ・デ・ラ・クルスから見たトゥピサの町の全景。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "UE_Santa_Ana_Tupiza.jpg",
+        "hash": "17",
+        "width": 960,
+        "credit": "Noelia Saiquita",
+        "license": "CC BY-SA 4.0",
+        "date": "2019-09-30",
+        "caption": "トゥピサのサンタ・アナ教育施設。校舎・教育環境の比較資料。",
+        "theme": "education"
+      }
+    ]
   },
   "bo-dom-tarija": {
     "photo": {
@@ -1768,7 +1959,29 @@ export const domesticCityMedia={
       "license": "CC BY-SA 3.0",
       "date": "2008-08-12",
       "caption": "サンタクルス県コンセプシオンの教会。チキトスのイエズス会伝道施設群の一部。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Calle_de_Concepción,_Santa_Cruz.jpg",
+        "hash": "5a",
+        "width": 960,
+        "credit": "Carlillasa",
+        "license": "CC BY-SA 4.0",
+        "date": "2024-06-17",
+        "caption": "サンタクルス県コンセプシオンの通り。地域の日常生活を考えよう。",
+        "theme": "life"
+      },
+      {
+        "filename": "Máscaras_chiquitanas_de_Concepción,_SantaCruz_-_Bolivia.jpg",
+        "hash": "43",
+        "width": 960,
+        "credit": "Jhumeluvi",
+        "license": "CC BY-SA 4.0",
+        "date": "2024-09-15",
+        "caption": "コンセプシオンのチキタノの仮面。地域の伝統工芸。",
+        "theme": "industry"
+      }
+    ]
   }
 };
 export function photoInfo(photo){if(!photo)return null;const name=encodeURIComponent(photo.filename),licensePath=photo.license.includes('BY-SA')?'by-sa':'by',version=photo.license.split(' ').at(-1);return {...photo,sourceUrl:'https://commons.wikimedia.org/wiki/File:'+name,remoteUrl:'https://upload.wikimedia.org/wikipedia/commons/'+photo.hash[0]+'/'+photo.hash+'/'+name,thumbUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/'+photo.hash[0]+'/'+photo.hash+'/'+name+'/960px-'+name,licenseUrl:photo.license==='CC0 1.0'?'https://creativecommons.org/publicdomain/zero/1.0/':'https://creativecommons.org/licenses/'+licensePath+'/'+version+'/',localPath:'journey-city-media/'+photo.hash+'-'+name};}
