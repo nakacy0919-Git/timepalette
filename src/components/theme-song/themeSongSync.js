@@ -13,3 +13,12 @@ export function lyricAt(cues,time){
  const cue=cues[lo];
  return {index:lo,progress:Math.min(1,Math.max(0,(time-cue.start)/(cue.end-cue.start))),singing:time<cue.end};
 }
+
+// A scroll target uses the actual rendered row midpoint, including wrapped bilingual lines.
+export function centeredScrollTarget(scrollTop,rowTop,rowHeight,viewportHeight,scrollHeight){
+ const max=Math.max(0,scrollHeight-viewportHeight);
+ return Math.max(0,Math.min(max,scrollTop+rowTop+rowHeight/2-viewportHeight/2));
+}
+export function edgeSpacerHeight(viewportHeight,rowHeight){
+ return Math.max(0,Math.ceil((viewportHeight-rowHeight)/2));
+}

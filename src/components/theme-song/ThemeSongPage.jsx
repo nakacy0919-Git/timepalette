@@ -1,21 +1,22 @@
-import {useEffect,useMemo,useRef,useState} from 'react';
+import {useEffect,useLayoutEffect,useMemo,useRef,useState} from 'react';
 import {ArrowLeft,Music2,Repeat,RotateCcw,Play,Pause,Volume2,Globe2,Maximize,Minimize} from 'lucide-react';
 import logo from '../../assets/branding/timepalette_global_adventure_logo.png';
 import background from '../../assets/opening/timepalette_opening_background.png';
 import theme from '../../assets/audio/timepalette_theme.mp3';
 import {mascots} from './themeSongData.js';
-import {lyricLines,recordingCues,lyricAt} from './themeSongSync.js';
+import {lyricLines,recordingCues,lyricAt,centeredScrollTarget,edgeSpacerHeight} from './themeSongSync.js';
 import './themeSong.css';
 
 const timeText=n=>Number.isFinite(n)?Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0'):'0:00';
 export default function ThemeSongPage({onBackHome}){
- const audio=useRef(null),panel=useRef(null),lineRefs=useRef([]),manualUntil=useRef(0);
+ const audio=useRef(null),panel=useRef(null),lineRefs=useRef([]),instantCenter=useRef(true);
  const [playing,setPlaying]=useState(false),[position,setPosition]=useState(0),[duration,setDuration]=useState(0);
  const [loop,setLoop]=useState(false),[speed,setSpeed]=useState(1),[volume,setVolume]=useState(.8);
  const [language,setLanguage]=useState('both'),[large,setLarge]=useState(false),[error,setError]=useState('');
  const cues=useMemo(()=>recordingCues(duration),[duration]);
  const {index:active,progress,singing}=lyricAt(cues,position);
- const focusIndex=Math.min(active,lyricLines.length-1);
+ const focusIndex=Math.max(0,Math.min(active,lyricLines.length-1));
+ const [centerRequest,setCenterRequest]=useState(0);
  useEffect(()=>{const a=audio.current;return()=>a?.pause();},[]);
  useEffect(()=>{
   if(!playing)return;
@@ -23,18 +24,41 @@ export default function ThemeSongPage({onBackHome}){
   const tick=now=>{if(now-last>=40){last=now;if(audio.current)setPosition(audio.current.currentTime);}frame=requestAnimationFrame(tick);};
   frame=requestAnimationFrame(tick);return()=>cancelAnimationFrame(frame);
  },[playing]);
- useEffect(()=>{
-  const scroller=panel.current,row=lineRefs.current[focusIndex];
-  if(!scroller||!row||Date.now()<manualUntil.current)return;
-  const r=row.getBoundingClientRect(),p=scroller.getBoundingClientRect();
-  if(r.top>=p.top+12&&r.bottom<=p.bottom-12)return;
-  scroller.scrollTo({top:Math.max(0,scroller.scrollTop+r.top-p.top-scroller.clientHeight*.25),behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
- },[focusIndex,language,large,playing]);
- const holdScroll=()=>{manualUntil.current=Date.now()+5000;};
+ // Center each lyric at its audio cue, not just when it approaches the viewport edge.
+ // The edge spacers make the very first and last lyric centerable as well.
+ useLayoutEffect(()=>{
+  const scroller=panel.current,row=lineRefs.current[focusIndex],first=lineRefs.current[0],last=lineRefs.current[lyricLines.length-1];
+  if(!scroller||!row||!first||!last)return;
+  const size=()=>[scroller.clientWidth,scroller.clientHeight,first.offsetHeight,last.offsetHeight,row.offsetHeight].join(':');
+  let geometry=size();
+  const center=animate=>{
+   const height=scroller.clientHeight;
+   if(height<=0)return;
+   scroller.style.setProperty('--song-leading-space',edgeSpacerHeight(height,first.offsetHeight)+'px');
+   scroller.style.setProperty('--song-trailing-space',edgeSpacerHeight(height,last.offsetHeight)+'px');
+   const r=row.getBoundingClientRect(),p=scroller.getBoundingClientRect();
+   const top=centeredScrollTarget(scroller.scrollTop,r.top-p.top-scroller.clientTop,r.height,height,scroller.scrollHeight);
+   const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+   if(Math.abs(scroller.scrollTop-top)>.5)scroller.scrollTo({top,behavior:animate&&!reduced?'smooth':'instant'});
+  };
+  center(playing&&!instantCenter.current);
+  instantCenter.current=false;
+  const observer=typeof ResizeObserver==='undefined'?null:new ResizeObserver(()=>{
+   const next=size();
+   if(next!==geometry){geometry=next;center(false);}
+  });
+  observer?.observe(scroller);
+  observer?.observe(first);
+  observer?.observe(last);
+  observer?.observe(row);
+  const onResize=()=>{geometry=size();center(false);};
+  window.addEventListener('resize',onResize);
+  return()=>{observer?.disconnect();window.removeEventListener('resize',onResize);};
+ },[focusIndex,language,large,playing,centerRequest]);
 
  useEffect(()=>{const onKey=e=>{if(e.key==='Escape')setLarge(false);};window.addEventListener('keydown',onKey);return()=>window.removeEventListener('keydown',onKey);},[]);
- const toggle=async()=>{const a=audio.current;if(!a)return;if(!a.paused){a.pause();return;}try{manualUntil.current=0;setError('');await a.play();}catch{setError('再生できませんでした。もう一度再生ボタンを押してください。');}};
- const seek=n=>{manualUntil.current=0;const a=audio.current;if(a&&Number.isFinite(a.duration)){a.currentTime=Math.max(0,Math.min(n,a.duration));setPosition(a.currentTime);}};
+ const toggle=async()=>{const a=audio.current;if(!a)return;if(!a.paused){a.pause();return;}try{instantCenter.current=true;setCenterRequest(v=>v+1);setError('');await a.play();}catch{setError('再生できませんでした。もう一度再生ボタンを押してください。');}};
+ const seek=n=>{instantCenter.current=true;setCenterRequest(v=>v+1);const a=audio.current;if(a&&Number.isFinite(a.duration)){a.currentTime=Math.max(0,Math.min(n,a.duration));setPosition(a.currentTime);}};
  return <div className="tp-song" style={{'--tp-song-bg':'url('+background+')'}}>
   <header className="tp-song-header">
    <button type="button" onClick={onBackHome} className="tp-song-back"><ArrowLeft size={19}/> ホーム</button>
@@ -66,7 +90,8 @@ export default function ThemeSongPage({onBackHome}){
    <section className={'tp-song-lyrics'+(large?' is-large':'')} aria-label="歌詞">
     <div className="tp-song-lyrics-head"><h2><Music2 size={22}/> Lyrics <small>歌詞</small></h2><button type="button" onClick={()=>setLarge(v=>!v)} aria-label={large?'通常表示':'歌詞を拡大'}>{large?<Minimize size={19}/>:<Maximize size={19}/>}<span>{large?'戻る':'拡大'}</span></button></div>
     <div className="tp-song-language" aria-label="歌詞の表示言語">{[['both','EN + 日本語'],['en','English'],['ja','日本語']].map(([id,label])=><button type="button" key={id} aria-pressed={language===id} onClick={()=>setLanguage(id)}>{label}</button>)}</div>
-    <div ref={panel} className="tp-song-lines" tabIndex={0} aria-label="歌詞を上下にスクロール" data-language={language} onWheel={holdScroll} onTouchStart={holdScroll} onPointerDown={holdScroll}>
+    <div ref={panel} className="tp-song-lines" tabIndex={0} aria-label="歌詞を上下にスクロール" data-language={language}>
+     <div className="tp-song-edge-space tp-song-edge-start" aria-hidden="true"/>
      {lyricLines.map(({en,ja,section},i)=>{
       const current=i===active&&singing;
       const past=i<active||(i===active&&!singing);
@@ -75,6 +100,7 @@ export default function ThemeSongPage({onBackHome}){
        {language!=='ja'&&<p lang="en"><span>{en}</span></p>}{language!=='en'&&<p lang="ja">{ja}</p>}
       </div>;
      })}
+     <div className="tp-song-edge-space tp-song-edge-end" aria-hidden="true"/>
     </div>
     <div className="tp-song-footer">Explore. Learn. Connect. <span>世界は、もっと近くなる。</span></div>
    </section>

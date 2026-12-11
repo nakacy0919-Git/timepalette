@@ -123,3 +123,9 @@
 .tp-song-lines[data-language=ja] .tp-song-karaoke-line.is-current p[lang=ja]{font-weight:750}
 @media(max-width:650px){.tp-song-karaoke-line{padding:6px 7px}.tp-song-karaoke-line.is-new-stanza{margin-top:10px}}
 @media(prefers-reduced-motion:reduce){.tp-song-karaoke-line{transition:none}}
+
+/* Keep the sung line centered from the first cue through the final cue. */
+.tp-song-lines{overflow-anchor:none;scroll-behavior:auto}
+.tp-song-edge-space{display:block;width:100%;pointer-events:none;user-select:none;flex:none}
+.tp-song-edge-start{height:var(--song-leading-space,0px)}
+.tp-song-edge-end{height:var(--song-trailing-space,0px)}
