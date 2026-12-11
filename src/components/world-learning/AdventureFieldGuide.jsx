@@ -26,9 +26,10 @@ export default function AdventureFieldGuide({countryCode,countryName,level}){
  const [imageFailed,setImageFailed]=useState(false);
  const [notice,setNotice]=useState('');
  const [mapVisible,setMapVisible]=useState(true);
+ const [category,setCategory]=useState('all');
  const heading=useRef(null);
  const chapter=chapters[index];
- const photo=chapter&&getGeography197Photos(countryCode)[chapter.photo];
+ const photo=chapter&&chapter.photo!==null?getGeography197Photos(countryCode)[chapter.photo]:null;
  useEffect(()=>{if(index>=0)heading.current?.focus({preventScroll:true});},[index,stage]);
  useEffect(()=>()=>{if('speechSynthesis' in window)window.speechSynthesis.cancel();},[level,readingLanguage]);
  if(!chapters.length)return null;
@@ -50,7 +51,7 @@ export default function AdventureFieldGuide({countryCode,countryName,level}){
   utterance.lang=lang==='en'?'en-US':'ja-JP';window.speechSynthesis.speak(utterance);
  };
  const stop=()=>{if('speechSynthesis' in window)window.speechSynthesis.cancel();};
- const changeChapter=i=>{stop();start(i);};
+ const changeChapter=i=>{stop();if(category!=='all'&&chapters[i]?.domain!==category)setCategory('all');start(i);};
  const close=()=>{stop();setIndex(-1);};
  return <section aria-label="冒険学習ガイド" className="mb-5 overflow-hidden rounded-3xl border border-slate-200 bg-[#f8faf9]">
   <header className="flex flex-wrap items-center gap-3 bg-[#183d58] px-4 py-4 text-white md:px-6">
@@ -61,7 +62,14 @@ export default function AdventureFieldGuide({countryCode,countryName,level}){
    <progress className="mb-4 h-2 w-full accent-teal-700" aria-label="冒険ガイドの学習進捗" value={chapters.filter(c=>done.includes(c.id)).length} max={chapters.length}/>
    <div className="mb-2 flex justify-end"><button type="button" aria-expanded={mapVisible} aria-controls="tp-field-guide-map" onClick={()=>setMapVisible(v=>!v)} className="min-h-11 rounded-lg border border-slate-300 bg-white px-3 text-sm font-bold text-slate-700">{mapVisible?'地図を折りたたむ':'冒険マップを開く'}</button></div>
    <div id="tp-field-guide-map" hidden={!mapVisible}><AdventureFieldMap countryCode={countryCode} chapters={chapters} completed={done} active={index} onSelect={i=>{if(i!==index)changeChapter(i);}}/></div>
-   <nav aria-label="冒険の地点" className="mb-4 grid gap-2 sm:grid-cols-2">{chapters.map((c,i)=><button key={c.id} type="button" onClick={()=>changeChapter(i)} aria-current={index===i?'step':undefined} className={'flex min-h-16 items-center gap-3 rounded-2xl border p-3 text-left '+(index===i?'border-teal-700 bg-teal-50':'border-slate-200 bg-white')}><span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-slate-100 text-slate-700">{done.includes(c.id)?<CheckCircle2 className="text-teal-700" size={22}/>:String(i+1).padStart(2,'0')}</span><span className="min-w-0"><span className="block text-xs text-slate-600">{c.place} · {MISSION_DOMAINS.find(d=>d.id===c.domain)?.labelJa}</span><strong className="block text-slate-900">{c.title}</strong></span></button>)}</nav>
+   <div className="mb-4">
+    <p className="mb-2 text-xs font-bold tracking-widest text-teal-800">DISCOVERY CATEGORIES · 学習分野</p>
+    <div className="grid grid-cols-2 gap-2 sm:grid-cols-3" aria-label="教材のカテゴリー">
+     {MISSION_DOMAINS.map(d=>{const list=chapters.filter(c=>c.domain===d.id);const count=list.filter(c=>done.includes(c.id)).length;return <button type="button" key={d.id} aria-pressed={category===d.id} onClick={()=>setCategory(v=>v===d.id?'all':d.id)} className={'min-h-14 rounded-xl border px-3 py-2 text-left '+(category===d.id?'border-teal-700 bg-teal-50':'border-slate-200 bg-white')}><strong className="block text-sm text-slate-900">{d.labelJa}</strong><span className="text-xs text-slate-600">{count} / {list.length} 章</span></button>;})}
+    </div>
+    <button type="button" onClick={()=>setCategory('all')} aria-pressed={category==='all'} className="mt-2 min-h-11 rounded-lg border bg-white px-3 text-sm font-bold text-slate-700">すべての教材（{chapters.length}章）</button>
+   </div>
+   <nav aria-label="冒険の地点" className="mb-4 grid gap-2 sm:grid-cols-2">{chapters.map((c,i)=>({c,i})).filter(({c})=>category==='all'||c.domain===category).map(({c,i})=><button key={c.id} type="button" onClick={()=>changeChapter(i)} aria-current={index===i?'step':undefined} className={'flex min-h-16 items-center gap-3 rounded-2xl border p-3 text-left '+(index===i?'border-teal-700 bg-teal-50':'border-slate-200 bg-white')}><span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-slate-100 text-slate-700">{done.includes(c.id)?<CheckCircle2 className="text-teal-700" size={22}/>:String(i+1).padStart(2,'0')}</span><span className="min-w-0"><span className="block text-xs text-slate-600">{c.place} · {MISSION_DOMAINS.find(d=>d.id===c.domain)?.labelJa}</span><strong className="block text-slate-900">{c.title}</strong></span></button>)}</nav>
    {!chapter?<button type="button" onClick={()=>changeChapter(next<0?0:next)} className="flex min-h-12 items-center gap-2 rounded-xl bg-[#183d58] px-5 py-3 font-bold text-white"><BookOpen size={19}/>{next<0?'冒険を振り返る':done.length?'続きから冒険する':'冒険学習を始める'}<ArrowRight size={18}/></button>:<>
     <div className="mb-4 flex flex-wrap items-center justify-between gap-2"><p className="flex items-center gap-1 text-sm font-bold text-teal-800"><MapPin size={16}/>{chapter.place} / {chapter.placeEn}</p><button type="button" onClick={close} className="min-h-11 rounded-lg border border-slate-300 px-3 text-sm font-bold">章一覧へ</button></div>
     <h4 ref={heading} tabIndex={-1} className="mb-1 text-2xl font-bold text-slate-900 outline-none">{chapter.title}</h4><p className="mb-4 text-sm text-slate-600">{chapter.titleEn}</p>
@@ -71,11 +79,11 @@ export default function AdventureFieldGuide({countryCode,countryName,level}){
       <button type="button" aria-label="文字を小さく" onClick={()=>setSize(s=>Math.max(16,s-2))}>A−</button><button type="button" aria-label="文字を大きく" onClick={()=>setSize(s=>Math.min(26,s+2))}>A＋</button>
     </div>}
     {stage==='read'&&<>
-     <div className="mb-4 grid items-start gap-4 lg:grid-cols-[1.25fr_1fr]">
-      <figure className="min-w-0 overflow-hidden rounded-2xl border border-slate-200 bg-white">
+     <div className={photo?"mb-4 grid items-start gap-4 lg:grid-cols-[1.25fr_1fr]":"mb-4"}>
+      {photo&&<figure className="min-w-0 overflow-hidden rounded-2xl border border-slate-200 bg-white">
        {photo&&!imageFailed?<img src={photoUrl(photo)} alt={photo.captionJa} width={photo.width} height={photo.height} onError={()=>setImageFailed(true)} loading="lazy" decoding="async" className="max-h-[460px] w-full object-contain bg-slate-100"/>:<p role="status" className="p-8 text-center text-slate-600">写真を表示できません。下の出典を確認してください。</p>}
-       {photo&&<figcaption className="p-3 text-xs leading-relaxed text-slate-600"><strong className="block text-sm text-slate-800">{photo.captionJa}</strong>{photo.credit} · {photo.license} · <a href={photo.sourceUrl} target="_blank" rel="noreferrer" className="underline">写真の出典 ↗</a>{photo.licenseUrl&&<> · <a href={photo.licenseUrl} target="_blank" rel="noreferrer" className="underline">ライセンス</a></>}</figcaption>}
-      </figure>
+       {photo&&<figcaption className="p-3 text-xs leading-relaxed text-slate-600"><strong className="block text-sm text-slate-800">{photo.captionJa}</strong>{chapter.contextPhoto&&<span className="block">関連する地域の景観写真・本文の出来事そのものを撮影したものではありません。</span>}{photo.credit} · {photo.license} · <a href={photo.sourceUrl} target="_blank" rel="noreferrer" className="underline">写真の出典 ↗</a>{photo.licenseUrl&&<> · <a href={photo.licenseUrl} target="_blank" rel="noreferrer" className="underline">ライセンス</a></>}</figcaption>}
+      </figure>}
       <div className="rounded-2xl border border-slate-200 bg-white p-4 md:p-5">
        <p className="text-xs font-bold tracking-widest text-teal-800">01 · OBSERVE</p>
        <p className="mt-2 text-lg leading-relaxed text-slate-800" lang={readingLanguage==='en'?'en':'ja'}>{readingLanguage==='en'?getTextbook(chapter.id)?.observeEn||chapter.observe:chapter.observe}</p>
@@ -87,7 +95,7 @@ export default function AdventureFieldGuide({countryCode,countryName,level}){
     </>}
     {stage==='check'&&<div className="space-y-4">
      <p className="text-xs font-bold tracking-widest text-teal-800">03 · KNOWLEDGE CHECK</p>
-     {photo&&!imageFailed&&<figure className="overflow-hidden rounded-xl border border-slate-200 bg-white"><img src={photoUrl(photo)} alt={photo.captionJa} width={photo.width} height={photo.height} className="max-h-64 w-full object-contain bg-slate-100" onError={()=>setImageFailed(true)}/><figcaption className="p-2 text-xs text-slate-600">{photo.captionJa} · <a href={photo.sourceUrl} target="_blank" rel="noreferrer" className="underline">{photo.credit} / {photo.license}</a>{photo.licenseUrl&&<> · <a href={photo.licenseUrl} target="_blank" rel="noreferrer" className="underline">ライセンス</a></>}</figcaption></figure>}
+     {photo&&!imageFailed&&<figure className="overflow-hidden rounded-xl border border-slate-200 bg-white"><img src={photoUrl(photo)} alt={photo.captionJa} width={photo.width} height={photo.height} className="max-h-64 w-full object-contain bg-slate-100" onError={()=>setImageFailed(true)}/><figcaption className="p-2 text-xs text-slate-600">{photo.captionJa}{chapter.contextPhoto?"（関連する地域の景観）":""} · <a href={photo.sourceUrl} target="_blank" rel="noreferrer" className="underline">{photo.credit} / {photo.license}</a>{photo.licenseUrl&&<> · <a href={photo.licenseUrl} target="_blank" rel="noreferrer" className="underline">ライセンス</a></>}</figcaption></figure>}
      {chapter.questions.map((_,i)=>{
       const q=textbookQuestion(chapter,i,readingLanguage==='en'?'en':'ja');
       const en=textbookQuestion(chapter,i,'en');
