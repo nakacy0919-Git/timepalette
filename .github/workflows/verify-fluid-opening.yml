@@ -1,0 +1,71 @@
+name: Verify fluid opening
+on:
+  push:
+    branches: [feat/opening-fluid-motion-20261211]
+    paths: ['.github/workflows/verify-fluid-opening.yml']
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: node --test tests/openingFluid.test.mjs
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - name: Browser opening smoke
+        shell: bash
+        run: |
+          set -e
+          npx vite preview --host 127.0.0.1 --port 4173 > /tmp/opening-vite.log 2>&1 &
+          trap 'kill $! 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/ >/dev/null; then break; fi; sleep 1; done
+          node --input-type=module <<'JS'
+          import {chromium} from '@playwright/test';
+          import assert from 'node:assert/strict';
+          const browser=await chromium.launch({headless:true});
+          try {
+            for(const viewport of [{width:1440,height:900},{width:1024,height:768}]){
+              const page=await browser.newPage({viewport,deviceScaleFactor:1});
+              await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:4173/')?route.continue():route.abort());
+              const errors=[];page.on('pageerror',e=>errors.push(e.message));
+              await page.goto('http://127.0.0.1:4173/',{waitUntil:'domcontentloaded'});
+              await page.waitForSelector('.tp-opening--playing',{state:'attached'});
+              await page.waitForSelector('.tp-real-earth-raster[data-ready=true]',{state:'attached',timeout:3000});
+              const result=await page.evaluate(async()=>{
+                const globe=document.querySelector('.tp-opening__premiere-globe');
+                const canvas=globe.querySelector('canvas');
+                const start=performance.now(),samples=[];
+                while(performance.now()-start<2700){
+                  await new Promise(requestAnimationFrame);
+                  const t=performance.now()-start;
+                  if(t>1400&&t<2600){const m=new DOMMatrixReadOnly(getComputedStyle(globe).transform);samples.push({t,scale:m.a});}
+                }
+                return {samples,ready:canvas.dataset.ready};
+              });
+              assert.equal(result.ready,'true');
+              assert.ok(result.samples.length>8,'continuous camera samples');
+              assert.ok(result.samples.at(-1).scale>result.samples[0].scale,'camera progresses');
+              assert.ok(result.samples.every((v,i,a)=>i===0||v.scale+0.0001>=a[i-1].scale),'camera scale never reverses');
+              const gaps=result.samples.slice(1).map((x,i)=>x.t-result.samples[i].t).sort((a,b)=>a-b);
+              console.log('Opening camera',viewport,'samples',result.samples.length,'median frame ms',gaps[Math.floor(gaps.length/2)].toFixed(1),'max frame ms',gaps.at(-1).toFixed(1));
+              await page.getByRole('button',{name:/SKIP/}).click();
+              await page.waitForSelector('.tp-opening',{state:'detached'});
+              assert.deepEqual(errors,[]);
+              await page.reload({waitUntil:'domcontentloaded'});
+              assert.equal(await page.locator('.tp-opening').count(),0);
+              await page.close();
+            }
+            const reduced=await browser.newPage({reducedMotion:'reduce'});
+            await reduced.goto('http://127.0.0.1:4173/',{waitUntil:'domcontentloaded'});
+            await reduced.waitForSelector('.tp-opening',{state:'detached',timeout:5000});
+            console.log('PASS: desktop and tablet-sized opening, raster, monotonic camera, skip, session and reduced motion');
+          } finally {await browser.close();}
+          JS
