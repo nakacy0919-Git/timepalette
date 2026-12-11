@@ -51,3 +51,12 @@ test('winner-only trophy and confetti, result sound once, and left-aligned playe
  assert.match(css,/prefers-reduced-motion:reduce/);
  assert.ok(sound.includes("case 'faceCorrect':"));assert.ok(sound.includes("case 'faceVictory':"));
 });
+
+test('face battle mounts the shared BGM switch in the divider, not over either answer panel',()=>{
+ const jsx=readFileSync(new URL('../src/components/world-games/FaceBattle.jsx',import.meta.url),'utf8');
+ const provider=readFileSync(new URL('../src/components/audio/BgmProvider.jsx',import.meta.url),'utf8');
+ assert.match(jsx,/<div className="ff-divider">[^\n]*<div ref=\{setControlHost\}/);
+ assert.match(provider,/controlHost\?createPortal\(control,controlHost\):control/);
+ assert.match(provider,/className=\{controlHost\?"inline-flex[^"]*":"fixed bottom-5 right-5/);
+ assert.match(provider,/onClick=\{toggle\}/);
+});
