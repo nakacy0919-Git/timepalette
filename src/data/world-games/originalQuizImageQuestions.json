@@ -63307,8 +63307,7 @@
     "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Momo_2.jpg",
     "editorialNote": "Previously reviewed repository photo reused. Applied reasoning and comparisons are distinguished from depicted facts; no new photograph inspection claimed.",
     "objectivePhotoReasoning": true
-  }
-,
+  },
   {
     "id": "tp-original-image-diverse-20261210-ao-001",
     "country": "ao",
@@ -65048,8 +65047,7 @@
     "observationJa": "モンゴルの景観（Goats in Orkhon Valley）",
     "observationEn": "Goats in Orkhon Valley",
     "contentSourceUrl": "https://whc.unesco.org/en/list/1081/"
-  }
-,
+  },
   {
     "id": "tp-original-image-diverse-b-20261210-al-001",
     "country": "al",
@@ -66309,8 +66307,7 @@
     "observationJa": "コロッセオ",
     "observationEn": "Colosseum",
     "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Colosseum_italy.jpg"
-  }
-,
+  },
   {
     "id": "tp-original-image-diverse-c-20261210-mg-001",
     "country": "mg",
@@ -67471,8 +67468,7 @@
     "observationJa": "モーリタニア・シンゲッティのモスク",
     "observationEn": "Chinguetti Mauritania mosque",
     "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Photo_View_of_the_minaret_of_the_Chinguetti_mosque_1965_-_Touring_Club_Italiano_BBC_09.jpg"
-  }
-,
+  },
   {
     "id": "tp-original-image-diverse-d-20261210-be-001",
     "country": "be",
@@ -68736,5 +68732,684 @@
     "observationJa": "サンタ・アナ火山",
     "observationEn": "Santa Ana Volcano",
     "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Section_of_Santa_Ana_Volcano,_El_Salvador.jpg"
+  },
+  {
+    "id": "tp-original-image-observation-20261212-kh-01",
+    "country": "kh",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "アンコール・ワットの写真で、中央の塔とその左右の塔の高さはどう違う？",
+    "choices": [
+      "中央の塔が高い",
+      "左右の塔が中央より高い",
+      "すべての塔が同じ高さ",
+      "中央には塔がない"
+    ],
+    "correctIndex": 0,
+    "explanation": "中央の塔が左右の塔より高く、建築全体の中心を強調しています。",
+    "translations": {
+      "en": {
+        "prompt": "In the Angkor Wat photo, how does the central tower compare with the towers on either side?",
+        "choices": [
+          "The central tower is taller",
+          "The side towers are taller",
+          "All towers are the same height",
+          "There is no central tower"
+        ],
+        "explanation": "The taller central tower emphasizes the center of the temple."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/kh-2.jpg",
+      "sha256": "2b804d9d02c8f7a259bcfa10f3db3ae3e34254aa81b0077b4634d086a7af62a2"
+    },
+    "observationJa": "中央の高い塔と左右の低い塔",
+    "observationEn": "A tall central tower flanked by lower towers",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/668",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Angkor Wat with its reflection (cropped)",
+      "author": "Satdeep Gill",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Angkor_Wat_with_its_reflection_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212-cr-01",
+    "country": "cr",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "prompt": "コスタリカのアレナル火山と日本の富士山に共通する、写真から分かる山の外形は？",
+    "choices": [
+      "平らな台地状",
+      "円すいに近い形",
+      "長い平坦な尾根",
+      "深い盆地状"
+    ],
+    "correctIndex": 1,
+    "explanation": "両方とも山頂に向かって斜面が集まる円すい形に近い火山です。",
+    "translations": {
+      "en": {
+        "prompt": "Which mountain shape visible here does Costa Rica's Arenal Volcano share with Japan's Mount Fuji?",
+        "choices": [
+          "A flat plateau",
+          "A roughly conical shape",
+          "A long flat ridge",
+          "A deep basin"
+        ],
+        "explanation": "Both volcanoes have slopes that converge toward a summit, forming a roughly conical profile."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cr-2.jpg",
+      "sha256": "6feb04f1cabb915b0064b1b509f7c69dd5855b7c810ffb6a29db7d014074eaea"
+    },
+    "observationJa": "円すい状の火山と緑の山麓",
+    "observationEn": "A conical volcano above green foothills",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p).jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Arenal volcano (70785p)",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Arenal_volcano_%2870785p%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212-mg-01",
+    "country": "mg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "ツィンギの岩場で、平地より徒歩移動が難しくなる地形上の理由は？",
+    "choices": [
+      "地面全体が平坦である",
+      "広い砂浜が続いている",
+      "鋭い岩峰と深い割れ目が連続する",
+      "なだらかな草原だけが広がる"
+    ],
+    "correctIndex": 2,
+    "explanation": "鋭い岩の突起や狭く深い割れ目が連続する地形では、連続した平坦な歩行面を確保しにくくなります。",
+    "translations": {
+      "en": {
+        "prompt": "What visible terrain feature makes walking across the Tsingy rocks more difficult than walking on level ground?",
+        "choices": [
+          "A completely flat ground surface",
+          "An extensive sandy beach",
+          "Repeated sharp pinnacles and deep fissures",
+          "Only gently rolling grassland"
+        ],
+        "explanation": "Sharp rock projections and deep fissures interrupt continuous, level walking surfaces."
+      }
+    },
+    "objectivePhotoReasoning": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha_Strict_Nature_Reserve.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mg-2.jpg",
+      "sha256": "1aa08f5019c9f33c713c4612d576536baf67b7783d025bedd3f29cf812ea3177"
+    },
+    "observationJa": "鋭い岩峰の間に深い割れ目がある",
+    "observationEn": "Sharp rock pinnacles separated by deep fissures",
+    "contentSourceUrl": "https://whc.unesco.org/en/list/494",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Tsingy de Bemaraha Strict Nature Reserve",
+      "author": "ASMaloney at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Tsingy_de_Bemaraha_Strict_Nature_Reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212-ni-01",
+    "country": "ni",
+    "gradeBand": "middle",
+    "domain": "place",
+    "prompt": "ニカラグアのレオンを写した写真で、街並みの奥に広がる地形は？",
+    "choices": [
+      "広い海岸線",
+      "氷河の谷",
+      "平らな砂漠",
+      "いくつもの山"
+    ],
+    "correctIndex": 3,
+    "explanation": "赤い屋根の街並みの奥に複数の山の輪郭が見え、都市と山地の近さを観察できます。",
+    "translations": {
+      "en": {
+        "prompt": "What landform can be seen beyond the buildings of León in Nicaragua?",
+        "choices": [
+          "A long coastline",
+          "A glacial valley",
+          "A flat desert",
+          "Several mountains"
+        ],
+        "explanation": "Several mountain silhouettes rise beyond the red-roofed city."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_Cathedral_Roof_-_Leon_-_Nicaragua_(31439823582).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ni-1.jpg",
+      "sha256": "f0099d9eeb35cd19b9fa2604b1d2976453821b649de704aa074b2d66bd4da03a"
+    },
+    "observationJa": "赤い屋根の街と遠くの山々",
+    "observationEn": "Red-roofed city buildings and mountains in the distance",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_Cathedral_Roof_-_Leon_-_Nicaragua_(31439823582).jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "View from Cathedral Roof - Leon - Nicaragua (31439823582)",
+      "author": "Adam Jones from Kelowna, BC, Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/View_from_Cathedral_Roof_-_Leon_-_Nicaragua_%2831439823582%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212-nl-01",
+    "country": "nl",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "アムステルダムの写真で、運河沿いの土地を効率よく使う建物の形は？",
+    "choices": [
+      "間口が比較的狭く上に伸びる形",
+      "低い平屋が広い敷地に離れて建つ形",
+      "半地下の円形の形",
+      "運河上に浮かぶ円盤形"
+    ],
+    "correctIndex": 0,
+    "explanation": "運河沿いには間口が狭く複数階ある建物が並んでいます。限られた道路・水辺への間口で床面積を確保できる形です。",
+    "translations": {
+      "en": {
+        "prompt": "Which visible building form makes efficient use of canal frontage in Amsterdam?",
+        "choices": [
+          "Relatively narrow fronts with several stories",
+          "Widely separated single-story buildings",
+          "Circular semi-underground houses",
+          "Floating disk-shaped buildings"
+        ],
+        "explanation": "Narrow, multistory buildings provide floor space while using limited street or canal frontage."
+      }
+    },
+    "objectivePhotoReasoning": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Rokin_--_2015_--_7238.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nl-2.jpg",
+      "sha256": "5a2048394531921c1f413385f99e0b85b57abb1ab2859c9eaf3aabea5043e033"
+    },
+    "observationJa": "運河沿いに間口の狭い多層の建物",
+    "observationEn": "Narrow-fronted multistory buildings beside a canal",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Rokin_--_2015_--_7238.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Amsterdam (NL), Rokin -- 2015 -- 7238",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Amsterdam_%28NL%29%2C_Rokin_--_2015_--_7238.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212-bj-01",
+    "country": "bj",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "ベナンの しゃしんで、ひだりの ひとの ふくに ある もようは？",
+    "choices": [
+      "ほそい たての しま",
+      "おおきな まるの もよう",
+      "しろい ほしの もよう",
+      "くろい みずたまだけ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ひだりの ひとの ふくには、いろの ちがう おおきな まるの もようが くりかえし あります。",
+    "translations": {
+      "en": {
+        "prompt": "Which pattern appears on the clothing of the person on the left in Benin?",
+        "choices": [
+          "Thin vertical stripes",
+          "Large circular patterns",
+          "White stars",
+          "Only black dots"
+        ],
+        "explanation": "Large, colorful circular motifs repeat across the garment."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Palaces_of_Abomey-133466.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bj-2.jpg",
+      "sha256": "40ba6d2feabae1cec55480443978850c499f2a8ae43479392bd7ccaac7d30a41"
+    },
+    "observationJa": "左の人物の色鮮やかな円形模様の服",
+    "observationEn": "Colorful circular motifs on the left person's clothing",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Palaces_of_Abomey-133466.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Abomey royal palaces Benin",
+      "author": "Karalyn Monteil",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Royal_Palaces_of_Abomey-133466.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212-cu-01",
+    "country": "cu",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "ハバナの写真で、建物の一階の歩道に沿って繰り返される形は？",
+    "choices": [
+      "三角形の屋根",
+      "円形の天窓",
+      "アーチ形の開口部",
+      "長い煙突"
+    ],
+    "correctIndex": 2,
+    "explanation": "一階に連続するアーチは、歩道に沿って屋根のある通路を形づくっています。",
+    "translations": {
+      "en": {
+        "prompt": "Which shape repeats along the ground-floor walkway in this Havana photo?",
+        "choices": [
+          "Triangular roofs",
+          "Round skylights",
+          "Arched openings",
+          "Tall chimneys"
+        ],
+        "explanation": "The repeated arches form a covered passage along the street."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Havana_and_its_Fortification_System-109115.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cu-2.jpg",
+      "sha256": "dc521c1a98659d9da0635b206dab9636b4d3b124a118f5f40d39b2e6e27b46d3"
+    },
+    "observationJa": "街路沿いの一階に並ぶアーチ",
+    "observationEn": "A row of ground-floor arches along the street",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Havana_and_its_Fortification_System-109115.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Old Havana and its Fortification System-109115",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Old_Havana_and_its_Fortification_System-109115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212-lv-01",
+    "country": "lv",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "prompt": "ラトビアの しゃしんの、みずべに ある きゅうな がけを えいごで いうと？",
+    "choices": [
+      "cloud",
+      "field",
+      "bridge",
+      "cliff"
+    ],
+    "correctIndex": 3,
+    "explanation": "cliff は きゅうな がけの ことです。しゃしんでは、みずべに たかい がけが みえます。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes the steep rock face beside the water in this Latvian photo?",
+        "choices": [
+          "cloud",
+          "field",
+          "bridge",
+          "cliff"
+        ],
+        "explanation": "A cliff is a steep rock face, like the one beside the water."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gauja_National_Park_Latvia.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lv-1.jpg",
+      "sha256": "056309446c401e13dc7155701c4d6d58b45a8c8c11e4d59deaf53d8ebb8dacb6"
+    },
+    "observationJa": "水辺の急な岩壁",
+    "observationEn": "A steep rock face next to the water",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Gauja_National_Park_Latvia.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Gauja National Park",
+      "author": "Raul Cortez999",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Gauja_National_Park_Latvia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212-mt-01",
+    "country": "mt",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "マルタの まちの いりぐちの しゃしんで、ひとが あるく みちは どこに ある？",
+    "choices": [
+      "おおきな かべの あいだ",
+      "たてものの やねの うえ",
+      "うみの なか",
+      "もりの なか"
+    ],
+    "correctIndex": 0,
+    "explanation": "しゃしんでは、おおきな かべの あいだを ぬけて、まちへ あるいて いけます。",
+    "translations": {
+      "en": {
+        "prompt": "Where is the walking route at the entrance to this Maltese city?",
+        "choices": [
+          "Between the large walls",
+          "On the roof of a building",
+          "Under the sea",
+          "Through a forest"
+        ],
+        "explanation": "People walk between large walls toward the city."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_Gate,_Valletta_002.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mt-2.jpg",
+      "sha256": "3c7db3dd2cf6c4c802464d16335eff1ee89b197eef4271f73bd73cb961c7ee74"
+    },
+    "observationJa": "大きな壁に挟まれた歩行通路",
+    "observationEn": "A pedestrian passage between large walls",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:City_Gate,_Valletta_002.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "City Gate, Valletta 002",
+      "author": "Matthew Axiak",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/City_Gate%2C_Valletta_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212-nz-01",
+    "country": "nz",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "トンガリロ国立公園の写真で、遠くの山頂の輪郭を正確に確認しにくい直接の理由は？",
+    "choices": [
+      "山頂が海の下にある",
+      "低く広がる雲が山頂付近を隠す",
+      "手前の建物が山を隠す",
+      "撮影場所が地下にある"
+    ],
+    "correctIndex": 1,
+    "explanation": "山頂付近に雲がかかっています。写真から地形を読むときは雲によって隠された部分を区別する必要があります。",
+    "translations": {
+      "en": {
+        "prompt": "What visible condition directly makes the distant summit outlines hard to identify in this Tongariro photograph?",
+        "choices": [
+          "The summits are underwater",
+          "Low clouds obscure the summit area",
+          "Foreground buildings hide the mountains",
+          "The camera is underground"
+        ],
+        "explanation": "Clouds cover parts of the distant summits; hidden terrain should not be inferred from the visible outline alone."
+      }
+    },
+    "objectivePhotoReasoning": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_in_Tongariro_National_Park_03.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/nz-2.jpg",
+      "sha256": "b6c33f4adfef0d846a31acd28763dcb677d9f3a99c4581ffdce2bdde6d6cbe47"
+    },
+    "observationJa": "山頂付近を覆う暗い雲",
+    "observationEn": "Dark clouds covering parts of the summits",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_in_Tongariro_National_Park_03.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Landscape in Tongariro National Park 03",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Landscape_in_Tongariro_National_Park_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212-ly-01",
+    "country": "ly",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "prompt": "リビアのレプティス・マグナの写真の石造アーチは、荷重を主にどこへ伝える構造か？",
+    "choices": [
+      "開口部中央の空中",
+      "水面の反射像",
+      "開口部の左右の支え",
+      "アーチの真上の空"
+    ],
+    "correctIndex": 2,
+    "explanation": "アーチを構成する石は圧縮力を伝え、荷重を左右の支えへ逃がすことで開口部をつくります。",
+    "translations": {
+      "en": {
+        "prompt": "Where does the stone arch in this photograph of Leptis Magna primarily transfer its load?",
+        "choices": [
+          "Into the air at the center of the opening",
+          "Into the reflection in the water",
+          "To the supports on both sides of the opening",
+          "Into the sky above the arch"
+        ],
+        "explanation": "The arch transfers compressive forces toward its side supports, allowing an open space beneath it."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leptis_libya.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ly-2.jpg",
+      "sha256": "21cb02e87e5104d29a56f17c35ed75293b21104f29230b8d8e9fd8816222d9f8"
+    },
+    "observationJa": "左右の石柱と石造アーチ",
+    "observationEn": "Stone side supports and an arch",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Leptis_libya.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Leptis libya",
+      "author": "Abdulfatah Amr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Leptis_libya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212-cy-01",
+    "country": "cy",
+    "gradeBand": "middle",
+    "domain": "language",
+    "prompt": "キプロスの遺跡入口の看板で、世界遺産であることを示す英語の表記は？",
+    "choices": [
+      "A NATIONAL AIRPORT",
+      "A CITY LIBRARY",
+      "A SPORTS CENTER",
+      "A WORLD HERITAGE SITE"
+    ],
+    "correctIndex": 3,
+    "explanation": "入口上部の英語には A WORLD HERITAGE SITE と書かれており、世界遺産を意味します。",
+    "translations": {
+      "en": {
+        "prompt": "Which English wording on the entrance sign in Cyprus identifies it as a World Heritage site?",
+        "choices": [
+          "A NATIONAL AIRPORT",
+          "A CITY LIBRARY",
+          "A SPORTS CENTER",
+          "A WORLD HERITAGE SITE"
+        ],
+        "explanation": "The words A WORLD HERITAGE SITE appear above the entrance."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_Nea_Paphos_Archaeological_Site,_Cyprus-DSC09581.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cy-2.jpg",
+      "sha256": "6c20b87a1332c632491c279b1e68e2a6caccd65adb2184280847ca95f4218245"
+    },
+    "observationJa": "ギリシャ語と英語が併記された入口の看板",
+    "observationEn": "An entrance sign with Greek and English wording",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_Nea_Paphos_Archaeological_Site,_Cyprus-DSC09581.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Entrance Nea Paphos Archaeological Site, Cyprus-DSC09581",
+      "author": "Arjuno3",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Entrance_Nea_Paphos_Archaeological_Site%2C_Cyprus-DSC09581.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212-hn-01",
+    "country": "hn",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "ホンジュラスのリオ・プラタノ保護区の写真で、樹木の多い区域と草の多い区域を識別する際に使える画像上の特徴は？",
+    "choices": [
+      "樹冠の凹凸や植生の密度",
+      "画像ファイルの名前の長さ",
+      "空の雲の数だけ",
+      "遠くの山の数だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "密な樹冠は凹凸が多く、草地は比較的均一に見えます。ただし土地利用の確定には現地資料も必要です。",
+    "translations": {
+      "en": {
+        "prompt": "Which visible image feature helps distinguish wooded areas from grassy areas in this Río Plátano reserve photograph?",
+        "choices": [
+          "Canopy texture and vegetation density",
+          "The length of the image filename",
+          "Only the number of clouds",
+          "Only the number of distant mountains"
+        ],
+        "explanation": "Dense tree canopies appear more textured than grassy areas, although land use requires further evidence."
+      }
+    },
+    "objectivePhotoReasoning": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Pl%C3%A1tano_Biosphere_Reserve-109063.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/hn-2.jpg",
+      "sha256": "b196f585e278d71df5b8e8c83441fc566e2e76d4dbef4dc2a1ccac09ca2f79fe"
+    },
+    "observationJa": "樹木の多い山地と手前の草地状の区域",
+    "observationEn": "Wooded hills and a grassy-looking foreground",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Pl%C3%A1tano_Biosphere_Reserve-109063.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Río Plátano Biosphere Reserve",
+      "author": "Marc Patry",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/R%C3%ADo_Pl%C3%A1tano_Biosphere_Reserve-109063.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212-bd-01",
+    "country": "bd",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "バングラデシュの しゃしんで、みずべに いる どうぶつは？",
+    "choices": [
+      "ウサギ",
+      "ワニ",
+      "キリン",
+      "ペンギン"
+    ],
+    "correctIndex": 1,
+    "explanation": "ながい くちと しっぽ、うろこの ある からだが ワニの とくちょうです。",
+    "translations": {
+      "en": {
+        "prompt": "Which animal is beside the water in this photograph from Bangladesh?",
+        "choices": [
+          "A rabbit",
+          "A crocodile",
+          "A giraffe",
+          "A penguin"
+        ],
+        "explanation": "Its long snout, tail and scaly body identify it as a crocodilian."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SUNDARBAN.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos/bd.jpg",
+      "sha256": "132164a5638fbf357def1566a95f91f203f1cd3461e5d222c599a1aef4b41e11"
+    },
+    "observationJa": "水辺に横たわるワニ",
+    "observationEn": "A crocodilian resting beside the water",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:SUNDARBAN.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "The Sundarbans",
+      "author": "Shahid BDWiki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/SUNDARBAN.jpg/960px-SUNDARBAN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212-ch-01",
+    "country": "ch",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "prompt": "スイスの しゃしんで、やねに ついている ちいさな まどを えいごで いうと？",
+    "choices": [
+      "door",
+      "road",
+      "window",
+      "chair"
+    ],
+    "correctIndex": 2,
+    "explanation": "window は まどの ことです。しゃしんの やねにも ちいさな まどが ならんで います。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word names the small openings in the roofs in this Swiss photo?",
+        "choices": [
+          "door",
+          "road",
+          "window",
+          "chair"
+        ],
+        "explanation": "A window lets light into a building; small windows are visible in the roofs."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC_0011%2B0_%2B1_-1_tonemapped3.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ch-1.jpg",
+      "sha256": "3d22e5ae8f4b91491d561da148a24c6526d4e96ad8c8108aef0fff792ccd0d4b"
+    },
+    "observationJa": "屋根に並ぶ小さな窓",
+    "observationEn": "Small windows set into the roofs",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:DSC_0011%2B0_%2B1_-1_tonemapped3.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "DSC 0011+0 +1 -1 tonemapped3",
+      "author": "Hyperplane",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/DSC_0011%2B0_%2B1_-1_tonemapped3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
   }
 ]
