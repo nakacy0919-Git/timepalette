@@ -420,6 +420,17 @@ export const domesticCityMedia={
         "caption": "イラム郡の茶畑。市街地ではなく周辺地域の農業景観。",
         "theme": "industry"
       }
+    ],
+    "extraVideos": [
+      {
+        "id": "NlJhWyRpLC4",
+        "title": "イラムの茶葉摘み",
+        "creator": "Tim Tense",
+        "description": "茶畑での茶葉摘みの章。投稿者の章情報に基づく。",
+        "start": 991,
+        "end": 1607,
+        "theme": "agriculture"
+      }
     ]
   },
   "bo-dom-lapaz": {
@@ -513,7 +524,19 @@ export const domesticCityMedia={
       "license": "CC BY 2.0",
       "date": "2006-12-05",
       "caption": "ポトシの市街地のパノラマ。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Cerro_Rico,_Potosí,_Bolivia.jpg",
+        "hash": "c2",
+        "width": 960,
+        "credit": "Jbmurray",
+        "license": "CC BY-SA 4.0",
+        "date": "2019-08-18",
+        "caption": "ポトシのセロ・リコ鉱山の入口。地域の鉱業史を考える資料。",
+        "theme": "industry"
+      }
+    ]
   },
   "bo-dom-uyuni": {
     "photo": {
@@ -612,7 +635,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 3.0",
       "date": "2009-05-04",
       "caption": "岩手県平泉町の中尊寺。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Hiraizumi_stn.jpg",
+        "hash": "21",
+        "width": 960,
+        "credit": "Bakkai (Japanese Wikipedia)",
+        "license": "CC BY-SA 3.0",
+        "date": "2006-08-08",
+        "caption": "東北本線・平泉駅の駅舎。2006年の記録写真。",
+        "theme": "transport"
+      }
+    ]
   },
   "jp-dom-okazaki": {
     "photo": {
@@ -623,7 +658,39 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2021-03-02",
       "caption": "愛知県岡崎市の岡崎城の裏側から見た天守。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Hatcho-Miso-Kakukyu-3.jpg",
+        "hash": "60",
+        "width": 960,
+        "credit": "Evelyn-rose",
+        "license": "CC0 1.0",
+        "date": "2016-10-29",
+        "caption": "岡崎の八丁味噌・カクキュー本蔵（1879年建築）。地域の発酵食品産業を伝える建築。",
+        "theme": "food"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "i3f0kYSVO3Y",
+        "title": "岡崎・八丁味噌の蔵を訪ねる",
+        "creator": "이팔로",
+        "description": "まるやとカクキューを訪れる章。発酵食品と地域産業を学ぶ。",
+        "start": 167,
+        "end": 752,
+        "theme": "industry"
+      },
+      {
+        "id": "XtHxnd8QJRE",
+        "title": "八丁味噌を使った味噌汁",
+        "creator": "スープ作家・有賀薫のスープ旅",
+        "description": "岡崎の八丁味噌を使った味噌汁の紹介。調理の章。",
+        "start": 116,
+        "end": 210,
+        "theme": "food"
+      }
+    ]
   },
   "jp-dom-takachiho": {
     "photo": {
@@ -634,7 +701,19 @@ export const domesticCityMedia={
       "license": "CC BY 2.5",
       "date": "2005-12-27",
       "caption": "宮崎県高千穂町の高千穂峡と真名井の滝。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Takachiho_Station-20260607.jpg",
+        "hash": "52",
+        "width": 960,
+        "credit": "延岡",
+        "license": "CC BY-SA 4.0",
+        "date": "2026-06-07",
+        "caption": "旧高千穂鉄道の高千穂駅。観光鉄道として活用される旧路線の学習資料。",
+        "theme": "transport"
+      }
+    ]
   },
   "jp-dom-yakushima": {
     "photo": {
@@ -645,7 +724,18 @@ export const domesticCityMedia={
       "license": "CC BY-SA 3.0",
       "date": "2010-09-03",
       "caption": "鹿児島県屋久島町の宮之浦港。島と本土を結ぶ海の玄関口。"
-    }
+    },
+    "extraVideos": [
+      {
+        "id": "vCWPnVlMVyw",
+        "title": "屋久島・公共バスと森林鉄道跡",
+        "creator": "World Sightseeing Notes",
+        "description": "島内の路線バスから旧森林鉄道の歩道に向かう章。",
+        "start": 384,
+        "end": 684,
+        "theme": "transport"
+      }
+    ]
   },
   "np-dom-jumla": {
     "photo": {
@@ -656,7 +746,60 @@ export const domesticCityMedia={
       "license": "CC BY 3.0",
       "date": "2014-07-31",
       "caption": "ジュムラ（チャンダンナート）の中心街。右手に空港がある通り。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "KTS_Jumla.jpg",
+        "hash": "f2",
+        "width": 960,
+        "credit": "Chakra1023",
+        "license": "CC BY-SA 4.0",
+        "date": "2012-01-31",
+        "caption": "ジュムラ郡のカルナリ技術学校の敷地。職業教育を考える資料。",
+        "theme": "education"
+      },
+      {
+        "filename": "Jumla-DSC01541.jpg",
+        "hash": "21",
+        "width": 960,
+        "credit": "Prashant Shahi",
+        "license": "CC BY-SA 4.0",
+        "date": "2010-08-07",
+        "caption": "ジュムラ郡の大麦畑。山間地域の農業の記録。",
+        "theme": "agriculture"
+      },
+      {
+        "filename": "Marsi_Rice.jpg",
+        "hash": "bc",
+        "width": 960,
+        "credit": "Prashant (Coolboi567)",
+        "license": "CC BY-SA 4.0",
+        "date": "2018-05-10",
+        "caption": "ジュムラ郡の地域品種・マルシ米の穀粒。",
+        "theme": "food"
+      },
+      {
+        "filename": "Wooden_Craft_,_Jumla_,_Sinja.jpg",
+        "hash": "00",
+        "width": 960,
+        "credit": "Bijayautsav",
+        "license": "CC BY-SA 4.0",
+        "date": "2017-04-09",
+        "caption": "ジュムラ郡シンジャ地域の木工品。中心市街地ではなく周辺地域の資料。",
+        "theme": "industry"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "cp3Wq39Iqac",
+        "title": "ジュムラのリンゴ栽培と農家の暮らし",
+        "creator": "Jumli Vlog",
+        "description": "ジュムラ郡のリンゴ農園と農業を紹介する地元制作者の動画。",
+        "start": 0,
+        "end": 0,
+        "theme": "agriculture"
+      }
+    ]
   },
   "np-dom-tansen": {
     "photo": {
@@ -667,7 +810,19 @@ export const domesticCityMedia={
       "license": "CC BY 4.0",
       "date": "2007-11-21",
       "caption": "ネパール・パルパ郡のタンセンの風景。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Tansen,_school_St_Capitanio.JPG",
+        "hash": "7f",
+        "width": 960,
+        "credit": "Grentidez",
+        "license": "CC BY-SA 4.0",
+        "date": "2019-10",
+        "caption": "タンセンのスリナガル丘の麓にあるセント・カピタニオ校。",
+        "theme": "education"
+      }
+    ]
   },
   "np-dom-gorkha": {
     "photo": {
@@ -755,7 +910,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2016-01-20",
       "caption": "サハマ村の小広場と背後の雪をいただくサハマ山。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Llamas_y_alpacas_en_Sajama.jpg",
+        "hash": "f7",
+        "width": 960,
+        "credit": "Grace2202",
+        "license": "CC BY-SA 4.0",
+        "date": "2012-08-09",
+        "caption": "サハマ国立公園のリャマとアルパカ。村周辺の高地の動物と環境を学ぶ資料。",
+        "theme": "agriculture"
+      }
+    ]
   },
   "bo-dom-colchani": {
     "photo": {
@@ -788,6 +955,17 @@ export const domesticCityMedia={
         "caption": "コルチャニ付近の標高約3800mのキヌア畑。",
         "theme": "agriculture"
       }
+    ],
+    "extraVideos": [
+      {
+        "id": "o5HjC63sDPY",
+        "title": "コルチャニ村と塩の加工文化",
+        "creator": "The 5 World Explorers",
+        "description": "コルチャニ村への立ち寄り部分。投稿者の章情報に基づく。",
+        "start": 295,
+        "end": 321,
+        "theme": "industry"
+      }
     ]
   },
   "bo-dom-tarabuco": {
@@ -799,7 +977,30 @@ export const domesticCityMedia={
       "license": "CC BY 2.0",
       "date": "2010-04-26",
       "caption": "タラブコの市場。日付は派生画像の登録情報による。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Danzante_con_vestimenta_de_Pujllay.jpg",
+        "hash": "a9",
+        "width": 960,
+        "credit": "Alesarcastic",
+        "license": "CC BY-SA 4.0",
+        "date": "2026-03-15",
+        "caption": "タラブコのグラン・プカラ祭におけるプフリャイの伝統衣装。織物文化を考える資料。",
+        "theme": "industry"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "yKvdwEhGLoA",
+        "title": "タラブコの市場と伝統織物",
+        "creator": "MPSMAyABOLIVIA",
+        "description": "市場・織物・地域の文化を紹介する観光広報動画。",
+        "start": 0,
+        "end": 0,
+        "theme": "industry"
+      }
+    ]
   },
   "bo-dom-samaipata": {
     "photo": {
@@ -840,7 +1041,30 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2017-03-04",
       "caption": "ラ・クルス展望台から見たルレナバケとベニ川。対岸はサン・ブエナベントゥラ。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Street_scene,_Rurrenabaque,_Bolivia.jpg",
+        "hash": "18",
+        "width": 960,
+        "credit": "Arthur Chapman",
+        "license": "CC BY 2.0",
+        "date": "2008-11-26",
+        "caption": "ルレナバケのアバロア通り。2008年当時の街路と建物の記録。",
+        "theme": "life"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "SHdFfA4kBUI",
+        "title": "ルレナバケの街と屋台料理",
+        "creator": "Dago Presenta",
+        "description": "街歩きと屋台料理の章。",
+        "start": 487,
+        "end": 736,
+        "theme": "food"
+      }
+    ]
   },
   "jp-dom-aizuwakamatsu": {
     "video": {
@@ -945,7 +1169,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 3.0",
       "date": "2008-08-14",
       "caption": "高野山・壇上伽藍の根本大塔。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Cable_Car_at_Gokurakubashi,_Koyasan_(42364860300).jpg",
+        "hash": "8c",
+        "width": 960,
+        "credit": "Fabio Achilli",
+        "license": "CC BY 2.0",
+        "date": "2018-08-04",
+        "caption": "高野山への玄関口、極楽橋駅のケーブルカー。2018年の記録。",
+        "theme": "transport"
+      }
+    ]
   },
   "np-dom-dhangadhi": {
     "photo": {
@@ -1009,7 +1245,19 @@ export const domesticCityMedia={
       "description": "2025年公開のビラトナガル市内のバーチャル散策。",
       "start": 0,
       "end": 0
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Biratnagar_Airport.jpg",
+        "hash": "c4",
+        "width": 960,
+        "credit": "PANKAJ_DEO",
+        "license": "CC BY 4.0",
+        "date": "2018-03-01",
+        "caption": "ビラトナガル空港。2018年の撮影記録。",
+        "theme": "transport"
+      }
+    ]
   },
   "bo-dom-cobija": {
     "photo": {
@@ -1153,7 +1401,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2016-06-09",
       "caption": "バッティダンダから見たドゥリケルの風景。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Traditional_House_in_Nepal.jpg",
+        "hash": "70",
+        "width": 960,
+        "credit": "Rajan Joshi",
+        "license": "CC BY-SA 4.0",
+        "date": "2014-02-18",
+        "caption": "ドゥリケルの伝統的な住宅。2015年の地震前に撮影された歴史資料で、現在の建物の状態を示すものではない。",
+        "theme": "life"
+      }
+    ]
   },
   "jp-dom-sapporo": {
     "photo": {
@@ -1511,7 +1771,7 @@ export const domesticCityMedia={
     }
   }
 };
-export function photoInfo(photo){if(!photo)return null;const name=encodeURIComponent(photo.filename),licensePath=photo.license.includes('BY-SA')?'by-sa':'by',version=photo.license.split(' ').at(-1);return {...photo,sourceUrl:'https://commons.wikimedia.org/wiki/File:'+name,remoteUrl:'https://upload.wikimedia.org/wikipedia/commons/'+photo.hash[0]+'/'+photo.hash+'/'+name,thumbUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/'+photo.hash[0]+'/'+photo.hash+'/'+name+'/960px-'+name,licenseUrl:'https://creativecommons.org/licenses/'+licensePath+'/'+version+'/',localPath:'journey-city-media/'+photo.hash+'-'+name};}
+export function photoInfo(photo){if(!photo)return null;const name=encodeURIComponent(photo.filename),licensePath=photo.license.includes('BY-SA')?'by-sa':'by',version=photo.license.split(' ').at(-1);return {...photo,sourceUrl:'https://commons.wikimedia.org/wiki/File:'+name,remoteUrl:'https://upload.wikimedia.org/wikipedia/commons/'+photo.hash[0]+'/'+photo.hash+'/'+name,thumbUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/'+photo.hash[0]+'/'+photo.hash+'/'+name+'/960px-'+name,licenseUrl:photo.license==='CC0 1.0'?'https://creativecommons.org/publicdomain/zero/1.0/':'https://creativecommons.org/licenses/'+licensePath+'/'+version+'/',localPath:'journey-city-media/'+photo.hash+'-'+name};}
 export function photosForMedia(m){return [m?.photo,...(m?.extraPhotos||[])].filter(Boolean).map(photoInfo);}
 export function videosForMedia(m){return [m?.video,...(m?.extraVideos||[])].filter(Boolean);}
 export function cityMediaFor(stop){const m=domesticCityMedia[stop?.id];if(!m)return null;const photos=photosForMedia(m),videos=videosForMedia(m);return {...m,photo:photos[0]||null,video:videos[0]||null,photos,videos,profile:cityProfiles[stop.id]||null};}
