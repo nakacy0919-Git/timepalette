@@ -70089,5 +70089,542 @@
     },
     "sourceReviewStatus": "pending",
     "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212c-se-01",
+    "country": "se",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "スウェーデンの フィーカの しゃしんで、コーヒーと いっしょに ある たべものは？",
+    "choices": [
+      "おにぎり",
+      "やきざかな",
+      "シナモンロール",
+      "ゆでたまご"
+    ],
+    "correctIndex": 2,
+    "explanation": "フィーカでは コーヒーなどの のみものと おかしを たのしむ ことが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What food is served with coffee in this Swedish fika photo?",
+        "choices": [
+          "A rice ball",
+          "Grilled fish",
+          "A cinnamon bun",
+          "A boiled egg"
+        ],
+        "explanation": "Fika is a coffee or other drink break that can include a sweet snack."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fika_kaffe_bulle.jpg",
+    "parentId": "tp-original-hand-v1-se-primary",
+    "photoAssetStatus": "external-reviewed-awaiting-local-pin",
+    "observationJa": "コーヒーとシナモンロール",
+    "observationEn": "Coffee and a cinnamon bun",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Fika_kaffe_bulle.jpg",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212c-fi-02",
+    "country": "fi",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "フィンランドの きゅうしょくの しゃしんで、スープと いっしょに ある たべものは？",
+    "choices": [
+      "すし",
+      "ピザ",
+      "アイスクリーム",
+      "パン"
+    ],
+    "correctIndex": 3,
+    "explanation": "フィンランドの この がっこうの きゅうしょくには、さかなの スープと パン、みずが あります。",
+    "translations": {
+      "en": {
+        "prompt": "What food is served alongside the soup in this Finnish school lunch photo?",
+        "choices": [
+          "Sushi",
+          "Pizza",
+          "Ice cream",
+          "Bread"
+        ],
+        "explanation": "This school meal in Finland includes fish soup, bread and water."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:School_lunch_in_yl%C3%A4st%C3%B6_school.jpg",
+    "parentId": "tp-editorial-v1-fi-lunch",
+    "photoAssetStatus": "external-reviewed-awaiting-local-pin",
+    "observationJa": "魚のスープとパンと水",
+    "observationEn": "Fish soup, bread and water",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:School_lunch_in_yl%C3%A4st%C3%B6_school.jpg",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212c-fi-03",
+    "country": "fi",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "prompt": "フィンランドの給食写真と日本の給食に共通して見られる、食事の栄養面の工夫は？",
+    "choices": [
+      "複数の食品を組み合わせる",
+      "飲み物だけを提供する",
+      "主食を必ず菓子にする",
+      "野菜を一切使わない"
+    ],
+    "correctIndex": 0,
+    "explanation": "写真には野菜やジャガイモ、パンなどが見られます。日本の給食でも複数の食品を組み合わせることが栄養面の工夫になります。",
+    "translations": {
+      "en": {
+        "prompt": "Which nutritional practice visible in this Finnish school meal is also used in Japanese school lunches?",
+        "choices": [
+          "Combining several kinds of food",
+          "Serving only a drink",
+          "Always using sweets as the staple food",
+          "Never serving vegetables"
+        ],
+        "explanation": "The meal includes different foods such as vegetables, potatoes and bread. Combining foods is also a practice in Japanese school meals."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Finnish_school_lunch.jpg",
+    "parentId": "tp-editorial-v1-fi-education",
+    "photoAssetStatus": "external-reviewed-awaiting-local-pin",
+    "observationJa": "野菜とジャガイモとパンなどの給食",
+    "observationEn": "A school meal with vegetables, potatoes and crispbread",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Finnish_school_lunch.jpg",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212c-br-04",
+    "country": "br",
+    "gradeBand": "middle",
+    "domain": "japanConnection",
+    "prompt": "日本からブラジルへの移住史に関わる笠戸丸の写真で、当時の長距離移動に使われた交通手段は？",
+    "choices": [
+      "新幹線",
+      "船",
+      "地下鉄",
+      "自転車"
+    ],
+    "correctIndex": 1,
+    "explanation": "笠戸丸は1908年にブラジルへ到着した船で、日本からの移住の歴史を伝える資料です。",
+    "translations": {
+      "en": {
+        "prompt": "Which means of long-distance transport is shown in this photograph of the Kasato Maru, associated with Japanese migration to Brazil?",
+        "choices": [
+          "A bullet train",
+          "A ship",
+          "A subway train",
+          "A bicycle"
+        ],
+        "explanation": "The Kasato Maru reached Brazil in 1908 and is associated with the history of Japanese migration."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kasato-maru.jpg",
+    "parentId": "tp-editorial-v1-br-kasato-maru",
+    "photoAssetStatus": "external-reviewed-awaiting-local-pin",
+    "observationJa": "サントス港に停泊する船",
+    "observationEn": "A ship moored at Santos",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kasato-maru.jpg",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212c-nl-05",
+    "country": "nl",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "オランダのアフシュライトダイクの写真で、長い構造物が水面に対して果たす役割は？",
+    "choices": [
+      "二つの水域を自由につなげる",
+      "水面全体を屋根で覆う",
+      "二つの水域を隔てる",
+      "山の斜面を削る"
+    ],
+    "correctIndex": 2,
+    "explanation": "アフシュライトダイクは海とアイセル湖を隔てる締切堤防です。水域を分ける構造が防災や水管理につながります。",
+    "translations": {
+      "en": {
+        "prompt": "What role does the long structure in this photograph of the Dutch Afsluitdijk play in relation to the water?",
+        "choices": [
+          "Freely connecting two bodies of water",
+          "Covering the entire water surface with a roof",
+          "Separating two bodies of water",
+          "Cutting away a mountainside"
+        ],
+        "explanation": "The Afsluitdijk separates the sea from IJsselmeer, a feature important to water management."
+      }
+    },
+    "objectivePhotoReasoning": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afsluitdijk.jpg",
+    "parentId": "tp-editorial-v1-nl-dikes",
+    "photoAssetStatus": "external-reviewed-awaiting-local-pin",
+    "observationJa": "海と湖を隔てる長い堤防",
+    "observationEn": "A long barrier separating sea and lake",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Afsluitdijk.jpg",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212c-cy-06",
+    "country": "cy",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "キプロスのディオニュソスの館のモザイク写真に見られる装飾の特徴は？",
+    "choices": [
+      "活字だけを並べた文章",
+      "無地の一色だけ",
+      "写真を貼った広告",
+      "幾何学的な模様"
+    ],
+    "correctIndex": 3,
+    "explanation": "古代のモザイクには、色や形を組み合わせて幾何学的な模様をつくった作品があります。",
+    "translations": {
+      "en": {
+        "prompt": "Which decorative feature is visible in the mosaic from the House of Dionysos in Cyprus?",
+        "choices": [
+          "A paragraph made only of printed letters",
+          "A single plain color",
+          "An advertisement with pasted photographs",
+          "Geometric patterns"
+        ],
+        "explanation": "Ancient mosaics can use arrangements of small pieces to form geometric patterns."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosaic-House_of_Dionysos-Paphos.jpg",
+    "parentId": "tp-original-photo-v2-cy",
+    "photoAssetStatus": "external-reviewed-awaiting-local-pin",
+    "observationJa": "幾何学模様の床モザイク",
+    "observationEn": "A geometric floor mosaic",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mosaic-House_of_Dionysos-Paphos.jpg",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212c-ch-07",
+    "country": "ch",
+    "gradeBand": "high",
+    "domain": "language",
+    "prompt": "CERNで使われた初期のWebサーバーの写真にある monitor は、コンピューターのどの部分を指す？",
+    "choices": [
+      "情報を画面に表示する装置",
+      "文字入力用のキー",
+      "紙に印刷する装置",
+      "音声を録音する装置"
+    ],
+    "correctIndex": 0,
+    "explanation": "monitor はコンピューターの画面表示装置を指します。写真には初期のWebサーバーとモニターが写っています。",
+    "translations": {
+      "en": {
+        "prompt": "In this photo of the early Web server at CERN, what part of the computer is a monitor?",
+        "choices": [
+          "A device that displays information on a screen",
+          "Keys for entering text",
+          "A device that prints onto paper",
+          "A device for recording sound"
+        ],
+        "explanation": "A monitor is a visual display device. The photograph includes the early server and a monitor."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg",
+    "parentId": "tp-editorial-v1-ch-web-origin",
+    "photoAssetStatus": "external-reviewed-awaiting-local-pin",
+    "observationJa": "初期のWebサーバーと画面",
+    "observationEn": "An early Web server and monitor",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212c-mx-08",
+    "country": "mx",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "メキシコの エローテの しゃしんで、つぶが たくさん ならんだ たべものは？",
+    "choices": [
+      "じゃがいも",
+      "とうもろこし",
+      "バナナ",
+      "だいこん"
+    ],
+    "correctIndex": 1,
+    "explanation": "エローテは とうもろこしを つかった メキシコの たべものです。",
+    "translations": {
+      "en": {
+        "prompt": "Which food with rows of kernels is shown in this Mexican elote photograph?",
+        "choices": [
+          "A potato",
+          "Corn",
+          "A banana",
+          "A radish"
+        ],
+        "explanation": "Elote is a Mexican food made with corn on the cob."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mexican_Corn_Cob.jpg",
+    "parentId": "tp-editorial-v1-mx-maize",
+    "photoAssetStatus": "external-reviewed-awaiting-local-pin",
+    "observationJa": "粒が並ぶトウモロコシ料理",
+    "observationEn": "Corn on the cob with rows of kernels",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Mexican_Corn_Cob.jpg",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212c-ec-09",
+    "country": "ec",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "エクアドルの ガラパゴスしょとうの しゃしんで、イグアナが いる ばしょは？",
+    "choices": [
+      "きの てっぺん",
+      "ゆきの うえ",
+      "いわの うえ",
+      "たてものの なか"
+    ],
+    "correctIndex": 2,
+    "explanation": "この ウミイグアナは いわばに います。ガラパゴスしょとうでは、うみべに くらす イグアナを みる ことが できます。",
+    "translations": {
+      "en": {
+        "prompt": "Where is the iguana in this photograph from the Galápagos Islands of Ecuador?",
+        "choices": [
+          "At the top of a tree",
+          "On snow",
+          "On rocks",
+          "Inside a building"
+        ],
+        "explanation": "The marine iguana is on a rocky surface near the sea."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marine_iguana_in_Las_Loberias%2C_Galapagos_Islands.jpg",
+    "parentId": "tp-original-photo-v2-ec",
+    "photoAssetStatus": "external-reviewed-awaiting-local-pin",
+    "observationJa": "岩場にいるウミイグアナ",
+    "observationEn": "A marine iguana on rocks",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Marine_iguana_in_Las_Loberias%2C_Galapagos_Islands.jpg",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212c-gw-10",
+    "country": "gw",
+    "gradeBand": "high",
+    "domain": "time",
+    "prompt": "ギニアビサウのビジャゴ諸島の衛星画像は干潮に近い時期を写している。満潮に向かうと、画像の露出した干潟の面積は一般にどう変わる？",
+    "choices": [
+      "必ず二倍になる",
+      "常に変化しない",
+      "陸地全体が山になる",
+      "小さくなる"
+    ],
+    "correctIndex": 3,
+    "explanation": "潮位が上がると低い干潟が海水に覆われ、露出面積は一般に小さくなります。衛星画像を比較する際には潮位にも注意が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "This satellite image of the Bijagós Islands in Guinea-Bissau was taken near low tide. As high tide approaches, how does the exposed tidal-flat area generally change?",
+        "choices": [
+          "It always doubles",
+          "It never changes",
+          "All land becomes mountainous",
+          "It decreases"
+        ],
+        "explanation": "Rising water covers low tidal flats, generally reducing the exposed area. Tide level matters when comparing satellite images."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Tide-Fueled_Trove_of_Biodiversity_in_Guinea-Bissau_(1257016).jpg",
+    "parentId": "tp-original-photo-v2-gw",
+    "photoAssetStatus": "external-reviewed-awaiting-local-pin",
+    "observationJa": "干潮に近い時期に露出した干潟",
+    "observationEn": "Exposed tidal flats near low tide",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:A_Tide-Fueled_Trove_of_Biodiversity_in_Guinea-Bissau_(1257016).jpg",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212c-ua-11",
+    "country": "ua",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "prompt": "ウクライナの聖ソフィア大聖堂にあるオランタのモザイク写真は、人物表現と何を組み合わせた美術資料か？",
+    "choices": [
+      "モザイクによる装飾",
+      "動画の投影",
+      "活版印刷の文字のみ",
+      "木材を削った立体像のみ"
+    ],
+    "correctIndex": 0,
+    "explanation": "オランタは人物を表すモザイク作品です。周囲のモザイクとともに宗教建築の美術を伝えています。",
+    "translations": {
+      "en": {
+        "prompt": "What decorative technique accompanies the human figure in the Oranta artwork at Saint Sophia Cathedral in Ukraine?",
+        "choices": [
+          "Mosaic decoration",
+          "Video projection",
+          "Only movable-type printing",
+          "Only a three-dimensional wooden statue"
+        ],
+        "explanation": "The Oranta is a mosaic figure, shown alongside surrounding mosaic decoration."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oranta_Sofia_of_Kyiv.jpg",
+    "parentId": "tp-original-photo-v2-ua",
+    "photoAssetStatus": "external-reviewed-awaiting-local-pin",
+    "observationJa": "人物を表すオランタと周囲のモザイク",
+    "observationEn": "The Oranta figure and surrounding mosaics",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Oranta_Sofia_of_Kyiv.jpg",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212c-gd-12",
+    "country": "gd",
+    "gradeBand": "middle",
+    "domain": "place",
+    "prompt": "グレナダ沖の写真で紹介される生態系は、どの環境にある？",
+    "choices": [
+      "高山の雪原",
+      "海中のサンゴ礁",
+      "乾燥した砂漠",
+      "淡水の水田"
+    ],
+    "correctIndex": 1,
+    "explanation": "この水中写真はグレナダ沖のサンゴ礁の環境を紹介しています。",
+    "translations": {
+      "en": {
+        "prompt": "Which environment is shown in this underwater photograph off Grenada?",
+        "choices": [
+          "An alpine snowfield",
+          "A marine coral reef",
+          "A dry desert",
+          "A freshwater rice paddy"
+        ],
+        "explanation": "The underwater photograph shows a marine reef environment."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grenada_Under_Water_-_panoramio_-_Stefan_und_Bille_%285%29.jpg",
+    "parentId": "tp-original-photo-v2-gd",
+    "photoAssetStatus": "external-reviewed-awaiting-local-pin",
+    "observationJa": "海中のサンゴ礁",
+    "observationEn": "An underwater reef scene",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Grenada_Under_Water_-_panoramio_-_Stefan_und_Bille_%285%29.jpg",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212c-sg-13",
+    "country": "sg",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "シンガポールのNEWater施設の外観写真だけでは、処理された水の安全性を判定できない。直接必要になる情報は？",
+    "choices": [
+      "建物の外壁の色",
+      "写真の縦横比",
+      "処理水の水質検査結果",
+      "敷地の看板の文字数"
+    ],
+    "correctIndex": 2,
+    "explanation": "施設の外観から処理水の品質は判断できません。水質基準と検査結果の照合が必要です。",
+    "translations": {
+      "en": {
+        "prompt": "The exterior photo of Singapore's NEWater plant alone cannot establish the safety of its treated water. What information is directly needed?",
+        "choices": [
+          "The color of the exterior walls",
+          "The photo's aspect ratio",
+          "Water-quality test results",
+          "The number of letters on the site sign"
+        ],
+        "explanation": "Water quality cannot be established from a building's appearance; test results must be compared with relevant standards."
+      }
+    },
+    "objectivePhotoReasoning": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NEWater_Bedok_plant.jpg",
+    "parentId": "tp-editorial-v2-sg-water-resilience",
+    "photoAssetStatus": "external-reviewed-awaiting-local-pin",
+    "observationJa": "再生水処理施設の外観",
+    "observationEn": "Exterior of a water treatment plant",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:NEWater_Bedok_plant.jpg",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212c-ke-14",
+    "country": "ke",
+    "gradeBand": "middle",
+    "domain": "language",
+    "prompt": "ケニアの小売店の写真にある M-Pesa は、どのようなサービスの名称？",
+    "choices": [
+      "鉄道の長距離予約",
+      "天気予報の放送",
+      "学校の給食予約",
+      "携帯電話などを使う送金・決済"
+    ],
+    "correctIndex": 3,
+    "explanation": "M-Pesa は携帯電話などを通じて送金や支払いができるサービスです。店先の表示はサービスを扱うことを示す手がかりです。",
+    "translations": {
+      "en": {
+        "prompt": "What type of service is M-Pesa, identified at the shop in this Kenyan photograph?",
+        "choices": [
+          "Long-distance railway reservations",
+          "Weather forecasting broadcasts",
+          "School lunch bookings",
+          "Mobile money transfers and payments"
+        ],
+        "explanation": "M-Pesa is a mobile money service that supports transfers and payments. The shop signage is a clue to its availability."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiosk_in_Nairobi%2C_Chaka_Rd.jpg",
+    "parentId": "tp-editorial-v1-ke-mobile-money",
+    "photoAssetStatus": "external-reviewed-awaiting-local-pin",
+    "observationJa": "M-Pesaを扱うナイロビの小売店",
+    "observationEn": "A Nairobi kiosk offering M-Pesa",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Kiosk_in_Nairobi%2C_Chaka_Rd.jpg",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212c-mh-15",
+    "country": "mh",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "マーシャルしょとうの しゃしんで、うみの むこうに みえる しまの けしきは？",
+    "choices": [
+      "きが はえた ひくい しま",
+      "ゆきの つもった たかい やま",
+      "たくさんの たかい ビル",
+      "いわだけの たかい がけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "この しゃしんには、うみの ちかくに きが はえた ひくい しまが みえます。",
+    "translations": {
+      "en": {
+        "prompt": "What does the island beyond the water look like in this Marshall Islands photograph?",
+        "choices": [
+          "A low island with trees",
+          "High snow-covered mountains",
+          "Many tall buildings",
+          "A tall bare rocky cliff"
+        ],
+        "explanation": "The photograph shows a low, tree-covered island beside the sea."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bikini_Atoll_Nuclear_Test_Site-115021.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/mh-2.jpg",
+      "sha256": "40a6bda803d4fcbf8f91db04fa8dddbf3c6d6525b2c207c4c9a9cb66c27a7c05"
+    },
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Bikini Atoll Nuclear Test Site-115021",
+      "author": "Ron Van Oers",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Bikini_Atoll_Nuclear_Test_Site-115021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "observationJa": "海の向こうの低い樹木のある島",
+    "observationEn": "A low tree-covered island across the water",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bikini_Atoll_Nuclear_Test_Site-115021.jpg",
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
   }
 ]
