@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { ArrowLeft, ArrowRight, Check, Compass, Globe2, MapPinned, Search, Sparkles, X } from 'lucide-react';
 import { ComposableMap, Geographies, Geography } from 'react-simple-maps';
 import worldAtlas from 'world-atlas/countries-110m.json';
+import AdventurePassport from './AdventurePassport.jsx';
 
 const dateLabel = timestamp => timestamp
   ? new Date(timestamp).toLocaleDateString('ja-JP', { month: 'short', day: 'numeric' })
@@ -83,13 +84,14 @@ export default function MyWorldJourney({ summary, onClose, onExplore }) {
           <div className="flex min-w-0 items-center gap-3">
             <button type="button" onClick={onClose} aria-label="冒険ホームに戻る" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/15 bg-white/[0.06] transition hover:bg-white/15 focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-300"><ArrowLeft size={20} /></button>
             <div className="min-w-0">
-              <p className="flex items-center gap-1 text-[10px] font-black tracking-[0.19em] text-cyan-200"><Sparkles size={13} /> MY WORLD JOURNEY</p>
+              <p className="flex items-center gap-1 text-[10px] font-black tracking-[0.19em] text-cyan-200"><Sparkles size={13} /> MY WORLD JOURNEY · ADVENTURE PASSPORT</p>
               <h1 className="mt-0.5 text-[22px] font-black tracking-tight sm:text-[29px]">わたしの世界探究</h1>
             </div>
           </div>
           <button type="button" onClick={onClose} className="flex items-center gap-1.5 rounded-xl border border-white/15 bg-white/[0.06] px-3 py-2 text-xs font-bold transition hover:bg-white/15"><X size={16} /> 閉じる</button>
         </header>
 
+        <AdventurePassport selectedIso={selectedIso} onSelectCountry={setSelectedIso} onExplore={onExplore}/>
         <section className="mt-5 grid grid-cols-3 gap-2 sm:gap-3" aria-label="世界探究の合計">
           {[
             { label: '探究した国', value: summary.exploredCountries, suffix: ' / ' + summary.totalCountries, glow: true },

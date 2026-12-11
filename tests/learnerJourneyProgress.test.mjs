@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { buildLearnerJourney } from '../src/utils/learnerJourneyProgress.js';
+import {getFieldGuide} from '../src/data/adventureFieldGuide.js';
+const fieldLanguageCount=iso=>getFieldGuide(iso).filter(c=>c.domain==='language').length;
 
 const country = iso => ({
   iso, nameJa: iso === 'jp' ? '日本' : 'ルワンダ', nameEn: iso,
@@ -20,7 +22,7 @@ test('progress summary starts empty without fabricated completions', () => {
   assert.equal(result.exploredCountries, 0);
   assert.equal(result.completedMissions, 0);
   assert.equal(result.activeDomains, 0);
-  assert.equal(result.countries[0].domains.find(d => d.id === 'language').available, 10);
+  assert.equal(result.countries[0].domains.find(d => d.id === 'language').available, 10+fieldLanguageCount('jp'));
 });
 
 test('same mission across all storage systems is counted only once', () => {
@@ -61,5 +63,14 @@ test('spanish language countries include both language tracks', () => {
     world: { countries: {} }, adventure: { countries: {} }, placeForCode: empty,
   });
   assert.equal(result.countries[0].domains.find(d => d.id === 'language').available, 20);
-  assert.equal(result.countries[1].domains.find(d => d.id === 'language').available, 10);
+  assert.equal(result.countries[1].domains.find(d => d.id === 'language').available, 10+fieldLanguageCount('jp'));
+});
+
+test('field guide completions have the original title and the right domain without duplication',()=>{
+ const chapter=getFieldGuide('jp')[0];
+ const result=buildLearnerJourney([country('jp')],{world:{countries:{jp:{completedMissionIds:[chapter.id]}}},adventure:{countries:{jp:{domains:{fieldGuide:{missions:{[chapter.id]:{completed:true}}}}}}},placeForCode:empty});
+ assert.equal(result.completedMissions,1);
+ assert.equal(result.countries[0].unclassified,0);
+ assert.equal(result.countries[0].domains.find(d=>d.id===chapter.domain).completed,1);
+ assert.equal(result.countries[0].completedRecords[0].title,chapter.title);
 });

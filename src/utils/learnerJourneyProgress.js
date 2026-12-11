@@ -1,3 +1,4 @@
+import {getFieldGuide} from '../data/adventureFieldGuide.js';
 import { getWorldProgress } from './worldProgressStorage.js';
 import { getWorldAdventureProgress } from './worldAdventureProgress.js';
 import { getPlaceProgress } from './placeProgressStorage.js';
@@ -52,6 +53,7 @@ export function buildLearnerJourney(countries, {
         (mission?.title?.ja || mission?.titleJa || mission?.prompt || '');
       if (mission?.id && title) titles.set(mission.id, String(title).slice(0, 120));
     }
+    for(const chapter of getFieldGuide(iso)){addMission(known,chapter.id,chapter.domain);titles.set(chapter.id,chapter.title);}
     const sharedTitles = ['世界にあいさつ', '自分の名前を伝えよう', '相手の名前を聞こう',
       '出身国と住む場所', '学校について話そう', '好きなことを聞こう',
       '食文化を聞こう', '文化をもっと知ろう', '学校生活を比べよう', '世界とつながろう'];
