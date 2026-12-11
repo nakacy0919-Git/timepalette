@@ -29,3 +29,48 @@ test('socket credential requires protocol and valid token',()=>{
  assert.equal(socketCredential(req,s=>s===host),host);
  assert.equal(socketCredential(req,s=>s===guest),null);
 });
+
+import {createGame} from '../src/utils/worldGameEngine.js';
+import {createIndependentRace} from '../src/utils/independentJourney.js';
+import {publicGame} from '../src/utils/journeyRoomProtocol.js';
+import {checkBankChunk,nextRollDeadline,settleAuthority} from '../cloudflare/timepalette-journey-api/src/authority.js';
+import {hashToken,roomViewForActorHash} from '../lib/journey-relay-core.js';
+
+test('server authority: two guests roll, answer and advance without host processing; duplicate action safe',()=>{
+ const b='d'.repeat(64),pool=Array.from({length:24},(_,i)=>({id:'qa-'+i,country:i%2?'jp':'kr',domain:'place',prompt:'Question '+i,choices:['A','B','C','D'],correctIndex:0,explanation:'A'}));
+ const game=createIndependentRace(createGame({mode:'journey',pool,limit:8,teamCount:2,journeyStartId:'jp-0',journeyGoalId:'kr-2',random:()=>.5}));
+ let r=journeyRequest(null,code,{op:'create',token:host,dynamic:true,authority:'server-v2'},now).record;
+ const call=(token,op,extra={},at=now)=>{const out=journeyRequest(r,code,{token,op,...extra},at,pool);if(out.record)r=out.record;return out;};
+ assert.equal(call(guest,'join',{name:'A'}).status,200);assert.equal(call(b,'join',{name:'B'}).status,200);
+ assert.equal(call(host,'lock',{ids:r.people.map(p=>p.id)}).status,200);
+ const uploadId='01234567-89ab-4cde-8fab-0123456789ab',chunk={uploadId,index:0,count:1,questions:pool};
+ assert.equal(checkBankChunk(r,{token:guest,...chunk},now).status,403);
+ const prepared=checkBankChunk(r,{token:host,...chunk},now);assert.equal(prepared.status,200);r=prepared.record;
+ assert.equal(checkBankChunk(r,{token:host,...chunk},now).data.duplicate,true);
+ assert.equal(call(host,'start',{uploadId,snapshot:{seq:1,game:publicGame(game),config:{speed:'fast'},roll:null},stops:game.journeyStops.map(({id,country})=>({id,country}))}).status,200);
+ assert.equal(call(host,'publish',{snapshot:r.snapshot}).status,403);
+ const action=(who,id,type,phase,extra={},at=now)=>call(who,'action',{id,action:{type,round:0,phase,...extra}},at);
+ const a1=action(guest,'qa-roll-001','roll','select',{travel:'standard'});
+ assert.equal(a1.status,200);assert.ok(a1.data.snapshot.roll);assert.equal(a1.data.snapshot.game.race,undefined);
+ const b1=action(b,'qa-roll-002','roll','select',{travel:'standard'});assert.equal(b1.status,200);assert.ok(b1.data.snapshot.roll);
+ const seq=r.snapshot.seq;assert.equal(action(guest,'qa-roll-001','roll','select',{travel:'standard'}).status,200);assert.equal(r.snapshot.seq,seq);
+ assert.equal(call(stranger,'poll').status,403);
+ assert.equal(roomViewForActorHash(r,hashToken(stranger),now),null);
+ assert.equal(roomViewForActorHash(r,hashToken(guest),now).snapshot.game.race,undefined);
+ assert.equal(roomViewForActorHash(r,hashToken(host),now).snapshot.game.race.length,2);
+ const deadline=Math.max(...r.snapshot.game.race.map(l=>l.roll.startAt+l.roll.rollMs+l.roll.revealMs+l.roll.steps*230+350));
+ assert.ok(nextRollDeadline(r)<=deadline);
+ r=settleAuthority(r,pool,deadline,()=>.3);
+ assert.equal(r.snapshot.game.race[0].phase,'question');assert.equal(r.snapshot.game.race[1].phase,'question');
+ assert.equal(nextRollDeadline(r),null);
+ const correct=r.snapshot.game.race[0].question.correctIndex;
+ const answer=action(guest,'qa-answer-001','answer','question',{index:correct},deadline);
+ assert.equal(answer.status,200);assert.equal(answer.data.snapshot.game.phase,'review');assert.equal(answer.data.snapshot.game.last.correct,true);
+ assert.equal(r.snapshot.game.race[1].phase,'question');
+ const score=r.snapshot.game.teams[0].score;
+ assert.equal(action(guest,'qa-answer-001','answer','question',{index:correct},deadline).status,200);assert.equal(r.snapshot.game.teams[0].score,score);
+ assert.equal(action(guest,'qa-answer-002','answer','question',{index:correct},deadline).status,409);
+ const next=action(guest,'qa-next-001','next','review',{},deadline);
+ assert.equal(next.status,200);assert.equal(next.data.snapshot.game.round,1);assert.equal(r.snapshot.game.race[1].round,0);
+ assert.equal(r.actions.length,0);
+});
