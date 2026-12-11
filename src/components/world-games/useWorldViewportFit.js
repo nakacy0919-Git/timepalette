@@ -5,7 +5,7 @@ import {useLayoutEffect,useRef} from 'react';
 export function useSetupViewportFit(kind,stepKey){
  const ref=useRef(null);
  useLayoutEffect(()=>{
-  const el=ref.current,parent=el?.parentElement;if(!el||!parent)return;
+  const el=ref.current,parent=el?.parentElement;if(!el||!parent||kind==='journey-scope')return;
   let frame=0;
   const fit=()=>{
    const viewport=window.visualViewport?.height||window.innerHeight;

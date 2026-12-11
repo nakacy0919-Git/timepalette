@@ -1,0 +1,5 @@
+export const JOURNEY_STYLES=[{id:'world',title:'世界を旅する',description:'いろいろな国をめぐるワールドジャーニー',en:'WORLD JOURNEY'},{id:'country',title:'ひとつの国を旅する',description:'日本・ネパール・ボリビアの国内をじっくり旅する',en:'DOMESTIC JOURNEY'},{id:'continent',title:'大陸別に旅をする',description:'アジア・ヨーロッパ・アフリカなど地域ごとに旅する',en:'REGIONAL JOURNEY'},{id:'collection',title:'My Collectionから選ぶ',description:'先生や自分が作ったコレクションで旅する',en:'MY COLLECTION'}];
+export const journeyStyleValid=id=>JOURNEY_STYLES.some(s=>s.id===id);
+export const journeyMacroStep=id=>id==='style'?1:id==='region'?2:id==='confirm'?4:3;
+export function journeyAreaReady(style,{country='',selected=[],collectionType='',sourceId='',collectionApplied=false}={}){if(style==='country')return ['jp','np','bo'].includes(country);if(style==='collection')return selected.length>0&&(collectionType==='quiz'?!!sourceId:collectionType==='countries'&&collectionApplied);return ['world','continent'].includes(style)&&selected.length>0;}
+export const JOURNEY_REGIONS=[['Asia','アジア','🌏'],['Europe','ヨーロッパ','🌍'],['Africa','アフリカ','🌍'],['Americas','南北アメリカ','🌎'],['Oceania','オセアニア','🌊'],['Atlantic','大西洋','🌊'],['Indian Ocean','インド洋','🌊']];
