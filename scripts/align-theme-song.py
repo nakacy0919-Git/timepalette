@@ -3,6 +3,7 @@ import json, re, difflib, hashlib
 from pathlib import Path
 from faster_whisper import WhisperModel
 import subprocess
+import imageio_ffmpeg
 import numpy as np
 
 source=Path('src/assets/audio/timepalette_theme.mp3')
@@ -15,7 +16,7 @@ expected=[]; owners=[]
 for i,line in enumerate(lines):
     w=words(line);expected.extend(w);owners.extend([i]*len(w))
 model=WhisperModel('small.en',device='cpu',compute_type='int8',cpu_threads=4)
-pcm=subprocess.check_output(['ffmpeg','-v','error','-i',str(source),'-f','f32le','-ac','1','-ar','16000','-'])
+pcm=subprocess.check_output([imageio_ffmpeg.get_ffmpeg_exe(),'-v','error','-i',str(source),'-f','f32le','-ac','1','-ar','16000','-'])
 audio=np.frombuffer(pcm,dtype=np.float32).copy()
 segments,info=model.transcribe(audio,language='en',beam_size=5,word_timestamps=True,vad_filter=False,condition_on_previous_text=False)
 actual=[]; times=[]
