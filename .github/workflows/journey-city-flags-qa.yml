@@ -4,6 +4,7 @@ on:
     branches:
       - 'release/journey-flag-dropdown-*'
       - 'release/journey-fast-travel-*'
+      - 'release/journey-incorrect-feedback-*'
 permissions:
   contents: read
 jobs:

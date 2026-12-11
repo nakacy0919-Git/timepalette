@@ -2,6 +2,13 @@ import assert from 'node:assert/strict';
 import {mkdir} from 'node:fs/promises';
 import {createServer} from 'vite';
 import {chromium} from '@playwright/test';
+import {buildOriginalImageQuestions} from '../src/utils/worldOriginalImageQuestions.js';
+import {reviewElementaryPhotoQuestion} from '../src/utils/elementaryPhotoReview.js';
+import {provisionalGrade} from '../src/utils/schoolQuestionBank.js';
+import jp from '../src/data/world-games/japanReleasePhotoQuestions.json' with {type:'json'};
+const countries=Array.from({length:26*26},(_,i)=>({iso:String.fromCharCode(97+Math.floor(i/26),97+i%26)}));
+const bank=[...buildOriginalImageQuestions(countries),...jp].map(q=>reviewElementaryPhotoQuestion(provisionalGrade(q,{})));
+const textOnly=loc=>loc.evaluate(el=>{const c=el.cloneNode(true);c.querySelectorAll('rt').forEach(x=>x.remove());return c.textContent.trim();});
 const server=await createServer({server:{host:'127.0.0.1',port:4195,strictPort:true}});await server.listen();let browser;
 try{browser=await chromium.launch({headless:true});await mkdir('artifacts/journey-city-flags',{recursive:true});
 for(const viewport of [{width:1593,height:900},{width:820,height:1180},{width:390,height:844}]){
@@ -25,7 +32,9 @@ for(const viewport of [{width:1593,height:900},{width:820,height:1180},{width:39
  await speed.click();assert.equal(await speed.getAttribute('aria-pressed'),'true');assert.equal(await page.locator('.wj-board').getAttribute('data-travel-speed'),'fast');
  await speed.click();assert.equal(await speed.getAttribute('aria-pressed'),'false');await speed.click();
  await page.screenshot({path:'artifacts/journey-city-flags/fast-'+viewport.width+'.png'});
- const roll=page.getByRole('button',{name:/サイコロを振る/});await roll.click();await page.getByRole('dialog',{name:'サイコロ',exact:true}).waitFor();assert.equal(await speed.isDisabled(),true);await page.getByRole('dialog',{name:'サイコロ',exact:true}).waitFor({state:'hidden',timeout:5000});await page.locator('.wg-options button').first().waitFor({timeout:15000});assert.deepEqual(errors,[]);await context.close();
+ const roll=page.getByRole('button',{name:/サイコロを振る/});await roll.click();await page.getByRole('dialog',{name:'サイコロ',exact:true}).waitFor();assert.equal(await speed.isDisabled(),true);await page.getByRole('dialog',{name:'サイコロ',exact:true}).waitFor({state:'hidden',timeout:5000});await page.locator('.wg-options button').first().waitFor({timeout:15000});
+ const prompt=await textOnly(page.locator('.wj-question-prompt h2')), options=page.locator('.wg-options button>span');const labels=await Promise.all((await options.all()).map(textOnly));const q=bank.find(q=>q.prompt===prompt&&q.choices.length===labels.length&&q.choices.every(v=>labels.includes(v)));assert.ok(q,'find question in actual bank: '+prompt);const wrong=labels.findIndex(v=>v!==q.choices[q.correctIndex]);assert.ok(wrong>=0);await page.locator('.wg-options button').nth(wrong).click();const teacherReveal=page.getByRole('button',{name:'正解を発表',exact:true});if(await teacherReveal.isVisible())await teacherReveal.click();
+ const panel=page.locator('.wj-wrong-panel');await panel.waitFor();assert.match(await panel.innerText(),/不正解！/);assert.ok(await panel.locator('.wj-wrong-medal svg').isVisible());assert.match(await panel.innerText(),/\+50/);await page.locator('.wj-wrong-burst').waitFor();assert.equal(await page.locator('.wj-wrong-burst').evaluate(el=>getComputedStyle(el).pointerEvents),'none');await page.screenshot({path:'artifacts/journey-city-flags/incorrect-'+viewport.width+'.png'});await page.locator('.wj-wrong-burst').waitFor({state:'detached'});assert.ok(await panel.isVisible());assert.ok(await page.locator('.wj-explanation strong').isVisible());assert.ok(await page.locator('.wj-next-question').isEnabled());assert.deepEqual(errors,[]);await context.close();
 }
 console.log('Journey flags: start/goal image flags, search, exclusion, Escape and viewport tests passed on desktop/tablet/mobile.');
 }finally{await browser?.close();await server.close();}
