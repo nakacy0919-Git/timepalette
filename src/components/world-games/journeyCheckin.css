@@ -1,0 +1,56 @@
+
+/* Projection-friendly departure lobby. Local CSS only, no additional live requests. */
+.wj-checkin-overlay{background:#163d43a8}
+.wj-room-panel.wj-checkin-panel{position:relative;isolation:isolate;box-sizing:border-box;width:min(1120px,100%);max-height:calc(100dvh - 32px);padding:clamp(12px,2vw,24px);gap:10px;border:2px solid #efd295;background:linear-gradient(135deg,#fffdf0,#fff4d7 60%,#e3f2d9);color:#295b52;box-shadow:0 18px 65px #092d3b80;overflow:auto}
+.wj-checkin-panel .wj-checkin-header{color:#275e54;align-items:center;border-bottom:1px solid #d9d8b7;padding-bottom:8px;letter-spacing:.1em}
+.wj-checkin-header small{color:#648674;font-size:10px;font-weight:900}
+.wj-checkin-panel .wj-checkin-header h2{font-size:clamp(22px,3vw,34px);line-height:1.15;color:#285b51;letter-spacing:.02em}
+.wj-checkin-panel .wj-checkin-header button{color:#2d6459;background:#ffffff9e;border:1px solid #d4d4b5}
+.wj-checkin-pass{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;align-items:center;padding:10px 18px;background:#fffef6;border:1px solid #e4d2a4;border-radius:16px;box-shadow:0 3px 8px #715c2520}
+.wj-checkin-pass>div:first-child{border-right:2px dashed #d9caa8;padding-right:16px}
+.wj-checkin-pass small{display:block;letter-spacing:.09em;font-weight:800;color:#6c8777}
+.wj-checkin-code{font-weight:950;font-variant-numeric:tabular-nums;letter-spacing:.15em;line-height:1.1;font-size:clamp(37px,6vw,68px);color:#265c54;overflow-wrap:anywhere}
+.wj-checkin-pass p,.wj-checkin-status p{font-size:clamp(10px,1.4vw,13px);color:#607c70}
+.wj-checkin-status>strong{font-size:clamp(28px,4vw,45px);font-weight:950;line-height:1.2;color:#247962}
+.wj-checkin-status>strong span{font-size:.37em;font-weight:700;color:#657c72}
+.wj-checkin-progress{height:8px;background:#e8ecdd;border-radius:20px;overflow:hidden;margin:5px 0}
+.wj-checkin-progress i{display:block;height:100%;background:linear-gradient(90deg,#6ec6a3,#28876b);border-radius:20px;transition:width .28s ease}
+.wj-checkin-title{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.wj-checkin-title h3{font-size:clamp(17px,2vw,23px);margin:0;color:#325b50}
+.wj-checkin-title>span{font-size:clamp(10px,1.4vw,13px);color:#537d62;font-weight:800;text-align:right}
+.wj-checkin-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.wj-checkin-card{box-sizing:border-box;position:relative;display:flex;flex-direction:column;align-items:center;min-width:0;gap:3px;text-align:center;border-radius:13px;padding:8px 4px 5px;min-height:120px;background:#fffdf3;border:1px dashed #cfd3bd;overflow:hidden}
+.wj-checkin-card.is-ready{background:radial-gradient(ellipse at 50% 33%,#fff7c9,#fffdf0 73%);border:1px solid #c0d8aa;box-shadow:0 2px 6px #6d875322;animation:wj-checkin-card-arrive .4s ease-out both}
+.wj-checkin-team{font-size:10px;font-weight:900;color:#628679;letter-spacing:.12em}
+.wj-checkin-stamp{font-size:8px;line-height:1.2;font-weight:900;background:#d9f2dd;color:#24744d;border-radius:9px;padding:3px 6px}
+.wj-checkin-card .wj-mascot-art,.wj-checkin-card .wj-mascot-hero-art{display:block;width:clamp(58px,13dvh,132px);height:clamp(58px,13dvh,132px);max-width:95%;flex:none;filter:drop-shadow(0 4px 3px #67533120)}
+.wj-checkin-card>strong{font-size:clamp(13px,1.8vw,20px);line-height:1.2;overflow-wrap:anywhere;color:#305b50}
+.wj-checkin-card>small{font-size:10px;color:#397b59}
+.wj-checkin-panel .wj-checkin-card .wj-checkin-remove{font-size:10px;padding:2px 7px;min-height:25px;background:#fff8e8;border:1px solid #e2d3b4;color:#776349;border-radius:7px}
+.wj-checkin-card.is-empty{background:#f6f7e9aa;color:#95a59a;justify-content:center}
+.wj-checkin-card.is-empty .wj-checkin-team{position:absolute;top:9px}
+.wj-checkin-empty-art{height:clamp(58px,13dvh,132px);display:grid;place-items:center;font-size:clamp(28px,5vw,50px);color:#b3c5b4}
+.wj-checkin-card.is-empty strong,.wj-checkin-card.is-empty small{color:#84998b}
+.wj-checkin-pending{display:grid;gap:4px}.wj-checkin-pending>div{display:flex;gap:6px;align-items:center;background:#fff9eb;padding:4px 8px;border-radius:8px}.wj-checkin-pending b{flex:1;overflow-wrap:anywhere}
+.wj-checkin-footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #d8d6b9;padding-top:9px}
+.wj-checkin-footer>div{flex:1 1 175px;min-width:0}.wj-checkin-footer>div>strong{display:block;font-size:clamp(14px,2vw,22px);color:#28765d}.wj-checkin-footer>div>small{font-size:10px;color:#6d8576}
+.wj-checkin-panel .wj-checkin-start.wg-primary{font-size:clamp(14px,2vw,21px);font-weight:900;min-height:48px;padding:9px 18px;background:linear-gradient(135deg,#ffe88c,#ffc149)!important;color:#634010!important;border:1px solid #e3a52d;box-shadow:0 3px 0 #d09328}
+.wj-checkin-panel .wj-checkin-start:disabled{opacity:.5;box-shadow:none;cursor:default}
+.wj-checkin-panel .wj-room-back{font-size:12px;background:#fff9e8;color:#507366;border:1px solid #d4d4b5;min-height:40px}
+.wj-checkin-panel button:focus-visible{outline:3px solid #29876d;outline-offset:2px}
+.wj-checkin-announcement{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.wj-checkin-celebration{position:absolute;inset:0;z-index:5;pointer-events:none;display:grid;place-items:center;overflow:hidden;animation:wj-checkin-fade 2.15s ease-out both}
+.wj-checkin-welcome{position:relative;width:min(90%,470px);box-sizing:border-box;display:grid;justify-items:center;gap:5px;padding:20px;background:radial-gradient(ellipse at 50% 40%,#fffef3,#ffdc79);border:3px solid #fff4bc;border-radius:23px;color:#6b4610;box-shadow:0 8px 48px #78591a55;animation:wj-checkin-pop .55s cubic-bezier(.18,.89,.37,1.2) both;text-align:center}
+.wj-checkin-welcome small{font-size:13px;font-weight:900;letter-spacing:.16em;color:#a46d1e}
+.wj-checkin-welcome-art{display:flex;justify-content:center;max-width:100%;min-width:0}
+.wj-checkin-welcome-art .wj-mascot-art,.wj-checkin-welcome-art .wj-mascot-hero-art{width:clamp(82px,23dvh,205px);height:clamp(82px,23dvh,205px);max-width:100%;min-width:0;filter:drop-shadow(0 5px 5px #694f1b33)}
+.wj-checkin-welcome>strong{font-size:clamp(20px,4vw,35px);line-height:1.15;overflow-wrap:anywhere}
+.wj-checkin-welcome>b{font-size:clamp(18px,3vw,26px);color:#28765d;background:#fff9d9;border-radius:20px;padding:5px 14px}
+.wj-checkin-sparks{position:absolute;inset:5%;overflow:hidden}.wj-checkin-sparks i{position:absolute;width:10px;height:16px;border-radius:3px;animation:wj-checkin-spark .9s var(--spark-delay) ease-out both}
+@keyframes wj-checkin-card-arrive{from{opacity:.5;transform:translateY(9px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes wj-checkin-pop{from{opacity:0;transform:scale(.65) translateY(25px)}to{opacity:1;transform:none}}
+@keyframes wj-checkin-fade{0%{opacity:0}12%,76%{opacity:1}100%{opacity:0;visibility:hidden}}
+@keyframes wj-checkin-spark{from{opacity:0;transform:translateY(-35px) rotate(0deg)}30%{opacity:1}to{opacity:.7;transform:translateY(60px) rotate(200deg)}}
+@media(max-height:680px) and (min-width:601px){.wj-room-panel.wj-checkin-panel{gap:6px;padding:10px 14px}.wj-checkin-card{padding:5px 4px;min-height:100px;gap:2px}.wj-checkin-card .wj-mascot-art,.wj-checkin-empty-art{width:clamp(42px,10dvh,85px);height:clamp(42px,10dvh,85px)}.wj-checkin-pass{padding:6px 12px}.wj-checkin-code{font-size:clamp(35px,8dvh,50px)}}
+@media(max-width:600px){.wj-room-panel.wj-checkin-panel{gap:8px;padding:12px}.wj-checkin-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.wj-checkin-pass{padding:8px;gap:8px}.wj-checkin-pass>div:first-child{padding-right:8px}.wj-checkin-code{letter-spacing:.07em;font-size:clamp(30px,8vw,48px)}.wj-checkin-card .wj-mascot-art{width:76px;height:76px}.wj-checkin-card.is-empty{min-height:110px}.wj-checkin-empty-art{height:54px}.wj-checkin-footer>div{flex-basis:100%}.wj-checkin-footer .wj-checkin-start{flex:1}}
+@media(prefers-reduced-motion:reduce){.wj-checkin-card.is-ready,.wj-checkin-welcome,.wj-checkin-sparks i{animation:none}.wj-checkin-progress i{transition:none}.wj-checkin-celebration{animation:wj-checkin-fade 2.15s linear both}}
