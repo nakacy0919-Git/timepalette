@@ -1,5 +1,6 @@
 import {advanceGame,answerGame,buySouvenir,rollJourney} from './worldGameEngine.js';
 import {journeyPositionAt} from './journeyRace.js';
+import {journeyMovementStartAt} from './journeyPresentationTiming.js';
 const fields=['round','used','history','phase','question','target','dice','diceFaces','travel','journeySkipped','arrivalEvent','moveSteps','last','answers','skipped'];
 const pick=g=>Object.fromEntries(fields.map(k=>[k,g[k]??null]));
 export const journeyStepMs=speed=>speed==='fast'?230:1250;
@@ -36,7 +37,8 @@ export function finishRaceRoll(game,team,plan,random=Math.random){
 }
 export function raceDisplayTeams(game,now,speed){
  return game.teams.map(t=>{const roll=game.race?.[t.id]?.roll;if(!roll)return t;
- const steps=now<roll.startAt+4040?0:Math.min(roll.steps,Math.floor((now-roll.startAt-4040)/journeyStepMs(speed))+1);
+ const moveAt=journeyMovementStartAt(roll);
+ const steps=now<moveAt?0:Math.min(roll.steps,Math.floor((now-moveAt)/journeyStepMs(speed))+1);
  return {...t,position:journeyPositionAt(game,t,steps)};
  });
 }
