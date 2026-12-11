@@ -1,0 +1,45 @@
+name: Verify and deploy World Journey camera and movement
+on:
+  push:
+    branches: [feat/journey-live-expedition-camera-20261211]
+permissions:
+  contents: read
+concurrency:
+  group: journey-cloudflare-production
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: npm test
+      - run: npx vite build
+      - run: npx --yes wrangler@4.172.1 deploy --dry-run --config cloudflare/timepalette-journey-api/wrangler.toml --outdir "$RUNNER_TEMP/journey-worker"
+  deploy:
+    needs: verify
+    if: github.event.head_commit.message == 'Deploy Journey camera and synchronized movement'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: cloudflare-staging
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: npm ci
+      - name: Deploy only Journey Worker
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: npx --yes wrangler@4.172.1 deploy --config cloudflare/timepalette-journey-api/wrangler.toml
+      - name: Live independent players with new timing
+        run: node scripts/smoke-journey-cloudflare.mjs https://timepalette-journey-api.nakacy0919.workers.dev
