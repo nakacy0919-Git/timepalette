@@ -9,8 +9,7 @@ for(const viewport of [{width:1593,height:900},{width:820,height:1180},{width:39
  const page=await context.newPage();page.setDefaultTimeout(25000);const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('http://127.0.0.1:4195/',{waitUntil:'domcontentloaded'});
  await page.locator('[data-activity="journey"]').click();
- const play=page.getByRole('button',{name:/1台で遊ぶ/});if(await play.isVisible())await play.click();
- const wizard=page.getByRole('dialog',{name:'World Journey の設定'});await wizard.waitFor();
+ const play=page.getByRole('button',{name:/1台で遊ぶ/});const wizard=page.getByRole('dialog',{name:'World Journey の設定'});await play.or(wizard).first().waitFor();if(await play.isVisible())await play.click();await wizard.waitFor();
  const next=wizard.getByRole('button',{name:'次へ →',exact:true});for(let i=0;i<3;i++)await next.click();
  const start=wizard.getByRole('button',{name:/^出発地：/}),goal=wizard.getByRole('button',{name:/^目的地：/});await start.click();
  const popup=page.getByRole('dialog',{name:'出発地を選択',exact:true});await popup.waitFor();
