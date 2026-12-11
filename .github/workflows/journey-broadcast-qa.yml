@@ -1,0 +1,30 @@
+name: Journey broadcast QA
+on:
+  push:
+    branches:
+      - 'release/journey-live-broadcast-*'
+permissions:
+  contents: read
+jobs:
+  broadcast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: node --test tests/journeyBroadcast.test.mjs tests/journeyRelay.test.mjs tests/independentJourney.test.mjs tests/journeyRace.test.mjs tests/cloudflareJourneyTransport.test.mjs tests/journeySetupRedesign.test.mjs tests/worldJourneyRouting.test.mjs
+      - run: npx vite build
+      - run: npx playwright install chromium
+      - run: node scripts/qa-journey-broadcast.mjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: journey-broadcast
+          path: artifacts/journey-broadcast/
+          retention-days: 7
+          if-no-files-found: ignore
