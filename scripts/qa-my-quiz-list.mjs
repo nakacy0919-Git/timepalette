@@ -17,6 +17,9 @@ try{
   await open();
   assert.ok(await page.getByPlaceholder('問題文・国名・選択肢・解説・ID').isVisible());
   await page.getByRole('group',{name:'対象学年',exact:true}).getByRole('button',{name:'小学生',exact:true}).click();
+  await page.getByRole('group',{name:'小学校の学年区分'}).getByRole('button',{name:'小1年・はじめて'}).click();
+  assert.ok(await page.locator('.mql-card').count()>0,'first grade pool');
+  assert.equal(await page.locator('.mql-card').count(),18);
   await page.getByRole('group',{name:'小学校の学年区分'}).getByRole('button',{name:'小1〜3年'}).click();
   assert.ok(await page.locator('.mql-card').count()>0,'lower primary pool');
   assert.ok(await page.locator('.mql-card-prompt ruby').count()>0,'mixed script with actual ruby');

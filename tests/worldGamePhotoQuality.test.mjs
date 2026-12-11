@@ -7,7 +7,7 @@ import {localizeQuestion} from '../src/utils/worldGameLanguage.js';
 const originalIds = new Set(originalRows.map(q => q.id));
 test('screened game bank uses only pinned local photo questions and excludes inquiry prompts',()=>{
  const bank=buildOriginalImageQuestions(Object.keys(geo).map(iso=>({iso}))),allowed=bank.filter(isQualityPhotoQuestion);
- assert.equal(bank.length,3112);assert.equal(allowed.length,2480);assert.deepEqual(allowed.reduce((m,q)=>(m[q.gradeBand]=(m[q.gradeBand]||0)+1,m),{}),{"middle":1013,"elementary":823,"high":644});
+ assert.equal(bank.length,3130);assert.equal(allowed.length,2498);assert.deepEqual(allowed.reduce((m,q)=>(m[q.gradeBand]=(m[q.gradeBand]||0)+1,m),{}),{"middle":1013,"elementary":841,"high":644});
  assert.equal(new Set(allowed.map(q=>q.country)).size,197);
  const ids=new Set(),prompts={ja:new Set(),en:new Set()};
  const normalize=value=>value.normalize("NFKC").toLowerCase().replace(/[\p{P}\p{Z}\s]/gu,"");

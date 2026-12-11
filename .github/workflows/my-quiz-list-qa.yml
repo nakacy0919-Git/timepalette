@@ -4,6 +4,7 @@ on:
     branches:
       - 'release/my-quiz-list-*'
       - 'release/elementary-photo-review-*'
+      - 'release/first-grade-photo-*'
 permissions:
   contents: read
 jobs:

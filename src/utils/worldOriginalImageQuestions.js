@@ -70,7 +70,9 @@ import {validQuestion} from './worldGameEngine.js';
 import {hasEnglishQuestion} from './worldGameLanguage.js';
 import {hasCompleteReadings} from './schoolQuestionBank.js';
 import elementaryPhotoRows from '../data/world-games/elementaryPhotoQuestions20261211.json' with {type:'json'};
+import firstGradeRows from '../data/world-games/firstGradePhotoQuestions20261211.json' with {type:'json'};
 const photoQuestionRows = [
+ ...firstGradeRows,
  ...elementaryPhotoRows,
  ...main20261210Rows,
  ...agent2Batch01Rows,

@@ -51,5 +51,5 @@ export function reviewElementaryPhotoQuestion(q){
  const content=hasCompleteReadings(next)&&new Set(choices).size===choices.length&&(!isQualityPhotoQuestion(q)||isQualityPhotoQuestion(next))?next:q;
  return {...content,gradeBand:decision.gradeBand,elementaryStage:decision.stage,elementaryReviewReason:decision.reason,elementaryReviewStatus:decision.reason==='authored-stage'?'authored':'rule-screened',elementaryReadingStatus:content===q?'manual-review-required':'dictionary-converted'};
 }
-export function matchesElementaryStage(q,stage='all'){return stage==='all'||(q.gradeBand==='elementary'&&q.elementaryStage===stage);}
+export function matchesElementaryStage(q,stage='all'){return stage==='all'||(q.gradeBand==='elementary'&&(stage==='first'?q.elementaryStage==='lower'&&q.firstGradeReady===true:q.elementaryStage===stage));}
 export const elementaryStageLabels={lower:'小1〜3',upper:'小4〜6'};
