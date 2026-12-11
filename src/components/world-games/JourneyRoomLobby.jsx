@@ -1,7 +1,8 @@
-import {useState} from 'react';
+import {useEffect,useRef,useState} from 'react';
 import {playUiSound} from '../../utils/uiSound.js';
-import JourneyMascot,{MASCOTS} from './JourneyMascot.jsx';
+import JourneyMascot,{MASCOTS,mascotFor} from './JourneyMascot.jsx';
 import './journeyRoom.css';
+import './journeyCheckin.css';
 
 export function JourneyPlayMode({stage,onSingle,onMulti,onHost,onJoin,onBack,onClose}){
  const roles=stage==='roles';
@@ -16,24 +17,44 @@ export function JourneyPlayMode({stage,onSingle,onMulti,onHost,onJoin,onBack,onC
  </section></div>;
 }
 
+const checkinSparks=Array.from({length:18},(_,i)=>({x:(i*37%100)+'%',y:(i*53%100)+'%',color:['#ffd35c','#70d3bd','#ff9980','#79c5f6'][i%4],delay:(i%5)*.045+'s'}));
+function HostDepartureLobby({session,teamNames,onStart,onClose}){
+ const {room,notice,busy,approve,remove}=session;
+ const approved=room.people.filter(p=>p.approved).sort((a,b)=>(a.team??0)-(b.team??0));
+ const waiting=room.people.filter(p=>!p.approved);
+ const hostPlays=room.hostPlays!==false,offset=hostPlays?1:0,capacity=room.dynamic?8:Math.max(0,room.teamCount||0);
+ const count=approved.length+offset,ready=room.status==='ready'&&(room.dynamic?approved.length>=2:approved.length===room.teamCount-offset);
+ const signature=approved.map(p=>p.id).join(','),seen=useRef({code:null,ids:new Set()});
+ const [arrival,setArrival]=useState(null);
+ useEffect(()=>{
+  if(seen.current.code!==room.code){seen.current={code:room.code,ids:new Set()};setArrival(null);}
+  const fresh=approved.filter(p=>!seen.current.ids.has(p.id));
+  if(!fresh.length)return;
+  fresh.forEach(p=>seen.current.ids.add(p.id));
+  setArrival({key:room.code+':'+fresh.map(p=>p.id).join(','),people:fresh});
+ },[room.code,signature]);
+ const slots=Array.from({length:Math.min(8,capacity)},(_,team)=>({team,p:hostPlays&&team===0?{id:'host',name:teamNames[0]||'ホスト',mascot:null}:approved.find(p=>p.team===team)}));
+ return <div className="wj-room-overlay wj-checkin-overlay"><section className="wj-room-panel wj-checkin-panel" role="dialog" aria-modal="true" aria-label="World Journey 出発ロビー">
+ <header className="wj-checkin-header"><div><small>TIMEPALETTE / WORLD JOURNEY</small><h2>✈ 冒険の出発ロビー</h2></div><button onClick={onClose} aria-label="閉じる">×</button></header>
+ <div className="wj-checkin-pass"><div><small>BOARDING PASS · 参加コード</small><div className="wj-checkin-code" aria-label="ルームコード">{room.code}</div><p>複数端末で遊ぶ → ルームに参加</p></div><div className="wj-checkin-status"><small>{room.status==='connecting'?'接続準備中':room.status==='ready'?'参加受付中':'接続エラー'}</small><strong>{count}<span> / {capacity||'—'} チーム</span></strong><div className="wj-checkin-progress"><i style={{width:(capacity?Math.min(100,count/capacity*100):0)+'%'}}/></div><p>{hostPlays?'ホストも参加':'ホストは投影・進行専用'}</p></div></div>
+ <div className="wj-checkin-title"><h3>🌍 冒険仲間</h3><span>{ready?'出発準備OK！':'仲間のチェックインを待っています'}</span></div>
+ <div className="wj-checkin-grid">{slots.map(({team,p})=>p?<article key={p.id} className="wj-checkin-card is-ready"><span className="wj-checkin-team">TEAM {team+1}</span><span className="wj-checkin-stamp">✓ CHECKED IN</span><JourneyMascot id={mascotFor(p.mascot,team).id} hero/><strong title={p.name}>{p.name}</strong><small>チェックイン完了</small>{p.id!=='host'&&<button className="wj-checkin-remove" disabled={busy||room.locked} onClick={()=>remove(p.id)} aria-label={p.name+'の接続を解除'}>解除</button>}</article>:<article className="wj-checkin-card is-empty" key={'empty-'+team}><span className="wj-checkin-team">TEAM {team+1}</span><span className="wj-checkin-empty-art" aria-hidden="true">＋</span><strong>参加待ち</strong><small>冒険仲間を募集中</small></article>)}</div>
+ {waiting.length>0&&<div className="wj-checkin-pending">{waiting.map(p=><div key={p.id}><b>{p.name}</b><button disabled={busy||room.locked} onClick={()=>approve(p.id)}>参加を許可</button><button disabled={busy||room.locked} onClick={()=>remove(p.id)}>解除</button></div>)}</div>}
+ <div className="wj-checkin-footer"><div><strong>{busy?'出発の準備中…':ready?'さあ、世界へ出発しよう！':'あと'+Math.max(0,(room.dynamic?2:capacity)-count)+'チームで出発できます'}</strong><small>個人名不要 · インターネット接続で参加</small></div><button className="wj-checkin-start wg-primary" disabled={busy||!ready} onClick={()=>onStart(approved)}>{busy?'準備中…':'🚀 全員でゲーム開始 →'}</button><button className="wj-room-back" onClick={onClose}>← 戻る</button></div>
+ {notice&&<p className="wj-room-error" role="alert">{notice}</p>}
+ <div className="wj-checkin-announcement" role="status" aria-live="polite">{arrival?arrival.people.map(p=>p.name).join('、')+' チェックイン完了！':''}</div>
+ {arrival&&<div key={arrival.key} className="wj-checkin-celebration" aria-hidden="true"><div className="wj-checkin-sparks">{checkinSparks.map((s,i)=><i key={i} style={{left:s.x,top:s.y,background:s.color,'--spark-delay':s.delay}}/>)}</div><div className="wj-checkin-welcome"><small>✦ WELCOME ABOARD ✦</small><div className="wj-checkin-welcome-art">{arrival.people.slice(0,3).map(p=><JourneyMascot key={p.id} id={mascotFor(p.mascot,p.team).id} hero/>)}</div><strong>{arrival.people.slice(0,3).map(p=>p.name).join('・')}{arrival.people.length>3?' ほか'+(arrival.people.length-3)+'チーム':''}</strong><b>✓ チェックイン完了！</b></div></div>}
+ </section></div>;
+}
+
 export default function JourneyRoomLobby({session,teamNames,onStart,onClose}){
  const [code,setCode]=useState(''),[mascot,setMascot]=useState(MASCOTS[0].id);
- const {room,notice,join,approve,remove}=session;
- const hostPlays=room?.hostPlays!==false,offset=hostPlays?1:0;
- const approved=room?.people.filter(p=>p.approved)||[];
+ const {room,notice,join}=session;
+ if(room?.role==='host')return <HostDepartureLobby session={session} teamNames={teamNames} onStart={onStart} onClose={onClose}/>;
  return <div className="wj-room-overlay"><section className="wj-room-panel" role="dialog" aria-modal="true" aria-label="端末対戦ルーム">
  <header><span>🌐 WORLD JOURNEY · MULTIPLAYER</span><button onClick={onClose} aria-label="閉じる">×</button></header>
- <h2>{room?.role==='host'?'冒険仲間を待とう！':'ルームに参加'}</h2>
- {room?.role==='host'?<>
- <p>別の端末でワールドジャーニーを開き、「複数端末で遊ぶ → ルームに参加」を選んでね。</p>
- <div className="wj-room-code" aria-label="ルームコード">{room.code}</div>
- <p role="status">{room.status==='connecting'?'接続準備中…':room.status==='ready'?'参加受付中':'接続エラー'} · {room.dynamic?approved.length+'チーム参加中（最大8）':(approved.length+offset)+'/'+room.teamCount+'チーム'}</p>
- <p>{hostPlays?'ホストもチーム1として参加します。':'ホストは進行・投影専用。全チームが別端末で参加できます。'}</p>
- <div className="wj-room-list">{hostPlays?<div><b>チーム1 · {teamNames[0]||'ホスト'}</b><span>✓ ホスト</span></div>:<div><b>ホスト · 進行・投影</b><span>参加枠に含まない</span></div>}
- {room.dynamic?approved.map(p=><div key={p.id}><b>チーム{p.team+1} · {p.name}</b><span>✓ 接続済み <button disabled={session.busy||room.locked} onClick={()=>remove(p.id)}>解除</button></span></div>):Array.from({length:Math.max(0,(room.teamCount||0)-offset)},(_,i)=>{const team=i+offset,p=approved.find(x=>x.team===team);return <div key={team}><b>チーム{team+1} · {teamNames[team]||'参加待ち'}</b><span>{p?'✓ '+p.name:'接続待ち'} {p&&<button onClick={()=>remove(p.id)} aria-label={'チーム'+(team+1)+'の接続を解除'}>解除</button>}</span></div>;})}
- {room.people.filter(p=>!p.approved).map(p=><div key={p.id}><b>{p.name}</b><span><button onClick={()=>approve(p.id)}>参加を許可</button> <button onClick={()=>remove(p.id)}>解除</button></span></div>)}</div>
- <button className="wg-primary" disabled={session.busy||room.status!=='ready'||(room.dynamic?approved.length<2:approved.length!==room.teamCount-offset)} onClick={()=>onStart(approved)}>🚀 全員でゲーム開始</button>
- </>:room&&room.status!=='error'?<>
+ <h2>ルームに参加</h2>
+ {room&&room.status!=='error'?<>
  <div className="wj-room-code">{room.code}</div>
  <p role="status">{room.status==='connecting'?'接続中…':room.status==='waiting'?'ホストの参加許可を待っています…':room.status==='ready'?(room.people.find(p=>p.team===room.team)?.name||'チーム'+(room.team+1))+' で参加しました！ ゲーム開始までお待ちください。':'接続が停止しました'}</p>
  </>:<><p>ホストから教えてもらった6桁の番号を入力してね。</p><label className="wj-code-label">ルームコード<input className="wj-code-input" inputMode="numeric" pattern="[0-9]{6}" autoComplete="off" value={code} onChange={e=>setCode(e.target.value.replace(/[０-９]/g,c=>String(c.charCodeAt(0)-65296)).replace(/[^0-9]/g,'').slice(0,6))} placeholder="000000" maxLength={6}/></label><h3>キャラクターを選ぼう（24種類）</h3><div className="wj-mascot-options wj-join-mascots">{MASCOTS.map(m=><button type="button" key={m.id} aria-pressed={mascot===m.id} aria-label={m.label} onClick={()=>{if(mascot!==m.id){playUiSound('mascotSelect');setMascot(m.id);}}}><JourneyMascot id={m.id}/><small>{m.label}</small></button>)}</div><button className="wg-primary" disabled={session.busy||code.length!==6} onClick={()=>join(code,MASCOTS.find(m=>m.id===mascot).label,mascot)}>🌐 接続する →</button></>}
