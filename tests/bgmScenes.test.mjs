@@ -43,3 +43,16 @@ test('home theme plays on initial visit only, all activity selections still play
  assert.match(source,/baseScene==='home-quiet'\?'home-quiet':/);
  assert.doesNotMatch(source,/['"]home-quiet['"]:\s*\{/);
 });
+
+test('Battle uses quiet Morning Coffee throughout settings, lobby and play',()=>{
+ const ledger=JSON.parse(readFileSync(new URL('../public/audio/bgm/LICENSES.json',import.meta.url),'utf8'));
+ const song=ledger.tracks.find(t=>t.file==='world_quiz_battle.mp3');
+ assert.equal(song.title,'Morning Coffee');assert.equal(song.license,'CC0-1.0');
+ assert.equal(readFileSync(new URL('../public/audio/bgm/world_quiz_battle.mp3',import.meta.url)).length,2304044);
+ const provider=readFileSync(new URL('../src/components/audio/BgmProvider.jsx',import.meta.url),'utf8');
+ assert.match(provider,/battle:\{src:root\+'world_quiz_battle\.mp3\?v=morning-coffee',label:'World Quiz Battle · Morning Coffee',volume:\.09,loop:true\}/);
+ for(const name of ['BattleRush','OnlineBattle']){
+  const source=readFileSync(new URL('../src/components/world-games/'+name+'.jsx',import.meta.url),'utf8');
+  assert.match(source,/useBgmScene\([^\n]+\?'results':'battle',20\)/);
+ }
+});

@@ -10,7 +10,7 @@ export const TRACKS={
  'journey-intro':{src:theme,label:'Journey · TimePalette Theme',volume:.32,loop:false},
  menu:{src:root+'menu_main.mp3',label:'Main Menu',volume:.15,loop:true},
  shuffle:{src:root+'world_shuffle.mp3',label:'World Shuffle',volume:.12,loop:true},
- battle:{src:root+'world_quiz_battle.mp3',label:'World Quiz Battle',volume:.13,loop:true},
+ battle:{src:root+'world_quiz_battle.mp3?v=morning-coffee',label:'World Quiz Battle · Morning Coffee',volume:.09,loop:true},
  journey:{src:root+'world_journey.mp3',label:'World Journey',volume:.12,loop:true},
  learning:{src:root+'learning_mode.mp3',label:'Learning',volume:.07,loop:true},
  explore:{src:root+'explore_world.mp3',label:'Explore World',volume:.10,loop:true},
