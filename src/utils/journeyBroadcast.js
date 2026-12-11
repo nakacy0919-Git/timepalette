@@ -1,3 +1,4 @@
+import {domesticBroadcastRegion} from './domesticAtlas.js';
 import {journeyPositionAt} from './journeyRace.js';
 export function broadcastRegion(stop){
  const [lon,lat]=stop?.coordinates||[0,0],c=stop?.continent;
@@ -11,7 +12,7 @@ export function broadcastRegion(stop){
 }
 export function broadcastGroups(game,teams){
  const groups=new Map();
- for(const team of teams){const stop=game.journeyStops[team.position];if(!stop)continue;const key=broadcastRegion(stop);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(team);}
+ for(const team of teams){const stop=game.journeyStops[team.position];if(!stop)continue;const key=domesticBroadcastRegion(game.journeyCountry,stop)||broadcastRegion(stop);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(team);}
  return [...groups].map(([region,teams])=>({region,teams}));
 }
 export function broadcastTrace(game,team){
