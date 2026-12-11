@@ -30,6 +30,7 @@ try{
  const action=(who,type,phase,extra={},id=randomUUID())=>call(who,'action',{id,action:{type,round:0,phase,...extra}});
  const rolls=await Promise.all([action(a,'roll','select',{travel:'standard'}),action(b,'roll','select',{travel:'standard'})]);
  assert.ok(rolls.every(v=>v.snapshot.roll&&v.snapshot.game.race===undefined));
+ assert.ok(rolls.every(v=>v.snapshot.roll.stepMs===130),'New fast roll duration must be shared by server and clients');
  let ws;try{ws=execFileSync('curl',['--http1.1','--max-time','3','-sS','-D','-','-o','/dev/null','-H','Origin: '+origin,'-H','Connection: Upgrade','-H','Upgrade: websocket','-H','Sec-WebSocket-Version: 13','-H','Sec-WebSocket-Key: '+randomBytes(16).toString('base64'),'-H','Sec-WebSocket-Protocol: timepalette-v1, auth.'+a,endpoint+'/rooms/'+code+'/signal'],{encoding:'utf8',stdio:['ignore','pipe','pipe']});}catch(e){ws=e.stdout||'';}
  assert.match(ws,/HTTP\/1\.1 101\b/,'WebSocket upgrade failed');
  async function question(who){for(let i=0;i<30;i++){const v=await call(who,'poll');if(v.snapshot.game.phase==='question')return v;await new Promise(r=>setTimeout(r,500));}throw Error('roll did not finish');}
