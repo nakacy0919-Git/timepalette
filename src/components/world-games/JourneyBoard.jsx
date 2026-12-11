@@ -10,7 +10,7 @@ import {journeyDiceCount,journeyRemaining,journeyDirection,journeyPositionAt,jou
 import './journeyRace.css';
 import {journeyPlanStepMs} from '../../utils/independentJourney.js';
 import {journeyPresentationTiming,journeyPlanTiming,journeyMovementStartAt} from '../../utils/journeyPresentationTiming.js';
-import useJourneyMusic from '../audio/useJourneyMusic.js';
+import {useBgmControls} from '../audio/BgmProvider.jsx';
 
 const patterns=[[],[4],[0,8],[0,4,8],[0,2,6,8],[0,2,4,6,8],[0,2,3,5,6,8]];
 const faces=[1,6,2,5,3,4];
@@ -41,7 +41,7 @@ export default function JourneyBoard({game,onRoll,countryName,countryFlag,speed=
  useEffect(()=>()=>timers.current.forEach(clearTimeout),[]);
  useEffect(()=>{setCursor(team.position);setTravel('standard');setSeaMoving(false);},[game.turn,team.position]);
  const stop=journeyStop(game,cursor),{chapter,next}=journeyPage(game,cursor);
- const bgm=useJourneyMusic(stop);
+ const bgm=useBgmControls();
  const kana={'東京':'とうきょう','大阪':'おおさか','福岡':'ふくおか','釜山':'プサン','済州':'チェジュ','北京':'ペキン','上海':'シャンハイ','西安':'シーアン','咸興':'ハムフン','南浦':'ナムポ','新北市':'しんほくし','台中':'たいちゅう'};
  const stepMs=journeyPlanStepMs(remoteRoll,speed);
  const speedLocked=!!onRequestRoll||moving||popup||settingsOpen||goalOpen||game.phase!=='select'||requestPending;

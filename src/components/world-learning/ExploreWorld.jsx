@@ -1,3 +1,4 @@
+import {useBgmScene} from '../audio/BgmProvider.jsx';
 import {lazy,Suspense} from 'react';
 import {buildLearnerJourney} from '../../utils/learnerJourneyProgress.js';
 const MyWorldJourney = lazy(() => import('./MyWorldJourney.jsx'));
@@ -1467,6 +1468,7 @@ export default function ExploreWorld({onBackHome,initialShowJourney=false,onDism
   ] = useState(
     null
   );
+  useBgmScene(activeMode ? 'learning' : 'explore',10);
 
 
   const [
