@@ -398,6 +398,197 @@ export const domesticCityMedia={
       "date": "2017-03-04",
       "caption": "ラ・クルス展望台から見たルレナバケとベニ川。対岸はサン・ブエナベントゥラ。"
     }
+  },
+  "jp-dom-aizuwakamatsu": {
+    "video": {
+      "id": "g_gO9wedJHo",
+      "title": "会津若松・城下町の散策",
+      "creator": "Journey Walker",
+      "description": "鶴ヶ城、御薬園、飯盛山、武家屋敷を歩く4K映像。",
+      "start": 20,
+      "end": 1347
+    }
+  },
+  "jp-dom-nikko": {
+    "video": {
+      "id": "KuJdTOSGmhc",
+      "title": "日光駅から神橋・東照宮へ",
+      "creator": "Sauntering across Japan",
+      "description": "東武日光駅から神橋、輪王寺、東照宮を巡る街歩き。",
+      "start": 539,
+      "end": 1288
+    }
+  },
+  "jp-dom-kamakura": {
+    "video": {
+      "id": "ExkYdSDB_yQ",
+      "title": "鎌倉の海辺・江ノ電・古都",
+      "creator": "a.walktour",
+      "description": "海沿いの鉄道、鶴岡八幡宮、小町通り、大仏を巡る4K映像。",
+      "start": 94,
+      "end": 447
+    }
+  },
+  "jp-dom-matsumoto": {
+    "video": {
+      "id": "CkiRWeWDqbQ",
+      "title": "松本の中町通りと城下町",
+      "creator": "Discover NAGANO",
+      "description": "地元住民による松本駅、中町通り、縄手通り、松本城、旧開智学校の紹介。",
+      "start": 893,
+      "end": 1285
+    }
+  },
+  "jp-dom-fujikawaguchiko": {
+    "video": {
+      "id": "kPRzruOffzw",
+      "title": "河口湖駅から湖畔へ",
+      "creator": "Rambalac",
+      "description": "河口湖駅から湖と町の裏通りを歩き、ロープウェイ付近へ向かう映像。",
+      "start": 0,
+      "end": 0
+    }
+  },
+  "jp-dom-koyasan": {
+    "photo": {
+      "filename": "Koyasan-danjyogaran-konpondaito.jpg",
+      "hash": "9e",
+      "width": 960,
+      "credit": "KENPEI",
+      "license": "CC BY-SA 3.0",
+      "date": "2008-08-14",
+      "caption": "高野山・壇上伽藍の根本大塔。"
+    }
+  },
+  "np-dom-dhangadhi": {
+    "photo": {
+      "filename": "Dhangadhi.jpg",
+      "hash": "86",
+      "width": 960,
+      "credit": "Krish Dulal",
+      "license": "CC BY-SA 3.0",
+      "date": "2011-07-19",
+      "caption": "ネパール西部カイラリ郡、ダンガディの風景。"
+    }
+  },
+  "np-dom-nepalgunj": {
+    "photo": {
+      "filename": "Nepalgunj_market_03.jpg",
+      "hash": "b6",
+      "width": 960,
+      "credit": "Binod Basnet",
+      "license": "CC BY-SA 4.0",
+      "date": "2018-07-07",
+      "caption": "ネパールガンジの市場の風景。"
+    }
+  },
+  "np-dom-surkhet": {
+    "photo": {
+      "filename": "Ghantaghar@surkhet.JPG",
+      "hash": "6b",
+      "width": 960,
+      "credit": "Krish Dulal（原ページ説明に Suresh Ghimire の撮影記載あり）",
+      "license": "CC BY-SA 3.0",
+      "date": "2014-01-22（EXIF）",
+      "caption": "ビレンドラナガルの時計塔。"
+    }
+  },
+  "np-dom-butwal": {
+    "photo": {
+      "filename": "Butwal_city.jpg",
+      "hash": "9d",
+      "width": 960,
+      "credit": "Pravin.sharma.758",
+      "license": "CC BY-SA 3.0",
+      "date": "2013-01-03",
+      "caption": "建物の上から眺めたブトワルの市街地。"
+    }
+  },
+  "np-dom-dharan": {
+    "video": {
+      "id": "yNkN5baNS14",
+      "title": "ダラン・ブダスッバ寺院周辺の散策",
+      "creator": "Walking Firiri",
+      "description": "ダランのブダスッバ寺院周辺の4K街歩き映像。",
+      "start": 0,
+      "end": 0
+    }
+  },
+  "np-dom-biratnagar": {
+    "video": {
+      "id": "nUPzRRdoWyA",
+      "title": "ビラトナガルの街歩き",
+      "creator": "Walking Firiri",
+      "description": "2025年公開のビラトナガル市内のバーチャル散策。",
+      "start": 0,
+      "end": 0
+    }
+  },
+  "bo-dom-cobija": {
+    "photo": {
+      "filename": "Plaza_principal_de_Cobija.jpg",
+      "hash": "01",
+      "width": 960,
+      "credit": "Carlillasa",
+      "license": "CC BY-SA 4.0",
+      "date": "2023-07-29",
+      "caption": "パンド県コビハの中心広場。"
+    }
+  },
+  "bo-dom-riberalta": {
+    "photo": {
+      "filename": "Riberalta_Beni_Bolivia.jpg",
+      "hash": "40",
+      "width": 960,
+      "credit": "SHIBUYA K.",
+      "license": "CC BY-SA 3.0",
+      "date": "1993",
+      "caption": "1993年撮影のベニ県リベラルタ。現在の街並みではなく、当時の記録写真。"
+    }
+  },
+  "bo-dom-trinidad": {
+    "photo": {
+      "filename": "Plazuela_Silvio_Tanaka,_Trinidad,_Beni,_Bolivia.jpg",
+      "hash": "c6",
+      "width": 960,
+      "credit": "Noé",
+      "license": "CC BY-SA 4.0",
+      "date": "2014-07-28",
+      "caption": "トリニダ中心部のシルビオ・タナカ広場。"
+    }
+  },
+  "bo-dom-coroico": {
+    "photo": {
+      "filename": "Plaza_principal_de_Coroico_(La_Paz_-_Bolivia).jpg",
+      "hash": "7a",
+      "width": 960,
+      "credit": "Phil Whitehouse",
+      "license": "CC BY 2.0",
+      "date": "2004-08-19",
+      "caption": "コロイコの中心広場。"
+    }
+  },
+  "bo-dom-elalto": {
+    "photo": {
+      "filename": "Calles_El_Alto.jpg",
+      "hash": "ed",
+      "width": 960,
+      "credit": "JoacoMCh",
+      "license": "CC BY 4.0",
+      "date": "2025-05-29",
+      "caption": "エル・アルトのシウダ・サテリテ地区の街路。"
+    }
+  },
+  "bo-dom-tiwanaku": {
+    "photo": {
+      "filename": "Iglesia_de_Tiwanaku_fachada_principal.jpg",
+      "hash": "91",
+      "width": 960,
+      "credit": "T.Suarez.Patiño",
+      "license": "CC BY-SA 4.0",
+      "date": "2023-04-18",
+      "caption": "ティワナクの町の歴史的な教会正面。"
+    }
   }
 };
 export function photoInfo(photo){if(!photo)return null;const name=encodeURIComponent(photo.filename),licensePath=photo.license.includes('BY-SA')?'by-sa':'by',version=photo.license.split(' ').at(-1);return {...photo,sourceUrl:'https://commons.wikimedia.org/wiki/File:'+name,remoteUrl:'https://upload.wikimedia.org/wikipedia/commons/'+photo.hash[0]+'/'+photo.hash+'/'+name,thumbUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/'+photo.hash[0]+'/'+photo.hash+'/'+name+'/960px-'+name,licenseUrl:'https://creativecommons.org/licenses/'+licensePath+'/'+version+'/',localPath:'journey-city-media/'+photo.hash+'-'+name};}
