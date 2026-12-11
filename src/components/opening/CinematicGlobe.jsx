@@ -9,10 +9,11 @@ function CinematicGlobe({className}){
    <div className="tp-real-earth-halo"/>
    <div className="tp-real-earth-sunrise"/>
    <div className="tp-real-earth-disc">
-    <img src={import.meta.env.BASE_URL+'opening/earth-blue-marble-east.jpg'} alt="" width="2048" height="2048" loading="eager" decoding="async" draggable="false"/>
+    <img src={import.meta.env.BASE_URL+'opening/earth-blue-marble-east.jpg'} alt="" width="2048" height="2048" loading="eager" fetchPriority="high" decoding="async" draggable="false"/>
     <div className="tp-real-earth-light"/>
    </div>
    <div className="tp-real-earth-rim"/>
+   <div className="tp-real-earth-sun-glint"/>
    <svg className="tp-real-earth-orbits" viewBox="0 0 600 600" fill="none" aria-hidden="true">
     <defs><linearGradient id="tp-real-earth-gold"><stop stopColor="#e6b05b" stopOpacity="0"/><stop offset=".36" stopColor="#ffd78d"/><stop offset=".62" stopColor="#fff6c6"/><stop offset="1" stopColor="#e6b05b" stopOpacity="0"/></linearGradient></defs>
     <path d="M50 368C8 281 254 100 453 113C569 120 610 198 493 317C389 424 166 479 85 424" stroke="url(#tp-real-earth-gold)" strokeWidth="1.5" opacity=".74"/>
