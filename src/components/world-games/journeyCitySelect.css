@@ -1,0 +1,27 @@
+.wg-shell .wg-journey-setup-v2 .wj-route-card .wj-city-trigger{appearance:none;display:flex;align-items:center;gap:9px;width:100%;min-width:0;min-height:42px;box-sizing:border-box;border:2px solid #1284d7;border-radius:999px;background:#fff;color:#12436d;font-size:clamp(13px,1.7vw,21px);font-weight:850;padding:6px 12px;box-shadow:0 3px 6px #13527c1c;text-align:left;line-height:1.25}
+.wg-shell .wg-journey-setup-v2 .wj-route-card .wj-city-goal{border-color:#d49a43}
+.wg-shell .wg-journey-setup-v2 .wj-city-trigger:hover{background:#f0f9ff}
+.wj-city-trigger-text{flex:1;min-width:0;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.wj-city-trigger svg{flex:none}
+.wj-city-flag{display:block;flex:none;width:32px;height:22px;object-fit:contain;border-radius:3px;filter:drop-shadow(0 1px 1px #12345630)}
+.wj-city-auto-icon{display:grid;place-items:center;width:32px;height:22px;flex:none;font-size:20px}
+.wj-city-menu{position:fixed;inset:auto;margin:0;padding:0;box-sizing:border-box;border:1px solid #80bee6;border-radius:15px;background:#fff;color:#17436a;box-shadow:0 14px 45px #062a5550;font:inherit;overflow:hidden;z-index:2147483647;max-width:calc(100vw - 16px)}
+.wj-city-menu[open]{display:flex;flex-direction:column}
+.wj-city-menu::backdrop{background:transparent}
+.wj-city-menu-goal{border-color:#e6bb72}
+.wj-city-menu-head{display:flex;align-items:center;justify-content:space-between;flex:none;padding:9px 12px;background:linear-gradient(120deg,#e3f5ff,#c6e9ff);font-size:16px}
+.wj-city-menu-goal .wj-city-menu-head{background:linear-gradient(120deg,#fff8e7,#ffe6b3);color:#79480e}
+.wj-city-menu-head button{border:0;background:#fff9;color:inherit;border-radius:7px;min-width:32px;height:32px;font:700 21px/1 system-ui;cursor:pointer}
+.wj-city-search{display:flex;align-items:center;gap:8px;padding:8px 10px;border-bottom:1px solid #dbeaf5;flex:none}
+.wj-city-search input{width:100%;min-width:0;border:1px solid #b1cce4;background:#f7fbff;border-radius:8px;padding:9px;color:#17436a;font:inherit;font-size:16px}
+.wj-city-search span{font-size:12px;white-space:nowrap;color:#597b97}
+.wj-city-list{overflow:auto;overscroll-behavior:contain;min-height:0;max-height:340px;flex:1;padding:4px;scrollbar-width:thin}
+.wj-city-option{display:flex;align-items:center;gap:11px;border:0;border-radius:8px;background:white;color:#17436a;width:100%;min-height:43px;padding:8px 10px;font:inherit;font-size:16px;text-align:left;cursor:pointer;line-height:1.35}
+.wj-city-option span:not(.wj-city-auto-icon){flex:1;overflow-wrap:anywhere;min-width:0}
+.wj-city-option[aria-pressed=true]{background:#e0f2ff;color:#075589}
+.wj-city-option:hover{background:#eef8ff}
+.wj-city-option:focus-visible,.wj-city-search input:focus-visible,.wj-city-trigger:focus-visible,.wj-city-menu-head button:focus-visible{outline:2px solid #137ed0;outline-offset:-2px}
+.wj-city-option b{color:#147ab6;flex:none}
+.wj-city-empty{padding:14px;font-size:14px;text-align:center;color:#607890}
+.wg-arcade .wg-setup-overlay .wg-quick-wizard .wj-route-card .wj-city-trigger{min-height:34px;padding-block:4px}
+@media(max-width:720px){.wj-city-option{min-height:46px}.wj-city-trigger .wj-city-flag{width:28px;height:20px}}
