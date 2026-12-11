@@ -153,6 +153,31 @@ export default function OpeningSplash({
         <span className="tp-opening__frame-caption">TIMEPALETTE / GLOBAL ADVENTURE</span>
       </div>
       <div className="tp-opening__horizon" aria-hidden="true"/>
+      <div className="tp-opening__ultra-space" aria-hidden="true">
+        <div className="tp-opening__ultra-nebula"/>
+        <div className="tp-opening__ultra-rays"/>
+        <div className="tp-opening__ultra-horizon"/>
+        <svg className="tp-opening__ultra-orbits" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="tp-ultra-aurora"><stop stopColor="#58d5ff" stopOpacity="0"/><stop offset=".27" stopColor="#7ceaff"/><stop offset=".52" stopColor="#fff4d1"/><stop offset=".76" stopColor="#f8bf5b"/><stop offset="1" stopColor="#f9dc94" stopOpacity="0"/></linearGradient>
+            <linearGradient id="tp-ultra-gold"><stop stopColor="#8c5a22"/><stop offset=".24" stopColor="#e3ac54"/><stop offset=".5" stopColor="#fff5c6"/><stop offset=".76" stopColor="#d6a24c"/><stop offset="1" stopColor="#875721"/></linearGradient>
+          </defs>
+          <g className="tp-opening__ultra-ring" fill="none" stroke="url(#tp-ultra-gold)">
+            <ellipse cx="800" cy="427" rx="680" ry="240" transform="rotate(-12 800 427)" strokeWidth="1.3"/>
+            <ellipse cx="800" cy="427" rx="665" ry="225" transform="rotate(12 800 427)" strokeWidth=".8" strokeDasharray="3 12"/>
+            <ellipse cx="800" cy="427" rx="560" ry="315" transform="rotate(-19 800 427)" strokeWidth=".9"/>
+            <ellipse cx="800" cy="427" rx="550" ry="305" transform="rotate(19 800 427)" strokeWidth=".8" opacity=".55"/>
+          </g>
+          <g className="tp-opening__ultra-stream" fill="none" stroke="url(#tp-ultra-aurora)" strokeLinecap="round">
+            <path pathLength="100" d="M-80 710Q260 230 800 425T1680 185" strokeWidth="3.8"/>
+            <path pathLength="100" d="M-90 205Q390 650 800 425T1680 675" strokeWidth="2.8"/>
+            <path pathLength="100" d="M-30 490Q450 110 800 425T1630 450" strokeWidth="1.7"/>
+          </g>
+          <g className="tp-opening__ultra-constellation" fill="#fff4cd" stroke="#e5cf9b" strokeWidth=".8">
+            {[[105,215],[230,155],[355,82],[505,190],[1240,130],[1390,240],[1510,110],[1200,720],[1450,790],[310,740],[160,650]].map(([x,y],i)=><g key={i} transform={'translate('+x+' '+y+')'}><circle r={i%3===0?3.4:1.6}/>{i%3===0&&<path d="M-9 0H9M0-9V9" strokeWidth=".7"/>}</g>)}
+          </g>
+        </svg>
+      </div>
       <div className="tp-opening__particles" aria-hidden="true">
         {openingParticles.map((p,i)=><i key={i} style={{left:p.x+'%',top:p.y+'%',width:p.size,height:p.size,background:p.tone,'--tp-particle-delay':p.delay+'s'}}/>)}
       </div>
@@ -230,6 +255,8 @@ export default function OpeningSplash({
         <div className="tp-opening__logo-wrap">
           <div className="tp-opening__logo-glow" />
           <div className="tp-opening__logo-aura" aria-hidden="true"/>
+          <div className="tp-opening__ultra-halo" aria-hidden="true"/>
+          <div className="tp-opening__ultra-logo-shine" aria-hidden="true"/>
 
           <img
             src={
@@ -270,6 +297,7 @@ export default function OpeningSplash({
         </div>
       </div>
 
+      <div className="tp-opening__ultra-finale" aria-hidden="true"/>
       {/* Start message */}
       <div className="tp-opening__start">
         <span className="tp-opening__start-line" />
@@ -1555,6 +1583,41 @@ export default function OpeningSplash({
         @media(max-width:640px){.tp-opening__navigation{width:min(108vw,76vh)}.tp-opening__frame-caption{top:12px;left:9px;font-size:8px;letter-spacing:.08em}.tp-opening__skip{min-height:36px;top:22px;right:22px}.tp-opening__particles i:nth-child(n+13){display:none}.tp-opening__start{letter-spacing:.13em;gap:6px}}
         @media(max-height:480px) and (min-width:641px){.tp-opening__logo-wrap{width:min(72vw,100vh,760px)}.tp-opening__content{padding-bottom:13vh}.tp-opening__divider{margin:6px auto}.tp-opening__start{bottom:18px}.tp-opening__jp{font-size:15px}.tp-opening__keywords{font-size:12px}}
         @media(prefers-reduced-motion:reduce){.tp-opening__navigation{transform:translate(-50%,-50%);opacity:.55}.tp-opening__particles{display:none}.tp-opening__start{transform:translateX(-50%)}.tp-opening__background{filter:brightness(.8);opacity:1}.tp-opening__route-light{stroke-dashoffset:0}.tp-opening__city-ring,.tp-opening__stars span{animation:none;opacity:.5}}
+
+
+        /* Ultra cinematic: theatrical depth and a single soft finale, no video or WebGL. */
+        .tp-opening__ultra-space{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+        .tp-opening__ultra-nebula{position:absolute;inset:-10%;background:radial-gradient(ellipse at 22% 27%,#24aaff36,transparent 46%),radial-gradient(ellipse at 78% 72%,#d5a14a35,transparent 43%),radial-gradient(ellipse at 50% 44%,#91dfff29,transparent 52%);animation:tpUltraNebula 6.1s ease-out both}
+        .tp-opening__ultra-rays{position:absolute;left:50%;top:44%;width:max(100vw,125vh);aspect-ratio:1;background:repeating-conic-gradient(from 8deg,transparent 0deg 14deg,#ffe7ac15 15deg 17deg,transparent 19deg 32deg);mask-image:radial-gradient(circle,transparent 12%,#000 30%,transparent 70%);-webkit-mask-image:radial-gradient(circle,transparent 12%,#000 30%,transparent 70%);animation:tpUltraRays 4.1s 1.65s cubic-bezier(.16,1,.3,1) both}
+        .tp-opening__ultra-horizon{position:absolute;left:50%;top:44%;width:145%;height:24%;transform:translate(-50%,-50%);background:radial-gradient(ellipse,#ffedc850 0%,#8fe5ff20 17%,transparent 62%);animation:tpUltraHorizon 2.7s 2.2s ease-out both}
+        .tp-opening__ultra-orbits{position:absolute;inset:0;width:100%;height:100%;opacity:.85}
+        .tp-opening__ultra-ring{transform-origin:800px 427px;animation:tpUltraRing 3.8s .7s cubic-bezier(.2,1,.3,1) both}
+        .tp-opening__ultra-stream path{stroke-dasharray:18 82;stroke-dashoffset:100;animation:tpUltraStream 4s .65s ease-out both}
+        .tp-opening__ultra-stream path:nth-child(2){animation-delay:1.05s}
+        .tp-opening__ultra-stream path:nth-child(3){animation-delay:1.4s}
+        .tp-opening__ultra-constellation{animation:tpDeluxeFade 2.8s .5s both}
+        .tp-opening__navigation{width:min(94vw,102vh,1040px);opacity:.82}
+        .tp-opening__deluxe-frame{border-color:#edc77a62;box-shadow:inset 0 0 40px #edbb4f0b}
+        .tp-opening__deluxe-frame i{border-color:#ffe2a3;filter:drop-shadow(0 0 5px #f0c6787a)}
+        .tp-opening__logo-wrap{width:min(840px,76vw);animation:tpUltraLogo 1.65s 2.35s cubic-bezier(.16,1,.3,1) forwards}
+        .tp-opening__ultra-halo{position:absolute;z-index:1;left:50%;top:42%;width:112%;height:100%;background:radial-gradient(ellipse,#fff7d345 0%,#f8c55f20 32%,transparent 68%);animation:tpUltraHalo 2s 2.3s both;pointer-events:none}
+        .tp-opening__ultra-logo-shine{position:absolute;z-index:4;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 42%,#fff6d31f 47%,#fff8e54a 50%,#fff6d31f 53%,transparent 59%);mask-image:radial-gradient(ellipse,#0009 15%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse,#0009 15%,transparent 70%);animation:tpUltraShine 1.1s 3.08s ease-out both}
+        .tp-opening__jp{font-size:clamp(16px,1.9vw,27px);letter-spacing:.28em}
+        .tp-opening__divider{height:3px}
+        .tp-opening__ultra-finale{position:absolute;inset:0;z-index:4;pointer-events:none;background:radial-gradient(ellipse at 50% 46%,#ffefd526,transparent 62%),linear-gradient(90deg,transparent,#e8c57a22,transparent);animation:tpUltraFinale 1.15s 5.05s ease-out both}
+        .tp-opening__start{z-index:6;color:#fff3ce;font-size:clamp(10px,1vw,15px);text-shadow:0 0 12px #eec574aa,0 2px 7px #000}
+        @keyframes tpUltraNebula{from{opacity:.25;transform:scale(1.13) translateY(2%)}to{opacity:1;transform:scale(1) translateY(0)}}
+        @keyframes tpUltraRays{from{opacity:0;transform:translate(-50%,-50%) rotate(-15deg) scale(.65)}45%{opacity:.85}to{opacity:.42;transform:translate(-50%,-50%) rotate(4deg) scale(1.12)}}
+        @keyframes tpUltraHorizon{from{opacity:0;transform:translate(-50%,-50%) scaleX(.25)}40%{opacity:1}to{opacity:.48;transform:translate(-50%,-50%) scaleX(1)}}
+        @keyframes tpUltraRing{from{opacity:0;transform:scale(.72) rotate(-8deg)}to{opacity:.68;transform:scale(1) rotate(0)}}
+        @keyframes tpUltraStream{0%{opacity:0;stroke-dashoffset:100}20%{opacity:1}80%{opacity:.85}100%{opacity:0;stroke-dashoffset:-12}}
+        @keyframes tpUltraLogo{0%{opacity:0;transform:scale(.58) translateY(24px)}65%{opacity:1;transform:scale(1.075) translateY(0)}100%{opacity:1;transform:scale(1)}}
+        @keyframes tpUltraHalo{from{opacity:0;transform:translate(-50%,-50%) scale(.55)}45%{opacity:.95}to{opacity:.6;transform:translate(-50%,-50%) scale(1)}}
+        @keyframes tpUltraShine{from{opacity:0;transform:translateX(-48%)}45%{opacity:.9}to{opacity:0;transform:translateX(48%)}}
+        @keyframes tpUltraFinale{0%{opacity:0}42%{opacity:.75}100%{opacity:.2}}
+        @media(max-width:640px){.tp-opening__logo-wrap{width:92vw}.tp-opening__navigation{width:min(112vw,80vh)}.tp-opening__ultra-orbits{opacity:.46}.tp-opening__ultra-rays{opacity:.35}.tp-opening__jp{letter-spacing:.14em}.tp-opening__frame-caption{max-width:65%}}
+        @media(max-height:480px) and (min-width:641px){.tp-opening__logo-wrap{width:min(74vw,100vh,840px)}.tp-opening__jp{font-size:15px}}
+        @media(prefers-reduced-motion:reduce){.tp-opening__ultra-space,.tp-opening__ultra-halo,.tp-opening__ultra-logo-shine,.tp-opening__ultra-finale{display:none}.tp-opening__logo-wrap{transform:none;opacity:1}}
 
       `}</style>
     </div>
