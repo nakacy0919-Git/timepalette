@@ -5,8 +5,8 @@ compatibility_flags = ["nodejs_compat"]
 workers_dev = true
 
 [vars]
-JOURNEY_ENABLED = "false"
-JOURNEY_ALLOWED_ORIGINS = ""
+JOURNEY_ENABLED = "true"
+JOURNEY_ALLOWED_ORIGINS = "https://timepalette.vercel.app,https://timepalette.pic-speak-story.com"
 
 [[durable_objects.bindings]]
 name = "JOURNEY_ROOMS"
@@ -15,3 +15,25 @@ class_name = "JourneyRoom"
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["JourneyRoom"]
+
+# Independent limit namespaces; never share Battle Rush counters.
+[[ratelimits]]
+name = "JOURNEY_CREATE"
+namespace_id = "862711"
+  [ratelimits.simple]
+  limit = 8
+  period = 60
+
+[[ratelimits]]
+name = "JOURNEY_ENTRY"
+namespace_id = "862712"
+  [ratelimits.simple]
+  limit = 180
+  period = 60
+
+[[ratelimits]]
+name = "JOURNEY_ACTION"
+namespace_id = "862713"
+  [ratelimits.simple]
+  limit = 180
+  period = 60
