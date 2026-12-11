@@ -18,10 +18,11 @@ try{
   assert.equal(await page.locator('.tp-song-language').count(),0);
   assert.equal(await page.getByRole('button',{name:'リピート'}).getAttribute('aria-pressed'),'true');
   const globe=page.getByTestId('theme-photo-globe');
-  assert.equal(await globe.locator('img').count(),mobile?32:68);
+  assert.equal(await globe.locator('img').count(),mobile?30:46);
   await page.waitForFunction(()=>[...document.querySelectorAll('.tp-promo-tile img')].every(i=>i.complete&&i.naturalWidth>0),{},{timeout:25000});
   const spot=page.getByTestId('theme-country-spotlight');
   assert.equal(await spot.getAttribute('data-country'),'bo');
+  assert.equal(await page.locator('.tp-promo-world-message strong').textContent(),'197');
   const initial=await panel.evaluate(p=>({top:p.scrollTop,first:p.querySelector('.tp-song-karaoke-line').getBoundingClientRect().top-p.getBoundingClientRect().top}));
   assert.ok(initial.top<2&&initial.first<12,JSON.stringify(initial));
   await page.getByRole('button',{name:'再生',exact:true}).click();
