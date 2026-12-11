@@ -104,3 +104,24 @@
 @keyframes tpAtlasSweep{from{opacity:.18;transform:translateX(-9%)}to{opacity:.9;transform:translateX(9%)}}
 @media(max-width:600px){.tp-home-grand-atlas{opacity:.38}.tp-home-atlas-ring{animation:none}.tp-home-atlas-glints>g:nth-child(n+5){display:none}.tp-home-corner-frame{inset:7px}.tp-home-golden-horizon{height:34%}.tp-home-sky-sweep{display:none}}
 @media(prefers-reduced-motion:reduce){.tp-home-grand-atlas{opacity:.5}.tp-home-atlas-ring,.tp-home-atlas-glints>g,.tp-home-golden-horizon,.tp-home-sky-sweep{animation:none!important}}
+
+
+/* CELESTIAL PREMIERE: a living globe, theater-grade lighting and refined card finish. */
+.tp-home-premiere-space{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.tp-home-premiere-glow{position:absolute;left:37%;top:-26%;width:76%;height:100%;background:radial-gradient(ellipse at 57% 37%,#8beeff2b 0%,#247cbc25 26%,transparent 61%);animation:tpPremiereHomeGlow 20s ease-in-out infinite alternate}
+.tp-home-premiere-globe{position:absolute;top:-12%;right:3%;width:min(59vw,88vh,940px);height:auto;opacity:.67;animation:tpPremiereHomeGlobe 30s ease-in-out infinite alternate;transform-origin:50% 50%}
+.tp-home-premiere-orbits{position:absolute;inset:0;width:100%;height:100%;opacity:.52}
+.tp-home-premiere-travel path{stroke-dasharray:6 94;stroke-dashoffset:100;animation:tpHomeFlight 21s linear infinite}
+.tp-home-premiere-travel path:nth-child(2){animation-delay:-12s;animation-duration:27s}
+.tp-home-grand-atlas{opacity:.43}
+.tp-home-background{filter:saturate(1.14) contrast(1.08)}
+.tp-home-shade{background:radial-gradient(ellipse at 20% 38%,#031329a8,transparent 54%),linear-gradient(0deg,#020b20f2 0%,#031b4059 36%,#03132b08 69%,transparent 100%),linear-gradient(90deg,#03132c8c 0%,#0519361a 58%,transparent 100%)}
+.tp-home-copy h1 span{color:#a4f7ff;text-shadow:0 0 24px #36d9f05e,0 3px 12px #02132baa}
+.tp-home-tag{border-color:#b7eaffb0;box-shadow:0 0 18px #29d4ff28,inset 0 0 12px #d5f6ff14}
+.tp-home-tile{box-shadow:0 16px 30px #0009,0 0 20px color-mix(in srgb,var(--accent) 32%,transparent),inset 0 0 0 2px #ffffff18}
+.tp-home-tile-arrow{border-color:#fff8;background:#fff1}
+.tp-home-tile:focus-visible{outline:3px solid #fff0bc;outline-offset:4px}
+@keyframes tpPremiereHomeGlow{from{opacity:.5;transform:translateX(-2%)}to{opacity:1;transform:translateX(2%)}}
+@keyframes tpPremiereHomeGlobe{from{transform:translate(0,0) scale(.96) rotate(-3deg)}to{transform:translate(-1%,2%) scale(1.04) rotate(3deg)}}
+@media(max-width:600px){.tp-home-premiere-globe{width:86vw;right:-22%;top:-1%;opacity:.43;animation-duration:44s}.tp-home-premiere-orbits{opacity:.27}.tp-home-premiere-travel path:nth-child(2){display:none}}
+@media(prefers-reduced-motion:reduce){.tp-home-premiere-globe,.tp-home-premiere-glow,.tp-home-premiere-travel path{animation:none!important}}
