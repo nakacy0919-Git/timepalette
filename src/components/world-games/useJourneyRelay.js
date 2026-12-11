@@ -66,7 +66,7 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
    if(action.type==='roll'){
     const travel=lane.travelEconomy?action.travel:'standard',ticket=TRAVEL_MODES[travel];if(!ticket||lane.teams[team].money<ticket.cost||lane.phase!=='select')return;
     const values=Array.from({length:journeyDiceCount(lane)},()=>1+Math.floor(Math.random()*6));const proposed=rollJourney(lane,values,Math.random,travel);if(proposed===lane)return;
-    const plan={id:++seq.current,values,travel,round:lane.round,startAt:Date.now()+journeyRollLeadMs,...journeyPresentationTiming(configRef.current.speed,true),steps:proposed.moveSteps??values.reduce((a,b)=>a+b,0)+ticket.extra};
+    const plan={id:++seq.current,values,travel,round:lane.round,startAt:Date.now()+journeyRollLeadMs,...journeyPresentationTiming(configRef.current.speed,true),stepMs:journeyStepMs(configRef.current.speed),steps:proposed.moveSteps??values.reduce((a,b)=>a+b,0)+ticket.extra};
     commit(setRaceRoll(g,team,plan,id));const e=epoch.current;
     raceTimers.current.set(team,setTimeout(()=>{raceTimers.current.delete(team);if(e===epoch.current)commit(finishRaceRoll(gameRef.current,team,plan));},journeyRollFinishDelay(plan,journeyStepMs(configRef.current.speed))));
    }else commit(applyRaceAction(g,team,action,id));
@@ -78,7 +78,7 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
    if(g.phase!=='select'||!Object.hasOwn(TRAVEL_MODES,travel)||!ticket||g.teams[g.turn].money<ticket.cost)return;
    const values=Array.from({length:journeyDiceCount(g)},()=>1+Math.floor(Math.random()*6)),next=rollJourney(g,values,Math.random,travel);
    if(next===g)return;
-   const plan={id:++seq.current,values,travel,round:g.round,startAt:Date.now()+journeyRollLeadMs,...journeyPresentationTiming(configRef.current.speed,true),steps:next.moveSteps??values.reduce((a,b)=>a+b,0)+ticket.extra};
+   const plan={id:++seq.current,values,travel,round:g.round,startAt:Date.now()+journeyRollLeadMs,...journeyPresentationTiming(configRef.current.speed,true),stepMs:journeyStepMs(configRef.current.speed),steps:next.moveSteps??values.reduce((a,b)=>a+b,0)+ticket.extra};
    lastAction.current=id;rollRef.current=plan;setRoll(plan);
    afterPublish.current={id:plan.id,run:()=>{timer.current=setTimeout(()=>{rollRef.current=null;setRoll(null);gameRef.current=next;setGame(next);},journeyRollFinishDelay(plan,journeyStepMs(configRef.current.speed)));}};
    publish();
