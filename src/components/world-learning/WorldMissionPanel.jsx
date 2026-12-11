@@ -18,6 +18,7 @@ import LanguageAdventureLauncher from './LanguageAdventureLauncher';
 import { getWorldAdventureDomainProgress } from '../../utils/worldAdventureProgress';
 import {getAvailableExchangeLanguages,getExchangeLanguageMissionCount} from '../../utils/multilingualExchange.js';
 import MissionPlayer from './MissionPlayer';
+import AdventureFieldGuide from './AdventureFieldGuide.jsx';
 
 const levels=[['elementary','小学生'],['juniorHigh','中学生'],['highSchoolStandard','高校生'],['highSchoolAdvanced','Challenge']];
 const categoryDesign=[{Icon:Globe,tone:'#def5fc',ink:'#216c85',hint:'地図をひらいて、世界を探検！'},{Icon:Clock,tone:'#eee6ff',ink:'#685196',hint:'世界の「いま」をのぞいてみよう'},{Icon:MessagesSquare,tone:'#ffe7ee',ink:'#95485f',hint:'ことばでつながる、世界の仲間'},{Icon:House,tone:'#e0f5e9',ink:'#2e7256',hint:'暮らしの中の発見を集めよう'},{Icon:Handshake,tone:'#fff0ce',ink:'#875b20',hint:'日本と世界、つながりを探そう'},{Icon:Scale,tone:'#e3edff',ink:'#46659b',hint:'比べて考える、新しい見方'}];
@@ -88,6 +89,7 @@ function CountryMissions({countryCode,countryNameEn,countryNameJa,flagUrl}){
     </header>
     <p className="mb-3 font-bold text-slate-700">まずは、6つのミッションから選ぼう！</p>
     <div className="mb-5 flex flex-wrap gap-2" aria-label="学習レベル">{levels.map(([id,label])=><button key={id} type="button" aria-pressed={level===id} onClick={()=>setLevel(id)} className={'rounded-full border px-4 py-2 font-bold '+(level===id?'bg-slate-900 text-white':'bg-white text-slate-700')}>{label}</button>)}</div>
+    {!domain&&<AdventureFieldGuide countryCode={countryCode} countryName={countryNameJa||countryNameEn} level={level}/>}
     {!domain?<div className="tp-category-grid">{MISSION_DOMAINS.map((d,i)=>{
       const available=adventureCount(d.id)+levelCatalog.filter(m=>m.domain===d.id).length;
       const adventureDone=d.id==='time'?getWorldAdventureDomainProgress(countryCode,'time').completedMissionIds.filter(id=>id.startsWith(countryCode+'-time-')).length:d.id==='place'?[...placeDone].filter(id=>id.startsWith(countryCode+'-place-')).length:d.id==='time'?[...completed].filter(id=>id.startsWith(countryCode+'-time-')).length:d.id==='language'?getWorldAdventureDomainProgress(countryCode,'language').completedMissionIds.filter(id=>languageMissionPrefixes.some(prefix=>id.startsWith(prefix))).length:0;
