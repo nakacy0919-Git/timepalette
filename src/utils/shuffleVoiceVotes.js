@@ -42,7 +42,10 @@ function makeMatcher(choices,readings){
   // Joined kana letter names are common in Japanese recognition. Bare Latin
   // letters only segment as separate whitespace tokens or an all-caps sequence.
   LETTERS.forEach((set,i)=>set.filter(a=>/[ぁ-ん]/.test(a)&&a.length>1).forEach(a=>add(a,i)));
-  if(/^[A-D]{2,32}$/.test(raw))return [...raw].map(c=>c.charCodeAt(0)-65);
+  if(/^[A-D]{2,500}$/.test(raw))return [...raw].map(c=>c.charCodeAt(0)-65);
+  // Repeated lowercase letters can be emitted by automatic transcription.
+  // Do not interpret ordinary words such as "bad" or "add" as votes.
+  if(/^(?:a{2,}|b{2,}|c{2,}|d{2,})+$/.test(raw))return [...raw].map(c=>c.charCodeAt(0)-97);
   const memo=new Map();
   const walk=at=>{if(at===s.length)return [[]];if(memo.has(at))return memo.get(at);const ways=new Map();for(const [a,ids] of map){if(ids.size!==1||!s.startsWith(a,at))continue;const i=[...ids][0];for(const tail of walk(at+a.length)){const seq=[i,...tail];ways.set(seq.join(','),seq);if(ways.size>1){const ambiguous=[...ways.values()];memo.set(at,ambiguous);return ambiguous;}}}const result=[...ways.values()];memo.set(at,result);return result;};
   const ways=walk(0);return ways.length===1&&ways[0].length>1?ways[0]:null;
@@ -64,6 +67,9 @@ export function parseVoiceVotes(transcript,choices=[],readings={},allowFuzzy=tru
  const exactOrSequence=value=>{const i=direct(value);if(i!==null)return [i];const explicit=String(value??'').trim().match(/^([^\s]+)\s+(.+)$/u);if(explicit&&letterIndex(normalize(explicit[1]))>=0&&letterIndex(normalize(explicit[2]))<0&&choices.some(label=>normalize(label)===normalize(explicit[2])||normalize(rubySegments(label,readings).map(p=>p.reading||p.text).join(''))===normalize(explicit[2])))return null;const seq=segment(value);if(seq)return seq;
   const tokens=String(value??'').trim().split(/\s+/u);
   if(tokens.length>1){const matched=tokens.map(token=>{const hit=direct(token);return hit!==null?[hit]:segment(token);});if(matched.every(Boolean)){if(tokens.length===2&&letterIndex(normalize(tokens[0]))>=0&&letterIndex(normalize(tokens[1]))<0&&matched[1].length===1&&direct(tokens[1])!==null)return null;return matched.flat();}}
+  // Salvage explicit standalone answer tokens even when other words are noise.
+  // Never scan letters inside normal English words; preserve the conflict guard above.
+  if(tokens.length>1){const picked=[];for(const token of tokens){const raw=token.normalize('NFKC').replace(/^[「『（(\["']+|[」』）)\]"':：]+$/gu,'');const i=letterIndex(normalize(raw));if(i>=0){picked.push(i);continue;}if(/^[A-D]{2,500}$|^(?:a{2,}|b{2,}|c{2,}|d{2,})+$/.test(raw)||/^[ぁ-んァ-ヶー]+$/.test(raw)){const seq=segment(raw);if(seq&&(/^[A-Da-d]+$/.test(raw)||/^(?:(?:えー|えい|えぇ|びー|びい|びぃ|しー|しい|しぃ|でぃー|でぃ|でい|でー))+$/u.test(normalize(raw))))picked.push(...seq);}}if(picked.length)return picked;}
   return null;};
  const full=direct(transcript);if(full!==null){count([full]);return counts;}
  const parts=String(transcript??'').split(/[、。！？!?;,\n]+/u);
@@ -86,4 +92,17 @@ export function voteSummary(counts){
  const total=counts.reduce((a,b)=>a+b,0),max=Math.max(...counts);
  const leaders=total?counts.flatMap((n,i)=>n===max?[i]:[]):[];
  return {total,leaders,percent:counts.map(n=>total?Math.round(n*100/total):0)};
+}
+
+// SpeechRecognition results are a complete session snapshot. Recompute rather
+// than accumulating callbacks: interim text can grow, change, or become final.
+export function summarizeVoiceResults(results,choices=[],readings={}){
+ const counts=zero();let transcript='';
+ for(const result of Array.from(results||[])){
+  const alternatives=Array.from(result||[],a=>a?.transcript||'');
+  const hit=resolveVoiceAlternatives(alternatives,choices,readings);
+  if(hit.transcript)transcript=hit.transcript;
+  for(let i=0;i<4;i++)counts[i]+=hit.counts[i];
+ }
+ return {counts,transcript};
 }
