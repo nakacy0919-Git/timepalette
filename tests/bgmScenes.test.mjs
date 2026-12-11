@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {activityMusic,gameMusic,resolveMusic,advanceJourneyIntro} from '../src/components/audio/bgmScenes.js';
+import {activityMusic,gameMusic,resolveMusic,advanceJourneyIntro,baseMusicForPage} from '../src/components/audio/bgmScenes.js';
 test('activity selection starts each dedicated instrumental',()=>{
  for(const mode of ['journey','shuffle','battle'])assert.equal(activityMusic(mode),mode);
  assert.equal(activityMusic('adventure'),'explore');
@@ -28,4 +28,18 @@ test('BGM defaults ON for every fresh page and retries on a click',()=>{
  assert.match(source,/addEventListener\('click',unlock\)/);
  assert.match(source,/removeEventListener\('click',unlock\)/);
  assert.match(source,/BGM ON · TAP/);
+});
+
+test('home theme plays on initial visit only, all activity selections still play',()=>{
+ assert.equal(baseMusicForPage({activeTab:'home',hasLeftHome:false}),'opening');
+ for(const initialGameMode of ['journey','shuffle','battle']){
+  assert.equal(baseMusicForPage({activeTab:'worldGames',initialGameMode,hasLeftHome:true}),initialGameMode);
+  assert.equal(baseMusicForPage({activeTab:'home',initialGameMode,hasLeftHome:true}),'home-quiet');
+ }
+ assert.equal(baseMusicForPage({activeTab:'explore',hasLeftHome:true}),'explore');
+ assert.equal(baseMusicForPage({activeTab:'home',hasLeftHome:true}),'home-quiet');
+ assert.equal(baseMusicForPage({showOpening:true,activeTab:'home',hasLeftHome:false}),'opening');
+ const source=readFileSync(new URL('../src/components/audio/BgmProvider.jsx',import.meta.url),'utf8');
+ assert.match(source,/baseScene==='home-quiet'\?'home-quiet':/);
+ assert.doesNotMatch(source,/['"]home-quiet['"]:\s*\{/);
 });

@@ -17,3 +17,12 @@ export function resolveMusic(requested,introDone){
 export function advanceJourneyIntro(target,current){
  return target==='journey-intro'&&current==='journey-intro';
 }
+
+// A quiet home is distinct from guest/voice silence, so stale child overrides cannot restart music.
+export function baseMusicForPage({showOpening,activeTab,initialGameMode,hasLeftHome}){
+ if(showOpening)return 'opening';
+ if(activeTab==='home')return hasLeftHome?'home-quiet':'opening';
+ if(activeTab==='worldGames')return activityMusic(initialGameMode);
+ if(activeTab==='explore'||activeTab==='worldExplorer3D')return 'explore';
+ return 'silent';
+}

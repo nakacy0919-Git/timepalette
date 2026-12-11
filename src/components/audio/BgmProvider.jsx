@@ -30,7 +30,7 @@ export default function BgmProvider({baseScene,opening,children}){
  const [blocked,setBlocked]=useState(false),[failed,setFailed]=useState(false);
  const register=useCallback((id,scene,priority)=>setOverrides(old=>({...old,[id]:{scene,priority}})),[]);
  const remove=useCallback(id=>setOverrides(old=>{if(!Object.hasOwn(old,id))return old;const next={...old};delete next[id];return next;}),[]);
- const requested=opening||baseScene==='opening'?'opening':Object.values(overrides).sort((a,b)=>b.priority-a.priority)[0]?.scene||baseScene;
+ const requested=opening||baseScene==='opening'?'opening':baseScene==='home-quiet'?'home-quiet':Object.values(overrides).sort((a,b)=>b.priority-a.priority)[0]?.scene||baseScene;
  const [introDone,setIntroDone]=useState(false);
  useEffect(()=>{if(requested!=='journey-start')setIntroDone(false);},[requested]);
  const scene=resolveMusic(requested,introDone);

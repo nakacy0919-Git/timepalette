@@ -23,7 +23,7 @@ import OpeningSplash
   from './components/opening/OpeningSplash';
 
 import BgmProvider from './components/audio/BgmProvider.jsx';
-import {activityMusic} from './components/audio/bgmScenes.js';
+import {baseMusicForPage} from './components/audio/bgmScenes.js';
 
 import MainHeader
   from './components/navigation/MainHeader';
@@ -81,6 +81,7 @@ function hasMeetingLink() {
 
 export default function App() {
   const [initialGameMode,setInitialGameMode]=useState(null);
+  const [hasLeftHome,setHasLeftHome]=useState(false);
   const [initialShowJourney,setInitialShowJourney]=useState(false);
 
   const [
@@ -120,6 +121,7 @@ export default function App() {
 
   const navigateTo =
     (nextTab) => {
+      if(nextTab!=='home')setHasLeftHome(true);
       setActiveTab(
         nextTab
       );
@@ -278,7 +280,7 @@ export default function App() {
     activeTab ===
       'explore';
 
-  const baseMusic = showOpening||activeTab==='home' ? 'opening' : activeTab==='worldGames' ? activityMusic(initialGameMode) : activeTab==='explore'||activeTab==='worldExplorer3D' ? 'explore' : 'silent';
+  const baseMusic = baseMusicForPage({showOpening,activeTab,initialGameMode,hasLeftHome});
 
   return (
     <BgmProvider baseScene={baseMusic} opening={showOpening}>
