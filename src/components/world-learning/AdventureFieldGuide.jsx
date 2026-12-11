@@ -5,6 +5,8 @@ import {getFieldGuide,getNextFieldChapter,isFieldChapterComplete} from '../../da
 import {getWorldAdventureDomainProgress,completeWorldAdventureMission} from '../../utils/worldAdventureProgress.js';
 import {MISSION_DOMAINS} from '../../utils/missionDomains.js';
 import AdventureFieldMap from './AdventureFieldMap.jsx';
+import {readPassport,updatePassport} from '../../utils/adventurePassport.js';
+import './adventurePassport.css';
 import AdventureTextbook from './AdventureTextbook.jsx';
 import {getTextbook,textbookReading,plainTextbookReading,textbookQuestion} from '../../data/adventureTextbook.js';
 
@@ -25,6 +27,8 @@ export default function AdventureFieldGuide({countryCode,countryName,level}){
  const ruby=rubyPreference??(level==='elementary');
  const [imageFailed,setImageFailed]=useState(false);
  const [notice,setNotice]=useState('');
+ const [reflection,setReflection]=useState('');
+ const [reflectionStatus,setReflectionStatus]=useState('');
  const [mapVisible,setMapVisible]=useState(true);
  const [category,setCategory]=useState('all');
  const heading=useRef(null);
@@ -33,7 +37,7 @@ export default function AdventureFieldGuide({countryCode,countryName,level}){
  useEffect(()=>{if(index>=0)heading.current?.focus({preventScroll:true});},[index,stage]);
  useEffect(()=>()=>{if('speechSynthesis' in window)window.speechSynthesis.cancel();},[level,readingLanguage]);
  if(!chapters.length)return null;
- const start=i=>{setIndex(i);setStage('read');setAnswers({});setImageFailed(false);setNotice('');};
+ const start=i=>{const id=chapters[i]?.id;if(!id)return;setIndex(i);setStage('read');setAnswers({});setImageFailed(false);setNotice('');setReflection(readPassport().chapters[id]?.reflection||'');setReflectionStatus('');updatePassport(id,{type:'visit'});};
  const next=getNextFieldChapter(chapters,done);
  const categoryIndices=chapters.flatMap((c,i)=>category==='all'||c.domain===category?[i]:[]);
  const resumeIndex=category==='all'?(next<0?0:next):(categoryIndices.find(i=>!done.includes(chapters[i].id))??categoryIndices[0]);
@@ -104,12 +108,12 @@ export default function AdventureFieldGuide({countryCode,countryName,level}){
       const q=textbookQuestion(chapter,i,readingLanguage==='en'?'en':'ja');
       const en=textbookQuestion(chapter,i,'en');
       return <fieldset key={i} className="rounded-2xl border border-slate-200 bg-white p-4"><legend className="px-1 font-bold text-slate-900" style={{fontSize:size}}>{i+1}. {q.prompt}{readingLanguage==='both'&&<span lang="en" className="block text-sm font-normal text-slate-600">{en.prompt}</span>}</legend>
-       <div className="grid gap-2 sm:grid-cols-2">{q.options.map((opt,j)=><button key={j} type="button" disabled={answers[i]===q.correct} aria-pressed={answers[i]===j} onClick={()=>setAnswers(a=>({...a,[i]:j}))} style={{fontSize:size}} className={'min-h-12 rounded-xl border p-3 text-left text-slate-900 '+(answers[i]===j?(j===q.correct?'border-teal-700 bg-teal-50':'border-amber-600 bg-amber-50'):'border-slate-200 bg-white')}>{String.fromCharCode(65+j)}. {opt}{readingLanguage==='both'&&<span lang="en" className="block text-sm text-slate-600">{en.options[j]}</span>}</button>)}</div>
+       <div className="grid gap-2 sm:grid-cols-2">{q.options.map((opt,j)=><button key={j} type="button" disabled={answers[i]===q.correct} aria-pressed={answers[i]===j} onClick={()=>{setAnswers(a=>({...a,[i]:j}));updatePassport(chapter.id,{type:'answer',index:i,choice:j});}} style={{fontSize:size}} className={'min-h-12 rounded-xl border p-3 text-left text-slate-900 '+(answers[i]===j?(j===q.correct?'border-teal-700 bg-teal-50':'border-amber-600 bg-amber-50'):'border-slate-200 bg-white')}>{String.fromCharCode(65+j)}. {opt}{readingLanguage==='both'&&<span lang="en" className="block text-sm text-slate-600">{en.options[j]}</span>}</button>)}</div>
        {answers[i]!==undefined&&<p role="status" className="mt-3 text-sm font-medium text-slate-700">{answers[i]===q.correct?(readingLanguage==='en'?'Correct! ':'正解！ ')+q.explanation:readingLanguage==='en'?'Try again. You can return to the reading.':'もう一度考えてみよう。教材に戻って確認できます。'}{readingLanguage==='both'&&answers[i]===q.correct&&<span lang="en" className="block">{en.explanation}</span>}</p>}</fieldset>;
      })}
      <div className="flex flex-wrap gap-2"><button type="button" onClick={()=>setStage('read')} className="min-h-12 rounded-xl border border-slate-300 px-4 font-bold">教材を読み直す</button><button type="button" disabled={!passed} onClick={finish} className="min-h-12 rounded-xl bg-[#183d58] px-4 font-bold text-white disabled:opacity-40">学習を完了する</button></div>
     </div>}
-    {stage==='complete'&&<div className="rounded-2xl border border-teal-200 bg-white p-5"><CheckCircle2 size={36} className="text-teal-700"/><h5 className="mt-2 text-xl font-bold text-slate-900">新しい発見を記録しました！</h5><p className="mt-2 text-sm text-slate-700" role="status">{notice}</p><div className="mt-4 flex flex-wrap gap-2">{followingIndex!==undefined&&<button type="button" onClick={()=>changeChapter(followingIndex)} className="min-h-12 rounded-xl bg-[#183d58] px-4 font-bold text-white">次の発見へ →</button>}<button type="button" onClick={close} className="min-h-12 rounded-xl border px-4 font-bold">章一覧へ</button></div></div>}
+    {stage==='complete'&&<div className="rounded-2xl border border-teal-200 bg-white p-5"><CheckCircle2 size={36} className="text-teal-700"/><h5 className="mt-2 text-xl font-bold text-slate-900">新しい発見を記録しました！</h5><p className="mt-2 text-sm text-slate-700" role="status">{notice}</p><div className="tp-pass-reflection"><label htmlFor="tp-adventure-reflection"><strong>今日の発見・振り返り</strong></label><p className="text-sm">何を学んだ？ もっと調べたいことは？</p><textarea id="tp-adventure-reflection" maxLength={600} value={reflection} onChange={e=>{setReflection(e.target.value);setReflectionStatus('');}} placeholder="自分の言葉で記録しよう。個人情報は書かないでください。"/><small>{reflection.length}/600</small><div className="mt-2 flex flex-wrap items-center gap-2"><button type="button" onClick={()=>setReflectionStatus(updatePassport(chapter.id,{type:'reflection',text:reflection})?'パスポートに保存しました。':'保存できませんでした。')}>振り返りを保存</button><small role="status">{reflectionStatus}</small></div></div><div className="mt-4 flex flex-wrap gap-2">{followingIndex!==undefined&&<button type="button" onClick={()=>changeChapter(followingIndex)} className="min-h-12 rounded-xl bg-[#183d58] px-4 font-bold text-white">次の発見へ →</button>}<button type="button" onClick={close} className="min-h-12 rounded-xl border px-4 font-bold">章一覧へ</button></div></div>}
    </>}
   </div>
  </section>;
