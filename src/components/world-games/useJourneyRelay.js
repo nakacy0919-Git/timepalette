@@ -9,6 +9,7 @@ import {TRAVEL_MODES} from '../../utils/worldGameStrategy.js';
 import {publicGame,restoreGame,acceptsJourneyAction,applyJourneyAction} from '../../utils/journeyRoomProtocol.js';
 
 const messages={name_required:'チーム名を入力してください。',roster_changed:'参加チームが変わりました。確認して再度開始してください。',room_unavailable:'ルームが終了したか、コードが違います。',room_full:'参加枠が満員です。ホストに空き枠を確認してください。',room_started:'ゲームがすでに開始されています。',room_not_ready:'参加者を確認してください。',stale_action:'ゲームの進行が更新されました。',relay_unavailable:'通信サービスに接続できません。再試行してください。'};
+const SERVER_AUTHORITY='server-v2';
 const token=()=>Array.from(crypto.getRandomValues(new Uint8Array(32)),x=>x.toString(16).padStart(2,'0')).join('');
 async function request(op,session,extra={}){
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
@@ -31,13 +32,13 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
   setRoll(null);update(null);setNotice('');setBusy(false);
  };
  const close=()=>{const s=session.current,r=roomRef.current;if(s)request(r?.role==='host'?'close':'leave',s).catch(()=>{});reset();};
- useEffect(()=>()=>{const s=session.current,r=roomRef.current;if(s)request(r?.role==='host'?'close':'leave',s).catch(()=>{});epoch.current++;clearRaceTimers();signalRef.current?.close();clearTimeout(timer.current);clearTimeout(pollTimer.current);},[]);
+ useEffect(()=>()=>{const s=session.current,r=roomRef.current;if(s&&!(r?.role==='host'&&r.authority===SERVER_AUTHORITY))request(r?.role==='host'?'close':'leave',s).catch(()=>{});epoch.current++;clearRaceTimers();signalRef.current?.close();clearTimeout(timer.current);clearTimeout(pollTimer.current);},[]);
  const fail=message=>{setNotice(message);if(roomRef.current)update({...roomRef.current,status:'error'});};
  const applyView=data=>{
   if(!session.current)return;
-  update({role:data.role,code:data.code,status:data.status,people:data.people||[],teamCount:data.teamCount,hostPlays:data.hostPlays!==false,dynamic:!!data.dynamic,locked:!!data.locked,team:data.team});
+  update({role:data.role,code:data.code,status:data.status,people:data.people||[],teamCount:data.teamCount,hostPlays:data.hostPlays!==false,dynamic:!!data.dynamic,locked:!!data.locked,team:data.team,authority:data.authority||roomRef.current?.authority});
   setNotice('');
-  if(data.role==='guest'&&data.snapshot&&data.snapshot.seq>guestSeq.current){
+  if((data.role==='guest'||data.authority===SERVER_AUTHORITY&&data.role==='host')&&data.snapshot&&data.snapshot.seq>guestSeq.current){
    const s=data.snapshot;guestSeq.current=s.seq;const w=submitted.current;if(w&&(s.actionId===w.id||s.roll||s.game.round!==w.round||s.game.phase!==w.phase||s.game.turn!==w.turn)){submitted.current=null;setBusy(false);}rollRef.current=s.roll;setRoll(s.roll);const restored=restoreGame(s.game,guestGame.current);guestGame.current=restored;guestRef.current(restored,s.config);
   }
  };
@@ -55,7 +56,7 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
   }catch(e){if(epoch.current===id)setNotice('同期を再試行中…');}
   finally{if(epoch.current===id)publishing.current=false;}
  };
- const publish=()=>{if(roomRef.current?.role==='host'&&gameRef.current){publishedGame.current=gameRef.current;pending.current=snapshot();void flush();}};
+ const publish=()=>{if(roomRef.current?.role==='host'&&roomRef.current.authority!==SERVER_AUTHORITY&&gameRef.current){publishedGame.current=gameRef.current;pending.current=snapshot();void flush();}};
  useEffect(()=>{if(roomRef.current?.role==='host'&&game&&publishedGame.current!==game)publish();},[game]);
  const actHost=(action,team=null,id=null)=>{
   const g=gameRef.current;
@@ -97,9 +98,9 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
    const wait=submitted.current;
    if(data.role==='guest'&&wait&&!acting.current&&Date.now()-wait.sentAt>8000){
     wait.sentAt=Date.now();setNotice('回答を同期中です。再接続しています…');
-    try{await request('action',s,{id:wait.id,action:wait.action});}catch(err){if(id!==epoch.current)return;if(err.status===400||err.status===403||err.status===404){submitted.current=null;setBusy(false);setNotice(err.message);}}
+    try{const reply=await request('action',s,{id:wait.id,action:wait.action});if(id===epoch.current&&reply.authority===SERVER_AUTHORITY)applyView(reply);}catch(err){if(id!==epoch.current)return;if(err.status===400||err.status===403||err.status===404){submitted.current=null;setBusy(false);setNotice(err.message);}}
    }
-   if(data.role==='host'){
+   if(data.role==='host'&&data.authority!==SERVER_AUTHORITY){
     for(const a of data.actions||[]){if(!seen.current.has(a.id)){actHost(a.action,a.team,a.id);seen.current.set(a.id,seq.current);}}
     if(pending.current)void flush();
     // Acknowledge only actions whose authoritative state is already persisted.
@@ -111,16 +112,16 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
    if(e.status===404||e.status===403){signalRef.current?.close();signalRef.current=null;fail(e.message);return;}
    setNotice('通信が不安定です。自動で再接続しています…');
   }finally{if(id===epoch.current)pollRunning.current=false;}
-  if(id===epoch.current&&!(roomRef.current?.role==='guest'&&gameRef.current?.phase==='finished'))pollTimer.current=setTimeout(()=>poll(id),pollAgain.current?0:submitted.current?250:document.hidden||gameRef.current?.phase==='finished'?3500:signalRef.current?.connected()?2500:gameRef.current?(roomRef.current?.role==='host'?400:850):1200);
+  if(id===epoch.current&&!(roomRef.current?.role==='guest'&&gameRef.current?.phase==='finished'))pollTimer.current=setTimeout(()=>poll(id),pollAgain.current?0:roomRef.current?.authority===SERVER_AUTHORITY?(submitted.current?1000:signalRef.current?.connected()?30000:document.hidden?15000:3000):submitted.current?250:document.hidden||gameRef.current?.phase==='finished'?3500:signalRef.current?.connected()?2500:gameRef.current?(roomRef.current?.role==='host'?400:850):1200);
  };
  useEffect(()=>{const wake=()=>{if(session.current&&(!document.hidden||navigator.onLine))void poll(epoch.current);};window.addEventListener('online',wake);document.addEventListener('visibilitychange',wake);return()=>{window.removeEventListener('online',wake);document.removeEventListener('visibilitychange',wake);};},[]);
  const enter=async(role,code,teamCount,hostPlays=true,name='',mascot=null)=>{
   reset();const id=epoch.current,s={token:token(),...(code?{code}:{})};
   update({role,code:code||'------',status:'connecting',teamCount,hostPlays,people:[],team:null});setBusy(true);
   try{
-   const data=await request(role==='host'?'create':'join',s,{teamCount,hostPlays,dynamic:role==='host'&&teamCount==null,name,mascot});
+   const data=await request(role==='host'?'create':'join',s,{teamCount,hostPlays,dynamic:role==='host'&&teamCount==null,name,mascot,...(JOURNEY_ENDPOINT?{authority:SERVER_AUTHORITY}:{})});
    if(id!==epoch.current){request(role==='host'?'close':'leave',{...s,code:data.code}).catch(()=>{});return;}
-   session.current={...s,code:data.code};applyView(data);if(JOURNEY_ENDPOINT)signalRef.current=connectRoomSignal(JOURNEY_ENDPOINT,session.current,()=>{if(id===epoch.current)void poll(id);});void poll(id);
+   session.current={...s,code:data.code};applyView(data);if(JOURNEY_ENDPOINT)signalRef.current=connectRoomSignal(JOURNEY_ENDPOINT,session.current,()=>{if(id===epoch.current)void poll(id);},view=>{if(id===epoch.current&&view.authority===SERVER_AUTHORITY)applyView(view);});void poll(id);
   }catch(e){if(id===epoch.current)fail(e.message);}
   finally{if(id===epoch.current)setBusy(false);}
  };
@@ -147,15 +148,38 @@ export function useJourneyRoom({game,setGame,config,onGuestGame}){
   finally{if(e===epoch.current){acting.current=false;setBusy(false);}}return null;
  };
  const unlock=async()=>{if(session.current){try{applyView(await request('unlock',session.current));}catch(err){setNotice(err.message);}}};
+ const startAuthority=async next=>{
+  if(roomRef.current?.authority!==SERVER_AUTHORITY)return false;
+  if(!session.current||acting.current)throw Error('room_not_ready');
+  const e=epoch.current,s=session.current;acting.current=true;setBusy(true);
+  try{
+   const chunks=[],encoder=new TextEncoder();let chunk=[],bytes=2,total=0;
+   for(const q of next.pool){const size=encoder.encode(JSON.stringify(q)).length+1;if(size>145000)throw Error('invalid_questions');if(bytes+size>145000&&chunk.length){chunks.push(chunk);total+=bytes;chunk=[];bytes=2;}chunk.push(q);bytes+=size;}
+   if(chunk.length){chunks.push(chunk);total+=bytes;}
+   if(!chunks.length||chunks.length>100||total>12*1024*1024)throw Error('invalid_questions');
+   const uploadId=crypto.randomUUID();
+   for(let index=0;index<chunks.length;index++){
+    if(e!==epoch.current)throw Error('room_closed');
+    setNotice('出題データを準備中 '+(index+1)+'/'+chunks.length);
+    const payload={uploadId,index,count:chunks.length,questions:chunks[index]};
+    try{await request('bank',s,payload);}catch(err){if(err.status&&err.status<500)throw err;await request('bank',s,payload);}
+   }
+   if(e!==epoch.current)throw Error('room_closed');
+   const payload={uploadId,snapshot:{seq:1,game:publicGame(next),config:configRef.current,roll:null,actionId:null},stops:next.journeyStops.map(({id,country})=>({id,country}))};
+   let data;try{data=await request('start',s,payload);}catch(err){if(err.status&&err.status<500)throw err;data=await request('start',s,payload);}
+   if(e!==epoch.current)throw Error('room_closed');
+   applyView(data);return true;
+  }finally{if(e===epoch.current){acting.current=false;setBusy(false);}}
+ };
  const action=async(type,extra={})=>{
   const g=gameRef.current;if(!g||rollRef.current)return;
   const msg={type,round:g.round,phase:g.phase,...extra};
   if(roomRef.current?.role==='host'){if(roomRef.current.hostPlays===true&&g.turn===0)actHost(msg,0);return;}
   if(roomRef.current?.role!=='guest'||roomRef.current.status!=='ready'||roomRef.current.team!==g.turn||acting.current||submitted.current||!session.current)return;
   const id=crypto.randomUUID(),s=session.current,e=epoch.current;submitted.current={id,round:g.round,phase:g.phase,turn:g.turn,action:msg,sentAt:Date.now()};acting.current=true;setBusy(true);
-  try{try{await request('action',s,{id,action:msg});}catch(err){if(err.status&&err.status<500)throw err;await request('action',s,{id,action:msg});}}
-  catch(err){if(e===epoch.current&&submitted.current?.id===id){if(err.status===400||err.status===403||err.status===404){submitted.current=null;setBusy(false);setNotice(err.message);}else{setNotice('回答を同期中です。自動で再接続しています…');void poll(e);}}}
+  try{let reply;try{reply=await request('action',s,{id,action:msg});}catch(err){if(err.status&&err.status<500)throw err;reply=await request('action',s,{id,action:msg});}if(e===epoch.current&&reply.authority===SERVER_AUTHORITY)applyView(reply);}
+  catch(err){if(e===epoch.current&&submitted.current?.id===id){if(err.status===400||err.status===403||err.status===404||roomRef.current?.authority===SERVER_AUTHORITY&&err.status===409){submitted.current=null;setBusy(false);setNotice(err.message);if(err.status===409)void poll(e);}else{setNotice('回答を同期中です。自動で再接続しています…');void poll(e);}}}
   finally{if(e===epoch.current){acting.current=false;if(submitted.current?.id===id)void poll(e);}}
  };
- return {room,notice,roll,busy,pendingAction:busy?submitted.current?.action?.type??null:null,openHost,join,approve,remove,lock,unlock,close,action,canControl:!room||(room.status==='ready'&&!busy&&!roll&&(room.role==='host'?room.hostPlays===true&&game?.turn===0:room.role==='guest'&&room.team===game?.turn))};
+ return {room,notice,roll,busy,pendingAction:busy?submitted.current?.action?.type??null:null,openHost,join,approve,remove,lock,unlock,startAuthority,close,action,canControl:!room||(room.status==='ready'&&!busy&&!roll&&(room.role==='host'?room.hostPlays===true&&game?.turn===0:room.role==='guest'&&room.team===game?.turn))};
 }
