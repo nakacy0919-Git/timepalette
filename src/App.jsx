@@ -47,6 +47,7 @@ import {
 } from './utils/uiSound';
 
 const WorldExplorer3D = lazy(() => import('./components/world-learning/WorldExplorer3D.jsx'));
+const ThemeSongPage = lazy(() => import('./components/theme-song/ThemeSongPage.jsx'));
 const WorldGameHub = lazy(() => import('./components/world-games/WorldGameHub.jsx'));
 
 const Placeholder = ({
@@ -207,6 +208,9 @@ export default function App() {
             />
           );
 
+        case 'themeSong':
+          return <Suspense fallback={<div role="status" className="p-8 text-center">主題歌を読み込み中…</div>}><ThemeSongPage onBackHome={goHome}/></Suspense>;
+
         case 'worldExplorer3D':
           return <Suspense fallback={<div role="status" className="p-8 text-center">World Explorer 3Dを読み込み中…</div>}><WorldExplorer3D onBackHome={goHome}/></Suspense>;
 
@@ -276,7 +280,7 @@ export default function App() {
     };
 
   const isFullWidth =
-    activeTab === 'home' || activeTab === 'worldGames' || activeTab === 'worldExplorer3D' ||
+    activeTab === 'themeSong' || activeTab === 'home' || activeTab === 'worldGames' || activeTab === 'worldExplorer3D' ||
     activeTab ===
       'explore';
 

@@ -1,5 +1,5 @@
 import {useEffect,useRef,useState} from 'react';
-import {Wrench,QrCode,Minus,Plus,Maximize,Minimize,X} from 'lucide-react';
+import {Wrench,QrCode,Minus,Plus,Maximize,Minimize,X,Music2} from 'lucide-react';
 import ToolsMenu from './ToolsMenu';
 
 const HOME_URL='https://timepalette.pic-speak-story.com/';
@@ -56,6 +56,7 @@ export default function HomeToolsButton({onSelectTool}){
  const closeQr=()=>{dialog.current?.close();};
  const full=zoom===2;
  return <div ref={root} className="absolute right-4 top-4 z-[1001] flex items-center gap-2 text-slate-900 sm:right-6 sm:top-6" data-testid="home-tools">
+  <button type="button" onClick={()=>onSelectTool?.('themeSong')} aria-label="TimePaletteの主題歌" title="主題歌 · Theme Song" data-testid="home-theme-song" className="flex min-h-11 shrink-0 items-center gap-1.5 rounded-full border border-cyan-200/80 bg-slate-950/90 px-3 py-2 text-xs font-bold text-cyan-100 shadow-lg hover:bg-sky-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-300 sm:px-4 sm:text-sm"><Music2 size={19}/><span>主題歌</span></button>
   <button ref={qrButton} type="button" onClick={showQr} aria-label="TimePaletteのQRコードを表示" aria-haspopup="dialog" title="QRコードで共有" data-testid="home-qr-button" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-white/70 bg-white/95 text-slate-700 shadow-lg hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-400"><QrCode size={22}/></button>
   <button ref={button} type="button" onClick={()=>setOpen(v=>!v)} aria-expanded={open} className="flex min-h-11 items-center gap-2 rounded-full border border-white/70 bg-white/95 px-4 py-2 text-sm font-bold text-slate-700 shadow-lg"><Wrench size={16}/>ツール</button>
   {open&&<ToolsMenu onSelectTool={onSelectTool} onClose={()=>setOpen(false)}/>}
