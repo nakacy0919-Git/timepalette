@@ -4,6 +4,7 @@ import {getGeography197Photos} from '../../utils/geography197.js';
 import {getFieldGuide,getNextFieldChapter,isFieldChapterComplete} from '../../data/adventureFieldGuide.js';
 import {getWorldAdventureDomainProgress,completeWorldAdventureMission} from '../../utils/worldAdventureProgress.js';
 import {MISSION_DOMAINS} from '../../utils/missionDomains.js';
+import AdventureFieldMap from './AdventureFieldMap.jsx';
 
 const DOMAIN='fieldGuide';
 const photoUrl=p=>import.meta.env.BASE_URL+p.deliveryUrl.replace(/^\/+/, '');
@@ -51,6 +52,7 @@ export default function AdventureFieldGuide({countryCode,countryName,level}){
   </header>
   <div className="p-4 md:p-6">
    <progress className="mb-4 h-2 w-full accent-teal-700" aria-label="冒険ガイドの学習進捗" value={chapters.filter(c=>done.includes(c.id)).length} max={chapters.length}/>
+   <AdventureFieldMap countryCode={countryCode} chapters={chapters} completed={done} active={index} onSelect={i=>{if(i!==index)changeChapter(i);}}/>
    <nav aria-label="冒険の地点" className="mb-4 grid gap-2 sm:grid-cols-2">{chapters.map((c,i)=><button key={c.id} type="button" onClick={()=>changeChapter(i)} aria-current={index===i?'step':undefined} className={'flex min-h-16 items-center gap-3 rounded-2xl border p-3 text-left '+(index===i?'border-teal-700 bg-teal-50':'border-slate-200 bg-white')}><span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-slate-100 text-slate-700">{done.includes(c.id)?<CheckCircle2 className="text-teal-700" size={22}/>:String(i+1).padStart(2,'0')}</span><span className="min-w-0"><span className="block text-xs text-slate-600">{c.place} · {MISSION_DOMAINS.find(d=>d.id===c.domain)?.labelJa}</span><strong className="block text-slate-900">{c.title}</strong></span></button>)}</nav>
    {!chapter?<button type="button" onClick={()=>changeChapter(next<0?0:next)} className="flex min-h-12 items-center gap-2 rounded-xl bg-[#183d58] px-5 py-3 font-bold text-white"><BookOpen size={19}/>{next<0?'冒険を振り返る':done.length?'続きから冒険する':'冒険学習を始める'}<ArrowRight size={18}/></button>:<>
     <div className="mb-4 flex flex-wrap items-center justify-between gap-2"><p className="flex items-center gap-1 text-sm font-bold text-teal-800"><MapPin size={16}/>{chapter.place} / {chapter.placeEn}</p><button type="button" onClick={close} className="min-h-11 rounded-lg border border-slate-300 px-3 text-sm font-bold">章一覧へ</button></div>
