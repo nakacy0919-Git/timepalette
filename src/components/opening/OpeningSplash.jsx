@@ -12,6 +12,8 @@ import timePaletteLogo
   from '../../assets/branding/timepalette_global_adventure_logo.png';
 
 const OPENING_DURATION = 6500;
+const openingParticles = Array.from({length:22},(_,i)=>({x:5+(i*37%90),y:8+(i*23%82),delay:(i%9)*.19,size:i%5===0?5:2,tone:i%3===0?'#ffe3a0':i%3===1?'#9ceaff':'#fff7db'}));
+const routePaths = ['M 270 380 C 480 230 650 260 790 330 S 1110 500 1310 315','M 450 600 C 650 430 900 430 1190 620','M 790 330 C 900 190 1120 200 1290 350'];
 
 const cityPoints = [
   {
@@ -54,6 +56,9 @@ export default function OpeningSplash({
 
   const finishedRef =
     useRef(false);
+  const exitTimerRef = useRef(null);
+  const completeRef = useRef(onComplete);
+  completeRef.current = onComplete;
 
   const [
     exiting,
@@ -78,13 +83,11 @@ export default function OpeningSplash({
 
   setExiting(true);
 
-  window.setTimeout(
-    () => {
-      onComplete?.();
-    },
+  exitTimerRef.current = window.setTimeout(
+    () => { completeRef.current?.(); },
     700
   );
-}, [onComplete]);
+}, []);
 
   useEffect(() => {
     const previousOverflow =
@@ -110,6 +113,7 @@ export default function OpeningSplash({
     return () => {
       document.body.style.overflow =
         previousOverflow;
+      window.clearTimeout(exitTimerRef.current);
 
       if (
         timerRef.current
@@ -143,6 +147,29 @@ export default function OpeningSplash({
       <div className="tp-opening__shade" />
       <div className="tp-opening__vignette" />
 
+      {/* Cinematic gold frame and original vector navigation instruments */}
+      <div className="tp-opening__deluxe-frame" aria-hidden="true">
+        <i/><i/><i/><i/>
+        <span className="tp-opening__frame-caption">TIMEPALETTE / GLOBAL ADVENTURE</span>
+      </div>
+      <div className="tp-opening__horizon" aria-hidden="true"/>
+      <div className="tp-opening__particles" aria-hidden="true">
+        {openingParticles.map((p,i)=><i key={i} style={{left:p.x+'%',top:p.y+'%',width:p.size,height:p.size,background:p.tone,'--tp-particle-delay':p.delay+'s'}}/>)}
+      </div>
+      <svg className="tp-opening__navigation" viewBox="0 0 800 800" aria-hidden="true">
+        <defs><linearGradient id="tp-opening-brass" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#8c6b35"/><stop offset=".28" stopColor="#fbe4a2"/><stop offset=".54" stopColor="#a67b3d"/><stop offset=".78" stopColor="#fff2c4"/><stop offset="1" stopColor="#9b743e"/></linearGradient></defs>
+        <g className="tp-opening__dial-outer" fill="none" stroke="url(#tp-opening-brass)">
+          <circle cx="400" cy="400" r="352" strokeWidth="1.4"/><circle cx="400" cy="400" r="339" strokeWidth=".8" strokeDasharray="2 9"/><circle cx="400" cy="400" r="319" strokeWidth=".8" opacity=".65"/>
+          {Array.from({length:48},(_,i)=><line key={i} x1="400" y1="48" x2="400" y2={i%4===0?67:55} strokeWidth={i%4===0?2:1} transform={'rotate('+i*7.5+' 400 400)'}/>)}
+          <path d="M400 25l8 15-8 16-8-16zM400 744l8 16-8 15-8-15zM25 400l15-8 16 8-16 8zM744 400l16-8 15 8-15 8z" fill="#ffdfa0" strokeWidth=".7"/>
+        </g>
+        <g className="tp-opening__dial-inner" fill="none" stroke="#93ddf9" strokeWidth="1.3">
+          <ellipse cx="400" cy="400" rx="305" ry="218" transform="rotate(-26 400 400)" opacity=".48"/><ellipse cx="400" cy="400" rx="305" ry="218" transform="rotate(26 400 400)" opacity=".34"/>
+          <circle cx="400" cy="400" r="294" strokeDasharray="96 32 4 28" opacity=".44"/>
+          <path d="M75 400h44m562 0h44M400 75v44m0 562v44" stroke="#ffe5a2" strokeWidth="2"/>
+        </g>
+        <g fill="#ffe7b0" fontSize="13" fontWeight="700" textAnchor="middle" letterSpacing="3"><text x="400" y="18">N</text><text x="400" y="793">S</text><text x="16" y="405">W</text><text x="784" y="405">E</text></g>
+      </svg>
       {/* Stars */}
       <div className="tp-opening__stars">
         <span />
@@ -160,34 +187,8 @@ export default function OpeningSplash({
         preserveAspectRatio="none"
         aria-hidden="true"
       >
-        <path
-          d="
-            M 270 380
-            C 480 230,
-              650 260,
-              790 330
-            S 1110 500,
-              1310 315
-          "
-        />
-
-        <path
-          d="
-            M 450 600
-            C 650 430,
-              900 430,
-              1190 620
-          "
-        />
-
-        <path
-          d="
-            M 790 330
-            C 900 190,
-              1120 200,
-              1290 350
-          "
-        />
+        <defs><linearGradient id="tp-opening-route-gradient"><stop stopColor="#83e4ff"/><stop offset=".48" stopColor="#fff0bd"/><stop offset="1" stopColor="#edbe65"/></linearGradient></defs>
+        {routePaths.map((d,i)=><g key={d}><path className="tp-opening__route-base" d={d}/><path className="tp-opening__route-light" d={d} pathLength="100" style={{'--tp-route-delay':(1.05+i*.23)+'s'}}/></g>)}
       </svg>
 
       {/* City lights */}
@@ -228,6 +229,7 @@ export default function OpeningSplash({
       <div className="tp-opening__content">
         <div className="tp-opening__logo-wrap">
           <div className="tp-opening__logo-glow" />
+          <div className="tp-opening__logo-aura" aria-hidden="true"/>
 
           <img
             src={
@@ -1498,6 +1500,62 @@ export default function OpeningSplash({
             opacity: 1;
           }
         }
+
+        /* Deluxe opening: keep the original art, timing, typography and sequence. */
+        .tp-opening{isolation:isolate}
+        .tp-opening__background{filter:saturate(1.08) brightness(.8);animation:tpDeluxeBackdrop 6.3s cubic-bezier(.22,1,.36,1) forwards}
+        @keyframes tpDeluxeBackdrop{0%{transform:scale(1.12);opacity:.38}45%{opacity:.78}100%{transform:scale(1);opacity:1}}
+        .tp-opening__shade{background:linear-gradient(180deg,#020817d9 0%,#03143033 43%,#020817b0 100%)}
+        .tp-opening__vignette{background:radial-gradient(ellipse at 50% 44%,transparent 28%,#03102524 55%,#00040ed6 100%)}
+        .tp-opening__deluxe-frame{position:absolute;inset:clamp(12px,2vw,34px);pointer-events:none;border:1px solid #edc77a38;z-index:5;animation:tpDeluxeFade 1.3s .2s both}
+        .tp-opening__deluxe-frame:before,.tp-opening__deluxe-frame:after{content:'';position:absolute;left:calc(50% - 32px);width:64px;height:2px;background:linear-gradient(90deg,transparent,#f6d38c,transparent)}
+        .tp-opening__deluxe-frame:before{top:-1px}.tp-opening__deluxe-frame:after{bottom:-1px}
+        .tp-opening__deluxe-frame i{position:absolute;width:clamp(22px,4vw,58px);height:clamp(22px,4vw,58px);border-color:#f1d18e;border-style:solid;border-width:0}
+        .tp-opening__deluxe-frame i:nth-child(1){left:-1px;top:-1px;border-top-width:2px;border-left-width:2px}
+        .tp-opening__deluxe-frame i:nth-child(2){right:-1px;top:-1px;border-top-width:2px;border-right-width:2px}
+        .tp-opening__deluxe-frame i:nth-child(3){left:-1px;bottom:-1px;border-bottom-width:2px;border-left-width:2px}
+        .tp-opening__deluxe-frame i:nth-child(4){right:-1px;bottom:-1px;border-bottom-width:2px;border-right-width:2px}
+        .tp-opening__frame-caption{position:absolute;top:15px;left:18px;color:#ffe6ac;font-size:clamp(8px,.85vw,12px);font-weight:800;letter-spacing:.19em;text-shadow:0 2px 6px #000}
+        .tp-opening__horizon{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 52%,#ffd28a30 0%,#8ed9ff13 28%,transparent 55%),radial-gradient(ellipse at 15% 77%,#c29a4c20,transparent 43%),radial-gradient(ellipse at 85% 12%,#64caff20,transparent 48%);animation:tpDeluxeFade 2.6s .4s both}
+        .tp-opening__navigation{position:absolute;left:50%;top:45%;width:min(82vw,92vh,900px);height:auto;transform:translate(-50%,-50%);opacity:.7;pointer-events:none;overflow:visible;animation:tpDeluxeDial 2.8s .65s cubic-bezier(.22,1,.36,1) both}
+        .tp-opening__dial-outer,.tp-opening__dial-inner{transform-origin:400px 400px}
+        .tp-opening__dial-outer{animation:tpDeluxeRotate 5.5s .5s ease-out both}
+        .tp-opening__dial-inner{animation:tpDeluxeReverse 5.5s .5s ease-out both}
+        .tp-opening__particles{position:absolute;inset:0;pointer-events:none}
+        .tp-opening__particles i{position:absolute;border-radius:50%;opacity:0;box-shadow:0 0 7px #ffdca899;animation:tpDeluxeParticle 4.5s var(--tp-particle-delay) ease-out both}
+        .tp-opening__routes{opacity:.9}
+        .tp-opening__routes .tp-opening__route-base{stroke:#93d9ff66;stroke-width:1.4;stroke-dasharray:3 9;filter:none;animation:tpDeluxeFade 1.7s .8s both}
+        .tp-opening__routes .tp-opening__route-light{stroke:url(#tp-opening-route-gradient);stroke-width:2.5;stroke-dasharray:100;stroke-dashoffset:100;filter:none;animation:tpDeluxeRoute 2.9s var(--tp-route-delay) cubic-bezier(.22,1,.36,1) both}
+        .tp-opening__city-dot{background:#fff8d5;box-shadow:0 0 8px #fff,0 0 16px #ffd583,0 0 28px #71d9ff99}
+        .tp-opening__city-ring{border-color:#ffdf9c;animation-iteration-count:3}
+        .tp-opening__city-name{color:#fff1cd;font-size:clamp(9px,.78vw,12px);letter-spacing:.13em}
+        .tp-opening__stars span{animation-iteration-count:3}
+        .tp-opening__central-glow{background:radial-gradient(circle,#ffdd983d 0%,#65c9ff24 32%,transparent 68%)}
+        .tp-opening__logo-wrap{filter:none;animation:tpDeluxeLogo 1.65s 2.35s cubic-bezier(.16,1,.3,1) forwards}
+        .tp-opening__logo{filter:drop-shadow(0 12px 24px #0009)}
+        .tp-opening__logo-aura{position:absolute;z-index:1;inset:5% -6%;pointer-events:none;background:radial-gradient(ellipse,#fff4c348 0%,#f6c86b20 28%,#58bbff18 46%,transparent 70%);animation:tpDeluxeAura 1.8s 2.65s both}
+        .tp-opening__logo-glow{filter:none}
+        .tp-opening__orbit{border-color:#ffe7ac88;box-shadow:0 0 10px #f8cb681f}
+        .tp-opening__jp{color:#fff4d7;text-shadow:0 2px 9px #000b,0 0 18px #f7d18c44}
+        .tp-opening__divider{background:linear-gradient(90deg,transparent,#76dbff,#fff0ba,#d4a454,transparent);box-shadow:0 0 9px #ffe9b177}
+        .tp-opening__keywords{color:#fff9e9}
+        .tp-opening__start{bottom:clamp(35px,6vh,74px);color:#ffe7ad;text-shadow:0 2px 8px #000;animation:tpDeluxeStart .8s 5.25s ease forwards}
+        .tp-opening__start-line{background:linear-gradient(90deg,transparent,#e7c078,transparent);width:clamp(24px,5vw,75px)}
+        .tp-opening__skip{border-color:#e5ca8266;background:#061426a6;color:#fff0c6;backdrop-filter:none;min-height:40px}
+        .tp-opening__skip:focus-visible{outline:2px solid #ffe3a1;outline-offset:3px}
+        @keyframes tpDeluxeFade{from{opacity:0}to{opacity:1}}
+        @keyframes tpDeluxeDial{from{opacity:0;transform:translate(-50%,-50%) scale(.82)}to{opacity:.7;transform:translate(-50%,-50%) scale(1)}}
+        @keyframes tpDeluxeRotate{from{transform:rotate(-15deg)}to{transform:rotate(0)}}
+        @keyframes tpDeluxeReverse{from{transform:rotate(17deg)}to{transform:rotate(0)}}
+        @keyframes tpDeluxeParticle{0%{opacity:0;transform:translateY(12px) scale(.6)}35%{opacity:.8}85%{opacity:.45}100%{opacity:.35;transform:translateY(-22px) scale(1)}}
+        @keyframes tpDeluxeRoute{from{opacity:0;stroke-dashoffset:100}20%{opacity:1}to{opacity:.9;stroke-dashoffset:0}}
+        @keyframes tpDeluxeLogo{0%{opacity:0;transform:scale(.76) translateY(18px)}72%{opacity:1;transform:scale(1.035)}100%{opacity:1;transform:scale(1)}}
+        @keyframes tpDeluxeAura{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:scale(1)}}
+        @keyframes tpDeluxeStart{from{opacity:0;transform:translate(-50%,10px)}to{opacity:1;transform:translate(-50%,0)}}
+        @media(max-width:640px){.tp-opening__navigation{width:min(108vw,76vh)}.tp-opening__frame-caption{top:12px;left:9px;font-size:8px;letter-spacing:.08em}.tp-opening__skip{min-height:36px;top:22px;right:22px}.tp-opening__particles i:nth-child(n+13){display:none}.tp-opening__start{letter-spacing:.13em;gap:6px}}
+        @media(max-height:480px) and (min-width:641px){.tp-opening__logo-wrap{width:min(72vw,100vh,760px)}.tp-opening__content{padding-bottom:13vh}.tp-opening__divider{margin:6px auto}.tp-opening__start{bottom:18px}.tp-opening__jp{font-size:15px}.tp-opening__keywords{font-size:12px}}
+        @media(prefers-reduced-motion:reduce){.tp-opening__navigation{transform:translate(-50%,-50%);opacity:.55}.tp-opening__particles{display:none}.tp-opening__start{transform:translateX(-50%)}.tp-opening__background{filter:brightness(.8);opacity:1}.tp-opening__route-light{stroke-dashoffset:0}.tp-opening__city-ring,.tp-opening__stars span{animation:none;opacity:.5}}
+
       `}</style>
     </div>
   );
