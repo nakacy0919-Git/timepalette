@@ -1,4 +1,5 @@
 import {useEffect,useId,useRef,useState} from 'react';
+import {useBgmControls} from '../audio/BgmProvider.jsx';
 import JourneyMascot,{mascotFor} from './JourneyMascot.jsx';
 import PhotoCredit from './PhotoCredit.jsx';
 import {rubySegments} from '../../utils/schoolQuestionBank.js';
@@ -35,6 +36,7 @@ function FacePlayer({state,slot,now,phase,dispatch,countryName,renderVisual}){
  </section>;
 }
 export default function FaceBattle({initial,countryName,renderVisual,onExit}){
+ const {setControlHost}=useBgmControls();
  const [state,setState]=useState(initial),[now,setNow]=useState(Date.now),current=useRef(initial);
  useEffect(()=>{const t=setInterval(()=>setNow(Date.now()),120);return()=>clearInterval(t);},[]);
  const dispatch=a=>{const stamp=Date.now(),old=current.current,next=faceAction(old,a,stamp);if(next===old)return;current.current=next;setState(next);setNow(stamp);if(a.type==='answer'){const fb=next.players[a.slot].feedback;playUiSound(fb.correct?'faceCorrect':'wrong');}};
@@ -44,7 +46,7 @@ export default function FaceBattle({initial,countryName,renderVisual,onExit}){
  const exit=()=>{if(phase!=='playing'||window.confirm('対戦を終了してホームへ戻りますか？'))onExit();};
  return <main className="ff-viewport"><div className="ff-table">
  <FacePlayer state={state} slot={1} now={now} phase={phase} dispatch={dispatch} countryName={countryName} renderVisual={renderVisual}/>
- <div className="ff-divider"><span aria-hidden="true"/>{phase==='playing'?<><button type="button" onClick={()=>dispatch({type:state.pausedAt===null?'pause':'resume'})}>{state.pausedAt===null?'Ⅱ':'▶'}</button><button type="button" className="ff-end" onClick={()=>{if(window.confirm('対戦を終了しますか？'))dispatch({type:'finish'});}}>終了</button></>:<button type="button" onClick={exit}>← ホーム</button>}<span aria-hidden="true"/></div>
+ <div className="ff-divider"><span aria-hidden="true"/>{phase==='playing'?<><button type="button" onClick={()=>dispatch({type:state.pausedAt===null?'pause':'resume'})}>{state.pausedAt===null?'Ⅱ':'▶'}</button><button type="button" className="ff-end" onClick={()=>{if(window.confirm('対戦を終了しますか？'))dispatch({type:'finish'});}}>終了</button></>:<button type="button" onClick={exit}>← ホーム</button>}<div ref={setControlHost} className="flex shrink-0 items-center"/><span aria-hidden="true"/></div>
  <FacePlayer state={state} slot={0} now={now} phase={phase} dispatch={dispatch} countryName={countryName} renderVisual={renderVisual}/>
  </div></main>;
 }
