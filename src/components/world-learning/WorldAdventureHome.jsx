@@ -15,6 +15,26 @@ const ACTIVITIES=[
 const homeSparks=Array.from({length:14},(_,i)=>({x:7+(i*31%87),y:9+(i*43%77),delay:-(i%7)*1.6,scale:i%4===0?1.6:1}));
 function LivingWorld(){return <div className="tp-home-living-world" aria-hidden="true">
  <div className="tp-home-sunrise"/><div className="tp-home-atmosphere"/>
+ <div className="tp-home-celestial-depth"/>
+ <svg className="tp-home-grand-atlas" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+   <linearGradient id="tp-home-atlas-gold" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#a77c3d" stopOpacity=".2"/><stop offset=".35" stopColor="#ffe6a8"/><stop offset=".65" stopColor="#e7b05c"/><stop offset="1" stopColor="#80e3ff" stopOpacity=".25"/></linearGradient>
+   <linearGradient id="tp-home-atlas-sky"><stop stopColor="#6bdefe" stopOpacity="0"/><stop offset=".43" stopColor="#d5f8ff"/><stop offset=".65" stopColor="#ffe8a2"/><stop offset="1" stopColor="#6bdefe" stopOpacity="0"/></linearGradient>
+  </defs>
+  <g className="tp-home-atlas-ring" fill="none" stroke="url(#tp-home-atlas-gold)">
+   <circle cx="1100" cy="305" r="272" strokeWidth="1.3"/><circle cx="1100" cy="305" r="259" strokeWidth=".7" strokeDasharray="2 11"/><circle cx="1100" cy="305" r="234" strokeWidth=".8"/>
+   {Array.from({length:36},(_,i)=><line key={i} x1="1100" y1="33" x2="1100" y2={i%3===0?50:40} strokeWidth={i%3===0?1.6:.8} transform={'rotate('+i*10+' 1100 305)'}/>)}
+   <path d="M1100 16l6 12-6 12-6-12zM1100 570l6 12-6 12-6-12zM811 305l12-6 12 6-12 6zM1365 305l12-6 12 6-12 6z" fill="#ffe9b8"/>
+  </g>
+  <g className="tp-home-atlas-ellipses" fill="none" stroke="url(#tp-home-atlas-sky)">
+   <ellipse cx="1100" cy="305" rx="315" ry="156" transform="rotate(-25 1100 305)" strokeWidth="1.2"/>
+   <ellipse cx="1100" cy="305" rx="315" ry="156" transform="rotate(25 1100 305)" strokeWidth=".9"/>
+   <path d="M0 610Q730-65 1600 390M0 652Q790 10 1600 432" strokeWidth="1.3"/>
+  </g>
+  <g className="tp-home-atlas-glints" fill="#fff2c0" stroke="#f8e7c4" strokeWidth=".8">{[[1080,32],[1366,306],[819,306],[1100,577],[600,248],[1430,151],[1530,485],[324,155]].map(([x,y],i)=><g key={i} transform={'translate('+x+' '+y+')'} style={{'--glint-delay':(-i*1.2)+'s'}}><circle r="2.3"/><path d="M-8 0H8M0-8V8" opacity=".8"/></g>)}</g>
+ </svg>
+ <div className="tp-home-golden-horizon"/><div className="tp-home-sky-sweep"/>
+ <div className="tp-home-corner-frame"><i/><i/><i/><i/></div>
  <svg className="tp-home-flightpaths" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
   <defs><linearGradient id="tp-home-flight-gold"><stop stopColor="#66d9ff"/><stop offset=".48" stopColor="#fff6cf"/><stop offset="1" stopColor="#ffd26e"/></linearGradient></defs>
   <g fill="none" stroke="url(#tp-home-flight-gold)" strokeWidth="1.6"><path d="M65 460Q380 115 840 220T1515 390"/><path d="M310 655Q570 250 1030 330T1560 165"/><path d="M20 265Q485 30 890 160T1470 590"/></g>
