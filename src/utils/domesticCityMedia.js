@@ -365,7 +365,29 @@ export const domesticCityMedia={
       "description": "マーヤーデーヴィー寺院と各国の仏教寺院を巡る。",
       "start": 440,
       "end": 0
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Lumbini,_Countryside,_Nepal.jpg",
+        "hash": "29",
+        "width": 960,
+        "credit": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "date": "2007-11-20",
+        "caption": "ルンビニの農村風景。2007年撮影の記録。",
+        "theme": "life"
+      },
+      {
+        "filename": "Pressing_Grain_-_Outside_Lumbini_-_Terai_-_Nepal_(13845638165).jpg",
+        "hash": "cd",
+        "width": 960,
+        "credit": "Adam Jones from Kelowna, BC, Canada",
+        "license": "CC BY-SA 2.0",
+        "date": "2014-04-13",
+        "caption": "ルンビニ郊外、タライ平原の穀物加工の記録。",
+        "theme": "agriculture"
+      }
+    ]
   },
   "np-dom-namche": {
     "photo": {
@@ -580,7 +602,30 @@ export const domesticCityMedia={
       "license": "CC BY 2.0",
       "date": "2006-06-13",
       "caption": "チチカカ湖畔に広がるコパカバーナの町。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Food_stalls_at_Santa_Martha_Market_in_Copacabana,_Bolivia.jpg",
+        "hash": "a2",
+        "width": 960,
+        "credit": "H.dav.are",
+        "license": "CC BY-SA 4.0",
+        "date": "2026-08-04",
+        "caption": "コパカバーナのサンタ・マルタ市場の食事売り場。",
+        "theme": "food"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "Xv2xThvaiUM",
+        "title": "ボリビアの食料品の買い物",
+        "creator": "The 5 World Explorers",
+        "description": "2025年8月撮影。コパカバーナの小売店・市場とラパスの大型店を比較する動画。地域が複数あることに注意。",
+        "start": 0,
+        "end": 0,
+        "theme": "life"
+      }
+    ]
   },
   "jp-dom-furano": {
     "video": {
@@ -1382,7 +1427,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2018-07-07",
       "caption": "ネパールガンジの市場の風景。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Nepalgunj_AIrport_.jpg",
+        "hash": "7a",
+        "width": 960,
+        "credit": "Praneet Acharya",
+        "license": "CC BY-SA 4.0",
+        "date": "2021-02-22",
+        "caption": "ネパールガンジの航空施設。2021年の記録。",
+        "theme": "transport"
+      }
+    ]
   },
   "np-dom-surkhet": {
     "photo": {
@@ -1393,7 +1450,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 3.0",
       "date": "2014-01-22（EXIF）",
       "caption": "ビレンドラナガルの時計塔。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Neware_School.jpg",
+        "hash": "78",
+        "width": 960,
+        "credit": "Janak Poudel",
+        "license": "CC BY-SA 4.0",
+        "date": "2016-12-24",
+        "caption": "スルケート、ビレンドラナガルのNeware School。教育施設の比較資料。",
+        "theme": "education"
+      }
+    ]
   },
   "np-dom-butwal": {
     "photo": {
@@ -1404,7 +1473,39 @@ export const domesticCityMedia={
       "license": "CC BY-SA 3.0",
       "date": "2013-01-03",
       "caption": "建物の上から眺めたブトワルの市街地。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Paani_Puri_Stall_at_Butwal,_Nepal.jpg",
+        "hash": "e6",
+        "width": 960,
+        "credit": "Gaurav Dhwaj Khadka",
+        "license": "CC BY-SA 4.0",
+        "date": "2018-09-30",
+        "caption": "ブトワルのパニプリ屋台。地域の食文化と商業を知る資料。",
+        "theme": "food"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "_afjgMwtups",
+        "title": "ブトワルの屋台と地域の食文化",
+        "creator": "Nepali Tanguy Dai",
+        "description": "投稿者の章情報に基づき、ジェリー（菓子）の店からラッシー・フルキ・チャトパテの店までの区間。",
+        "start": 745,
+        "end": 1695,
+        "theme": "food"
+      },
+      {
+        "id": "Z9ZJHc_JOxs",
+        "title": "ブトワルのバスターミナルと市場",
+        "creator": "Trekking Shukla",
+        "description": "投稿者説明によるとバスターミナル、市場、橋、地域の漁などを紹介。",
+        "start": 0,
+        "end": 0,
+        "theme": "transport"
+      }
+    ]
   },
   "np-dom-dharan": {
     "video": {
@@ -1414,7 +1515,19 @@ export const domesticCityMedia={
       "description": "ダランのブダスッバ寺院周辺の4K街歩き映像。",
       "start": 0,
       "end": 0
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "City_Center_of_Dharan,_Nepal.jpg",
+        "hash": "39",
+        "width": 960,
+        "credit": "Aabauman92",
+        "license": "CC BY-SA 4.0",
+        "date": "2020-03-08",
+        "caption": "ダランの中心市街地。街の規模や道路を観察する資料。",
+        "theme": "life"
+      }
+    ]
   },
   "np-dom-biratnagar": {
     "video": {
@@ -1481,7 +1594,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2014-07-28",
       "caption": "トリニダ中心部のシルビオ・タナカ広場。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "3_MERCADO_CENTRAL.jpg",
+        "hash": "0e",
+        "width": 960,
+        "credit": "Rumor de tu selva",
+        "license": "CC BY-SA 4.0",
+        "date": "2024-12-10",
+        "caption": "トリニダ中央市場の地元の焼き菓子・軽食の売り場。",
+        "theme": "food"
+      }
+    ]
   },
   "bo-dom-coroico": {
     "photo": {
@@ -1492,7 +1617,29 @@ export const domesticCityMedia={
       "license": "CC BY 2.0",
       "date": "2004-08-19",
       "caption": "コロイコの中心広場。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Shopping_in_the_Bolivian_Rainforest.jpg",
+        "hash": "fc",
+        "width": 960,
+        "credit": "Pixelchic1994",
+        "license": "CC BY-SA 4.0",
+        "date": "2018-04-30（原資料記載）",
+        "caption": "コロイコの商店。原資料によるとコーヒーや蜂蜜などを販売。",
+        "theme": "industry"
+      },
+      {
+        "filename": "Desayuno_yungueño.jpg",
+        "hash": "ba",
+        "width": 960,
+        "credit": "Alhen",
+        "license": "CC BY-SA 4.0",
+        "date": "2021-04-21",
+        "caption": "コロイコ周辺のヨロシータで撮影されたユンガス地方の朝食。家庭内での撮影かは不明。",
+        "theme": "food"
+      }
+    ]
   },
   "bo-dom-elalto": {
     "photo": {
@@ -1558,7 +1705,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 3.0",
       "date": "2014-02-14",
       "caption": "チトワン郡バラトプル市のインドレニ地区。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "United_technical_college_Bharatpur_-2079.jpg",
+        "hash": "47",
+        "width": 960,
+        "credit": "Subedipradip",
+        "license": "CC BY-SA 4.0",
+        "date": "2021-11-25",
+        "caption": "バラトプルのユナイテッド・テクニカル・カレッジ。技術教育を考える資料。",
+        "theme": "education"
+      }
+    ]
   },
   "np-dom-nagarkot": {
     "photo": {
@@ -1669,7 +1828,30 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2016-01-08（登録日）",
       "caption": "岡山県倉敷市の美観地区。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Kojima_Jeans_Street_2021-08_ac_(5).jpg",
+        "hash": "93",
+        "width": 960,
+        "credit": "Asturio Cantabrio",
+        "license": "CC BY-SA 4.0",
+        "date": "2021-08",
+        "caption": "倉敷市児島味野のジーンズストリート。地域の繊維産業と商業を知る資料。",
+        "theme": "industry"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "jXol8vcOwyk",
+        "title": "倉敷・児島のデニム文化",
+        "creator": "Another Side of Japan",
+        "description": "倉敷と児島のジーンズ産業を紹介する地域紹介映像。",
+        "start": 0,
+        "end": 0,
+        "theme": "industry"
+      }
+    ]
   },
   "bo-dom-oruro": {
     "photo": {
@@ -1737,7 +1919,29 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2018-05-19",
       "caption": "タラタの中心広場。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Comedores_Mercado_Central_de_Tarata_-_Cochabamba,_Bolivia.jpg",
+        "hash": "8e",
+        "width": 960,
+        "credit": "PepeLuchoGV",
+        "license": "CC BY-SA 4.0",
+        "date": "2026-08-21",
+        "caption": "タラタ中央市場の食堂区画。家庭内の食事ではなく地域の外食文化の資料。",
+        "theme": "food"
+      },
+      {
+        "filename": "Tarata_casas_antiguas.jpg",
+        "hash": "20",
+        "width": 960,
+        "credit": "Nayra Victoria Arze Sarmiento",
+        "license": "CC BY-SA 4.0",
+        "date": "2019-05-17",
+        "caption": "タラタの歴史的な住宅建築。2019年の記録。",
+        "theme": "life"
+      }
+    ]
   },
   "bo-dom-tupiza": {
     "photo": {
@@ -1871,7 +2075,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2023-09-26",
       "caption": "宮島の小川沿いに残る伝統的な街並み。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Itsukushima_Island,_Mt_Misen,_Torii_of_Itsukushima_Shrine_and_Ferry_for_Miyajima_Route_001.jpg",
+        "hash": "7d",
+        "width": 960,
+        "credit": "Naokijp",
+        "license": "CC BY-SA 4.0",
+        "date": "2023-05-02",
+        "caption": "海から見た宮島と航行するフェリー。島の交通を学ぶ。",
+        "theme": "transport"
+      }
+    ]
   },
   "jp-dom-matsuyama": {
     "photo": {
@@ -1937,7 +2153,30 @@ export const domesticCityMedia={
       "license": "CC BY-SA 3.0",
       "date": "2012-08-05",
       "caption": "石垣市公設市場。2012年撮影の記録写真。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Yaeyama-soba,_Ishigaki,_Japan.JPG",
+        "hash": "cb",
+        "width": 960,
+        "credit": "(WT-shared) Shoestring at Wikivoyage WTS",
+        "license": "CC BY-SA 4.0",
+        "date": "2010-02",
+        "caption": "石垣で撮影された八重山そば。地域の麺料理の例。",
+        "theme": "food"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "AOk_uXgFgeY",
+        "title": "石垣島の地元の食事",
+        "creator": "左近鈴乃 / Sakon Suzuno",
+        "description": "投稿者の章情報に基づき、石垣牛のハンバーグから地元の店までを紹介。",
+        "start": 654,
+        "end": 689,
+        "theme": "food"
+      }
+    ]
   },
   "bo-dom-sanignacio": {
     "photo": {
