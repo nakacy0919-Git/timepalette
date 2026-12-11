@@ -7,8 +7,8 @@ const anchors={
  'jp-guide-itsukushima':{id:'miyajima',stop:'miyajima'},
  'np-guide-kathmandu':{id:'kathmandu',stop:'kathmandu'},
  'np-guide-namche':{id:'namche',stop:'namche'},
- 'bo-guide-uyuni':{id:'salar',coordinates:[-67.42,-20.21],source:'https://doi.org/10.1111/j.1365-246X.2007.03604.x'},
- 'bo-guide-salt':{id:'salar',coordinates:[-67.42,-20.21],source:'https://doi.org/10.1111/j.1365-246X.2007.03604.x'}
+ 'bo-guide-uyuni':{id:'salar',coordinates:[-67.42,-20.21],source:'https://academic.oup.com/gji/article-pdf/172/1/31/6016693/172-1-31.pdf'},
+ 'bo-guide-salt':{id:'salar',coordinates:[-67.42,-20.21],source:'https://academic.oup.com/gji/article-pdf/172/1/31/6016693/172-1-31.pdf'}
 };
 export function fieldGuideStops(country,chapters){
  const domestic=domesticJourneyStops(country);
