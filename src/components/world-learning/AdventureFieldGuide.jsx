@@ -1,0 +1,87 @@
+import {useState,useEffect,useRef} from 'react';
+import {BookOpen,Compass,CheckCircle2,ArrowRight,MapPin} from 'lucide-react';
+import {getGeography197Photos} from '../../utils/geography197.js';
+import {getFieldGuide,getNextFieldChapter,isFieldChapterComplete} from '../../data/adventureFieldGuide.js';
+import {getWorldAdventureDomainProgress,completeWorldAdventureMission} from '../../utils/worldAdventureProgress.js';
+import {MISSION_DOMAINS} from '../../utils/missionDomains.js';
+import AdventureFieldMap from './AdventureFieldMap.jsx';
+
+const DOMAIN='fieldGuide';
+const photoUrl=p=>import.meta.env.BASE_URL+p.deliveryUrl.replace(/^\/+/, '');
+const readProgress=code=>getWorldAdventureDomainProgress(code,DOMAIN).completedMissionIds;
+
+export default function AdventureFieldGuide({countryCode,countryName,level}){
+ const chapters=getFieldGuide(countryCode);
+ const [done,setDone]=useState(()=>readProgress(countryCode));
+ const [index,setIndex]=useState(-1);
+ const [stage,setStage]=useState('read');
+ const [answers,setAnswers]=useState({});
+ const [size,setSize]=useState(18);
+ const [imageFailed,setImageFailed]=useState(false);
+ const [notice,setNotice]=useState('');
+ const [mapVisible,setMapVisible]=useState(true);
+ const heading=useRef(null);
+ const chapter=chapters[index];
+ const photo=chapter&&getGeography197Photos(countryCode)[chapter.photo];
+ useEffect(()=>{if(index>=0)heading.current?.focus({preventScroll:true});},[index,stage]);
+ useEffect(()=>()=>{if('speechSynthesis' in window)window.speechSynthesis.cancel();},[level]);
+ if(!chapters.length)return null;
+ const start=i=>{setIndex(i);setStage('read');setAnswers({});setImageFailed(false);setNotice('');};
+ const next=getNextFieldChapter(chapters,done);
+ const passed=chapter&&isFieldChapterComplete(chapter,answers);
+ const finish=()=>{
+  if(!passed)return;
+  completeWorldAdventureMission({countryCode,domainId:DOMAIN,missionId:chapter.id});
+  const saved=readProgress(countryCode);
+  setDone(saved.includes(chapter.id)?saved:[...new Set([...done,chapter.id])]);
+  setNotice(saved.includes(chapter.id)?'学習記録を保存しました。':'この端末に記録を保存できませんでした。');
+  setStage('complete');
+ };
+ const speak=()=>{
+  if(!chapter||!('speechSynthesis' in window)||!('SpeechSynthesisUtterance' in window))return;
+  window.speechSynthesis.cancel();
+  const utterance=new SpeechSynthesisUtterance(chapter[level]||chapter.juniorHigh);
+  utterance.lang=level==='highSchoolAdvanced'?'en-US':'ja-JP';window.speechSynthesis.speak(utterance);
+ };
+ const stop=()=>{if('speechSynthesis' in window)window.speechSynthesis.cancel();};
+ const changeChapter=i=>{stop();start(i);};
+ const close=()=>{stop();setIndex(-1);};
+ return <section aria-label="冒険学習ガイド" className="mb-5 overflow-hidden rounded-3xl border border-slate-200 bg-[#f8faf9]">
+  <header className="flex flex-wrap items-center gap-3 bg-[#183d58] px-4 py-4 text-white md:px-6">
+   <Compass size={27} aria-hidden="true"/><div className="min-w-0 flex-1"><p className="text-xs font-bold tracking-widest text-sky-200">WORLD ADVENTURE · FIELD GUIDE</p><h3 className="text-xl font-bold">旅して学ぶ · {countryName}</h3><p className="mt-1 text-sm text-sky-100">見る → 読む → 確かめる</p></div>
+   <span className="rounded-full border border-white/40 px-3 py-1 text-sm">{chapters.filter(c=>done.includes(c.id)).length} / {chapters.length} 章</span>
+  </header>
+  <div className="p-4 md:p-6">
+   <progress className="mb-4 h-2 w-full accent-teal-700" aria-label="冒険ガイドの学習進捗" value={chapters.filter(c=>done.includes(c.id)).length} max={chapters.length}/>
+   <div className="mb-2 flex justify-end"><button type="button" aria-expanded={mapVisible} aria-controls="tp-field-guide-map" onClick={()=>setMapVisible(v=>!v)} className="min-h-11 rounded-lg border border-slate-300 bg-white px-3 text-sm font-bold text-slate-700">{mapVisible?'地図を折りたたむ':'冒険マップを開く'}</button></div>
+   <div id="tp-field-guide-map" hidden={!mapVisible}><AdventureFieldMap countryCode={countryCode} chapters={chapters} completed={done} active={index} onSelect={i=>{if(i!==index)changeChapter(i);}}/></div>
+   <nav aria-label="冒険の地点" className="mb-4 grid gap-2 sm:grid-cols-2">{chapters.map((c,i)=><button key={c.id} type="button" onClick={()=>changeChapter(i)} aria-current={index===i?'step':undefined} className={'flex min-h-16 items-center gap-3 rounded-2xl border p-3 text-left '+(index===i?'border-teal-700 bg-teal-50':'border-slate-200 bg-white')}><span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-slate-100 text-slate-700">{done.includes(c.id)?<CheckCircle2 className="text-teal-700" size={22}/>:String(i+1).padStart(2,'0')}</span><span className="min-w-0"><span className="block text-xs text-slate-600">{c.place} · {MISSION_DOMAINS.find(d=>d.id===c.domain)?.labelJa}</span><strong className="block text-slate-900">{c.title}</strong></span></button>)}</nav>
+   {!chapter?<button type="button" onClick={()=>changeChapter(next<0?0:next)} className="flex min-h-12 items-center gap-2 rounded-xl bg-[#183d58] px-5 py-3 font-bold text-white"><BookOpen size={19}/>{next<0?'冒険を振り返る':done.length?'続きから冒険する':'冒険学習を始める'}<ArrowRight size={18}/></button>:<>
+    <div className="mb-4 flex flex-wrap items-center justify-between gap-2"><p className="flex items-center gap-1 text-sm font-bold text-teal-800"><MapPin size={16}/>{chapter.place} / {chapter.placeEn}</p><button type="button" onClick={close} className="min-h-11 rounded-lg border border-slate-300 px-3 text-sm font-bold">章一覧へ</button></div>
+    <h4 ref={heading} tabIndex={-1} className="mb-1 text-2xl font-bold text-slate-900 outline-none">{chapter.title}</h4><p className="mb-4 text-sm text-slate-600">{chapter.titleEn}</p>
+    {stage==='read'&&<>
+     <div className="grid items-start gap-5 lg:grid-cols-2">
+      <figure className="min-w-0 overflow-hidden rounded-2xl border border-slate-200 bg-white">
+       {photo&&!imageFailed?<img src={photoUrl(photo)} alt={photo.captionJa} width={photo.width} height={photo.height} onError={()=>setImageFailed(true)} loading="lazy" decoding="async" className="max-h-[420px] w-full object-contain bg-slate-100"/>:<p role="status" className="p-8 text-center text-slate-600">写真を表示できません。下の出典を確認してください。</p>}
+       {photo&&<figcaption className="p-3 text-xs leading-relaxed text-slate-600"><strong className="block text-sm text-slate-800">{photo.captionJa}</strong>{photo.credit} · {photo.license} · <a href={photo.sourceUrl} target="_blank" rel="noreferrer" className="underline">写真の出典 ↗</a>{photo.licenseUrl&&<> · <a href={photo.licenseUrl} target="_blank" rel="noreferrer" className="underline">ライセンス</a></>}</figcaption>}
+      </figure>
+      <article className="min-w-0 rounded-2xl border border-slate-200 bg-white p-4 md:p-5">
+       <p className="text-xs font-bold tracking-widest text-teal-800">01 · OBSERVE</p><p className="mb-5 mt-2 leading-relaxed text-slate-800">{chapter.observe}</p>
+       <div className="flex flex-wrap items-center justify-between gap-2"><p className="text-xs font-bold tracking-widest text-teal-800">02 · DISCOVER</p><div className="flex gap-1"><button type="button" aria-label="文字を小さく" onClick={()=>setSize(s=>Math.max(16,s-2))} className="min-h-11 rounded-lg border px-3">A−</button><button type="button" aria-label="文字を大きく" onClick={()=>setSize(s=>Math.min(26,s+2))} className="min-h-11 rounded-lg border px-3">A＋</button><button type="button" onClick={speak} className="min-h-11 rounded-lg border px-3">読み上げ</button><button type="button" onClick={stop} className="min-h-11 rounded-lg border px-3">停止</button></div></div>
+       <p lang={level==='highSchoolAdvanced'?'en':'ja'} style={{fontSize:size,lineHeight:1.9}} className="mt-3 break-words text-slate-800">{chapter[level]||chapter.juniorHigh}</p>
+       {level==='highSchoolAdvanced'&&<details className="mt-3 text-sm text-slate-700"><summary className="cursor-pointer font-bold">日本語で確認</summary><p className="mt-2 leading-relaxed">{chapter.highSchoolStandard}</p></details>}
+      </article>
+     </div>
+     <button type="button" onClick={()=>{stop();setStage('check');}} className="mt-5 flex min-h-12 items-center gap-2 rounded-xl bg-[#183d58] px-5 py-3 font-bold text-white">確認テストへ <ArrowRight size={18}/></button>
+    </>}
+    {stage==='check'&&<div className="space-y-4">
+     <p className="text-xs font-bold tracking-widest text-teal-800">03 · KNOWLEDGE CHECK</p>
+     {photo&&!imageFailed&&<figure className="overflow-hidden rounded-xl border border-slate-200 bg-white"><img src={photoUrl(photo)} alt={photo.captionJa} width={photo.width} height={photo.height} className="max-h-64 w-full object-contain bg-slate-100" onError={()=>setImageFailed(true)}/><figcaption className="p-2 text-xs text-slate-600">{photo.captionJa} · <a href={photo.sourceUrl} target="_blank" rel="noreferrer" className="underline">{photo.credit} / {photo.license}</a>{photo.licenseUrl&&<> · <a href={photo.licenseUrl} target="_blank" rel="noreferrer" className="underline">ライセンス</a></>}</figcaption></figure>}
+     {chapter.questions.map((q,i)=><fieldset key={i} className="rounded-2xl border border-slate-200 bg-white p-4"><legend className="px-1 font-bold text-slate-900">{i+1}. {q.prompt}</legend><div className="grid gap-2 sm:grid-cols-2">{q.options.map((opt,j)=><button key={j} type="button" disabled={answers[i]===q.correct} aria-pressed={answers[i]===j} onClick={()=>setAnswers(a=>({...a,[i]:j}))} className={'min-h-12 rounded-xl border p-3 text-left text-slate-900 '+(answers[i]===j?(j===q.correct?'border-teal-700 bg-teal-50':'border-amber-600 bg-amber-50'):'border-slate-200 bg-white')}>{String.fromCharCode(65+j)}. {opt}</button>)}</div>{answers[i]!==undefined&&<p role="status" className="mt-3 text-sm font-medium text-slate-700">{answers[i]===q.correct?'正解！ '+q.explanation:'もう一度考えてみよう。教材に戻って確認できます。'}</p>}</fieldset>)}
+     <div className="flex flex-wrap gap-2"><button type="button" onClick={()=>setStage('read')} className="min-h-12 rounded-xl border border-slate-300 px-4 font-bold">教材を読み直す</button><button type="button" disabled={!passed} onClick={finish} className="min-h-12 rounded-xl bg-[#183d58] px-4 font-bold text-white disabled:opacity-40">学習を完了する</button></div>
+    </div>}
+    {stage==='complete'&&<div className="rounded-2xl border border-teal-200 bg-white p-5"><CheckCircle2 size={36} className="text-teal-700"/><h5 className="mt-2 text-xl font-bold text-slate-900">新しい発見を記録しました！</h5><p className="mt-2 text-sm text-slate-700" role="status">{notice}</p><div className="mt-4 flex flex-wrap gap-2">{index+1<chapters.length&&<button type="button" onClick={()=>changeChapter(index+1)} className="min-h-12 rounded-xl bg-[#183d58] px-4 font-bold text-white">次の発見へ →</button>}<button type="button" onClick={close} className="min-h-12 rounded-xl border px-4 font-bold">章一覧へ</button></div></div>}
+   </>}
+  </div>
+ </section>;
+}
