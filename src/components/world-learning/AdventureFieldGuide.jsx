@@ -22,6 +22,7 @@ export default function AdventureFieldGuide({countryCode,countryName,level}){
  const chapter=chapters[index];
  const photo=chapter&&getGeography197Photos(countryCode)[chapter.photo];
  useEffect(()=>{if(index>=0)heading.current?.focus({preventScroll:true});},[index,stage]);
+ useEffect(()=>()=>{if('speechSynthesis' in window)window.speechSynthesis.cancel();},[level]);
  if(!chapters.length)return null;
  const start=i=>{setIndex(i);setStage('read');setAnswers({});setImageFailed(false);setNotice('');};
  const next=getNextFieldChapter(chapters,done);
@@ -71,6 +72,7 @@ export default function AdventureFieldGuide({countryCode,countryName,level}){
     </>}
     {stage==='check'&&<div className="space-y-4">
      <p className="text-xs font-bold tracking-widest text-teal-800">03 · KNOWLEDGE CHECK</p>
+     {photo&&!imageFailed&&<figure className="overflow-hidden rounded-xl border border-slate-200 bg-white"><img src={photoUrl(photo)} alt={photo.captionJa} width={photo.width} height={photo.height} className="max-h-64 w-full object-contain bg-slate-100" onError={()=>setImageFailed(true)}/><figcaption className="p-2 text-xs text-slate-600">{photo.captionJa} · <a href={photo.sourceUrl} target="_blank" rel="noreferrer" className="underline">{photo.credit} / {photo.license}</a>{photo.licenseUrl&&<> · <a href={photo.licenseUrl} target="_blank" rel="noreferrer" className="underline">ライセンス</a></>}</figcaption></figure>}
      {chapter.questions.map((q,i)=><fieldset key={i} className="rounded-2xl border border-slate-200 bg-white p-4"><legend className="px-1 font-bold text-slate-900">{i+1}. {q.prompt}</legend><div className="grid gap-2 sm:grid-cols-2">{q.options.map((opt,j)=><button key={j} type="button" disabled={answers[i]===q.correct} aria-pressed={answers[i]===j} onClick={()=>setAnswers(a=>({...a,[i]:j}))} className={'min-h-12 rounded-xl border p-3 text-left text-slate-900 '+(answers[i]===j?(j===q.correct?'border-teal-700 bg-teal-50':'border-amber-600 bg-amber-50'):'border-slate-200 bg-white')}>{String.fromCharCode(65+j)}. {opt}</button>)}</div>{answers[i]!==undefined&&<p role="status" className="mt-3 text-sm font-medium text-slate-700">{answers[i]===q.correct?'正解！ '+q.explanation:'もう一度考えてみよう。教材に戻って確認できます。'}</p>}</fieldset>)}
      <div className="flex flex-wrap gap-2"><button type="button" onClick={()=>setStage('read')} className="min-h-12 rounded-xl border border-slate-300 px-4 font-bold">教材を読み直す</button><button type="button" disabled={!passed} onClick={finish} className="min-h-12 rounded-xl bg-[#183d58] px-4 font-bold text-white disabled:opacity-40">学習を完了する</button></div>
     </div>}
