@@ -1,0 +1,22 @@
+name: Align theme song audio
+on:
+  push:
+    branches:
+      - feat/theme-song-audio-alignment-20261211
+    paths:
+      - '.github/workflows/align-theme-song.yml'
+      - 'scripts/align-theme-song.py'
+permissions:
+  contents: read
+jobs:
+  align:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install offline recognition engine
+        run: python -m pip install --disable-pip-version-check faster-whisper==1.1.1
+      - name: Align recording to supplied lyrics
+        run: python scripts/align-theme-song.py
