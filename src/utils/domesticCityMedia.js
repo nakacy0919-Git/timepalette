@@ -787,6 +787,138 @@ export const domesticCityMedia={
       "date": "2009-02-17",
       "caption": "サン・ハビエルの歴史的な教会内部。"
     }
+  },
+  "jp-dom-tokyo": {
+    "photo": {
+      "filename": "Shibuya_Crossing_in_Tokyo.jpg",
+      "hash": "94",
+      "width": 960,
+      "credit": "Christophe95",
+      "license": "CC BY-SA 4.0",
+      "date": "2018-09-09",
+      "caption": "東京・渋谷のスクランブル交差点の夜景。"
+    }
+  },
+  "jp-dom-osaka": {
+    "photo": {
+      "filename": "A_street_in_Dotonbori,_Osaka,_Japan.jpg",
+      "hash": "fa",
+      "width": 960,
+      "credit": "Joli Rumi",
+      "license": "CC BY-SA 4.0",
+      "date": "2025-11-09",
+      "caption": "大阪・道頓堀の街路。"
+    }
+  },
+  "jp-dom-hiroshima": {
+    "photo": {
+      "filename": "Hondori_Street_in_Hiroshima.jpg",
+      "hash": "37",
+      "width": 960,
+      "credit": "Christophe95",
+      "license": "CC BY-SA 4.0",
+      "date": "2018-09-22",
+      "caption": "広島市の本通商店街。"
+    }
+  },
+  "jp-dom-miyajima": {
+    "photo": {
+      "filename": "Miyajima_street.jpg",
+      "hash": "1c",
+      "width": 960,
+      "credit": "Ian G Shingler",
+      "license": "CC BY-SA 4.0",
+      "date": "2023-09-26",
+      "caption": "宮島の小川沿いに残る伝統的な街並み。"
+    }
+  },
+  "jp-dom-matsuyama": {
+    "photo": {
+      "filename": "Dogo_Onsen_Station_(Iyo_Railway).jpg",
+      "hash": "5a",
+      "width": 960,
+      "credit": "Hideyuki KAMON",
+      "license": "CC BY-SA 2.0",
+      "date": "2006-08-23",
+      "caption": "愛媛県松山市の道後温泉駅。2006年撮影の記録写真。"
+    }
+  },
+  "jp-dom-fukuoka": {
+    "photo": {
+      "filename": "View_of_Hakata_Station.jpg",
+      "hash": "f1",
+      "width": 960,
+      "credit": "そらみみ（Soramimi）",
+      "license": "CC BY-SA 4.0",
+      "date": "2017-07-25",
+      "caption": "福岡市の博多駅へ続く駅前通り。"
+    }
+  },
+  "jp-dom-nagasaki": {
+    "photo": {
+      "filename": "Tram_Nagasaki_2024_24.jpg",
+      "hash": "df",
+      "width": 960,
+      "credit": "Smiley.toerist",
+      "license": "CC BY-SA 4.0",
+      "date": "2024-05-26",
+      "caption": "長崎市の路面電車。"
+    }
+  },
+  "jp-dom-kagoshima": {
+    "photo": {
+      "filename": "Kagoshima_city_and_Sakurajima.jpg",
+      "hash": "f7",
+      "width": 960,
+      "credit": "Toecheese-jp",
+      "license": "CC BY-SA 4.0",
+      "date": "2015-01-17",
+      "caption": "城山から眺めた鹿児島市街と桜島。"
+    }
+  },
+  "jp-dom-naha": {
+    "photo": {
+      "filename": "202408_沖繩縣那霸市的那霸國際通的街景.jpg",
+      "hash": "e8",
+      "width": 960,
+      "credit": "Junyu-K",
+      "license": "CC BY 4.0",
+      "date": "2024-08-12",
+      "caption": "沖縄県那覇市の国際通りの夏の街並み。"
+    }
+  },
+  "jp-dom-ishigaki": {
+    "photo": {
+      "filename": "Ishigaki_kosetsu_ichiba.jpg",
+      "hash": "f2",
+      "width": 960,
+      "credit": "Paipateroma",
+      "license": "CC BY-SA 3.0",
+      "date": "2012-08-05",
+      "caption": "石垣市公設市場。2012年撮影の記録写真。"
+    }
+  },
+  "bo-dom-sanignacio": {
+    "photo": {
+      "filename": "San_Ignacio_de_Moxos.jpg",
+      "hash": "8e",
+      "width": 960,
+      "credit": "Edward wong IV",
+      "license": "CC BY-SA 4.0",
+      "date": "2022-12-03（EXIF）",
+      "caption": "ベニ県サン・イグナシオ・デ・モホスのミッション教会。"
+    }
+  },
+  "bo-dom-concepcion": {
+    "photo": {
+      "filename": "Concepcion_church.JPG",
+      "hash": "d1",
+      "width": 960,
+      "credit": "Bamse",
+      "license": "CC BY-SA 3.0",
+      "date": "2008-08-12",
+      "caption": "サンタクルス県コンセプシオンの教会。チキトスのイエズス会伝道施設群の一部。"
+    }
   }
 };
 export function photoInfo(photo){if(!photo)return null;const name=encodeURIComponent(photo.filename),licensePath=photo.license.includes('BY-SA')?'by-sa':'by',version=photo.license.split(' ').at(-1);return {...photo,sourceUrl:'https://commons.wikimedia.org/wiki/File:'+name,remoteUrl:'https://upload.wikimedia.org/wikipedia/commons/'+photo.hash[0]+'/'+photo.hash+'/'+name,thumbUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/'+photo.hash[0]+'/'+photo.hash+'/'+name+'/960px-'+name,licenseUrl:'https://creativecommons.org/licenses/'+licensePath+'/'+version+'/',localPath:'journey-city-media/'+photo.hash+'-'+name};}
