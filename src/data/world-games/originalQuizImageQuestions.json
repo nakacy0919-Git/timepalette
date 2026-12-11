@@ -69411,5 +69411,683 @@
     },
     "sourceReviewStatus": "pending",
     "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212b-bb-01",
+    "country": "bb",
+    "gradeBand": "middle",
+    "domain": "thinkConnect",
+    "prompt": "バルバドスの建物前の道で、日差しを直接受けにくい場所をつくっているものは？",
+    "choices": [
+      "建物の窓ガラス",
+      "頭上に広がる木の枝葉",
+      "道に引かれた白線",
+      "道の下の土"
+    ],
+    "correctIndex": 1,
+    "explanation": "大きな木の枝葉が日光の一部を遮り、道に木陰をつくっています。",
+    "translations": {
+      "en": {
+        "prompt": "What visible feature creates shade on the path in this Barbados photograph?",
+        "choices": [
+          "The building's window glass",
+          "Tree branches and leaves overhead",
+          "White road markings",
+          "Soil beneath the path"
+        ],
+        "explanation": "The spreading tree canopy blocks some sunlight and casts shade on the path."
+      }
+    },
+    "objectivePhotoReasoning": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Bridgetown_and_its_Garrison-115159.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/bb-2.jpg",
+      "sha256": "cec9308d2fa75c180c9eb53b8474ccb8ced2251c720e995bb5d8bb5da39e4c8b"
+    },
+    "observationJa": "木の枝葉と道に落ちる影",
+    "observationEn": "Overhanging branches and shadows on the path",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Bridgetown_and_its_Garrison-115159.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Historic Bridgetown and its Garrison-115159",
+      "author": "Sachiko Haraguchi",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Historic_Bridgetown_and_its_Garrison-115159.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212b-cm-01",
+    "country": "cm",
+    "gradeBand": "elementary",
+    "domain": "language",
+    "prompt": "カメルーンの しゃしんの てまえに いる いきものを えいごで いうと？",
+    "choices": [
+      "fish",
+      "horses",
+      "birds",
+      "turtles"
+    ],
+    "correctIndex": 2,
+    "explanation": "birds は とりたちの ことです。しゃしんでは、なんわもの とりが じめんに います。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes the animals in the foreground of this Cameroon photo?",
+        "choices": [
+          "fish",
+          "horses",
+          "birds",
+          "turtles"
+        ],
+        "explanation": "Several birds are standing or walking on the ground."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parc_Waza.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/cm-1.jpg",
+      "sha256": "98dfa032258d66a7c36e50c2e8173df8dc603310179e223c1dc9cdc5d30c09a3"
+    },
+    "observationJa": "地面を歩く複数の鳥",
+    "observationEn": "Several birds on the ground",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Parc_Waza.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Waza National Park",
+      "author": "Photokadaffi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Parc_Waza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212b-ci-01",
+    "country": "ci",
+    "gradeBand": "middle",
+    "domain": "language",
+    "prompt": "コートジボワールの店先の写真で、ひさしに書かれた CAFE EXPRESS のほか、上の青い看板に見える言語は？",
+    "choices": [
+      "日本語",
+      "アラビア語",
+      "ロシア語",
+      "フランス語"
+    ],
+    "correctIndex": 3,
+    "explanation": "青い看板には VENTE D'APPAREILS ELECTRONIQUES などのフランス語が見えます。電子機器を販売するという意味です。",
+    "translations": {
+      "en": {
+        "prompt": "Besides CAFE EXPRESS, which language appears on the blue shop sign above it in Côte d'Ivoire?",
+        "choices": [
+          "Japanese",
+          "Arabic",
+          "Russian",
+          "French"
+        ],
+        "explanation": "The phrase VENTE D'APPAREILS ELECTRONIQUES is French and refers to the sale of electronic equipment."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Restaurant_in_Yamoussoukro_C%C3%B4te_d%27Ivoire_(5).JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ci-2.jpg",
+      "sha256": "c17f2cbcddce57706a7efa1e59333079bd617ab64f3a4f2ab4d53ceaeeaa50d5"
+    },
+    "observationJa": "青い看板のフランス語表記",
+    "observationEn": "French wording on the blue shop sign",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Restaurant_in_Yamoussoukro_C%C3%B4te_d%27Ivoire_(5).JPG",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Restaurant in Yamoussoukro Côte d'Ivoire (5)",
+      "author": "Hanay",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Restaurant_in_Yamoussoukro_C%C3%B4te_d%27Ivoire_%285%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212b-pt-01",
+    "country": "pt",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "ポルトガルのベレンの塔の写真で、岸から水辺の建物まで人が歩いて渡れるようにしている構造は？",
+    "choices": [
+      "支柱で支えられた細長い通路",
+      "水中に続く階段",
+      "屋上から伸びるロープ",
+      "水面に浮かぶ丸太だけ"
+    ],
+    "correctIndex": 0,
+    "explanation": "岸と建物を結ぶ通路には支柱があり、水辺でも歩行面を確保する構造が見られます。",
+    "translations": {
+      "en": {
+        "prompt": "Which visible structure allows pedestrians to reach the Belém Tower from the shore?",
+        "choices": [
+          "A narrow walkway supported by posts",
+          "Stairs extending underwater",
+          "A rope hanging from the roof",
+          "Only floating logs"
+        ],
+        "explanation": "The supported walkway provides a continuous walking surface between the shore and the building."
+      }
+    },
+    "objectivePhotoReasoning": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/pt-2.jpg",
+      "sha256": "9c9d0c84cac9cf57fa93ec37e9ca1322c5ca8ac62bf84425af135477c0827e66"
+    },
+    "observationJa": "岸と塔を結ぶ支柱付きの通路",
+    "observationEn": "A walkway on posts connecting shore and tower",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Torre Belém April 2009-4a",
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Torre_Bel%C3%A9m_April_2009-4a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212b-ro-01",
+    "country": "ro",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "ルーマニアのシギショアラの街路写真で、店の外にある飲食用の設備は？",
+    "choices": [
+      "給油機と洗車機",
+      "テーブルといす、日よけ",
+      "観覧車と遊具",
+      "荷物用のコンベヤー"
+    ],
+    "correctIndex": 1,
+    "explanation": "店の外にテーブルやいす、日よけが置かれ、街路に面した屋外席を利用できる様子が見られます。",
+    "translations": {
+      "en": {
+        "prompt": "What facilities for outdoor dining are visible along the street in Sighișoara, Romania?",
+        "choices": [
+          "Fuel pumps and car washes",
+          "Tables, chairs and sunshades",
+          "Ferris wheels and playground equipment",
+          "Luggage conveyor belts"
+        ],
+        "explanation": "Tables, chairs and sunshades provide outdoor seating along the street."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sighisoara.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ro-1.jpg",
+      "sha256": "d3ef1239039dd077b844befa24cd8b65881577051401def76237a0c8f88f045e"
+    },
+    "observationJa": "街路沿いの屋外席と日よけ",
+    "observationEn": "Outdoor seating and sunshades along the street",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Sighisoara.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Historic Centre of Sighișoara",
+      "author": "Wikimedia Commons",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Sighisoara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212b-rs-01",
+    "country": "rs",
+    "gradeBand": "elementary",
+    "domain": "lifeCulture",
+    "prompt": "セルビアの しゃしんで、てまえの ちいさな たてものの かべは なにで できている？",
+    "choices": [
+      "ガラス",
+      "かみ",
+      "いし",
+      "ぬの"
+    ],
+    "correctIndex": 2,
+    "explanation": "かべには、いろいろな かたちの いしが つみかさねられて います。",
+    "translations": {
+      "en": {
+        "prompt": "What are the walls of the small building in the foreground of this Serbian photo made of?",
+        "choices": [
+          "Glass",
+          "Paper",
+          "Stone",
+          "Cloth"
+        ],
+        "explanation": "Stones of different shapes are stacked together to form the walls."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monastery_Studenica,_St._Nicholas_church.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/rs-2.jpg",
+      "sha256": "3f113cd398ae6ac91529222b776a118b7236658251320e2e3e547084e3a70c52"
+    },
+    "observationJa": "不規則な石を積んだ壁",
+    "observationEn": "Walls made of irregular stones",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Monastery_Studenica,_St._Nicholas_church.JPG",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Monastery Studenica, St. Nicholas church",
+      "author": "Cornelius Bechtler",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Monastery_Studenica%2C_St._Nicholas_church.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212b-sk-01",
+    "country": "sk",
+    "gradeBand": "high",
+    "domain": "lifeCulture",
+    "prompt": "スロバキアの旧シナゴーグの写真で、側面の窓の上端に共通する形は？",
+    "choices": [
+      "直角の四角形",
+      "鋭い逆三角形",
+      "水平な長方形のみ",
+      "丸みのあるアーチ"
+    ],
+    "correctIndex": 3,
+    "explanation": "細長い窓の上端には曲線があり、丸みのあるアーチ状に仕上げられています。宗教建築を比較する際にも使える観察点です。",
+    "translations": {
+      "en": {
+        "prompt": "What shape do the tops of the side windows share in this photograph of a former synagogue in Slovakia?",
+        "choices": [
+          "Right-angled squares",
+          "Sharp inverted triangles",
+          "Only horizontal rectangles",
+          "Rounded arches"
+        ],
+        "explanation": "The tall windows have rounded, arched tops, a visible architectural feature useful for comparison."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bansk%C3%A1_%C5%A0tiavnica_(Bansk%C3%A1_%C5%A0tiavnica_(Schemnitz,_Selmecb%C3%A1nya)_-_old_synagogue.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sk-2.jpg",
+      "sha256": "f29055c90a37e7be73113faaa69e4087b9a5cabc133850071001428f0dcf99c0"
+    },
+    "observationJa": "上端が丸い細長い窓",
+    "observationEn": "Tall windows with rounded tops",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Bansk%C3%A1_%C5%A0tiavnica_(Bansk%C3%A1_%C5%A0tiavnica_(Schemnitz,_Selmecb%C3%A1nya)_-_old_synagogue.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Banská Štiavnica (Banská Štiavnica (Schemnitz, Selmecbánya) - old synagogue",
+      "author": "Pudelek (Marcin Szala)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Bansk%C3%A1_%C5%A0tiavnica_%28Bansk%C3%A1_%C5%A0tiavnica_%28Schemnitz%2C_Selmecb%C3%A1nya%29_-_old_synagogue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212b-sn-01",
+    "country": "sn",
+    "gradeBand": "elementary",
+    "domain": "time",
+    "prompt": "セネガルの ダカールを うつした ゆうひの しゃしんでは、たいようは どこに みえる？",
+    "choices": [
+      "じめんに ちかい そら",
+      "あたまの まうえ",
+      "じめんの した",
+      "つきの うしろ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ゆうひが しずむ まえには、たいようは ひくい そらに みえます。この しゃしんは ゴレとうから みた ゆうひです。",
+    "translations": {
+      "en": {
+        "prompt": "Where does the Sun appear in this sunset photo of Dakar, Senegal?",
+        "choices": [
+          "Low in the sky",
+          "Directly overhead",
+          "Under the ground",
+          "Behind the Moon"
+        ],
+        "explanation": "Before sunset, the Sun appears low in the sky. This photograph shows sunset viewed from Gorée Island."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gor%C3%A9e_2024_-_coucher_de_soleil_sur_Dakar_-_25.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/sn-1.jpg",
+      "sha256": "a0a3478182fa0b5dbfe69a54dd0185703eb9cd3118c64f6be0938a2c1d220262"
+    },
+    "observationJa": "低い空の太陽と街のシルエット",
+    "observationEn": "The low Sun and the city skyline",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Gor%C3%A9e_2024_-_coucher_de_soleil_sur_Dakar_-_25.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Gorée 2024 - coucher de soleil sur Dakar - 25",
+      "author": "Fawaz.tairou",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Gor%C3%A9e_2024_-_coucher_de_soleil_sur_Dakar_-_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212b-so-01",
+    "country": "so",
+    "gradeBand": "high",
+    "domain": "thinkConnect",
+    "prompt": "ソマリランドのラース・ゲールの写真に写る歴史資料は、どのような方法で表現されている？",
+    "choices": [
+      "石板に活字を印刷する",
+      "岩の表面に色を使って描く",
+      "金属を溶かして像を鋳造する",
+      "布に写真を転写する"
+    ],
+    "correctIndex": 1,
+    "explanation": "岩の表面に赤褐色などの色で図柄が描かれています。岩絵は文字記録とは異なる過去の表現資料です。",
+    "translations": {
+      "en": {
+        "prompt": "How was the historical artwork visible at Laas Geel in Somaliland created?",
+        "choices": [
+          "By printing movable type on stone",
+          "By applying colored designs to a rock surface",
+          "By casting molten metal into a statue",
+          "By transferring photographs onto cloth"
+        ],
+        "explanation": "Reddish-brown designs are painted on the rock surface. Rock paintings are a form of historical visual evidence."
+      }
+    },
+    "objectivePhotoReasoning": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Somaliland,_Las_Geel_Caves_(28983090133).jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/so-2.jpg",
+      "sha256": "3695d9f97e657ff4350ee50284f404a495b5eb0cab3ddaf1a6f59387cf96192a"
+    },
+    "observationJa": "岩の表面に描かれた赤褐色の図柄",
+    "observationEn": "Reddish-brown designs painted on rock",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Somaliland,_Las_Geel_Caves_(28983090133).jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Somaliland, Las Geel Caves (28983090133)",
+      "author": "Clay Gilliland from Chandler, U.S.A.",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Somaliland%2C_Las_Geel_Caves_%2828983090133%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212b-tg-01",
+    "country": "tg",
+    "gradeBand": "middle",
+    "domain": "language",
+    "prompt": "トーゴの森林の写真で、斜面から落ちる水の流れを表す英単語は？",
+    "choices": [
+      "rainbow",
+      "glacier",
+      "waterfall",
+      "fountain"
+    ],
+    "correctIndex": 2,
+    "explanation": "waterfall は高い場所から落ちる自然の水の流れ、滝を表します。",
+    "translations": {
+      "en": {
+        "prompt": "Which English word describes the water falling down the forested slope in this Togo photograph?",
+        "choices": [
+          "rainbow",
+          "glacier",
+          "waterfall",
+          "fountain"
+        ],
+        "explanation": "A waterfall is a natural flow of water falling from a higher level."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waterfalls_from_Akwapim-Togo_range.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tg-2.jpg",
+      "sha256": "e760415d7d41620bbf2fd7f6e95e1e3bc2b4e91dcb0a8f8607c63563a206c297"
+    },
+    "observationJa": "森林の斜面を落ちる細長い滝",
+    "observationEn": "A narrow waterfall descending a wooded slope",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Waterfalls_from_Akwapim-Togo_range.JPG",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Waterfalls near Kpalimé",
+      "author": "Akiwumi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Waterfalls_from_Akwapim-Togo_range.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212b-tj-01",
+    "country": "tj",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "タジキスタンの しゃしんで、みずうみの むこうがわに あるのは？",
+    "choices": [
+      "ひろい すなはま",
+      "たくさんの ビル",
+      "おおきな ひこうじょう",
+      "たかい やま"
+    ],
+    "correctIndex": 3,
+    "explanation": "みずうみの むこうがわに、いくつもの たかい やまが みえます。",
+    "translations": {
+      "en": {
+        "prompt": "What can you see beyond the lake in this Tajikistan photograph?",
+        "choices": [
+          "A wide sandy beach",
+          "Many tall city buildings",
+          "A large airport",
+          "High mountains"
+        ],
+        "explanation": "Several high mountains rise beyond the lake."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iskander-kul,_Tajikistan.JPG",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tj-2.jpg",
+      "sha256": "013c90f640016f733c9ea7024ba3422bdadde92f8be15f0724a0bcb60e7bd2da"
+    },
+    "observationJa": "湖の向こうにそびえる山々",
+    "observationEn": "High mountains rising beyond a lake",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Iskander-kul,_Tajikistan.JPG",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Iskander-kul, Tajikistan",
+      "author": "Rjruiziii",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Iskander-kul%2C_Tajikistan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212b-tl-01",
+    "country": "tl",
+    "gradeBand": "middle",
+    "domain": "lifeCulture",
+    "prompt": "東ティモールのクリスト・レイ像の写真で、像の足元にある台座は何をかたどっている？",
+    "choices": [
+      "地球のような球体",
+      "ピラミッド",
+      "四角い家",
+      "船の帆"
+    ],
+    "correctIndex": 0,
+    "explanation": "像は青い球状の台座の上に立っています。球体には地球儀のような線が見えます。",
+    "translations": {
+      "en": {
+        "prompt": "What shape is depicted by the base of the Cristo Rei statue in Timor-Leste?",
+        "choices": [
+          "A globe-like sphere",
+          "A pyramid",
+          "A square house",
+          "A ship's sail"
+        ],
+        "explanation": "The statue stands on a blue globe-like base with grid lines."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste_2.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/tl-2.jpg",
+      "sha256": "9ced1cb6a20e58943f1b79c7f8a6c147bd0093181d192c804ec26ede077b9c05"
+    },
+    "observationJa": "像の足元に青い球状の台座",
+    "observationEn": "A blue globe-like base beneath the statue",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste_2.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Cristo Rei Dili Timor Leste 2",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Cristo_Rei_Dili_Timor_Leste_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212b-ws-01",
+    "country": "ws",
+    "gradeBand": "high",
+    "domain": "japanConnection",
+    "prompt": "サモアの写真の海岸と、日本の岩礁海岸に共通する、波による侵食を受ける場所は？",
+    "choices": [
+      "海岸から離れた山頂",
+      "波が打ち寄せる岩の崖の下部",
+      "木の最上部の葉だけ",
+      "沖合の空気中"
+    ],
+    "correctIndex": 1,
+    "explanation": "写真では波が岩の崖の下部に接しています。日本の岩礁海岸でも波が繰り返し当たる岩の部分は侵食を受けます。",
+    "translations": {
+      "en": {
+        "prompt": "Which part of the rocky coast in this Samoa photograph, as on rocky coasts in Japan, is exposed to wave erosion?",
+        "choices": [
+          "A mountain summit far inland",
+          "The base of the rocky cliff where waves strike",
+          "Only the highest leaves of trees",
+          "The air offshore"
+        ],
+        "explanation": "Repeated wave action can erode rock at the base of coastal cliffs in both places."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_part_where_the_ocean_enters_the_trench_To_Sua_Ocean_Trench_Samoa.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/ws-2.jpg",
+      "sha256": "1b7586b57a1117be965b4b4014653e94e1e9d474ead1a92242ee548e7da62546"
+    },
+    "observationJa": "白波が打ち寄せる岩の崖",
+    "observationEn": "White waves breaking at the base of a rocky cliff",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:The_part_where_the_ocean_enters_the_trench_To_Sua_Ocean_Trench_Samoa.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "The part where the ocean enters the trench To Sua Ocean Trench Samoa",
+      "author": "amanderson2",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/The_part_where_the_ocean_enters_the_trench_To_Sua_Ocean_Trench_Samoa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212b-zw-01",
+    "country": "zw",
+    "gradeBand": "elementary",
+    "domain": "place",
+    "prompt": "ジンバブエの かわの しゃしんで、みずに かこまれた ちいさな とちに はえている ものは？",
+    "choices": [
+      "サボテンだけ",
+      "いねだけ",
+      "き",
+      "たけだけ"
+    ],
+    "correctIndex": 2,
+    "explanation": "かわの なかの ちいさな とちに、おおきな きが はえて います。",
+    "translations": {
+      "en": {
+        "prompt": "What is growing on the small piece of land surrounded by river water in this Zimbabwe photograph?",
+        "choices": [
+          "Only cacti",
+          "Only rice plants",
+          "Trees",
+          "Only bamboo"
+        ],
+        "explanation": "Large trees grow on the small river island."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Island_in_the_Zambezi_River_at_Mana_Pools_National_Park.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/zw-2.jpg",
+      "sha256": "a0d949a5d0b63926f7aa71f475e2fe1474af8493dc45738a47142dc365bc5c5f"
+    },
+    "observationJa": "ザンベジ川の小島に生える木々",
+    "observationEn": "Trees growing on a small island in the Zambezi River",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:Island_in_the_Zambezi_River_at_Mana_Pools_National_Park.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "Mana Pools National Park",
+      "author": "Babakathy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Island_in_the_Zambezi_River_at_Mana_Pools_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
+  },
+  {
+    "id": "tp-original-image-observation-20261212b-lr-01",
+    "country": "lr",
+    "gradeBand": "high",
+    "domain": "language",
+    "prompt": "リベリアの古い写真の英文キャプションで、first settled は移住者が何をしたことを示す？",
+    "choices": [
+      "初めて地図を描いた",
+      "最初に橋を建設した",
+      "最後に島を去った",
+      "最初に定住した"
+    ],
+    "correctIndex": 3,
+    "explanation": "settle はこの文脈では定住するという意味です。写真の説明文はアメリコ・リベリア人の入植地について述べていますが、以前からの住民の歴史とは区別して読む必要があります。",
+    "translations": {
+      "en": {
+        "prompt": "In the caption of this historical photograph of Liberia, what does first settled mean the settlers did?",
+        "choices": [
+          "Drew their first map",
+          "Built their first bridge",
+          "Left the island for the last time",
+          "Established their first settlement"
+        ],
+        "explanation": "In this context, settle means establish a home or community. The caption describes Americo-Liberian settlers; it does not imply that no people lived in the region before them."
+      }
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JOHNSTON(1907)_Providence_Island_in_Mesurado_Lagoon.jpg",
+    "localPhotoPin": {
+      "deliveryUrl": "/geography/photos197/lr-1.jpg",
+      "sha256": "c3c6f9d0c714348391b686e3780ae2fdb01bd7cc3ef44f9b0ddbdb7ff313452b"
+    },
+    "observationJa": "古い写真下部の英語キャプション",
+    "observationEn": "An English caption beneath a historical photograph",
+    "contentSourceUrl": "https://commons.wikimedia.org/wiki/File:JOHNSTON(1907)_Providence_Island_in_Mesurado_Lagoon.jpg",
+    "photoReview": {
+      "review": "actual-image-viewed",
+      "location": "JOHNSTON(1907) Providence Island in Mesurado Lagoon",
+      "author": "Johnston, Harry Hamilton, Sir, 1858-1927; Royal Geographical Society (Great Britain)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/JOHNSTON%281907%29_Providence_Island_in_Mesurado_Lagoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "sourceReviewStatus": "pending",
+    "translationReviewStatus": "pending"
   }
 ]
