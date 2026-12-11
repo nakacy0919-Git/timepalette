@@ -14,9 +14,11 @@ const worldProjection=geoNaturalEarth1().fitExtent([[28,15],[972,480]],{type:'Sp
 const worldPath=geoPath(worldProjection);
 const worldShapes=land.map(f=>worldPath(f));
 const worldGrid=worldPath(geoGraticule10());
+// The same sunlit greens as JourneyAtlas, retaining the lightweight memoized SVG map.
+const liveLandColors=['#b8dc79','#a0d181','#c5e08c','#a9d6a0','#cbdc8d','#b7dca1'];
 const statuses={select:'出発準備',moving:'移動中',question:'クイズ中',review:'解説中',finished:'旅終了'};
 const Flag=({iso})=>flags.flags[iso]?<img className="wj-live-flag" src={flags.flags[iso]} alt=""/>:null;
-const BaseMap=memo(function BaseMap({shapes,grid}){return <g className="wj-live-base"><path d={grid||''} fill="none" stroke="#d1f2ff" strokeOpacity=".12" strokeWidth=".7"/>{shapes.map((d,i)=>d?<path key={i} d={d} fill="#426e7c" stroke="#85adb0" strokeWidth=".65" strokeLinejoin="round"/>:null)}</g>});
+const BaseMap=memo(function BaseMap({shapes,grid}){return <g className="wj-live-base"><path d={grid||''} fill="none" stroke="#277e9a" strokeOpacity=".16" strokeWidth=".7"/>{shapes.map((d,i)=>d?<path key={i} d={d} fill={liveLandColors[i%liveLandColors.length]} stroke="#f8fff0" strokeWidth=".65" strokeLinejoin="round"/>:null)}</g>});
 function LiveMap({game,teams,regional=false,label}){
  const area=regionCenter(teams.map(t=>game.journeyStops[t.position])),w=regional?480:1000,h=regional?250:495;
  const lon=area.center[0],lat=area.center[1],span=area.span;
@@ -25,14 +27,14 @@ function LiveMap({game,teams,regional=false,label}){
  const shapes=useMemo(()=>regional?land.map(f=>path(f)):worldShapes,[regional,path]);
  const grid=useMemo(()=>regional?path(geoGraticule10()):worldGrid,[regional,path]);
  const visible=pt=>pt&&pt.every(Number.isFinite)&&pt[0]>=0&&pt[0]<=w&&pt[1]>=0&&pt[1]<=h;
- const endpoints=[{stop:game.journeyStops[game.startIndex||0],text:'START',color:'#c5e6f5'},{stop:game.journeyStops[game.goalIndex],text:'GOAL',color:'#ffd16a'}];
+ const endpoints=[{stop:game.journeyStops[game.startIndex||0],text:'START',color:'#24617a'},{stop:game.journeyStops[game.goalIndex],text:'GOAL',color:'#9a5c0c'}];
  const grouped=new Map();
  for(const t of teams){const stop=game.journeyStops[t.position];if(!stop)continue;const key=stop.id;if(!grouped.has(key))grouped.set(key,[]);grouped.get(key).push(t);}
  return <svg className="wj-live-map" viewBox={'0 0 '+w+' '+h} role="img" aria-label={label} preserveAspectRatio="xMidYMid meet">
  <BaseMap shapes={shapes} grid={grid}/>
  {teams.map(t=>{const coords=broadcastTrace(game,t);return coords.length>1?<path key={'trace-'+t.id} d={path({type:'LineString',coordinates:coords})||''} fill="none" stroke={t.color} strokeWidth={regional?2.7:2} strokeLinecap="round" strokeOpacity=".85" strokeDasharray={t.raceStatus==='moving'?'5 4':undefined}/>:null;})}
- {endpoints.map(({stop,text,color})=>{if(!stop?.coordinates)return null;const pt=projection(stop.coordinates);if(!visible(pt))return null;return <g key={text} transform={'translate('+pt[0]+' '+pt[1]+')'}><circle r="5" fill={color} stroke="#0a213a" strokeWidth="2"/><text x="9" y="-8" fill={color} fontSize={regional?10:12} fontWeight="800" stroke="#0b2139" strokeWidth="3" paintOrder="stroke">{text}</text></g>;})}
- {[...grouped.values()].map(group=>{const stop=game.journeyStops[group[0].position],pt=projection(stop.coordinates);if(!visible(pt))return null;return <g key={stop.id}>{group.map((t,i)=>{const x=pt[0]+(i-(group.length-1)/2)*29,y=pt[1]-12;return <g key={t.id} transform={'translate('+x+' '+y+')'}><title>{t.name} · {stop.label}</title><path d={'M0 10L'+(pt[0]-x)+' 12'} stroke={t.color} strokeWidth="2"/><circle r="13" fill={t.color} stroke="#fff" strokeWidth="2"/><text textAnchor="middle" y="5" fontSize="14" fontWeight="950" fill="white" stroke="#16344e" strokeWidth=".6" paintOrder="stroke">{t.id+1}</text></g>;})}{regional&&<text x={Math.max(62,Math.min(w-62,pt[0]))} y={Math.min(h-8,pt[1]+18)} textAnchor="middle" fontSize="12" fontWeight="850" fill="#fff" stroke="#0b2139" strokeWidth="3" paintOrder="stroke">{stop.label}</text>}</g>;})}
+ {endpoints.map(({stop,text,color})=>{if(!stop?.coordinates)return null;const pt=projection(stop.coordinates);if(!visible(pt))return null;return <g key={text} transform={'translate('+pt[0]+' '+pt[1]+')'}><circle r="5" fill={color} stroke="#fff5d5" strokeWidth="2"/><text x="9" y="-8" fill={color} fontSize={regional?10:12} fontWeight="800" stroke="#fff8dc" strokeWidth="3" paintOrder="stroke">{text}</text></g>;})}
+ {[...grouped.values()].map(group=>{const stop=game.journeyStops[group[0].position],pt=projection(stop.coordinates);if(!visible(pt))return null;return <g key={stop.id}>{group.map((t,i)=>{const x=pt[0]+(i-(group.length-1)/2)*29,y=pt[1]-12;return <g key={t.id} transform={'translate('+x+' '+y+')'}><title>{t.name} · {stop.label}</title><path d={'M0 10L'+(pt[0]-x)+' 12'} stroke={t.color} strokeWidth="2"/><circle r="13" fill={t.color} stroke="#fff" strokeWidth="2"/><text textAnchor="middle" y="5" fontSize="14" fontWeight="950" fill="white" stroke="#16344e" strokeWidth=".6" paintOrder="stroke">{t.id+1}</text></g>;})}{regional&&<text x={Math.max(62,Math.min(w-62,pt[0]))} y={Math.min(h-8,pt[1]+18)} textAnchor="middle" fontSize="12" fontWeight="850" fill="#264e48" stroke="#fffbea" strokeWidth="3" paintOrder="stroke">{stop.label}</text>}</g>;})}
  </svg>;
 }
 export default function JourneyRaceOverview({game,countryName,speed,onExit,roomLabel,notice}){
