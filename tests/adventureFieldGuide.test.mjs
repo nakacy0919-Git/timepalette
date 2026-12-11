@@ -7,12 +7,12 @@ test('pilot field guide uses stable unique chapters, existing attributed local p
  assert.deepEqual(Object.keys(FIELD_GUIDES).sort(),['bo','jp','np']);
  const ids=new Set();
  for(const [country,chapters] of Object.entries(FIELD_GUIDES)){
-  assert.equal(chapters.length,2);
+  assert.equal(chapters.length,country==='jp'?7:6);
+  assert.deepEqual([...new Set(chapters.map(c=>c.domain))].sort(),['place','time','language','lifeCulture','japanConnection','thinkConnect'].sort());
   for(const c of chapters){
    assert.ok(c.id.startsWith(country+'-guide-'));assert.ok(!ids.has(c.id));ids.add(c.id);
-   assert.ok(['place','lifeCulture'].includes(c.domain));
-   const p=photos[country][c.photo];
-   assert.ok(p.deliveryUrl.startsWith('/geography/'));assert.ok(p.credit&&p.license&&p.sourceUrl);
+   assert.ok(['place','time','language','lifeCulture','japanConnection','thinkConnect'].includes(c.domain));
+   if(c.photo!==null){const p=photos[country][c.photo];assert.ok(p.deliveryUrl.startsWith('/geography/'));assert.ok(p.credit&&p.license&&p.sourceUrl);}else assert.ok(['time','language','japanConnection'].includes(c.domain));
    for(const l of ['elementary','juniorHigh','highSchoolStandard','highSchoolAdvanced'])assert.ok(c[l].length>20);
    assert.equal(c.questions.length,2);
    for(const q of c.questions){
@@ -21,7 +21,7 @@ test('pilot field guide uses stable unique chapters, existing attributed local p
    }
   }
  }
- assert.deepEqual(getFieldGuide('xx'),[]);assert.equal(getFieldGuide('JP').length,2);
+ assert.deepEqual(getFieldGuide('xx'),[]);assert.equal(getFieldGuide('JP').length,7);
 });
 test('a chapter clears only when every check is correctly answered; resume skips completed chapters',()=>{
  for(const chapters of Object.values(FIELD_GUIDES)){
