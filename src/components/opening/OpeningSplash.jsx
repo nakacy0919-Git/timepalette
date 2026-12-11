@@ -14,7 +14,7 @@ import timePaletteLogo
 import CinematicGlobe from './CinematicGlobe.jsx';
 
 const OPENING_DURATION = 6500;
-const openingParticles = Array.from({length:22},(_,i)=>({x:5+(i*37%90),y:8+(i*23%82),delay:(i%9)*.19,size:i%5===0?5:2,tone:i%3===0?'#ffe3a0':i%3===1?'#9ceaff':'#fff7db'}));
+const openingParticles = Array.from({length:12},(_,i)=>({x:5+(i*37%90),y:8+(i*23%82),delay:(i%9)*.19,size:i%5===0?5:2,tone:i%3===0?'#ffe3a0':i%3===1?'#9ceaff':'#fff7db'}));
 const routePaths = ['M 270 380 C 480 230 650 260 790 330 S 1110 500 1310 315','M 450 600 C 650 430 900 430 1190 620','M 790 330 C 900 190 1120 200 1290 350'];
 
 const cityPoints = [
@@ -283,6 +283,8 @@ export default function OpeningSplash({
               timePaletteLogo
             }
             alt="TimePalette"
+            decoding="async"
+            fetchPriority="high"
             className="tp-opening__logo"
           />
 
@@ -1683,6 +1685,43 @@ export default function OpeningSplash({
         @keyframes tpPremiereWidescreen{0%,50%{transform:scaleY(1)}100%{transform:scaleY(0)}}
         @media(max-width:640px){.tp-opening__premiere-globe{width:min(104vw,85vh)}.tp-opening__premiere-caption{letter-spacing:.14em}}
         @media(prefers-reduced-motion:reduce){.tp-opening__premiere-scene,.tp-opening__premiere-halo,.tp-opening__premiere-letterbox{display:none}.tp-opening__logo-wrap{animation:none!important;transform:none;opacity:1}}
+
+
+        /* Smooth radiant premiere — preserve the six-second sequence, but stagger
+           the expensive visuals instead of running all the layers together. */
+        .tp-opening__premiere-scene{animation:tpSmoothScene 4.5s linear both}
+        .tp-opening__premiere-globe{will-change:transform,opacity;backface-visibility:hidden;animation:tpSmoothEarth 4.5s linear both}
+        .tp-opening__premiere-flare{animation:tpSmoothFlare 4.1s ease both}
+        .tp-opening__background{animation:tpSmoothBackdrop 3s 2.8s ease-out both;filter:brightness(.84) saturate(1.08)}
+        .tp-opening__navigation{animation:tpDeluxeDial 1.6s 2.9s ease-out both}
+        .tp-opening__dial-outer,.tp-opening__dial-inner,.tp-opening__ultra-ring{animation:none}
+        .tp-opening__ultra-space{animation:tpDeluxeFade 1.3s 3.05s both}
+        .tp-opening__ultra-nebula,.tp-opening__ultra-rays,.tp-opening__ultra-horizon{animation:none;opacity:.5}
+        .tp-opening__ultra-rays{transform:translate(-50%,-50%) scale(1)}
+        .tp-opening__ultra-stream path{animation:tpSmoothTrail 2.2s 3.1s ease both;stroke-dasharray:18 82;stroke-dashoffset:15}
+        .tp-opening__ultra-stream path:nth-child(2){animation-delay:3.35s}
+        .tp-opening__ultra-stream path:nth-child(3){animation-delay:3.55s}
+        .tp-opening__routes .tp-opening__route-base{animation:tpDeluxeFade 1s 3.1s both;stroke-dashoffset:0}
+        .tp-opening__routes .tp-opening__route-light{stroke-dasharray:none;stroke-dashoffset:0;animation:tpSmoothTrail 2.3s 3.3s ease both}
+        .tp-opening__particles i{animation:tpDeluxeParticle 2.8s calc(3s + var(--tp-particle-delay)) ease-out both}
+        .tp-opening__city{animation-delay:3.1s!important}
+        .tp-opening__city-ring{animation:none;opacity:.5}
+        .tp-opening__stars span{animation:none;opacity:.45}
+        .tp-opening__logo-wrap{will-change:transform,opacity;backface-visibility:hidden;animation:tpSmoothLogo 1.5s 3s cubic-bezier(.2,.65,.3,1) both}
+        .tp-opening__logo{filter:none}
+        .tp-opening__divider{width:min(56vw,380px);animation:tpSmoothDivider 1s 4s ease both}
+        .tp-opening__ultra-logo-shine{animation-delay:3.65s}
+        .tp-opening__premiere-halo{animation:none;opacity:0}
+        .tp-opening__central-glow{animation:tpGlow 1.7s 3.15s ease both}
+        @keyframes tpSmoothEarth{0%{opacity:0;transform:translate3d(-50%,-50%,0) scale(.84) rotate(-4deg)}15%{opacity:0}35%{opacity:1;transform:translate3d(-50%,-50%,0) scale(.94) rotate(-2deg)}60%{opacity:1;transform:translate3d(-50%,-50%,0) scale(1.01) rotate(0deg)}77%{opacity:.92;transform:translate3d(-50%,-50%,0) scale(1.055) rotate(1deg)}100%{opacity:0;transform:translate3d(-50%,-50%,0) scale(1.105) rotate(2deg)}}
+        @keyframes tpSmoothScene{0%,14%{opacity:0}35%,64%{opacity:1}100%{opacity:0;visibility:hidden}}
+        @keyframes tpSmoothFlare{0%,15%{opacity:0;transform:translate(-50%,-50%)}45%{opacity:.55;transform:translate(-50%,-50%)}100%{opacity:0;transform:translate(-50%,-50%)}}
+        @keyframes tpSmoothBackdrop{from{opacity:.35;transform:scale(1.03)}to{opacity:1;transform:scale(1)}}
+        @keyframes tpSmoothTrail{0%{opacity:0}45%{opacity:.65}100%{opacity:.2}}
+        @keyframes tpSmoothLogo{from{opacity:0;transform:translate3d(0,12px,0) scale(.86)}to{opacity:1;transform:translate3d(0,0,0) scale(1)}}
+        @keyframes tpSmoothDivider{from{opacity:0;transform:scaleX(.1)}to{opacity:1;transform:scaleX(1)}}
+        @media(max-width:900px),(max-height:600px){.tp-opening__particles i:nth-child(n+7){display:none}.tp-opening__ultra-rays{display:none}.tp-opening__ultra-stream path:nth-child(3){display:none}}
+        @media(prefers-reduced-motion:reduce){.tp-opening__background,.tp-opening__logo-wrap,.tp-opening__divider,.tp-opening__navigation,.tp-opening__central-glow{animation:none!important;transform:none;opacity:1}.tp-opening__navigation,.tp-opening__central-glow{display:none}.tp-opening__premiere-scene{display:none}}
 
       `}</style>
     </div>
