@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - 'release/journey-flag-dropdown-*'
+      - 'release/journey-fast-travel-*'
 permissions:
   contents: read
 jobs:
