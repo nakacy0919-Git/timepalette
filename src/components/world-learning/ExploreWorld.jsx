@@ -991,6 +991,7 @@ function CountryCard({
 
 function CountrySelectionLanding({
   onChooseMode,
+  onExploreCountry,
   onBackHome,
   initialShowJourney=false,
   onDismissJourney,
@@ -1184,7 +1185,7 @@ function CountrySelectionLanding({
       />
 
 
-      {showJourney&&<Suspense fallback={<div role="status" className="fixed inset-0 z-[100] flex items-center justify-center bg-[#061123] text-cyan-100">進捗を読み込み中…</div>}><MyWorldJourney summary={journey} onClose={dismissJourney} onExplore={dismissJourney}/></Suspense>}
+      {showJourney&&<Suspense fallback={<div role="status" className="fixed inset-0 z-[100] flex items-center justify-center bg-[#061123] text-cyan-100">進捗を読み込み中…</div>}><MyWorldJourney summary={journey} onClose={dismissJourney} onExplore={iso=>{dismissJourney();if(iso)onExploreCountry?.(iso);}}/></Suspense>}
 
       {/* CONTENT */}
 
@@ -1233,8 +1234,8 @@ lg:px-6
 
 
           <button id="journey" type="button" onClick={()=>setShowJourney(true)} aria-label="My World Journey：自分の世界探究の進捗を見る" className="relative max-w-[48%] shrink-0 rounded-2xl border border-cyan-100/35 bg-[#07172c]/85 px-3 py-3 text-left text-white shadow-lg backdrop-blur-xl transition hover:border-cyan-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-200 sm:px-4">
-            <span className="flex items-center gap-1.5 text-[9px] font-black tracking-wider text-cyan-200 sm:text-[11px]"><Compass size={14}/> MY WORLD JOURNEY</span>
-            <span className="mt-1 block text-xs font-black sm:text-sm">世界探究のあしあと</span>
+            <span className="flex items-center gap-1.5 text-[9px] font-black tracking-wider text-cyan-200 sm:text-[11px]"><Compass size={14}/> ADVENTURE PASSPORT</span>
+            <span className="mt-1 block text-xs font-black sm:text-sm">冒険パスポート</span>
             <span className="mt-1 flex items-center justify-between gap-2 text-xs font-bold text-cyan-100"><span>{journey.exploredCountries} / {journey.totalCountries} か国</span><ArrowRight size={15}/></span>
             <span className="mt-2 block h-1.5 overflow-hidden rounded-full bg-white/15"><span className="block h-full rounded-full bg-cyan-300" style={{width:(journey.totalCountries?100*journey.exploredCountries/journey.totalCountries:0)+'%'}}/></span>
           </button>
@@ -1809,6 +1810,7 @@ if (
 ) {
   return (
     <CountrySelectionLanding onBackHome={onBackHome} initialShowJourney={initialShowJourney} onDismissJourney={onDismissJourney}
+      onExploreCountry={iso=>{const country=liveCountries.find(c=>c.iso===iso);if(country){chooseMode('map');openCountry(country);}}}
       onChooseMode={
         chooseMode
       }
