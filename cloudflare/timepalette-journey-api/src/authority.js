@@ -1,7 +1,7 @@
 import {roomRequest,hashToken,validToken} from '../../../lib/journey-relay-core.js';
 import {publicGame} from '../../../src/utils/journeyRoomProtocol.js';
 import {isWorldGameQuestion,rollJourney} from '../../../src/utils/worldGameEngine.js';
-import {raceLane,setRaceRoll,applyRaceAction,finishRaceRoll,journeyStepMs} from '../../../src/utils/independentJourney.js';
+import {raceLane,setRaceRoll,applyRaceAction,finishRaceRoll,journeyStepMs,journeyPlanStepMs} from '../../../src/utils/independentJourney.js';
 import {journeyDiceCount} from '../../../src/utils/journeyRace.js';
 import {journeyPresentationTiming,journeyRollLeadMs,journeyRollFinishDelay} from '../../../src/utils/journeyPresentationTiming.js';
 import {TRAVEL_MODES} from '../../../src/utils/worldGameStrategy.js';
@@ -46,13 +46,13 @@ const fullGame=(r,bank)=>({...r.snapshot.game,journeyStops:r.serverStops,pool:ba
 const committed=(r,g)=>({...r,snapshot:{...r.snapshot,seq:r.snapshot.seq+1,game:publicGame(g),roll:null},actions:[]});
 export function nextRollDeadline(r){
  if(r?.authority!==AUTHORITY||!r.snapshot)return null;
- const g=r.snapshot.game,step=journeyStepMs(r.snapshot.config.speed),due=g.race.flatMap(l=>l.roll?[journeyRollFinishDelay(l.roll,step,0)]:[]);
+ const g=r.snapshot.game,speed=r.snapshot.config.speed,due=g.race.flatMap(l=>l.roll?[journeyRollFinishDelay(l.roll,journeyPlanStepMs(l.roll,speed),0)]:[]);
  return due.length?Math.min(...due):null;
 }
 export function settleAuthority(r,bank,now,random=Math.random){
  if(!live(r,now)||r.authority!==AUTHORITY||!r.snapshot)return r;
- const step=journeyStepMs(r.snapshot.config.speed);
- const due=r.snapshot.game.race.map((l,team)=>({team,plan:l.roll})).filter(x=>x.plan&&journeyRollFinishDelay(x.plan,step,now)===0).sort((a,b)=>journeyRollFinishDelay(a.plan,step,0)-journeyRollFinishDelay(b.plan,step,0)||a.team-b.team);
+ const speed=r.snapshot.config.speed,delay=(plan,at)=>journeyRollFinishDelay(plan,journeyPlanStepMs(plan,speed),at);
+ const due=r.snapshot.game.race.map((l,team)=>({team,plan:l.roll})).filter(x=>x.plan&&delay(x.plan,now)===0).sort((a,b)=>delay(a.plan,0)-delay(b.plan,0)||a.team-b.team);
  if(!due.length)return r;
  let g=fullGame(r,bank);
  for(const {team,plan} of due)g=finishRaceRoll(g,team,plan,random);
@@ -73,7 +73,7 @@ export function authorityAction(r,b,bank,now,random=Math.random){
   if(!ticket||lane.teams[actor.team].money<ticket.cost||!bank?.length)return bad(409,'stale_action');
   const values=Array.from({length:journeyDiceCount(lane)},()=>1+Math.floor(random()*6));
   const proposed=rollJourney(lane,values,random,travel);if(proposed===lane)return bad(409,'stale_action');
-  const plan={id:r.snapshot.seq+1,values,travel,round:lane.round,startAt:now+journeyRollLeadMs,...journeyPresentationTiming(r.snapshot.config.speed,true),steps:proposed.moveSteps??values.reduce((a,b)=>a+b,0)+ticket.extra};
+  const plan={id:r.snapshot.seq+1,values,travel,round:lane.round,startAt:now+journeyRollLeadMs,...journeyPresentationTiming(r.snapshot.config.speed,true),stepMs:journeyStepMs(r.snapshot.config.speed),steps:proposed.moveSteps??values.reduce((a,b)=>a+b,0)+ticket.extra};
   next=setRaceRoll(g,actor.team,plan,b.id);
  }else next=applyRaceAction(g,actor.team,a,b.id,random);
  if(next===g)return bad(409,'stale_action');
