@@ -20,7 +20,7 @@ const valid=p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite);
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const isAsia=s=>s?.continent==='Asia';
 // Approximate positions of real landmarks; illustrations are symbols, not terrain geometry.
-const landmarks=[...extraLandmarks,
+export const landmarks=[...extraLandmarks,
  ['jp','富士山','ふじさん','mountain',[138.73,35.36],'日本で最も高い山。美しい形で知られ、文化遺産にも登録されている。'],
  ['jp','琵琶湖','びわこ','lake',[136.08,35.25],'滋賀県にある日本最大の湖。'],
  ['jp','姫路城','ひめじじょう','heritage',[134.69,34.84],'白い外壁が美しい歴史的な城。'],
