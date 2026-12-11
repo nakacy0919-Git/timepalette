@@ -1,7 +1,10 @@
 import {useEffect,useRef,useState} from 'react';
 import {raceLane,setRaceRoll,applyRaceAction,finishRaceRoll,journeyStepMs} from '../../utils/independentJourney.js';
 import {connectRoomSignal} from '../../utils/roomSignalClient.js';
-const JOURNEY_ENDPOINT=(import.meta.env.VITE_WORLD_JOURNEY_API_URL||'').replace(/\/$/,'');
+// Public endpoint, not a credential. Only the deployed TimePalette origins use it by default.
+const LIVE_JOURNEY_ORIGINS=new Set(['https://timepalette.pic-speak-story.com','https://timepalette.vercel.app']);
+const liveJourney=typeof window!=='undefined'&&LIVE_JOURNEY_ORIGINS.has(window.location.origin);
+const JOURNEY_ENDPOINT=(import.meta.env.VITE_WORLD_JOURNEY_API_URL||(liveJourney?'https://timepalette-journey-api.nakacy0919.workers.dev':'')).replace(/\/$/,'');
 import {rollJourney} from '../../utils/worldGameEngine.js';
 import {journeyDiceCount} from '../../utils/journeyRace.js';
 import {journeyPresentationTiming,journeyRollLeadMs,journeyRollFinishDelay} from '../../utils/journeyPresentationTiming.js';
