@@ -64,7 +64,7 @@ export const TEXTBOOK = {
  'bo-guide-salt':{
   observeEn:'Find the small mounds gathered on the ground.',
   reading:'写真（しゃしん）にはウユニ塩湖で集めた塩（しお）の山が写っています。塩は自然（しぜん）の資源（しげん）の一つです。集めた塩を運（はこ）ぶ仕事（しごと）や加工（かこう）する仕事も、自然と人々（ひとびと）の生活（せいかつ）のつながりです。',
-  simpleEn:'The photograph shows mounds of salt at Salar de Uyuni. Salt is a natural resource. Gathering, transporting and processing it connects nature with people's work.',
+  simpleEn:'The photograph shows mounds of salt at Salar de Uyuni. Salt is a natural resource. Gathering, transporting and processing it connects nature with people’s work.',
   deeper:'この写真は塩の採取方法の一例であり、現在の産業全体を代表するとは限りません。資源利用の利益と環境への影響を考えるには、時期や対象を明確にした資料が必要です。',
   deeperEn:'The photograph records one method of salt harvesting. It does not necessarily represent the whole industry today. Assessing benefits and environmental impacts requires evidence with clear dates and scope.',
   terms:[['資源','しげん','resource','人々の生活や生産に利用されるもの。','Something used for living or production.'],['採取','さいしゅ','harvesting','自然から物を取り集めること。','Collecting materials from nature.'],['流通','りゅうつう','distribution','物が生産者から利用者へ届く仕組み。','The system that moves goods from producers to users.']],
