@@ -1,6 +1,8 @@
+import {EXPANDED_TEXTBOOK} from './adventureCurriculumExpansion.js';
 // Supplemental textbook content. Chapter IDs and original answer indices remain stable.
 // Concept diagrams are explanatory models, not geographic or architectural survey drawings.
 export const TEXTBOOK = {
+ ...EXPANDED_TEXTBOOK,
  'jp-guide-himeji':{
   observeEn:'Look at the white walls, overlapping roofs and arrangement of buildings.',
   reading:'姫路城（ひめじじょう）は丘（おか）の上に建つ城（しろ）です。高い場所から周りを見渡（みわた）しやすく、建物（たてもの）をつなぐ道や壁（かべ）には城を守（まも）る工夫（くふう）がありました。写真（しゃしん）から見える形と、資料（しりょう）で調べる必要（ひつよう）があることを分けて考えましょう。',
