@@ -80,3 +80,27 @@
 @keyframes tpHomeEdge{from{opacity:.1}to{opacity:.44}}
 @media(max-width:600px){.tp-home-stardust i:nth-child(n+8){display:none}.tp-home-flightpaths{opacity:.4}.tp-home-motion-toggle{width:36px;height:36px;bottom:12px;right:10px}.tp-home-card-image{animation-duration:18s}}
 @media(prefers-reduced-motion:reduce){.tp-activity-home :is(.tp-home-background,.tp-home-living-world *,.tp-home-card-image,.tp-home-card-light,.tp-home-card-spark,.tp-home-tile-edge){animation:none!important}.tp-home-card-light{opacity:0}.tp-home-motion-toggle{display:none}.tp-home-tile-arrow{transition:none}.tp-home-tile:hover .tp-home-tile-arrow{transform:none}}
+
+
+/* Grand Atlas: keep the real game selection in front, layer rich graphics behind it. */
+.tp-home-background{filter:saturate(1.17) contrast(1.06)}
+.tp-home-celestial-depth{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 63% 5%,#e5faff35,transparent 26%),radial-gradient(ellipse at 83% 35%,#1cd9e828,transparent 35%),radial-gradient(ellipse at 11% 66%,#f6bd6730,transparent 28%),linear-gradient(135deg,#0b1e5730,transparent 56%,#1b155b26)}
+.tp-home-grand-atlas{position:absolute;inset:0;width:100%;height:100%;opacity:.7;pointer-events:none}
+.tp-home-atlas-ring{transform-origin:1100px 305px;animation:tpAtlasTurn 100s linear infinite;opacity:.58}
+.tp-home-atlas-ellipses{opacity:.65}
+.tp-home-atlas-glints>g{animation:tpAtlasGlint 7s var(--glint-delay) ease-in-out infinite}
+.tp-home-golden-horizon{position:absolute;top:-12%;left:28%;width:77%;height:52%;background:radial-gradient(ellipse,#fff5c64d 0%,#f4c57420 20%,#47c8ff18 37%,transparent 68%);animation:tpAtlasDawn 18s ease-in-out infinite alternate}
+.tp-home-sky-sweep{position:absolute;inset:-20%;background:linear-gradient(115deg,transparent 29%,#5fdfff08 40%,#d1f5ff1a 47%,#ffdd9c0e 53%,transparent 65%);animation:tpAtlasSweep 24s ease-in-out infinite alternate}
+.tp-home-corner-frame{position:absolute;inset:clamp(11px,1.4vw,24px);border:1px solid #c6d9e02b;border-radius:12px;pointer-events:none}
+.tp-home-corner-frame i{position:absolute;width:clamp(22px,3vw,48px);height:clamp(22px,3vw,48px);border:0 solid #eacb8299}
+.tp-home-corner-frame i:nth-child(1){top:0;left:0;border-top-width:2px;border-left-width:2px;border-top-left-radius:12px}
+.tp-home-corner-frame i:nth-child(2){top:0;right:0;border-top-width:2px;border-right-width:2px;border-top-right-radius:12px}
+.tp-home-corner-frame i:nth-child(3){bottom:0;left:0;border-bottom-width:2px;border-left-width:2px;border-bottom-left-radius:12px}
+.tp-home-corner-frame i:nth-child(4){bottom:0;right:0;border-bottom-width:2px;border-right-width:2px;border-bottom-right-radius:12px}
+.tp-home-shade{background:radial-gradient(ellipse at 23% 38%,#04152b94,transparent 49%),linear-gradient(0deg,#03122ded 0%,#051d465c 33%,#071d3c0d 65%,transparent 100%),linear-gradient(90deg,#03132c90 0%,#05193621 52%,transparent 100%)}
+@keyframes tpAtlasTurn{to{transform:rotate(360deg)}}
+@keyframes tpAtlasGlint{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes tpAtlasDawn{from{opacity:.45;transform:translateX(-2%) scale(.96)}to{opacity:1;transform:translateX(2%) scale(1.04)}}
+@keyframes tpAtlasSweep{from{opacity:.18;transform:translateX(-9%)}to{opacity:.9;transform:translateX(9%)}}
+@media(max-width:600px){.tp-home-grand-atlas{opacity:.38}.tp-home-atlas-ring{animation:none}.tp-home-atlas-glints>g:nth-child(n+5){display:none}.tp-home-corner-frame{inset:7px}.tp-home-golden-horizon{height:34%}.tp-home-sky-sweep{display:none}}
+@media(prefers-reduced-motion:reduce){.tp-home-grand-atlas{opacity:.5}.tp-home-atlas-ring,.tp-home-atlas-glints>g,.tp-home-golden-horizon,.tp-home-sky-sweep{animation:none!important}}
