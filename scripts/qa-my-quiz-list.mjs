@@ -24,8 +24,9 @@ try{
   await page.getByRole('button',{name:'カード表示'}).click();
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'catalog no page horizontal overflow');
   assert.equal(await page.getByPlaceholder('例：ネパール国際理解').isVisible(),false,'name input is hidden until save');
+  console.log('Playable photo catalog:',await page.locator('.mql-stat b').first().innerText());
   assert.equal(await page.locator('.mql-card .mql-playable').count(),await page.locator('.mql-card').count(),'only playable photo questions');
-  assert.equal(await page.locator('.mql-card img').count(),await page.locator('.mql-card').count(),'each card has a photo');
+  assert.equal(await page.locator('.mql-card .mql-thumb img').count(),await page.locator('.mql-card').count(),'each card has a photo');
   await page.getByRole('button',{name:'表示中を選択',exact:true}).click();
   const selected=await page.locator('.mql-selection-info b').innerText();
   await page.getByPlaceholder('問題文・国名・選択肢・解説・ID').fill('ネパール');
