@@ -61,7 +61,19 @@ export const domesticCityMedia={
       "description": "馬籠宿から妻籠宿までの中山道を歩く映像。",
       "start": 0,
       "end": 0
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Township_of_Tsumago-juku_7.jpg",
+        "hash": "62",
+        "width": 960,
+        "credit": "そらみみ",
+        "license": "CC BY-SA 3.0",
+        "date": "2014-02-04",
+        "caption": "妻籠宿の町並み。",
+        "theme": "life"
+      }
+    ]
   },
   "jp-dom-ine": {
     "video": {
@@ -71,7 +83,39 @@ export const domesticCityMedia={
       "description": "伊根の舟屋が並ぶ海辺の集落を歩くVlog。",
       "start": 255,
       "end": 0
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Funaya_in_Ine_Town,_Yosa_District,_Kyoto_Prefecture_001.jpg",
+        "hash": "3c",
+        "width": 960,
+        "credit": "Naokijp",
+        "license": "CC BY-SA 4.0",
+        "date": "2023-02-12",
+        "caption": "伊根湾沿いの舟屋。1階は船の収納、上階は生活空間として使われる伝統的な建築。",
+        "theme": "life"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "7gRCEg7BxeY",
+        "title": "伊根の舟屋の暮らし",
+        "creator": "Hello Minh Ng",
+        "description": "舟屋の建築を訪ねる章。",
+        "start": 825,
+        "end": 1075,
+        "theme": "life"
+      },
+      {
+        "id": "IgOVj3nHtMg",
+        "title": "伊根の海辺を歩く",
+        "creator": "The Solo Bumpkin Travels /田舎もんのソロ",
+        "description": "集落の道を歩く場面。",
+        "start": 41,
+        "end": 178,
+        "theme": "life"
+      }
+    ]
   },
   "jp-dom-takayama": {
     "photo": {
@@ -133,7 +177,19 @@ export const domesticCityMedia={
       "description": "カトマンズ盆地のパタンを歩く章。",
       "start": 9504,
       "end": 11825
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Patan_Durbar_Square_at_dusk_-_2026.jpg",
+        "hash": "1f",
+        "width": 960,
+        "credit": "Jeena Maharjan",
+        "license": "CC BY-SA 4.0",
+        "date": "2026-08-09",
+        "caption": "夕方のパタンのダルバール広場。歴史建築と日常の活動が共存する場所。",
+        "theme": "life"
+      }
+    ]
   },
   "np-dom-bhaktapur": {
     "video": {
@@ -143,7 +199,40 @@ export const domesticCityMedia={
       "description": "ダルバール広場、レンガ造りの街、陶器の広場。",
       "start": 13025,
       "end": 16800
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Pottery_in_Bhaktapur.jpg",
+        "hash": "56",
+        "width": 960,
+        "credit": "Krishna2609",
+        "license": "CC BY-SA 3.0",
+        "date": "2011-12-03",
+        "caption": "バクタプルの陶器文化。",
+        "theme": "industry"
+      },
+      {
+        "filename": "In_and_around_Bhaktapur_Pottery_Square_36.jpg",
+        "hash": "90",
+        "width": 960,
+        "credit": "Goutam1962",
+        "license": "CC BY-SA 4.0",
+        "date": "2024-12-04",
+        "caption": "バクタプルの陶器広場周辺。",
+        "theme": "industry"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "D96VkohreQk",
+        "title": "バクタプルの陶器づくりと食文化",
+        "creator": "Hop On The Map",
+        "description": "陶器づくり、伝統的な食品、街並みの紹介。",
+        "start": 633,
+        "end": 838,
+        "theme": "industry"
+      }
+    ]
   },
   "np-dom-ghandruk": {
     "video": {
@@ -213,7 +302,19 @@ export const domesticCityMedia={
       "description": "ネワール建築の街並みや丘の上の生活を歩いて見る。",
       "start": 687,
       "end": 0
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Bandipur,_Nepal.jpg",
+        "hash": "fd",
+        "width": 960,
+        "credit": "Sandip Pokhrel",
+        "license": "CC BY-SA 4.0",
+        "date": "2018-01-08",
+        "caption": "バンディプルの通り。",
+        "theme": "life"
+      }
+    ]
   },
   "np-dom-lumbini": {
     "video": {
@@ -266,7 +367,19 @@ export const domesticCityMedia={
       "license": "CC BY 4.0",
       "date": "2023-11-24",
       "caption": "イラムの風景。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Ilam_tea_garden.jpg",
+        "hash": "44",
+        "width": 960,
+        "credit": "Pravinchapagain",
+        "license": "CC BY-SA 4.0",
+        "date": "2019-08-19",
+        "caption": "イラム郡の茶畑。市街地ではなく周辺地域の農業景観。",
+        "theme": "industry"
+      }
+    ]
   },
   "bo-dom-lapaz": {
     "video": {
@@ -286,6 +399,27 @@ export const domesticCityMedia={
         "license": "CC BY 4.0",
         "date": "2025-01-19",
         "caption": "ロープウェイから見たラパス市街。"
+      },
+      {
+        "filename": "MERCADO_RODRÍGUEZ_-_LA_PAZ_-_BOLIVIA_07.jpg",
+        "hash": "4f",
+        "width": 960,
+        "credit": "EVIIILL",
+        "license": "CC BY-SA 4.0",
+        "date": "2026-06-22",
+        "caption": "ラパスのロドリゲス市場。座標表記に不整合があるため原資料の市場名に基づく。",
+        "theme": "life"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "wpA72uZHsqg",
+        "title": "ラパスの市場からロープウェイへ",
+        "creator": "Dane and Stacey",
+        "description": "ロドリゲス市場とロープウェイを紹介する区間。",
+        "start": 377,
+        "end": 559,
+        "theme": "transport"
       }
     ]
   },
@@ -307,6 +441,16 @@ export const domesticCityMedia={
         "license": "CC BY-SA 4.0",
         "date": "2020-03-01",
         "caption": "スクレの5月25日広場。"
+      },
+      {
+        "filename": "Mercado_Central_de_la_ciudad_de_Sucre.jpg",
+        "hash": "52",
+        "width": 960,
+        "credit": "Vanett Graneros",
+        "license": "CC BY-SA 4.0",
+        "date": "2023-07-21",
+        "caption": "スクレの中央市場。",
+        "theme": "food"
       }
     ]
   },
@@ -330,7 +474,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 3.0",
       "date": "2005-12",
       "caption": "ウユニの町の中心部。塩原ではなく市街地の写真。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Uyuni,_Estación_de_Ferrocarril_Uyuni,_Potosí_-_Bolivia.jpg",
+        "hash": "f4",
+        "width": 960,
+        "credit": "Jduranboger",
+        "license": "CC BY-SA 3.0",
+        "date": "2011-06-15",
+        "caption": "ウユニ鉄道駅の記録写真。",
+        "theme": "transport"
+      }
+    ]
   },
   "bo-dom-copacabana": {
     "photo": {
@@ -351,7 +507,19 @@ export const domesticCityMedia={
       "description": "富良野チーズ工房、フラノマルシェ、周辺の農園と美瑛を巡る旅行Vlog。",
       "start": 0,
       "end": 0
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Furano_Station.JPG",
+        "hash": "a5",
+        "width": 960,
+        "credit": "Alberth2",
+        "license": "CC BY 3.0",
+        "date": "2010-06-10",
+        "caption": "JR富良野駅。2010年の記録写真。",
+        "theme": "transport"
+      }
+    ]
   },
   "jp-dom-hakodate": {
     "video": {
@@ -361,7 +529,19 @@ export const domesticCityMedia={
       "description": "五稜郭公園、八幡坂、金森赤レンガ倉庫、函館山展望台の章。",
       "start": 51,
       "end": 128
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_2014.jpg",
+        "hash": "ac",
+        "width": 960,
+        "credit": "bryan...",
+        "license": "CC BY-SA 2.0",
+        "date": "2015-02-26（原資料の撮影日時）",
+        "caption": "函館朝市。ファイル名は2014年、撮影日時欄は2015年と記載。",
+        "theme": "food"
+      }
+    ]
   },
   "jp-dom-hiraisumi": {
     "photo": {
@@ -679,7 +859,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2023-07-29",
       "caption": "パンド県コビハの中心広場。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Mercado_abasto_cobija.jpg",
+        "hash": "6d",
+        "width": 960,
+        "credit": "Elingesanta",
+        "license": "CC BY-SA 4.0",
+        "date": "2025-05-11",
+        "caption": "コビハのアバスト市場。",
+        "theme": "life"
+      }
+    ]
   },
   "bo-dom-riberalta": {
     "photo": {
@@ -866,7 +1058,19 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2024-12-29（EXIF）",
       "caption": "オルロのティアワナク広場。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Mercado_campesino_La_Kantuta,_Oruro.jpg",
+        "hash": "05",
+        "width": 960,
+        "credit": "Carlillasa",
+        "license": "CC BY-SA 4.0",
+        "date": "2017-01-13",
+        "caption": "オルロのラ・カントゥタ市場。",
+        "theme": "life"
+      }
+    ]
   },
   "bo-dom-cochabamba": {
     "photo": {
@@ -877,7 +1081,18 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2025-09-05（EXIF）",
       "caption": "コチャバンバの市街地。"
-    }
+    },
+    "extraVideos": [
+      {
+        "id": "NwP68lhcTDE",
+        "title": "コチャバンバのラ・カンチャ市場",
+        "creator": "Nicolai Martin",
+        "description": "市場に入って通路と店舗を巡る章。動物販売の章より前の区間。",
+        "start": 249,
+        "end": 912,
+        "theme": "life"
+      }
+    ]
   },
   "bo-dom-tarata": {
     "photo": {
@@ -910,7 +1125,29 @@ export const domesticCityMedia={
       "license": "CC BY-SA 4.0",
       "date": "2025-10-04（EXIF）",
       "caption": "ボリビア南部のタリハ市街。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Interior_del_Mercado_Central_de_Tarija_-_Bolivia.jpg",
+        "hash": "53",
+        "width": 960,
+        "credit": "Ruditaly",
+        "license": "CC BY 4.0",
+        "date": "2024-11-18",
+        "caption": "タリハ中央市場の内部。",
+        "theme": "food"
+      },
+      {
+        "filename": "Mercado_Central_de_Tarija.jpg",
+        "hash": "13",
+        "width": 960,
+        "credit": "Marcos GH Bo",
+        "license": "CC BY-SA 4.0",
+        "date": "2023-06-05",
+        "caption": "タリハ中央市場。",
+        "theme": "life"
+      }
+    ]
   },
   "bo-dom-santacruz": {
     "photo": {
@@ -921,7 +1158,19 @@ export const domesticCityMedia={
       "license": "CC BY 2.0",
       "date": "2016-09-28",
       "caption": "サンタクルスの9月24日広場とサン・ロレンソ大聖堂。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Mercado_Santa_Cruz_-_Bolivia.jpg",
+        "hash": "0c",
+        "width": 960,
+        "credit": "Das Morton",
+        "license": "CC BY-SA 4.0",
+        "date": "2018-04-24",
+        "caption": "サンタクルスの市場内部。",
+        "theme": "food"
+      }
+    ]
   },
   "bo-dom-sanxavier": {
     "photo": {
