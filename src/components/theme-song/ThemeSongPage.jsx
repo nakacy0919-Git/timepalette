@@ -72,6 +72,7 @@ export default function ThemeSongPage({onBackHome}){
  const syncDuration=a=>{const d=a.duration;setDuration(Number.isFinite(d)&&d>0&&Math.abs(d-audioAlignment.duration)<1?d:audioAlignment.duration);};
  return <div ref={stage} className={"tp-song tp-song-promo"+(full?" is-promo-full":"")} style={{'--tp-song-bg':'url('+background+')'}}>
   <PromoPhotoGlobe/>
+  <div className="tp-promo-world-message"><span>EXPLORE WITHOUT BORDERS</span><strong>197</strong><b>COUNTRIES · ONE WORLD</b><small>197か国、ひとつの地球。</small></div>
   <header className="tp-song-header">
    <button type="button" onClick={onBackHome} className="tp-song-back"><ArrowLeft size={19}/> ホーム</button>
    <button type="button" className="tp-song-fullscreen" onClick={toggleFullscreen} aria-label={full?'全画面を終了':'全画面'}>{full?<Minimize size={17}/>:<Maximize size={17}/>}<span>{full?'全画面を終了':'全画面'}</span></button>

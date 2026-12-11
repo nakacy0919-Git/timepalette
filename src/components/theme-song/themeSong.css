@@ -218,3 +218,52 @@
 @media(max-width:650px) and (max-height:650px){.tp-song-promo .tp-song-cover{height:96px}.tp-song-promo .tp-song-title>.tp-song-logo{height:48px}.tp-song-promo .tp-song-title h1{font-size:23px}}
 @media(min-width:651px) and (max-height:560px){.tp-song-promo .tp-song-title>.tp-song-logo{height:54px}.tp-song-promo .tp-song-title h1{font-size:34px}.tp-song-promo .tp-promo-title-copy{display:block}.tp-promo-kicker{display:none}}
 @media(prefers-reduced-motion:reduce){.tp-promo-photo-globe,.tp-promo-orbit::after,.tp-promo-stars i,.tp-promo-country{animation:none!important}.tp-promo-photo-globe{transform:rotateZ(-9deg) rotateX(-11deg) rotateY(15deg)}}
+
+/* Cinematic world edition — one globe, connected photo ribbons, quiet glass. */
+.tp-song-promo{
+ background:radial-gradient(ellipse at 12% 77%,#2c79a760 0,transparent 48%),radial-gradient(ellipse at 10% 25%,#3172ad50,transparent 47%),linear-gradient(130deg,#041124e8,#0c2d52e0 53%,#04172de9),var(--tp-song-bg) center/cover no-repeat;
+ gap:clamp(7px,1.25vh,14px);
+}
+.tp-promo-stage{--diameter:clamp(720px,92vh,1240px);--radius:calc(var(--diameter)*.46);left:17%;top:51%;perspective:calc(var(--diameter)*2.4);opacity:1}
+.tp-promo-earth{width:90%;height:90%;opacity:1;background-size:114%;background-position:center;box-shadow:inset -52px -26px 110px #02091fc0,inset 12px 5px 45px #95cfff48,0 0 12px #e5fcff,0 0 54px #50baffb0,0 0 125px #377ce44a}
+.tp-promo-atmosphere{width:96%;height:96%;box-shadow:0 0 90px #48b9f74b;background:radial-gradient(circle,transparent 60%,#7dcaff16 65%,#9ceaff6b 68%,transparent 73%)}
+.tp-promo-sunrise{position:absolute;left:18%;top:12%;width:24%;height:24%;border-radius:50%;background:radial-gradient(circle,#fffdf1 0%,#ffecb9e8 3%,#ffcf6d88 10%,#ffbf4a23 31%,transparent 65%);z-index:2;pointer-events:none}
+.tp-promo-photo-globe{animation-duration:85s}
+.tp-promo-tile{height:calc(var(--diameter)*.125);margin-top:calc(var(--diameter)*-.0625);border-radius:3px;border:1px solid #ffebc4c7;box-shadow:0 0 9px #ffd28e74;background:#164572}
+.tp-promo-tile img{filter:saturate(.87) contrast(1.02)}
+.tp-promo-orbit{opacity:.62;box-shadow:0 0 16px #f5d2917a}
+.tp-promo-orbit-a{--tilt:-18deg;--flat:.34;--glow:#ffdb94}
+.tp-promo-orbit-b{--tilt:-18deg;--flat:.66;--glow:#ffe5a7;width:104%;height:104%}
+.tp-promo-orbit-c{--tilt:-18deg;--flat:.86;--glow:#9cddff;width:101%;height:101%}
+.tp-song-promo .tp-song-header,.tp-song-promo .tp-song-title,.tp-song-promo .tp-song-layout{max-width:1540px}
+.tp-song-promo .tp-song-title{gap:clamp(18px,3vw,50px);padding:0 0 3px}
+.tp-song-promo .tp-song-title>.tp-song-logo{width:clamp(180px,22vw,345px);height:clamp(82px,13vh,146px);filter:drop-shadow(0 4px 8px #020e20) drop-shadow(0 0 13px #73c6ff65)}
+.tp-song-promo .tp-song-title>.tp-promo-title-copy{text-align:center;border-left:1px solid #ffe2a57d;padding-left:clamp(18px,2vw,38px)}
+.tp-promo-kicker{justify-content:center;letter-spacing:.19em;color:#e9d7ac;font-size:clamp(10px,.95vw,14px)}
+.tp-song-promo .tp-song-title h1{font-size:clamp(36px,min(5.4vw,8vh),90px);color:#fff1c3;text-shadow:0 2px 0 #bd8c4f,0 3px 16px #e3ae6f45,0 4px 24px #020f25}
+.tp-song-promo .tp-song-title p{font-weight:600;letter-spacing:.22em;color:#e6f3ff}
+.tp-song-promo .tp-song-player,.tp-song-promo .tp-song-lyrics{
+ background:linear-gradient(155deg,#0c2f50ed,#06162deF 68%,#102d4aea);
+ border:1px solid #a8dffab0;border-radius:21px;box-shadow:inset 0 1px 0 #fff2,inset 0 0 30px #2b9bdf11,0 12px 38px #020b2390,0 0 12px #71c8ff2a;
+}
+.tp-song-promo .tp-song-player{border-color:#ead3a89b}
+.tp-song-promo .tp-song-cover{background:radial-gradient(ellipse at 50% 43%,#3998cd66,transparent 65%),linear-gradient(145deg,#143653,#081e38);border:1px solid #b9daee70}
+.tp-song-promo .tp-song-lyrics-head{padding-bottom:9px;border-bottom:1px solid #c2eaff38}
+.tp-song-promo .tp-song-karaoke-line{border-radius:9px;border-bottom-color:#a4d9f31c}
+.tp-song-promo .tp-song-karaoke-line.is-current{background:linear-gradient(100deg,#70572fdb,#203a50e8);border-color:#ffe3a7;box-shadow:inset 0 0 10px #ffdc8236,0 0 12px #ffd48457}
+.tp-song-promo .tp-song-line p[lang=en]{font-size:clamp(17px,1.48vw,25px)}
+.tp-song-promo .tp-song-line p[lang=ja]{font-size:clamp(12px,1.08vw,18px)}
+.tp-song-promo .tp-song-karaoke-line.is-current p[lang=ja]{color:#fff0ca}
+.tp-promo-world-message{position:absolute;z-index:0;left:clamp(15px,3.1vw,60px);bottom:clamp(24px,5vh,64px);width:18%;pointer-events:none;text-shadow:0 3px 12px #020b1f}
+.tp-promo-world-message span,.tp-promo-world-message b,.tp-promo-world-message small{display:block;letter-spacing:.09em;font-size:clamp(9px,.9vw,14px);color:#e7f3ff}
+.tp-promo-world-message strong{display:block;font:italic 700 clamp(76px,9vw,152px)/.87 Georgia,serif;color:#fff0ba;text-shadow:0 0 28px #e6ae6355,0 3px 12px #051224}
+.tp-promo-world-message b{color:#ffe1a0;margin-top:9px;letter-spacing:.07em}
+.tp-promo-world-message small{margin-top:5px;letter-spacing:.03em}
+.tp-promo-credit{position:absolute;bottom:3px;left:6px;right:15%;font-size:8px;color:#e6eaf2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 4px #000}
+.tp-promo-country-name{bottom:9%}
+@media(min-width:1100px){.tp-song-promo .tp-song-layout{width:calc(100% - 20%);margin-left:20%;margin-right:0;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)}.tp-song-promo .tp-song-title{padding-left:12%}.tp-song-promo .tp-song-lyrics{align-self:stretch}.tp-song-promo .tp-song-cover{min-height:0}}
+@media(min-width:1600px){.tp-song-promo .tp-song-layout{margin-left:max(20%,calc(100% - 1540px));width:min(80%,1540px)}}
+@media(max-width:1099px){.tp-promo-stage{left:22%;--diameter:clamp(650px,97vh,1100px)}.tp-promo-world-message{display:none}}
+@media(max-width:650px){.tp-promo-stage{left:20%;top:27%;--diameter:clamp(440px,125vw,650px)}.tp-song-promo .tp-song-title{gap:8px}.tp-song-promo .tp-song-title>.tp-song-logo{width:clamp(92px,27vw,140px);height:65px}.tp-song-promo .tp-song-title>.tp-promo-title-copy{padding-left:8px;text-align:left}.tp-song-promo .tp-song-title h1{font-size:clamp(23px,5.8vw,36px)}.tp-promo-kicker{font-size:9px;letter-spacing:.035em;justify-content:flex-start}.tp-song-promo .tp-song-title p{letter-spacing:.02em}.tp-song-promo .tp-song-line p[lang=en]{font-size:18px}.tp-song-promo .tp-song-line p[lang=ja]{font-size:13px}.tp-promo-credit{font-size:7px}}
+@media(max-height:560px) and (min-width:651px){.tp-song-promo .tp-song-title>.tp-song-logo{height:58px}.tp-song-promo .tp-song-title h1{font-size:36px}}
+@media(max-width:650px) and (max-height:650px){.tp-song-promo .tp-song-title>.tp-song-logo{height:45px}}
