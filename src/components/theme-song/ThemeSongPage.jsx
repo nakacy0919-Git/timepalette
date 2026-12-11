@@ -5,14 +5,16 @@ import background from '../../assets/opening/timepalette_opening_background.png'
 import theme from '../../assets/audio/timepalette_theme.mp3';
 import {mascots} from './themeSongData.js';
 import {lyricLines,recordingCues,lyricAt,centeredScrollTarget,edgeSpacerHeight} from './themeSongSync.js';
+import {audioAlignment} from './themeSongAlignment.js';
+import PromoPhotoGlobe,{PromoCountrySpotlight} from './PromoPhotoGlobe.jsx';
 import './themeSong.css';
 
 const timeText=n=>Number.isFinite(n)?Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0'):'0:00';
 export default function ThemeSongPage({onBackHome}){
- const audio=useRef(null),panel=useRef(null),lineRefs=useRef([]),instantCenter=useRef(true);
- const [playing,setPlaying]=useState(false),[position,setPosition]=useState(0),[duration,setDuration]=useState(0);
- const [loop,setLoop]=useState(false),[speed,setSpeed]=useState(1),[volume,setVolume]=useState(.8);
- const [language,setLanguage]=useState('both'),[large,setLarge]=useState(false),[error,setError]=useState('');
+ const stage=useRef(null),audio=useRef(null),panel=useRef(null),lineRefs=useRef([]),instantCenter=useRef(true);
+ const [playing,setPlaying]=useState(false),[position,setPosition]=useState(0),[duration,setDuration]=useState(audioAlignment.duration);
+ const [loop,setLoop]=useState(true),[speed,setSpeed]=useState(1),[volume,setVolume]=useState(.8);
+ const [large,setLarge]=useState(false),[error,setError]=useState(''),[full,setFull]=useState(false);
  // The bundled MP3 and cue sheet are hash-verified at build time. Browser duration estimates must not disable lyrics.
  const cues=useMemo(()=>recordingCues(),[]);
  const {index:active,progress}=lyricAt(cues,position);
@@ -60,18 +62,21 @@ export default function ThemeSongPage({onBackHome}){
   const onResize=()=>{geometry=size();center(false);};
   window.addEventListener('resize',onResize);
   return()=>{observer?.disconnect();window.removeEventListener('resize',onResize);};
- },[focusIndex,language,large,playing,centerRequest]);
+ },[focusIndex,large,full,playing,centerRequest]);
 
- useEffect(()=>{const onKey=e=>{if(e.key==='Escape')setLarge(false);};window.addEventListener('keydown',onKey);return()=>window.removeEventListener('keydown',onKey);},[]);
+ useEffect(()=>{const onKey=e=>{if(e.key==='Escape'){setLarge(false);if(!document.fullscreenElement)setFull(false);}};window.addEventListener('keydown',onKey);return()=>window.removeEventListener('keydown',onKey);},[]);
  const toggle=async()=>{const a=audio.current;if(!a)return;if(!a.paused){a.pause();return;}try{instantCenter.current=true;setCenterRequest(v=>v+1);setError('');await a.play();}catch{setError('再生できませんでした。もう一度再生ボタンを押してください。');}};
- const seek=n=>{instantCenter.current=true;setCenterRequest(v=>v+1);const a=audio.current;if(a&&Number.isFinite(a.duration)){a.currentTime=Math.max(0,Math.min(n,a.duration));setPosition(a.currentTime);}};
- return <div className="tp-song" style={{'--tp-song-bg':'url('+background+')'}}>
+ const seek=n=>{instantCenter.current=true;setCenterRequest(v=>v+1);const a=audio.current;if(a){try{a.currentTime=Math.max(0,Math.min(n,duration));setPosition(a.currentTime);}catch{/* Metadata may still be loading. */}}};
+ useEffect(()=>{const syncFull=()=>setFull(document.fullscreenElement===stage.current);document.addEventListener('fullscreenchange',syncFull);return()=>document.removeEventListener('fullscreenchange',syncFull);},[]);
+ const toggleFullscreen=async()=>{try{if(document.fullscreenElement===stage.current)await document.exitFullscreen();else if(full)setFull(false);else if(stage.current?.requestFullscreen)await stage.current.requestFullscreen();else setFull(true);}catch{setFull(v=>!v);}};
+ const syncDuration=a=>{const d=a.duration;setDuration(Number.isFinite(d)&&d>0&&Math.abs(d-audioAlignment.duration)<1?d:audioAlignment.duration);};
+ return <div ref={stage} className={"tp-song tp-song-promo"+(full?" is-promo-full":"")} style={{'--tp-song-bg':'url('+background+')'}}>
+  <PromoPhotoGlobe/>
   <header className="tp-song-header">
    <button type="button" onClick={onBackHome} className="tp-song-back"><ArrowLeft size={19}/> ホーム</button>
-   <img src={logo} alt="TimePalette" className="tp-song-logo"/>
-   <span className="tp-song-header-label"><Music2 size={17}/> THEME SONG</span>
+   <button type="button" className="tp-song-fullscreen" onClick={toggleFullscreen} aria-label={full?'全画面を終了':'全画面'}>{full?<Minimize size={17}/>:<Maximize size={17}/>}<span>{full?'全画面を終了':'全画面'}</span></button>
   </header>
-  <div className="tp-song-title"><div><Globe2 size={17}/> TimePalette Official Theme Song</div><h1>Color Your World</h1><p>世界を彩る、ぼくらの歌</p></div>
+  <div className="tp-song-title"><img src={logo} alt="TimePalette" className="tp-song-logo"/><div className="tp-promo-title-copy"><div className="tp-promo-kicker"><Globe2 size={15}/> TimePalette Official Theme Song</div><h1>Color Your World</h1><p>世界を彩る、ぼくらの歌</p></div></div>
   <div className="tp-song-layout">
    <aside className="tp-song-player">
     <div className="tp-song-cover">
@@ -79,9 +84,10 @@ export default function ThemeSongPage({onBackHome}){
      <div className="tp-song-characters">{mascots.map(name=><img key={name} src={import.meta.env.BASE_URL+'mascots/'+name+'.webp'} alt="" draggable="false"/>)}</div>
      <img className="tp-song-globie" src={import.meta.env.BASE_URL+'mascots/globie.webp'} alt="TimePaletteのオリジナルキャラクター"/>
      <div className="tp-song-cover-title"><img src="/timepalette-favicon.png" alt=""/><strong>TimePalette</strong><em>Color Your World</em></div>
+     <PromoCountrySpotlight/>
     </div>
     <div className="tp-song-track"><Music2 size={23}/><div><strong>Color Your World</strong><small>TimePalette 公式主題歌</small></div></div>
-    <audio ref={audio} src={theme} preload="metadata" loop={loop} onLoadedMetadata={e=>{setDuration(e.currentTarget.duration);e.currentTarget.volume=volume;}} onDurationChange={e=>setDuration(Number.isFinite(e.currentTarget.duration)?e.currentTarget.duration:0)} onTimeUpdate={e=>setPosition(e.currentTarget.currentTime)} onSeeked={e=>setPosition(e.currentTarget.currentTime)} onPlay={()=>setPlaying(true)} onPlaying={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)} onError={()=>setError('音源を読み込めませんでした。')}/>
+    <audio ref={audio} src={theme} preload="metadata" loop={loop} onLoadedMetadata={e=>{syncDuration(e.currentTarget);e.currentTarget.volume=volume;}} onDurationChange={e=>syncDuration(e.currentTarget)} onTimeUpdate={e=>setPosition(e.currentTarget.currentTime)} onSeeked={e=>setPosition(e.currentTarget.currentTime)} onPlay={()=>setPlaying(true)} onPlaying={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)} onError={()=>setError('音源を読み込めませんでした。')}/>
     <div className="tp-song-progress"><input className="tp-song-range" type="range" aria-label="再生位置" min="0" max={duration||0} step=".1" value={Math.min(position,duration||0)} onChange={e=>seek(Number(e.target.value))} disabled={!duration}/>
     <div className="tp-song-times"><span>{timeText(position)}</span><span>{timeText(duration)}</span></div></div>
     <div className="tp-song-controls">
@@ -95,14 +101,13 @@ export default function ThemeSongPage({onBackHome}){
    </aside>
    <section className={'tp-song-lyrics'+(large?' is-large':'')} aria-label="歌詞">
     <div className="tp-song-lyrics-head"><h2><Music2 size={22}/> Lyrics <small>歌詞</small></h2><button type="button" onClick={()=>setLarge(v=>!v)} aria-label={large?'通常表示':'歌詞を拡大'}>{large?<Minimize size={19}/>:<Maximize size={19}/>}<span>{large?'戻る':'拡大'}</span></button></div>
-    <div className="tp-song-language" aria-label="歌詞の表示言語">{[['both','EN + 日本語'],['en','English'],['ja','日本語']].map(([id,label])=><button type="button" key={id} aria-pressed={language===id} onClick={()=>setLanguage(id)}>{label}</button>)}</div>
-    <div ref={panel} className="tp-song-lines" tabIndex={0} aria-label="歌詞を上下にスクロール" data-language={language}>
+    <div ref={panel} className="tp-song-lines" tabIndex={0} aria-label="歌詞を上下にスクロール" data-language="both">
      {lyricLines.map(({en,ja,section},i)=>{
       const current=i===active&&(playing||position>0);
       const past=i<active;
       const fill=current?progress:past?1:0;
       return <div ref={el=>{lineRefs.current[i]=el;}} className={'tp-song-line tp-song-karaoke-line'+(current?' is-current':'')+(past?' is-past':'')+(i>0&&section!==lyricLines[i-1].section?' is-new-stanza':'')} key={i} aria-current={current?'true':undefined} style={{'--lyric-fill':(fill*100).toFixed(2)+'%'}}>
-       {language!=='ja'&&<p lang="en"><span className="tp-song-lyric-text">{en}{current&&<span className="tp-song-lyric-gold" aria-hidden="true">{en}</span>}</span></p>}{language!=='en'&&<p lang="ja">{ja}</p>}
+       <p lang="en"><span className="tp-song-lyric-text">{en}{current&&<span className="tp-song-lyric-gold" aria-hidden="true">{en}</span>}</span></p><p lang="ja">{ja}</p>
       </div>;
      })}
      <div className="tp-song-edge-space tp-song-edge-end" aria-hidden="true"/>
