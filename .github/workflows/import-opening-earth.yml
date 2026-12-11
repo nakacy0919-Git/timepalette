@@ -1,0 +1,30 @@
+name: Import verified Earth opening artwork
+on:
+  push:
+    branches: [feat/timepalette-real-earth-20261211]
+    paths: ['.github/workflows/import-opening-earth.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: feat/timepalette-real-earth-20261211
+      - name: Import public-domain image, verify source bytes, commit only artwork
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p public/opening
+          file=public/opening/earth-blue-marble-east.jpg
+          curl --fail --location --max-time 45 --retry 2 --user-agent 'TimePalette educational project asset importer (github.com/nakacy0919-Git/timepalette)' 'https://upload.wikimedia.org/wikipedia/commons/6/6f/Earth_Eastern_Hemisphere.jpg' --output "$file"
+          printf '%s  %s\n' 9ba3196c3a2a6de20b9389bdd252af79e416ecb0 "$file" | sha1sum -c -
+          test "$(wc -c < "$file")" -eq 536295
+          file "$file"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- "$file"
+          git commit -m 'Add checksum-verified NASA Blue Marble opening image'
+          git push origin HEAD:refs/heads/feat/timepalette-real-earth-20261211

@@ -1,0 +1,13 @@
+
+.tp-real-earth{aspect-ratio:1;isolation:isolate;pointer-events:none}
+.tp-real-earth-halo{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,transparent 56%,#2489e81c 65%,#77dfff60 70%,#158bdf36 73%,transparent 79%);opacity:.85}
+.tp-real-earth-disc{position:absolute;inset:8%;border-radius:50%;overflow:hidden;background:#020b1c;box-shadow:0 0 14px #80dfff8c,0 0 36px #278be26b,0 0 80px #2588ef33}
+.tp-real-earth-disc img{position:absolute;width:114%;height:114%;max-width:none;inset:-7%;object-fit:cover;filter:saturate(1.18) contrast(1.07) brightness(1.12)}
+.tp-real-earth-light{position:absolute;inset:0;border-radius:50%;background:radial-gradient(ellipse at 20% 22%,#e0f9ff20,transparent 38%),linear-gradient(132deg,#fff6cd15,transparent 31%,transparent 61%,#00051555 100%);box-shadow:inset 3px 3px 10px #c1f5ff5c,inset -10px -6px 20px #01091b95}
+.tp-real-earth-rim{position:absolute;inset:7.75%;border-radius:50%;border:1px solid #83cbf351;border-top-color:#fff0bf;border-left-color:#c0f4ff;box-shadow:-4px -3px 12px #c2f5ff7a,0 0 26px #6ddaff4a}
+.tp-real-earth-sunrise{position:absolute;left:8%;top:4%;width:46%;height:44%;border-radius:50%;background:radial-gradient(ellipse,#fff7d64f 0%,#ffc87023 25%,transparent 69%);transform:rotate(-25deg);animation:tpRealEarthDawn 3.1s ease-out both}
+.tp-real-earth-orbits{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.tp-real-earth-orbit-light{stroke-dasharray:9 91;stroke-dashoffset:100;animation:tpRealEarthOrbit 3.2s .55s ease-out both}
+@keyframes tpRealEarthDawn{from{opacity:.15;transform:rotate(-25deg) scale(.65)}to{opacity:1;transform:rotate(-25deg) scale(1.15)}}
+@keyframes tpRealEarthOrbit{0%{opacity:0;stroke-dashoffset:100}20%{opacity:.85}80%{opacity:.9}100%{opacity:0;stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.tp-real-earth-sunrise,.tp-real-earth-orbit-light{animation:none!important}.tp-real-earth-orbit-light{display:none}}
