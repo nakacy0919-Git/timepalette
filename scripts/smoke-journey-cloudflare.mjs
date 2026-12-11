@@ -13,8 +13,9 @@ async function call(token,op,extra={},status=200){
  const res=await fetch(endpoint+'/room',{method:'POST',headers,body:JSON.stringify({token,op,code,...extra}),signal:AbortSignal.timeout(15000)});
  const data=await res.json();assert.equal(res.status,status,op+': '+JSON.stringify(data).slice(0,150));return data;
 }
-const health=await fetch(endpoint+'/health',{headers:{Origin:origin},signal:AbortSignal.timeout(15000)});
-assert.equal(health.status,200);assert.equal((await health.json()).transport,'cloudflare-journey-v2');
+let health;
+for(let attempt=0;attempt<6;attempt++){health=await fetch(endpoint+'/health',{headers:{Origin:origin},signal:AbortSignal.timeout(15000)});if(health.status===200)break;console.log('Journey health status',health.status);if(attempt<5)await new Promise(r=>setTimeout(r,3000));}
+assert.equal(health.status,200,'Worker health: '+(health.status===200?'':(await health.text()).slice(0,180)));assert.equal((await health.json()).transport,'cloudflare-journey-v2');
 assert.equal((await fetch(endpoint+'/health',{headers:{Origin:'https://example.org'}})).status,403);
 const pool=Array.from({length:24},(_,i)=>({id:'qa-'+i,country:i%2?'jp':'kr',domain:'place',prompt:'Test '+i,choices:['A','B','C','D'],correctIndex:0,explanation:'A'}));
 try{
