@@ -69,7 +69,9 @@ import {localPhoto,withOriginalQuizPhoto} from './worldOriginalQuizPhotos.js';
 import {validQuestion} from './worldGameEngine.js';
 import {hasEnglishQuestion} from './worldGameLanguage.js';
 import {hasCompleteReadings} from './schoolQuestionBank.js';
+import elementaryPhotoRows from '../data/world-games/elementaryPhotoQuestions20261211.json' with {type:'json'};
 const photoQuestionRows = [
+ ...elementaryPhotoRows,
  ...main20261210Rows,
  ...agent2Batch01Rows,
  ...agent2Batch02Rows,

@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - 'release/my-quiz-list-*'
+      - 'release/elementary-photo-review-*'
 permissions:
   contents: read
 jobs:
@@ -17,7 +18,7 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci
-      - run: node --test tests/myQuizLists.test.mjs tests/battleGuidedSetup.test.mjs tests/battleFaceToFace.test.mjs tests/worldCollections.test.mjs
+      - run: node --test tests/elementaryPhotoReview.test.mjs tests/myQuizLists.test.mjs tests/battleGuidedSetup.test.mjs tests/battleFaceToFace.test.mjs tests/worldCollections.test.mjs
       - run: npx vite build
       - run: npx playwright install chromium
       - run: node scripts/qa-my-quiz-list.mjs
