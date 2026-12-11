@@ -71,7 +71,9 @@ import {hasEnglishQuestion} from './worldGameLanguage.js';
 import {hasCompleteReadings} from './schoolQuestionBank.js';
 import elementaryPhotoRows from '../data/world-games/elementaryPhotoQuestions20261211.json' with {type:'json'};
 import firstGradeRows from '../data/world-games/firstGradePhotoQuestions20261211.json' with {type:'json'};
+import lowerPrimaryRows from '../data/world-games/lowerPrimaryPhotoQuestions20261211.json' with {type:'json'};
 const photoQuestionRows = [
+ ...lowerPrimaryRows,
  ...firstGradeRows,
  ...elementaryPhotoRows,
  ...main20261210Rows,
