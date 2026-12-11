@@ -110,3 +110,22 @@
  .tp-song-footer{display:none}
 }
 @media(max-height:390px){.tp-song{height:auto;min-height:100dvh;overflow:visible}.tp-song-layout{min-height:310px}.tp-song-lyrics{height:310px}.tp-song-cover{min-height:65px}}
+
+/* Continuous karaoke; separate from the fixed-height viewport layout. */
+.tp-song-sync{display:flex;flex:0 0 auto;align-items:center;gap:5px;flex-wrap:wrap;min-width:0;font-size:11px}
+.tp-song-sync-label{color:#a8d7e8;margin-right:auto;white-space:nowrap}
+.tp-song-sync button{min-height:30px;padding:4px 9px;border:1px solid #72bde56b;border-radius:8px;background:#133455;color:#e3f5ff;font-size:11px;font-weight:700;white-space:nowrap}
+.tp-song-sync button:disabled{opacity:.45;cursor:not-allowed}
+.tp-song-sync .tp-song-sync-record{background:#85551a;border-color:#ffd378;color:#fff5d2}
+.tp-song-sync-help{flex:0 0 auto;color:#f5db9b;font-size:11px;line-height:1.35;margin:0;overflow-wrap:anywhere}
+.tp-song-karaoke-line{position:relative;border:1px solid transparent;border-left:3px solid transparent;border-radius:10px;padding:8px 10px;margin:0 0 3px;transition:background .16s,border-color .16s}
+.tp-song-karaoke-line.is-new-stanza{margin-top:16px}
+.tp-song-karaoke-line.is-current{background:linear-gradient(100deg,#5d492b95,#23517150);border-color:#d9b66888;border-left-color:#ffdc7d;box-shadow:0 0 15px #ffd16c22}
+.tp-song-karaoke-line.is-current p[lang=en]{color:#fff3c7}
+.tp-song-karaoke-line.is-current p[lang=en] span{background:linear-gradient(90deg,#ffe378 0%,#ffe378 var(--lyric-fill),#f8fbff var(--lyric-fill),#f8fbff 100%);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.tp-song-karaoke-line.is-current p[lang=ja]{color:#ffe9b3}
+.tp-song-karaoke-line.is-past p[lang=en]{color:#a0cbdc}
+.tp-song-karaoke-line.is-past p[lang=ja]{color:#9bb9ca}
+.tp-song-lines[data-language=ja] .tp-song-karaoke-line.is-current p[lang=ja]{font-weight:750}
+@media(max-width:650px){.tp-song-karaoke-line{padding:6px 7px}.tp-song-sync button{min-height:30px}.tp-song-sync-help{font-size:10px}.tp-song-karaoke-line.is-new-stanza{margin-top:10px}}
+@media(prefers-reduced-motion:reduce){.tp-song-karaoke-line{transition:none}}

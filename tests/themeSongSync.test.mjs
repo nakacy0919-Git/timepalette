@@ -1,0 +1,6 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {lyricLines,estimateCues,validCues,lyricAt,readSavedCues,CUE_STORAGE_KEY} from '../src/components/theme-song/themeSongSync.js';
+test('provisional cues cover every lyric, with a final end marker',()=>{const cues=estimateCues(123);assert.equal(lyricLines.length,28);assert.ok(validCues(cues,123));assert.equal(cues.length,29);assert.equal(lyricAt(cues,0).index,-1);assert.equal(lyricAt(cues,cues.at(-1)).index,28);assert.deepEqual(estimateCues(0),[]);});
+test('karaoke position handles boundaries, seeking backwards, and progress',()=>{const cues=estimateCues(100);for(let i=0;i<lyricLines.length;i++){assert.equal(lyricAt(cues,cues[i]).index,i);assert.ok(Math.abs(lyricAt(cues,(cues[i]+cues[i+1])/2).progress-.5)<1e-8);}assert.equal(lyricAt(cues,cues[1]).index,1);});
+test('calibration rejects invalid or out-of-order markers',()=>{const cues=estimateCues(100);assert.equal(validCues(cues.slice(1),100),false);const invalid=[...cues];invalid[2]=invalid[1];assert.equal(validCues(invalid,100),false);assert.equal(validCues(cues,20),false);assert.deepEqual(readSavedCues({getItem:key=>key===CUE_STORAGE_KEY?JSON.stringify({cues,duration:100}):null}),{cues,duration:100});assert.equal(readSavedCues({getItem:()=>'{bad'}),null);});
