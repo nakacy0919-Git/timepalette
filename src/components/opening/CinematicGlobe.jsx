@@ -42,9 +42,10 @@ function CinematicGlobe({className,onReady}){
  const ref=useRef(null),imageRef=useRef(null);
  useEffect(()=>{
   let active=true;
+  const deadline=performance.now()+850;
   const image=imageRef.current,canvas=ref.current;
   if(!image||!canvas)return;
-  const render=()=>{if(!active)return;try{if(paintEarth(canvas,image)){canvas.dataset.ready='true';image.style.visibility='hidden';}}catch{/* Keep the decoded photo as a visual fallback. */}onReady?.();};
+  const render=()=>{if(!active)return;if(performance.now()>deadline){onReady?.();return;}try{if(paintEarth(canvas,image)){canvas.dataset.ready='true';image.style.visibility='hidden';}}catch{/* Keep the decoded photo as a visual fallback. */}onReady?.();};
   const fail=()=>{if(active)onReady?.();};
   if(image.complete&&image.naturalWidth)render();
   else if(typeof image.decode==='function')image.decode().then(render,()=>{if(image.complete&&image.naturalWidth)render();else fail();});
