@@ -1,3 +1,4 @@
+import {cityProfiles} from './domesticCityProfiles.js';
 // Individually curated media; keyed by waypoint ID, never by country alone.
 // YouTube metadata was researched from public listings; full-video classroom suitability and embeddability require teacher review.
 export const domesticCityMedia={
@@ -9,7 +10,18 @@ export const domesticCityMedia={
       "description": "青い池、滝、花畑、地元の食事を巡る旅。",
       "start": 213,
       "end": 0
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Biei_Hokkaido.jpg",
+        "hash": "e7",
+        "width": 960,
+        "credit": "JialiangGao",
+        "license": "CC BY-SA 3.0",
+        "date": "2010-07-07",
+        "caption": "美瑛町美馬牛の夏の畑。"
+      }
+    ]
   },
   "jp-dom-shirakawa": {
     "video": {
@@ -19,7 +31,27 @@ export const domesticCityMedia={
       "description": "合掌造りの集落を歩く映像。",
       "start": 0,
       "end": 0
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Shirakawa_Gassho-zukuri_09.jpg",
+        "hash": "38",
+        "width": 960,
+        "credit": "Zairon",
+        "license": "CC BY-SA 4.0",
+        "date": "2019-04-08",
+        "caption": "白川郷の合掌造り家屋。"
+      },
+      {
+        "filename": "Shirakawa_Gassho-zukuri_62.jpg",
+        "hash": "33",
+        "width": 960,
+        "credit": "Zairon",
+        "license": "CC BY-SA 4.0",
+        "date": "撮影日は原資料参照",
+        "caption": "白川郷の合掌造り家屋の別の景観。"
+      }
+    ]
   },
   "jp-dom-tsumago": {
     "video": {
@@ -50,7 +82,17 @@ export const domesticCityMedia={
       "license": "CC BY 2.0",
       "date": "2018-02-03",
       "caption": "飛騨高山の古い町並み。"
-    }
+    },
+    "extraVideos": [
+      {
+        "id": "8av5o82T7JE",
+        "title": "高山の古い町並みと郷土料理",
+        "creator": "Michelle in Tokyo",
+        "description": "飛騨高山の街並みと地元の食文化を紹介するVlog。",
+        "start": 0,
+        "end": 0
+      }
+    ]
   },
   "np-dom-kathmandu": {
     "video": {
@@ -60,7 +102,28 @@ export const domesticCityMedia={
       "description": "ダルバール広場、旧市街と市場の風景。",
       "start": 3033,
       "end": 6824
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Kathmandu_Durbar_Square,_Kathmandu,_Nepal.jpg",
+        "hash": "dd",
+        "width": 960,
+        "credit": "Bikash Darai",
+        "license": "CC BY-SA 4.0",
+        "date": "2017-04-26",
+        "caption": "カトマンズのダルバール広場。"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "v0DWYvqSiBc",
+        "title": "カトマンズの市場周辺の夜の散策",
+        "creator": "Walking Firiri",
+        "description": "スンダラからニューロード周辺の街並み。授業前に内容を確認してください。",
+        "start": 0,
+        "end": 0
+      }
+    ]
   },
   "np-dom-patan": {
     "video": {
@@ -90,7 +153,27 @@ export const domesticCityMedia={
       "description": "山間の村と地元の食事を紹介するVlog。",
       "start": 0,
       "end": 0
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Ghandruk_village.jpg",
+        "hash": "9d",
+        "width": 960,
+        "credit": "Peretz Partensky",
+        "license": "CC BY-SA 2.0",
+        "date": "2008-08-17",
+        "caption": "ガンドルック村の風景。"
+      },
+      {
+        "filename": "Ghandruk-232-Ortsbild-2013-gje.jpg",
+        "hash": "f6",
+        "width": 960,
+        "credit": "Gerd Eichmann",
+        "license": "CC BY-SA 4.0",
+        "date": "2013年（原ファイル名）",
+        "caption": "ガンドルック村の別の風景。"
+      }
+    ]
   },
   "np-dom-pokhara": {
     "video": {
@@ -100,7 +183,27 @@ export const domesticCityMedia={
       "description": "後半にポカラの市場や食文化が登場する複数地点の旅行Vlog。",
       "start": 0,
       "end": 0
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Michael_Goodine,_Boats_on_Phewa_Lake,_Pokhara.jpg",
+        "hash": "1e",
+        "width": 960,
+        "credit": "Michael Goodine",
+        "license": "CC BY 4.0",
+        "date": "2007-07-02",
+        "caption": "ポカラのフェワ湖のボート。"
+      },
+      {
+        "filename": "Pokhara-Phewasee-64-Boot-2015-gje.jpg",
+        "hash": "f3",
+        "width": 960,
+        "credit": "Gerd Eichmann",
+        "license": "CC BY-SA 4.0",
+        "date": "2015年（原ファイル名）",
+        "caption": "フェワ湖の船。"
+      }
+    ]
   },
   "np-dom-bandipur": {
     "video": {
@@ -131,7 +234,28 @@ export const domesticCityMedia={
       "license": "CC BY 2.0",
       "date": "2007-04-03",
       "caption": "山の斜面に広がるナムチェ・バザールの集落。"
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Namche_Bazaar,_Shopping_street,_Nepal.jpg",
+        "hash": "af",
+        "width": 960,
+        "credit": "Vyacheslav Argenberg / www.vascoplanet.com",
+        "license": "CC BY 4.0",
+        "date": "2009-10-23",
+        "caption": "ナムチェ・バザールの商店街。"
+      }
+    ],
+    "extraVideos": [
+      {
+        "id": "-LoYLKfMU1Y",
+        "title": "ナムチェ・バザールを歩く（4K）",
+        "creator": "Walking Firiri",
+        "description": "山岳都市ナムチェ・バザールの街歩き映像。",
+        "start": 0,
+        "end": 0
+      }
+    ]
   },
   "np-dom-ilam": {
     "photo": {
@@ -152,7 +276,18 @@ export const domesticCityMedia={
       "description": "ラパスの街を歩いて見るナレーション付き映像。",
       "start": 0,
       "end": 0
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "View_of_La_Paz,_Bolivia_from_a_cable_car.jpg",
+        "hash": "a8",
+        "width": 960,
+        "credit": "Adamboluu",
+        "license": "CC BY 4.0",
+        "date": "2025-01-19",
+        "caption": "ロープウェイから見たラパス市街。"
+      }
+    ]
   },
   "bo-dom-sucre": {
     "video": {
@@ -162,7 +297,18 @@ export const domesticCityMedia={
       "description": "5月25日広場から旧市街の街路を歩く映像。",
       "start": 0,
       "end": 0
-    }
+    },
+    "extraPhotos": [
+      {
+        "filename": "Plaza_25_de_Mayo_Sucre.jpg",
+        "hash": "4d",
+        "width": 960,
+        "credit": "Carla Verónica Cuba Silva",
+        "license": "CC BY-SA 4.0",
+        "date": "2020-03-01",
+        "caption": "スクレの5月25日広場。"
+      }
+    ]
   },
   "bo-dom-potosi": {
     "photo": {
@@ -922,6 +1068,8 @@ export const domesticCityMedia={
   }
 };
 export function photoInfo(photo){if(!photo)return null;const name=encodeURIComponent(photo.filename),licensePath=photo.license.includes('BY-SA')?'by-sa':'by',version=photo.license.split(' ').at(-1);return {...photo,sourceUrl:'https://commons.wikimedia.org/wiki/File:'+name,remoteUrl:'https://upload.wikimedia.org/wikipedia/commons/'+photo.hash[0]+'/'+photo.hash+'/'+name,thumbUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/'+photo.hash[0]+'/'+photo.hash+'/'+name+'/960px-'+name,licenseUrl:'https://creativecommons.org/licenses/'+licensePath+'/'+version+'/',localPath:'journey-city-media/'+photo.hash+'-'+name};}
-export function cityMediaFor(stop){const m=domesticCityMedia[stop?.id];return m?{...m,photo:photoInfo(m.photo)}:null;}
+export function photosForMedia(m){return [m?.photo,...(m?.extraPhotos||[])].filter(Boolean).map(photoInfo);}
+export function videosForMedia(m){return [m?.video,...(m?.extraVideos||[])].filter(Boolean);}
+export function cityMediaFor(stop){const m=domesticCityMedia[stop?.id];if(!m)return null;const photos=photosForMedia(m),videos=videosForMedia(m);return {...m,photo:photos[0]||null,video:videos[0]||null,photos,videos,profile:cityProfiles[stop.id]||null};}
 export function cityVideoUrl(v){return 'https://www.youtube.com/watch?v='+v.id+(v.start?'&t='+v.start+'s':'');}
 export function cityEmbedUrl(v){return 'https://www.youtube-nocookie.com/embed/'+v.id+'?rel=0'+(v.start?'&start='+v.start:'')+(v.end?'&end='+v.end:'');}
