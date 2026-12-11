@@ -19,6 +19,7 @@ export default function AdventureFieldGuide({countryCode,countryName,level}){
  const [size,setSize]=useState(18);
  const [imageFailed,setImageFailed]=useState(false);
  const [notice,setNotice]=useState('');
+ const [mapVisible,setMapVisible]=useState(true);
  const heading=useRef(null);
  const chapter=chapters[index];
  const photo=chapter&&getGeography197Photos(countryCode)[chapter.photo];
@@ -52,7 +53,8 @@ export default function AdventureFieldGuide({countryCode,countryName,level}){
   </header>
   <div className="p-4 md:p-6">
    <progress className="mb-4 h-2 w-full accent-teal-700" aria-label="冒険ガイドの学習進捗" value={chapters.filter(c=>done.includes(c.id)).length} max={chapters.length}/>
-   <AdventureFieldMap countryCode={countryCode} chapters={chapters} completed={done} active={index} onSelect={i=>{if(i!==index)changeChapter(i);}}/>
+   <div className="mb-2 flex justify-end"><button type="button" aria-expanded={mapVisible} aria-controls="tp-field-guide-map" onClick={()=>setMapVisible(v=>!v)} className="min-h-11 rounded-lg border border-slate-300 bg-white px-3 text-sm font-bold text-slate-700">{mapVisible?'地図を折りたたむ':'冒険マップを開く'}</button></div>
+   <div id="tp-field-guide-map" hidden={!mapVisible}><AdventureFieldMap countryCode={countryCode} chapters={chapters} completed={done} active={index} onSelect={i=>{if(i!==index)changeChapter(i);}}/></div>
    <nav aria-label="冒険の地点" className="mb-4 grid gap-2 sm:grid-cols-2">{chapters.map((c,i)=><button key={c.id} type="button" onClick={()=>changeChapter(i)} aria-current={index===i?'step':undefined} className={'flex min-h-16 items-center gap-3 rounded-2xl border p-3 text-left '+(index===i?'border-teal-700 bg-teal-50':'border-slate-200 bg-white')}><span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-slate-100 text-slate-700">{done.includes(c.id)?<CheckCircle2 className="text-teal-700" size={22}/>:String(i+1).padStart(2,'0')}</span><span className="min-w-0"><span className="block text-xs text-slate-600">{c.place} · {MISSION_DOMAINS.find(d=>d.id===c.domain)?.labelJa}</span><strong className="block text-slate-900">{c.title}</strong></span></button>)}</nav>
    {!chapter?<button type="button" onClick={()=>changeChapter(next<0?0:next)} className="flex min-h-12 items-center gap-2 rounded-xl bg-[#183d58] px-5 py-3 font-bold text-white"><BookOpen size={19}/>{next<0?'冒険を振り返る':done.length?'続きから冒険する':'冒険学習を始める'}<ArrowRight size={18}/></button>:<>
     <div className="mb-4 flex flex-wrap items-center justify-between gap-2"><p className="flex items-center gap-1 text-sm font-bold text-teal-800"><MapPin size={16}/>{chapter.place} / {chapter.placeEn}</p><button type="button" onClick={close} className="min-h-11 rounded-lg border border-slate-300 px-3 text-sm font-bold">章一覧へ</button></div>
