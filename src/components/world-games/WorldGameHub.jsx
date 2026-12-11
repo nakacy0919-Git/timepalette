@@ -247,7 +247,7 @@ export default function WorldGameHub({onBackHome,initialMode}){
  const photoGameBank=useMemo(()=>uniqueQuestions(originalImageBank.filter(isQualityPhotoQuestion)).map(q=>reviewElementaryPhotoQuestion(provisionalGrade(q,{}))).filter(isQualityPhotoQuestion),[]);
  const allBank=useMemo(()=>strictPhoto?photoGameBank:uniqueQuestions(photoOnly?originalImageBank:[...baseBank,...school.questions,...practice,...originalImageBank]).map(q=>provisionalGrade(q,school.index)).filter(isWorldGameQuestion),[practice,school,photoOnly,strictPhoto,photoGameBank]);
  const sourceBank=useMemo(()=>restrictQuizPool(allBank,activeList),[allBank,activeList]);
- const bank=useMemo(()=>sourceBank.filter(q=>(grade==='all'||q.gradeBand===grade)&&(grade!=='elementary'||matchesElementaryStage(q,elementaryStage))),[sourceBank,grade,elementaryStage]);
+ const bank=useMemo(()=>sourceBank.filter(q=>(grade==='all'||q.gradeBand===grade)&&(!strictPhoto||grade!=='elementary'||matchesElementaryStage(q,elementaryStage))),[sourceBank,grade,elementaryStage,strictPhoto]);
  const [online,setOnline]=useState(false);
  const [step,setStep]=useState(0),[countryPage,setCountryPage]=useState(0);
  const [search,setSearch]=useState(''),[limit,setLimit]=useState([5,8,10,12,20,30,50].includes(preset.limit)?preset.limit:10),[teams,setTeams]=useState(Number.isInteger(preset.teams)&&preset.teams>=2&&preset.teams<=8?preset.teams:2),[teacher,setTeacher]=useState(preset.teacher===true),[game,setGame]=useState(null);
