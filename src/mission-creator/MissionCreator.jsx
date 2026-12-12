@@ -12,6 +12,7 @@ import MissionFactoryImport from './MissionFactoryImport.jsx';
 import { BULK_LIMIT, createBulkPlan, eligibleForBulk, executeBulkPlan } from './bulkActions.js';
 import { blobToBase64, optimizeImage } from './image';
 import {videoEmbedUrl} from '../utils/creatorVideo.js';
+import {hasJicaWorldDiaryReference} from '../utils/jicaWorldDiary.js';
 
 const DOMAINS = [
   ['place', '場所・地理'],
@@ -46,7 +47,7 @@ const EMPTY = {
   updatedAt: '',
 };
 const statusJa = {
-  draft: '下書き', submitted: '提出済み', needs_revision: '要修正', approved: '承認済み', published: '公開済み', deleted: '削除済み',
+  draft: '下書き', submitted: '提出済み', needs_revision: '要修正', approved: '承認済み', published: '公開済み', deleted: '倉庫（保管済み）',
 };
 const formatNumber = (value) => new Intl.NumberFormat('ja-JP').format(value);
 const safeHttp = (url) => /^https?:\/\//i.test(String(url || ''));
@@ -270,7 +271,7 @@ function QuizCreatorWizard({form,setForm,photos,onPhoto,onSave,onSubmit,onCancel
     <h3>{t('どの国の問題ですか？','Choose a country')}</h3>
     <div className="mc-country-field"><CountryPicker countries={form.countries||[]} value={form.countryIso} onChange={v=>update('countryIso',v)} label={t('国を選択','Choose country')}/></div>
     <label>{t('カテゴリー','Category')}<select value={form.domain} onChange={e=>update('domain',e.target.value)}>{DOMAINS.map(([id,label],i)=><option key={id} value={id}>{english?bilingualDomains[i]:label}</option>)}</select></label>
-    <fieldset style={{border:'1px solid #dbeafe',borderRadius:12,padding:12}}><legend>{t('対象学年（複数選択可）','Age group (select one or both)')}</legend>{[['elementary',t('小学生','Primary school')],['juniorHigh',t('中学生','Junior high school')]].map(([id,label])=><label key={id} style={{display:'flex',alignItems:'center',gap:8}}><input type="checkbox" style={{width:'auto'}} checked={levels.includes(id)} onChange={e=>update('learning',{...form.learning,levels:e.target.checked?[...new Set([...levels,id])]:levels.filter(x=>x!==id)})}/>{label}</label>)}</fieldset>
+    <fieldset style={{border:'1px solid #dbeafe',borderRadius:12,padding:12}}><legend>{t('対象学年（複数選択可）','Age group (select one or more)')}</legend>{[['elementary',t('小学生','Primary school')],['juniorHigh',t('中学生','Junior high school')],['highSchoolStandard',t('高校生','High school')]].map(([id,label])=><label key={id} style={{display:'flex',alignItems:'center',gap:8}}><input type="checkbox" style={{width:'auto'}} checked={levels.includes(id)} onChange={e=>update('learning',{...form.learning,levels:e.target.checked?[...new Set([...levels,id])]:levels.filter(x=>x!==id)})}/>{label}</label>)}</fieldset>
    </>}
    {step===1&&<>
     <h3>{t('問題のヒントになる写真を選びましょう','Upload a photo that helps students answer')}</h3>
@@ -476,6 +477,37 @@ async function loadStoredPhotos(question,session,onPhoto,onProgress){
   }
 }
 
+
+// Names are hints, never proof of origin. A named external educator is protected by default.
+function archiveOrigin(q,user){
+ const normalize=v=>String(v||'').normalize('NFKC').toLowerCase().replace(/[\s・._-]/g,'');
+ const own=new Set([user?.name,'Kohei Nakashima','中島浩平','中島康平'].map(normalize).filter(Boolean));
+ const generic=v=>!v||/^(?:ai|ai生成|ai作成|chatgpt|timepalette|timepaletteai|missionfactory|教材協力者|共通教師|sharedteacher|管理者|admin|不明|未登録|anonymous|unknown|匿名)$/.test(v);
+ const profile=normalize(q.authorProfile?.name),name=normalize(q.authorName);
+ const external=[profile,name].some(v=>!generic(v)&&!own.has(v));
+ const diary=hasJicaWorldDiaryReference(q)||/JICA\s*(?:世界日記|World Diary)|世界日記/i.test(String(q.notes||'')+' '+(q.sources||[]).join(' '));
+ return {external,diary,reason:external?'外部の名前あり・保護':diary?'JICA世界日記の参照あり':own.has(profile)||own.has(name)||q.authorId===user?.id?'管理者作成・要確認':'匿名・AI名義など・要確認'};
+}
+function ArchiveDesk({questions,user,busy,onArchive,progress,report}){
+ const [scope,setScope]=useState('diary'),[selected,setSelected]=useState(()=>new Set());
+ const active=questions.filter(q=>q.status!=='deleted');
+ const protectedCount=active.filter(q=>archiveOrigin(q,user).external).length;
+ const candidates=active.filter(q=>{const o=archiveOrigin(q,user);return !o.external&&(scope==='all'||o.diary);});
+ const batch=candidates.slice(0,30),ids=batch.filter(q=>selected.has(q.id)).map(q=>q.id);
+ return <section className="mc-card mc-section" style={{padding:'clamp(16px,3vw,30px)'}}>
+  <div className="mc-eyebrow">SAFE ARCHIVE</div><h2>旧問題の整理・倉庫</h2>
+  <p>写真・問題文を消さずに保管します。公開済みの問題は公開停止してから倉庫へ移します。復元しても自動で公開されません。</p>
+  <p className="mc-hint">作成者名・プロフィールから外部の先生と考えられる問題 {protectedCount}件は、この一括整理から除外しています。名前だけでは本人やAI作成を判定できないため、候補は必ず確認してください。</p>
+  <div className="mc-fields-row"><label>整理対象<select value={scope} disabled={busy} onChange={e=>{setScope(e.target.value);setSelected(new Set());}}><option value="diary">世界日記の参照がある旧問題</option><option value="all">管理者・匿名・AI等の旧問題（要確認）</option></select></label><div><strong>{candidates.length} 件の候補</strong><p className="mc-muted">先頭30件を表示・選択できます</p></div></div>
+  <button type="button" className="mc-outline mc-small" disabled={busy||!batch.length} onClick={()=>setSelected(new Set(batch.map(q=>q.id)))}>表示中の候補を全選択</button>
+  <button type="button" className="mc-quiet" disabled={busy} onClick={()=>setSelected(new Set())}>選択解除</button>
+  <div className="mc-stack" style={{margin:'16px 0'}}>{batch.map(q=><label key={q.id} style={{display:'flex',alignItems:'flex-start',gap:10,border:'1px solid #e0e9f3',borderRadius:10,padding:12,margin:0}}><input type="checkbox" style={{width:'auto',marginTop:5}} checked={selected.has(q.id)} disabled={busy} onChange={e=>setSelected(old=>{const next=new Set(old);e.target.checked?next.add(q.id):next.delete(q.id);return next;})}/><span style={{minWidth:0,overflowWrap:'anywhere'}}><strong>{q.countryName||q.countryIso} · {q.prompt||'問題文なし'}</strong><br/><small>{q.authorProfile?.name||q.authorName||'不明'} · {statusJa[q.status]||q.status} · {archiveOrigin(q,user).reason}</small></span></label>)}</div>
+  <button type="button" className="mc-primary" disabled={busy||!ids.length} onClick={async()=>{await onArchive(ids);setSelected(new Set());}}>選択した {ids.length} 件を倉庫に移動</button>
+  {progress&&<p className="mc-save-progress" role="status">{progress}</p>}
+  {report&&<div className="mc-bulk-result" role="status"><strong>保管成功 {report.done.length} 件 / 失敗 {report.failed.length} 件</strong>{report.failed.map(x=><p key={x.id}>{x.title}：{x.reason}</p>)}{!report.refreshed&&<p>一覧を再読み込みして状態を確認してください。</p>}</div>}
+  <p className="mc-hint">利用したい問題はチェックを外してください。先生の名前が残っている問題でも世界日記の写真の権利が不明な場合は、個別に公開停止してください。</p>
+ </section>;
+}
 
 function QuestionBank({
   questions, user, onEdit, onReview, onInspect,
@@ -697,7 +729,7 @@ function QuestionBank({
                           <summary aria-label="その他の操作"><MoreHorizontal size={18}/>その他</summary>
                           <div className="mc-bank-more-menu">
                             <button type="button" disabled={busy || reviewingIds?.has(q.id)} onClick={() => onEdit(q)}><Pencil size={15}/>編集</button>
-                            <button type="button" className="mc-delete-action" disabled={busy || reviewingIds?.has(q.id)} onClick={() => onDelete(q)}>削除</button>
+                            <button type="button" className="mc-delete-action" disabled={busy || reviewingIds?.has(q.id)} onClick={() => onDelete(q)}>倉庫に移動</button>
                           </div>
                         </details>
                       )}
@@ -1164,9 +1196,29 @@ export default function MissionCreator() {
     }catch(e){setError(e?.message||label+'に失敗しました。');return false;}
     finally{setBusy(false);setBulkRunning(false);setBulkProgress('');}
   };
+  const archiveBatch=async(ids)=>{
+    if(user?.role!=='admin'||busy||bulkRunning||demo)return;
+    const items=ids.map(id=>questions.find(q=>q.id===id)).filter(q=>q&&q.status!=='deleted'&&!archiveOrigin(q,user).external);
+    if(items.length!==ids.length||!items.length||items.length>30){setError('対象が変わりました。一覧を更新してください。');return;}
+    if(!window.confirm(items.length+'件を倉庫に移動します。公開中の問題は公開停止します。写真・問題文は保持されます。よろしいですか？'))return;
+    setBusy(true);setBulkRunning(true);setBulkReport(null);setError('');
+    const done=[],failed=[];
+    try{
+      for(const q of items){
+        setBulkProgress('倉庫へ移動：'+(done.length+failed.length+1)+' / '+items.length+' 件');
+        try{
+          if(q.status==='published')await creatorRequest('setPublication',{questionId:q.id,mode:'unpublish',rightsConfirmed:false,countryIso:q.countryIso,domain:q.domain},session);
+          await creatorRequest('deleteQuestion',{questionId:q.id},session);
+          done.push(q);
+        }catch(e){failed.push({id:q.id,title:String(q.prompt||'').slice(0,90),reason:e.message||'状態を確認できませんでした'});}
+      }
+      let refreshed=true;try{await reload();}catch{refreshed=false;setError('処理後の一覧を取得できませんでした。再読み込みしてください。');}
+      setBulkReport({mode:'archive',done,failed,refreshed});
+    }finally{setBusy(false);setBulkRunning(false);setBulkProgress('');}
+  };
   const archiveQuestion=async(q)=>{
     if(user?.role!=='admin'||busy)return;
-    if(!window.confirm('この問題を削除済みに移動しますか？\n\n'+q.countryName+'：'+String(q.prompt||'').slice(0,90)+'\n\n写真は残り、復元できます。'))return;
+    if(!window.confirm('この問題を倉庫に移動しますか？\n\n'+q.countryName+'：'+String(q.prompt||'').slice(0,90)+'\n\n写真は残り、復元できます。'))return;
     try{await act('deleteQuestion',{questionId:q.id});await reload();}
     catch{/* error displayed by act */}
   };
@@ -1188,13 +1240,14 @@ export default function MissionCreator() {
       </main></>:!active ? (session ? <div className="mc-access-wrap"><div role="status" className="mc-card mc-access">前回のログインを確認しています…</div></div> : <Access cloudflare={cloudflare} onLogin={login} onRegister={register} registrationToken={registrationToken} onBack={()=>{setRegistrationToken('');setError('');}} busy={busy||cloudflare===null} error={error} resumeQuiz={guestReview} onGuest={()=>{setLoginRequested(false);setError('');}}/>) : <>
       <header className="mc-header"><div className="mc-header-brand"><Compass size={24}/> <strong>TimePalette</strong><span>MISSION CREATOR</span></div><div className="mc-header-user"><span>{demo?'デモ（保存不可）':`${user.name} ／ ${user.role==='admin'?'管理者':'参加教師'}`}</span><button type="button" className="mc-quiet" onClick={logout}><LogOut size={17}/>終了</button></div></header>
       <div className="mc-app"><aside className="mc-sidebar"><nav>
-        {[['dashboard',LayoutDashboard,'制作進捗'],['bank',BookOpen,'問題一覧'],['mine',BookOpen,'自分の問題'],['publication',ShieldCheck,'公開ミッション管理'],['factory',UploadCloud,'AI 5問一括登録'],['editor',FilePlus2,'写真クイズを作る'],['advanced',FilePlus2,'詳細エディター'],['teachers',ShieldCheck,'先生の招待']].filter(([id])=>(id!=='mine'||individual&&user?.role==='teacher')&&(id!=='teachers'||cloudflare===true)&&(user?.role==='admin'||!['publication','factory','advanced','teachers'].includes(id))).map(([id,Icon,label])=><button key={id} className={(id==='mine'?page==='bank'&&mineOnly:page===id&&!(id==='bank'&&mineOnly))?'active':''} type="button" onClick={()=>id==='editor'?startNew(true):id==='advanced'?startNew(false):id==='mine'?(setMineOnly(true),setPage('bank'),setError('')):(setMineOnly(false),setPage(id),setError(''))}><Icon size={18}/>{label}</button>)}
+        {[['dashboard',LayoutDashboard,'制作進捗'],['bank',BookOpen,'問題一覧'],['mine',BookOpen,'自分の問題'],['publication',ShieldCheck,'公開ミッション管理'],['factory',UploadCloud,'AI 5問一括登録'],['editor',FilePlus2,'写真クイズを作る'],['advanced',FilePlus2,'詳細エディター'],['teachers',ShieldCheck,'先生の招待'],['archive',BookOpen,'旧問題の整理・倉庫']].filter(([id])=>(id!=='mine'||individual&&user?.role==='teacher')&&(id!=='teachers'||cloudflare===true)&&(user?.role==='admin'||!['publication','factory','advanced','teachers','archive'].includes(id))).map(([id,Icon,label])=><button key={id} className={(id==='mine'?page==='bank'&&mineOnly:page===id&&!(id==='bank'&&mineOnly))?'active':''} type="button" onClick={()=>id==='editor'?startNew(true):id==='advanced'?startNew(false):id==='mine'?(setMineOnly(true),setPage('bank'),setError('')):(setMineOnly(false),setPage(id),setError(''))}><Icon size={18}/>{label}</button>)}
         {user?.role==='admin' && <div className="mc-admin-hint"><ShieldCheck size={17}/>問題一覧で問題の編集・承認・削除・復元ができます。</div>}
       </nav><p>{cloudflare?'Cloudflare D1 ＋ R2':'Google Sheets ＋ Drive'} 連携<br/>Chrome / Edge 推奨</p></aside><main className="mc-main">
         {demo && <div className="mc-demo-banner"><CircleHelp size={18}/>これは操作確認用の画面です。写真のWebP変換とプレビューを試せますが、保存・承認はできません。</div>}
-        <div className="mc-main-heading"><div><div className="mc-eyebrow">GLOBAL COLLABORATION</div><h1>{page==='dashboard'?'制作進捗':page==='bank'?(mineOnly?'自分の問題':'問題一覧'):page==='publication'?'公開ミッション管理':page==='factory'?'AI 5問一括登録':page==='teachers'?'先生の招待':'問題を作る'}</h1><p>197か国 × 6カテゴリー × 各10問を、世界の先生たちと作る。</p></div>{page!=='editor'&&<button className="mc-primary" type="button" onClick={()=>startNew(true)}><FilePlus2 size={18}/>新しく作成</button>}</div>
+        <div className="mc-main-heading"><div><div className="mc-eyebrow">GLOBAL COLLABORATION</div><h1>{page==='dashboard'?'制作進捗':page==='bank'?(mineOnly?'自分の問題':'問題一覧'):page==='publication'?'公開ミッション管理':page==='factory'?'AI 5問一括登録':page==='teachers'?'先生の招待':page==='archive'?'旧問題の整理・倉庫':'問題を作る'}</h1><p>197か国 × 6カテゴリー × 各10問を、世界の先生たちと作る。</p></div>{page!=='editor'&&<button className="mc-primary" type="button" onClick={()=>startNew(true)}><FilePlus2 size={18}/>新しく作成</button>}</div>
         {error && page!=='editor' && <p role="alert" className="mc-error">{error}</p>}
         {loadingData && <div role="status" aria-live="polite" className="mc-save-progress">ログインしました。問題一覧・写真情報・進捗を読み込んでいます…</div>}
+        {!loadingData && page==='archive' && user?.role==='admin' && <><ArchiveDesk questions={questions} user={user} busy={busy||bulkRunning} onArchive={archiveBatch} progress={bulkProgress} report={bulkReport?.mode==='archive'?bulkReport:null}/><button type="button" className="mc-outline" style={{marginTop:16}} onClick={()=>{setMineOnly(false);setBankFilter('deleted');setPage('bank');}}>倉庫に保管された問題を見る・復元</button></>}
         {!loadingData && page==='teachers' && user?.role==='admin' && cloudflare && <TeacherAccessPanel session={session}/>}
         {!loadingData && page==='factory'&&<MissionFactoryImport session={session} questions={questions} user={user} demo={demo} onDone={reload}/>}
         {!loadingData && page==='dashboard'&&<><Dashboard countries={countries} selectedCountry={selectedCountry} setSelectedCountry={setSelectedCountry} questions={questions} progress={progress} user={user} onSetProgress={setManual} busy={busy||demo}/></>}
