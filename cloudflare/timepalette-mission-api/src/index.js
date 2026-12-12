@@ -3,6 +3,7 @@ import {HEX_64, UUID, TYPES, sha256, randomHex, derivePassword,
   parseArray, now, safeAccount, checkScope} from './security.js';
 
 const TTL_SECONDS=6*3600, IMAGE_MAX=1228800;
+const GUEST_AUTHOR_ID='d7af606e-74c1-4e36-9a9d-07901417ec30';
 
 const corsHeaders={'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'};
 
@@ -87,7 +88,7 @@ function rowToQuestion(q,media=[]){return {
  notes:q.notes,learning:cleanLearning(parseObject(q.learning_json)),authorId:q.author_id,authorName:q.author_name,authorProfile:parseObject(q.author_profile_json),video:parseObject(q.video_json),authorProfileVerified:q.author_profile_verified===1,status:q.status,reviewNote:q.review_note,
  createdAt:q.created_at,updatedAt:q.updated_at,
  media:media.map(m=>({id:m.id,slot:m.slot,fileName:m.file_name,createdAt:m.created_at}))};}
-function visible(q,user){return user.role==='admin'||(q.status!=='deleted'&&(q.author_id===user.id||q.status!=='draft'));}
+function visible(q,user){return user.role==='admin'||(q.author_id!==GUEST_AUTHOR_ID&&q.status!=='deleted'&&(q.author_id===user.id||q.status!=='draft'));}
 function ownerOrAdmin(q,user){requireThat(user.role==='admin'||q.author_id===user.id,'編集する権限がありません。',403);}
 function adminOnly(user){requireThat(user.role==='admin','管理者権限が必要です。',403);}
 function mediaSlots(type){return type==='photo4'?[1,2,3,4]:['photoText4','photo1'].includes(type)?[1]:[];}
@@ -403,9 +404,68 @@ async function publicImage(env,url){
  const obj=await env.MEDIA.get(m.r2_object_key);requireThat(obj&&obj.size>=16&&obj.size<=IMAGE_MAX,'画像が見つかりません。',404);
  return new Response(obj.body,{headers:{...corsHeaders,'Content-Type':'image/webp'}});
 }
+// Public submissions enter the review queue only. No teacher account, session,
+// existing ID, arbitrary status, or administrative operation is accepted.
+async function guestQuota(env,key,limit){
+ const stamp=now(),expires=new Date(Date.now()+86400000).toISOString();
+ const result=await env.DB.prepare(`INSERT INTO login_failures(account_key,count,expires_at) VALUES(?,1,?)
+ ON CONFLICT(account_key) DO UPDATE SET count=CASE WHEN expires_at<=? THEN 1 ELSE count+1 END,
+ expires_at=CASE WHEN expires_at<=? THEN excluded.expires_at ELSE expires_at END
+ WHERE expires_at<=? OR count<?`).bind('guest:'+key,expires,stamp,stamp,stamp,limit).run();
+ requireThat(result.meta.changes===1,'投稿回数の上限です。時間をおいて再試行してください。',429);
+}
+async function guestSubmit(env,body){
+ const p=body.question||{},raw=body.base64;
+ requireThat(HEX_64.test(String(body.clientKey||'')),'投稿元を確認できません。',403);
+ requireThat(!body.session&&!p.id&&!body.trap&&body.rightsConfirmed===true,'写真の利用条件を確認してください。');
+ const iso=String(p.countryIso||'').trim().toLowerCase();checkScope(iso,p.domain);
+ const field=(v,max)=>{requireThat(typeof v==='string'&&v.trim().length>0&&v.length<=max,'入力内容を確認してください。');return v.trim();};
+ const prompt=field(p.prompt,2000),answer=field(p.answer,600),notes=field(p.notes,3500);
+ requireThat(Array.isArray(p.choices)&&p.choices.length===3,'選択肢は4つ必要です。');
+ const choices=p.choices.map(x=>field(x,600));
+ requireThat(new Set([answer,...choices].map(x=>x.normalize('NFKC').toLowerCase())).size===4,'4つの異なる選択肢を入力してください。');
+ const levels=p.learning?.levels;
+ requireThat(Array.isArray(levels)&&levels.length>0&&levels.length<=3&&levels.every(x=>DEFAULT_LEARNING_LEVELS.includes(x)),'学年を確認してください。');
+ const learning=cleanLearning({levels});
+ const profile=cleanProfile(p.authorProfile);
+ requireThat(profile.name.length>=2,'作成者名（ニックネーム可）を入力してください。');
+ // Team-page consent is independent; never include it in public catalog responses.
+ const sourceProfile=p.authorProfile||{};
+ let website='';
+ if(sourceProfile.website){try{const url=new URL(String(sourceProfile.website));requireThat(url.protocol==='https:'&&!url.username&&!url.password&&url.href.length<=500,'プロフィールURLを確認してください。');website=url.href;}catch{throw new ApiFault('プロフィールURLは有効なHTTPSリンクにしてください。');}}
+ const storedProfile={...profile,website,teamConsent:sourceProfile.teamConsent===true};
+ const sources=(Array.isArray(p.sources)?p.sources:[]).slice(0,2).map(x=>String(x||'').trim().slice(0,1500)).filter(x=>/^https?:\/\//i.test(x));
+ requireThat(typeof raw==='string'&&raw.length<1_700_000&&/^[A-Za-z0-9+/]+={0,2}$/.test(raw),'写真を選択してください。');
+ let bytes;try{bytes=b64ToBytes(raw);}catch{throw new ApiFault('画像が不正です。');}
+ requireThat(imageValid(bytes),'画像は1.2MB以下のWebP形式で登録してください。');
+ // Fixed daily global cap plus per-network cap; no raw IP stored.
+ await guestQuota(env,'global',60);
+ await guestQuota(env,body.clientKey,8);
+ await env.DB.prepare("DELETE FROM login_failures WHERE account_key LIKE 'guest:%' AND expires_at<=?").bind(now()).run();
+ const total=await env.DB.prepare('SELECT COUNT(*) AS n FROM questions').first();
+ requireThat(Number(total?.n||0)<1850,'投稿受付の上限に達しました。管理者にお問い合わせください。',503);
+ const id=crypto.randomUUID(),stamp=now(),sha=await sha256(bytes),key=`media-v2/${id}/P01-${sha.slice(0,20)}.webp`;
+ const name=id+'_P01.webp';
+ // New guest actor cannot log in. No shared PIN identity or credentials are created.
+ await env.DB.prepare("INSERT OR IGNORE INTO teachers(id,name,role,active,auth_version,login_id,created_at,updated_at) VALUES(?,'Guest submissions','teacher',0,0,'guest-intake-disabled',?,?)").bind(GUEST_AUTHOR_ID,stamp,stamp).run();
+ await env.MEDIA.put(key,bytes,{httpMetadata:{contentType:'image/webp'},customMetadata:{sha256:sha}});
+ try{
+  await env.DB.batch([
+   env.DB.prepare(`INSERT INTO questions(id,country_iso,country_name,domain,type,prompt,answer,choices_json,sources_json,notes,author_id,author_name,author_profile_json,video_json,learning_json,author_profile_verified,status,review_note,created_at,updated_at)
+    VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`).bind(id,iso,String(p.countryName||iso).slice(0,90),p.domain,'photoText4',prompt,answer,JSON.stringify(choices),JSON.stringify(sources),notes,GUEST_AUTHOR_ID,profile.name,JSON.stringify(storedProfile),'{}',JSON.stringify(learning),0,'submitted','',stamp,stamp),
+   env.DB.prepare(`INSERT INTO media(id,question_id,slot,legacy_drive_file_id,file_name,size_bytes,r2_object_key,r2_sha256,r2_status,created_at,updated_at) VALUES(?,?,?,?,?,?,?,?,?,?,?)`).bind(crypto.randomUUID(),id,1,null,name,bytes.length,key,sha,'ready',stamp,stamp)
+  ]);
+ }catch(e){
+  // Do not delete a committed photo if an upstream response was lost.
+  try{const row=await env.DB.prepare('SELECT id FROM questions WHERE id=?').bind(id).first();if(!row)await env.MEDIA.delete(key);}catch{/* keep recoverable private object */}
+  throw e;
+ }
+ return {questionId:id,status:'submitted'};
+}
 async function action(env,body){
  if(body.action==='login')return login(env,body);
  if(body.action==='registerTeacher')return register(env,body);
+ if(body.action==='guestSubmit')return guestSubmit(env,body);
  const user=await getSession(env,body.session);
  switch(body.action){
  case 'bootstrap':return bootstrap(env,user);
@@ -431,7 +491,7 @@ async function action(env,body){
 export default {async fetch(request,env){
  try{
   const url=new URL(request.url);
-  if(request.method==='GET'&&url.pathname==='/health')return response({ok:true,service:'TimePalette Mission API',version:1});
+  if(request.method==='GET'&&url.pathname==='/health')return response({ok:true,service:'TimePalette Mission API',version:2,guestSubmission:true});
   if(request.method==='GET'&&url.pathname==='/public/catalog')return await publicCatalog(env,url);
   if(request.method==='GET'&&url.pathname==='/public/image')return await publicImage(env,url);
   requireThat(request.method==='POST'&&url.pathname==='/private','Not found',404);
