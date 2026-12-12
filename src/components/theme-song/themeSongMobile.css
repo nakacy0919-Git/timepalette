@@ -1,0 +1,140 @@
+
+/* One audio element and one lyric list for every viewport.
+   Desktop retains its established two-panel layout; portrait phones use
+   a separate visual stage, lyric window and bottom transport. */
+.tp-song-promo .tp-song-visual,.tp-song-promo .tp-song-transport{display:contents}
+.tp-song-mobile-worldline{display:none}
+@media(max-width:650px) and (orientation:portrait){
+ .tp-song-promo{
+  --tp-stage-inset:9px;
+  --hero-h:clamp(158px,27dvh,248px);
+  box-sizing:border-box;width:100%;height:100dvh;min-height:0;
+  padding: max(8px,env(safe-area-inset-top)) max(9px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(9px,env(safe-area-inset-left));
+  gap:7px;overflow:hidden;
+  background:radial-gradient(ellipse at 13% 31%,#b3f7ff70,transparent 35%),radial-gradient(ellipse at 80% 83%,#55c7ff75,transparent 50%),linear-gradient(164deg,#07366de8 0%,#087ec5d6 36%,#126cc0dd 68%,#1b88bed1 100%),var(--tp-song-bg) center/cover no-repeat;
+ }
+ .tp-song-promo .tp-promo-stage{
+  --diameter:clamp(420px,126vw,780px);--radius:calc(var(--diameter)*.46);
+  left:50%;top:calc(clamp(100px,14dvh,130px) + var(--hero-h)*.63);
+  perspective:calc(var(--diameter)*2.5);opacity:1;
+ }
+ .tp-song-promo .tp-promo-earth{width:90%;height:90%;box-shadow:inset -28px -15px 65px #03345f90,0 0 10px #d8faff,0 0 34px #76dcff,0 0 85px #32b8ffb0}
+ .tp-song-promo .tp-promo-sunrise{left:7%;top:13%;width:37%;height:37%}
+ .tp-song-promo .tp-promo-tile{height:calc(var(--diameter)*.111);margin-top:calc(var(--diameter)*-.0555);box-shadow:0 0 8px #ffdf96b0;border-color:#ffe9b9}
+ .tp-song-promo .tp-promo-orbit{opacity:.9}
+ .tp-song-promo .tp-promo-world-message{display:none}
+ .tp-song-promo .tp-song-header button{width:39px;height:39px;min-height:39px;border-radius:14px;background:linear-gradient(145deg,#36bdf18c,#0b559fa8);box-shadow:0 0 13px #84e9ff8a,inset 0 1px 1px #fff6}
+ .tp-song-promo .tp-song-title{
+  display:flex;flex-direction:column;gap:0;width:100%;padding:0 2px;margin:0 auto;flex:none;
+ }
+ .tp-song-promo .tp-song-title>.tp-song-logo{width:clamp(104px,34vw,168px);height:clamp(43px,7dvh,66px);filter:drop-shadow(0 1px 4px #004e96) drop-shadow(0 0 8px #94eaff70)}
+ .tp-song-promo .tp-song-title>.tp-promo-title-copy{width:100%;border:0;padding:0;text-align:center}
+ .tp-song-promo .tp-promo-kicker{justify-content:center;font-size:clamp(8px,2.35vw,12px);letter-spacing:.09em;color:#eef8ff;gap:6px;white-space:nowrap}
+ .tp-song-promo .tp-promo-kicker::before,.tp-song-promo .tp-promo-kicker::after{content:'';width:clamp(10px,7vw,40px);height:1px;background:linear-gradient(90deg,transparent,#ffe3ab)}
+ .tp-song-promo .tp-promo-kicker::after{transform:rotate(180deg)}
+ .tp-song-promo .tp-song-title h1{font-size:clamp(26px,8.5vw,52px);line-height:1.03;margin:2px 0 3px;white-space:nowrap;color:#fff0c0;text-shadow:0 1px 0 #a87a42,0 2px 9px #062b61,0 0 15px #f5d8a180}
+ .tp-song-promo .tp-song-title p{font-size:clamp(10px,3vw,15px);letter-spacing:.15em;line-height:1.25}
+ .tp-song-promo .tp-song-layout{
+  display:grid;grid-template-columns:minmax(0,1fr);
+  grid-template-rows:var(--hero-h) minmax(0,1fr) auto;
+  grid-template-areas:'visual' 'lyrics' 'transport';
+  align-items:stretch;gap:8px;width:100%;min-height:0;margin:0;
+ }
+ .tp-song-promo .tp-song-player{display:contents}
+ .tp-song-promo .tp-song-visual{
+  grid-area:visual;position:relative;min-width:0;min-height:0;
+  display:flex;flex-direction:column;align-items:center;justify-content:space-between;
+  gap:6px;padding:4px 0 0;
+ }
+ .tp-song-promo .tp-song-cover{
+  flex:1 1 0;width:85%;max-width:520px;height:auto;min-height:0;
+  margin:0 auto;padding:0;border-radius:15px;transform:rotate(-2deg);
+  background:linear-gradient(145deg,#2377a8,#16466f);
+  border:1.5px solid #fff1b9;box-shadow:0 0 3px #fff,0 0 12px #ffda79b8,0 8px 22px #032c6a9c;
+ }
+ .tp-song-promo .tp-promo-spotlight{border-radius:inherit}
+ .tp-song-promo .tp-promo-country{animation-name:tp-mobile-country-fly}
+ @keyframes tp-mobile-country-fly{
+  0%{opacity:0;transform:translate3d(-13%,7%,-280px) rotateY(-24deg) scale(.55)}
+  16%{opacity:1;transform:translate3d(0,0,0) rotateY(0) scale(1)}
+  88%{opacity:1;transform:translate3d(0,0,0) scale(1)}
+  100%{opacity:0;transform:translate3d(10%,-5%,-110px) scale(.8)}
+ }
+ .tp-song-promo .tp-promo-country-shade{background:linear-gradient(180deg,#06234366,transparent 24%,transparent 48%,#031e40db 100%)}
+ .tp-song-promo .tp-promo-country-top{inset:8px 11px auto;justify-content:flex-end;font-size:11px;text-shadow:0 1px 5px #001d40}
+ .tp-song-promo .tp-promo-country-top>span:first-child{display:none}
+ .tp-song-promo .tp-promo-country-name{left:5%;right:8%;bottom:9%;gap:9px}
+ .tp-song-promo .tp-promo-country-name strong{font-size:clamp(22px,8.5vw,46px);line-height:1.04;text-shadow:0 2px 5px #00294c}
+ .tp-song-promo .tp-promo-country-name small{font-size:clamp(11px,3.4vw,17px)}
+ .tp-song-promo .tp-promo-flag{width:clamp(48px,17vw,83px);border-radius:5px}
+ .tp-song-promo .tp-promo-corner-character{width:10%;height:16%;bottom:5%;right:2%}
+ .tp-song-promo .tp-promo-credit{font-size:7px}
+ .tp-song-promo .tp-song-mobile-worldline{
+  display:flex;align-items:center;justify-content:center;gap:7px;flex:0 0 auto;white-space:nowrap;width:100%;
+  color:#fff0b7;text-shadow:0 2px 5px #023362,0 0 9px #ffe4a67a;
+  font:700 clamp(10px,3.35vw,17px)/1.4 Georgia,serif;letter-spacing:.065em;
+ }
+ .tp-song-mobile-worldline span{color:#ffdd82;font-size:13px}
+ .tp-song-promo .tp-song-lyrics,.tp-song-promo .tp-song-transport{
+  position:relative;border:1px solid #d5f5ffde;border-radius:17px;
+  background:linear-gradient(148deg,#238bd4dd,#0b4d92f2 65%,#126bb1e8);
+  box-shadow:inset 0 1px 0 #fff5,inset 0 0 18px #8ee8ff23,0 0 8px #a9ecff91,0 5px 16px #032d5b65;
+  min-width:0;min-height:0;width:100%;box-sizing:border-box;
+ }
+ .tp-song-promo .tp-song-lyrics{grid-area:lyrics;padding:7px 8px;gap:4px;overflow:hidden}
+ .tp-song-promo .tp-song-lyrics.is-large{position:fixed;inset:max(8px,env(safe-area-inset-top)) 8px max(8px,env(safe-area-inset-bottom));width:auto;background:linear-gradient(155deg,#1774b6f7,#07437dfc)}
+ .tp-song-promo .tp-song-lyrics-head{padding:0 5px 4px;min-height:29px;border-bottom:1px solid #c7f0ff55}
+ .tp-song-promo .tp-song-lyrics-head h2{font-size:16px;gap:5px}
+ .tp-song-promo .tp-song-lyrics-head h2 small{font-size:11px;color:#e3f5ff}
+ .tp-song-promo .tp-song-lyrics-head button{min-height:28px;width:31px;padding:0;justify-content:center;border-radius:8px}
+ .tp-song-promo .tp-song-lyrics-head button svg{width:15px;height:15px}
+ .tp-song-promo .tp-song-lyrics-head button span{display:none}
+ .tp-song-promo .tp-song-lines{padding:2px 5px;scrollbar-width:none;scrollbar-gutter:auto}
+ .tp-song-promo .tp-song-lines::-webkit-scrollbar{display:none}
+ .tp-song-promo .tp-song-karaoke-line{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:2px;padding:7px 6px;margin:0 0 3px;border:1px solid transparent;border-radius:15px}
+ .tp-song-promo .tp-song-karaoke-line.is-new-stanza{margin-top:5px}
+ .tp-song-promo .tp-song-line p[lang=en]{font-size:clamp(15px,4.3vw,23px);line-height:1.23;font-weight:700}
+ .tp-song-promo .tp-song-line p[lang=ja]{font-size:clamp(11px,3.2vw,16px);line-height:1.25}
+ .tp-song-promo .tp-song-karaoke-line.is-current{
+  border-color:#ffe6a4;background:linear-gradient(100deg,#ad854a8c,#356c90bd 55%,#b38d5280);
+  box-shadow:inset 0 0 9px #ffdb9760,0 0 8px #ffda7f85;
+ }
+ .tp-song-promo .tp-song-karaoke-line.is-current p[lang=en]{font-family:inherit;color:#fff4cb;text-shadow:0 0 8px #ffcc6666}
+ .tp-song-promo .tp-song-lyrics.is-large .tp-song-line p[lang=en]{font-size:clamp(21px,6vw,34px)}
+ .tp-song-promo .tp-song-lyrics.is-large .tp-song-line p[lang=ja]{font-size:clamp(15px,4.5vw,23px)}
+ .tp-song-promo .tp-song-transport{
+  grid-area:transport;display:flex;flex-direction:column;gap:3px;padding:8px 13px 6px;
+  border-color:#ffe1a9d9;box-shadow:inset 0 1px 0 #fff6,0 0 10px #ffdf9b50,0 4px 15px #032d5b66;
+ }
+ .tp-song-promo .tp-song-track{display:flex;gap:7px;margin:0;align-items:center}
+ .tp-song-promo .tp-song-track svg{width:20px;height:20px}
+ .tp-song-promo .tp-song-track strong{font-size:15px;line-height:1.1}
+ .tp-song-promo .tp-song-track small{font-size:10px;line-height:1.2}
+ .tp-song-promo .tp-song-range{min-height:16px;height:16px}
+ .tp-song-promo .tp-song-times{font-size:10px}
+ .tp-song-promo .tp-song-controls{grid-template-columns:repeat(2,minmax(0,1fr)) 52px repeat(2,minmax(0,1fr));gap:4px}
+ .tp-song-promo .tp-song-controls button,.tp-song-promo .tp-song-speed{min-height:40px;gap:1px}
+ .tp-song-promo .tp-song-controls .tp-song-play{width:52px;height:52px;min-height:52px;box-shadow:0 0 14px #86ecff,inset 0 1px 2px #fff9}
+ .tp-song-promo .tp-song-controls .tp-song-play svg{width:27px;height:27px}
+ .tp-song-promo .tp-song-controls small,.tp-song-promo .tp-song-speed small{font-size:9px}
+ .tp-song-promo .tp-song-speed select{min-height:28px}
+ .tp-song-promo .tp-song-volume{display:flex;min-height:16px;width:clamp(100px,40%,160px);gap:5px;margin:0 auto}
+ .tp-song-promo .tp-song-volume svg{width:13px;height:13px;flex:none}
+ .tp-song-promo .tp-song-volume input{min-height:16px;height:16px;margin:0}
+}
+@media(max-width:650px) and (orientation:portrait) and (max-height:730px){
+ .tp-song-promo{--hero-h:clamp(120px,23dvh,174px);gap:5px}
+ .tp-song-promo .tp-song-layout{gap:6px}
+ .tp-song-promo .tp-song-title>.tp-song-logo{height:39px}
+ .tp-song-promo .tp-song-title h1{font-size:clamp(25px,8vw,40px)}
+ .tp-song-promo .tp-song-transport{padding:6px 11px 5px;gap:1px}
+ .tp-song-promo .tp-song-controls{grid-template-columns:repeat(2,minmax(0,1fr)) 46px repeat(2,minmax(0,1fr))}
+ .tp-song-promo .tp-song-controls .tp-song-play{width:46px;height:46px;min-height:46px}
+ .tp-song-promo .tp-song-lyrics{padding:5px 7px}
+ .tp-song-promo .tp-song-karaoke-line{padding:5px 4px}
+}
+@media(max-width:650px) and (orientation:portrait) and (max-height:480px){
+ .tp-song-promo{height:auto;min-height:100dvh;overflow:auto}
+ .tp-song-promo .tp-song-layout{grid-template-rows:145px 180px auto}
+}
+@media(prefers-reduced-motion:reduce){.tp-song-promo .tp-promo-country{animation:none!important}}

@@ -8,6 +8,7 @@ import {lyricLines,recordingCues,lyricAt,centeredScrollTarget,edgeSpacerHeight} 
 import {audioAlignment} from './themeSongAlignment.js';
 import PromoPhotoGlobe,{PromoCountrySpotlight} from './PromoPhotoGlobe.jsx';
 import './themeSong.css';
+import './themeSongMobile.css';
 
 const timeText=n=>Number.isFinite(n)?Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0'):'0:00';
 export default function ThemeSongPage({onBackHome}){
@@ -80,6 +81,7 @@ export default function ThemeSongPage({onBackHome}){
   <div className="tp-song-title"><img src={logo} alt="TimePalette" className="tp-song-logo"/><div className="tp-promo-title-copy"><div className="tp-promo-kicker"><Globe2 size={15}/> TimePalette Official Theme Song</div><h1>Color Your World</h1><p>世界を彩る、ぼくらの歌</p></div></div>
   <div className="tp-song-layout">
    <aside className="tp-song-player">
+    <div className="tp-song-visual">
     <div className="tp-song-cover">
      <div className="tp-song-cover-caption">EXPLORE · LEARN · CONNECT</div>
      <div className="tp-song-characters">{mascots.map(name=><img key={name} src={import.meta.env.BASE_URL+'mascots/'+name+'.webp'} alt="" draggable="false"/>)}</div>
@@ -87,6 +89,9 @@ export default function ThemeSongPage({onBackHome}){
      <div className="tp-song-cover-title"><img src="/timepalette-favicon.png" alt=""/><strong>TimePalette</strong><em>Color Your World</em></div>
      <PromoCountrySpotlight/>
     </div>
+    <div className="tp-song-mobile-worldline"><span aria-hidden="true">✦</span><strong>197 COUNTRIES · ONE WORLD</strong><span aria-hidden="true">✦</span></div>
+    </div>
+    <div className="tp-song-transport">
     <div className="tp-song-track"><Music2 size={23}/><div><strong>Color Your World</strong><small>TimePalette 公式主題歌</small></div></div>
     <audio ref={audio} src={theme} preload="metadata" loop={loop} onLoadedMetadata={e=>{syncDuration(e.currentTarget);e.currentTarget.volume=volume;}} onDurationChange={e=>syncDuration(e.currentTarget)} onTimeUpdate={e=>setPosition(e.currentTarget.currentTime)} onSeeked={e=>setPosition(e.currentTarget.currentTime)} onPlay={()=>setPlaying(true)} onPlaying={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)} onError={()=>setError('音源を読み込めませんでした。')}/>
     <div className="tp-song-progress"><input className="tp-song-range" type="range" aria-label="再生位置" min="0" max={duration||0} step=".1" value={Math.min(position,duration||0)} onChange={e=>seek(Number(e.target.value))} disabled={!duration}/>
@@ -99,6 +104,7 @@ export default function ThemeSongPage({onBackHome}){
     </div>
     <label className="tp-song-volume"><Volume2 size={18}/><input type="range" min="0" max="1" step=".05" aria-label="音量" value={volume} onChange={e=>{const v=Number(e.target.value);setVolume(v);if(audio.current)audio.current.volume=v;}}/></label>
     {error&&<p role="alert" className="tp-song-error">{error}</p>}
+    </div>
    </aside>
    <section className={'tp-song-lyrics'+(large?' is-large':'')} aria-label="歌詞">
     <div className="tp-song-lyrics-head"><h2><Music2 size={22}/> Lyrics <small>歌詞</small></h2><button type="button" onClick={()=>setLarge(v=>!v)} aria-label={large?'通常表示':'歌詞を拡大'}>{large?<Minimize size={19}/>:<Maximize size={19}/>}<span>{large?'戻る':'拡大'}</span></button></div>
