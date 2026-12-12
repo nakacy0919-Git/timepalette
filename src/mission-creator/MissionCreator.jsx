@@ -166,7 +166,7 @@ function TeacherAccessPanel({session}){
  <button type="button" className="mc-primary mc-small" disabled={loading||newName.trim().length<2} onClick={create}>登録して招待リンクを発行</button></div>
  <button type="button" className="mc-outline mc-small" disabled={loading} onClick={refresh}>先生一覧を表示／更新</button>
  {error&&<p className="mc-error" role="alert">{error}</p>}
- {teachers.map(t=><div key={t.id} className="mc-public-item"><span>{t.name}（ID: {t.loginId}／{t.role==='admin'?'管理者':'教師'}／{t.configured?'設定済み':'未設定'}）</span>
+ {teachers.filter(t=>t.role==='teacher'&&t.loginId!=='shared-teacher').map(t=><div key={t.id} className="mc-public-item"><span>{t.name}（ID: {t.loginId}／{t.role==='admin'?'管理者':'教師'}／{t.configured?'設定済み':'未設定'}）</span>
   <button type="button" className="mc-outline mc-small" disabled={loading||!t.active} onClick={()=>issue(t)}>招待・パスワード再設定リンクを発行</button></div>)}
  {invite&&<div><label>発行されたリンク（この画面を閉じると表示されません）<input readOnly value={invite} onFocus={e=>e.target.select()}/></label>
  <button className="mc-outline mc-small" type="button" onClick={()=>navigator.clipboard.writeText(invite)}>リンクをコピー</button></div>}
@@ -790,7 +790,7 @@ function Dashboard({ countries, selectedCountry, setSelectedCountry, questions, 
 export default function MissionCreator() {
   const countries = useCountries();
   const countryNames = useMemo(()=>Object.fromEntries(countries.map(c=>[c.iso,c.name])),[countries]);
-  const [session, setSession] = useState(()=>sessionStorage.getItem('tp-mc-session') || '');
+  const [session, setSession] = useState(()=>{if(/^[a-f0-9]{64}$/i.test(new URLSearchParams(window.location.search).get('enroll')||'')){sessionStorage.removeItem('tp-mc-session');return '';}return sessionStorage.getItem('tp-mc-session') || '';});
   const [registrationToken, setRegistrationToken] = useState(()=>{
     const t=new URLSearchParams(window.location.search).get('enroll');
     if(t && /^[a-f0-9]{64}$/i.test(t)){
@@ -814,8 +814,9 @@ export default function MissionCreator() {
   const [photoLoadError,setPhotoLoadError] = useState('');
   const editTokenRef=useRef(0);
   const [page, setPage] = useState('dashboard');
+  const [mineOnly,setMineOnly]=useState(false);
   const [simpleMode,setSimpleMode]=useState(true);
-  const individual=!!user&&user.loginId!=='shared-teacher';
+  const individual=!!user&&cloudflare===true&&!!user.loginId&&user.loginId!=='shared-teacher';
   // null = role-dependent default; admins start with drafts.
   const [bankFilter, setBankFilter] = useState(null);
   const [bankSearch, setBankSearch] = useState('');
@@ -970,15 +971,15 @@ export default function MissionCreator() {
     const teacherToken = adminMode ? '' : (localStorage.getItem('tp-mc-teacher-token') || '');
     const data=await creatorRequest('login',cloudflare?(account?{account,password,withBootstrap:true}:{pin,withBootstrap:true}):{pin,adminMode,teacherToken,withBootstrap:true});
     if(data.needsName){setRegistrationToken(data.registrationToken);return;}
-    sessionStorage.setItem('tp-mc-session',data.session);if(data.user)setUser(data.user);if(data.bootstrap)initialBootstrapRef.current={session:data.session,data:data.bootstrap};setSession(data.session);setRegistrationToken('');if(data.user?.role==='teacher')setPage('bank');
+    sessionStorage.setItem('tp-mc-session',data.session);if(data.user)setUser(data.user);if(data.bootstrap)initialBootstrapRef.current={session:data.session,data:data.bootstrap};setSession(data.session);setRegistrationToken('');if(data.user?.role==='teacher'){setMineOnly(data.user.loginId!=='shared-teacher');setPage('bank');}
   }catch(e){setError(e.message);}finally{setBusy(false);}};
   const register=async(token,name)=>{setBusy(true);setError('');try{
     const data=await creatorRequest('registerTeacher',cloudflare?{registrationToken:token,password:name,withBootstrap:true}:{registrationToken:token,displayName:name,withBootstrap:true});
     if(data.teacherToken)localStorage.setItem('tp-mc-teacher-token',data.teacherToken);
-    sessionStorage.setItem('tp-mc-session',data.session);if(data.user)setUser(data.user);if(data.bootstrap)initialBootstrapRef.current={session:data.session,data:data.bootstrap};setSession(data.session);setRegistrationToken('');
+    sessionStorage.setItem('tp-mc-session',data.session);if(data.user)setUser(data.user);if(data.bootstrap)initialBootstrapRef.current={session:data.session,data:data.bootstrap};setSession(data.session);setRegistrationToken('');if(data.user?.role==='teacher'){setMineOnly(true);setPage('bank');}
   }catch(e){setError(e.message);}finally{setBusy(false);}};
   const reload=async()=>{if(demo)return;const data=await creatorRequest('bootstrap',{},session);setUser(data.user);setQuestions(data.questions);setProgress(data.progress);};
-  const logout=()=>{if(cloudflare&&session)void creatorRequest('logout',{},session).catch(()=>{});setBankFilter(null);setBankSearch('');initialBootstrapRef.current=null;photoCacheEpochRef.current+=1;photoCacheRef.current.clear();photoPendingRef.current.clear();sessionStorage.removeItem('tp-mc-session');setUser(null);setSession('');setDemo(false);setPhotos({});setError('');};
+  const logout=()=>{if(cloudflare&&session)void creatorRequest('logout',{},session).catch(()=>{});setBankFilter(null);setBankSearch('');setMineOnly(false);setPage('dashboard');initialBootstrapRef.current=null;photoCacheEpochRef.current+=1;photoCacheRef.current.clear();photoPendingRef.current.clear();sessionStorage.removeItem('tp-mc-session');setUser(null);setSession('');setDemo(false);setPhotos({});setError('');};
   const startNew=(simple=true)=>{editTokenRef.current+=1;setSimpleMode(simple);setPhotoLoadBusy(false);setPhotoLoadError('');
     const previous=individual&&user.role!=='admin'?questions.find(q=>q.authorId===user.id&&q.authorProfile?.consent&&q.authorProfile?.name)?.authorProfile:null;
     setForm({...EMPTY,countryIso:simple?'':selectedCountry,countryName:simple?'':countryNames[selectedCountry],countries,
@@ -1018,12 +1019,13 @@ export default function MissionCreator() {
     if(!form.countryIso || !form.prompt.trim()){setError('国と問題文を入力してください。');return;}
     setBusy(true);setError('');setSaveStage('問題文を保存しています…');
     const country=countries.find(c=>c.iso===form.countryIso);
+    const safeProfile=simpleMode&&(!individual||!form.authorProfile?.consent)?{...EMPTY.authorProfile}:form.authorProfile;
     try{
       const total=form.type==='photo4'?4:['photo1','photoText4'].includes(form.type)?1:0;
       const pendingSlots=Array.from({length:total},(_,index)=>index+1).filter(slot=>Boolean(photos[slot]?.blob));
       const instantFinalize=submit && pendingSlots.length===0;
       const finalize=instantFinalize?(user?.role==='admin'?'approved':'submitted'):undefined;
-      const result=await creatorRequest('saveQuestion',{question:{...form,countryName:country?.name||form.countryName,choices:form.choices,sources:form.sources,countries:undefined},...(finalize?{finalize}:{})},session);
+      const result=await creatorRequest('saveQuestion',{question:{...form,authorProfile:safeProfile,countryName:country?.name||form.countryName,choices:form.choices,sources:form.sources,countries:undefined},...(finalize?{finalize}:{})},session);
       const savedId=result.question.id;
       // Keep the server ID if a later image upload fails, so retry does not duplicate the question.
       setForm(prev => ({ ...prev, id: savedId }));
@@ -1177,11 +1179,11 @@ export default function MissionCreator() {
     {!active ? (session ? <div className="mc-access-wrap"><div role="status" className="mc-card mc-access">前回のログインを確認しています…</div></div> : <Access cloudflare={cloudflare} onLogin={login} onRegister={register} registrationToken={registrationToken} onBack={()=>{setRegistrationToken('');setError('');}} busy={busy} error={error}/>) : <>
       <header className="mc-header"><div className="mc-header-brand"><Compass size={24}/> <strong>TimePalette</strong><span>MISSION CREATOR</span></div><div className="mc-header-user"><span>{demo?'デモ（保存不可）':`${user.name} ／ ${user.role==='admin'?'管理者':'参加教師'}`}</span><button type="button" className="mc-quiet" onClick={logout}><LogOut size={17}/>終了</button></div></header>
       <div className="mc-app"><aside className="mc-sidebar"><nav>
-        {[['dashboard',LayoutDashboard,'制作進捗'],['bank',BookOpen,'みんなの問題'],['publication',ShieldCheck,'公開ミッション管理'],['factory',UploadCloud,'AI 5問一括登録'],['editor',FilePlus2,'写真クイズを作る'],['advanced',FilePlus2,'詳細エディター'],['teachers',ShieldCheck,'先生の招待']].filter(([id])=>user?.role==='admin'||!['publication','factory','advanced','teachers'].includes(id)).map(([id,Icon,label])=><button key={id} className={page===id?'active':''} type="button" onClick={()=>id==='editor'?startNew(true):id==='advanced'?startNew(false):(setPage(id),setError(''))}><Icon size={18}/>{label}</button>)}
+        {[['dashboard',LayoutDashboard,'制作進捗'],['bank',BookOpen,'問題一覧'],['mine',BookOpen,'自分の問題'],['publication',ShieldCheck,'公開ミッション管理'],['factory',UploadCloud,'AI 5問一括登録'],['editor',FilePlus2,'写真クイズを作る'],['advanced',FilePlus2,'詳細エディター'],['teachers',ShieldCheck,'先生の招待']].filter(([id])=>(id!=='mine'||individual&&user?.role==='teacher')&&(id!=='teachers'||cloudflare===true)&&(user?.role==='admin'||!['publication','factory','advanced','teachers'].includes(id))).map(([id,Icon,label])=><button key={id} className={(id==='mine'?page==='bank'&&mineOnly:page===id&&!(id==='bank'&&mineOnly))?'active':''} type="button" onClick={()=>id==='editor'?startNew(true):id==='advanced'?startNew(false):id==='mine'?(setMineOnly(true),setPage('bank'),setError('')):(setMineOnly(false),setPage(id),setError(''))}><Icon size={18}/>{label}</button>)}
         {user?.role==='admin' && <div className="mc-admin-hint"><ShieldCheck size={17}/>問題一覧で問題の編集・承認・削除・復元ができます。</div>}
       </nav><p>{cloudflare?'Cloudflare D1 ＋ R2':'Google Sheets ＋ Drive'} 連携<br/>Chrome / Edge 推奨</p></aside><main className="mc-main">
         {demo && <div className="mc-demo-banner"><CircleHelp size={18}/>これは操作確認用の画面です。写真のWebP変換とプレビューを試せますが、保存・承認はできません。</div>}
-        <div className="mc-main-heading"><div><div className="mc-eyebrow">GLOBAL COLLABORATION</div><h1>{page==='dashboard'?'制作進捗':page==='bank'?'みんなの問題':page==='publication'?'公開ミッション管理':page==='factory'?'AI 5問一括登録':page==='teachers'?'先生の招待':'問題を作る'}</h1><p>197か国 × 6カテゴリー × 各10問を、世界の先生たちと作る。</p></div>{page!=='editor'&&<button className="mc-primary" type="button" onClick={()=>startNew(true)}><FilePlus2 size={18}/>新しく作成</button>}</div>
+        <div className="mc-main-heading"><div><div className="mc-eyebrow">GLOBAL COLLABORATION</div><h1>{page==='dashboard'?'制作進捗':page==='bank'?(mineOnly?'自分の問題':'問題一覧'):page==='publication'?'公開ミッション管理':page==='factory'?'AI 5問一括登録':page==='teachers'?'先生の招待':'問題を作る'}</h1><p>197か国 × 6カテゴリー × 各10問を、世界の先生たちと作る。</p></div>{page!=='editor'&&<button className="mc-primary" type="button" onClick={()=>startNew(true)}><FilePlus2 size={18}/>新しく作成</button>}</div>
         {error && page!=='editor' && <p role="alert" className="mc-error">{error}</p>}
         {loadingData && <div role="status" aria-live="polite" className="mc-save-progress">ログインしました。問題一覧・写真情報・進捗を読み込んでいます…</div>}
         {!loadingData && page==='teachers' && user?.role==='admin' && cloudflare && <TeacherAccessPanel session={session}/>}
@@ -1191,7 +1193,7 @@ export default function MissionCreator() {
           <PublishedMissionManager cloudflare={cloudflare} countries={countries} questions={questions} session={session}
             busy={busy||demo} onPublication={publication} onInspect={inspect}
             onEditPublished={async q=>{const ok=await publication(q,'unpublish');if(ok)startEdit({...q,status:'approved'});}}/>}
-        {!loadingData && page==='bank'&&<QuestionBank questions={questions} user={user} onEdit={startEdit} onReview={review} onInspect={inspect} onPrefetch={prefetchPhotos} onDelete={archiveQuestion} onRestore={restoreQuestion} onPublication={publication} onBulkAction={bulkAction} bulkProgress={bulkProgress} bulkReport={bulkReport} selectedCountry="" countryNames={countryNames} busy={busy||demo||bulkRunning} reviewingIds={reviewingIds}
+        {!loadingData && page==='bank'&&<QuestionBank questions={mineOnly&&individual?questions.filter(q=>q.authorId===user.id):questions} user={user} onEdit={startEdit} onReview={review} onInspect={inspect} onPrefetch={prefetchPhotos} onDelete={archiveQuestion} onRestore={restoreQuestion} onPublication={publication} onBulkAction={bulkAction} bulkProgress={bulkProgress} bulkReport={bulkReport} selectedCountry="" countryNames={countryNames} busy={busy||demo||bulkRunning} reviewingIds={reviewingIds}
           onEditPublished={async q=>{const ok=await publication(q,'unpublish');if(ok)startEdit({...q,status:'approved'});}}
           filter={bankFilter ?? (user?.role === 'admin' ? 'draft' : 'all')}
           onFilterChange={setBankFilter}
