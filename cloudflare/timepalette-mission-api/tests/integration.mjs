@@ -194,3 +194,28 @@ await invoke('setPublicationOrder',{session:admin,countryIso:'au',domain:'thinkC
 const reordered=await (await worker.fetch(new Request('https://fake/public/catalog?country=au&domain=thinkConnect'),env)).json();
 assert.deepEqual(reordered.questions.map(q=>q.id),[...order].reverse());
 console.log('PASS integration: publish and reorder more than ten questions without truncation');
+
+const guestRequest={clientKey:'f'.repeat(64),rightsConfirmed:true,base64:photoBytes.toString('base64'),question:{countryIso:'np',countryName:'Nepal',domain:'lifeCulture',prompt:'What is shown?',answer:'A',choices:['B','C','D'],notes:'Explanation for learners',learning:{levels:['elementary','highSchoolStandard']},authorProfile:{name:'Guest Teacher',school:'Private School',region:'Nepal',bio:'Example',consent:false,teamConsent:true,website:'https://example.com/profile'}}};
+await invoke('guestSubmit',{...guestRequest,rightsConfirmed:false},400);
+await invoke('guestSubmit',{...guestRequest,question:{...guestRequest.question,id:qid}},400);
+await invoke('guestSubmit',{...guestRequest,question:{...guestRequest.question,choices:['B','B','D']}},400);
+const guest=(await invoke('guestSubmit',guestRequest)).data;
+assert.equal(guest.status,'submitted');
+assert.equal((await invoke('bootstrap',{session:teacher})).data.questions.some(q=>q.id===guest.questionId),false);
+const pending=(await invoke('bootstrap',{session:admin})).data.questions.find(q=>q.id===guest.questionId);
+assert.equal(pending.authorName,'Guest Teacher');assert.equal(pending.authorProfile.teamConsent,true);
+assert.equal(pending.authorProfileVerified,false);
+await invoke('getMedia',{session:teacher,questionId:guest.questionId,slot:1},403);
+await invoke('setPublication',{session:teacher,questionId:guest.questionId,mode:'publish',rightsConfirmed:true},403);
+let guestPublic=await worker.fetch(new Request('https://fake/public/image?questionId='+guest.questionId+'&slot=1'),env);
+assert.equal(guestPublic.status,404);
+await invoke('reviewQuestion',{session:admin,questionId:guest.questionId,status:'approved'});
+await invoke('setPublication',{session:admin,questionId:guest.questionId,mode:'publish',rightsConfirmed:true,profileRightsConfirmed:true});
+const guestCatalog=await (await worker.fetch(new Request('https://fake/public/catalog?country=np&domain=lifeCulture'),env)).json();
+assert.equal(guestCatalog.questions[0].creator.consent,false);
+assert.equal(guestCatalog.questions[0].creator.website,undefined);
+assert.equal(guestCatalog.questions[0].creator.teamConsent,undefined);
+assert.equal((await worker.fetch(new Request('https://fake/public/image?questionId='+guest.questionId+'&slot=1'),env)).status,200);
+for(let i=0;i<7;i++)await invoke('guestSubmit',guestRequest);
+await invoke('guestSubmit',guestRequest,429);
+console.log('PASS guest submissions: bounded intake, privacy, moderation, rate limit and public image guard');
