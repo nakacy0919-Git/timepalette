@@ -119,13 +119,16 @@ function Access({ onLogin, onRegister, busy, error, registrationToken, onBack, c
   const [pin, setPin] = useState('');
   const [name, setName] = useState('');
   const [adminMode, setAdminMode] = useState(false);
+  const [personal,setPersonal]=useState(false),[account,setAccount]=useState(''),[password,setPassword]=useState('');
   const submit = event => {
     event.preventDefault();
-    if(cloudflare) onLogin({pin});
+    if(cloudflare&&registrationToken)onRegister(registrationToken,password);
+    else if(cloudflare&&personal)onLogin({account:account.trim(),password});
+    else if(cloudflare) onLogin({pin});
     else if(registrationToken)onRegister(registrationToken,name.trim());
     else onLogin({pin,adminMode});
   };
-  const invalid=cloudflare?pin.length!==4
+  const invalid=cloudflare?(registrationToken?password.length<12:personal?!account.trim()||password.length<12:pin.length!==4)
     :(registrationToken?!name.trim():pin.length!==4);
   return <main className="mc-access-wrap"><div className="mc-access mc-card">
     <div className="mc-logo"><Compass size={24}/><span>TimePalette</span></div>
@@ -133,14 +136,15 @@ function Access({ onLogin, onRegister, busy, error, registrationToken, onBack, c
     <h1>世界のミッションを、一緒に作ろう。</h1>
     <p>国を選んで問題を作成。写真をWebPに変換して提出できます。</p>
     <form className="mc-stack" onSubmit={submit}>
-      {cloudflare ? <label>4桁のログインコード<input autoFocus type="password" inputMode="numeric" pattern="[0-9]*" value={pin} onChange={e=>setPin(normalizeLoginCode(e.target.value))} maxLength={4} minLength={4} required autoComplete="off" /></label> : registrationToken ? <><p>初回登録です。お名前を入力してください。</p><label>お名前<input autoFocus value={name} maxLength={60} onChange={e=>setName(e.target.value)} required autoComplete="name"/></label></> :
+      {cloudflare&&registrationToken?<label>新しいパスワード（12文字以上）<input type="password" autoComplete="new-password" minLength={12} maxLength={128} value={password} onChange={e=>setPassword(e.target.value)} required/></label>:cloudflare&&personal?<><label>個別アカウントID・名前<input value={account} onChange={e=>setAccount(e.target.value)} autoComplete="username" required/></label><label>パスワード<input type="password" autoComplete="current-password" value={password} onChange={e=>setPassword(e.target.value)} required/></label></>:cloudflare ? <label>4桁のログインコード<input autoFocus type="password" inputMode="numeric" pattern="[0-9]*" value={pin} onChange={e=>setPin(normalizeLoginCode(e.target.value))} maxLength={4} minLength={4} required autoComplete="off" /></label> : registrationToken ? <><p>初回登録です。お名前を入力してください。</p><label>お名前<input autoFocus value={name} maxLength={60} onChange={e=>setName(e.target.value)} required autoComplete="name"/></label></> :
       <label>{adminMode?'管理者PIN（4桁）':'先生用共通パスコード（4桁）'}<input value={pin} onChange={e=>setPin(normalizeLoginCode(e.target.value))} inputMode="numeric" type="password" minLength={4} maxLength={4} required autoComplete="off"/></label>}
       <button className="mc-primary" type="submit" disabled={busy||invalid}>{busy?'確認中…':registrationToken?'登録して始める':'ログインする'}</button>
     </form>
     {error&&<p role="alert" className="mc-error">{error}</p>}
+    {cloudflare&&!registrationToken&&<button type="button" className="mc-text-btn" onClick={()=>{setPersonal(v=>!v);setPassword('');setPin('');}}>{personal?'4桁PINに戻る':'個別招待アカウントでログイン'}</button>}
     {registrationToken?<button type="button" className="mc-text-btn" onClick={onBack}>ログインに戻る</button>:
       !cloudflare&&<button type="button" className="mc-text-btn" onClick={()=>{setAdminMode(v=>!v);setPin('');}}>{adminMode?'先生用のログインに戻る':'管理者ログインはこちら'}</button>}
-    <p className="mc-hint"><LockKeyhole size={14}/>{cloudflare?'先生・管理者ともに数字4桁だけでログインできます。':'PINは関係者のみに共有してください。'}</p>
+    <p className="mc-hint"><LockKeyhole size={14}/>{cloudflare?'共通PINは匿名投稿用です。個人の問題管理・プロフィールには個別招待アカウントを使用してください。':'PINは関係者のみに共有してください。'}</p>
   </div></main>;
 }
 
@@ -239,6 +243,70 @@ function QuestionPreview({ form, photos }) {
       {showTeacherDetails && <ReferencePanel form={form} />}
     </section>
   );
+}
+
+
+function QuizCreatorWizard({form,setForm,photos,onPhoto,onSave,onSubmit,onCancel,busy,demo,error,saveStage,individual}){
+ const [step,setStep]=useState(0),[english,setEnglish]=useState(false),[rights,setRights]=useState(false),[checking,setChecking]=useState(false);
+ const t=(ja,en)=>english?en:ja;
+ const labels=[t('基本情報','Country & level'),t('写真','Photo'),t('4択問題','Quiz'),t('解説','Explanation'),t('確認・提出','Review & submit')];
+ const update=(key,value)=>setForm(prev=>({...prev,[key]:value}));
+ const profile=(key,value)=>setForm(prev=>({...prev,authorProfile:{...prev.authorProfile,[key]:value}}));
+ const levels=form.learning?.levels||[];
+ const answers=[form.answer,...form.choices].map(x=>String(x||'').trim());
+ const photoReady=!!photos[1]?.preview||!!form.media?.some(m=>Number(m.slot)===1);
+ const checks=[!!form.countryIso&&levels.length>0,photoReady&&rights,!!form.prompt.trim()&&answers.every(Boolean)&&new Set(answers.map(x=>x.toLocaleLowerCase())).size===4,!!form.notes.trim(),!form.authorProfile?.consent||!!form.authorProfile?.name?.trim()];
+ const ready=checks.every(Boolean);
+ const go=n=>{setStep(n);window.scrollTo({top:0,behavior:'auto'});};
+ const pick=async(slot,file)=>{setChecking(true);setRights(false);try{await onPhoto(slot,file);}finally{setChecking(false);}};
+ const bilingualDomains=['Geography & nature','Time & time zones','Language','Life & culture','Connections with Japan','Compare & think'];
+ return <div style={{maxWidth:880,margin:'0 auto'}} className="mc-stack">
+  <section className="mc-card mc-section" style={{padding:'clamp(16px,3vw,32px)'}}>
+   <div className="mc-section-top"><div><div className="mc-eyebrow">GLOBAL QUIZ CREATOR</div><h2>{t('写真で世界を伝えよう','Share your world through photos')}</h2><p className="mc-muted">{t('写真1枚・4択問題・短い解説','One photo, four choices, a short explanation')}</p></div><button className="mc-outline" type="button" onClick={()=>setEnglish(v=>!v)}>{english?'日本語':'English'}</button></div>
+   <div style={{display:'grid',gridTemplateColumns:'repeat(5,minmax(0,1fr))',gap:6,marginBottom:20}}>{labels.map((label,i)=><button key={i} type="button" disabled={busy||checking||i>step} aria-current={i===step?'step':undefined} onClick={()=>go(i)} style={{border:0,borderRadius:10,padding:'10px 3px',background:i===step?'#1669bc':'#eaf3fc',color:i===step?'white':'#265174',fontWeight:700,fontSize:12}}>{i+1}<br/>{label}</button>)}</div>
+   <div className="mc-stack" style={{minHeight:240}}>
+   {step===0&&<>
+    <h3>{t('どの国の問題ですか？','Choose a country')}</h3>
+    <div className="mc-country-field"><CountryPicker countries={form.countries||[]} value={form.countryIso} onChange={v=>update('countryIso',v)} label={t('国を選択','Choose country')}/></div>
+    <label>{t('カテゴリー','Category')}<select value={form.domain} onChange={e=>update('domain',e.target.value)}>{DOMAINS.map(([id,label],i)=><option key={id} value={id}>{english?bilingualDomains[i]:label}</option>)}</select></label>
+    <fieldset style={{border:'1px solid #dbeafe',borderRadius:12,padding:12}}><legend>{t('対象学年（複数選択可）','Age group (select one or both)')}</legend>{[['elementary',t('小学生','Primary school')],['juniorHigh',t('中学生','Junior high school')]].map(([id,label])=><label key={id} style={{display:'flex',alignItems:'center',gap:8}}><input type="checkbox" style={{width:'auto'}} checked={levels.includes(id)} onChange={e=>update('learning',{...form.learning,levels:e.target.checked?[...new Set([...levels,id])]:levels.filter(x=>x!==id)})}/>{label}</label>)}</fieldset>
+   </>}
+   {step===1&&<>
+    <h3>{t('問題のヒントになる写真を選びましょう','Upload a photo that helps students answer')}</h3>
+    <PhotoSlot slot={1} preview={photos[1]?.preview} name={photos[1]?.name||form.media?.find(m=>Number(m.slot)===1)?.fileName} onPick={pick} busy={busy||checking} singlePhoto/>
+    <p className="mc-muted">{t('JPEG・PNG・WebP、15MBまで。自動圧縮します。','JPEG, PNG or WebP, up to 15 MB. Automatically compressed.')}</p>
+    <label style={{display:'flex',alignItems:'flex-start',gap:8}}><input type="checkbox" style={{width:'auto'}} checked={rights} onChange={e=>setRights(e.target.checked)}/>{t('自分で撮影した写真、または公開許可のある写真です。人物が写っている場合は掲載の許可を確認しました。','I own this photo or have permission to publish it, including permission from identifiable people when applicable.')}</label>
+   </>}
+   {step===2&&<>
+    <h3>{t('質問と4つの選択肢','Write the question and four answers')}</h3>
+    <label>{t('問題文','Question')}<textarea rows={3} maxLength={2000} value={form.prompt} onChange={e=>update('prompt',e.target.value)} placeholder={t('写真を見て答えられる問題を書きましょう','Write a question students can answer using the photo')}/></label>
+    <label style={{color:'#176c47'}}>{t('正しい答え','Correct answer')}<input maxLength={600} value={form.answer} onChange={e=>update('answer',e.target.value)}/></label>
+    {form.choices.map((v,i)=><label key={i}>{t('まちがいの選択肢','Wrong answer')} {i+1}<input maxLength={600} value={v} onChange={e=>update('choices',form.choices.map((x,j)=>i===j?e.target.value:x))}/></label>)}
+    <p className="mc-muted">{t('4つの異なる答えを入力してください。','Enter four distinct answers.')}</p>
+   </>}
+   {step===3&&<>
+    <h3>{t('子どもたちに伝えたいこと','What should students learn?')}</h3>
+    <label>{t('正解の解説','Explanation')}<textarea rows={5} maxLength={3500} value={form.notes} onChange={e=>update('notes',e.target.value)} placeholder={t('小中学生にわかりやすく説明してください','Explain the answer in age-appropriate language')}/></label>
+    <label>{t('参考URL・写真出典（任意）','Source URL (optional)')}<input type="url" value={form.sources[0]||''} onChange={e=>update('sources',[e.target.value,form.sources[1]||''])} placeholder="https://..."/></label>
+   </>}
+   {step===4&&<>
+    <QuestionPreview form={form} photos={photos}/>
+    {individual?<fieldset className="mc-stack" style={{border:'1px solid #dbeafe',borderRadius:12,padding:14}}><legend>{t('作成者紹介（任意）','Creator credit (optional)')}</legend>
+     <label style={{display:'flex',gap:8,alignItems:'center'}}><input type="checkbox" style={{width:'auto'}} checked={form.authorProfile?.consent===true} onChange={e=>profile('consent',e.target.checked)}/>{t('管理者確認後、この問題で名前・プロフィールを公開することに同意します。','I agree to publish my name and profile with this quiz after review.')}</label>
+     {form.authorProfile?.consent&&<><label>{t('表示名','Display name')}<input maxLength={60} value={form.authorProfile?.name||''} onChange={e=>profile('name',e.target.value)}/></label><label>{t('学校・団体（任意）','School / organization (optional)')}<input maxLength={100} value={form.authorProfile?.school||''} onChange={e=>profile('school',e.target.value)}/></label><label>{t('国・地域（任意）','Country / region (optional)')}<input maxLength={80} value={form.authorProfile?.region||''} onChange={e=>profile('region',e.target.value)}/></label><label>{t('紹介文（任意）','Short bio (optional)')}<textarea maxLength={450} rows={2} value={form.authorProfile?.bio||''} onChange={e=>profile('bio',e.target.value)}/></label></>}
+    </fieldset>:<p className="mc-hint">{t('共通PINでは匿名投稿となります。名前付き投稿には個別招待アカウントをご利用ください。','Shared PIN submissions are anonymous. Use an individual invitation account for creator credit.')}</p>}
+    <p className="mc-hint">{t('提出後、管理者が内容・写真の権利を確認して公開します。','Your quiz will be reviewed before publication.')}</p>
+   </>}
+   </div>
+   {error&&<p className="mc-error" role="alert">{error}</p>}
+   {busy&&saveStage&&<p role="status" className="mc-save-progress">{saveStage}</p>}
+   <div className="mc-actions" style={{display:'flex',flexWrap:'wrap',justifyContent:'space-between',gap:10,marginTop:20}}>
+    <button className="mc-outline" type="button" disabled={busy||checking} onClick={()=>step?go(step-1):onCancel()}>{step?t('戻る','Back'):t('終了','Exit')}</button>
+    <button className="mc-outline" type="button" disabled={busy||checking||demo||!form.prompt.trim()||!form.countryIso||!levels.length||!individual} onClick={onSave}>{t('下書き保存','Save draft')}</button>
+    {step<4?<button className="mc-primary" type="button" disabled={busy||checking||!checks[step]} onClick={()=>go(step+1)}>{t('次へ','Next')} <ChevronRight size={18}/></button>:<button className="mc-primary" type="button" disabled={busy||checking||demo||!ready} onClick={onSubmit}>{busy?t('処理中…','Submitting…'):t('確認して提出','Submit for review')}</button>}
+   </div>
+  </section>
+ </div>;
 }
 
 function Editor({ form, setForm, photos, onPhoto, onSave, onSubmit, onCancel, busy, demo, error, saveStage, isAdmin, photoLoadBusy, photoLoadError, onRetryPhotos }) {
@@ -746,6 +814,8 @@ export default function MissionCreator() {
   const [photoLoadError,setPhotoLoadError] = useState('');
   const editTokenRef=useRef(0);
   const [page, setPage] = useState('dashboard');
+  const [simpleMode,setSimpleMode]=useState(true);
+  const individual=!!user&&user.loginId!=='shared-teacher';
   // null = role-dependent default; admins start with drafts.
   const [bankFilter, setBankFilter] = useState(null);
   const [bankSearch, setBankSearch] = useState('');
@@ -898,9 +968,9 @@ export default function MissionCreator() {
   };
   const login=async({adminMode,pin,account,password})=>{setBusy(true);setError('');try{
     const teacherToken = adminMode ? '' : (localStorage.getItem('tp-mc-teacher-token') || '');
-    const data=await creatorRequest('login',cloudflare?{pin,withBootstrap:true}:{pin,adminMode,teacherToken,withBootstrap:true});
+    const data=await creatorRequest('login',cloudflare?(account?{account,password,withBootstrap:true}:{pin,withBootstrap:true}):{pin,adminMode,teacherToken,withBootstrap:true});
     if(data.needsName){setRegistrationToken(data.registrationToken);return;}
-    sessionStorage.setItem('tp-mc-session',data.session);if(data.user)setUser(data.user);if(data.bootstrap)initialBootstrapRef.current={session:data.session,data:data.bootstrap};setSession(data.session);setRegistrationToken('');
+    sessionStorage.setItem('tp-mc-session',data.session);if(data.user)setUser(data.user);if(data.bootstrap)initialBootstrapRef.current={session:data.session,data:data.bootstrap};setSession(data.session);setRegistrationToken('');if(data.user?.role==='teacher')setPage('bank');
   }catch(e){setError(e.message);}finally{setBusy(false);}};
   const register=async(token,name)=>{setBusy(true);setError('');try{
     const data=await creatorRequest('registerTeacher',cloudflare?{registrationToken:token,password:name,withBootstrap:true}:{registrationToken:token,displayName:name,withBootstrap:true});
@@ -909,7 +979,10 @@ export default function MissionCreator() {
   }catch(e){setError(e.message);}finally{setBusy(false);}};
   const reload=async()=>{if(demo)return;const data=await creatorRequest('bootstrap',{},session);setUser(data.user);setQuestions(data.questions);setProgress(data.progress);};
   const logout=()=>{if(cloudflare&&session)void creatorRequest('logout',{},session).catch(()=>{});setBankFilter(null);setBankSearch('');initialBootstrapRef.current=null;photoCacheEpochRef.current+=1;photoCacheRef.current.clear();photoPendingRef.current.clear();sessionStorage.removeItem('tp-mc-session');setUser(null);setSession('');setDemo(false);setPhotos({});setError('');};
-  const startNew=()=>{editTokenRef.current+=1;setPhotoLoadBusy(false);setPhotoLoadError('');setForm({...EMPTY,countryIso:selectedCountry,countryName:countryNames[selectedCountry],countries});setPhotos({});setError('');setPage('editor');};
+  const startNew=(simple=true)=>{editTokenRef.current+=1;setSimpleMode(simple);setPhotoLoadBusy(false);setPhotoLoadError('');
+    const previous=individual&&user.role!=='admin'?questions.find(q=>q.authorId===user.id&&q.authorProfile?.consent&&q.authorProfile?.name)?.authorProfile:null;
+    setForm({...EMPTY,countryIso:simple?'':selectedCountry,countryName:simple?'':countryNames[selectedCountry],countries,
+      ...(simple?{type:'photoText4',domain:'lifeCulture',learning:{...EMPTY.learning,levels:['elementary','juniorHigh']},authorProfile:{...EMPTY.authorProfile,...(previous||{}),consent:false}}:{})});setPhotos({});setError('');setPage('editor');};
   const loadEditorPhotoPreview=(q,token)=>{
     if(demo||!Array.isArray(q.media)||!q.media.length){setPhotoLoadBusy(false);return;}
     setPhotoLoadBusy(true);
@@ -924,6 +997,7 @@ export default function MissionCreator() {
     });
   };
   const startEdit=(q)=>{
+    setSimpleMode(false);
     const token=++editTokenRef.current;
     setError('');
     setPhotoLoadError('');
@@ -1100,16 +1174,17 @@ export default function MissionCreator() {
   const setManual=async(countryIso,domain,count)=>{try{await act('setProgress',{countryIso,domain,manualDone:Number(count)});await reload();}catch{/* shown */}};
   const active=demo||user;
   return <div className="mc-root">
-    {!active ? (session ? <div className="mc-access-wrap"><div role="status" className="mc-card mc-access">前回のログインを確認しています…</div></div> : <Access cloudflare={cloudflare} onLogin={login} onRegister={register} registrationToken={cloudflare?'':registrationToken} onBack={()=>{setRegistrationToken('');setError('');}} busy={busy} error={error}/>) : <>
+    {!active ? (session ? <div className="mc-access-wrap"><div role="status" className="mc-card mc-access">前回のログインを確認しています…</div></div> : <Access cloudflare={cloudflare} onLogin={login} onRegister={register} registrationToken={registrationToken} onBack={()=>{setRegistrationToken('');setError('');}} busy={busy} error={error}/>) : <>
       <header className="mc-header"><div className="mc-header-brand"><Compass size={24}/> <strong>TimePalette</strong><span>MISSION CREATOR</span></div><div className="mc-header-user"><span>{demo?'デモ（保存不可）':`${user.name} ／ ${user.role==='admin'?'管理者':'参加教師'}`}</span><button type="button" className="mc-quiet" onClick={logout}><LogOut size={17}/>終了</button></div></header>
       <div className="mc-app"><aside className="mc-sidebar"><nav>
-        {[['dashboard',LayoutDashboard,'制作進捗'],['bank',BookOpen,'みんなの問題'],['publication',ShieldCheck,'公開ミッション管理'],['factory',UploadCloud,'AI 5問一括登録'],['editor',FilePlus2,'問題を作る']].filter(([id])=>id!=='publication'||user?.role==='admin').map(([id,Icon,label])=><button key={id} className={page===id?'active':''} type="button" onClick={()=>id==='editor'?startNew(): (setPage(id),setError(''))}><Icon size={18}/>{label}</button>)}
+        {[['dashboard',LayoutDashboard,'制作進捗'],['bank',BookOpen,'みんなの問題'],['publication',ShieldCheck,'公開ミッション管理'],['factory',UploadCloud,'AI 5問一括登録'],['editor',FilePlus2,'写真クイズを作る'],['advanced',FilePlus2,'詳細エディター'],['teachers',ShieldCheck,'先生の招待']].filter(([id])=>user?.role==='admin'||!['publication','factory','advanced','teachers'].includes(id)).map(([id,Icon,label])=><button key={id} className={page===id?'active':''} type="button" onClick={()=>id==='editor'?startNew(true):id==='advanced'?startNew(false):(setPage(id),setError(''))}><Icon size={18}/>{label}</button>)}
         {user?.role==='admin' && <div className="mc-admin-hint"><ShieldCheck size={17}/>問題一覧で問題の編集・承認・削除・復元ができます。</div>}
       </nav><p>{cloudflare?'Cloudflare D1 ＋ R2':'Google Sheets ＋ Drive'} 連携<br/>Chrome / Edge 推奨</p></aside><main className="mc-main">
         {demo && <div className="mc-demo-banner"><CircleHelp size={18}/>これは操作確認用の画面です。写真のWebP変換とプレビューを試せますが、保存・承認はできません。</div>}
-        <div className="mc-main-heading"><div><div className="mc-eyebrow">GLOBAL COLLABORATION</div><h1>{page==='dashboard'?'制作進捗':page==='bank'?'みんなの問題':page==='publication'?'公開ミッション管理':page==='factory'?'AI 5問一括登録':'問題を作る'}</h1><p>197か国 × 6カテゴリー × 各10問を、世界の先生たちと作る。</p></div>{page!=='editor'&&<button className="mc-primary" type="button" onClick={startNew}><FilePlus2 size={18}/>新しく作成</button>}</div>
+        <div className="mc-main-heading"><div><div className="mc-eyebrow">GLOBAL COLLABORATION</div><h1>{page==='dashboard'?'制作進捗':page==='bank'?'みんなの問題':page==='publication'?'公開ミッション管理':page==='factory'?'AI 5問一括登録':page==='teachers'?'先生の招待':'問題を作る'}</h1><p>197か国 × 6カテゴリー × 各10問を、世界の先生たちと作る。</p></div>{page!=='editor'&&<button className="mc-primary" type="button" onClick={()=>startNew(true)}><FilePlus2 size={18}/>新しく作成</button>}</div>
         {error && page!=='editor' && <p role="alert" className="mc-error">{error}</p>}
         {loadingData && <div role="status" aria-live="polite" className="mc-save-progress">ログインしました。問題一覧・写真情報・進捗を読み込んでいます…</div>}
+        {!loadingData && page==='teachers' && user?.role==='admin' && cloudflare && <TeacherAccessPanel session={session}/>}
         {!loadingData && page==='factory'&&<MissionFactoryImport session={session} questions={questions} user={user} demo={demo} onDone={reload}/>}
         {!loadingData && page==='dashboard'&&<><Dashboard countries={countries} selectedCountry={selectedCountry} setSelectedCountry={setSelectedCountry} questions={questions} progress={progress} user={user} onSetProgress={setManual} busy={busy||demo}/></>}
         {!loadingData && page==='publication' && user?.role==='admin' &&
@@ -1122,7 +1197,8 @@ export default function MissionCreator() {
           onFilterChange={setBankFilter}
           search={bankSearch}
           onSearchChange={setBankSearch}/>}
-        {!loadingData && page==='editor'&&<Editor form={form} setForm={setForm} photos={photos} onPhoto={pickPhoto} onSave={()=>persist(false)} onSubmit={()=>persist(true)} onCancel={()=>{editTokenRef.current+=1;setPage('bank');}} busy={busy} demo={demo} error={error} saveStage={saveStage} isAdmin={user?.role==='admin'} photoLoadBusy={photoLoadBusy} photoLoadError={photoLoadError} onRetryPhotos={retryEditorPhotos}/>}
+        {!loadingData && page==='editor'&&simpleMode&&<QuizCreatorWizard form={form} setForm={setForm} photos={photos} onPhoto={pickPhoto} onSave={()=>persist(false)} onSubmit={()=>persist(true)} onCancel={()=>{editTokenRef.current+=1;setPage('bank');}} busy={busy} demo={demo} error={error} saveStage={saveStage} individual={individual}/>}
+        {!loadingData && page==='editor'&&!simpleMode&&<Editor form={form} setForm={setForm} photos={photos} onPhoto={pickPhoto} onSave={()=>persist(false)} onSubmit={()=>persist(true)} onCancel={()=>{editTokenRef.current+=1;setPage('bank');}} busy={busy} demo={demo} error={error} saveStage={saveStage} isAdmin={user?.role==='admin'} photoLoadBusy={photoLoadBusy} photoLoadError={photoLoadError} onRetryPhotos={retryEditorPhotos}/>}
       </main></div>
       {inspection && <ReviewDialog question={inspection} photos={inspectionPhotos} loading={inspectionLoading} loadingText={inspectionLoadingText} loadError={inspectionError} reviewError={reviewError} busy={busy || reviewingIds.has(inspection.id)} onClose={()=>setInspection(null)} onEdit={startEdit} onRetry={()=>inspect(inspection)} isAdmin={user?.role==='admin'} canEdit={user?.role==='admin'||user?.id===inspection.authorId} onReview={async(q,status)=>{const done=await review(q,status);if(done)setInspection(null);}}/>}
     </>}
