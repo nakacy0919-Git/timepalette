@@ -47,3 +47,5 @@ jobs:
       - name: Verify guest submission capability without writing production records
         run: |
           curl --fail --silent --show-error https://timepalette-mission-api.timepalette-images.workers.dev/health | node -e "let s='';process.stdin.on('data',c=>s+=c);process.stdin.on('end',()=>{if(JSON.parse(s).guestSubmission!==true)process.exit(1);console.log('Guest intake capability verified')})"
+
+# Retry with the current teacher session in the regression test.
