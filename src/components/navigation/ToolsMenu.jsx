@@ -161,6 +161,9 @@ export default function ToolsMenu({
 
       </div>
 
+      <a href="/creator-team.html" onClick={()=>{playUiSound('open');onClose?.();}} className="flex items-center justify-between gap-4 border-t border-slate-100 bg-slate-50 px-5 py-4 transition hover:bg-blue-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-600">
+        <div className="flex items-center gap-3"><Globe size={20} strokeWidth={1.7} className="text-teal-700"/><div><p className="text-sm font-semibold text-slate-900">Global Creator Team</p><p className="text-xs text-slate-500">世界の教育者・作成チーム紹介</p></div></div><ExternalLink size={16} className="text-slate-400" aria-hidden="true"/>
+      </a>
       <a
         href="/mission-creator.html"
         target="_blank"
