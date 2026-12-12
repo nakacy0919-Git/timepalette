@@ -1,0 +1,49 @@
+name: Mission Creator guest intake deployment
+on:
+  push:
+    branches: [release/adventure-learning-20261212]
+    paths:
+      - '.github/workflows/cloudflare-mission-guest.yml'
+permissions:
+  contents: read
+concurrency:
+  group: timepalette-mission-worker
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: node cloudflare/timepalette-mission-api/tests/integration.mjs
+      - run: node cloudflare/timepalette-mission-api/tests/quick-pin.mjs
+      - run: npx --yes wrangler@4.172.1 deploy --dry-run --config cloudflare/timepalette-mission-api/wrangler.toml --outdir "$RUNNER_TEMP/mission-worker"
+  deploy:
+    needs: verify
+    if: github.event.head_commit.message == 'Deploy approved Mission Creator guest intake Worker'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: cloudflare-staging
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - name: Deploy only Mission Creator Worker (no migrations or secret changes)
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          test -n "$CLOUDFLARE_ACCOUNT_ID" && test -n "$CLOUDFLARE_API_TOKEN"
+          npx --yes wrangler@4.172.1 deploy --config cloudflare/timepalette-mission-api/wrangler.toml --keep-vars
+      - name: Verify guest submission capability without writing production records
+        run: |
+          curl --fail --silent --show-error https://timepalette-mission-api.timepalette-images.workers.dev/health | node -e "let s='';process.stdin.on('data',c=>s+=c);process.stdin.on('end',()=>{if(JSON.parse(s).guestSubmission!==true)process.exit(1);console.log('Guest intake capability verified')})"
