@@ -1,4 +1,4 @@
-import {memo,useEffect,useState} from 'react';
+import {memo,useEffect,useLayoutEffect,useRef,useState} from 'react';
 import {earthImageUrl} from '../opening/CinematicGlobe.jsx';
 import {countryFlagImageUrl} from '../../utils/countryFlagImage.js';
 import {promoCountries,globeTiles,spotlightMs,photoWaveMs} from './themeSongPromoData.js';
@@ -34,6 +34,56 @@ function PromoPhotoGlobe(){
  </div>;
 }
 export default memo(PromoPhotoGlobe);
+// Measure the available card width, not the viewport or character count.
+// clientWidth/scrollWidth are layout pixels, unaffected by the card's 3D animation.
+function FittedCountryName({en,ja}){
+ const label=useRef(null);
+ useLayoutEffect(()=>{
+  const box=label.current;
+  if(!box)return;
+  const fields=[{node:box.querySelector('strong'),floor:15},{node:box.querySelector('small'),floor:11}];
+  let stopped=false,lastWidth=-1;
+  const fit=()=>{
+   if(stopped||box.clientWidth<=0)return;
+   lastWidth=box.clientWidth;
+   for(const {node,floor} of fields){
+    if(!node)continue;
+    node.style.fontSize='';
+    node.style.whiteSpace='nowrap';
+    node.style.overflowWrap='normal';
+    node.style.wordBreak='normal';
+    node.style.textWrap='nowrap';
+    const max=parseFloat(window.getComputedStyle(node).fontSize);
+    if(!Number.isFinite(max)||max<=0)continue;
+    const min=Math.min(max,floor);
+    const fits=()=>node.scrollWidth<=node.clientWidth;
+    if(fits())continue;
+    node.style.fontSize=min+'px';
+    if(!fits()){
+     // Only genuinely long labels may use two lines; keep whole English words.
+     node.style.whiteSpace='normal';
+     node.style.textWrap='balance';
+     node.style.overflowWrap='break-word';
+     continue;
+    }
+    let lo=min,hi=max;
+    for(let i=0;i<10;i++){
+     const mid=(lo+hi)/2;
+     node.style.fontSize=mid+'px';
+     if(fits())lo=mid;else hi=mid;
+    }
+    node.style.fontSize=Math.floor(lo*10)/10+'px';
+   }
+  };
+  fit();
+  const observer=typeof ResizeObserver==='undefined'?null:new ResizeObserver(()=>{if(box.clientWidth!==lastWidth)fit();});
+  observer?.observe(box);
+  window.addEventListener('resize',fit);
+  document.fonts?.ready.then(()=>{if(!stopped)fit();});
+  return()=>{stopped=true;observer?.disconnect();window.removeEventListener('resize',fit);};
+ },[en,ja]);
+ return <div ref={label} style={{flex:'1 1 0',minWidth:0}}><strong>{en}</strong><small>{ja}</small></div>;
+}
 function Spotlight(){
  const [index,setIndex]=useState(0);
  const visible=useVisibility();
@@ -62,7 +112,7 @@ function Spotlight(){
    <div className="tp-promo-country-top"><span>197 COUNTRIES · ONE WORLD</span><span>{String(index+1).padStart(2,'0')} / {promoCountries.length}</span></div>
    <div className="tp-promo-country-name">
     <span className="tp-promo-flag"><span aria-hidden="true">{String.fromCodePoint(...iso.toUpperCase().split('').map(c=>127397+c.charCodeAt(0)))}</span><img src={flag.replace('/w80/','/w320/')} alt={ja+'の国旗'} onError={e=>{e.currentTarget.hidden=true;}}/></span>
-    <div><strong>{en}</strong><small>{ja}</small></div>
+    <FittedCountryName en={en} ja={ja}/>
    </div>
    {source&&<a className="tp-promo-credit" href={source} target="_blank" rel="noreferrer">{credit} · {license}</a>}
    <img className="tp-promo-corner-character" src={base+'mascots/globie.webp'} alt="" draggable="false"/>
