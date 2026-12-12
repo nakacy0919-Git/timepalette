@@ -1,0 +1,34 @@
+import {createCipheriv,createDecipheriv,createHmac,randomBytes,randomUUID} from 'node:crypto';
+import {isIP} from 'node:net';
+import {GetObjectCommand,PutObjectCommand,DeleteObjectCommand,ListObjectsV2Command} from '@aws-sdk/client-s3';
+import {createMediaClient,liveEnabled} from '../lib/r2-live-media.js';
+const root='creator-team/v1/',bucket='timepalette-public-webp',uuid=/^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/i;
+const fault=(status,message)=>Object.assign(new Error(message),{status});
+const check=(v,status,msg)=>{if(!v)throw fault(status,msg);};
+const secret=()=>String(process.env.MISSION_CREATOR_CF_API_SECRET||'');
+function key(){return createHmac('sha256',secret()).update('creator-team-encryption-v1').digest();}
+function seal(x){const iv=randomBytes(12),cipher=createCipheriv('aes-256-gcm',key(),iv);const body=Buffer.concat([cipher.update(JSON.stringify(x),'utf8'),cipher.final()]);return Buffer.concat([iv,cipher.getAuthTag(),body]);}
+function unseal(b){const d=createDecipheriv('aes-256-gcm',key(),b.subarray(0,12));d.setAuthTag(b.subarray(12,28));return JSON.parse(Buffer.concat([d.update(b.subarray(28)),d.final()]).toString('utf8'));}
+const storageKey=(state,id)=>root+state+'/'+id+'.bin';
+async function get(c,k){const r=await c.send(new GetObjectCommand({Bucket:bucket,Key:k}));check(Number(r.ContentLength)<=400000,502,'データが大きすぎます。');return unseal(Buffer.from(await r.Body.transformToByteArray()));}
+async function put(c,k,data,once=false){await c.send(new PutObjectCommand({Bucket:bucket,Key:k,Body:seal(data),ContentType:'application/octet-stream',CacheControl:'no-store',...(once?{IfNoneMatch:'*'}:{})}));}
+async function list(c,prefix,token,limit=12){const r=await c.send(new ListObjectsV2Command({Bucket:bucket,Prefix:root+prefix+'/',MaxKeys:limit,...(token?{ContinuationToken:token}:{})}));return {keys:(r.Contents||[]).map(x=>x.Key).filter(x=>x.endsWith('.bin')),next:r.NextContinuationToken||''};}
+function fields(p){const field=(k,n)=>String(p[k]||'').trim().replace(/[\u0000-\u001f<>]/g,'').slice(0,n);const name=field('name',60),country=field('country',80);check(name.length>=2&&country&&p.consent===true,400,'名前・国・掲載同意を確認してください。');let website='';if(p.website){try{const u=new URL(String(p.website));check(u.protocol==='https:'&&!u.username&&!u.password&&u.href.length<=500,400,'プロフィールURLはHTTPSにしてください。');website=u.href;}catch{throw fault(400,'プロフィールURLはHTTPSにしてください。');}}
+ const photo=String(p.photo||'');if(photo){check(photo.length<=200000&&/^[A-Za-z0-9+/]+={0,2}$/.test(photo),400,'写真は150KB以下のWebPにしてください。');const b=Buffer.from(photo,'base64');check(b.length>=20&&b.length<=150000&&b.toString('ascii',0,4)==='RIFF'&&b.toString('ascii',8,12)==='WEBP',400,'写真の形式を確認してください。');}
+ return {name,country,school:field('school',100),bio:field('bio',400),website,photo,consent:true};}
+async function admin(session){check(typeof session==='string'&&/^[a-f0-9]{64}$/i.test(session),401,'管理者ログインが必要です。');const url=String(process.env.MISSION_CREATOR_CF_API_URL||'').replace(/\/$/,'');check(/^https:\/\/timepalette-mission-api\.timepalette-images\.workers\.dev$/.test(url)&&secret().length>=48,503,'管理者認証を利用できません。');const r=await fetch(url+'/private',{method:'POST',headers:{'Content-Type':'application/json','X-TP-Bridge':secret()},body:JSON.stringify({action:'listTeachers',session}),signal:AbortSignal.timeout(10000),redirect:'error'});const b=await r.json();check(r.ok&&b.ok===true,403,'管理者権限が必要です。');}
+function origin(req){const host=String(req.headers.host||'');check(['timepalette.pic-speak-story.com','timepalette.vercel.app'].includes(host)&&req.headers.origin==='https://'+host,403,'公式サイトから操作してください。');}
+async function quota(c,ip){const date=new Date().toISOString().slice(0,10),digest=createHmac('sha256',secret()).update('creator-team-quota|'+ip).digest('hex');for(let i=0;i<3;i++){try{await put(c,root+'quota/'+date+'/'+digest+'-'+i+'.bin',{date},true);return;}catch(e){if(![409,412].includes(e?.$metadata?.httpStatusCode))throw e;}}throw fault(429,'本日の申請回数上限です。');}
+export default async function handler(req,res){res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');let c;
+ try{check(liveEnabled()&&secret().length>=48,503,'チーム登録サービスは準備中です。');c=createMediaClient();
+  if(req.method==='GET'){const cursor=String(req.query?.cursor||'');check(cursor.length<=2048,400,'ページを確認してください。');const page=await list(c,'approved',cursor,12);const members=await Promise.all(page.keys.map(k=>get(c,k)));return res.status(200).json({ok:true,members:members.filter(x=>x.status==='approved'&&x.consent===true).map(({id,name,country,school,bio,website,photo})=>({id,name,country,school,bio,website,photo})),next:page.next});}
+  check(req.method==='POST',405,'POST only');origin(req);const b=req.body;check(b&&typeof b==='object'&&!Array.isArray(b)&&JSON.stringify(b).length<=210000,400,'入力サイズを確認してください。');
+  if(b.action==='apply'){check(!b.trap,400,'入力内容を確認してください。');const profile=fields(b);const ip=String(req.headers['x-vercel-forwarded-for']||req.headers['x-forwarded-for']||'').trim();check(isIP(ip),403,'投稿元を確認できません。');await quota(c,ip);const id=randomUUID();await put(c,storageKey('pending',id),{...profile,id,status:'pending',createdAt:new Date().toISOString()},true);return res.status(201).json({ok:true,id});}
+  await admin(b.session);
+  if(b.action==='list'){const cursor=String(b.cursor||'');check(cursor.length<=2048,400,'ページを確認してください。');const page=await list(c,'pending',cursor,12);const applications=await Promise.all(page.keys.map(k=>get(c,k)));return res.status(200).json({ok:true,applications,next:page.next});}
+  check(uuid.test(String(b.id||'')),400,'申請IDを確認してください。');const id=b.id;
+  if(b.action==='approve'||b.action==='reject'){const pending=await get(c,storageKey('pending',id));check(pending.status==='pending'&&pending.consent===true,409,'申請状態を確認してください。');if(b.action==='approve'){await put(c,storageKey('approved',id),{...pending,status:'approved'},true);}await c.send(new DeleteObjectCommand({Bucket:bucket,Key:storageKey('pending',id)}));return res.status(200).json({ok:true});}
+  if(b.action==='remove'){await c.send(new DeleteObjectCommand({Bucket:bucket,Key:storageKey('approved',id)}));return res.status(200).json({ok:true});}
+  throw fault(400,'操作を確認してください。');
+ }catch(e){const status=e.status||503;return res.status(status).json({ok:false,error:e.status?e.message:'チーム登録サービスに接続できません。'});}finally{c?.destroy?.();}
+}
