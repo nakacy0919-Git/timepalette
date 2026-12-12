@@ -15,12 +15,13 @@ const shapes=feature(worldAtlas,worldAtlas.objects.countries).features;
 const MASCOT_KEY='timepalette.fieldguide.mascot.v1';
 function readMascot(){try{const id=localStorage.getItem(MASCOT_KEY);return id?mascotFor(id).id:'globie';}catch{return 'globie';}}
 
-export default function AdventureFieldMap({countryCode,chapters,completed,active,onSelect}){
- const [scope,setScope]=useState('region');
- const [physical,setPhysical]=useState(false);
+export default function AdventureFieldMap({countryCode,chapters,completed,active,onSelect,compact=false,expanded=false}){
+ const [scope,setScope]=useState(compact?'country':'region');
+ const [physical,setPhysical]=useState(compact);
  const [water,setWater]=useState(true);
  const [labels,setLabels]=useState(true);
  const [selectedFeature,setSelectedFeature]=useState(null);
+ const [detailPage,setDetailPage]=useState('map');
  const uid=useId().replace(/:/g,'');
  const detailed=useDomesticAtlas(physical?countryCode:null);
  const terrain=useDomesticTerrain(physical?countryCode:null);
@@ -50,16 +51,17 @@ export default function AdventureFieldMap({countryCode,chapters,completed,active
  const allDone=s=>s.indices.every(i=>completed.includes(chapters[i].id));
  const stopName=s=>language==='en'?s.labelEn:s.label;
  return <section className="tp-fg-map" aria-label="国内冒険マップ">
-  <header className="tp-fg-map-toolbar">
+  {(!compact||expanded)&&<header className="tp-fg-map-toolbar">
    <div><span>ADVENTURE MAP</span><h4>次の発見へ、旅に出よう</h4></div>
    <div className="tp-fg-map-controls">
     <div role="group" aria-label="地図の種類"><button type="button" aria-pressed={!physical} onClick={()=>setPhysical(false)}>冒険地図</button><button type="button" aria-pressed={physical} onClick={()=>{setPhysical(true);setScope('country');}}>自然地形</button></div>
     <div role="group" aria-label="表示範囲"><button type="button" aria-pressed={scope==='region'} onClick={()=>setScope('region')}>冒険エリア</button><button type="button" aria-pressed={scope==='country'} onClick={()=>setScope('country')}>全国</button></div>
     <button type="button" onClick={()=>setLanguage(v=>v==='ja'?'en':'ja')} aria-label="地名表示を切り替える">{language==='ja'?'EN':'日本語'}</button>
    </div>
-  </header>
-  {physical&&<div className="tp-fg-physical-toggles"><label><input type="checkbox" checked={water} onChange={e=>setWater(e.target.checked)}/> 河川・湖</label><label><input type="checkbox" checked={labels} onChange={e=>setLabels(e.target.checked)}/> 地形の名称</label></div>}
-  <div className="tp-fg-map-viewport">
+  </header>}
+  {compact&&expanded&&<div className="ga-map-pages" role="group" aria-label="地形資料の表示"><button aria-pressed={detailPage==='map'} onClick={()=>setDetailPage('map')}>地図</button><button aria-pressed={detailPage==='features'} onClick={()=>{setPhysical(true);setDetailPage('features');}}>自然地形</button><button aria-pressed={detailPage==='profile'} onClick={()=>{setPhysical(true);setDetailPage('profile');}}>標高断面</button></div>}
+  {physical&&(!compact||expanded&&detailPage==='map')&&<div className="tp-fg-physical-toggles"><label><input type="checkbox" checked={water} onChange={e=>setWater(e.target.checked)}/> 河川・湖</label><label><input type="checkbox" checked={labels} onChange={e=>setLabels(e.target.checked)}/> 地形の名称</label></div>}
+  {(!compact||!expanded||detailPage==='map')&&<div className="tp-fg-map-viewport">
    <svg viewBox={'0 0 '+W+' '+H} aria-label="実際の国の輪郭と学習地点を示す地図">
     <rect width={W} height={H} fill="#dcebf0"/>
     {map.outlines.map((s,i)=><path key={i} d={s.d} fill={s.name===profile.atlasName?'#d3e3c7':'#e8e9df'} stroke="#a6b9b3" strokeWidth=".8" vectorEffect="non-scaling-stroke"/>)}
@@ -77,10 +79,10 @@ export default function AdventureFieldMap({countryCode,chapters,completed,active
     {physical&&<DomesticMapScale projection={map.projection} w={W} h={H}/>}
     <g transform="translate(28 34)" aria-hidden="true"><path d="M0 -10L-5 5L0 2L5 5Z" fill="#365968"/><text y="16" textAnchor="middle" fontSize="10" fill="#365968">N</text></g>
    </svg>
-  </div>
-  <div className="tp-fg-map-stops" aria-label="地図上の学習地点">{map.pins.map((s,i)=><button key={s.id} type="button" onClick={()=>select(s)} aria-current={current.id===s.id?'location':undefined}><span className="tp-fg-stop-number">{allDone(s)?'✓':i+1}</span><span><strong>{stopName(s)}</strong><small>{s.indices.filter(i=>completed.includes(chapters[i].id)).length}/{s.indices.length} 章</small></span></button>)}</div>
-  <footer className="tp-fg-map-footer"><label>冒険キャラクター（{MASCOTS.length}種類） <select value={mascot} onChange={e=>setCharacter(e.target.value)}>{MASCOTS.map(m=><option key={m.id} value={m.id}>{m.label}</option>)}</select></label><span>現在の学習地点：{stopName(current)}</span></footer>
-  {physical&&<FieldGuidePhysicalPanel key={countryCode} countryCode={countryCode} data={detailed} terrain={terrain} pins={map.pins} current={current} selectedFeature={selectedFeature} onSelectFeature={setSelectedFeature} language={language}/>}
-  <p className="tp-fg-map-source">地図：Natural Earth（{physical&&detailed?"1:10m 国土輪郭":"World Atlas 1:110m"}）。地点は概略位置、破線は学習順であり実際の道路・移動経路ではありません。<a href="https://www.naturalearthdata.com/" target="_blank" rel="noreferrer">地図出典</a>{stops.filter(s=>s.source).map(s=><a key={s.id} href={s.source} target="_blank" rel="noreferrer"> · {s.label}の位置資料</a>)}</p>
+  </div>}
+  {!compact&&<div className="tp-fg-map-stops" aria-label="地図上の学習地点">{map.pins.map((s,i)=><button key={s.id} type="button" onClick={()=>select(s)} aria-current={current.id===s.id?'location':undefined}><span className="tp-fg-stop-number">{allDone(s)?'✓':i+1}</span><span><strong>{stopName(s)}</strong><small>{s.indices.filter(i=>completed.includes(chapters[i].id)).length}/{s.indices.length} 章</small></span></button>)}</div>}
+  {(!compact||expanded&&detailPage==='map')&&<footer className="tp-fg-map-footer"><label>冒険キャラクター（{MASCOTS.length}種類） <select value={mascot} onChange={e=>setCharacter(e.target.value)}>{MASCOTS.map(m=><option key={m.id} value={m.id}>{m.label}</option>)}</select></label><span>現在の学習地点：{stopName(current)}</span></footer>}
+  {physical&&(!compact||expanded&&detailPage!=='map')&&<FieldGuidePhysicalPanel key={countryCode} countryCode={countryCode} data={detailed} terrain={terrain} pins={map.pins} current={current} selectedFeature={selectedFeature} onSelectFeature={setSelectedFeature} language={language} view={compact?detailPage:'all'}/>}
+  {(!compact||expanded&&detailPage==='map')&&<p className="tp-fg-map-source">地図：Natural Earth（{physical&&detailed?"1:10m 国土輪郭":"World Atlas 1:110m"}）。地点は概略位置、破線は学習順であり実際の道路・移動経路ではありません。<a href="https://www.naturalearthdata.com/" target="_blank" rel="noreferrer">地図出典</a>{stops.filter(s=>s.source).map(s=><a key={s.id} href={s.source} target="_blank" rel="noreferrer"> · {s.label}の位置資料</a>)}</p>}
  </section>;
 }
