@@ -50,12 +50,17 @@ import {
 
 const WorldExplorer3D = lazy(() => import('./components/world-learning/WorldExplorer3D.jsx'));
 const ThemeSongPage = lazy(() => import('./components/theme-song/ThemeSongPage.jsx'));
+const GuidedAdventure = lazy(() => import('./components/world-learning/GuidedAdventure.jsx'));
 const WorldGameHub = lazy(() => import('./components/world-games/WorldGameHub.jsx'));
 
 // Keep the learning implementation intact until the public launch is approved.
 const ADVENTURE_PUBLIC = false;
 
-function AdventureComingSoon({onClose}) {
+function AdventureComingSoon({onClose,onPreview}) {
+  const [showPin,setShowPin]=useState(false);
+  const [pin,setPin]=useState('');
+  const [error,setError]=useState('');
+  const unlock=e=>{e.preventDefault();if(pin==='9999'){onPreview();}else{setError('コードが正しくありません。');setPin('');}};
   const ref=useRef(null);
   useEffect(()=>{const dialog=ref.current;if(dialog&&!dialog.open)dialog.showModal();return()=>{if(dialog?.open)dialog.close();};},[]);
   return <dialog ref={ref} aria-labelledby="tp-adventure-soon-title" aria-describedby="tp-adventure-soon-description" onCancel={e=>{e.preventDefault();onClose();}} onClick={e=>{if(e.target===e.currentTarget)onClose();}} className="fixed inset-0 m-auto w-[calc(100%-32px)] max-w-[460px] rounded-3xl border border-[#d8bd83]/70 bg-[#112d46] p-0 text-white shadow-2xl backdrop:bg-slate-950/70 backdrop:backdrop-blur-sm">
@@ -65,6 +70,7 @@ function AdventureComingSoon({onClose}) {
       <h2 id="tp-adventure-soon-title" className="text-3xl font-bold tracking-tight">World Adventure</h2>
       <p className="mt-4 text-xl font-bold text-[#f1d9a4]">近日公開</p>
       <p id="tp-adventure-soon-description" className="mt-3 text-sm leading-relaxed text-slate-200">現在開発中です。<br/>世界を冒険しながら、もっと深く学べる新しい学習体験を準備しています。</p>
+      {showPin?<form onSubmit={unlock} className="mt-5 flex flex-col gap-2"><label htmlFor="tp-adventure-pin" className="text-xs text-slate-200">開発確認コード</label><input id="tp-adventure-pin" type="password" inputMode="numeric" autoComplete="off" maxLength={4} value={pin} onChange={e=>{setPin(e.target.value.replace(/[^0-9]/g,''));setError('');}} className="rounded-lg border border-white/30 bg-white px-3 py-2 text-center text-slate-900"/><button type="submit" disabled={pin.length!==4} className="min-h-11 rounded-lg bg-white/15 px-3 font-bold disabled:opacity-40">開発画面を開く</button><small role="status" className="text-amber-200">{error}</small></form>:<button type="button" onClick={()=>setShowPin(true)} className="mt-5 text-xs text-slate-300 underline underline-offset-4">開発確認用</button>}
       <button type="button" autoFocus onClick={onClose} className="mt-7 min-h-12 w-full rounded-xl bg-[#e8d09a] px-5 py-3 text-sm font-bold text-[#112d46] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">閉じる</button>
     </div>
   </dialog>;
@@ -239,6 +245,8 @@ export default function App() {
         case 'worldGames':
           return <Suspense fallback={<div role="status" className="p-8 text-center">World Gamesを読み込み中…</div>}><WorldGameHub key={initialGameMode||'default'} initialMode={initialGameMode} onBackHome={goHome}/></Suspense>;
 
+        case 'adventurePreview':
+          return <Suspense fallback={<div role="status" className="p-8 text-center">学習画面を読み込み中…</div>}><GuidedAdventure onBackHome={goHome}/></Suspense>;
         case 'explore':
           return (
             <ExploreWorld onBackHome={goHome} initialShowJourney={initialShowJourney} onDismissJourney={()=>setInitialShowJourney(false)}/>
@@ -302,7 +310,7 @@ export default function App() {
     };
 
   const isFullWidth =
-    activeTab === 'themeSong' || activeTab === 'home' || activeTab === 'worldGames' || activeTab === 'worldExplorer3D' ||
+    activeTab === 'themeSong' || activeTab === 'home' || activeTab === 'worldGames' || activeTab === 'worldExplorer3D' || activeTab === 'adventurePreview' ||
     activeTab ===
       'explore';
 
@@ -349,7 +357,7 @@ export default function App() {
           {renderContent()}
         </main>
 
-        {showAdventureNotice&&<AdventureComingSoon onClose={()=>setShowAdventureNotice(false)}/>}
+        {showAdventureNotice&&<AdventureComingSoon onClose={()=>setShowAdventureNotice(false)} onPreview={()=>{setShowAdventureNotice(false);navigateTo('adventurePreview');}}/>}
       </div>
     </BgmProvider>
   );
