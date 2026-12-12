@@ -201,12 +201,12 @@ await invoke('guestSubmit',{...guestRequest,question:{...guestRequest.question,i
 await invoke('guestSubmit',{...guestRequest,question:{...guestRequest.question,choices:['B','B','D']}},400);
 const guest=(await invoke('guestSubmit',guestRequest)).data;
 assert.equal(guest.status,'submitted');
-assert.equal((await invoke('bootstrap',{session:teacher})).data.questions.some(q=>q.id===guest.questionId),false);
+assert.equal((await invoke('bootstrap',{session:videoTeacher})).data.questions.some(q=>q.id===guest.questionId),false);
 const pending=(await invoke('bootstrap',{session:admin})).data.questions.find(q=>q.id===guest.questionId);
 assert.equal(pending.authorName,'Guest Teacher');assert.equal(pending.authorProfile.teamConsent,true);
 assert.equal(pending.authorProfileVerified,false);
-await invoke('getMedia',{session:teacher,questionId:guest.questionId,slot:1},403);
-await invoke('setPublication',{session:teacher,questionId:guest.questionId,mode:'publish',rightsConfirmed:true},403);
+await invoke('getMedia',{session:videoTeacher,questionId:guest.questionId,slot:1},403);
+await invoke('setPublication',{session:videoTeacher,questionId:guest.questionId,mode:'publish',rightsConfirmed:true},403);
 let guestPublic=await worker.fetch(new Request('https://fake/public/image?questionId='+guest.questionId+'&slot=1'),env);
 assert.equal(guestPublic.status,404);
 await invoke('reviewQuestion',{session:admin,questionId:guest.questionId,status:'approved'});
