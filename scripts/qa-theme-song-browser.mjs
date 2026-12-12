@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 const browser=await chromium.launch({headless:true,args:['--autoplay-policy=no-user-gesture-required']});
 const report=[];
 try{
- for(const [name,width,height,mobile] of [['desktop',1440,900,false],['phone',390,844,true]]){
+ for(const [name,width,height,mobile] of [['desktop',1440,900,false],['phone',390,844,true],['compact-phone',360,640,true],['tablet',820,1180,false]]){
   const page=await browser.newPage({viewport:{width,height},isMobile:mobile,hasTouch:mobile,deviceScaleFactor:1});
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.addInitScript(()=>{sessionStorage.setItem('timepalette_opening_seen_v1','true');});
@@ -29,13 +29,23 @@ try{
   assert.equal(await page.locator('.tp-promo-world-message strong').textContent(),'197');
   const geometry=await page.evaluate(()=>{
    const q=s=>document.querySelector(s).getBoundingClientRect();
-   const p=q('.tp-song-player'),b=q('.tp-song-play'),home=q('.tp-song-back'),full=q('.tp-song-fullscreen'),lyrics=q('.tp-song-lyrics'),title=q('.tp-song-title');
+   const p=q(matchMedia('(max-width:650px) and (orientation:portrait)').matches?'.tp-song-transport':'.tp-song-player'),b=q('.tp-song-play'),home=q('.tp-song-back'),full=q('.tp-song-fullscreen'),lyrics=q('.tp-song-lyrics'),title=q('.tp-song-title');
    return {playCenterError:Math.abs((p.left+p.right-b.left-b.right)/2),homeLeft:home.left,fullRight:innerWidth-full.right,lyricsRight:lyrics.right,viewport:innerWidth,titleTop:title.top,headerHeight:q('.tp-song-header').height};
   });
   assert.ok(geometry.playCenterError<2,JSON.stringify(geometry));
   assert.ok(geometry.homeLeft<30&&geometry.fullRight<30&&geometry.headerHeight===0,JSON.stringify(geometry));
   assert.ok(geometry.lyricsRight<=geometry.viewport+.5,JSON.stringify(geometry));
   assert.ok(geometry.titleTop<30,JSON.stringify(geometry));
+  const portrait=await page.evaluate(()=>{
+   const q=s=>document.querySelector(s).getBoundingClientRect();
+   const t=q('.tp-song-title'),v=q('.tp-song-visual'),c=q('.tp-song-cover'),l=q('.tp-song-lyrics'),p=q('.tp-song-transport');
+   return {titleBottom:t.bottom,visualTop:v.top,cardWidth:c.width,cardHeight:c.height,visualBottom:v.bottom,lyricsTop:l.top,lyricsHeight:l.height,lyricsBottom:l.bottom,transportTop:p.top,transportBottom:p.bottom,height:innerHeight};
+  });
+  if(mobile){
+   assert.ok(portrait.visualTop>=portrait.titleBottom-1&&portrait.lyricsTop>=portrait.visualBottom-1&&portrait.transportTop>=portrait.lyricsBottom-1,JSON.stringify(portrait));
+   assert.ok(portrait.cardWidth>width*.68&&portrait.cardHeight>95&&portrait.lyricsHeight>125&&portrait.transportBottom<=height+1,JSON.stringify(portrait));
+   assert.ok(await page.locator('.tp-song-mobile-worldline').isVisible());
+  }else{assert.equal(await page.locator('.tp-song-mobile-worldline').isVisible(),false);}
   await page.getByRole('button',{name:'全画面',exact:true}).click();
   await page.getByRole('button',{name:'全画面を終了',exact:true}).waitFor();
   assert.equal(await page.getByRole('button',{name:'ホーム',exact:true}).count(),0);
@@ -69,7 +79,7 @@ try{
   await page.locator('.tp-song-player audio').evaluate(a=>{a.currentTime=0;});
   await page.waitForFunction(()=>document.querySelector('.tp-song-lines').scrollTop<2);
   assert.deepEqual(errors,[]);
-  report.push({name,actualDuration,initial,mid,expanded,errors,initialCountry,spotlightChanged:true,photoTiles:mobile?44:70,geometry,fullscreenHomeHidden:true});
+  report.push({name,actualDuration,initial,mid,expanded,errors,initialCountry,spotlightChanged:true,photoTiles:mobile?44:70,geometry,portrait,fullscreenHomeHidden:true});
   await page.close();
  }
  console.log('KARAOKE_BROWSER_QA='+JSON.stringify(report));

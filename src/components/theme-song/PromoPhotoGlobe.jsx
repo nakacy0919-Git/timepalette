@@ -37,7 +37,16 @@ export default memo(PromoPhotoGlobe);
 function Spotlight(){
  const [index,setIndex]=useState(0);
  const visible=useVisibility();
- useEffect(()=>{if(!visible)return;const id=setInterval(()=>setIndex(i=>(i+1)%promoCountries.length),spotlightMs);return()=>clearInterval(id);},[visible]);
+ useEffect(()=>{
+  if(!visible)return;
+  let stopped=false;
+  const next=(index+1)%promoCountries.length;
+  const img=new Image();
+  img.src=base+promoCountries[next][3].replace(/^\//,'');
+  const ready=img.decode?img.decode().catch(()=>{}):Promise.resolve();
+  const id=setTimeout(()=>{ready.then(()=>{if(!stopped)setIndex(next);});},spotlightMs);
+  return()=>{stopped=true;clearTimeout(id);};
+ },[index,visible]);
  useEffect(()=>{
   for(let step=1;step<=2;step++){
    const next=new Image();next.src=base+promoCountries[(index+step)%promoCountries.length][3].replace(/^\//,'');
