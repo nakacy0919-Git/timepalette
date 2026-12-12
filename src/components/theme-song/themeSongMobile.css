@@ -138,3 +138,52 @@
  .tp-song-promo .tp-song-layout{grid-template-rows:145px 180px auto}
 }
 @media(prefers-reduced-motion:reduce){.tp-song-promo .tp-promo-country{animation:none!important}}
+
+/* iPad / touch tablets: prevent WebKit text inflation and allow every lyric
+   row to grow with its actual wrapped text. Desktop and phone styles unchanged. */
+@media (min-width:651px) and (max-width:1400px) and (hover:none) and (pointer:coarse){
+ .tp-song-promo{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+ .tp-song-promo .tp-song-lyrics{min-width:0;min-height:0}
+ .tp-song-promo .tp-song-lines{display:block;min-height:0;overflow-y:auto;padding:4px 5px;scrollbar-gutter:auto}
+ .tp-song-promo .tp-song-karaoke-line{
+  box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+  align-items:center;gap:clamp(8px,1vw,14px);height:auto;min-height:0;
+  padding:7px 9px;margin:0 0 4px;line-height:normal;
+ }
+ .tp-song-promo .tp-song-karaoke-line.is-new-stanza{margin-top:10px}
+ .tp-song-promo .tp-song-line p{
+  min-width:0;max-width:100%;height:auto;margin:0;white-space:normal;
+  overflow-wrap:break-word;word-break:normal;line-height:1.35;
+ }
+ .tp-song-promo .tp-song-line p[lang=en]{font-size:clamp(14px,1.42vw,20px)}
+ .tp-song-promo .tp-song-line p[lang=ja]{font-size:clamp(12px,1.16vw,16px)}
+ .tp-song-promo .tp-song-lyric-text{display:block;width:100%;line-height:inherit;white-space:inherit;overflow-wrap:inherit;word-break:inherit}
+ .tp-song-promo .tp-song-lyric-gold{font:inherit;line-height:inherit;white-space:inherit;overflow-wrap:inherit;word-break:inherit}
+ .tp-song-promo .tp-song-lyrics.is-large .tp-song-line p[lang=en]{font-size:clamp(22px,2.65vw,35px)}
+ .tp-song-promo .tp-song-lyrics.is-large .tp-song-line p[lang=ja]{font-size:clamp(16px,1.85vw,25px)}
+ .tp-song-promo .tp-promo-country-name{left:5%;right:15%;bottom:9%;gap:8px;align-items:center}
+ .tp-song-promo .tp-promo-flag{width:clamp(44px,5.1vw,72px)}
+ .tp-song-promo .tp-promo-country-name>div{flex:1 1 0;min-width:0;container-type:inline-size}
+ .tp-song-promo .tp-promo-country-name strong{
+  font-size:clamp(19px,2.45vw,34px);line-height:1.08;letter-spacing:-.025em;
+  white-space:normal;word-break:normal;overflow-wrap:normal;text-wrap:balance;
+ }
+ @supports (font-size:1cqi){
+  .tp-song-promo .tp-promo-country-name strong{font-size:clamp(13px,12cqi,34px)}
+ }
+ .tp-song-promo .tp-promo-country-name small{font-size:clamp(11px,1.3vw,17px);line-height:1.25;overflow-wrap:anywhere;margin-top:4px}
+ .tp-song-promo .tp-promo-country-top{gap:6px;inset:9px 10px auto;font-size:clamp(9px,.95vw,12px);letter-spacing:.075em}
+ .tp-song-promo .tp-promo-country-top>span:last-child{flex:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+}
+@media (min-width:651px) and (max-width:1400px) and (hover:none) and (pointer:coarse) and (orientation:landscape){
+ .tp-song-promo .tp-song-layout{width:86%;margin-left:auto;margin-right:0;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:12px}
+ .tp-song-promo .tp-song-player,.tp-song-promo .tp-song-lyrics{padding:clamp(10px,1.2vw,16px)}
+ .tp-song-promo .tp-promo-world-message{width:13%;left:2%}
+ .tp-song-promo .tp-promo-world-message strong{font-size:clamp(55px,7vw,100px)}
+}
+@media (min-width:651px) and (max-width:1000px) and (hover:none) and (pointer:coarse) and (orientation:portrait){
+ .tp-song-promo .tp-song-layout{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:10px}
+ .tp-song-promo .tp-song-karaoke-line{grid-template-columns:minmax(0,1fr);gap:3px;align-items:start}
+ .tp-song-promo .tp-song-line p[lang=en]{font-size:17px}
+ .tp-song-promo .tp-song-line p[lang=ja]{font-size:13px}
+}
