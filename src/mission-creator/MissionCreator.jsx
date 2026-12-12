@@ -248,7 +248,7 @@ function QuestionPreview({ form, photos }) {
 }
 
 
-function QuizCreatorWizard({form,setForm,photos,onPhoto,onSave,onSubmit,onCancel,busy,demo,error,saveStage,individual,guest=false,initialStep=0,initialRights=false}){
+function QuizCreatorWizard({form,setForm,photos,onPhoto,onSave,onSubmit,onCancel,busy,demo,error,saveStage,individual,guest=false,guestEnabled=false,initialStep=0,initialRights=false}){
  const [step,setStep]=useState(initialStep),[english,setEnglish]=useState(false),[rights,setRights]=useState(initialRights),[checking,setChecking]=useState(false);
  const t=(ja,en)=>english?en:ja;
  const labels=[t('基本情報','Country & level'),t('写真','Photo'),t('4択問題','Quiz'),t('解説','Explanation'),t('確認・提出','Review & submit')];
@@ -257,7 +257,7 @@ function QuizCreatorWizard({form,setForm,photos,onPhoto,onSave,onSubmit,onCancel
  const levels=form.learning?.levels||[];
  const answers=[form.answer,...form.choices].map(x=>String(x||'').trim());
  const photoReady=!!photos[1]?.preview||!!form.media?.some(m=>Number(m.slot)===1);
- const checks=[!!form.countryIso&&levels.length>0,photoReady&&rights,!!form.prompt.trim()&&answers.every(Boolean)&&new Set(answers.map(x=>x.toLocaleLowerCase())).size===4,!!form.notes.trim(),!form.authorProfile?.consent||!!form.authorProfile?.name?.trim()];
+ const checks=[!!form.countryIso&&levels.length>0,photoReady&&rights,!!form.prompt.trim()&&answers.every(Boolean)&&new Set(answers.map(x=>x.toLocaleLowerCase())).size===4,!!form.notes.trim(),guest&&guestEnabled?String(form.authorProfile?.name||'').trim().length>=2:!form.authorProfile?.consent||!!form.authorProfile?.name?.trim()];
  const ready=checks.every(Boolean);
  const go=n=>{setStep(n);window.scrollTo({top:0,behavior:'auto'});};
  const pick=async(slot,file)=>{setChecking(true);setRights(false);try{await onPhoto(slot,file);}finally{setChecking(false);}};
@@ -293,7 +293,16 @@ function QuizCreatorWizard({form,setForm,photos,onPhoto,onSave,onSubmit,onCancel
    </>}
    {step===4&&<>
     <QuestionPreview form={form} photos={photos}/>
-    {individual?<fieldset className="mc-stack" style={{border:'1px solid #dbeafe',borderRadius:12,padding:14}}><legend>{t('作成者紹介（任意）','Creator credit (optional)')}</legend>
+    {guest&&guestEnabled?<fieldset className="mc-stack" style={{border:'1px solid #dbeafe',borderRadius:12,padding:14}}><legend>{t('作成者情報','Creator details')}</legend>
+    <p className="mc-hint">{t('管理者が確認するための情報です。公開は任意で、承認後にのみ行います。メールアドレス・電話番号は入力しないでください。','For administrator review. Public credit is optional and requires approval. Do not enter email addresses or phone numbers.')}</p>
+    <label>{t('お名前・ニックネーム（必須）','Name or nickname (required)')}<input maxLength={60} value={form.authorProfile?.name||''} onChange={e=>profile('name',e.target.value)} required/></label>
+    <label>{t('学校・団体（任意）','School / organization (optional)')}<input maxLength={100} value={form.authorProfile?.school||''} onChange={e=>profile('school',e.target.value)}/></label>
+    <label>{t('国・地域（任意）','Country / region (optional)')}<input maxLength={80} value={form.authorProfile?.region||''} onChange={e=>profile('region',e.target.value)}/></label>
+    <label>{t('紹介文（任意）','Short bio (optional)')}<textarea maxLength={450} rows={2} value={form.authorProfile?.bio||''} onChange={e=>profile('bio',e.target.value)}/></label>
+    <label>{t('公開プロフィールURL（任意・HTTPS）','Public profile URL (optional, HTTPS)')}<input type="url" maxLength={500} value={form.authorProfile?.website||''} onChange={e=>profile('website',e.target.value)} placeholder="https://..."/></label>
+    <label style={{display:'flex',gap:8,alignItems:'center'}}><input type="checkbox" style={{width:'auto'}} checked={form.authorProfile?.consent===true} onChange={e=>profile('consent',e.target.checked)}/>{t('この問題で名前・プロフィールを公開することに同意します。','I agree to public credit with this quiz after review.')}</label>
+    <label style={{display:'flex',gap:8,alignItems:'center'}}><input type="checkbox" style={{width:'auto'}} checked={form.authorProfile?.teamConsent===true} onChange={e=>profile('teamConsent',e.target.checked)}/>{t('Global Creator Teamでの紹介にも同意します（別途管理者確認）。','I also agree to be featured on the Global Creator Team page, subject to separate review.')}</label>
+    </fieldset>:individual?<fieldset className="mc-stack" style={{border:'1px solid #dbeafe',borderRadius:12,padding:14}}><legend>{t('作成者紹介（任意）','Creator credit (optional)')}</legend>
      <label style={{display:'flex',gap:8,alignItems:'center'}}><input type="checkbox" style={{width:'auto'}} checked={form.authorProfile?.consent===true} onChange={e=>profile('consent',e.target.checked)}/>{t('管理者確認後、この問題で名前・プロフィールを公開することに同意します。','I agree to publish my name and profile with this quiz after review.')}</label>
      {form.authorProfile?.consent&&<><label>{t('表示名','Display name')}<input maxLength={60} value={form.authorProfile?.name||''} onChange={e=>profile('name',e.target.value)}/></label><label>{t('学校・団体（任意）','School / organization (optional)')}<input maxLength={100} value={form.authorProfile?.school||''} onChange={e=>profile('school',e.target.value)}/></label><label>{t('国・地域（任意）','Country / region (optional)')}<input maxLength={80} value={form.authorProfile?.region||''} onChange={e=>profile('region',e.target.value)}/></label><label>{t('紹介文（任意）','Short bio (optional)')}<textarea maxLength={450} rows={2} value={form.authorProfile?.bio||''} onChange={e=>profile('bio',e.target.value)}/></label></>}
     </fieldset>:<p className="mc-hint">{guest?t('問題の作成・写真の確認はログイン不要です。提出時にはログインが必要です。','Create and preview without signing in. Sign in when you are ready to submit.'):t('共通PINでは匿名投稿となります。名前付き投稿には個別招待アカウントをご利用ください。','Shared PIN submissions are anonymous. Use an individual invitation account for creator credit.')}</p>}
@@ -305,7 +314,7 @@ function QuizCreatorWizard({form,setForm,photos,onPhoto,onSave,onSubmit,onCancel
    <div className="mc-actions" style={{display:'flex',flexWrap:'wrap',justifyContent:'space-between',gap:10,marginTop:20}}>
     <button className="mc-outline" type="button" disabled={busy||checking} onClick={()=>step?go(step-1):onCancel()}>{step?t('戻る','Back'):t('終了','Exit')}</button>
     {!guest&&<button className="mc-outline" type="button" disabled={busy||checking||demo||!form.prompt.trim()||!form.countryIso||!levels.length||!individual} onClick={onSave}>{t('下書き保存','Save draft')}</button>}
-    {step<4?<button className="mc-primary" type="button" disabled={busy||checking||!checks[step]} onClick={()=>go(step+1)}>{t('次へ','Next')} <ChevronRight size={18}/></button>:<button className="mc-primary" type="button" disabled={busy||checking||demo||!ready} onClick={onSubmit}>{busy?t('処理中…','Submitting…'):guest?t('ログインして提出','Sign in to submit'):t('確認して提出','Submit for review')}</button>}
+    {step<4?<button className="mc-primary" type="button" disabled={busy||checking||!checks[step]} onClick={()=>go(step+1)}>{t('次へ','Next')} <ChevronRight size={18}/></button>:<button className="mc-primary" type="button" disabled={busy||checking||demo||!ready} onClick={()=>onSubmit(rights)}>{busy?t('処理中…','Submitting…'):guest&&!guestEnabled?t('ログインして提出','Sign in to submit'):t('確認して提出','Submit for review')}</button>}
    </div>
   </section>
  </div>;
@@ -751,7 +760,7 @@ function QuestionBank({
          <div className="mc-review-dialog-body"><h3>{authorDetails.authorProfile?.name||authorDetails.authorName||'未登録'}</h3>
          <p>所属：{authorDetails.authorProfile?.school||'未登録'}</p><p>地域：{authorDetails.authorProfile?.region||'未登録'}</p>
          <p style={{whiteSpace:'pre-wrap'}}>{authorDetails.authorProfile?.bio||'紹介文は登録されていません。'}</p>
-         <small>公開同意：{authorDetails.authorProfile?.consent?'あり':'未確認'}・本番公開確認：{authorDetails.authorProfileVerified?'済み':'未確認'}</small></div>
+         <small>公開同意：{authorDetails.authorProfile?.consent?'あり':'未確認'}・本番公開確認：{authorDetails.authorProfileVerified?'済み':'未確認'}</small>{user?.role==='admin'&&<><p>チーム掲載同意：{authorDetails.authorProfile?.teamConsent?'あり':'なし／未確認'}</p><p>プロフィールURL：{authorDetails.authorProfile?.website||'未登録'}</p></>}</div>
        </section></div>}
        {visible.length > 200 && (
          <p className="mc-hint">
@@ -834,8 +843,11 @@ export default function MissionCreator() {
     return '';
   });
   const [cloudflare, setCloudflare] = useState(null);
+  const [guestEnabled,setGuestEnabled]=useState(false);
+  const [receipt,setReceipt]=useState(null);
+  const guestPendingRef=useRef(false);
   useEffect(()=>{let cancelled=false;fetch('/api/mission-backend',{cache:'no-store'})
-    .then(r=>r.json()).then(d=>{if(!cancelled)setCloudflare(d.backend==='cloudflare');})
+    .then(r=>r.json()).then(d=>{if(!cancelled){setCloudflare(d.backend==='cloudflare');setGuestEnabled(d.guestSubmission===true);}})
     .catch(()=>{if(!cancelled)setCloudflare(false);});return()=>{cancelled=true;};},[]);
   const [user, setUser] = useState(null);
   const [demo, setDemo] = useState(false);
@@ -1229,14 +1241,26 @@ export default function MissionCreator() {
     catch{/* error displayed by act */}
   };
   const setManual=async(countryIso,domain,count)=>{try{await act('setProgress',{countryIso,domain,manualDone:Number(count)});await reload();}catch{/* shown */}};
+  const submitGuest=async(rightsConfirmed)=>{
+    if(!guestEnabled||guestPendingRef.current||!photos[1]?.blob||!rightsConfirmed)return;
+    guestPendingRef.current=true;setBusy(true);setError('');setSaveStage('写真付き問題を提出しています…');
+    try{
+      const country=countries.find(c=>c.iso===form.countryIso);
+      const {id,countries:ignored,...question}=form;
+      const result=await creatorRequest('guestSubmit',{question:{...question,countryName:country?.name||country?.nameJa||form.countryName||form.countryIso},base64:await blobToBase64(photos[1].blob),rightsConfirmed:true});
+      if(result.status!=='submitted'||!result.questionId)throw new Error('提出結果を確認できませんでした。');
+      setReceipt(result.questionId);
+    }catch(e){setError((e?.message||'提出できませんでした。')+' 通信切断の場合は重複投稿を避けるため管理者にご確認ください。');}
+    finally{guestPendingRef.current=false;setBusy(false);setSaveStage('');}
+  };
   const active=demo||user;
   const guestOpen=!active&&!session&&!registrationToken&&!loginRequested;
   const leaveGuest=()=>{if(!form.prompt&&!photos[1]?.preview||window.confirm('未提出の問題は保存されません。ホームに戻りますか？'))window.location.assign('/');};
   return <div className="mc-root">
     {guestOpen?<>
       <header className="mc-header"><div className="mc-header-brand"><Compass size={24}/><strong>TimePalette</strong><span>MISSION CREATOR</span></div><div className="mc-header-user"><button type="button" className="mc-outline" disabled={cloudflare===null} onClick={()=>{setGuestReview(false);setLoginRequested(true);setError('');}}><LockKeyhole size={16}/>先生・管理者ログイン</button></div></header>
-      <main className="mc-main" style={{maxWidth:1040}}><div className="mc-main-heading"><div><div className="mc-eyebrow">OPEN CREATOR · NO LOGIN TO START</div><h1>写真クイズを作ろう</h1><p>ログインせずに問題を作成できます。提出には認証が必要です。画面を閉じると未保存の内容は失われます。</p></div></div>
-      <QuizCreatorWizard form={form} setForm={setForm} photos={photos} onPhoto={pickPhoto} onSubmit={()=>{setGuestReview(true);setLoginRequested(true);setError('');}} onCancel={leaveGuest} busy={busy||cloudflare===null} demo={false} error={error} saveStage={saveStage} individual={false} guest initialStep={guestReview?4:0} initialRights={guestReview}/>
+      <main className="mc-main" style={{maxWidth:1040}}><div className="mc-main-heading"><div><div className="mc-eyebrow">OPEN CREATOR · NO LOGIN TO START</div><h1>写真クイズを作ろう</h1><p>{guestEnabled?'ログイン不要で作成・提出できます。公開は管理者の確認後です。':'ログインせずに作成できます。提出には認証が必要です。'} 画面を閉じると未提出の内容は失われます。</p></div></div>
+      {receipt?<section className="mc-card mc-section" style={{padding:30,textAlign:'center'}}><CheckCircle2 size={44} color="#167a80"/><h2>提出しました / Thank you!</h2><p>管理者が内容と写真の利用条件を確認します。公開までお待ちください。</p><p className="mc-hint" style={{justifyContent:'center',overflowWrap:'anywhere'}}>受付ID：{receipt}</p><button type="button" className="mc-primary" onClick={()=>{setReceipt(null);startNew(true);}}>次の問題を作る / Create another</button> <a className="mc-outline" href="/creator-team.html">Creator Team</a></section>:<QuizCreatorWizard form={form} setForm={setForm} photos={photos} onPhoto={pickPhoto} onSubmit={rights=>guestEnabled?submitGuest(rights):(setGuestReview(true),setLoginRequested(true),setError(''))} onCancel={leaveGuest} busy={busy||cloudflare===null} demo={false} error={error} saveStage={saveStage} individual={false} guest guestEnabled={guestEnabled} initialStep={guestReview?4:0} initialRights={guestReview}/>}
       </main></>:!active ? (session ? <div className="mc-access-wrap"><div role="status" className="mc-card mc-access">前回のログインを確認しています…</div></div> : <Access cloudflare={cloudflare} onLogin={login} onRegister={register} registrationToken={registrationToken} onBack={()=>{setRegistrationToken('');setError('');}} busy={busy||cloudflare===null} error={error} resumeQuiz={guestReview} onGuest={()=>{setLoginRequested(false);setError('');}}/>) : <>
       <header className="mc-header"><div className="mc-header-brand"><Compass size={24}/> <strong>TimePalette</strong><span>MISSION CREATOR</span></div><div className="mc-header-user"><span>{demo?'デモ（保存不可）':`${user.name} ／ ${user.role==='admin'?'管理者':'参加教師'}`}</span><button type="button" className="mc-quiet" onClick={logout}><LogOut size={17}/>終了</button></div></header>
       <div className="mc-app"><aside className="mc-sidebar"><nav>
