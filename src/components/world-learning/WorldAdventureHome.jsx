@@ -96,14 +96,13 @@ export default function WorldAdventureHome({onExploreWorld,onOpenTool,onOpenGame
  useEffect(()=>{const update=()=>setHidden(document.hidden);document.addEventListener("visibilitychange",update);return()=>document.removeEventListener("visibilitychange",update);},[]);
  const select=id=>{if(id==='adventure'){playUiSound('open');onExploreWorld?.();}else onOpenGame?.(id);};
  return <div className="tp-activity-home" data-motion-paused={motionPaused||hidden}>
-  <HomeToolsButton onSelectTool={onOpenTool}/>
   <WorkshopSurvey/>
   <img src={openingBackground} alt="" aria-hidden="true" className="tp-home-background"/>
   <LivingWorld/>
   <div className="tp-home-shade" aria-hidden="true"/>
   <button type="button" className="tp-home-motion-toggle" aria-label={motionPaused?"背景アニメーションを再開":"背景アニメーションを停止"} aria-pressed={motionPaused} onClick={()=>setMotionPaused(v=>!v)}><span aria-hidden="true">{motionPaused?"▶":"Ⅱ"}</span></button>
   <div className="tp-home-content">
-   <div className="tp-home-brand"><img src={timePaletteLogo} alt="TimePalette 世界の冒険学習"/></div>
+   <header className="tp-home-brand tp-home-brand-bar"><img src={timePaletteLogo} alt="TimePalette 世界の冒険学習"/><HomeToolsButton onSelectTool={onOpenTool}/></header>
    <section className="tp-home-hero">
     <div className="tp-home-copy">
      <div className="tp-home-tag"><Globe2 size={15}/> EXPLORE · LEARN · PLAY</div>
