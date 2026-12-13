@@ -58,7 +58,7 @@ export default async function handler(req,res){res.setHeader('Cache-Control','no
  try{check(liveEnabled()&&secret().length>=48,503,'チーム登録サービスは準備中です。');c=createMediaClient();
   if(req.method==='GET'){const cursor=String(req.query?.cursor||'');check(cursor.length<=2048,400,'ページを確認してください。');const size=Number(req.query?.size||11);check([3,5,7,9,11].includes(size),400,'ページサイズを確認してください。');check(!cursor||uuid.test(cursor),400,'ページを再読み込みしてください。');const members=await orderedRoster(c);return res.status(200).json({ok:true,...rosterPage(members,cursor,size)});}
   check(req.method==='POST',405,'POST only');origin(req);const b=req.body;check(b&&typeof b==='object'&&!Array.isArray(b)&&JSON.stringify(b).length<=210000,400,'入力サイズを確認してください。');
-  if(b.action==='apply'){check(!b.trap,400,'入力内容を確認してください。');const profile=fields(b);const ip=String(req.headers['x-vercel-forwarded-for']||req.headers['x-forwarded-for']||'').trim();check(isIP(ip),403,'投稿元を確認できません。');await quota(c,ip);const id=randomUUID(),credential=newEditCredential(id);await put(c,storageKey('pending',id),{...profile,id,status:'pending',editHash:credential.hash,createdAt:new Date().toISOString()},true);return res.status(201).json({ok:true,id,editToken:credential.token});}
+  if(b.action==='apply'){check(!b.trap,400,'入力内容を確認してください。');const profile=fields(b);const ip=String(req.headers['x-vercel-forwarded-for']||req.headers['x-forwarded-for']||'').trim();check(isIP(ip),403,'投稿元を確認できません。');await quota(c,ip);const id=randomUUID(),credential=newEditCredential(id);await put(c,storageKey('pending',id),{...profile,id,status:'pending',editHash:credential.hash,createdAt:new Date().toISOString()},true);return res.status(201).json({ok:true,id,editToken:credential.token,photoSaved:!!profile.photo});}
   if(b.action==='editLoad'||b.action==='editSubmit'){
    check(uuid.test(String(b.id||''))&&typeof b.editToken==='string'&&/^[a-f0-9]{64}$/.test(b.editToken),403,'編集リンクを確認してください。');
    const k=storageKey('approved',b.id);let current;
@@ -68,7 +68,7 @@ export default async function handler(req,res){res.setHeader('Cache-Control','no
    check(b.version===current._etag,409,'プロフィールが更新されています。再読み込みしてください。');
    const profile=fields({...b.profile,photo:b.profile?.photo===undefined?(current.editDraft||current).photo:b.profile.photo});
    await replace(c,k,current,{...current,editDraft:{...profile,submittedAt:new Date().toISOString()}});
-   return res.status(200).json({ok:true,waiting:true});
+   return res.status(200).json({ok:true,waiting:true,photoSaved:!!profile.photo});
   }
   await admin(b.session);
   if(b.action==='adminMembers'){
@@ -95,5 +95,5 @@ export default async function handler(req,res){res.setHeader('Cache-Control','no
   if(b.action==='approve'||b.action==='reject'){const pending=await get(c,storageKey('pending',id));check(pending.status==='pending'&&pending.consent===true,409,'申請状態を確認してください。');if(b.action==='approve'){await put(c,storageKey('approved',id),{...pending,status:'approved'},true);}await c.send(new DeleteObjectCommand({Bucket:bucket,Key:storageKey('pending',id)}));return res.status(200).json({ok:true});}
   if(b.action==='remove'){await c.send(new DeleteObjectCommand({Bucket:bucket,Key:storageKey('approved',id)}));return res.status(200).json({ok:true});}
   throw fault(400,'操作を確認してください。');
- }catch(e){const status=e.status||503;return res.status(status).json({ok:false,error:e.status?e.message:'チーム登録サービスに接続できません。'});}finally{c?.destroy?.();}
+ }catch(e){const status=e.status||503;if(status>=500)console.warn('creator-team storage operation failed',{action:['editLoad','editSubmit','apply','updatePhoto','approveEdit','issueEditLink'].includes(req.body?.action)?req.body.action:'other',status,upstreamStatus:Number(e?.$metadata?.httpStatusCode)||null,errorType:String(e?.name||'Error').replace(/[^a-zA-Z0-9_-]/g,'').slice(0,60)});return res.status(status).json({ok:false,error:e.status?e.message:'チーム登録サービスに接続できません。'});}finally{c?.destroy?.();}
 }
