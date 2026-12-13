@@ -1,3 +1,4 @@
+import {useUiLanguage} from '../../i18n/UiLanguage.jsx';
 import {cloneElement,useEffect,useRef,useState} from 'react';
 import {quizPhotoForPhase} from '../../utils/worldOriginalQuizPhotos.js';
 import {photoAssetUrl,warmShufflePhoto,skipUnavailableShuffleQuestion,settlePhotoState,shuffleIntroReady} from './shuffleIntro.js';
@@ -9,7 +10,8 @@ import {rubySegments} from '../../utils/schoolQuestionBank.js';
 import './shuffleTheater.css';
 
 export default function ShuffleStage({game,setGame,teacher,timer,voiceMode,setVoiceMode,onExit,onFullscreen,full,countryJa,countryEn,countryFlag,domain,questionMedia,reviewMedia,questionPhoto}){
- const q=game.question,english=q.language==='en',tr=(ja,en)=>english?en:ja,review=game.phase==='review';
+ const {phrase:tr}=useUiLanguage();
+ const q=game.question,english=q.language==='en',review=game.phase==='review';
  const hasPhoto=!!questionPhoto?.url,requiresPhoto=hasPhoto||q.photoQuestion===true;
  const [photoState,setPhotoState]=useState(hasPhoto?'pending':requiresPhoto?'error':'ready'),[introElapsed,setIntroElapsed]=useState(false);
  const stageReady=review||shuffleIntroReady(introElapsed,photoState);
