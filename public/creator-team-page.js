@@ -13,7 +13,7 @@ function linkNotice(target,id,token,name){
  const copy=el('button',name+' 先生のリンクをコピー','button secondary');copy.type='button';copy.onclick=async()=>{try{await navigator.clipboard.writeText(input.value);copy.textContent=name+' 先生のリンクをコピーしました';}catch{input.focus();input.select();copy.textContent='選択したリンクをコピーしてください';}};
  box.append(input,copy);target.replaceChildren(box);
 }
-function parseEditLink(value){try{const u=new URL(value.trim());if(u.origin!==location.origin||u.pathname!=='/creator-team.html')return null;const m=u.hash.match(/^#edit=([a-f0-9-]{36})\.([a-f0-9]{64})$/i);return m?{id:m[1].toLowerCase(),editToken:m[2].toLowerCase()}:null;}catch{return null;}}
+function parseEditLink(value){try{const u=new URL(value.trim());if(!['https://timepalette.pic-speak-story.com','https://timepalette.vercel.app'].includes(u.origin)||u.pathname!=='/creator-team.html')return null;const m=u.hash.match(/^#edit=([a-f0-9-]{36})\.([a-f0-9]{64})$/i);return m?{id:m[1].toLowerCase(),editToken:m[2].toLowerCase()}:null;}catch{return null;}}
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
 function profile(m){const root=$('profile-content');root.replaceChildren(avatar(m),el('div',m.role||'Global Creator','role'),el('h2',m.name));for(const s of [m.localName,m.country,m.school,m.bio])if(s)root.append(el('p',s));const href=safeURL(m.website);if(href){const a=el('a','View full profile ↗','button');a.href=href;a.target='_blank';a.rel='noopener noreferrer';root.append(a);}dialog('profile-dialog');}
 function card(m){const e=el('article',undefined,'member'+(m.role==='Project Leader'?' leader':''));e.append(avatar(m),el('div',m.role||'Global Creator','role'),el('h3',m.name));if(m.localName)e.append(el('div',m.localName,'localname'));if(m.country)e.append(el('div',m.country,'region'));if(m.school)e.append(el('div',m.school,'school'));const b=el('button','プロフィール ↗','profile');b.type='button';b.onclick=()=>profile(m);e.append(b);return e;}
@@ -23,50 +23,65 @@ let loadSeq=0;
 async function load(){const seq=++loadSeq;$('roster-status').textContent='';try{const r=await fetch(endpoint+'?size='+size+'&cursor='+encodeURIComponent(pages[page]),{cache:'no-store'});const d=await r.json();if(!r.ok||!d.ok)throw Error(d.error||'チーム一覧を取得できません。');if(seq!==loadSeq)return;publicMembers=d.members||[];following=d.next||'';render();}catch(e){if(seq!==loadSeq)return;publicMembers=[];following='';render();$('roster-status').textContent=e.message;}}
 $('prev').onclick=()=>{if(page>0){page--;load();}};$('next').onclick=()=>{if(following){pages[page+1]=following;page++;load();}};
 $('join-open').onclick=()=>dialog('join-dialog');
-// Decode on the device; prefer WebP, use compressed JPEG if Safari's canvas
-// cannot encode WebP. Accept common file extensions even when iOS omits MIME.
+// Decode locally, including iPhone HEIC/HEIF when the browser supports it.
+const portraitAccept='image/*,.jpg,.jpeg,.png,.webp,.heic,.heif,.avif';
+function isPortraitFile(f){return !!f&&f.size>0&&f.size<=25*1024*1024&&(/^image\/(?:jpeg|jpg|png|x-png|webp|heic|heif|heic-sequence|heif-sequence|avif)$/i.test(f.type||'')||/\.(?:jpe?g|png|webp|heic|heif|avif)$/i.test(f.name||''));}
+async function loadPortraitImage(url){
+ return new Promise((resolve,reject)=>{
+  const image=new Image();const timer=setTimeout(()=>{image.onload=image.onerror=null;reject(Error('画像の読み込みがタイムアウトしました。'));},15000);
+  const finish=err=>{clearTimeout(timer);image.onload=image.onerror=null;err?reject(err):resolve(image);};
+  image.onload=()=>finish();image.onerror=()=>finish(Error('画像を読み込めません。'));image.src=url;
+ });
+}
 async function encodePortrait(f){
- if(!f||f.size>25*1024*1024||!( /^image\/(jpeg|png|webp)$/i.test(f.type)||/\.(jpe?g|png|webp)$/i.test(f.name)))throw Error('JPEG・PNG・WebP（25MBまで）を選択してください。');
- const url=URL.createObjectURL(f);
+ if(!isPortraitFile(f))throw Error('JPEG・PNG・WebP・HEIC・HEIF・AVIF（25MBまで）の写真を選択してください。');
+ const url=URL.createObjectURL(f);let img;
  try{
-  const img=new Image();await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=()=>reject(Error('写真を読み込めません。JPEGまたはPNGで保存し直してください。'));img.src=url;});
-  if(!img.naturalWidth||!img.naturalHeight)throw Error('写真を読み込めません。');
-  const s=Math.min(img.naturalWidth,img.naturalHeight),canvas=document.createElement('canvas');
+  try{img=await loadPortraitImage(url);}catch{
+   if(typeof createImageBitmap==='function'){try{img=await createImageBitmap(f,{imageOrientation:'from-image'});}catch{}}
+   if(!img)throw Error(/heic|heif/i.test((f.type||'')+' '+(f.name||''))?'この端末ではHEIC写真を変換できません。写真アプリでJPEGに変換するか、スクリーンショット（PNG）を選んでください。':'写真を読み込めません。JPEGまたはPNGで保存し直してください。');
+  }
+  const w=img.naturalWidth||img.width,h=img.naturalHeight||img.height;if(!w||!h)throw Error('写真を読み込めません。');
+  const s=Math.min(w,h),canvas=document.createElement('canvas');
   for(const size of [480,360,256]){
-   canvas.width=canvas.height=size;
-   const ctx=canvas.getContext('2d');if(!ctx)throw Error('写真を変換できません。');
-   ctx.fillStyle='#fff';ctx.fillRect(0,0,size,size);
-   ctx.drawImage(img,(img.naturalWidth-s)/2,(img.naturalHeight-s)/2,s,s,0,0,size,size);
+   canvas.width=canvas.height=size;const ctx=canvas.getContext('2d');if(!ctx)throw Error('写真を変換できません。');
+   ctx.fillStyle='#fff';ctx.fillRect(0,0,size,size);ctx.drawImage(img,(w-s)/2,(h-s)/2,s,s,0,0,size,size);
    for(const mime of ['image/webp','image/jpeg'])for(const quality of [.82,.66,.50]){
-    const data=canvas.toDataURL(mime,quality);
-    if(data.startsWith('data:'+mime+';base64,')&&data.split(',')[1].length<=200000)return {photo:data.split(',')[1],photoMime:mime};
+    let data;try{data=canvas.toDataURL(mime,quality);}catch{continue;}
+    const prefix='data:'+mime+';base64,';if(data.startsWith(prefix)){const photo=data.slice(prefix.length);if(photo.length>=28&&photo.length<=200000&&/^[A-Za-z0-9+/]+={0,2}$/.test(photo))return {photo,photoMime:mime};}
    }
   }
   throw Error('写真の圧縮に失敗しました。小さい写真でお試しください。');
- }finally{URL.revokeObjectURL(url);}
+ }finally{img?.close?.();URL.revokeObjectURL(url);}
 }
-const form=$('join-form'),preview=$('photo-preview');let photo='',processing=false,photoSeq=0;
-form.elements.portrait.onchange=async()=>{const seq=++photoSeq;photo='';processing=true;preview.replaceChildren();$('join-status').textContent='';const f=form.elements.portrait.files?.[0];try{if(!f)return;$('join-status').textContent='写真を変換中…';const result=await encodePortrait(f);if(seq!==photoSeq)return;photo=result.photo;preview.append(avatar({name:'Preview',...result}));$('join-status').textContent='写真を追加しました。';}catch(e){if(seq===photoSeq){$('join-status').textContent=e.message;form.elements.portrait.value='';}}finally{if(seq===photoSeq)processing=false;}};
-form.onsubmit=async e=>{e.preventDefault();if(processing)return;const b=form.querySelector('[type=submit]');b.disabled=true;$('join-status').textContent='送信中…';try{const data=Object.fromEntries(new FormData(form));delete data.portrait;const x=await request('apply',{...data,consent:form.elements.consent.checked,photo});form.reset();photo='';preview.replaceChildren();$('join-status').textContent='申請を受け付けました。管理者承認後に掲載されます。受付ID：'+x.id;if(x.editToken)linkNotice($('join-receipt'),x.id,x.editToken,String(data.name||'').trim());}catch(e){$('join-status').textContent=e.message;}finally{b.disabled=false;}};
-const editForm=$('edit-form'),editAccess=$('edit-access'),editStatus=$('edit-status'),editPreview=$('edit-preview');
-let editCred=null,editVersion='',editBase=null,editPhoto,editSeq=0,editBusy=false,editProcessing=false;
-function editSync(){for(const input of editForm.querySelectorAll('input,textarea'))input.disabled=editBusy;editForm.querySelector('[type=submit]').disabled=editBusy||editProcessing||!editCred||!editVersion;}
-function editReset(){editSeq++;editCred=null;editVersion='';editBase=null;editPhoto=undefined;editBusy=false;editProcessing=false;editForm.reset();editForm.hidden=true;editAccess.hidden=false;editAccess.reset();editPreview.replaceChildren();editStatus.textContent='';editSync();}
+const form=$('join-form'),preview=$('photo-preview'),joinPhotoStatus=$('join-photo-status'),joinClear=$('join-photo-clear');let photo='',processing=false,photoSeq=0,joinPhotoError=false,joinBusy=false;
+function joinSync(){form.querySelector('[type=submit]').disabled=processing||joinPhotoError||joinBusy;form.elements.portrait.disabled=joinBusy;joinClear.disabled=joinBusy;joinClear.hidden=!processing&&!joinPhotoError&&!photo;}
+function clearJoinPhoto(){photoSeq++;photo='';processing=false;joinPhotoError=false;form.elements.portrait.value='';preview.replaceChildren();joinPhotoStatus.textContent='写真なしで申請できます。';joinSync();}
+joinClear.onclick=clearJoinPhoto;
+form.elements.portrait.onchange=async()=>{const seq=++photoSeq;photo='';processing=false;joinPhotoError=false;preview.replaceChildren();joinPhotoStatus.textContent='';const f=form.elements.portrait.files?.[0];if(!f){joinSync();return;}processing=true;joinPhotoStatus.textContent='写真を変換中…';joinSync();try{const result=await encodePortrait(f);if(seq!==photoSeq)return;photo=result.photo;preview.append(avatar({name:'Preview',...result}));joinPhotoStatus.textContent='写真の準備ができました。下の提出ボタンで写真も登録します。';}catch(e){if(seq===photoSeq){joinPhotoError=true;joinPhotoStatus.textContent=e.message+' 別の写真を選択するか、写真なしを選択してください。';form.elements.portrait.value='';}}finally{if(seq===photoSeq){processing=false;joinSync();}}};
+form.onsubmit=async e=>{e.preventDefault();if(processing||joinPhotoError||joinBusy)return;const data=Object.fromEntries(new FormData(form));delete data.portrait;data.consent=form.elements.consent.checked;joinBusy=true;joinSync();$('join-status').textContent='送信中…';try{const x=await request('apply',{...data,photo});if(photo&&x.photoSaved!==true)throw Error('写真の保存を確認できません。管理者にお問い合わせください。');form.reset();clearJoinPhoto();$('join-status').textContent='申請を受け付けました。'+(x.photoSaved?'写真も保存しました。':'')+'管理者承認後に掲載されます。受付ID：'+x.id;if(x.editToken)linkNotice($('join-receipt'),x.id,x.editToken,String(data.name||'').trim());}catch(e){$('join-status').textContent=e.message;}finally{joinBusy=false;joinSync();}};
+joinSync();
+const editForm=$('edit-form'),editAccess=$('edit-access'),editStatus=$('edit-status'),editPreview=$('edit-preview'),editPhotoStatus=$('edit-photo-status'),editClear=$('edit-photo-clear');
+let editCred=null,editVersion='',editBase=null,editPhoto,editSeq=0,editBusy=false,editProcessing=false,editPhotoError=false;
+function editSync(){for(const input of editForm.querySelectorAll('input,textarea'))input.disabled=editBusy;editClear.disabled=editBusy;editClear.hidden=!editProcessing&&!editPhotoError&&editPhoto===undefined;editForm.querySelector('[type=submit]').disabled=editBusy||editProcessing||editPhotoError||!editCred||!editVersion;}
+function editReset(){editSeq++;editCred=null;editVersion='';editBase=null;editPhoto=undefined;editBusy=false;editProcessing=false;editPhotoError=false;editPhotoStatus.textContent='';editForm.reset();editForm.hidden=true;editAccess.hidden=false;editAccess.reset();editPreview.replaceChildren();editStatus.textContent='';editSync();}
 async function openEdit(credential){
  editReset();dialog('edit-dialog');
  if(!credential){editStatus.textContent='本人専用の編集リンクを入力してください。';return;}
  const seq=editSeq;editStatus.textContent='本人確認中…';const b=editAccess.querySelector('button');b.disabled=true;
  try{const d=await request('editLoad',credential);if(seq!==editSeq)return;editCred=credential;editVersion=d.version;editBase=d.profile;
  for(const k of ['name','country','school','bio','website'])editForm.elements[k].value=d.profile[k]||'';
- editPreview.replaceChildren(avatar(d.profile));editAccess.hidden=true;editForm.hidden=false;editStatus.textContent=d.waiting?'修正申請は承認待ちです。再提出すると承認待ちの内容を更新します。':'現在のプロフィールを修正できます。';editSync();
- }catch(e){if(seq===editSeq)editStatus.textContent=e.message;}finally{b.disabled=false;}
+ editPreview.replaceChildren(avatar(d.profile));editPhotoStatus.textContent=d.profile.photo?'現在の写真を保持します。新しい写真を選ぶと差し替えられます。':'顔写真が未登録です。下のボタンから追加できます。';editAccess.hidden=true;editForm.hidden=false;editStatus.textContent=d.waiting?'修正申請は承認待ちです。再提出すると承認待ちの内容を更新します。':'現在のプロフィールを修正できます。';editSync();
+ }catch(e){if(seq===editSeq){editStatus.textContent=e.message;editAccess.elements.link.value=privateLink(credential.id,credential.editToken);}}finally{b.disabled=false;}
 }
 $('edit-open').onclick=()=>{editReset();dialog('edit-dialog');};
 editAccess.onsubmit=e=>{e.preventDefault();const cred=parseEditLink(editAccess.elements.link.value);if(!cred){editStatus.textContent='公式サイトの専用編集リンクを貼り付けてください。';return;}openEdit(cred);};
 $('edit-dialog').addEventListener('close',editReset);
-editForm.elements.portrait.onchange=async()=>{const seq=++editSeq;editPhoto=undefined;editProcessing=true;editForm.elements.removePhoto.checked=false;editSync();editPreview.replaceChildren(avatar(editBase));editStatus.textContent='写真を変換中…';try{const f=editForm.elements.portrait.files?.[0];if(!f){editStatus.textContent='';return;}const d=await encodePortrait(f);if(seq!==editSeq)return;editPhoto=d.photo;editPreview.replaceChildren(avatar({...editBase,...d}));editStatus.textContent='写真を確認してください。';}catch(e){if(seq===editSeq){editStatus.textContent=e.message;editForm.elements.portrait.value='';}}finally{if(seq===editSeq){editProcessing=false;editSync();}}};
-editForm.elements.removePhoto.onchange=()=>{editSeq++;editProcessing=false;editForm.elements.portrait.value='';editPhoto=editForm.elements.removePhoto.checked?'':undefined;editPreview.replaceChildren(avatar({...editBase,photo:editPhoto===undefined?editBase.photo:editPhoto}));editSync();};
-editForm.onsubmit=async e=>{e.preventDefault();if(editBusy||editProcessing||!editCred||!editVersion)return;const d=Object.fromEntries(new FormData(editForm));delete d.portrait;delete d.removePhoto;d.consent=editForm.elements.consent.checked;if(editPhoto!==undefined)d.photo=editPhoto;editBusy=true;editSync();const seq=editSeq;editStatus.textContent='提出中…';try{await request('editSubmit',{...editCred,version:editVersion,profile:d});if(seq!==editSeq)return;editForm.hidden=true;editVersion='';editStatus.textContent='修正申請を受け付けました。管理者承認までは現在の公開プロフィールが維持されます。';}catch(e){if(seq===editSeq)editStatus.textContent=e.message;}finally{if(seq===editSeq){editBusy=false;editSync();}}};
+function resetEditPhoto(){editSeq++;editPhoto=undefined;editProcessing=false;editPhotoError=false;editForm.elements.portrait.value='';editForm.elements.removePhoto.checked=false;if(editBase)editPreview.replaceChildren(avatar(editBase));editPhotoStatus.textContent='現在の写真を保持します。';editSync();}
+editClear.onclick=resetEditPhoto;
+editForm.elements.portrait.onchange=async()=>{if(editBusy)return;const seq=++editSeq;editPhoto=undefined;editProcessing=false;editPhotoError=false;editForm.elements.removePhoto.checked=false;editPreview.replaceChildren(avatar(editBase));const f=editForm.elements.portrait.files?.[0];if(!f){editPhotoStatus.textContent='現在の写真を保持します。';editSync();return;}editProcessing=true;editPhotoStatus.textContent='写真を変換中…';editSync();try{const d=await encodePortrait(f);if(seq!==editSeq)return;editPhoto=d.photo;editPreview.replaceChildren(avatar({...editBase,...d}));editPhotoStatus.textContent='新しい写真の準備ができました。掲載同意にチェックし、修正内容を提出してください。';}catch(e){if(seq===editSeq){editPhotoError=true;editPhotoStatus.textContent=e.message+' 別の写真を選択するか、現在の写真を保持してください。';editForm.elements.portrait.value='';}}finally{if(seq===editSeq){editProcessing=false;editSync();}}};
+editForm.elements.removePhoto.onchange=()=>{if(editBusy)return;editSeq++;editProcessing=false;editPhotoError=false;editForm.elements.portrait.value='';editPhoto=editForm.elements.removePhoto.checked?'':undefined;editPreview.replaceChildren(avatar({...editBase,photo:editPhoto===undefined?editBase.photo:editPhoto}));editPhotoStatus.textContent=editPhoto===''?'承認後に現在の顔写真を削除します。':'現在の写真を保持します。';editSync();};
+editForm.onsubmit=async e=>{e.preventDefault();if(editBusy||editProcessing||editPhotoError||!editCred||!editVersion)return;const d=Object.fromEntries(new FormData(editForm));delete d.portrait;delete d.removePhoto;d.consent=editForm.elements.consent.checked;if(editPhoto!==undefined)d.photo=editPhoto;editBusy=true;editSync();const seq=editSeq;editStatus.textContent='提出中…';try{const x=await request('editSubmit',{...editCred,version:editVersion,profile:d});if(seq!==editSeq)return;if(editPhoto&&x.photoSaved!==true)throw Error('写真の保存を確認できません。管理者にお問い合わせください。');editForm.hidden=true;editVersion='';editStatus.textContent='修正申請を受け付けました。'+(editPhoto?'新しい写真も保存しました。':'')+'管理者承認までは現在の公開プロフィールが維持されます。';}catch(e){if(seq===editSeq)editStatus.textContent=e.message;}finally{if(seq===editSeq){editBusy=false;editSync();}}};
 const initialEdit=parseEditLink(location.href);if(initialEdit){history.replaceState(null,'',location.pathname+location.search);openEdit(initialEdit);}
 let session='',adminCursor='';
 const loginForm=$('admin-login'),adminContent=$('admin-content'),adminStatus=$('admin-status');
@@ -74,8 +89,8 @@ function sessionFromStorage(){try{return sessionStorage.getItem('tp-mc-session')
 function photoEditor(m,state,onSaved){
  const details=el('details',undefined,'photo-edit');const summary=el('summary',m.photo?'写真を差し替える':'写真を追加する');details.append(summary);
  const panel=el('div',undefined,'form');const preview=el('div');preview.append(avatar(m));
- const input=el('input');input.type='file';input.accept='image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp';
- const label=el('label','本人から受け取った写真（JPEG・PNG・WebP）');label.append(input);
+ const input=el('input');input.type='file';input.accept=portraitAccept;
+ const label=el('label','本人から受け取った写真（JPEG・PNG・WebP・HEIC）');label.append(input);
  const consent=el('input');consent.type='checkbox';const consentLabel=el('label',undefined,'check');consentLabel.append(consent,document.createTextNode('本人からこの写真の掲載許可を得ています。'));
  const save=el('button','写真を保存','button');save.type='button';save.disabled=true;const status=el('p','','error');status.setAttribute('role','status');
  let encoded=null,seq=0,busy=false;
