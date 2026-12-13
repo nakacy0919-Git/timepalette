@@ -4,7 +4,34 @@ import {GetObjectCommand,PutObjectCommand,DeleteObjectCommand,ListObjectsV2Comma
 import {createMediaClient,liveEnabled} from '../lib/r2-live-media.js';
 const root='creator-team/v1/',bucket='timepalette-public-webp',uuid=/^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/i;
 // Leadership assignments are administrator-curated, keyed by immutable member ID.
-const projectLeaderIds=new Set(['c7ee8f38-2399-4f52-9150-cfaf12a68eab','fffaebc3-4342-4eff-a021-c08f6a2f79a1']);
+const projectLeaderIds=new Set(['fffaebc3-4342-4eff-a021-c08f6a2f79a1','c7ee8f38-2399-4f52-9150-cfaf12a68eab','b5b34987-3d78-46d1-89cf-601febaa82cb']);
+const rosterPriority=['fffaebc3-4342-4eff-a021-c08f6a2f79a1','c7ee8f38-2399-4f52-9150-cfaf12a68eab'];
+function rosterCompare(a,b){
+ const rank=m=>{const n=rosterPriority.indexOf(m.id);return n<0?rosterPriority.length:n;};
+ const date=m=>{const n=Date.parse(m.createdAt);return Number.isFinite(n)?n:Number.MAX_SAFE_INTEGER;};
+ return rank(a)-rank(b)||date(a)-date(b)||a.id.localeCompare(b.id);
+}
+// R2 object names are random UUIDs. Sort all approved records by their immutable
+// registration timestamps before pagination; do not sort only the current R2 page.
+async function orderedRoster(c){
+ const members=[];let cursor='';
+ do{
+  const page=await list(c,'approved',cursor,100);
+  for(let i=0;i<page.keys.length;i+=10){
+   const batch=await Promise.all(page.keys.slice(i,i+10).map(async k=>{try{return await get(c,k);}catch(e){if(e?.$metadata?.httpStatusCode===404||e?.name==='NoSuchKey')return null;throw e;}}));
+   for(const m of batch)if(m&&m.status==='approved'&&m.consent===true&&uuid.test(m.id))members.push(m);
+  }
+  cursor=page.next;
+ }while(cursor);
+ return members.sort(rosterCompare);
+}
+function rosterPage(members,cursor,size){
+ const index=cursor?members.findIndex(m=>m.id===cursor):-1;
+ // A deleted cursor should restart rather than silently skip members.
+ if(cursor&&index<0)throw fault(409,'チーム一覧が更新されました。ページを再読み込みしてください。');
+ const start=index+1,items=members.slice(start,start+size);
+ return {members:items.map(publicProfile),next:start+size<members.length?items[items.length-1].id:''};
+}
 const fault=(status,message)=>Object.assign(new Error(message),{status});
 const check=(v,status,msg)=>{if(!v)throw fault(status,msg);};
 const secret=()=>String(process.env.MISSION_CREATOR_CF_API_SECRET||'');
@@ -29,7 +56,7 @@ function origin(req){const host=String(req.headers.host||'');check(['timepalette
 async function quota(c,ip){const date=new Date().toISOString().slice(0,10);const daily=await c.send(new ListObjectsV2Command({Bucket:bucket,Prefix:root+'quota/'+date+'/',MaxKeys:60}));check((daily.KeyCount||0)<60,429,'本日の申請受付上限です。');const digest=createHmac('sha256',secret()).update('creator-team-quota|'+ip).digest('hex');for(let i=0;i<3;i++){try{await put(c,root+'quota/'+date+'/'+digest+'-'+i+'.bin',{date},true);return;}catch(e){if(![409,412].includes(e?.$metadata?.httpStatusCode))throw e;}}throw fault(429,'本日の申請回数上限です。');}
 export default async function handler(req,res){res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');let c;
  try{check(liveEnabled()&&secret().length>=48,503,'チーム登録サービスは準備中です。');c=createMediaClient();
-  if(req.method==='GET'){const cursor=String(req.query?.cursor||'');check(cursor.length<=2048,400,'ページを確認してください。');const size=Number(req.query?.size||11);check([3,5,7,9,11].includes(size),400,'ページサイズを確認してください。');const page=await list(c,'approved',cursor,size);const members=await Promise.all(page.keys.map(k=>get(c,k)));return res.status(200).json({ok:true,members:members.filter(x=>x.status==='approved'&&x.consent===true).map(publicProfile),next:page.next});}
+  if(req.method==='GET'){const cursor=String(req.query?.cursor||'');check(cursor.length<=2048,400,'ページを確認してください。');const size=Number(req.query?.size||11);check([3,5,7,9,11].includes(size),400,'ページサイズを確認してください。');check(!cursor||uuid.test(cursor),400,'ページを再読み込みしてください。');const members=await orderedRoster(c);return res.status(200).json({ok:true,...rosterPage(members,cursor,size)});}
   check(req.method==='POST',405,'POST only');origin(req);const b=req.body;check(b&&typeof b==='object'&&!Array.isArray(b)&&JSON.stringify(b).length<=210000,400,'入力サイズを確認してください。');
   if(b.action==='apply'){check(!b.trap,400,'入力内容を確認してください。');const profile=fields(b);const ip=String(req.headers['x-vercel-forwarded-for']||req.headers['x-forwarded-for']||'').trim();check(isIP(ip),403,'投稿元を確認できません。');await quota(c,ip);const id=randomUUID(),credential=newEditCredential(id);await put(c,storageKey('pending',id),{...profile,id,status:'pending',editHash:credential.hash,createdAt:new Date().toISOString()},true);return res.status(201).json({ok:true,id,editToken:credential.token});}
   if(b.action==='editLoad'||b.action==='editSubmit'){
