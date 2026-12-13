@@ -3,6 +3,8 @@ import {isIP} from 'node:net';
 import {GetObjectCommand,PutObjectCommand,DeleteObjectCommand,ListObjectsV2Command} from '@aws-sdk/client-s3';
 import {createMediaClient,liveEnabled} from '../lib/r2-live-media.js';
 const root='creator-team/v1/',bucket='timepalette-public-webp',uuid=/^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/i;
+// Leadership assignments are administrator-curated, keyed by immutable member ID.
+const projectLeaderIds=new Set(['c7ee8f38-2399-4f52-9150-cfaf12a68eab','fffaebc3-4342-4eff-a021-c08f6a2f79a1']);
 const fault=(status,message)=>Object.assign(new Error(message),{status});
 const check=(v,status,msg)=>{if(!v)throw fault(status,msg);};
 const secret=()=>String(process.env.MISSION_CREATOR_CF_API_SECRET||'');
@@ -21,7 +23,7 @@ function origin(req){const host=String(req.headers.host||'');check(['timepalette
 async function quota(c,ip){const date=new Date().toISOString().slice(0,10);const daily=await c.send(new ListObjectsV2Command({Bucket:bucket,Prefix:root+'quota/'+date+'/',MaxKeys:60}));check((daily.KeyCount||0)<60,429,'本日の申請受付上限です。');const digest=createHmac('sha256',secret()).update('creator-team-quota|'+ip).digest('hex');for(let i=0;i<3;i++){try{await put(c,root+'quota/'+date+'/'+digest+'-'+i+'.bin',{date},true);return;}catch(e){if(![409,412].includes(e?.$metadata?.httpStatusCode))throw e;}}throw fault(429,'本日の申請回数上限です。');}
 export default async function handler(req,res){res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');let c;
  try{check(liveEnabled()&&secret().length>=48,503,'チーム登録サービスは準備中です。');c=createMediaClient();
-  if(req.method==='GET'){const cursor=String(req.query?.cursor||'');check(cursor.length<=2048,400,'ページを確認してください。');const size=Number(req.query?.size||11);check([3,5,7,9,11].includes(size),400,'ページサイズを確認してください。');const page=await list(c,'approved',cursor,size);const members=await Promise.all(page.keys.map(k=>get(c,k)));return res.status(200).json({ok:true,members:members.filter(x=>x.status==='approved'&&x.consent===true).map(({id,name,country,school,bio,website,photo,photoMime})=>({id,name,country,school,bio,website,photo,photoMime})),next:page.next});}
+  if(req.method==='GET'){const cursor=String(req.query?.cursor||'');check(cursor.length<=2048,400,'ページを確認してください。');const size=Number(req.query?.size||11);check([3,5,7,9,11].includes(size),400,'ページサイズを確認してください。');const page=await list(c,'approved',cursor,size);const members=await Promise.all(page.keys.map(k=>get(c,k)));return res.status(200).json({ok:true,members:members.filter(x=>x.status==='approved'&&x.consent===true).map(({id,name,country,school,bio,website,photo,photoMime})=>({id,name,country,school,bio,website,photo,photoMime,role:projectLeaderIds.has(id)?'Project Leader':'Global Creator'})),next:page.next});}
   check(req.method==='POST',405,'POST only');origin(req);const b=req.body;check(b&&typeof b==='object'&&!Array.isArray(b)&&JSON.stringify(b).length<=210000,400,'入力サイズを確認してください。');
   if(b.action==='apply'){check(!b.trap,400,'入力内容を確認してください。');const profile=fields(b);const ip=String(req.headers['x-vercel-forwarded-for']||req.headers['x-forwarded-for']||'').trim();check(isIP(ip),403,'投稿元を確認できません。');await quota(c,ip);const id=randomUUID();await put(c,storageKey('pending',id),{...profile,id,status:'pending',createdAt:new Date().toISOString()},true);return res.status(201).json({ok:true,id});}
   await admin(b.session);
