@@ -12,7 +12,7 @@ function key(){return createHmac('sha256',secret()).update('creator-team-encrypt
 function seal(x){const iv=randomBytes(12),cipher=createCipheriv('aes-256-gcm',key(),iv);const body=Buffer.concat([cipher.update(JSON.stringify(x),'utf8'),cipher.final()]);return Buffer.concat([iv,cipher.getAuthTag(),body]);}
 function unseal(b){const d=createDecipheriv('aes-256-gcm',key(),b.subarray(0,12));d.setAuthTag(b.subarray(12,28));return JSON.parse(Buffer.concat([d.update(b.subarray(28)),d.final()]).toString('utf8'));}
 const storageKey=(state,id)=>root+state+'/'+id+'.bin';
-async function get(c,k){const r=await c.send(new GetObjectCommand({Bucket:bucket,Key:k}));check(Number(r.ContentLength)<=400000,502,'データが大きすぎます。');const data=unseal(Buffer.from(await r.Body.transformToByteArray()));Object.defineProperty(data,'_etag',{value:r.ETag,enumerable:false});return data;}
+async function get(c,k){const r=await c.send(new GetObjectCommand({Bucket:bucket,Key:k}));check(Number(r.ContentLength)<=500000,502,'データが大きすぎます。');const data=unseal(Buffer.from(await r.Body.transformToByteArray()));Object.defineProperty(data,'_etag',{value:r.ETag,enumerable:false});return data;}
 async function put(c,k,data,once=false,etag=''){await c.send(new PutObjectCommand({Bucket:bucket,Key:k,Body:seal(data),ContentType:'application/octet-stream',CacheControl:'no-store',...(once?{IfNoneMatch:'*'}:etag?{IfMatch:etag}:{})}));}
 async function replace(c,k,current,data){check(typeof current._etag==='string'&&current._etag.length>0,503,'更新情報を確認できません。');try{await put(c,k,data,false,current._etag);}catch(e){if([409,412].includes(e?.$metadata?.httpStatusCode))throw fault(409,'内容が更新されています。再読み込みしてください。');throw e;}}
 function editHash(id,token){return createHmac('sha256',secret()).update('creator-team-edit-v1|'+id+'|'+token).digest('hex');}
@@ -45,14 +45,14 @@ export default async function handler(req,res){res.setHeader('Cache-Control','no
   }
   await admin(b.session);
   if(b.action==='adminMembers'){
-   const cursor=String(b.cursor||'');check(cursor.length<=2048,400,'ページを確認してください。');const page=await list(c,'approved',cursor,11);const members=await Promise.all(page.keys.map(k=>get(c,k)));return res.status(200).json({ok:true,members:members.filter(m=>m.status==='approved'&&m.consent===true).map(adminProfile),next:page.next});
+   const cursor=String(b.cursor||'');check(cursor.length<=2048,400,'ページを確認してください。');const page=await list(c,'approved',cursor,6);const members=await Promise.all(page.keys.map(k=>get(c,k)));return res.status(200).json({ok:true,members:members.filter(m=>m.status==='approved'&&m.consent===true).map(adminProfile),next:page.next});
   }
   if(b.action==='list'){const cursor=String(b.cursor||'');check(cursor.length<=2048,400,'ページを確認してください。');const page=await list(c,'pending',cursor,12);const applications=await Promise.all(page.keys.map(k=>get(c,k)));return res.status(200).json({ok:true,applications:applications.map(adminProfile),next:page.next});}
   check(uuid.test(String(b.id||'')),400,'申請IDを確認してください。');const id=b.id;
   if(['issueEditLink','approveEdit','rejectEdit'].includes(b.action)){
    const k=storageKey('approved',id),current=await get(c,k);check(current.status==='approved'&&current.consent===true,409,'掲載状態を確認してください。');
    check(b.version===current._etag,409,'内容が更新されています。再読み込みしてください。');
-   if(b.action==='issueEditLink'){const credential=newEditCredential(id);await replace(c,k,current,{...current,editHash:credential.hash});return res.status(200).json({ok:true,editToken:credential.token});}
+   if(b.action==='issueEditLink'){check(!current.editDraft,409,'先に修正申請を承認または却下してください。');const credential=newEditCredential(id);await replace(c,k,current,{...current,editHash:credential.hash});return res.status(200).json({ok:true,editToken:credential.token});}
    check(!!current.editDraft,409,'修正申請がありません。');const {editDraft,...rest}=current;
    const next=b.action==='approveEdit'?{...rest,...fields(editDraft),updatedAt:new Date().toISOString()}:rest;
    await replace(c,k,current,next);return res.status(200).json({ok:true});
@@ -61,7 +61,7 @@ export default async function handler(req,res){res.setHeader('Cache-Control','no
    check(['pending','approved'].includes(b.state)&&b.photoConsent===true&&typeof b.photo==='string'&&b.photo.length>0,400,'掲載同意・写真・対象を確認してください。');
    const k=storageKey(b.state,id),current=await get(c,k);
    check(current.id===id&&current.status===b.state&&current.consent===true,409,'申請状態を再確認してください。');
-   const {photo,photoMime}=fields({...current,photo:b.photo});
+   check(!current.editDraft,409,'先に修正申請を承認または却下してください。');const {photo,photoMime}=fields({...current,photo:b.photo});
    await replace(c,k,current,{...current,photo,photoMime,updatedAt:new Date().toISOString()});
    return res.status(200).json({ok:true});
   }
