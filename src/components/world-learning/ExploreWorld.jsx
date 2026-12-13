@@ -1,3 +1,4 @@
+import {UiText} from '../../i18n/UiLanguage.jsx';
 import {useBgmScene} from '../audio/BgmProvider.jsx';
 import {lazy,Suspense} from 'react';
 import {buildLearnerJourney} from '../../utils/learnerJourneyProgress.js';
@@ -1011,7 +1012,7 @@ function CountrySelectionLanding({
       "
     >
 
-      {onBackHome&&<button type="button" onClick={onBackHome} className="absolute left-4 top-4 z-50 rounded-full bg-white/95 px-4 py-2 text-sm font-bold text-slate-700" aria-label="ホームに戻る">← ホーム</button>}
+      {onBackHome&&<button type="button" onClick={onBackHome} className="absolute left-4 top-4 z-50 rounded-full bg-white/95 px-4 py-2 text-sm font-bold text-slate-700" aria-label="ホームに戻る">← <UiText ja="ホーム" en="Home"/></button>}
       <style>
         {`
           @keyframes tp-world-drift {
@@ -1185,7 +1186,7 @@ function CountrySelectionLanding({
       />
 
 
-      {showJourney&&<Suspense fallback={<div role="status" className="fixed inset-0 z-[100] flex items-center justify-center bg-[#061123] text-cyan-100">進捗を読み込み中…</div>}><MyWorldJourney summary={journey} onClose={dismissJourney} onExplore={dismissJourney}/></Suspense>}
+      {showJourney&&<Suspense fallback={<div role="status" className="fixed inset-0 z-[100] flex items-center justify-center bg-[#061123] text-cyan-100"><UiText ja="進捗を読み込み中…" en="Loading progress…"/></div>}><MyWorldJourney summary={journey} onClose={dismissJourney} onExplore={dismissJourney}/></Suspense>}
 
       {/* CONTENT */}
 
@@ -1235,7 +1236,7 @@ lg:px-6
 
           <button id="journey" type="button" onClick={()=>setShowJourney(true)} aria-label="My World Journey：自分の世界探究の進捗を見る" className="relative max-w-[48%] shrink-0 rounded-2xl border border-cyan-100/35 bg-[#07172c]/85 px-3 py-3 text-left text-white shadow-lg backdrop-blur-xl transition hover:border-cyan-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-200 sm:px-4">
             <span className="flex items-center gap-1.5 text-[9px] font-black tracking-wider text-cyan-200 sm:text-[11px]"><Compass size={14}/> MY WORLD JOURNEY</span>
-            <span className="mt-1 block text-xs font-black sm:text-sm">世界探究のあしあと</span>
+            <span className="mt-1 block text-xs font-black sm:text-sm"><UiText ja="世界探究のあしあと" en="World exploration progress"/></span>
             <span className="mt-1 flex items-center justify-between gap-2 text-xs font-bold text-cyan-100"><span>{journey.exploredCountries} / {journey.totalCountries} か国</span><ArrowRight size={15}/></span>
             <span className="mt-2 block h-1.5 overflow-hidden rounded-full bg-white/15"><span className="block h-full rounded-full bg-cyan-300" style={{width:(journey.totalCountries?100*journey.exploredCountries/journey.totalCountries:0)+'%'}}/></span>
           </button>
@@ -1937,7 +1938,7 @@ lg:px-6
             HEADER
         ================================================== */}
 
-        <div className="tp-explore-toolbar"><div className="tp-explore-title"><p>WORLD ADVENTURE</p><h1>国を選ぼう</h1></div><div className="tp-explore-modes" role="group" aria-label="国の選び方">  {/* BACK TO MODE SELECTION */}
+        <div className="tp-explore-toolbar"><div className="tp-explore-title"><p>WORLD ADVENTURE</p><h1><UiText ja="国を選ぼう" en="Choose a country"/></h1></div><div className="tp-explore-modes" role="group" aria-label="国の選び方">  {/* BACK TO MODE SELECTION */}
 
   <button
     type="button"

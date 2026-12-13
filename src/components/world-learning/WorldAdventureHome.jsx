@@ -1,3 +1,4 @@
+import {useUiLanguage} from '../../i18n/UiLanguage.jsx';
 import { useRef, useState } from 'react';
 import { ArrowRight, Compass, Globe2, Shuffle, Trophy, Dices } from 'lucide-react';
 import HomeToolsButton from '../navigation/HomeToolsButton';
@@ -13,14 +14,15 @@ const ACTIVITIES=[
  {id:'adventure',name:'Adventure',ja:'世界の冒険学習',description:'世界の国をめぐり、6つの分野で学ぶ',Icon:Compass},
 ];
 function ActivityTile({activity,onSelect}){
- const {id,name,ja,description,Icon}=activity;
+ const {t}=useUiLanguage();
+ const {id,name,Icon}=activity;
  const [artFailed,setArtFailed]=useState(false);
  return <button type="button" data-activity={id} className={'tp-home-tile tp-home-tile-'+id} onClick={()=>onSelect(id)}>
   <span className="tp-home-tile-art" aria-hidden="true">
    {!artFailed?<img className="tp-home-card-image" src={import.meta.env.BASE_URL+'world-activities/'+id+'.webp'} alt="" onError={()=>setArtFailed(true)} draggable="false" width={800} height={600}/>:<><Globe2 className="tp-tile-orbit"/><Icon className="tp-tile-icon" strokeWidth={1.7}/></>}
    <span className="tp-home-card-shade"/>
   </span>
-  <span className="tp-home-tile-copy"><strong>World <span>{name}</span></strong><span className="tp-home-tile-ja">{ja}</span><small>{description}</small></span>
+  <span className="tp-home-tile-copy"><strong>World <span>{name}</span></strong><span className="tp-home-tile-ja">{t(id)}</span><small>{t(id+'Desc')}</small></span>
   <span className="tp-home-tile-arrow" aria-hidden="true"><ArrowRight size={19}/></span>
  </button>;
 }
@@ -52,6 +54,7 @@ function WorkshopSurvey(){
 }
 
 export default function WorldAdventureHome({onExploreWorld,onOpenTool,onOpenGame}){
+ const {t}=useUiLanguage();
  const select=id=>{if(id==='adventure'){playUiSound('open');onExploreWorld?.();}else onOpenGame?.(id);};
  return <div className="tp-activity-home">
   <HomeToolsButton onSelectTool={onOpenTool}/>
@@ -63,11 +66,11 @@ export default function WorldAdventureHome({onExploreWorld,onOpenTool,onOpenGame
    <section className="tp-home-hero">
     <div className="tp-home-copy">
      <div className="tp-home-tag"><Globe2 size={15}/> EXPLORE · LEARN · PLAY</div>
-     <h1>世界を、<span>ゲームで冒険する。</span></h1>
-     <p>4つのアクティビティで、世界の知識と出会い、学びをもっと楽しく。</p>
+     <h1>{t('hero')}<span>{t('heroAccent')}</span></h1>
+     <p>{t('heroDesc')}</p>
     </div>
    </section>
-   <section className="tp-home-activities" aria-label="4つのアクティビティ">
+   <section className="tp-home-activities" aria-label={t('activities')}>
     <div className="tp-home-grid">{ACTIVITIES.map(activity=><ActivityTile key={activity.id} activity={activity} onSelect={select}/>)}</div>
    </section>
   </div>

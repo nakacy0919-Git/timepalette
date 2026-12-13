@@ -1,3 +1,4 @@
+import {UiLanguageSelect,useUiLanguage} from '../../i18n/UiLanguage.jsx';
 import {
   Compass,
   ExternalLink,
@@ -47,6 +48,7 @@ export default function MainHeader({
   onJourney,
   onSelectTool,
 }) {
+  const {t}=useUiLanguage();
   const [
     toolsOpen,
     setToolsOpen,
@@ -336,7 +338,7 @@ export default function MainHeader({
                 }
               />
 
-              Tools
+              {t('tools')}
             </button>
 
             {toolsOpen && (
@@ -355,6 +357,7 @@ export default function MainHeader({
 
         </nav>
 
+        <UiLanguageSelect/>
         {/* Mobile menu button */}
         <button
           type="button"

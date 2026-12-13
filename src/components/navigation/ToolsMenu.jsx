@@ -1,3 +1,4 @@
+import {useUiLanguage} from '../../i18n/UiLanguage.jsx';
 import {
   CalendarClock,
   Clock3,
@@ -65,6 +66,8 @@ export default function ToolsMenu({
   onSelectTool,
   onClose,
 }) {
+  const {phrase}=useUiLanguage();
+  const descriptions={worldExplorer3D:'Explore the world on a globe',timer:'Manage class and activity time',stopwatch:'Time speeches and activities',mapClock:'See local times around the world',timeDiff:'Plan international meetings',myClock:'Manage your favorite clocks',language:'Open language practice'};
   const selectTool =
     (toolId) => {
       playUiSound('tap');
@@ -98,7 +101,7 @@ export default function ToolsMenu({
         </p>
 
         <p className="mt-1 text-sm text-slate-500">
-          学びと国際交流を支えるツール
+          {phrase('学びと国際交流を支えるツール','Tools for learning and international exchange')}
         </p>
 
       </div>
@@ -149,7 +152,7 @@ export default function ToolsMenu({
 
                 <p className="mt-1 text-xs leading-5 text-slate-500">
                   {
-                    tool.description
+                    phrase(tool.description,descriptions[tool.id])
                   }
                 </p>
               </button>
@@ -195,7 +198,7 @@ export default function ToolsMenu({
               For Teachers
             </p>
             <p className="text-xs text-slate-500">
-              Mission Creator・問題を作成する
+              {phrase('Mission Creator・問題を作成する','Mission Creator · Create questions')}
             </p>
           </div>
         </div>
@@ -240,7 +243,7 @@ export default function ToolsMenu({
             </p>
 
             <p className="text-xs text-slate-500">
-              外部アプリで開く
+              {phrase('外部アプリで開く','Open external app')}
             </p>
           </div>
 
