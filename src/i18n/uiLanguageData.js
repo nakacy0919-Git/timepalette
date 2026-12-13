@@ -1774,3 +1774,6 @@ export const UI_PHRASES = {
 };
 const uiPhraseAliases=Object.fromEntries(Object.entries(UI_MESSAGES).map(([key,values])=>[values[0],key]));
 export function translateUiPhrase(locale,ja,en=ja){const index=UI_LANGUAGES.findIndex(([id])=>id===locale);const row=UI_PHRASES[ja];if(row)return row[index]||row[1];const key=uiPhraseAliases[ja];if(key)return translateUi(locale,key);return locale==='ja'?ja:en;}
+
+const regionFormatters=new Map();
+export function uiCountryName(locale,country){if(!country)return '';const fallback=locale==='ja'?(country.nameJa||country.nameEn||country.iso):(country.nameEn||country.nameJa||country.iso);if(locale==='ja'||locale==='en'||!country.iso||!/^([a-z]{2})$/i.test(country.iso)||country.iso.toLowerCase()==='xk')return fallback;try{if(!regionFormatters.has(locale))regionFormatters.set(locale,new Intl.DisplayNames([locale],{type:'region',fallback:'none'}));return regionFormatters.get(locale).of(country.iso.toUpperCase())||fallback;}catch{return fallback;}}
