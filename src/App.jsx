@@ -1,4 +1,5 @@
 import {
+  Component,
   lazy,
   Suspense,
   useState,
@@ -52,6 +53,30 @@ const WorldExplorer3D = lazy(() => import('./components/world-learning/WorldExpl
 const ThemeSongPage = lazy(() => import('./components/theme-song/ThemeSongPage.jsx'));
 const GuidedAdventure = lazy(() => import('./components/world-learning/GuidedAdventure.jsx'));
 const WorldGameHub = lazy(() => import('./components/world-games/WorldGameHub.jsx'));
+
+// Keep a failed lazy import or game render isolated from the application shell.
+class WorldGameErrorBoundary extends Component {
+  state = {failed: false};
+  static getDerivedStateFromError() { return {failed: true}; }
+  componentDidCatch(error, info) {
+    console.error('[TimePalette] World Games failed to render', error, info.componentStack);
+  }
+  render() {
+    if (!this.state.failed) return this.props.children;
+    return (
+      <section role="alert" style={{minHeight:'70vh',display:'grid',placeContent:'center',gap:16,padding:24,textAlign:'center',background:'#f0f7ff',color:'#163452'}}>
+        <h2 style={{fontSize:24,fontWeight:700}}>ゲーム画面を読み込めませんでした</h2>
+        <p>通信環境を確認して、再読み込みしてください。</p>
+        <button type="button" onClick={()=>window.location.reload()} style={{background:'#165b9d',color:'#fff',padding:12,borderRadius:12}}>ページを再読み込み</button>
+        <button type="button" onClick={this.props.onBackHome} style={{background:'#fff',border:'1px solid #165b9d',padding:12,borderRadius:12}}>ホームに戻る</button>
+      </section>
+    );
+  }
+}
+
+function WorldGameLoading({onBackHome}) {
+  return <section role="status" aria-live="polite" style={{minHeight:'70vh',display:'grid',placeContent:'center',gap:16,padding:24,textAlign:'center',background:'#f0f7ff',color:'#163452'}}><h2 style={{fontSize:24,fontWeight:700}}>World Gamesを読み込み中…</h2><p>ゲームの教材と設定を準備しています。</p><button type="button" onClick={onBackHome} style={{background:'#fff',border:'1px solid #165b9d',padding:12,borderRadius:12}}>ホームに戻る</button></section>;
+}
 
 // Keep the learning implementation intact until the public launch is approved.
 const ADVENTURE_PUBLIC = false;
@@ -243,7 +268,7 @@ export default function App() {
           return <Suspense fallback={<div role="status" className="p-8 text-center">World Explorer 3Dを読み込み中…</div>}><WorldExplorer3D onBackHome={goHome}/></Suspense>;
 
         case 'worldGames':
-          return <Suspense fallback={<div role="status" className="p-8 text-center">World Gamesを読み込み中…</div>}><WorldGameHub key={initialGameMode||'default'} initialMode={initialGameMode} onBackHome={goHome}/></Suspense>;
+          return <WorldGameErrorBoundary key={initialGameMode||'default'} onBackHome={goHome}><Suspense fallback={<WorldGameLoading onBackHome={goHome}/>}><WorldGameHub key={initialGameMode||'default'} initialMode={initialGameMode} onBackHome={goHome}/></Suspense></WorldGameErrorBoundary>;
 
         case 'adventurePreview':
           return <Suspense fallback={<div role="status" className="p-8 text-center">学習画面を読み込み中…</div>}><GuidedAdventure onBackHome={goHome}/></Suspense>;
