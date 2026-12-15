@@ -10,19 +10,28 @@ export function useSetupViewportFit(kind,stepKey){
   const fit=()=>{
    const viewport=window.visualViewport?.height||window.innerHeight;
    const pc=getComputedStyle(parent),px=v=>parseFloat(v)||0;
-   const width=Math.max(1,parent.clientWidth-px(pc.paddingLeft)-px(pc.paddingRight)-2);
+   const width=parent.clientWidth-px(pc.paddingLeft)-px(pc.paddingRight)-2;
+   // A hidden or not-yet-laid-out viewport must never collapse the wizard.
+   if(!Number.isFinite(width)||width<160||!Number.isFinite(viewport)||viewport<120){
+    el.style.removeProperty('zoom');el.style.removeProperty('width');return;
+   }
    const available=kind==='wizard'?Math.max(1,Math.min(parent.clientHeight,viewport)-px(pc.paddingTop)-px(pc.paddingBottom)-12):Math.max(1,viewport-el.getBoundingClientRect().top-px(pc.paddingBottom)-8);
    const desired=Math.min(width,kind==='wizard'?1600:1570);
+   if(available<80||!('zoom' in el.style)){
+    el.style.removeProperty('zoom');el.style.width=desired+'px';parent.style.setProperty('overflow-y','auto','important');return;
+   }
    el.style.zoom='1';el.style.width=desired+'px';
-   let scale=Math.min(1,available/Math.max(1,el.offsetHeight));
+   let scale=Math.max(.55,Math.min(1,available/Math.max(1,el.offsetHeight)));
    // Keep the useful horizontal space, rather than scaling a narrow popup.
    for(let i=0;i<4;i++){
     el.style.width=Math.min(2400,desired/scale)+'px';el.style.zoom=String(scale);
     const actual=el.offsetHeight*scale;
     if(actual<=available+1)break;
-    scale*=available/actual;
+    scale=Math.max(.55,scale*available/actual);
    }
    el.style.zoom=String(scale);el.style.width=Math.min(2400,desired/scale)+'px';
+   if(el.offsetHeight*scale>available+1){parent.style.setProperty('overflow-y','auto','important');parent.style.setProperty('align-items','flex-start','important');}
+   else{parent.style.removeProperty('overflow-y');parent.style.removeProperty('align-items');}
   };
   const schedule=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(fit);};
   fit();
@@ -30,7 +39,7 @@ export function useSetupViewportFit(kind,stepKey){
   el.addEventListener('load',schedule,true);el.addEventListener('toggle',schedule,true);
   const mutations=new MutationObserver(schedule);mutations.observe(el,{childList:true,subtree:true,characterData:true});
   document.fonts?.ready.then(()=>{if(ref.current===el)schedule();});
-  return()=>{cancelAnimationFrame(frame);mutations.disconnect();window.removeEventListener('resize',schedule);window.visualViewport?.removeEventListener('resize',schedule);el.removeEventListener('load',schedule,true);el.removeEventListener('toggle',schedule,true);el.style.removeProperty('zoom');el.style.removeProperty('width');};
+  return()=>{cancelAnimationFrame(frame);mutations.disconnect();window.removeEventListener('resize',schedule);window.visualViewport?.removeEventListener('resize',schedule);el.removeEventListener('load',schedule,true);el.removeEventListener('toggle',schedule,true);el.style.removeProperty('zoom');el.style.removeProperty('width');parent.style.removeProperty('overflow-y');parent.style.removeProperty('align-items');};
  },[kind,stepKey]);
  return ref;
 }
