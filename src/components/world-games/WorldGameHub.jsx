@@ -69,10 +69,21 @@ const DOMAINS=[['place','地理・場所'],['time','時間・時差'],['language
 const countries=getLiveWorldLearningCountries();
 const byIso=Object.fromEntries(countries.map(c=>[c.iso,c]));
 const byAtlas=Object.fromEntries(countries.map(c=>[c.atlasName,c.iso]));
-const baseBank=makeLocalGameBank(countries).map(withOriginalQuizPhoto);
+let cachedBaseBank;
+function getBaseBank(){return cachedBaseBank??=(makeLocalGameBank(countries).map(withOriginalQuizPhoto));}
 const originalAtlasCountries=getOriginalQuizAtlasCountries();
-const originalImageBank=[...buildOriginalImageQuestions(originalAtlasCountries),...japanReleasePhotos];
+let cachedOriginalImageBank;
+function getOriginalImageBank(){return cachedOriginalImageBank??=[...buildOriginalImageQuestions(originalAtlasCountries),...japanReleasePhotos];}
 const uniqueQuestions=items=>[...new Map(items.map(q=>[q.id,q])).values()];
+let cachedPhotoGameBank;
+function getPhotoGameBank(){
+ if(cachedPhotoGameBank)return cachedPhotoGameBank;
+ cachedPhotoGameBank=uniqueQuestions(getOriginalImageBank().filter(isQualityPhotoQuestion)).flatMap(q=>{
+  try{const reviewed=reviewElementaryPhotoQuestion(provisionalGrade(q,{}));return isQualityPhotoQuestion(reviewed)?[reviewed]:[];}
+  catch(error){console.warn('[TimePalette] Invalid photo quiz skipped',q?.id,error);return [];}
+ });
+ return cachedPhotoGameBank;
+}
 const domainEn={place:'Geography',time:'Time & Time Zones',language:'Language',lifeCulture:'Life & Culture',japanConnection:'Connections with Japan',thinkConnect:'Think & Connect'};
 const geo=Object.fromEntries(countries.map(c=>{const p=getGeography197Profile(c.iso);return [c.iso,{center:p?.center,neighbors:(p?.neighbors||[]).map(n=>n.iso),region:c.region}];}));
 const PRESET_KEY='timepalette.worldgames.settings.v4';
@@ -264,8 +275,8 @@ export default function WorldGameHub({onBackHome,initialMode}){
  const [practice,setPractice]=useState([]),[practiceStatus,setPracticeStatus]=useState('loading');
  const [practiceRetry,setPracticeRetry]=useState(0);
  useEffect(()=>{if(strictPhoto)return;let active=true;setPracticeStatus('loading');loadAiaPracticeBank().then(items=>{if(active){setPractice(items);setPracticeStatus('ready');}}).catch(()=>{if(active)setPracticeStatus('error');});return()=>{active=false;};},[practiceRetry,strictPhoto,showLibrary]);
- const photoGameBank=useMemo(()=>uniqueQuestions(originalImageBank.filter(isQualityPhotoQuestion)).map(q=>reviewElementaryPhotoQuestion(provisionalGrade(q,{}))).filter(isQualityPhotoQuestion),[]);
- const allBank=useMemo(()=>strictPhoto?photoGameBank:uniqueQuestions(photoOnly?originalImageBank:[...baseBank,...school.questions,...practice,...originalImageBank]).map(q=>provisionalGrade(q,school.index)).filter(isWorldGameQuestion),[practice,school,photoOnly,strictPhoto,photoGameBank]);
+ const photoGameBank=useMemo(()=>getPhotoGameBank(),[]);
+ const allBank=useMemo(()=>strictPhoto?photoGameBank:uniqueQuestions(photoOnly?getOriginalImageBank():[...getBaseBank(),...school.questions,...practice,...getOriginalImageBank()]).map(q=>provisionalGrade(q,school.index)).filter(isWorldGameQuestion),[practice,school,photoOnly,strictPhoto,photoGameBank]);
  const sourceBank=useMemo(()=>restrictQuizPool(allBank,activeList),[allBank,activeList]);
  const bank=useMemo(()=>sourceBank.filter(q=>(grade==='all'||q.gradeBand===grade)&&(!strictPhoto||grade!=='elementary'||matchesElementaryStage(q,elementaryStage))),[sourceBank,grade,elementaryStage,strictPhoto]);
  const [online,setOnline]=useState(false);
