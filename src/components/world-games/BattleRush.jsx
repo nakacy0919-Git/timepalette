@@ -18,16 +18,15 @@ import {useSetupViewportFit} from './useWorldViewportFit.js';
 import './worldViewportFit.css';
 import {isQualityPhotoQuestion} from '../../utils/worldGamePhotoQuality.js';
 import {setupCanAdvance,selectBattleRegion} from '../../utils/battleSetup.js';
+import {createRushTransport} from '../../utils/battleRushTransport.js';
 const clock=()=>Date.now();
 const configuredEndpoint=(import.meta.env.VITE_BATTLE_RUSH_API_URL||'').replace(/\/$/,'');
 const endpoint=/^https:\/\/[a-z0-9.-]+(?::\d+)?$/i.test(configuredEndpoint)?configuredEndpoint:'';
 
 const token=()=>Array.from(crypto.getRandomValues(new Uint8Array(32)),x=>x.toString(16).padStart(2,'0')).join('');
 const messages={invalid_questions:'出題データを確認してください。',room_unavailable:'ルームが見つからないか終了しました。',action_rejected:'最新の状態を確認してください。',busy:'通信が混雑しています。再試行してください。',forbidden:'このルームには参加できません。'};
-async function request(body,signal){
- const response=await fetch(endpoint?endpoint+'/room':'/api/battle-rush',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),cache:'no-store',signal});
- const data=await response.json();if(!response.ok){const e=Error(messages[data.error]||'通信できません。接続を確認してください。');e.status=response.status;e.view=data.view;throw e;}return data;
-}
+const transport=createRushTransport(endpoint);
+const request=(body,signal)=>transport.request(body,signal);
 function deckFor(pool,face=false){
  const available=pool.filter(q=>isQualityPhotoQuestion(q)&&quizPhotoForPhase(q,false)?.url);
  return photoPriorityDeck(available,face?available.length:Math.min(120,available.length)).map(q=>{
@@ -173,7 +172,7 @@ export default function BattleRush({pool,listMode,quizSource,bankLoading,grade,s
    const immediate=queued;queued=false;schedule(immediate?800:document.hidden?15000:connected?10000:2500);
   };
   const connect=()=>{
-   if(stopped||!endpoint||typeof WebSocket==='undefined')return;
+   if(stopped||!endpoint||transport.usingRelay||typeof WebSocket==='undefined')return;
    try{
     const current=new WebSocket(endpoint.replace(/^https:/,'wss:')+'/rooms/'+session.code+'/signal',['timepalette-v1','auth.'+session.token]);socket=current;
     current.onopen=()=>{if(stopped||socket!==current)return;connected=true;wake();};
